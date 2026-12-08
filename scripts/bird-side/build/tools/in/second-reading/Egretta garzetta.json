@@ -1,0 +1,69 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two centred lines. First line in capitals: 'THE LITTLE EGRET.' Second line: 'ARDEA GARZÉTTA,' set in a capital A followed by small capitals (type style), with the acute accent on the E, then 'Linnæus.' in ordinary type with the ligature æ. Compared as 'Ardea garzétta, Linnæus.'",
+   "words": "THE LITTLE EGRET. Ardea garzétta, Linnæus."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The Little Egret has a more southern habitat than the preceding species, and, as might be expected, its visits to the British Islands are very uncommon."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Worn type: the first n of 'Peninsula' is broken (looks like 'Peiinsula'), the l of 'Sicily' is broken and looks like a dotted i ('Siciiy'), and there is a speck over the d of 'and' before 'generally'; read as 'Peninsula', 'Sicily', 'and'.",
+   "words": "It is tolerably abundant in suitable localities in the Spanish Peninsula, Italy, Sicily, Sardinia, Cyprus, and generally throughout the Mediterranean region."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The print has single curly quotation marks round 'bara,' with the comma inside the closing mark, as in the words; '1883' in old-style figures.",
+   "words": "The northern limit of its breeding-range appears to be in the wooded swamps of Slavonia, where Mr. W. E. Clarke found it nesting towards the end of May 1883 on the Obedska ‘bara,’ a marsh on the river Save, not far from Semlin. In the same year Messrs. Seebohm and Young found it breeding in colonies on the Lower Danube; and it is common during the summer in Turkey and Southern Russia."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The print spells 'Malayasia', as in the words.",
+   "words": "Across Asia it is distributed as far east as China and Japan; in India and Ceylon it is resident; it visits the Philippines and Malayasia; and a near ally ranges from Java to Australia."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "To the west, it occurs in the Azores and Canaries, and breeds in the Cape Verde Islands; while in Africa it is found as far as Cape Colony."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'3–6' has a dash longer than the hyphens of 'swamp-loving' and 'bluish-green' (an en rule), as in the words; both decimal points are raised points (1·75, 1·25); the mark after 'ends' is a colon. The second s of 'consisting' is broken (looks like a colon) but reads as s.",
+   "words": "The nests of the Little Egret are usually placed in bushes and trees, in company with those of other swamp-loving species; the material consisting of sticks and a few reeds, on which are deposited the 3–6 eggs, of a pale bluish-green, somewhat pointed at both ends: averaging 1·75 by 1·25 in."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The note of alarm or defiance resembles the syllables ak, ark, and ork."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists of small fishes, aquatic insects, frogs and worms."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The adult in spring and summer has the beak black; lores lavender; irides varying from yellow to pale lavender; the entire plumage pure white; on the nape two long narrow feathers; some lanceolate plumes at the bottom of the neck in front; dorsal plumes greatly lengthened and filamentous; legs mostly black, with yellowish spots on the toes; claws black."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Old-style figures; the decimal point in 11·25 is a raised point. The cut-out begins with 'the legs and feet are nearly black.' and goes on after 'in.' with 'Mr. J. H. Gurney ...'; not compared.",
+   "words": "Length to end of tail 21 in. (bill 4 in.); wing 11·25 in."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length to end of tail 21 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "In the print 'bill 4 in.' stands inside round brackets followed by a semicolon; the opening bracket stands before the first word given and the closing bracket after the last, so they were not compared.",
+   "words": "bill 4 in."
+  },
+  "wing-1": {
+   "same": true,
+   "note": "The decimal point in 11·25 is a raised point.",
+   "words": "wing 11·25 in."
+  }
+ }
+}

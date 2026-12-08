@@ -1048,6 +1048,112 @@
    "rests_on": [
     "nest4"
    ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "The book speaks of Europe’s coast line, of North America in general and of Asia in the cold season; each of the three is filled whole. Greenland is filled whole for its west, and Scotland and England for parts of them. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "f2a399ceb32041930b9a5713e438a56609df634695d0e81eacb752c5857ca374",
+   "note": "The legend and map match the line. Europe and North America are under Lives for \"found along the entire coast line of Europe… generally distributed in North America\", and Asia is under Winters for \"During the cold season it ranges over Asia\". Greenland is filled for \"West Greenland\", Scotland and England for \"the east side of Scotland… the south and west of England\", and the map lists \"Named in the book, not drawn\".",
+   "rests_on": [
+    "nest2",
+    "nest4",
+    "range1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "Most of the map is filled from a book of 1899. Norway, Sweden, Russia, Alaska, Africa and South America are filled for sentences of Wikipedia’s; Russia and Alaska whole, though the sentence names only northern Russia and western Alaska. New Zealand, Tasmania and the Pacific islands, named in a line below, are not drawn.",
+   "key_sha256": "8b258fa67510da53eed3448511f66b859862f24700e188719929e068250bf380",
+   "note": "Greenland, Iceland, Denmark, Europe, North America, Scotland, England and Asia are filled from the 1899 Saunders book. Norway, Sweden, Russia, Alaska, Africa and South America are filled from Wikipedia's words, with Russia and Alaska drawn whole although the words are \"northern Russia\" and \"western Alaska\". Tasmania, New Zealand and Polynesia stand among the places not drawn, and the line \"Southward it gets to New Zealand and Tasmania, and many Pacific islands have it too\" names them.",
+   "rests_on": [
+    "nest2",
+    "nest2",
+    "nest4",
+    "range1",
+    "range3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p2/s4",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s5",
+    "wp:Distribution/p2/s6"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)” and “Sweden” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Norway, Denmark, Sweden”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ae06ffa1cc13475d16aa2e6a2dc93ce4935a481e9e782e0e90d27d75d28642a1",
+   "note": "The sentence \"A. i. interpres […] … Norway, Denmark, Sweden\" says the bird breeds in both lands, with no hedge. That carries the Breeds fill for Norway (main part) and Sweden, though the sentence speaks of the subspecies […]. interpres.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "The book speaks of Europe’s coast line, of North America in general and of Asia in the cold season; each of the three is filled whole. Greenland is filled whole for its west, and Scotland and England for parts of them. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "9a0190464f06b23825c27dd07f0beb22e25813ff1684a959cc6a7721af8d6211",
+   "note": "The book's words hold all of it: \"along the entire coast line of Europe\" and \"generally distributed in North America\" (Lives: Europe, North America), \"During the cold season it ranges over Asia\" (Winters: Asia) and \"breeds in West Greenland\" (Breeds: Greenland). \"on the east side of Scotland, as well as in the south and west of England, many stay throughout the winter\" names only parts of them, and the not-drawn list matches the map text.",
+   "rests_on": [
+    "nest2",
+    "nest4",
+    "range1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "Most of the map is filled from a book of 1899. Norway, Sweden, Russia, Alaska, Africa and South America are filled for sentences of Wikipedia’s; Russia and Alaska whole, though the sentence names only northern Russia and western Alaska. New Zealand, Tasmania and the Pacific islands, named in a line below, are not drawn.",
+   "key_sha256": "9a47bc0bcffa5f3a8ad551eaaf19211e8f542dd91d5d3590ff184a66df4d55ac",
+   "note": "The legend fills Greenland, Iceland, Denmark, Europe, North America, Scotland, England and Asia from the 1899 book, and Norway, Sweden, Russia, Alaska, Africa and South America from Wikipedia's sentences. Russia and Alaska are filled whole for \"northern Russia\" and \"western Alaska\", and Tasmania, New Zealand and Polynesia stand in the not-drawn list.",
+   "rests_on": [
+    "nest2",
+    "nest2",
+    "nest4",
+    "range1",
+    "range3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p2/s4",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s5",
+    "wp:Distribution/p2/s6"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Denmark”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "02fb90ed126c74e8a112f10e72126ce5405b224bf0ae0e9a9aaeeca4be39c5a1",
+   "note": "The book says \"its most accessible nesting-places are on the coasts and islands of Scandinavia, Denmark\", so the bird nests in Denmark and Breeds fits. The book means only Denmark's coasts and islands, which is no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
   }
  ]
 }

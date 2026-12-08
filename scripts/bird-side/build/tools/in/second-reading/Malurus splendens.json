@@ -1,0 +1,47 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "MALURUS SPLENDENS. in full capitals, as in the words; the English name below is in capitals and small capitals (B, S and W full capitals), taken as type style.",
+   "words": "Sp. 188. MALURUS SPLENDENS. Banded Superb Warbler."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Djur-jeel-ya of the Aborigines of the lowland, and Jeer-jal of the Aborigines of the mountain districts of Western Australia."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'in-/habitant' is divided at a line end.",
+   "words": "The Malurus splendens, which may very justly be considered more gorgeous than any other of its race, its whole plumage sparkling with beautiful shining metallic lustre, is an inhabitant of the western coast of Australia, and is, I believe, very generally distributed over the Swan River settlement, where it inhabits scrubby places covered with underwood."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'spe-/cies' is divided at a line end.",
+   "words": "Its song very nearly resembles that of the Tasmanian species, M. longicaudus."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The words end with 'dome-' as the print does at the end of its last line; the word runs on to the next page (cut-out size1-2).",
+   "words": "It breeds in September and the three following months: the nest is constructed of dried, soft grasses, and lined either with hair, wool, or feathers, is of a dome-"
+  },
+  "size1-2": {
+   "same": true,
+   "note": "A small dot stands over the 'a' of 'a cap' in the first line; it looks like a speck on the paper, not an accent.",
+   "words": "shape, the cover of the top resembling the peak of a cap, and is about six or eight inches in height: the eggs are generally four in number, of flesh-white, thickly blotched and freckled with reddish brown, especially at the larger end; eight and a quarter lines long by six and a quarter lines broad."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The situation of the nest is much varied, being sometimes built among the hanging clusters of the stinkwood tree, at others among the upright reeds growing just above the water’s edge on the borders of lakes and the banks of rivers."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'in-/distinctly' is divided at a line end.",
+   "words": "The male in its summer dress has the crown of the head, back, scapularies, and upper tail-coverts deep metallic blue; ear-coverts verditer-blue; throat and all the under surface deep shining violet-blue; lores, crescent-shaped mark across the chest, and back of the neck deep velvet-black; external edges of the wing-feathers green; tail greenish blue, indistinctly barred with a darker tint; bill black; eyes and feet blackish brown."
+  },
+  "female-1": {
+   "same": true,
+   "words": "The female has the bill, lores, and circle round the eyes reddish brown; crown of the head and all the upper surface brown; the external margins of the wing-feathers slightly tinged with green; tail as in the male, but paler, and slightly tipped with white."
+  }
+ }
+}

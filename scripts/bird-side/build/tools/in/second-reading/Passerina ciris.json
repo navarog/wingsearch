@@ -1,0 +1,40 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: 'C. ci′ris.' in bold at the head of the line. The stress mark after 'ci' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe at the same place.",
+   "words": "C. ci'ris."
+  },
+  "s-2": {
+   "same": true,
+   "note": "Print: 'keiris, name of a bird into which Scylla, daughter of Nisus, was trans-formed.) PAINTED FINCH. PAINTED BUNTING. NONPAREIL. POPE.' 'trans-formed' is divided at the line end; the vernacular names are in capitals and small capitals (type style). The words begin after the Greek word, which stands before them on the line and was not compared.",
+   "words": "keiris, name of a bird into which Scylla, daughter of Nisus, was transformed.) Painted Finch. Painted Bunting. Nonpareil. Pope."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The mark after 'Cuba' is small and faint; it looks like a comma with a short tail and could be taken for a full stop. Read as a comma, not certain. A small speck stands after 'the' at the end of the first line; it is not a hyphen of the text.",
+   "words": "South Atlantic and Gulf States, abundant; up the coast to Carolina, and in the interior to Illinois and Kansas; winters in Mexico, C. Am., Cuba, etc.; accidental in Mass."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'song-ster' is divided at the line end; curly double quotation marks around 'incomparable' in print as in the words, the semicolon standing after the closing mark.",
+   "words": "An exquisite little creature of matchless hues, well named the “incomparable”; a fair songster, and a favorite cage-bird in Louisiana."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Decimal points on the baseline; the multiplication sign begins the second line.",
+   "words": "Nest in bushes, hedges, and low trees; eggs 0.75 × 0.55, pearly white, speckled with reddish and purplish browns, chiefly about the larger end."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The male sign stands after 'Adult'.",
+   "words": "Adult ♂: Crown and hind neck and sides of head and neck rich blue; back and scapulars beautiful golden-green; eyelids and entire under parts intense vermilion-red; rump duller red; wings dusky, glossed with green and reddish; tail dusky reddish or purplish-brown."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "The male sign stands after 'the'.",
+   "words": "In confinement the ♂ is liable to lose its brilliant colors, the scarlet turning to orange, etc."
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: M. var'ia. (Lat. varia, variegated. Fig. 164.) VARIED CREEPING WARBLER. WHITE-POLL WARBLER. BLACK-AND-WHITE CREEPER. Names in capitals and small capitals (type style); 'poll', 'and', 'white' begin with small capitals, as the small letters of the words. 'White-poll' is divided at the line end after 'WHITE-', so the picture cannot show whether the hyphen belongs to the word. The stress mark after 'var' is a slanted prime-like stroke in print, a straight apostrophe in the words.",
+   "words": "M. var'ia. (Lat. varia, variegated. Fig. 164.) Varied Creeping Warbler. White-poll Warbler. Black-and-white Creeper."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Male sign, comma, 'adult', colon as in the words; all three semicolons present.",
+   "words": "♂, adult: Black; edges of feathers of upper parts, coronal, superciliary, and maxillary stripes, tips of greater and median wing-coverts, outer edges of inner secondaries and inner edges of quills and tail-feathers, and spots on inner webs of lateral tail-feathers, white; under parts white, with black streaks on throat, sides, and crissum; bill and feet black."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The end of a figure caption ('E. C.)') stands at the right of the first line, after 'N. to the'; it is not part of the text. Figures 1896 and 260 agree.",
+   "words": "Eastern N. Am.; N. to the Fur Countries; W. to the Plains; accidental in California (Pasadena, Auk, 1896, p. 260); migratory; breeds throughout most of its range; winters from the southern border southward to the West Indies, Central America, and northern South America."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'woodland' is divided at the line end (wood-land). A small speck stands above the end of 'actively'; it looks like dirt, not a printed mark.",
+   "words": "A common bird of woodland, thicket, and swamp, generally seen scrambling actively about the trunks and larger branches of the trees, rather like a Nuthatch than like a Creeper, the tail not being used as a prop."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nest on the ground or in a stump, of bark-strips, mosses, grasses, leaves, hair, etc.; eggs 4–5, 0.70 × 0.52, white, profusely marked with reddish and other dots."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 5.00–5.25"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 8.25–8.75"
+  }
+ }
+}

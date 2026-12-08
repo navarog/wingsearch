@@ -1,0 +1,25 @@
+{
+ "bird": "Pastor roseus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf415",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird standing on the ground among grasses and small flowers, seen from the side. Its head, neck, wings and tail are dark, its back and belly are pale, and long feathers hang down from the back of its head.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of one bird standing on bare ground in side view, among grass tufts, tall seeding grass stems and small violet-like flowers; head, neck, wings and tail are dark, back and belly are pale, and a crest of long feathers sweeps back and down from the hind head over the nape. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the bird faces left with a pale, pointed bill and a pale ring round the eye, that the dark of the neck runs onto the upper breast and that the thighs and the feathers under the tail are dark too, that one foot is set ahead of the other with the tail held straight out behind, and that low hills and a short piece of fence stand in the far background on the right.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf415",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 229, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The page number printed at the top right of the page is 229, under the running head STURDINAE, and the figure sits in the upper part of the page, above the heading THE ROSE-COLOURED STARLING and the body text. I searched all four quarters and read no maker's name, initials or monogram: the only letter-like marks are a few scratches in the foliage at the far left edge of the lower-left quarter and a tiny ringed curl on the ground below the forward foot, and neither resolves into letters at this enlargement, so I take them for foliage and ground strokes. The author Saunders and the year 1899 cannot be seen on these pictures (the page itself carries no author or date, only a text mention of 1894), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

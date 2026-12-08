@@ -1,0 +1,629 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Nycticorax nycticorax",
+ "common": "Black-Crowned Night-Heron",
+ "card": {
+  "id": 37,
+  "common": "Black-Crowned Night-Heron",
+  "set": "core",
+  "points": 9.0,
+  "wingspan_cm": 112,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America",
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "Night herons eat carrion and eggs in addition to fish, rodents, and invertebrates.",
+  "power": "Discard 1 [egg] from any of your other birds to gain 1 [wild] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 362,
+   "page": "882",
+   "lines": [
+    [
+     362,
+     8
+    ],
+    [
+     362,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "882",
+     "text_layer": "N. nycticor'ax nse'vius. (Lat- nycticorax: see under the genus; and neevius, having a nesvus or birtli-mark, i. e. spotted.) American Night Heron. Black-crowned Night Heron. Gardenian Heron. Qua-Bird. Squawk. Quawk.",
+     "text": "N. nycticor'ax næ'vius. (Lat. nycticorax: see under the genus; and nævius, having a nævus or birth-mark, i. e. spotted.) American Night Heron. Black-crowned Night Heron. Gardenian Heron. Qua-Bird. Squawk. Quawk.",
+     "differences": [
+      {
+       "text_layer": "nse'vius",
+       "scan": "næ'vius"
+      },
+      {
+       "text_layer": "(Lat- nycticorax",
+       "scan": "(Lat. nycticorax"
+      },
+      {
+       "text_layer": "neevius",
+       "scan": "nævius"
+      },
+      {
+       "text_layer": "nesvus",
+       "scan": "nævus"
+      },
+      {
+       "text_layer": "birtli-mark",
+       "scan": "birth-mark"
+      }
+     ]
+    }
+   ],
+   "level": "form",
+   "speaks_of": "N. nycticorax nævius, “American Night Heron”, “Black-crowned Night Heron”: the American form of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up",
+   "of": "of the American form nævius",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 362,
+   "page": "882",
+   "lines": [
+    [
+     362,
+     10
+    ],
+    [
+     362,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "882",
+     "text_layer": "Adult J^ 9, breeding dress: Crown, scapulars, and interscapulars glossy greenish-black; other upper parts, wings, and tail pale bluish-gray with a lilac or lavender tinge, most decided ou neck. Forehead, sides of head, and throat-line white, shading into lilaceous of neck; under parts whitish, tinged with lilac. Long occipital plumes white. Eyes red; lores greenish; bill black; legs yellow; claws brown.",
+     "text": "Adult ♂ ♀, breeding dress: Crown, scapulars, and interscapulars glossy greenish-black; other upper parts, wings, and tail pale bluish-gray with a lilac or lavender tinge, most decided on neck. Forehead, sides of head, and throat-line white, shading into lilaceous of neck; under parts whitish, tinged with lilac. Long occipital plumes white. Eyes red; lores greenish; bill black; legs yellow; claws brown.",
+     "differences": [
+      {
+       "text_layer": "Adult J^ 9,",
+       "scan": "Adult ♂ ♀,"
+      },
+      {
+       "text_layer": "decided ou neck",
+       "scan": "decided on neck"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up"
+   ],
+   "of": "of the American form nævius",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 362,
+   "page": "882",
+   "lines": [
+    [
+     362,
+     15
+    ],
+    [
+     362,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "882",
+     "text_layer": "Length 23.00-26.00; extent about 44.00; wing 12.00-13.00; tail 5.00; bill, tarsus, middle toe with claw, each 3.00 or a little more; tibiae bare about 1.00.",
+     "text": "Length 23.00–26.00; extent about 44.00; wing 12.00–13.00; tail 5.00; bill, tarsus, middle toe with claw, each 3.00 or a little more; tibiæ bare about 1.00.",
+     "differences": [
+      {
+       "text_layer": "tibiae",
+       "scan": "tibiæ"
+      },
+      {
+       "text_layer": "23.00-26.00",
+       "scan": "23.00–26.00"
+      },
+      {
+       "text_layer": "12.00-13.00",
+       "scan": "12.00–13.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up"
+   ],
+   "of": "of the American form nævius",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 250 %, the point after “23” is a full stop with a small speck of the scan above it; a decimal point, as in every other figure of the line",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Length 23.00–26.00",
+        "picture_has": "Length 23:00–26.00 (the point after 23 looks doubled, like a small colon, or a full stop with a speck over it)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "NOT CERTAIN, not a definite difference. All else agrees, and every other decimal point is a clear full stop on the line. Only the point in '23.00' cannot be read for certain: it shows as two small dots one over the other, or one dot with a speck above.",
+      "words": "Length 23.00–26.00; extent about 44.00; wing 12.00–13.00; tail 5.00; bill, tarsus, middle toe with claw, each 3.00 or a little more; tibiæ bare about 1.00.",
+      "then": "kept: enlarged to 250 %, the point after “23” is a full stop with a small speck of the scan above it; a decimal point, as in every other figure of the line"
+     }
+    ]
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 362,
+   "page": "882",
+   "lines": [
+    [
+     362,
+     15
+    ],
+    [
+     362,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "882",
+     "text_layer": "Length 23.00-26.00",
+     "text": "Length 23.00–26.00",
+     "differences": [
+      {
+       "text_layer": "23.00-26.00",
+       "scan": "23.00–26.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up"
+   ],
+   "of": "of the American form nævius",
+   "label": "Length",
+   "value": "23.00–26.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "58.4–66.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 250 %, the point after “23” is a full stop with a small speck of the scan above it; a decimal point, as in every other figure of the line",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Length 23.00–26.00",
+        "picture_has": "Length 23:00–26.00 (the point after 23 looks doubled, like a small colon, or a full stop with a speck over it)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "NOT CERTAIN, not a definite difference. Same line as size1-1: the point in '23.00' shows as two small dots one over the other, or one dot with a speck above; the point in '26.00' is a clear full stop.",
+      "words": "Length 23.00–26.00",
+      "then": "kept: enlarged to 250 %, the point after “23” is a full stop with a small speck of the scan above it; a decimal point, as in every other figure of the line"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 362,
+   "page": "882",
+   "lines": [
+    [
+     362,
+     15
+    ],
+    [
+     362,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "882",
+     "text_layer": "extent about 44.00",
+     "text": "extent about 44.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up"
+   ],
+   "of": "of the American form nævius",
+   "label": "Extent",
+   "value": "44.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "111.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 362,
+   "page": "882",
+   "lines": [
+    [
+     362,
+     16
+    ],
+    [
+     362,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "882",
+     "text_layer": "Young very different: Grayishbrown above, the feathers with paler edges, rusty here ami there, conspicuously spotted with white; lower parts paler or dull whitish, streaky with darker; greenish-black of head replaced by chocolate-brown; quills chocolate-brown, wliite-tipped; no occipital plumes.",
+     "text": "Young very different: Grayish-brown above, the feathers with paler edges, rusty here and there, conspicuously spotted with white; lower parts paler or dull whitish, streaky with darker; greenish-black of head replaced by chocolate-brown; quills chocolate-brown, white-tipped; no occipital plumes.",
+     "differences": [
+      {
+       "text_layer": "Grayishbrown",
+       "scan": "Grayish-brown"
+      },
+      {
+       "text_layer": "here ami there",
+       "scan": "here and there"
+      },
+      {
+       "text_layer": "wliite-tipped",
+       "scan": "white-tipped"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up"
+   ],
+   "of": "of the American form nævius",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 362,
+   "page": "882",
+   "lines": [
+    [
+     362,
+     19
+    ],
+    [
+     362,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "882",
+     "text_layer": "U. S. and",
+     "text": "U. S. and",
+     "differences": []
+    },
+    {
+     "leaf": 362,
+     "page": "882",
+     "text_layer": "British Provinces, common; migratory; resident in the South: most of West Indies and South America.",
+     "text": "British Provinces, common; migratory; resident in the South: most of West Indies and South America.",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up"
+   ],
+   "of": "of the American form nævius",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 250 %, the mark after “migratory” has a dot and a short tail under it; it is a semicolon",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "migratory; resident",
+        "picture_has": "migratory ; or migratory : resident (the lower part of the mark shows no clear tail)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "NOT CERTAIN, not a definite difference. All else agrees ('common ;' is a clear semicolon, 'South :' a clear colon). The mark after 'migratory' looks most like a semicolon whose tail is faint, but it could be a colon. A stray speck also stands before 'the South'.",
+      "words": "British Provinces, common; migratory; resident in the South: most of West Indies and South America.",
+      "then": "kept: enlarged to 250 %, the mark after “migratory” has a dot and a short tail under it; it is a semicolon"
+     }
+    ]
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 362,
+   "page": "882",
+   "lines": [
+    [
+     362,
+     22
+    ],
+    [
+     362,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "882",
+     "text_layer": "Breeds in heronries, sometimes of vast extent, resorted to year after year.",
+     "text": "Breeds in heronries, sometimes of vast extent, resorted to year after year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up"
+   ],
+   "of": "of the American form nævius",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 362,
+   "page": "882",
+   "lines": [
+    [
+     362,
+     22
+    ],
+    [
+     362,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "882",
+     "text_layer": "Nest large and frail; in trees, sometimes in bushes, or on ground, especially in marshes of West; eggs 3-6, often 4, very pale sea-green, averaging 2.00 X 1-50.",
+     "text": "Nest large and frail; in trees, sometimes in bushes, or on ground, especially in marshes of West; eggs 3–6, often 4, very pale sea-green, averaging 2.00 × 1.50.",
+     "differences": [
+      {
+       "text_layer": "2.00 X 1-50.",
+       "scan": "2.00 × 1.50."
+      },
+      {
+       "text_layer": "3-6",
+       "scan": "3–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up"
+   ],
+   "of": "of the American form nævius",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 362,
+   "page": "882",
+   "lines": [
+    [
+     362,
+     24
+    ],
+    [
+     362,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "882",
+     "text_layer": "Our Night Heron is only a subspecies of European N. nycticorax, whence the trinomial name; ^^ticevius\" is only applicable to young in spotted stage.",
+     "text": "Our Night Heron is only a subspecies of European N. nycticorax, whence the trinomial name; “nævius” is only applicable to young in spotted stage.",
+     "differences": [
+      {
+       "text_layer": "^^ticevius\"",
+       "scan": "“nævius”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n361/mode/1up"
+   ],
+   "of": "of the American form nævius",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "size1",
+     "len",
+     "ext",
+     "young",
+     "range1",
+     "range2",
+     "nest2",
+     "name"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 362,
+   "parts": [
+    [
+     "Adult J^ 9, breeding",
+     "ou neck."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look",
+  "size1",
+  "len",
+  "ext",
+  "young",
+  "range1",
+  "range2",
+  "nest2",
+  "name"
+ ]
+}

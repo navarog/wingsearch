@@ -1,0 +1,580 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Lophodytes cucullatus",
+ "common": "Hooded Merganser",
+ "card": {
+  "id": 148,
+  "common": "Hooded Merganser",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 61,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Merganser chicks jump from their cavity nest to the ground when they're just 1 day old.",
+  "power": "Repeat 1 [predator] power in this habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 749,
+   "page": "477",
+   "lines": [
+    [
+     749,
+     2
+    ],
+    [
+     749,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 749,
+     "page": "477",
+     "text_layer": "THE HOODED MERGANSER. Mergus cucullatus, Linnaeus.",
+     "text": "THE HOODED MERGANSER. Mergus cucullátus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Mergus cucullatus, Linnaeus",
+       "scan": "Mergus cucullátus, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Hooded Merganser”, Mergus cucullatus, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n748/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 749,
+   "page": "477",
+   "lines": [
+    [
+     749,
+     4
+    ],
+    [
+     749,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 749,
+     "page": "477",
+     "text_layer": "There are several unauthenticated statements respecting the occurrence of this North American species in British waters, but the records upon which reliance can be placed are very few in number.",
+     "text": "There are several unauthenticated statements respecting the occurrence of this North American species in British waters, but the records upon which reliance can be placed are very few in number.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n748/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n748/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 749,
+   "page": "477",
+   "lines": [
+    [
+     749,
+     24
+    ],
+    [
+     750,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 749,
+     "page": "477",
+     "text_layer": "From what he saw of those he procured, they appeared to fly faster and",
+     "text": "From what he saw of those he procured, they appeared to fly faster and",
+     "differences": []
+    },
+    {
+     "leaf": 750,
+     "page": "478",
+     "text_layer": "with a more darting motion than their congeners, though diving with equal facility; on one occasion, however, a crippled Hooded Merganser made no effort to submerge itself, but swam low in the water like a wounded Teal, with the crest laid flat and the head looking small and black, very unlike its usually bushy aspect.",
+     "text": "with a more darting motion than their congeners, though diving with equal facility; on one occasion, however, a crippled Hooded Merganser made no effort to submerge itself, but swam low in the water like a wounded Teal, with the crest laid flat and the head looking small and black, very unlike its usually bushy aspect.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n748/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n748/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 750,
+   "page": "478",
+   "lines": [
+    [
+     750,
+     9
+    ],
+    [
+     750,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 750,
+     "page": "478",
+     "text_layer": "There is no authenticated instance of the occurrence of the Hooded Merganser on the Continent, nor, so far as I can discover, in Greenland, to which this species is stated by the authors of ' The Water Birds of North America ' to be an occasional visitor.",
+     "text": "There is no authenticated instance of the occurrence of the Hooded Merganser on the Continent, nor, so far as I can discover, in Greenland, to which this species is stated by the authors of ‘The Water Birds of North America’ to be an occasional visitor.",
+     "differences": [
+      {
+       "text_layer": "' The Water Birds of North America '",
+       "scan": "‘The Water Birds of North America’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 750,
+   "page": "478",
+   "lines": [
+    [
+     750,
+     12
+    ],
+    [
+     750,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 750,
+     "page": "478",
+     "text_layer": "In winter it reaches Mexico, Cuba and the Bermudas; it is abundant in the Carolinas, which form its southern breeding-limit; and northward it is found up to the St. Lawrence on the east and Alaska on the west, within the limits of forest-growth.",
+     "text": "In winter it reaches Mexico, Cuba and the Bermudas; it is abundant in the Carolinas, which form its southern breeding-limit; and northward it is found up to the St. Lawrence on the east and Alaska on the west, within the limits of forest-growth.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 750,
+   "page": "478",
+   "lines": [
+    [
+     750,
+     17
+    ],
+    [
+     750,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 750,
+     "page": "478",
+     "text_layer": "As far as our present knowledge goes, the Hooded Merganser invariably makes its nest in the hollows of trees, and lines it with down, which, according to Mr. G. A. Boardman, is dark-coloured, and not white, as the down of birds which nest in holes usually is.",
+     "text": "As far as our present knowledge goes, the Hooded Merganser invariably makes its nest in the hollows of trees, and lines it with down, which, according to Mr. G. A. Boardman, is dark-coloured, and not white, as the down of birds which nest in holes usually is.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 750,
+   "page": "478",
+   "lines": [
+    [
+     750,
+     21
+    ],
+    [
+     750,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 750,
+     "page": "478",
+     "text_layer": "The 5-8 eggs are of a pure ivory-white, and of an oval or almost globular form: measurements 2\"i by 175 in.",
+     "text": "The 5–8 eggs are of a pure ivory-white, and of an oval or almost globular form: measurements 2·1 by 1·75 in.",
+     "differences": [
+      {
+       "text_layer": "5-8",
+       "scan": "5–8"
+      },
+      {
+       "text_layer": "2\"i by 175 in",
+       "scan": "2·1 by 1·75 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 750,
+   "page": "478",
+   "lines": [
+    [
+     750,
+     22
+    ],
+    [
+     750,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 750,
+     "page": "478",
+     "text_layer": "This species feeds on fish; the localities it affects are fresh-water ponds in summer, and deep creeks on the sea-coast in winter.",
+     "text": "This species feeds on fish; the localities it affects are fresh-water ponds in summer, and deep creeks on the sea-coast in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 750,
+   "page": "478",
+   "lines": [
+    [
+     750,
+     33
+    ],
+    [
+     750,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 750,
+     "page": "478",
+     "text_layer": "Length about 19 in.",
+     "text": "Length about 19 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up"
+   ],
+   "label": "Length",
+   "value": "19",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "48.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 750,
+   "page": "478",
+   "lines": [
+    [
+     750,
+     33
+    ],
+    [
+     750,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 750,
+     "page": "478",
+     "text_layer": "wing 775 in.",
+     "text": "wing 7·75 in.",
+     "differences": [
+      {
+       "text_layer": "775",
+       "scan": "7·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n749/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "7·75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "range5",
+     "nest1",
+     "nest2",
+     "nest3",
+     "food2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range2",
+   "leaf": 749,
+   "parts": [
+    [
+     "Eyton, in his",
+     "of 1830-31."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 749,
+   "parts": [
+    [
+     "Of the latter,",
+     "their companions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 749,
+   "parts": [
+    [
+     "He killed the",
+     "not preserved."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 750,
+   "parts": [
+    [
+     "For the evidence",
+     "iii. p. 228."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 750,
+   "parts": [
+    [
+     "The adult male",
+     "dull red."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 750,
+   "parts": [
+    "Length about 19 in.; wing 775 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 750,
+   "parts": [
+    [
+     "The female is",
+     "the male."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat1",
+  "range5",
+  "nest1",
+  "nest2",
+  "nest3",
+  "food2",
+  "number1",
+  "number2"
+ ]
+}

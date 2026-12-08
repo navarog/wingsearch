@@ -1,0 +1,793 @@
+{
+ "bird": "Lophodytes cucullatus",
+ "slug": "hooded-merganser",
+ "name": "Hooded Merganser",
+ "sources": {
+  "wikipedia": "Hooded_merganser",
+  "wikidata": "Q241349"
+ },
+ "why": [
+  "The lead is the crest: the article has both sexes lifting and lowering it and the male’s white patches showing most in courtship, both halves of the scientific name speak of it, and the 1899 book describes the head as usually bushy. The book’s cut shows the crest raised.",
+  "Where the sources give numbers they are drawn: the old book’s length against its one wing, the shares of fish, insects and crabs in the food, and an egg’s length against its width. The map is the 1899 book’s by the rule of names (three winter lands and the Carolinas), with the smaller all-year range added from one sentence of Wikipedia’s; the larger range in the east of the United States names no state and is told in a line."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf749",
+  "alt": "An old black-and-white engraving of a duck swimming on rippled water, seen from the side with its head to the right. A tall rounded crest stands on its dark head, with a large white patch behind the eye; the bill is thin and dark, the breast white with two dark bars at its side, and the back dark.",
+  "credit": "From Saunders, 1899, p. 477, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The crest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Both the male and the female have a crest, and can lift it up or let it down.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A grown male in breeding plumage has a large white patch on each side of his crest. The patches catch the eye most when he lifts the crest while courting.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book speaks of the head’s usually bushy look. On one crippled bird, it says, the crest was laid flat, and the head looked small and black.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       },
+       "whose": "An 1899 book’s measure."
+      },
+      {
+       "kicker": "Wing",
+       "stat": {
+        "id": "wing",
+        "number": "number2"
+       },
+       "whose": "An 1899 book’s measure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "wing",
+        "label": "Its wing",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown female is greyish-brown in body, with a narrow patch of white across her lower breast and her belly. Her crest is a light reddish-brown and reaches out from the back of her head.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown male in breeding plumage is mainly black, marked with white, on his head, neck, breast and upper side. Low on his flanks the colour is chestnut, a rich reddish-brown.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Outside the breeding season he looks much like her, though she has brown eyes and he has yellow ones.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes small waters best, ponds and small estuaries for example, with plenty of water plants that stand up above the surface. Bigger wetlands, dammed waters, flooded woods and rivers are home to it as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Fresh water is what it prefers, yet it turns up on brackish water too.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "An 1899 book places it on fresh-water ponds in summer and, in winter, in deep creeks on the sea-coast.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a hunter that dives. Under water it finds its prey largely by sight.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Fish, usually the main food",
+        "stat": {
+         "id": "fish",
+         "fig": "44–81",
+         "unit": "%",
+         "as": "44–81%",
+         "on": [
+          "wp:Food_and_feeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Water insects",
+        "other": true,
+        "stat": {
+         "id": "insects",
+         "fig": "13–20",
+         "unit": "%",
+         "as": "13–20% of its diet",
+         "on": [
+          "wp:Food_and_feeding/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Crabs, crayfish and the like",
+        "other": true,
+        "stat": {
+         "id": "crabs",
+         "fig": "22–50",
+         "unit": "%",
+         "as": "22–50%",
+         "on": [
+          "wp:Food_and_feeding/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Most studies say that what it eats changes with the circumstances. The three spans are shares of its diet."
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1899 book says just that this species feeds on fish.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "7–15",
+        "unit": "eggs",
+        "as": "7–15 eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "5–8 eggs",
+         "to": "5–8 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Height of nest holes they prefer",
+       "stat": {
+        "id": "height",
+        "fig": "1.2–4.6",
+        "unit": "m",
+        "as": "1.2–4.6 m",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Hatchlings stay in the nest at most",
+       "stat": {
+        "id": "leave",
+        "fig": "24",
+        "unit": "hours",
+        "as": "usually leave the nest within 24 hours",
+        "on": [
+         "wp:Breeding/p4/s1"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For her nest the female goes looking for a hole in a dead tree, or for a nest box of the kind people put up for wood ducks.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: as far as was known then, it always nests in hollow trees and lines the nest with down, which one observer called dark, not white as it usually is in birds that nest in holes.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "She starts to sit only when the last egg is laid. So all the young hatch together and are the same size, which makes caring for them easier.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book calls the eggs pure ivory-white, and oval or almost round as a ball in shape.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An egg’s length",
+        "stat": {
+         "id": "egglen",
+         "fig": "4.3–6.2",
+         "unit": "cm",
+         "as": "4.3–6.2 cm",
+         "on": [
+          "wp:Breeding/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "An egg’s width",
+        "other": true,
+        "stat": {
+         "id": "eggwid",
+         "fig": "3.9–5.4",
+         "unit": "cm",
+         "as": "3.9–5.4 cm",
+         "on": [
+          "wp:Breeding/p2/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Male and female pair up, one with one, and stay together until she has chosen a nest hole and laid all her eggs. Then he leaves; she alone sits on the eggs and cares for the young.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "From the time they are out of the nest the young can dive and find food. Still they stay with their mother, for warmth and to be safe.",
+      "on": [
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1899 book tells of a man who had got hold of some: they seemed to him to fly faster than their near relatives, with a more darting motion, and to dive as easily.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "MEX",
+       "CUB",
+       "BMU"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "In winter it reaches Mexico, Cuba and the Bermudas",
+       "to": "In winter it reaches Mexico, Cuba and the Bermudas"
+      }
+     },
+     {
+      "area": [
+       "US-NC",
+       "US-SC"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "it is abundant in the Carolinas",
+       "to": "it is abundant in the Carolinas"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "nest1",
+       "from": "which form its southern breeding-limit",
+       "to": "which form its southern breeding-limit"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "up to the St. Lawrence on the east and Alaska on the west",
+       "to": "up to the St. Lawrence on the east and Alaska on the west"
+      },
+      "why": "a limit (“up to”): the book says how far north the bird is found; the St. Lawrence is a river, and Alaska is named only as the end in the west"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "this North American species",
+       "to": "this North American species"
+      },
+      "why": "the book calls the species North American in passing, in a sentence about British records; it does not say there in which lands of the continent the bird is found"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "in British waters",
+       "to": "in British waters"
+      },
+      "why": "the book says in the same sentence that the records it can rely on there are very few: at most a straggler"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range5",
+       "from": "on the Continent",
+       "to": "in Greenland"
+      },
+      "why": "the book knows of no proven record on the mainland of Europe nor, so far as its writer could find out, in Greenland; a land without a proven record is not filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Mexico, Cuba and Bermuda are each filled whole as winter lands, and North and South Carolina for “the Carolinas”. How far north the book finds the bird, up to the St. Lawrence and Alaska, is not drawn.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-WA",
+     "kind": "all-year",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Washington state"
+     }
+    },
+    {
+     "area": "CA-BC",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "southern British Columbia"
+     }
+    },
+    {
+     "area": "US-ID",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "northern Idaho"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for Washington, British Columbia and Idaho, which a sentence of Wikipedia’s adds, each filled whole. The eastern range of the first line below is not drawn as such, for its sentence names no state: of the east, the map has only the book’s Carolinas. The breeding regions of the second line and the winter regions of the third are not drawn either.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It stays all year in two main ranges. One is in the east of the United States, from the border with southern Canada, along the coast of the Atlantic, as far as the Gulf coast around the delta of the Mississippi. The other is smaller: from Washington state and the south of British Columbia to the north of Idaho.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "To some extent it also breeds in regions between Missouri and the south of Canada, and between Nova Scotia and Saskatchewan with eastern North Dakota. Those birds migrate when they must, to get away from winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It does not migrate far. It winters in those regions of the United States where it is warm enough for ponds, lakes and rivers to stay free of ice.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Over the whole world its numbers are now going up fast. An estimate as of 2021: 1.1 million adult birds across its range.",
+      "on": [
+       "wp:Management_and_conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Between 1966 and 2015 its numbers grew by more than 1.5% a year, all over the range it breeds in.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Falls in its numbers in the past have been linked with the cutting down of forests on a large scale. It nests in holes and so needs full-grown trees that have them; it will also use nest boxes people put up.",
+      "on": [
+       "wp:Management_and_conservation/p1/s1",
+       "wp:Management_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "It relies heavily on prey from the water, so many kinds of pollution can harm it. Some are poisons that build up in its prey and poison hunters far up the food chain; others simply leave it less prey.",
+      "on": [
+       "wp:Management_and_conservation/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Only one kind of merganser is smaller than this one: the smew, a bird of Europe and Asia.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "No other merganser has a natural home limited to North America.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "While she sits on her eggs, the female may lose between 8% and 16% of what she weighs.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In Europe it is common in captivity, and most recorded in the wild there are counted as escaped birds or birds gone wild. A small number have been judged truly wild wanderers.",
+      "on": [
+       "wp:Feral_to_Europe/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "In October 2000 one was sighted on North Uist: for now, that bird is Britain’s first accepted record. An 1899 book already speaks of reports from British waters, and says very few could be relied on.",
+      "on": [
+       "wp:Feral_to_Europe/p1/s2",
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Lophodytes joins two Ancient Greek words: lophos, “crest”, and dutēs, “diver”. Cucullatus is Latin for “hooded”.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described the bird in 1758 and named it Mergus cucullatus. An 1899 book still heads its account with that name.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The genus Lophodytes dates from 1853, when Ludwig Reichenbach, a German naturalist, introduced it. Today this bird is the only living species in it.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Linnaeus worked from an older account: Mark Catesby, an English naturalist, had described and drawn the bird as the “round-crested duck”.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the meaning of the name and its two genera"
+  },
+  {
+   "say": "Its bill is a sawbill, and yet it is not counted among the typical mergansers.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "no source in hand says what a sawbill is, and the page cannot explain it to a child"
+  },
+  {
+   "say": "A fossil duck from Vero Beach in Florida, first put with other ducks, proved to be a close relative and is now called Lophodytes floridanus.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "about another, extinct bird; Its names keeps to this one"
+  },
+  {
+   "say": "Linnaeus gave America as the place it came from; this was later narrowed to Virginia and Carolina, after Catesby.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a detail of naming for specialists; and a land named so is no place of the map"
+  },
+  {
+   "say": "No subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "In both sexes thin white stripes run along the innermost wing feathers and can look like stripes on the lower back of a resting bird.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the look has three lines already; the stripes can be seen on the picture"
+  },
+  {
+   "say": "Birds in their first winter are grey-brown on neck and upper side, where grown females are nearly black; females of every age have dark eyes, and a male’s eyes turn pale in his first winter.",
+   "on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s3"
+   ],
+   "why": "the page ran long; the line on the eyes of male and female says the main thing"
+  },
+  {
+   "say": "Depending on the region, breeding falls at some time from the end of February to the end of June.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "Like most waterfowl its hatchlings are up and about from the start.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "the figure of the 24 hours rests on the same sentence and says it more plainly"
+  },
+  {
+   "say": "In Dublin a few turn up regularly; they are presumed to be birds living wild after captivity.",
+   "on": [
+    "wp:Feral_to_Europe/p1/s3"
+   ],
+   "why": "the fun fact on Europe has two lines already"
+  },
+  {
+   "say": "An 1899 book gives an egg’s measurements as 2·1 by 1·75 in.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the measure stands inside a quotation and is no number of the proved data; it lies inside the spans the article gives, which are drawn"
+  },
+  {
+   "say": "An 1899 book: another work called the bird an occasional visitor to Greenland, and its author could find no proven case.",
+   "on": [
+    "range5"
+   ],
+   "why": "a dispute between two old books about a land where the bird is not shown; told in “About this map”"
+  },
+  {
+   "say": "It is a fish-eating duck and stands in the subfamily Anatinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a name of classification that says nothing to a child; the food has a part of its own"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Hooded merganser”, the revision of 23 November 2026: a list under the heading “Description” has a line for the weight; no sentence gives one (one sentence tells only what share of her weight a sitting female may lose), and this page cites sentences alone, so the figure is not shown. Wikidata, item Q241349, as it stood on 14 November 2026: no mass. Saunders, 1899, pp. 477–478: none.",
+   "stands": true
+  },
+  {
+   "id": "nf-wingspan",
+   "what": "wingspan",
+   "none": "its wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Hooded merganser”, the revision of 23 November 2026: a list under the heading “Description” has a line for the wingspan; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q241349, as it stood on 14 November 2026: one wingspan, whose own source is a printed handbook that this site does not copy; it is not shown. Saunders, 1899, pp. 477–478: the length of the wing, shown under Size and look; no wingspan.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: the article gives a length, a weight and a wingspan only in a list under Description, and the page cites sentences alone. The 1899 book’s “about 19 in.” (48.3 cm) stands on the face; it lies inside the span of the article’s list.",
+  "The wing: the book’s “wing 7·75 in.” is taken for the length of one wing, as such books measure it, and is named “Wing”, never a wingspan. The card prints 61 for the wingspan; Wikidata’s wingspan rests on a link-only source and is not shown.",
+  "The clutch: Wikipedia has 7–15 eggs, the 1899 book 5–8. Both are shown, the book’s under Wikipedia’s.",
+  "The eggs: the book’s egg of 2·1 by 1·75 inches (about 5.3 by 4.4 cm) lies inside the article’s spans; it stands inside a quotation and is kept among the candidates.",
+  "Britain: the article dates Britain’s first accepted record to October 2000; the 1899 book already knew of a very few records it could rely on. The two are told side by side in a fun fact and are not reconciled: which old records were later set aside, no source in hand says.",
+  "Greenland: the 1899 book finds no proven case there, against another work of its day that called the bird an occasional visitor. Not drawn, and not told on the face.",
+  "The map, the book’s fills: “In winter it reaches Mexico, Cuba and the Bermudas” is read as the book placing the bird in those three lands in winter, not as a limit of the kind “as far as”; each is filled whole as “Winters”. “Abundant in the Carolinas” fills North and South Carolina; the legend’s word “Breeds” rests on the words that make them its southern breeding-limit. The northern limit (the St. Lawrence, Alaska) is not drawn.",
+  "The map, “North American”: the book calls the species North American in a sentence about British records. The continent is not filled for it: the book itself narrows the range in its next lines and has no proven record in Greenland, which the map’s North America would take in.",
+  "The map, Wikipedia’s places: Washington, British Columbia and Idaho are filled as “All year” for the one sentence on the smaller year-round range (clauses: “end” for Washington, which the range starts from and which joins the other two; “part” for southern British Columbia and northern Idaho). Not added: the eastern range (its sentence names a border, two coasts and a river’s delta, no state); Missouri, Nova Scotia, North Dakota and Saskatchewan (ends of a breeding range that would stand apart from every other fill); Canada for “southern Canada” (its named parts are the smaller areas); the United States as a winter land (a fill of the whole country would paint over the book’s Carolinas, and the sentence means only its ice-free regions).",
+  "The genus: the opening of the article says the bird is the only living species of Lophodytes, the Taxonomy section calls it the one species the genus holds, and then names a fossil relative in the same genus. The page says “the only living species”.",
+  "The count of 2021: the article’s “mature individuals” is worded “adult birds”. The figure of 1.1 million cannot stand as a figure (the build has no unit for millions of birds); it is said in a line, and a request is written.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article states no status in any sentence; none was found beyond the generator’s search.",
+  "The food: the three shares are spans from several studies and do not add up to 100; the row for fish keeps the article’s “usually” in its name.",
+  "The picture: the cut shows a bird with the crest raised and a white patch on it, as the article describes the male; the book’s page does not say which sex is drawn, and the description says only what is seen."
+ ],
+ "status_read": []
+}

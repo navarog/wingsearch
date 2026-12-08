@@ -1,0 +1,958 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Bubo scandiacus",
+ "common": "Snowy Owl",
+ "card": {
+  "id": 224,
+  "common": "Snowy Owl",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 138,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Harry Potter’s owl, Hedwig, is a snowy owl.",
+  "power": "Draw 1 new bonus card. Then gain 1 [card] or lay 1 [egg] on any bird.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 513,
+   "page": "303",
+   "lines": [
+    [
+     513,
+     2
+    ],
+    [
+     513,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 513,
+     "page": "303",
+     "text_layer": "THE SNOWY OWL. NVCTEA SCANDIACA (Lillliailis).",
+     "text": "THE SNOWY OWL. Nýctea scándiaca (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "NVCTEA SCANDIACA (Lillliailis)",
+       "scan": "Nýctea scándiaca (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Snowy Owl”, Nyctea scandiaca (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n512/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 513,
+   "page": "303",
+   "lines": [
+    [
+     513,
+     4
+    ],
+    [
+     513,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 513,
+     "page": "303",
+     "text_layer": "This conspicuous bird was first noticed in Britain by the late Dr. Edmondston, who recognized it in 181 1 on Unst, the most northern of the Shetland Islands, to which, as well as to the Orkneys, it is now known to be an almost annual visitor in the cold season, especially after northerly gales; while its occurrence in the Outer and the Inner Hebrides, as well as on the mainland of Scotland, is by no means unusual.",
+     "text": "This conspicuous bird was first noticed in Britain by the late Dr. Edmondston, who recognized it in 1811 on Unst, the most northern of the Shetland Islands, to which, as well as to the Orkneys, it is now known to be an almost annual visitor in the cold season, especially after northerly gales; while its occurrence in the Outer and the Inner Hebrides, as well as on the mainland of Scotland, is by no means unusual.",
+     "differences": [
+      {
+       "text_layer": "181 1",
+       "scan": "1811"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n512/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n512/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 513,
+   "page": "303",
+   "lines": [
+    [
+     513,
+     17
+    ],
+    [
+     514,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 513,
+     "page": "303",
+     "text_layer": "To the Fceroes and Iceland the Snowy Owl is only a straggler:",
+     "text": "To the Færoes and Iceland the Snowy Owl is only a straggler;",
+     "differences": [
+      {
+       "text_layer": "Fceroes",
+       "scan": "Færoes"
+      },
+      {
+       "text_layer": "straggler:",
+       "scan": "straggler;"
+      }
+     ]
+    },
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "but it is resident on Jan Mayen, and is only absent for a few months in winter from Spitsbergen, Franz Josef Land, Novaya Zemlya, Vaigatch, and the Kola Peninsula.",
+     "text": "but it is resident on Jan Mayen, and is only absent for a few months in winter from Spitsbergen, Franz Josef Land, Novaya Zemlya, Vaigatch, and the Kola Peninsula.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n512/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n512/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     3
+    ],
+    [
+     514,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "Where small mammals are wanting it feeds on birds, and on the fells of Scandinavia it follows the lemmings on their migrations; while of late years it has been found breeding in many places where it had previously been unnoticed.",
+     "text": "Where small mammals are wanting it feeds on birds, and on the fells of Scandinavia it follows the lemmings on their migrations; while of late years it has been found breeding in many places where it had previously been unnoticed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     7
+    ],
+    [
+     514,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "In Russia it inhabits the tundras, nesting down to the Governments of St. Petersburg, Livonia, and even Orenburg; while in winter it occurs as far as the Caspian and Azov Seas.",
+     "text": "In Russia it inhabits the tundras, nesting down to the Governments of St. Petersburg, Livonia, and even Orenburg; while in winter it occurs as far as the Caspian and Azov Seas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     13
+    ],
+    [
+     514,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "In Asia, it is found across Siberia to Kamchatka and Bering Island; while in winter it regularly visits Turkestan, and an example has even been obtained at Mardan, not far from Peshawur.",
+     "text": "In Asia, it is found across Siberia to Kamchatka and Bering Island; while in winter it regularly visits Turkestan, and an example has even been obtained at Mardán, not far from Peshawur.",
+     "differences": [
+      {
+       "text_layer": "Mardan",
+       "scan": "Mardán"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     16
+    ],
+    [
+     514,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "On the American continent it breeds on the barren-grounds and the verge of the wooded districts, from Alaska to Labrador; on Grinnell-Land Col. Feilden found it nesting as far north as 82° ^:^', though it abandoned those high latitudes at the end of August to reappear on March 29th; and it inhabits Greenland.",
+     "text": "On the American continent it breeds on the barren-grounds and the verge of the wooded districts, from Alaska to Labrador; on Grinnell-Land Col. Feilden found it nesting as far north as 82° 33′, though it abandoned those high latitudes at the end of August to reappear on March 29th; and it inhabits Greenland.",
+     "differences": [
+      {
+       "text_layer": "82° ^:^',",
+       "scan": "82° 33′,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     21
+    ],
+    [
+     514,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "In winter it has occurred in Texas, as well as the Bermudas; while a flock, perched on the spars of a vessel, has voyaged from Labrador half way to Ireland.",
+     "text": "In winter it has occurred in Texas, as well as the Bermudas; while a flock, perched on the spars of a vessel, has voyaged from Labrador half way to Ireland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     24
+    ],
+    [
+     514,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "The Snowy Owl deposits its eggs on the bare ground or in a mere hollow scraped in the reindeer-moss, generally on some slight eminence.",
+     "text": "The Snowy Owl deposits its eggs on the bare ground or in a mere hollow scraped in the reindeer-moss, generally on some slight eminence.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     26
+    ],
+    [
+     514,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "The white eggs, 10 of v.-hich have been found together, are often laid in pairs and at intervals, and are rather more elongated than usual: measurements 2-3 by 175 in.",
+     "text": "The white eggs, 10 of which have been found together, are often laid in pairs and at intervals, and are rather more elongated than usual: measurements 2·3 by 1·75 in.",
+     "differences": [
+      {
+       "text_layer": "v.-hich",
+       "scan": "which"
+      },
+      {
+       "text_layer": "2-3 by 175",
+       "scan": "2·3 by 1·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     28
+    ],
+    [
+     514,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "Prof. Collett .says that the female and young are fed by the male, which exhibits great boldness and even ferocity when the nesting-place is approached.",
+     "text": "Prof. Collett says that the female and young are fed by the male, which exhibits great boldness and even ferocity when the nesting-place is approached.",
+     "differences": [
+      {
+       "text_layer": ".says",
+       "scan": "says"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     31
+    ],
+    [
+     514,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "The food consists of lemmings and other rodents, Arctic hares. Ptarmigan, Willow- and other Grouse, Little Auks &c.; wounded birds being often picked up before the sportsman can reach them; carrion is also eaten, and the bird is an expert catcher of fish.",
+     "text": "The food consists of lemmings and other rodents, Arctic hares, Ptarmigan, Willow- and other Grouse, Little Auks &c.; wounded birds being often picked up before the sportsman can reach them; carrion is also eaten, and the bird is an expert catcher of fish.",
+     "differences": [
+      {
+       "text_layer": "Arctic hares.",
+       "scan": "Arctic hares,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     36
+    ],
+    [
+     514,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "The cry is a loud and repeated krau-au.",
+     "text": "The cry is a loud and repeated krau-au.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     41
+    ],
+    [
+     514,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "Length: male 22 in., wing 15-5 in.; female 25 in., wing 17-5 in.",
+     "text": "Length: male 22 in., wing 15·5 in.; female 25 in., wing 17·5 in.",
+     "differences": [
+      {
+       "text_layer": "15-5",
+       "scan": "15·5"
+      },
+      {
+       "text_layer": "17-5",
+       "scan": "17·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenm",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     41
+    ],
+    [
+     514,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "Length: male 22 in.",
+     "text": "Length: male 22 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "22",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "55.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenf",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     41
+    ],
+    [
+     514,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "Length: male 22 in., wing 15-5 in.; female 25 in.",
+     "text": "Length: male 22 in., wing 15·5 in.; female 25 in.",
+     "differences": [
+      {
+       "text_layer": "15-5",
+       "scan": "15·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "63.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     41
+    ],
+    [
+     514,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "male 22 in., wing 15-5 in.",
+     "text": "male 22 in., wing 15·5 in.",
+     "differences": [
+      {
+       "text_layer": "15-5",
+       "scan": "15·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "15·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "39.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 514,
+   "page": "304",
+   "lines": [
+    [
+     514,
+     41
+    ],
+    [
+     514,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 514,
+     "page": "304",
+     "text_layer": "female 25 in., wing 17-5 in.",
+     "text": "female 25 in., wing 17·5 in.",
+     "differences": [
+      {
+       "text_layer": "17-5",
+       "scan": "17·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n513/mode/1up"
+   ],
+   "label": "Wing, female",
+   "value": "17·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "44.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range4",
+     "food1",
+     "nest1",
+     "range6",
+     "habitat1",
+     "habits1",
+     "nest3",
+     "nest4",
+     "nest5",
+     "food2",
+     "voice1",
+     "size1",
+     "lenm",
+     "lenf",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range2",
+   "leaf": 513,
+   "parts": [
+    [
+     "To Ireland its",
+     "winter months."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 513,
+   "parts": [
+    [
+     "In a wild state",
+     "in captivity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 514,
+   "parts": [
+    [
+     "In the western",
+     "Lower Austria."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 514,
+   "parts": [
+    [
+     "Feilden found it",
+     "inhabits Greenland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 514,
+   "parts": [
+    [
+     "Ptarmigan, Willow- and",
+     "of fish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range4",
+  "food1",
+  "nest1",
+  "range6",
+  "habitat1",
+  "habits1",
+  "nest3",
+  "nest4",
+  "nest5",
+  "food2",
+  "voice1",
+  "size1",
+  "lenm",
+  "lenf",
+  "number1",
+  "number2"
+ ]
+}

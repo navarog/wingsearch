@@ -1,0 +1,36 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "socia'lis",
+     "picture_has": "socia′lis",
+     "class": "accent"
+    }
+   ],
+   "note": "Only the form of the stress mark differs: the print has a slanting stress stroke (like a prime) after the a, the words give a straight upright apostrophe. All letters, points and the figures 288, 290 agree. The English names are in capitals and small capitals: b of bird and the word or are small capitals, as given.",
+   "words": "S. socia'lis. (Lat. socialis, given to society, sociable. Figs. 288, 290.) Social Sparrow. Chipping Sparrow. Chip-bird or Chippy. Hair-bird.",
+   "then": "kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Smaller than the Tree Sparrow; length 5.00–5.50; extent 8.00–9.00"
+  },
+  "range-1": {
+   "same": true,
+   "note": "breed-/ing divided at a line end in the print.",
+   "words": "Eastern N. Am., N. to subarctic regions, W. to Rocky Mts., S. into Mexico; migratory in most regions, but breeding throughout its range;"
+  },
+  "home-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after shrubbery; that lies after the last word given.",
+   "words": "extremely abundant, and the most familiar species about houses, in gardens, and elsewhere, nesting in trees or shrubbery"
+  },
+  "nest-1": {
+   "same": true,
+   "words": "nest of fine dried grass, lined with hair; eggs 4–5, bluish, speckled sparsely and chiefly about the larger end with blackish-brown, with purplish shell-markings; size about 0.70 × 0.55."
+  }
+ }
+}

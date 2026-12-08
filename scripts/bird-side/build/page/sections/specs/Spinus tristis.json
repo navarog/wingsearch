@@ -1,0 +1,891 @@
+{
+ "bird": "Spinus tristis",
+ "slug": "american-goldfinch",
+ "name": "American Goldfinch",
+ "sources": {
+  "wikipedia": "American_goldfinch",
+  "wikidata": "Q27075861"
+ },
+ "why": [
+  "The lead is the change of coat: the article has the male bright yellow in summer and olive in winter and makes the bird the one cardueline finch that moults twice in a year, and the 1903 book describes both dresses. It is what a child sees at a feeder.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, and the days on the eggs against the days the chicks need for their plumage. The late start of breeding, the second thing the bird is known for, opens the fun facts. The map is filled from the 1903 book’s “N. Am.”, with one place, Mexico, from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A new coat twice a year",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In summer the male American goldfinch is bright yellow; for the winter he turns an olive colour.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The yellow is made by pigments called carotenoids, which come from plants in its food.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It moults in spring and again in autumn. No other cardueline finch changes its feathers twice in a year.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book describes the summer male: rich yellow, a black patch on the crown, black wings and a black tail.",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A 1903 book says the black cap disappears in September; the plumage in general turns a pale flaxen-brown above, and stays so until the following April or May.",
+      "on": [
+       "look2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11–14",
+        "unit": "cm",
+        "as": "11–14 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "19–22",
+        "unit": "cm",
+        "as": "19–22 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "11–20",
+        "unit": "g",
+        "as": "11–20 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "After the spring moult the male’s body is brilliant lemon yellow, with a jet-black cap and a white rump that shows in flight. The female is brown for the most part, paler underneath, with a yellow bib.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Most of the year the small, cone-shaped bill is pink. With the spring moult it turns bright orange, in male and female alike.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "After the autumn moult the two sexes look almost alike: olive-brown on top, buff underneath, the face and bib pale yellow. The male then shows yellow patches at the shoulder.",
+      "on": [
+       "wp:Description/p3/s3",
+       "wp:Description/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers open country with plenty of weeds: meadows, fields and flood plains, and also gardens, orchards and roadsides.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Open deciduous woods, woods along rivers and areas of second growth are other places where it may be found.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Bird feeders draw it to places where people live, and it is often found there. The feeders raise its rate of survival in those places.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds are its main food. Occasionally it eats insects, and it feeds insects to its young as well, for the protein.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its seeds come from many kinds of plants, often trees, grasses and weeds. Sunflower, dandelion, thistle, teasel, ragweed and alder are among them.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "A 1903 book says it feeds especially on the seeds of thistle and button-wood.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It uses its feet a great deal when it feeds, and often hangs from a seed head to get at the seeds more easily.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "four to six bluish-white eggs",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 3–6, usually 4 or 5",
+         "to": "eggs 3–6, usually 4 or 5"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "hatch",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12–14 days",
+        "on": [
+         "wp:Breeding/p6/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "hatch",
+        "label": "Sitting on the eggs"
+       },
+       {
+        "label": "Chicks finish growing their juvenile plumage",
+        "other": true,
+        "stat": {
+         "id": "plumage",
+         "fig": "11–15",
+         "unit": "days",
+         "as": "11–15 days",
+         "on": [
+          "wp:Breeding/p6/s4"
+         ]
+        }
+       }
+      ],
+      "note": "With that plumage grown, the chicks begin to practise short flights near the nest."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "In late summer the female builds the nest in a deciduous tree or shrub, among the branches, as high as 10 m up.",
+      "on": [
+       "wp:Breeding/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book places the nest in a crotch of a low tree, a bush or a tall weed.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Each egg is oval and bluish-white, roughly as big as a peanut: about 16 mm by 12 mm.",
+      "on": [
+       "wp:Breeding/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Only the female sits on the eggs; her mate carries food to her. Most pairs raise just one brood in a year.",
+      "on": [
+       "wp:Breeding/p5/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its flight makes a wave. Normally a run of wing beats lifts the bird, then it folds its wings and glides in an arc, and the pattern starts again.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When it is not breeding it is a sociable bird, often found in big flocks, and usually other finches are with it.",
+      "on": [
+       "wp:Sociality/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its song is a string of twitters and musical warbles, often including a long note. It has several different calls, and a listener hears one of them as “po-ta-to-chip”.",
+      "on": [
+       "wp:Description/p5/s1",
+       "wp:Behavior/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "During nest-building the male drives off other males that come into his territory, and the female does the same with other females. Once the eggs are laid, this fierceness fades.",
+      "on": [
+       "wp:Sociality/p1/s4",
+       "wp:Sociality/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "food1",
+       "from": "N. Am.",
+       "to": "N. Am."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "food1",
+       "from": "especially Eastern U. S.",
+       "to": "especially Eastern U. S."
+      },
+      "why": "a part of the United States, told by a direction; the United States lie inside North America, which is already filled, as “Lives”"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "food1",
+       "from": "winters as far north as New England",
+       "to": "winters as far north as New England"
+      },
+      "why": "a limit (“as far north as”): the book says how far north it winters; and no area of the map’s set has the name New England"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “N. Am.”; the map fills North America whole. The book’s “especially Eastern U. S.” and its winter limit, New England, are not drawn by themselves.",
+    "on": [
+     "food1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "parts of Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America is filled whole for a 1903 book’s “N. Am.”. Mexico is marked “Winters” for a sentence of Wikipedia’s on the winter range. The lines below take the bird no farther north than Alberta and Saskatchewan and no farther south than Mexico; the map fills more.",
+    "of": [
+     "map1",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In summer it breeds across North America, coast to coast: north to Saskatchewan, south to northern California in the west and North Carolina in the east.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is also said to range from the middle of Alberta to North Carolina in the breeding season.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter it is found from southern Canada southward across the United States, as far as parts of Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It migrates a short distance, moving south when the weather turns colder and food gets scarcer.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The Red List of 2025 puts it in the category of least concern.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is large. It has 42 to 47 million mature birds, but that number is expected to be going down.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "What people do has generally helped this bird and is no threat to it. It is widespread all through its range.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:Relationship_with_humans/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Blue jays, squirrels, weasels and snakes may destroy its eggs or kill its young. Cats and hawks are a danger to young and grown birds alike.",
+      "on": [
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "No other finch starts breeding so late in the year, and no other native bird of North America, except occasionally the sedge wren.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "This may be because late summer is rich in seeds, most of its food.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its nest is woven tightly enough to hold water. After a rainstorm chicks can drown unless the parents cover it.",
+      "on": [
+       "wp:Breeding/p4/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In one study 9% of its nests held eggs of the brown-headed cowbird. Studies show that few such eggs hatch, and no cowbird chick grows up to leave the nest.",
+      "on": [
+       "wp:Breeding/p7/s2",
+       "wp:Breeding/p7/s4"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The seed-rich food of goldfinch chicks is thought not to nourish a cowbird chick enough.",
+      "on": [
+       "wp:Breeding/p7/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Three states have it as their state bird. In New Jersey and Iowa its name is the eastern goldfinch; Washington calls it the willow goldfinch.",
+      "on": [
+       "wp:State_bird/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In Washington it was schoolchildren who chose it, in 1951.",
+      "on": [
+       "wp:State_bird/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Tristis, its species name, means “sorrowful” in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book gives “sad” for tristis and says the name comes from the bird’s note.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book also names it Yellowbird, Thistle-bird and “Wild Canary”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the winter moult every feather is shed; the spring moult leaves the feathers of wing and tail, the male’s black, the female’s dark brown.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the lead ran long; its line on the two moults says how often"
+  },
+  {
+   "say": "The tail measures 4.2–5.1 cm; the article also measures the folded wing, the ridge of the bill and the lower leg.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "measures of parts; the ruler keeps the length and the spread wings"
+  },
+  {
+   "say": "A young bird is dull brown on the back and pale yellow underneath.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "the look has three lines already"
+  },
+  {
+   "say": "The male’s bright summer coat serves to win a mate.",
+   "on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p2/s5"
+   ],
+   "why": "the page ran long; the lead says what changes, not why"
+  },
+  {
+   "say": "In winter, in the north of the range, it may come closer to feeders; farther south it stays in the kind of open places it uses in summer.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "Habitat keeps to two tiles; feeders are said once"
+  },
+  {
+   "say": "It also eats tree buds, berries and the sap of maples.",
+   "on": [
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "minor foods; the page ran long"
+  },
+  {
+   "say": "At feeders, mostly in winter, it prefers Niger seed.",
+   "on": [
+    "wp:Feeding/p1/s6"
+   ],
+   "why": "the page ran long; feeders are said under Habitat"
+  },
+  {
+   "say": "In spring it pulls up a hanging catkin of birch or alder with its bill and holds it still with its toes.",
+   "on": [
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "a fourth fun fact; the line on its feet under Food says the gist"
+  },
+  {
+   "say": "Inside, the nest is some 6.5 cm across. Its shell is of grass, vines, weeds and bark; plant down lines the cup, and spider webs and caterpillar silk bind the rim.",
+   "on": [
+    "wp:Breeding/p4/s4",
+    "wp:Breeding/p4/s5",
+    "wp:Breeding/p4/s6"
+   ],
+   "why": "Nesting has four tiles; the nest that holds water is the better nest fact"
+  },
+  {
+   "say": "Building takes the female about six days, in bouts of 10 to 40 minutes.",
+   "on": [
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "the ruler of days keeps two rows"
+  },
+  {
+   "say": "The eggs are thought to be laid at night.",
+   "on": [
+    "wp:Breeding/p5/s2"
+   ],
+   "why": "a guess, and Nesting is full"
+  },
+  {
+   "say": "The male goes on feeding the young as long as three weeks after they fledge, finding them by their call.",
+   "on": [
+    "wp:Breeding/p6/s5"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "Courtship starts in late July with song and flights; a pair that has formed flies in wide circles while the male warbles.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the page ran long; Behaviour keeps flight, flocks, voice and territory"
+  },
+  {
+   "say": "In the breeding season it lives in loose colonies; a few pairs, two or three, sometimes set their territories side by side.",
+   "on": [
+    "wp:Sociality/p1/s3",
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Which sex is on top changes with the season: generally the female while breeding, the male rather at other times.",
+   "on": [
+    "wp:Sociality/p1/s2",
+    "wp:Sociality/p1/s6"
+   ],
+   "why": "measured in captivity, and hard for a child of ten"
+  },
+  {
+   "say": "It does not attack predators in its territory; it only gives alarm calls.",
+   "on": [
+    "wp:Behavior/p2/s1"
+   ],
+   "why": "Behaviour has four tiles"
+  },
+  {
+   "say": "The article writes out more calls: the flight call, the sitting female’s call and the call of the young among them.",
+   "on": [
+    "wp:Description/p5/s2",
+    "wp:Description/p5/s3",
+    "wp:Description/p5/s4",
+    "wp:Behavior/p1/s4"
+   ],
+   "why": "one call written out is enough for the page"
+  },
+  {
+   "say": "The oldest one known reached ten years and five months.",
+   "on": [
+    "wp:Behavior/p2/s3"
+   ],
+   "why": "a record is, by itself, no fun fact; Conservation has four tiles"
+  },
+  {
+   "say": "People tried to settle it in Bermuda in the 1800s and in Tahiti in 1938; it took hold in neither.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ],
+   "why": "a list of places and years; Range is full"
+  },
+  {
+   "say": "It migrates in tight flocks whose flight goes up and down like a wave.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "the wave of its flight is said under Behaviour"
+  },
+  {
+   "say": "The move south is thought to start as the nightly lows near freezing.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "one ornithologist’s view, with a figure in Fahrenheit"
+  },
+  {
+   "say": "Cleared forest makes open land where weeds, the plants of its main food, do well; that is how the clearing has helped it.",
+   "on": [
+    "wp:lead/p4/s3",
+    "wp:Relationship_with_humans/p2/s2",
+    "wp:Relationship_with_humans/p2/s4"
+   ],
+   "why": "Conservation has four tiles; its line on people says the gist"
+  },
+  {
+   "say": "Gardeners draw it with feeders of Niger seed, or with plants whose seed heads finches like, zinnias and cosmos for example.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s2"
+   ],
+   "why": "advice for people more than a fact about the bird"
+  },
+  {
+   "say": "It is said to be among the strictest plant-eaters of all birds.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the sentence gives it as the Cornell Lab’s saying, and nothing of the Cornell Lab’s stands on a page"
+  },
+  {
+   "say": "Linnaeus described it in 1758 in a genus called Fringilla; later it went to Spinus, which was for a time counted under Carduelis.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a history of genus names; not for a child of ten"
+  },
+  {
+   "say": "The European goldfinch shares its name but is no close relative.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page stood at 60 statements; Its names keeps the state bird and the old names"
+  },
+  {
+   "say": "A 1903 book: in the fall it collects in large flocks, and stays in them until the breeding season.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s line on flocks says as much"
+  },
+  {
+   "say": "A 1903 book speaks of its plaintive, lisping notes.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; Its names tells that the bird was named for a sad note"
+  },
+  {
+   "say": "A 1903 book says it flies in an undulating course.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s line on the flight says the same, with more"
+  },
+  {
+   "say": "A 1903 book calls it irregularly migratory and says it winters as far north as New England.",
+   "on": [
+    "food1"
+   ],
+   "why": "the words on New England stand behind “About this map”; the page stood at 60 statements"
+  },
+  {
+   "say": "A 1903 book: the eggs are faintly bluish-white and normally unmarked.",
+   "on": [
+    "nest1"
+   ],
+   "why": "agrees with the article’s line on the eggs"
+  },
+  {
+   "say": "A 1903 book: the nest is small and compact, built of downy and other soft stuff.",
+   "on": [
+    "nest1"
+   ],
+   "why": "Nesting is full; the book’s place for the nest is shown"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 11–14 cm. The 1903 book’s passage reads “Length 4.80–5.20; extent 8.75–9.25” and names no unit. Taken as inches that is 12.2–13.2 cm, inside Wikipedia’s span, and 22.2–23.5 cm across the wings, above Wikipedia’s 19–22 cm (the card prints 23). The book’s measures are no number of the proved data and name no unit, so the page does not show them.",
+  "The clutch: Wikipedia has four to six, the 1903 book 3–6, usually 4 or 5. Both are shown.",
+  "The egg: Wikipedia’s 16 mm by 12 mm stands in a line. The book’s 0.65 × 0.50 names no unit (as inches, 16.5 by 12.7 mm); it agrees and is not shown.",
+  "The nest’s place: the article has it up to 10 m high in a shrub or tree that sheds its leaves; the 1903 book in a low tree, a bush or a tall weed. Both are shown.",
+  "The north end of the breeding range: the article’s opening says mid-Alberta; its part on distribution has Saskatchewan as the northern bound. Both are shown, one under the other.",
+  "The north end of the winter range: the article’s opening starts it a little below the border of Canada with the United States; its part on distribution takes in southern Canada. The page says the second; the first is told only here.",
+  "Broods: the opening gives one brood a year; the part on breeding has most pairs raising no more than one. The page says “most pairs”.",
+  "The moult: the opening calls it the one finch of its subfamily with a complete moult; the description makes it the one cardueline finch that moults twice a year. The page uses the second, which the sentence on spring and autumn carries.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article gives the same status for the Red List of 2025. Both are shown.",
+  "Numbers and people: the article expects the numbers to be going down, and says elsewhere that people have generally helped the bird and are no threat to it. The page says all three and does not weigh them.",
+  "The size of the range: the article’s figure of about 7,900,000 carries the unit “km” in the text as it was read, where a square measure is meant. The page says only that the range is large.",
+  "The picture: the book’s heading names a Fig. 257, but the packet sets no figure for this bird, so the page has no picture.",
+  "The map, North America: the book’s “N. Am.” fills the continent as the map’s set has it, with Greenland, Alaska, Central America and the islands of the Caribbean. No sentence of the article takes one of them out. The line under the map says that the map fills more than the lines name.",
+  "The map, the places from sentences: Mexico is marked “Winters” for the winter range’s reach into parts of it (clause “part”). Not added: Alberta and North Carolina, which the article’s opening names as the two ends of the range in the breeding season (a second reader doubted that an end carries “Breeds” for North Carolina, and Alberta alone as “Breeds” would look as if the bird bred only there); Saskatchewan (its sentence has the range bounded by it, which may mean only its edge); California (its sentence does not itself say whose range it speaks of); Canada and the United States as winter lands (the bird breeds there too, and a whole fill as “Winters” would hide that); Bermuda and Tahiti (attempts to settle the bird that failed).",
+  "The lead: the yellow summer coat and the two moults are taken as what the bird is known for. The late start of breeding, as striking, stands first among the fun facts.",
+  "Food pictures: one picture only, seeds, under the book’s word. Insects, eaten now and then, and berries are not pictured, so that the row does not make them look like main foods.",
+  "The call “po-ta-to-chip” stands inside a line of the page’s own, written as the article writes it; no block of Wikipedia’s words is used for it.",
+  "The lead’s second book line keeps the book’s “pale flaxen-brown above” and leaves out its “whitey-brown below” and the traces of yellow.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": []
+}

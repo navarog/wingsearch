@@ -1,0 +1,26 @@
+{
+ "bird": "Fratercula arctica",
+ "files": {
+  "sections/wikipedia/Atlantic_puffin.html": {
+   "url": "https://en.wikipedia.org/wiki/Atlantic_puffin",
+   "fetched": "2026-12-06T15:51:12Z",
+   "bytes": 536917,
+   "sha256": "d2236b1e0169d9e6e6e8a8682aaf3fb4dd0b8f156f9891fb0e170c043c67de7e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26685.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26685.json",
+   "fetched": "2026-12-05T02:36:13Z",
+   "bytes": 189573,
+   "sha256": "86fbc704351a58628aa68a505f1c39960a09f646618b4f1622e308f98a1d98a0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26685.html": {
+   "url": "https://www.wikidata.org/wiki/Q26685",
+   "fetched": "2026-12-06T15:51:22Z",
+   "bytes": 680521,
+   "sha256": "98f85247f31968b86433ccfa41a917bb1dc55429db8683d179b23d9c8dc1591b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

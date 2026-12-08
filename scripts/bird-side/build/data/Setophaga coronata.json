@@ -1,0 +1,405 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Setophaga coronata",
+ "common": "Yellow-Rumped Warbler",
+ "card": {
+  "id": 261,
+  "common": "Yellow-Rumped Warbler",
+  "set": "core",
+  "points": 1.0,
+  "wingspan_cm": 23,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Birders sometimes call these birds “butterbutts.”",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 380,
+   "page": "324",
+   "lines": [
+    [
+     380,
+     9
+    ],
+    [
+     380,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "324",
+     "text_layer": "D. corona'ta. (Lat. coronata, crowned; corona, a crown. Fig. 179.) Yellow-rumped Warbler. Yellow-crowned Warbler. Myrtle Bird.",
+     "text": "D. corona'ta. (Lat. coronata, crowned; corona, a crown. Fig. 179.) Yellow-rumped Warbler. Yellow-crowned Warbler. Myrtle Bird.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "D. coronata, “Yellow-rumped Warbler”, “Myrtle Bird”: the white-throated bird, one form of the card's species today; Audubon's Warbler (D. auduboni) is another species in the book",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up",
+   "of": "of its “Myrtle Bird” (D. coronata), not of Audubon’s Warbler, which the book treats apart",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 380,
+   "page": "324",
+   "lines": [
+    [
+     380,
+     27
+    ],
+    [
+     380,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "324",
+     "text_layer": "Length 5.30-5.75; extent 8.80-9.40",
+     "text": "Length 5.30–5.75; extent 8.80–9.40",
+     "differences": [
+      {
+       "text_layer": "5.30-5.75",
+       "scan": "5.30–5.75"
+      },
+      {
+       "text_layer": "8.80-9.40",
+       "scan": "8.80–9.40"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up"
+   ],
+   "of": "of its “Myrtle Bird” (D. coronata), not of Audubon’s Warbler, which the book treats apart",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 380,
+   "page": "324",
+   "lines": [
+    [
+     380,
+     28
+    ],
+    [
+     380,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "324",
+     "text_layer": "N. Am., but chiefly eastern; Alaska; Washington; California; Arizona; U. S. rarely in .summer except along the northern borders, but during the migrations and in winter the most abundant of all Warblers; winters as far N. as New England, and thence through the U. S. to the West Indies, Mexico, and Central America; resident in Jamaica; seen everywhere, but is particularly numerous in shrubbery, along hedge-rows, in flocks, with troops of Sparrows, Titmice, etc.",
+     "text": "N. Am., but chiefly eastern; Alaska; Washington; California; Arizona; U. S. rarely in summer except along the northern borders, but during the migrations and in winter the most abundant of all Warblers; winters as far N. as New England, and thence through the U. S. to the West Indies, Mexico, and Central America; resident in Jamaica; seen everywhere, but is particularly numerous in shrubbery, along hedge-rows, in flocks, with troops of Sparrows, Titmice, etc.",
+     "differences": [
+      {
+       "text_layer": "in .summer",
+       "scan": "in summer"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up"
+   ],
+   "of": "of its “Myrtle Bird” (D. coronata), not of Audubon’s Warbler, which the book treats apart",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 380,
+   "page": "324",
+   "lines": [
+    [
+     380,
+     33
+    ],
+    [
+     380,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "324",
+     "text_layer": "Breeds from our northern borders northward; nest generally low in evergreens; eggs 4, about 0.75 X 0.55, white with a creamy or slight buff tinge, and with the usual markings of browns, blackish and neutral tints.",
+     "text": "Breeds from our northern borders northward; nest generally low in evergreens; eggs 4, about 0.75 × 0.55, white with a creamy or slight buff tinge, and with the usual markings of browns, blackish and neutral tints.",
+     "differences": [
+      {
+       "text_layer": "0.75 X 0.55",
+       "scan": "0.75 × 0.55"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up"
+   ],
+   "of": "of its “Myrtle Bird” (D. coronata), not of Audubon’s Warbler, which the book treats apart",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 380,
+   "page": "324",
+   "lines": [
+    [
+     380,
+     10
+    ],
+    [
+     380,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "324",
+     "text_layer": "Adult J\", in spring:",
+     "text": "Adult ♂, in spring:",
+     "differences": [
+      {
+       "text_layer": "Adult J\", in spring:",
+       "scan": "Adult ♂, in spring:"
+      }
+     ]
+    },
+    {
+     "leaf": 380,
+     "page": "324",
+     "text_layer": "rump, central crown-patch, and sides of breast, sharply yellow, there being thus four definite yellow places",
+     "text": "rump, central crown-patch, and sides of breast, sharply yellow, there being thus four definite yellow places",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up"
+   ],
+   "of": "of its “Myrtle Bird” (D. coronata), not of Audubon’s Warbler, which the book treats apart",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 380,
+   "page": "324",
+   "lines": [
+    [
+     380,
+     20
+    ],
+    [
+     380,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "324",
+     "text_layer": "but I never saw a specimen without the yellow rump, and at least a trace of the other yellow marks; these points therefore are diagnostic.",
+     "text": "but I never saw a specimen without the yellow rump, and at least a trace of the other yellow marks; these points therefore are diagnostic.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up"
+   ],
+   "of": "of its “Myrtle Bird” (D. coronata), not of Audubon’s Warbler, which the book treats apart",
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "audu",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 380,
+   "page": "324",
+   "lines": [
+    [
+     380,
+     23
+    ],
+    [
+     380,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "324",
+     "text_layer": "Resembles auduboni, e.Kcepting in the following points: Thrt)at white.",
+     "text": "Resembles auduboni, excepting in the following points: Throat white.",
+     "differences": [
+      {
+       "text_layer": "e.Kcepting",
+       "scan": "excepting"
+      },
+      {
+       "text_layer": "Thrt)at",
+       "scan": "Throat"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n377/mode/1up"
+   ],
+   "of": "of its “Myrtle Bird” (D. coronata), not of Audubon’s Warbler, which the book treats apart",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "voice2",
+     "nest1",
+     "look1",
+     "look2",
+     "audu"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 380,
+   "parts": [
+    [
+     "Adult J\", in",
+     "under parts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 380,
+   "parts": [
+    [
+     "(The only other",
+     "when young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "voice2",
+  "nest1",
+  "look1",
+  "look2",
+  "audu"
+ ]
+}

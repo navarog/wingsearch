@@ -1,0 +1,52 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals as given; second line is set in capitals and small capitals (REED-WARBLER.), read as type style for Reed-Warbler.",
+   "words": "Sp. 246. CALAMOHERPE AUSTRALIS, Gould. Reed-Warbler."
+  },
+  "syn1-1": {
+   "same": true,
+   "words": "Reed-Warbler, Lewin, Birds of New Holland, pl. 18."
+  },
+  "syn2-1": {
+   "same": true,
+   "words": "Acrocephalus australis, Gould, Birds of Australia, fol., vol. iii. pl. 37."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'north-/ward' is divided at a line end; taken as one word 'northward'.",
+   "words": "This bird does not inhabit Tasmania, but is universally dispersed among the sedgy sides of rivers and lagoons, both in South Australia and New South Wales; I also observed it in great abundance on the banks of the rivers to the northward of Liverpool Plains; in all these localities it is strictly migratory, arriving in September, and departing again before the commencement of winter."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "In its general economy it closely resembles its European congeners, but possesses a still louder and more melodious song than any of them, except the Calamoherpe turdoides."
+  },
+  "late-1": {
+   "same": true,
+   "words": "It is rather a late breeder, scarcely ever beginning this natural duty before the month of November."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The nest, like that of the Reed-Warbler of Europe, is suspended from two or three reeds at about two feet above the surface of the water, and is composed of the soft skins of reeds and dried rushes."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The eggs, which are four in number, ten lines long by seven lines broad, are of a greyish white, thickly marked all over with irregular blotches and markings of yellowish brown, umber brown, and bluish grey, intermingled together without any appearance of order or arrangement."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists of insects of various kinds."
+  },
+  "sexes-1": {
+   "same": true,
+   "words": "The sexes are so precisely alike that dissection must be resorted to to distinguish them."
+  },
+  "look-1": {
+   "same": true,
+   "note": "'horn-/colour' is divided at a line end, so the print cannot show whether the hyphen of 'horn-colour' belongs to the word or only to the line break. A stray pen or scan mark crosses the 'o' of 'olive'; the letter still reads as o.",
+   "words": "All the upper surface olive-brown; wings and tail brown, margined with olive-brown; all the under surface tawny or deep buff, fading into white on the throat; under mandible fleshy white, remainder of the bill and the legs olive horn-colour; irides brown."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Vermivora cyanoptera",
+ "files": {
+  "sections/wikipedia/Blue-winged_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue-winged_warbler",
+   "fetched": "2026-12-06T16:53:15Z",
+   "bytes": 212907,
+   "sha256": "2a4795ec4cf36a332335f079d0a42b3152b6194a4179308ceca4520f861b7ade",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25679108.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25679108.json",
+   "fetched": "2026-12-05T02:38:07Z",
+   "bytes": 129020,
+   "sha256": "c16a7fc2e1d9c64d264916930d6ede9715516fca020807bf8e9462dac800400e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25679108.html": {
+   "url": "https://www.wikidata.org/wiki/Q25679108",
+   "fetched": "2026-12-06T16:53:30Z",
+   "bytes": 477440,
+   "sha256": "d1d13f28c908ba2f580e164da9fb0a6f4d565751ba72da94a8715c6744208f6e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

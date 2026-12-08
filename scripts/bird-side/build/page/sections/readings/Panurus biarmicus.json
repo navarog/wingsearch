@@ -1170,6 +1170,121 @@
     "wp:Conservation_status/p3/s2",
     "wp:Conservation_status/p3/s4"
    ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "Germany, Russia in Europe and Russia in Asia are filled whole, though the book means parts of them; Holland is drawn as the Netherlands, Austro-Hungary as today’s Austria and Hungary. Luxembourg, which the book has the bird visit in winter, is filled as a winter land; Belgium, which it visits in autumn, is not drawn. “About this map” lists the other places the book names that are not drawn.",
+   "key_sha256": "c904f12eb7b3fbb23b3e6283b9b4517e01ed1c6e0411805c9c354026c26a2d3d",
+   "note": "The book's words (\"Germany east of the Moselle\", \"South Russia\", \"Southern Siberia\", \"Holland\", \"Austro-Hungary\", \"visiting Belgium in autumn and Luxembourg in winter\") match the fills and the not-drawn list the line describes. Austro-Hungary shown as only Austria and Hungary leaves some of it out but adds nothing.",
+   "rests_on": [
+    "habitat1",
+    "habitat4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The book names “visiting Belgium in autumn”, and the map does not draw it: the book has the bird visit this land in autumn, and the legend has no word for that season.",
+   "key_sha256": "63dfb619fd75c5af3749dc7a6559eb09a3dc119cd541e080d7956112d56eb2ed",
+   "note": "The book says \"visiting Belgium in autumn\". The legend's words are Lives, Breeds, Winters and All year, with none for autumn, and Belgium is listed as not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Spain, France, Denmark, Sweden and Finland, which sentences of Wikipedia’s add. Of the British Isles only England is filled; the Manchurian region, where the first line below ends the range, is not drawn.",
+   "key_sha256": "b01fa9a95dd2032b543b75189d01dfb0404206483e55555528a71d57213fbd5c",
+   "note": "Spain, France, Denmark, Sweden and Finland rest on Wikipedia's sentences; the other fills rest on the 1899 book. Only England is filled of the British Isles, and \"the Manchurian region\" stands in the page's line but not on the map.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "habitat4",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Luxembourg” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Luxembourg in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "355ee75feffddcce3bd4c744c4f9c40c1e576d6b5e2629f45233d573a437dfa5",
+   "note": "The book says \"visiting ... Luxembourg in winter, to escape the severity of the weather\". It names the land and has the bird there through the winter, which carries \"Winters\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Germany, Russia in Europe and Russia in Asia are filled whole, though the book means parts of them; Holland is drawn as the Netherlands, Austro-Hungary as today’s Austria and Hungary. Luxembourg, which the book has the bird visit in winter, is filled as a winter land; Belgium, which it visits in autumn, is not drawn. “About this map” lists the other places the book names that are not drawn.",
+   "key_sha256": "ebd1bf32737f780a33fe34c54564c35454b2c5c4cbf31ea4d8f9b530c7abbf12",
+   "note": "The map lists Germany, Russia (in Europe) and Russia (in Asia) whole, while the book says only \"Germany east of the Moselle\", \"South Russia\" and \"Southern Siberia\". Holland is drawn as \"Netherlands (main part)\", Austro-Hungary as Austria and Hungary, and \"Luxembourg in winter\" as Winters; \"visiting Belgium in autumn\" stands under \"Named in the book, not drawn\", all as the line says.",
+   "rests_on": [
+    "habitat1",
+    "habitat4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Spain, France, Denmark, Sweden and Finland, which sentences of Wikipedia’s add. Of the British Isles only England is filled; the Manchurian region, where the first line below ends the range, is not drawn.",
+   "key_sha256": "6bae4ad2f9662703e0c55095dba467ce186d577a27758a59ffdf66f429f5b8c4",
+   "note": "The legend credits Spain, France, Denmark, Sweden and Finland to Wikipedia's words and the other fills to the 1899 book, and England is the only British fill. The first line's \"as far as the Manchurian region\" names a region the map does not fill as such.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "habitat4",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the areas “Denmark (main part)” and “Sweden” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Denmark and Sweden”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a6cebe9e3a94a7f89bff65ee4321b1806293b9bb5a769c7648fb8382d240dfc2",
+   "note": "The sentence says \"it first established […]\", which plainly carries Breeds for both lands. \"Locally fairly common\" speaks of how many birds there are, not whether they breed.",
+   "rests_on": [
+    "wp:Conservation_status/p3/s2"
+   ]
   }
  ]
 }

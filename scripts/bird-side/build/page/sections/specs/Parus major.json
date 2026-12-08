@@ -430,6 +430,22 @@
        "from": "resident and generally distributed",
        "to": "England and Wales, Ireland"
       }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "all-year",
+      "word": {
+       "id": "map5",
+       "word": "voice1",
+       "from": "the greater part of Scotland",
+       "to": "the greater part of Scotland"
+      },
+      "why": {
+       "id": "map5w",
+       "quote": "voice1",
+       "from": "resident and generally distributed in suitable localities",
+       "to": "resident and generally distributed in suitable localities"
+      }
      }
     ],
     "not_drawn": [
@@ -437,10 +453,10 @@
       "word": {
        "id": "nd1",
        "word": "voice1",
-       "from": "the greater part of Scotland",
+       "from": "the greater part of Scotland; but in the northern and western portions of the latter it becomes uncommon",
        "to": "perhaps, the Shetlands"
       },
-      "why": "the book sets apart Skye, Sutherland, the Orkneys and the Shetlands, where the bird is only a rare visitor, and the area Scotland, filled whole, would hold them"
+      "why": "parts and islands of Scotland where the book has the bird uncommon or only a rare visitor; no area of the map’s set has these names, and Scotland is filled whole"
      },
      {
       "word": {
@@ -473,7 +489,7 @@
    },
    "which": {
     "id": "which",
-    "say": "Europe is filled whole but for Iceland, and Northern Africa whole, though the book says “a great part”. Asia Minor is drawn as Turkey, Persia as Iran, and the book’s Ireland, the whole island, as Ireland and Northern Ireland. Palestine is not drawn; Scotland and the islands of the Mediterranean are not drawn by themselves.",
+    "say": "Europe is filled whole but for Iceland, and Northern Africa whole, though the book says “a great part”. Asia Minor is drawn as Turkey, Persia as Iran, and the book’s Ireland, the whole island, as Ireland and Northern Ireland. Scotland is filled whole, though the book says “the greater part”. Palestine is not drawn; the islands of the Mediterranean are not drawn by themselves.",
     "on": [
      "range1",
      "range2",
@@ -521,6 +537,7 @@
      "map1",
      "map2",
      "map3",
+     "map5",
      "mapw1",
      "mapw3",
      "mapw4",
@@ -885,7 +902,7 @@
   "The map, the Canaries: the 1899 book says the bird occurs there, and by the rule of names the islands are filled. No sentence of the article names them. Nothing on the page’s face says so beyond the legend, which marks the words as the book’s.",
   "The map, Northern Africa: the book says the bird is resident through a great part of North Africa. The map’s set has the land as “Northern Africa”, from Morocco to Egypt and Sudan, and it is filled whole, as “Lives” (the book’s “resident” would carry “All year”, but one row of the legend holds the Canaries, North Africa, Asia Minor, Palestine and Persia, and “Lives” is true of all). The article names Morocco, Algeria and Tunisia, and says elsewhere that the range has grown southward to Egypt. The line under the map says that more is filled than the line below names.",
   "The map, Asia Minor, Palestine and Persia: Asia Minor and Persia are drawn as Turkey and Iran. Palestine is not drawn, as on the other pages of this half: the Palestine of 1899 was wider than the area that has the name in the map’s set.",
-  "The map, the British Islands: England, Wales and Ireland are “All year” for the book’s “resident”. The Ireland of 1899 is the whole island, so both of the map’s areas on it are filled, as on the other pages of this half. Scotland is not filled by itself: the book has the bird in the greater part of it only, and as a rare visitor in some of its far parts.",
+  "The map, the British Islands: England, Wales, Ireland and Scotland are “All year” for the book’s “resident”. The Ireland of 1899 is the whole island, so both of the map’s areas on it are filled, as on the other pages of this half. Scotland was not filled by itself until 7 Dec 2026, because the book has the bird as a rare visitor in some of its far parts; the owner ruled that day that a land the book calls rare for the bird is filled (rare is not a straggler), and the book has the bird resident in the greater part of Scotland. The far parts are listed as not drawn by themselves.",
   "The map, Europe: the book’s words fill the continent, which in the map’s set holds Iceland, the Faroes and the far north. Iceland is left plain for the article’s sentence that excepts it. That sentence excepts the north of Scandinavia too, which is no area of the set and stays filled; the line under the map says so. Malta, where the book has the bird seldom, lies inside the filled Europe.",
   "The map, Asia: added from the article are Central Asia (clause “part”: the sentence speaks of parts of it) and Siberia, Mongolia and China (clause “named”: one sentence names the three as the east of the range). Siberia is drawn as the part of Russia that lies in Asia. China is filled whole, though another sentence has the range reach only its north; the rule fills a named land whole, and the set has no area called northern China. Not added: Afghanistan and Iran as ends of the range in Central Asia (Iran is filled for the book), Egypt (inside the filled Northern Africa), Kazakhstan and the United States as places of released birds, the Middle East (no area of the set has the name).",
   "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same and names no year for the status; its year 2016 belongs to the count of birds.",

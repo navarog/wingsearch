@@ -1,0 +1,35 @@
+{
+ "bird": "Meleagris gallopavo",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf209",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two big birds on open ground, with trees behind them. The nearer one stands seen from the side, its small head held high on a long neck, a tuft hanging from its breast and its feathers marked like scales; a smaller one stands farther back.",
+   "agrees": false,
+   "remark": "What it says of the scene I do see: two turkey-like birds on bare ground and grass before a dim wood, the nearer one standing in profile (facing right) with a small head held high on a long neck, a tuft hanging from the breast and scale-like feathers, and a smaller one standing farther back at the right. What I could not confirm is the word 'engraving': the whole picture, even the lightest ground, lies under an even grain and the trees are soft smudges, which looks like a photographic (halftone) print of a drawing rather than a cut engraving, so by the strict rule the line fails on that one word only. It leaves out that the far bird faces left, towards the near one, with its head raised; that the near bird's long tail slopes down behind it almost to the ground; its bare knobbly neck with pale wattles and a small upright point on the forehead; its stout scaly legs; and the dark band (water or shadow) between the grass and the trees.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "611"
+  },
+  {
+   "figure": "coues1903-2-leaf209",
+   "kind": "alt",
+   "text": "An old black-and-white picture of two big birds on open ground, with trees behind them. The nearer one stands seen from the side, its small head held high on a long neck, a tuft hanging from its breast and its feathers marked like scales; a smaller one stands farther back.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white engraving of two turkeys on bare ground and grass in front of a wall of trees: the nearer, larger bird is in profile, with a small warty head held high on a long neck, a beard-like tuft hanging from its breast and feathers drawn like scales, and a smaller bird stands in the grass farther back on the right. Everything the line says can be seen, and it says nothing that is not there. It leaves out that the near bird faces right, in mid-step, with lumpy wattles on its throat and a long tail held low behind it, that the far bird faces the other way, towards it, and that a handwritten signature stands in the lower left corner. Some small dim shapes at the edge of the wood on the far left I could not make out; the line does not speak of them.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "612"
+  },
+  {
+   "figure": "coues1903-2-leaf209",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 729, in the middle of the page. The picture is signed Edwin Sheppard. The caption says it is from “Game Birds of North America,” by D. G. Elliot.",
+   "agrees": true,
+   "remark": "The top of the page prints 729 beside the running head MELEAGRIDAE: TURKEYS, and the figure sits in the middle of the page with text above and below it, so the page number and the place are right. In the lower left corner of the figure (quarter 3) stands a handwritten signature: the surname Sheppard is plain, and the given name, with a flourished capital and a low d that could be taken for an a letter by letter, reads as Edwin; the other three quarters carry no lettering. The caption printed under the figure reads Fig. 491. - Wild Turkey. (From 'Game Birds of North America,' by D. G. Elliot.), as the line says. That the book is by Coues and of 1903 cannot be seen on these pictures.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "612"
+  }
+ ]
+}

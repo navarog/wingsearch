@@ -1,0 +1,670 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Spatula clypeata",
+ "common": "Northern Shoveler",
+ "card": {
+  "id": 181,
+  "common": "Northern Shoveler",
+  "set": "core",
+  "points": 7.0,
+  "wingspan_cm": 76,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "The shoveler's large bill strains invertebrates from the water.",
+  "power": "All players draw 1 [card] from the deck.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 681,
+   "page": "427",
+   "lines": [
+    [
+     681,
+     2
+    ],
+    [
+     681,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 681,
+     "page": "427",
+     "text_layer": "THE SHOVELER. Spatula clypeata (Linnceus).",
+     "text": "THE SHOVELER. Spátula clypeáta (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Spatula clypeata (Linnceus)",
+       "scan": "Spátula clypeáta (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Shoveler”, Spatula clypeata (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n680/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 681,
+   "page": "427",
+   "lines": [
+    [
+     681,
+     4
+    ],
+    [
+     681,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 681,
+     "page": "427",
+     "text_layer": "This species — sometimes called the \" Spoon-bill \" or \" Broadbill \" — is chiefly a visitor to this country during cold weather; but since the Act for the Preservation of Wild Fowl was passed in 1876 increasing numbers have remained to breed with us, though less frequently in our southern and western counties, where localities suited to their habits are few.",
+     "text": "This species—sometimes called the “Spoon-bill” or “Broad-bill”—is chiefly a visitor to this country during cold weather; but since the Act for the Preservation of Wild Fowl was passed in 1876 increasing numbers have remained to breed with us, though less frequently in our southern and western counties, where localities suited to their habits are few.",
+     "differences": [
+      {
+       "text_layer": "species — sometimes called the \" Spoon-bill \" or \" Broadbill \" — is",
+       "scan": "species—sometimes called the “Spoon-bill” or “Broad-bill”—is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n680/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n680/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 681,
+   "page": "427",
+   "lines": [
+    [
+     681,
+     9
+    ],
+    [
+     681,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 681,
+     "page": "427",
+     "text_layer": "It nests regularly in some parts of Norfolk and Lincolnshire, and sparingly in Yorkshire, Durham and Northumberland; while in Nottinghamshire and some parts of the Midlands it is becoming more abundant; and, though rarer in Wales, and on the west side of England, a few pairs inhabit the marshes on the Cumberland side of the Solway.",
+     "text": "It nests regularly in some parts of Norfolk and Lincolnshire, and sparingly in Yorkshire, Durham and Northumberland; while in Nottinghamshire and some parts of the Midlands it is becoming more abundant; and, though rarer in Wales, and on the west side of England, a few pairs inhabit the marshes on the Cumberland side of the Solway.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n680/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n680/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 681,
+   "page": "427",
+   "lines": [
+    [
+     681,
+     14
+    ],
+    [
+     681,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 681,
+     "page": "427",
+     "text_layer": "In Scotland it nests in Kirkcudbrightshire, Roxburgh, and some other southern counties, but its principal breeding-haunts are between the Forth and Tay, while nests have been found up to Sutherland and the Orkneys, as well as on Tiree in the Inner Hebrides, though the bird is almost unknown in the Outer islands (W. Evans).",
+     "text": "In Scotland it nests in Kirkcudbrightshire, Roxburgh, and some other southern counties, but its principal breeding-haunts are between the Forth and Tay, while nests have been found up to Sutherland and the Orkneys, as well as on Tiree in the Inner Hebrides, though the bird is almost unknown in the Outer islands (W. Evans).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n680/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n680/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 681,
+   "page": "427",
+   "lines": [
+    [
+     681,
+     23
+    ],
+    [
+     682,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 681,
+     "page": "427",
+     "text_layer": "In summer the Shoveler seldom goes further north than the Arctic circle, but from Denmark, the Baltic, and even Archangel south-",
+     "text": "In summer the Shoveler seldom goes further north than the Arctic circle, but from Denmark, the Baltic, and even Archangel south-",
+     "differences": []
+    },
+    {
+     "leaf": 682,
+     "page": "428",
+     "text_layer": "ward, it nests down to the African side of the Mediterranean, where numbers of migrants appear in winter, and some visit the Canaries.",
+     "text": "ward, it nests down to the African side of the Mediterranean, where numbers of migrants appear in winter, and some visit the Canaries.",
+     "differences": [],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n680/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n680/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 682,
+   "page": "428",
+   "lines": [
+    [
+     682,
+     3
+    ],
+    [
+     682,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 682,
+     "page": "428",
+     "text_layer": "In the cold season the Shoveler is abundant in Egypt and Nubia; it is even said to be resident in the elevated regions of Abyssinia; and its migrations extend to Cape Colony.",
+     "text": "In the cold season the Shoveler is abundant in Egypt and Nubia; it is even said to be resident in the elevated regions of Abyssinia; and its migrations extend to Cape Colony.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 682,
+   "page": "428",
+   "lines": [
+    [
+     682,
+     5
+    ],
+    [
+     682,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 682,
+     "page": "428",
+     "text_layer": "Across Asia south of 68° it is found in suitable localities, visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather; while in America this widely-distributed species breeds from Alaska to Texas, wintering as far south as Panama.",
+     "text": "Across Asia south of 68° it is found in suitable localities, visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather; while in America this widely-distributed species breeds from Alaska to Texas, wintering as far south as Panamá.",
+     "differences": [
+      {
+       "text_layer": "Panama.",
+       "scan": "Panamá."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 682,
+   "page": "428",
+   "lines": [
+    [
+     682,
+     11
+    ],
+    [
+     682,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 682,
+     "page": "428",
+     "text_layer": "The nest is usually on dry ground, among heather, rank vegetation or tufts of sedge, and is made of fine grass, with a lining of down plucked by the female from her body after she begins to sit.",
+     "text": "The nest is usually on dry ground, among heather, rank vegetation or tufts of sedge, and is made of fine grass, with a lining of down plucked by the female from her body after she begins to sit.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 682,
+   "page": "428",
+   "lines": [
+    [
+     682,
+     13
+    ],
+    [
+     682,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 682,
+     "page": "428",
+     "text_layer": "The eggs, 8-14 in number, are of a pale greenish-buff colour: measurements 2 by I \"4 in.",
+     "text": "The eggs, 8–14 in number, are of a pale greenish-buff colour: measurements 2 by 1·4 in.",
+     "differences": [
+      {
+       "text_layer": "2 by I \"4 in",
+       "scan": "2 by 1·4 in"
+      },
+      {
+       "text_layer": "8-14",
+       "scan": "8–14"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 682,
+   "page": "428",
+   "lines": [
+    [
+     682,
+     15
+    ],
+    [
+     682,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 682,
+     "page": "428",
+     "text_layer": "The note in pairing-time may be syllabled as took, took; otherwise the bird is comparatively silent.",
+     "text": "The note in pairing-time may be syllabled as took, took; otherwise the bird is comparatively silent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 682,
+   "page": "428",
+   "lines": [
+    [
+     682,
+     16
+    ],
+    [
+     682,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 682,
+     "page": "428",
+     "text_layer": "The Shoveler feeds on grasses, worms, slugs, snails, aquatic and other insects, and small crustaceans; its flesh is well-flavoured, rivalling that of the Gadwall or the American Canvas-back.",
+     "text": "The Shoveler feeds on grasses, worms, slugs, snails, aquatic and other insects, and small crustaceans; its flesh is well-flavoured, rivalling that of the Gadwall or the American Canvas-back.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 682,
+   "page": "428",
+   "lines": [
+    [
+     682,
+     32
+    ],
+    [
+     682,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 682,
+     "page": "428",
+     "text_layer": "Length 20 in.",
+     "text": "Length 20 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up"
+   ],
+   "label": "Length",
+   "value": "20",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "50.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 682,
+   "page": "428",
+   "lines": [
+    [
+     682,
+     32
+    ],
+    [
+     682,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 682,
+     "page": "428",
+     "text_layer": "wing 9-5 in.",
+     "text": "wing 9·5 in.",
+     "differences": [
+      {
+       "text_layer": "9-5",
+       "scan": "9·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n681/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "9·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "24.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "nest1",
+     "nest2",
+     "nest4",
+     "range1",
+     "range2",
+     "nest5",
+     "nest6",
+     "voice2",
+     "food1",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest3",
+   "leaf": 681,
+   "parts": [
+    [
+     "In Ireland it",
+     "Portmore in co."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 682,
+   "parts": [
+    [
+     "With all Ducks,",
+     "the table."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 682,
+   "parts": [
+    "Length 20 in.; wing 9-5 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "nest1",
+  "nest2",
+  "nest4",
+  "range1",
+  "range2",
+  "nest5",
+  "nest6",
+  "voice2",
+  "food1",
+  "number1",
+  "number2"
+ ]
+}

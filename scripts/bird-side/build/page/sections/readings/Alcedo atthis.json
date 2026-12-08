@@ -1,0 +1,972 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Alcedo atthis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The kingfisher fishes by diving. It watches from a perch over the water, bill pointing down. When it spots food it bobs its head to judge the distance, then drops steeply in to seize its prey.",
+   "key_sha256": "27f00a56bca01279df6880c93c2e7db8615146641ea743e60d5993d75110f3b1",
+   "note": "The grounds give 'caught by diving', the perch 'above the water' with the 'bill pointing down', the head bob 'to gauge the […]'. 'Fishes by diving' does not claim fish as its only food, so the source's 'mainly' is not lost.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "perch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height of its perch: 1–2 m",
+   "key_sha256": "1eac7e6d031f1b4abbcf61711ab2f1cd7d49b2aa037dae3aee761adf7fbfaadc",
+   "note": "The sentence says 'hunts from a […]', and the line has the same number, unit and span.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dives no deeper than: usually 25 cm",
+   "key_sha256": "7cc04d6689a7bebc9b8c84ee766bdd7d779dafe697c8a7fc5e0b76ee9316cf81",
+   "note": "The sentence says it seizes its prey 'usually […]', and the line keeps the hedge 'usually' and the figure.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under water it opens its wings. Its eyes stay open too, shielded by a see-through third eyelid.",
+   "key_sha256": "d0fc3bedb316d6f6fcdac67db404cec6f348d24870193231a0697c93bac9aecb",
+   "note": "The sentence says 'The wings are […]', which the line restates plainly.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Then it comes up beak first and returns to the perch. There it shifts the fish until it grips it near the tail, beats it several times on the perch, and swallows the dead fish head first.",
+   "key_sha256": "f5e7b0a0cceb787b766753924a8405460d623fd94f1af7eccbfea7aa8af26987",
+   "note": "The line follows 'rises beak-first ... flies back to […]' and 'Once dead ... swallowed head-first'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length: about 16 cm",
+   "key_sha256": "ec05a666b5622064b0c4a5e3b93e8eb9be5013a9ca4a72084c008b37cee34f32",
+   "note": "The sentence says 'about 16 cm […]', and the line keeps the hedge 'about'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan: 25 cm",
+   "key_sha256": "c5942af9def6c6038dc26de74d4aa743aea013c0cb74bf90b6e7f335a5f67a3b",
+   "note": "The sentence says 'a wingspan of […])', which matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight: 34–46 g",
+   "key_sha256": "818e906c8788e0e5ace25c38c07e403202efecf616d615fe67188b1356abc0c9",
+   "note": "The sentence says 'weighs 34–46 g', which matches the line's span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is about the size of a sparrow, with a big head, a short tail and a long bill. Above it is blue, below orange.",
+   "key_sha256": "aec5b00e6cc2fc690d5f6334b9e50c91b94c9e79f3ec6d310f7ef1b4526038f6",
+   "note": "The sentence says 'sparrow-sized ... short-tailed, large-headed ... blue upperparts, orange […]', and the line says no more.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As it flies off, a flash of electric blue runs down its back.",
+   "key_sha256": "7f2532b9cc57f97b53981876825d70454dd1dc00bba4b22e5fdf2f378c026fdc",
+   "note": "The sentence says 'a bird flying […]', which the line restates.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female looks just like a male but for the lower half of her bill, which is orange-red and tipped with black.",
+   "key_sha256": "e99984a994afc4e07fe6caeba93b5fcc977466a5d925fe862fb1b29fd5271fa7",
+   "note": "The line matches \"identical in appearance […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In temperate lands it lives by clear water that flows slowly, be it a stream or a river, and by lakes whose banks are thick with plants.",
+   "key_sha256": "55834acc879346f7d9580f28d09ece3cfb3f761a72012ac44af6e994b303db43",
+   "note": "The line matches \"In temperate regions … inhabits clear, slow […].\"",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often among bushes and scrub whose branches hang over shallow, open water nearby: there it hunts.",
+   "key_sha256": "d1f8adcf44987ced43219ccb32d9ac813e5a118cd967a0070ee5fa9502da313e",
+   "note": "\"Often among\" is a fair plain rendering of \"frequents\". The overhanging branches, the shallow open water and the hunting there are all in the grounds.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is found more on the coast. Then it often feeds along rocky shores, in harbours and in estuaries.",
+   "key_sha256": "8d18c3c712c22731b2573188e9bc99fe64be7c603f6b944aa60bd68adbf42e65",
+   "note": "The line matches \"In winter it […]\", and it keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book on the birds of British India found it by streams of all sizes, marshes, tanks, irrigation channels, ditches by the road, flooded paddy-fields and even on the sea-shore: anywhere, in fact, with small fish.",
+   "key_sha256": "15d4a4216ef810c643bbafab43645c279aaf51eb2fa9abf327751a772ebbe32c",
+   "note": "Blanford, The Fauna of British India: Birds, 1895, lists \"streams of all sizes, marshes, tanks, irrigation-channels, road-side ditches, flooded paddy-fields, and even the sea-shore, anywhere, in fact, where small fish may be found\". The book and year are named rightly.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish are its main food. Typical catches are small roach, trout, sticklebacks and minnows.",
+   "key_sha256": "321ade72fc1916862ccfead53a458c1b38838748e174c3ff3e4c957537f6604c",
+   "note": "The grounds say \"The food is […]\" and \"Minnows, sticklebacks, small […].\"",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book agrees: mainly fish, now and then tadpoles or water-insects.",
+   "key_sha256": "37d5cdfcfbafff7a2ef8bef1370e450b867351a02666b31b7cb087130cd893ce",
+   "note": "Blanford 1895 says \"lives mainly on fish, occasionally on tadpoles or water-insects\". The hedges \"mainly\" and \"occasionally\" are kept.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "fish-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The longest fish it takes: up to 12.5 cm",
+   "key_sha256": "47c164c6850c1ba80dbc9dc389a0acef81bbaad50133aaee482dcd97f65db88f",
+   "note": "The sentence says \"mainly fish up […]\". The number, the unit and the \"up to\" are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "fish-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The average fish: 2.3 cm",
+   "key_sha256": "550f6d254f85498a9483073494cfe174de32914928b2ed766ae092269d52a7df",
+   "note": "The sentence says \"the average size […]\", which is the size of the fish taken.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 60% of the things it catches are fish. It also takes water insects, such as water beetles and the larvae of dragonflies, and in winter crustaceans, freshwater shrimps among them.",
+   "key_sha256": "3a936cc2931f36a4fe5e827055db8e8b0682cdc4cd742eeacc85f425a3ad9ec1",
+   "note": "The grounds say \"About 60% of […].\" The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–10 eggs",
+   "key_sha256": "23c5d50893ce91120b267fb38411e0b5ec1bd6c319eb2c4d141b16bcd3ea388d",
+   "note": "\"typically lays two […]\" carries \"usually 2–10 eggs\"; the hedge is kept and the figure is the clutch.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "burrow",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the burrow normally is: 60–90 cm",
+   "key_sha256": "bc28ea1ea49543bec4668b93c84dfd032c11d3437eb1f519074c8967c593e923",
+   "note": "\"burrow is normally […] … long\" matches the figure, unit, span and the hedge \"normally\".",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until the eggs hatch: 19–20 days",
+   "key_sha256": "114e150f769429378ce6e5147099da2f93e3ad59c48af9154bbb5a1b65ad090d",
+   "note": "\"The eggs hatch […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "nestling",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks then stay, often longer: 24–25 days",
+   "key_sha256": "375c47c059de81aa35edf6416b93e69ac6e31d22e263895683d3ad8fb03e8a4e",
+   "note": "\"in the nest […]\": the span, the hedge \"often longer\" and the word \"then\" (for \"further\") are the sentence's.",
+   "rests_on": [
+    "wp:Breeding/p4/s5"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both birds of a pair dig the burrow. They choose a low riverbank with an upright face, at times a quarry or some other cutting. The nest is a wider chamber at the burrow’s far end.",
+   "key_sha256": "73b98e7e5674a4edd49868595b0f380b4f3f0ebc7b012354b7af456bc7cbf477",
+   "note": "\"excavated by both […]\" carry every part of the line, with \"sometimes\" kept as \"at times\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nothing lines the chamber, but pellets and fish remains soon litter it. An 1895 book found the eggs very often laid on a few fish-bones.",
+   "key_sha256": "672ab24808683dd67370b3fbd0875818097b9cd8321d630b0a41b0c659718b03",
+   "note": "\"The nest cavity […]\" carries the first sentence. Blanford's 1895 Fauna of British India says the eggs are laid \"very often on a few fish-bones\", so the kind of source, the year and the hedge are right.",
+   "rests_on": [
+    "wp:Breeding/p3/s3",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white and glossy. By day both parents sit on them; at night only the female does.",
+   "key_sha256": "7d0b477b060ff621365bf39840479ee58c829400f0a9bb061920b8f8563dfe20",
+   "note": "\"glossy white eggs\" and \"Both sexes incubate […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A kingfisher is highly territorial. It lives by itself most of the year and roosts alone in thick cover.",
+   "key_sha256": "16bbb0cf0a821967ba0023b0be49475a5fc506e6cd3048d66152ab145dd9469a",
+   "note": "\"highly territorial\" and \"solitary for most […]\" carry the line, with \"most of the year\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book calls these little kingfishers exceedingly pugnacious: very often they are in pairs, and each pair drives away all others of its kind.",
+   "key_sha256": "2929e29c8fb2a2463d49990a1a4948522afc237e998bed6910dce2d5e756cea0",
+   "note": "Blanford 1895 says \"Very often these little Kingfishers are in pairs and they are exceedingly pugnacious, each pair driving away all others of the same species\"; the line keeps the source, the year and the hedge \"very often\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When another kingfisher comes into its territory, the two display from perches. Fights may follow: one bird grabs the other by the beak and tries to hold it under the water.",
+   "key_sha256": "8bdae331fb9a4ed939456f4f754f386a1cf147cf633c2f4ab5d27f8219d7febc",
+   "note": "\"both birds display […]\" matches the line, with \"may\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "terr-min",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A territory is at least: usually 1 km",
+   "key_sha256": "4f3867a6c6004bec66428d0cfdf9a412aa66ec8c15cdeceea89815400edccc9a",
+   "note": "\"generally at least […]\": the line's \"usually\" keeps the hedge \"generally\", and the figure and unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "terr-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The longest territories: up to 3.5 km",
+   "key_sha256": "3a9a2eda865274c4e8257f6090955930cd1f7ca42ca5372312c2f92843068fb3",
+   "note": "\"but up to […])\": the figure, the unit and the \"up to\" match the sentence.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has no song. In flight it calls with a short, sharp whistle, two or three times over.",
+   "key_sha256": "776228f8a4abf51c3176323c434c4e88bb3bf8de5e4a450317e7aeaee29dce34",
+   "note": "\"has no song\" and \"The flight call […]\" carry the line, which only leaves out the word \"chee\".",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and Asia are filled whole, though the book says the bird is wanting in the Himalayas. India is drawn as “Breeds”, for the book’s words on its breeding there. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "9c5f455aad30282d230a75546ed9d5e780b7b4fd265d1c895bce34866b215fb2",
+   "note": "The legend fills Europe and Asia under Lives (\"Throughout Europe and Asia\") and India under Breeds (\"It breeds in India\"). The book's \"only wanting in the Himalayas\" is listed among the places named but not drawn, together with the Malay Archipelago.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article has the bird in North Africa too, beside Asia and Europe, though mostly as a winter visitor there. It places the range mainly south of 60° north.",
+   "key_sha256": "a99872e65f3e378d5d4ca345e487dda98d20e327490e16bb49f04deef630d14c",
+   "note": "\"widely distributed over […]\" and \"in North Africa […]\": the line's \"mostly\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the climate stays mild all year, it stays put. From places whose rivers freeze over in winter it has to leave once breeding is done, and it travels mostly at night.",
+   "key_sha256": "05bee7c9cc2bc704d810cda33cef4cc902a2366acda46e1fb621fe9ddd459eb4",
+   "note": "\"resident in areas […]\" and \"migrate mainly at night\" carry every part of the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_distribution/p3/s1",
+    "wp:Habitat_and_distribution/p3/s3"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "mig",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some from Siberia must fly at least: 3,000 km",
+   "key_sha256": "63004d9fa76c34149d2ccd94de1dc0914db6c855fda08367927db8d8c7a891bc",
+   "note": "\"some Siberian breeders […]\": the \"some\", the \"at least\", the figure and the unit are kept.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s3"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe alone, by an estimate: 160,000–320,000 birds",
+   "key_sha256": "fb18de52724656ea50d19962615852a156e2c677a22d33169f1a822743718b98",
+   "note": "\"an estimated 160,000 […]\": the figure, the span, the hedge \"estimated\" and the scope \"Europe alone\" are kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is large and so is its population. How the numbers change worldwide has not been measured, but they appear to be stable.",
+   "key_sha256": "7366a2483a2790a630292b9a614ac554d67e3c509e3c5eddb2c1109079dd6b83",
+   "note": "\"has a large range\", \"has a large population\" and \"Global population trends […]\" carry the line, and the hedge \"appear\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "River pollution shuts the birds out of many stretches of river that would suit them otherwise.",
+   "key_sha256": "d5d7d78571c9a1a8a51c5a40cca45a760f594e1c0fb3b83ebbc3d403eec08aa6",
+   "note": "\"river pollution by […]\": the line drops the kinds of pollutant but adds nothing.",
+   "rests_on": [
+    "wp:Survival/p2/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cold and hunger kill most kingfishers, and a hard winter can kill a large share of the birds.",
+   "key_sha256": "02f32e3551d0b3a2c92f9d4c7cfdeb2a76c20105ca598e31ba502a164e36912a",
+   "note": "The grounds say \"Most kingfishers die […]\". The line restates this plainly, keeping \"can\".",
+   "rests_on": [
+    "wp:Survival/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Just one young bird in four lives to breed the next year, and just one adult in four sees the next breeding season.",
+   "key_sha256": "b381546ed90db728fe4bb8e16de8e45d89673f51d44b0198f656a775180c320e",
+   "note": "\"Only a quarter […]\" and \"only a quarter […]\" match \"one in four\" for each.",
+   "rests_on": [
+    "wp:Survival/p1/s5",
+    "wp:Survival/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A kingfisher has to eat about 60% of its own body weight every day.",
+   "key_sha256": "c6a35d0765c47026505ff57bf1c3e5532e8aec58c3c98e055245e227ba795eee",
+   "note": "The grounds say \"it must eat […]\". The line keeps the hedge as \"about 60%\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In air each of its eyes sees on its own. Under water both eyes work together.",
+   "key_sha256": "66d9fcddd503aa32a8a9e53fdf25382dc552775aa106253a05cdc0d6670bdb17",
+   "note": "\"monocular vision in […]\" is rendered in plainer words. The cause (the foveae) is left out, which is allowed.",
+   "rests_on": [
+    "wp:Feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The naturalist William Yarrell reported a country custom: people killed a kingfisher and hung it up by a thread, believing that the way it swung foretold the direction of the wind.",
+   "key_sha256": "20b3ec443ce3fc71971bd63640e00be108eb766b2ef704cef8b5dc3cd88834b3",
+   "note": "\"Yarrell also reported […]\" is faithfully restated.",
+   "rests_on": [
+    "wp:Survival/p3/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are river kingfisher and Eurasian kingfisher.",
+   "key_sha256": "f31fad4a0f464bac4c6ac5fec5911e67cd5cf432b65ae028796954023453998d",
+   "note": "The grounds say \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus was the first to describe it, in 1758. He called it Gracula atthis.",
+   "key_sha256": "9d301c420b7761093386c36770e077e97d1651ca67228e0543a0a525394c389a",
+   "note": "The grounds say \"first described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book on the birds of British India lists it as Alcedo ispida, the Common Kingfisher.",
+   "key_sha256": "5f5ce44ad08cf1e8e3bd4940919373e8f127628b012bb09c47a4bda25739039e",
+   "note": "The ground reads \"Alcedo ispida. The Common Kingfisher\" and cites Blanford, The Fauna of British India: Birds, 1895. The line gives the right kind of source and year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Wikipedia’s article, ispida is the name of one subspecies: A. a. ispida, of western Europe.",
+   "key_sha256": "2933ffbab0363e940396177bebbe7dcd3cce355b28d838ac92e50a3f074d1c1d",
+   "note": "The grounds say \"the western European […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “extending to the Malay Archipelago”, and the map does not draw it: a limit (“extending to”): the book says how far the range reaches.",
+   "key_sha256": "84878c5b2747a064a1d4bddbb50617d859d47435b7c9f03f2647a7050de9c243",
+   "note": "The book's words are \"Throughout Europe and Asia, extending to the Malay Archipelago\". \"Extending to\" gives the reach of the range, a limit, so leaving it undrawn is right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “only wanting in the Himalayas”, and the map does not draw it: the book says the bird is wanting there, and the Himalayas are a range of mountains.",
+   "key_sha256": "86263a635df723b3fadd1d27d88e9ffad8b5fb7d410803e1c1f35274de76ed23",
+   "note": "The book says \"this bird is only wanting in the Himalayas\", so it is missing there, and the Himalayas are a range of mountains. Leaving them undrawn fits the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe, Asia and India are filled from a book of 1895. Northern Africa is marked “Winters”, and Morocco and Tunisia “Breeds”, for a sentence of Wikipedia’s. That article has the bird mainly south of 60° north; the map fills Europe and Asia whole.",
+   "key_sha256": "3c2c8e6e4a8da5a22321a55ae61ccc4117ce3a035294de695ab4abeb563dd137",
+   "note": "Blanford 1895 gives \"Throughout Europe and Asia\" and \"It breeds in India\". The Wikipedia sentence gives North Africa as \"mainly a winter visitor\" with breeding in \"coastal Morocco […]\", and the article says \"mainly south of […]\". The map statement fills Europe and Asia under Lives.",
+   "rests_on": [
+    "range2",
+    "range4",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Throughout Europe and Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "baccb0c2ce374caef3b6929e3a66f484e1959d491b112670471fa619c560a5dc",
+   "note": "\"Throughout Europe and Asia\" names Europe as a place where the bird is found, which carries Lives. Filling the whole area is the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “Throughout Europe and Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "24d8ea7053bae43ab62575d63ba9ae915be1ee8d0ed36b588dd837c54aecab94",
+   "note": "\"Throughout Europe and Asia\" names Asia as a place where the bird is found. The Himalayas, which the book sets apart as \"only wanting\", are a range and not an area of the set, so filling Asia whole stands under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "14daa38bfac52d3d0ee40363c0d31e4fa5698743c4be18a1435f623107c980e9",
+   "note": "\"It breeds in India from January to June\" names India and says the bird nests there, which carries Breeds.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Winters”, for these words of Wikipedia’s: “North Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6fdfd08905f7ec29f1c5aa6c0fc11613f98320e3d4654ef48688b57275dcbcbf",
+   "note": "\"in North Africa […]\" does carry Winters. But the line's clause says no hedge is meant of the land, when the sentence hedges it with \"mainly\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Morocco” and “Tunisia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Morocco and Tunisia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a06fbd9cb61dceff281835e83b2d9e775ff2d3e4b0d486fce37392449fa795c1",
+   "note": "\"a scarce breeding […]\" says the bird breeds in both. \"Coastal\" names only a part, which fills the whole land by the stated clause.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "72d7141df9383af3069ff9f5f304968b9548222ad17bdb03dd0441fa57594d62",
+   "note": "The sentence speaks only of \"the thresholds for […]\". It states no status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f02a06dd70b238136712c5b0ca10e23546a854262708df63a1a7331cafe970d0",
+   "note": "\"the species is […]\\\"\" states the same status as Wikidata's and gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The plunge for fish",
+   "key_sha256": "40a4ddc790e18f003435be9089cc58c19a742c98c3dfda713c9604d39862ca85",
+   "note": "\"It feeds mainly […]\" carry the title \"The plunge for fish\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6",
+    "cap35"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it is",
+   "key_sha256": "bb852d75d743e4c9ec4d5d1dda45443da030654cbeced7cc1b9d2d14cbe13a70",
+   "note": "The row stands over \"about 16 cm\", and the sentence says \"It is about […]\", so \"How long it is\" names the figure rightly.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the spread wings",
+   "key_sha256": "aac8ab15102e963112302052512c15c6d23f3cd9adf2337018b47e0a92dd30e9",
+   "note": "The row stands over \"25 cm\", which the sentence gives as \"a wingspan of […]\", so \"Across the spread wings\" is the wingspan and not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "de80237ceba96ddbd3b8fe64db10fc1d30a09b36ad681771944278d182b89d58",
+   "note": "Under the title stand length, wingspan, weight (\"34–46 g\") and the looks of the bird: \"sparrow-sized\", \"blue upperparts, orange underparts\", the blue \"flash\" and the female's \"lower mandible\". \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:lead/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird itself",
+   "key_sha256": "ce1fa9eafb47ba09602f0b45dc95a38231cb13fa8d9fd4a998a64882c87d3b25",
+   "note": "The row stands beside the bird's own length, \"about 16 cm\", from \"It is about […] … long\". The name claims nothing more than that this row is the bird itself.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says:",
+   "key_sha256": "f5d9232ac83b97d33cd8b8e77bdfec60869ba509f5cc32fa7848286efa7b1c41",
+   "note": "The words come from \"W. T. Blanford, The Fauna of British India: Birds, vol. III, 1895\", which is a book of 1895, and it says \"5 to 7 eggs are laid\".",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", which is just what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "859afeb0015c17479a680f8a673fdf2ad0921fb7d567f4dcef14e1fe5327e42e",
+   "note": "Under the title stand territoriality, roosting alone, fights, territory size, \"has no song\" and the flight call. All of that is behaviour and voice.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "habits1",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s4",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and survival",
+   "key_sha256": "11a9d2f0aa2136b5d724dd63a76a1989bd5629d395b138bff49f6801eb609cd4",
+   "note": "Under the title stand the IUCN status (\"least concern\"), population, pollution as a threat, and survival rates (\"only a quarter […]\"). \"Conservation and survival\" covers these and claims no more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3",
+    "wp:Survival/p2/s2",
+    "wp:Survival/p1/s3",
+    "wp:Survival/p1/s5",
+    "wp:Survival/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Winters”, for these words of Wikipedia’s: “North Africa”.",
+   "key_sha256": "2b2aa05477dca7248b8bab7577836cfb5d31b2e538e2796c34db2542e259061f",
+   "note": "The sentence says \"in North Africa […]\", so the bird does winter in that land, which carries the \"Winters\" fill. The \"mainly\" hedge and the scarce breeding residents in coastal Morocco […] do not undo the wintering.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alcedo atthis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "Europe, Asia and India are filled from a book of 1895. Northern Africa is marked “Winters”, and Morocco and Tunisia “Breeds”, for a sentence of Wikipedia’s. Morocco and Tunisia are both filled whole, though the sentence calls the bird a scarce breeder there and speaks of the coast. That article has the bird mainly south of 60° north; the map fills Europe and Asia whole.",
+   "key_sha256": "b0e9268f9eeed4d32a06232d676d165c94e3abd0436d72f8534b4968a2f9824b",
+   "note": "The note's claims all match the grounds: Blanford's 1895 book gives \"Throughout Europe and Asia\" and \"It breeds in India\"; Wikipedia gives \"mainly a winter visitor\" in North Africa, \"a scarce breeding […]\" and \"mainly south of […]\". The map lives/breeds/winters entries match what the note says is filled, and it describes the map's marking rather than dropping the source's hedges.",
+   "rests_on": [
+    "range2",
+    "range4",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  }
+ ]
+}

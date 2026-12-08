@@ -1,0 +1,312 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Spizella passerina",
+ "common": "Chipping Sparrow",
+ "card": {
+  "id": 73,
+  "common": "Chipping Sparrow",
+  "set": "core",
+  "points": 1.0,
+  "wingspan_cm": 23,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These sparrows generally feed on open ground, but near trees.",
+  "power": "Lay 1 [egg] on any bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 491,
+   "page": "435",
+   "lines": [
+    [
+     491,
+     44
+    ],
+    [
+     491,
+     47
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 491,
+     "page": "435",
+     "text_layer": "S. socia'lis. (Lat. socialis, given to society, sociable. Figs. 288, 290.) Social Sparrow. Chipping Sparrow. Chip-bird or Chippy. IIair-biri).",
+     "text": "S. socia'lis. (Lat. socialis, given to society, sociable. Figs. 288, 290.) Social Sparrow. Chipping Sparrow. Chip-bird or Chippy. Hair-bird.",
+     "differences": [
+      {
+       "text_layer": "IIair-biri).",
+       "scan": "Hair-bird."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. socialis, “Chipping Sparrow”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n488/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "socia'lis",
+        "picture_has": "socia′lis",
+        "class": "accent"
+       }
+      ],
+      "note": "Only the form of the stress mark differs: the print has a slanting stress stroke (like a prime) after the a, the words give a straight upright apostrophe. All letters, points and the figures 288, 290 agree. The English names are in capitals and small capitals: b of bird and the word or are small capitals, as given.",
+      "words": "S. socia'lis. (Lat. socialis, given to society, sociable. Figs. 288, 290.) Social Sparrow. Chipping Sparrow. Chip-bird or Chippy. Hair-bird.",
+      "then": "kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 492,
+   "page": "436",
+   "lines": [
+    [
+     492,
+     3
+    ],
+    [
+     492,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 492,
+     "page": "436",
+     "text_layer": "Smaller than the Tree Sparrow; length 5.00-5.50; extent 8.00-9.00",
+     "text": "Smaller than the Tree Sparrow; length 5.00–5.50; extent 8.00–9.00",
+     "differences": [
+      {
+       "text_layer": "5.00-5.50",
+       "scan": "5.00–5.50"
+      },
+      {
+       "text_layer": "8.00-9.00",
+       "scan": "8.00–9.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n489/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n489/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 492,
+   "page": "436",
+   "lines": [
+    [
+     492,
+     8
+    ],
+    [
+     492,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 492,
+     "page": "436",
+     "text_layer": "Eastern N. Am., N. to subarctic regions, W. to Rocky Mts., S. into Mexico; migratory in most regions, but breeding throughout its range;",
+     "text": "Eastern N. Am., N. to subarctic regions, W. to Rocky Mts., S. into Mexico; migratory in most regions, but breeding throughout its range;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n489/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n489/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "home",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 492,
+   "page": "436",
+   "lines": [
+    [
+     492,
+     10
+    ],
+    [
+     492,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 492,
+     "page": "436",
+     "text_layer": "extremely abundant, and the most familiar species about houses, in gardens, and elsewhere, nesting in trees or shrubbery",
+     "text": "extremely abundant, and the most familiar species about houses, in gardens, and elsewhere, nesting in trees or shrubbery",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n489/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n489/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 492,
+   "page": "436",
+   "lines": [
+    [
+     492,
+     11
+    ],
+    [
+     492,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 492,
+     "page": "436",
+     "text_layer": "nest of fine dried grass, lined with hair; eggs 4-5, bluish, speckled sparsely and chiefly about the larger end with blackish-brown, with purplish shell-markings; size about 0.70 X 0.55.",
+     "text": "nest of fine dried grass, lined with hair; eggs 4–5, bluish, speckled sparsely and chiefly about the larger end with blackish-brown, with purplish shell-markings; size about 0.70 × 0.55.",
+     "differences": [
+      {
+       "text_layer": "0.70 X 0.55",
+       "scan": "0.70 × 0.55"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n489/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n489/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "range",
+     "home",
+     "nest"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 491,
+   "parts": [
+    [
+     "Adult ^ 9 '■",
+     "lores dusky."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "cap290",
+   "leaf": 491,
+   "parts": [
+    [
+     "Fio. 290. — Chippiiig-Sparrow,",
+     "Nichols sc.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "range",
+  "home",
+  "nest"
+ ]
+}

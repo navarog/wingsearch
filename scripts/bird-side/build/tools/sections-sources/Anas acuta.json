@@ -1,0 +1,26 @@
+{
+ "bird": "Anas acuta",
+ "files": {
+  "sections/wikipedia/Northern_pintail.html": {
+   "url": "https://en.wikipedia.org/wiki/Northern_pintail",
+   "fetched": "2026-12-06T16:52:28Z",
+   "bytes": 326288,
+   "sha256": "a5634b8b9de47e1572dba13fffe7ce1dfaa4f6e094a93e85dd43d9c3eba77297",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25450.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25450.json",
+   "fetched": "2026-12-05T05:49:27Z",
+   "bytes": 234633,
+   "sha256": "33d80a5581e63412427699060e29199fed6a2e7d15925a57b67337fd9a9ea08c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25450.html": {
+   "url": "https://www.wikidata.org/wiki/Q25450",
+   "fetched": "2026-12-06T16:52:38Z",
+   "bytes": 849376,
+   "sha256": "fc7f138428602394dcf1c4e2fd7d885a2793bb434523effcabf770571826479a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

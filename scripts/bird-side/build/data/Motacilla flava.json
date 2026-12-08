@@ -1,0 +1,715 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Motacilla flava",
+ "common": "Western Yellow Wagtail",
+ "card": {
+  "id": 570,
+  "common": "Western Yellow Wagtail",
+  "set": "promoUK",
+  "points": 3.0,
+  "wingspan_cm": 25,
+  "egg_limit": 4.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "In the Pyramid Texts of ancient Egypt, this wagtail was considered a representation of the god Atum.",
+  "power": "For each bonus card you score for which this bird qualifies, it counts double.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 273,
+   "page": "127",
+   "lines": [
+    [
+     273,
+     2
+    ],
+    [
+     273,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "127",
+     "text_layer": "THE BLUE-HEADED WAGTAIL. MoTACiLLA FLAVA, Liiinseus.",
+     "text": "THE BLUE-HEADED WAGTAIL. Motacilla flava, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "MoTACiLLA FLAVA, Liiinseus",
+       "scan": "Motacilla flava, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Blue-headed Wagtail”, Motacilla flava, Linnæus: the blue-headed bird of the Continent, one form of the card's species today; the Yellow Wagtail that visits Britain is another species in the book",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up",
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 273,
+   "page": "127",
+   "lines": [
+    [
+     273,
+     12
+    ],
+    [
+     273,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "127",
+     "text_layer": "As a rule, however, the Blue-headed Wagtail can hardly be considered as more than an irregular visitor on migration; generally in spring, but not unfrequently in autumn.",
+     "text": "As a rule, however, the Blue-headed Wagtail can hardly be considered as more than an irregular visitor on migration; generally in spring, but not unfrequently in autumn.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up"
+   ],
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 273,
+   "page": "127",
+   "lines": [
+    [
+     273,
+     18
+    ],
+    [
+     273,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "127",
+     "text_layer": "The Blue-headed Wagtail has wandered to the Faeroes; and I have examined a specimen in the British Museum obtained by Gould in summer as far north in Norway as the Dovrefjeld.",
+     "text": "The Blue-headed Wagtail has wandered to the Færoes; and I have examined a specimen in the British Museum obtained by Gould in summer as far north in Norway as the Dovrefjeld.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up"
+   ],
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 273,
+   "page": "127",
+   "lines": [
+    [
+     273,
+     21
+    ],
+    [
+     273,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "127",
+     "text_layer": "Southward, it is found throughout Europe; breeding in the west down to the shores of the Mediterranean, where it is partially resident, and pushing its migrations in winter to the south of Africa.",
+     "text": "Southward, it is found throughout Europe; breeding in the west down to the shores of the Mediterranean, where it is partially resident, and pushing its migrations in winter to the south of Africa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up"
+   ],
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 273,
+   "page": "127",
+   "lines": [
+    [
+     273,
+     24
+    ],
+    [
+     273,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "127",
+     "text_layer": "Eastward, it is found across Asia to the Pacific; and also in Alaska, where it breeds up to 64° N. lat.",
+     "text": "Eastward, it is found across Asia to the Pacific; and also in Alaska, where it breeds up to 64° N. lat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up"
+   ],
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 274,
+   "page": "128",
+   "lines": [
+    [
+     274,
+     14
+    ],
+    [
+     274,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 274,
+     "page": "128",
+     "text_layer": "Breeding commences in the latter half of May; the nest being placed on the ground among herbage in meadows and corn-fields.",
+     "text": "Breeding commences in the latter half of May; the nest being placed on the ground among herbage in meadows and corn-fields.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n273/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n273/mode/1up"
+   ],
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 274,
+   "page": "128",
+   "lines": [
+    [
+     274,
+     16
+    ],
+    [
+     274,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 274,
+     "page": "128",
+     "text_layer": "It is composed of fine roots, grass and moss, lined with horsehair and a few feathers; the 4-6 eggs being yellowish-white, clouded with pale brown, and sometimes scrolled with black at the larger end: measurements 78 by \"56 in.",
+     "text": "It is composed of fine roots, grass and moss, lined with horsehair and a few feathers; the 4–6 eggs being yellowish-white, clouded with pale brown, and sometimes scrolled with black at the larger end: measurements ·78 by ·56 in.",
+     "differences": [
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      },
+      {
+       "text_layer": "78 by \"56 in",
+       "scan": "·78 by ·56 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n273/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n273/mode/1up"
+   ],
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 274,
+   "page": "128",
+   "lines": [
+    [
+     274,
+     19
+    ],
+    [
+     274,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 274,
+     "page": "128",
+     "text_layer": "The food consists of insects and their larvae; and the bird is very partial to small flies, in pursuit of which it may be seen strutting and fluttering within a few inches of the muzzles of grazing horses or cattle; whence the German name ' Kuh-stelze.'",
+     "text": "The food consists of insects and their larvæ; and the bird is very partial to small flies, in pursuit of which it may be seen strutting and fluttering within a few inches of the muzzles of grazing horses or cattle; whence the German name ‘Kuh-stelze.’",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      },
+      {
+       "text_layer": "' Kuh-stelze.'",
+       "scan": "‘Kuh-stelze.’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n273/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n273/mode/1up"
+   ],
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 274,
+   "page": "128",
+   "lines": [
+    [
+     274,
+     23
+    ],
+    [
+     274,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 274,
+     "page": "128",
+     "text_layer": "The call-note is a shrill chit-up.",
+     "text": "The call-note is a shrill chit-up.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n273/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n273/mode/1up"
+   ],
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 274,
+   "page": "128",
+   "lines": [
+    [
+     274,
+     32
+    ],
+    [
+     274,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 274,
+     "page": "128",
+     "text_layer": "wing 3*2 in.",
+     "text": "wing 3·2 in.",
+     "differences": [
+      {
+       "text_layer": "3*2",
+       "scan": "3·2"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n273/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n273/mode/1up"
+   ],
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "label": "Wing",
+   "value": "3·2",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "8.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 274,
+   "page": "128",
+   "lines": [
+    [
+     274,
+     32
+    ],
+    [
+     274,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 274,
+     "page": "128",
+     "text_layer": "Length 6 \"3 in.",
+     "text": "Length 6·3 in.",
+     "differences": [
+      {
+       "text_layer": "6 \"3",
+       "scan": "6·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n273/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n273/mode/1up"
+   ],
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "label": "Length",
+   "value": "6·3",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "16.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "vari1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 273,
+   "page": "127",
+   "lines": [
+    [
+     273,
+     25
+    ],
+    [
+     273,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "127",
+     "text_layer": "This Wagtail runs to varieties which are, in the opinion of some ornithologists, entitled to take rank as species",
+     "text": "This Wagtail runs to varieties which are, in the opinion of some ornithologists, entitled to take rank as species",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up"
+   ],
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "gould",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 273,
+   "page": "127",
+   "lines": [
+    [
+     273,
+     4
+    ],
+    [
+     273,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 273,
+     "page": "127",
+     "text_layer": "In 1832 it was pointed out by Gould that the Blue-headed Wagtail of the Continent was distinct from the Yellow Wagtail, which is a regular visitor to our islands",
+     "text": "In 1832 it was pointed out by Gould that the Blue-headed Wagtail of the Continent was distinct from the Yellow Wagtail, which is a regular visitor to our islands",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n272/mode/1up"
+   ],
+   "of": "of the Blue-headed Wagtail of the Continent, which the book holds distinct from the Yellow Wagtail that visits Britain",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "range4",
+     "nest1",
+     "range5",
+     "nest2",
+     "nest3",
+     "size1",
+     "voice2",
+     "number1",
+     "len",
+     "vari1",
+     "gould"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 273,
+   "parts": [
+    [
+     "In 1832 it was",
+     "22nd 1897."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 273,
+   "parts": [
+    [
+     "In Scotland it",
+     "in Shetland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 274,
+   "parts": [
+    [
+     "I have only room",
+     "at Penzance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 274,
+   "parts": [
+    [
+     "In the basin",
+     "M. paradoxa."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 274,
+   "parts": [
+    [
+     "The adult male",
+     "feet black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 274,
+   "parts": [
+    "Length 6 \"3 in.; wing 3*2 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "range4",
+  "nest1",
+  "range5",
+  "nest2",
+  "nest3",
+  "size1",
+  "voice2",
+  "number1",
+  "len",
+  "vari1",
+  "gould"
+ ]
+}

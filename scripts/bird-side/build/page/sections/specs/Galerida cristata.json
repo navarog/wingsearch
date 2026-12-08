@@ -1,0 +1,876 @@
+{
+ "bird": "Galerida cristata",
+ "slug": "crested-lark",
+ "name": "Crested Lark",
+ "sources": {
+  "wikipedia": "Crested_lark",
+  "wikidata": "Q26982"
+ },
+ "why": [
+  "The lead is the crest: the bird is named for it in English and in Latin, Wikipedia says it shows at all times, and the 1899 book puts it first among the bird’s marks. A child can check it on the picture.",
+  "Where the sources give numbers they are drawn: the bird’s height against its spread wings and the old book’s two measures, and the days from egg to first flight on one ruler. Sweden is the page’s then and now: the 1899 book has the lark resident there, the article has it gone in 1993, and the map shows both."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf445",
+  "alt": "An old black-and-white engraving of a bird standing on a wooden rail, seen from the side and facing left. It has a short pointed crest at the back of its head, dark streaks on its breast and a pale belly, and a leafy plant grows at the left end of the rail.",
+  "credit": "From Saunders, 1899, p. 253, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The crest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This lark is named for the crest on its head. The crest shows at all times, and still more when the bird sings or displays, for a mate or over territory.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book describes the crest as long, drooping and pointed.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its scientific name is Latin and names the crest twice: Galerida, from galerum, a cap, was what a crested lark was called, and cristata is “crested”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4",
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Height",
+       "stat": {
+        "id": "height",
+        "fig": "17",
+        "unit": "cm",
+        "as": "17 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "29–38",
+        "unit": "cm",
+        "as": "29 to 38 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "37–55",
+        "unit": "g",
+        "as": "37 and 55 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "height",
+        "label": "Its height"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Length, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "Wing, in the same book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number2"
+        }
+       }
+      ],
+      "note": "Wikipedia gives a height; the 1899 book measured a length, and one wing."
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It is roughly the size of a Eurasian skylark and looks very like one, but is shorter overall, with a bulkier head and body.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A small brown bird with a short tail. When it flies, its underwings look reddish. Male and female do not really differ; a young bird’s back is more spotted than an older one’s.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open, dry country is where this bird is common. It is often seen beside roads and in fields of cereals, and also on small sandy patches by docks, airfields and railways.",
+      "on": [
+       "wp:Distribution_and_habitat[14]/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book calls it abundant in Central and Southern Europe, especially on dry sandy soils, but nearly unknown in Corsica, Sardinia and Malta.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "grain",
+        "to": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Crested larks eat mostly plants: above all grains and seeds, with wheat, barley and oats among them. They eat insects too, especially beetles. Food is picked up off the ground or dug out.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1899 book says the young are fed on insects and their larvae, while seeds and grain are the main food. In snowy weather the lark may be seen looking through horse droppings.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "In the Middle East its appetite for grain often gets it seen as a destroyer of farm fields.",
+      "on": [
+       "wp:Distribution_and_habitat[14]/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "Three to five brown, finely speckled eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "4–5 in number",
+         "to": "4–5 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "hatch",
+        "fig": "11–12",
+        "unit": "days",
+        "as": "11–12 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Broods in a year",
+       "stat": {
+        "id": "broods",
+        "fig": "2",
+        "unit": "broods",
+        "as": "Two broods will usually",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "hatch",
+        "label": "Until the eggs hatch"
+       },
+       {
+        "label": "Chicks leave nest, aged",
+        "stat": {
+         "id": "leave",
+         "fig": "8",
+         "unit": "days",
+         "as": "about eight days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Chicks take flight, aged",
+        "stat": {
+         "id": "fly",
+         "fig": "15–16",
+         "unit": "days",
+         "as": "15–16 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Young larks are out of the nest some days before they fly."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest lies in a small hollow in the ground, often on waste land or at the edge of a town. It is untidy, built mainly of dead grass and roots.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book names a hoof-print as such a hollow, and has the nest at times on an old wall or even on the ridge of a low thatched shed.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are brown with fine speckles, like a Eurasian skylark’s. Both parents feed the young.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book has the eggs from greyish-white with brown and violet-grey spots to greenish-grey mottled with olive-brown. The sitting lasts a fortnight, it says, and the male takes part.",
+      "on": [
+       "nest3",
+       "nest4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and song",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "Its song is liquid and warbling. An 1899 book calls the male’s song short, flute-like and melodious, and writes the call-note as coo-hai.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "voice2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it sings",
+       "stat": {
+        "id": "singhigh",
+        "fig": "30–60",
+        "unit": "m",
+        "as": "roughly 30 to 60 m",
+        "on": [
+         "wp:Behaviour/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "sing2",
+      "say": "It sings on the wing, high in the sky, or else on the ground. The related Eurasian skylark does much the same, but also sings on its way up.",
+      "on": [
+       "wp:Behaviour/p1/s2",
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "sing2b",
+      "say": "An 1899 book has the male generally singing on the ground, though often during a short flight, and occasionally from a bush.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tame1",
+      "say": "An 1899 book calls it tame and easy to see: a bird of sandy roads, where it likes to dust itself, and a very fast runner. It is generally seen alone, or in pairs and family parties.",
+      "on": [
+       "habits1",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "SWE",
+       "RUS"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "it is resident in small numbers",
+       "to": "in Sweden and Russia"
+      }
+     },
+     {
+      "area": [
+       "su-DNK",
+       "DEU",
+       "su-NLD",
+       "BEL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "In Denmark, Northern Germany, Holland and Belgium",
+       "to": "it becomes more frequent"
+      }
+     },
+     {
+      "area": "su-FXX",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "in the north of France",
+       "to": "it is fairly common"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "just across the Channel",
+       "to": "even in the south of England"
+      },
+      "why": "two towns and a cape of the coast across the Channel, which no area of the map’s set names; and of the south of England the book says only that proved specimens were seldom got: a straggler there"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "in Central and Southern Europe",
+       "to": "it is nearly unknown"
+      },
+      "why": "Central Europe is no area of the map’s set, and its area Southern Europe holds Corsica, Sardinia and Malta, where the book says the bird is nearly unknown; an area is filled whole or not at all"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range4",
+       "from": "It is numerous in North Africa",
+       "to": "It is numerous in North Africa"
+      },
+      "why": "a part of a continent, told by a direction (“North”), and not a land by its own name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "as far south as Senegal on the west",
+       "to": "as far south as Senegal on the west"
+      },
+      "why": "a limit (“as far south as”): the book says how far south the bird goes"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range5",
+       "from": "range eastward from Morocco",
+       "to": "Northern China"
+      },
+      "why": "a direction and the ends of a stretch (“eastward from … to …”), not places of their own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Russia is filled whole, though the book has the bird there only as far north as 60°. Sweden, which the book names beside Russia and the legend lists with it under “All year”, is marked “Not here” on the map, for a word of Wikipedia’s. Germany is filled whole for “Northern Germany”, and the main part of France for “the north of France”. North Africa, where the book calls the bird numerous, is among the places named in the book and not drawn.",
+    "on": [
+     "range2",
+     "range3",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "SWE",
+     "kind": "not-here",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat[14]/p1/s3",
+      "from": "Sweden"
+     }
+    },
+    {
+     "area": "CHN",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat[14]/p1/s1",
+      "from": "north-eastern China"
+     }
+    },
+    {
+     "area": "IND",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat[14]/p1/s1",
+      "from": "eastern India"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for China and India, which a sentence of Wikipedia’s names as ends of the range. Another puts Sweden under “Not here”: the lark was gone from it in 1993. Africa is not filled at all, nor are Portugal, the other end in the first line below, and much of the land between the ends.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw3",
+     "mapw4",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range takes in most of temperate Eurasia: Portugal is at one end, eastern India and the north-east of China at the other. In Africa it reaches south to Niger.",
+      "on": [
+       "wp:Distribution_and_habitat[14]/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It does not migrate. It breeds as near to Great Britain as northern France, yet Britain sees it only as a vagrant, and very rarely.",
+      "on": [
+       "wp:Distribution_and_habitat[14]/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1899 book said much the same: tolerably common just across the Channel, yet proved specimens had seldom been got, even in the south of England.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Estimates of the world’s mature crested larks run from 22 million to 91.2 million. For Europe they lie closer together: 3.6 to 7.6 million breeding pairs.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Europe its numbers have fallen overall since 1982, and so the species is assumed to be falling worldwide.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Some countries of Europe have lost it. An 1899 book knew it as a resident of Sweden, in small numbers; six birds were reported there in 1992, and in 1993 it was gone. Switzerland (in the 1980s), Luxembourg (1973) and Norway (1972) are among the others.",
+      "on": [
+       "wp:Distribution_and_habitat[14]/p1/s3",
+       "wp:Distribution_and_habitat[14]/p1/s4",
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "To Francis of Assisi this lark had a special meaning. He saw likenesses between the bird and the Friars Minor’s way of life: feathers and hood plain and the colour of earth, humility, and time given to song.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The writer of an 1899 book saw one glide under a slowly walking horse rather than take wing.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described the species in 1758. Until 1821 its genus was Alauda; then the German naturalist Friedrich Boie gave it a new one, Galerida.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Scientists recognise 35 subspecies. Sometimes one of them, G. c. macrorhyncha, is counted as a species of its own: the Maghreb lark.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Subspecies/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "An 1899 book says that nearer the desert the bird is generally sandier in tint, and that such differences had led to the making of at least thirty species and subspecies.",
+      "on": [
+       "range4",
+       "range5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article writes the song out in syllables, in two ways.",
+   "on": [
+    "wp:Behaviour/p1/s1"
+   ],
+   "why": "they would be Wikipedia’s own words, and the page’s allowance of 46 is spent on the figures and the map; the 1899 book’s call-note is shown instead"
+  },
+  {
+   "say": "Its way of flying is given as a case of wave-like movement.",
+   "on": [
+    "wp:Behaviour/p1/s4"
+   ],
+   "why": "a term of science that the page cannot explain from its sources"
+  },
+  {
+   "say": "It is much like the Thekla lark; bill, streaks and the colour under the wing tell the two apart.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "a comparison for birdwatchers, and it needs a second species explained"
+  },
+  {
+   "say": "The article calls its feathers downy, sparse and whitish to look at.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "it is not clear which feathers are meant, and the sentence before it has a brown bird; told in the doubts"
+  },
+  {
+   "say": "The tail’s outer feathers are light brown.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; the line on its look keeps the short tail"
+  },
+  {
+   "say": "One writer advised that the larks of two genera, Galerida among them, be put into Alauda again.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ],
+   "why": "a matter of classification, not for a child of ten; the year the sentence gives is told in the doubts"
+  },
+  {
+   "say": "Linnaeus’s description stands in the tenth edition of his Systema Naturae.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "the page ran long; the year is kept"
+  },
+  {
+   "say": "In the Maghreb, larks of dry country in Tunisia and Morocco have longer bills than those nearer the coast, and their genes differ too.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s6",
+    "wp:Taxonomy_and_systematics/p1/s7"
+   ],
+   "why": "the page ran long; the 1899 book’s line on birds near the desert says a part of it"
+  },
+  {
+   "say": "Studies of genes do not agree on whether the Maghreb lark is a species of its own.",
+   "on": [
+    "wp:Subspecies/p2/s2"
+   ],
+   "why": "hard for a child of ten; the line on the Maghreb lark keeps its “sometimes”"
+  },
+  {
+   "say": "An 1899 book heads its account “The Crested Lark” and gives the scientific name as Alauda cristata, Linnaeus.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the page passed 60 statements; the line on the genus says that Alauda was its genus once"
+  },
+  {
+   "say": "An 1899 book puts its smaller measures down to a short tail and short wings, and calls it rather more bulky than the Sky-Lark.",
+   "on": [
+    "size1"
+   ],
+   "why": "the page passed 60 statements; the article’s line says shorter and bulkier too"
+  },
+  {
+   "say": "An 1899 book: the nest is often begun early in March, among herbage too, and is made of dry grass and roots.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the page ran long; the article’s line names the same stuff"
+  },
+  {
+   "say": "An 1899 book lists more marks: a large first quill, no white in the tail, whose feathers are tawny brown and black, and an orange-tawny underwing.",
+   "on": [
+    "look1"
+   ],
+   "why": "feather terms a child would not know; the article’s reddish underwing is shown"
+  },
+  {
+   "say": "An 1899 book gives the size of an egg in inches.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the measure is no number of the proved data and would stand in inches; the page ran long"
+  },
+  {
+   "say": "Europe’s crested larks are also given as a count of single birds, twice the count of pairs.",
+   "on": [
+    "wp:Status/p1/s3"
+   ],
+   "why": "the pairs say the same"
+  },
+  {
+   "say": "As a rule the young are out of the nest before they can fly, and start to look for food themselves.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2"
+   ],
+   "why": "the ruler of days under Nesting shows it with its figures"
+  },
+  {
+   "say": "An 1899 book: it thrives best in warm countries yet bears cold well, though snow gets in the way of its living; and it is not a sociable bird.",
+   "on": [
+    "range2",
+    "voice1"
+   ],
+   "why": "the page ran long; the snowy weather stands under Food, and how many are seen together under Behaviour"
+  },
+  {
+   "say": "An 1899 book: sometimes the birds near the desert are also larger, with more bill.",
+   "on": [
+    "range4"
+   ],
+   "why": "the page ran long; the line under Its names keeps the sandier tint"
+  },
+  {
+   "say": "An 1899 book: a hoof-print in dry ground can hold the nest.",
+   "on": [
+    "nest2"
+   ],
+   "why": "weighed as a third fun fact; it stands under Nesting, and a fact is not said twice"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The size: Wikipedia gives 17 cm and calls it a height; the 1899 book gives a length of 7 inches, which is 17.8 cm. The two are not the same measure; both are shown, each under its own name, and a line under the ruler says so.",
+  "The wingspan: Wikipedia’s 29 to 38 cm stands alone; the card prints 34, which lies inside it. The book’s 4·2 inches is one wing, and is shown as that.",
+  "The clutch: Wikipedia has three to five eggs, the 1899 book 4–5. Both are shown. Wikidata’s “litter size” is 3.9, a number with a fraction: by its look a mean, and not shown.",
+  "Days on the eggs: Wikipedia has 11–12 days, the 1899 book a fortnight; both are shown. Wikidata’s 12 days rests on a work that this site links and never copies, and is not shown.",
+  "The eggs’ colour: Wikipedia calls them brown and finely speckled, the 1899 book greyish-white to greenish-grey with darker marks. Both are shown, the book’s in the smaller line.",
+  "Where it sings: Wikipedia has it singing in flight high up, or on the ground; the 1899 book has the male generally on the ground, often in a short flight. Both are shown.",
+  "The article’s fourth sentence on the bird’s look speaks of downy, sparse, whitish feathers; the sentence before it has a brown bird. The page keeps to the brown bird and does not use the other.",
+  "The article dates one writer’s advice on the genus to 1865; the year looks odd beside the other dates of that paragraph, and the page does not use the sentence.",
+  "Sweden: the 1899 book has the lark resident there in small numbers; the article has it gone from Sweden in 1993. The map fills Sweden for the book’s words and then leaves it plain (“Not here”) for the article’s sentence; the last line of Conservation tells both.",
+  "The map, Sweden and Russia: the book’s words name the two lands and a northern limit of 60°. The page reads the limit as a latitude inside two lands where the bird is resident, and the book’s fill takes both whole, all of Russia to the Pacific included. Sweden is then left plain for the article’s sentence (“Not here”), so of the two the map as drawn fills Russia alone. The line under the legend says so: Russia filled whole, Sweden marked “Not here”. A wording with “left plain” was doubted by a second reader, who is given the legend with Sweden under both kinds and not what “Not here” does on the map; the line keeps to the legend’s own word.",
+  "The map, Central and Southern Europe: not drawn. The set has no Central Europe, and its Southern Europe holds the three islands the book takes out. So Spain, Italy and the Balkans, where the book calls the bird abundant, stay plain; the line under the map says that much land stays plain. A request asks for a ruling.",
+  "The map, North Africa: not drawn, and so no land of Africa is filled. A first fill of the set’s Northern Africa was doubted by a second reader: that area also holds Sudan, which the book’s North Africa may not cover, and no smaller area has the name. Senegal, Morocco, Abyssinia, Arabia and Northern China are named by the book only as limits and are not filled from it. A request asks for a ruling.",
+  "The map, the places from Wikipedia: China and India are named by one sentence as ends of the breeding range (clause “end”); China joins the filled Russia, India joins China. Portugal and Niger, the other two ends, would each stand apart from every fill and are left plain. Each land is filled whole, though the sentence says eastern India and the north-east of China. A fill of Morocco and Tunisia, for the sentence on the bills of the larks there, was doubted by a second reader (the sentence speaks of bills, not of where the bird lives) and taken out.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. Two more sentences of the article say the bird is gone from single countries of Europe; they name no Red List status and are told in the last line of Conservation.",
+  "The subspecies: the article counts 35; the 1899 book speaks of at least thirty species and subspecies that had been made of the bird, and its word for the making suggests it thought little of them. Both are shown under Its names.",
+  "Counts of birds: the world’s and Europe’s estimates are in millions, and the build’s rulers end at one million; they are said in a line. A request is written.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The lead: the crest is taken as what the bird is known for. Its tameness on roads and its standing still through the year were weighed and stand under Behaviour and Range.",
+  "Length: 58 statements and about 1,260 words on the face, above the guide’s aim. The map’s legend quotes the book at length and its two lines have much to explain: the Range alone has some 280 words. The cuts made for length are among the candidates.",
+  "Mended on 7 Dec 2026 for the owner’s ruling of that day: a land of Europe is drawn as its main part where the source speaks of the bird in Europe. The book’s Holland is drawn as the main part of the Netherlands; the islands in the Caribbean are no longer filled. Denmark has no far part and stays the whole land of the set.",
+  "Second pass of 7 Dec 2026 (the three rulings of that day): Denmark, which the book names first of four lands where the bird becomes more frequent, is drawn as its main part (a land of Europe is drawn as its main part where the source speaks of the bird in Europe); Bornholm, which the set has apart, is no longer filled."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat[14]/p1/s3",
+   "why": "it tells that the bird is gone from Sweden since 1993: the loss of one country, no Red List status and no year of one; the last line of Conservation tells it"
+  },
+  {
+   "on": "wp:Distribution_and_habitat[14]/p1/s4",
+   "why": "it tells that the bird is gone from more countries of Europe, with the years: no Red List status and no year of one; the last line of Conservation tells it"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The print has Iynx with a capital I, as the words.",
+   "words": "1003. Iynx torquilla. The Common Wryneck."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in 7·5, 2·8, 3·4, ·8, ·85.",
+   "words": "Length 7·5; tail 2·8; wing 3·4; tarsus ·8; bill from gape ·85."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The print itself has 'vistor' (six letters, no second i), and the words give the same. Dots of i missing in 'Distribution' and 'India'.",
+   "words": "A winter vistor to the plains of India and Burma, extending south to Madras (Jerdon) and Belgaum (Butler), and in Burma to Pegu (Oates) and Karennee (Wardlaw Ramsay, Fea)."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Not recorded from the Malabar coast, Ceylon, nor Tenasserim."
+  },
+  "summer-1": {
+   "same": true,
+   "words": "Found in summer in Kashmir and Gilgit."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Outside of India the Wryneck is found in summer throughout the greater part of Europe, Central and Northern Asia, and in winter in parts of Africa."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "The Wryneck is generally seen on low trees or bushes or in high grass."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It feeds on various insects, chiefly ants, which it sometimes captures on the ground."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Dot of i missing in 'plaintive'.",
+   "words": "It has a peculiar plaintive call."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "It but rarely climbs trees like a Woodpecker, pressing its tail against the bark, though it has been seen to do so."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Dot of i missing in 'twisting'.",
+   "words": "The name is derived from a habit it has of twisting its head round."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "It has not been known to breed in the plains of India, but Brooks and Stoliczka have found it nesting in Kashmir."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The eggs are laid in Europe about May in a hole not always made by the bird, often in a lime-tree."
+  },
+  "lined-1": {
+   "same": true,
+   "words": "The hole is not lined."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Raised points in ·81 and ·64.",
+   "words": "The eggs are white, 7 to 12 in number, and measure about ·81 by ·64."
+  },
+  "cap21-1": {
+   "same": true,
+   "note": "The italic 'torquilla' is worn: u and i run together and the i has no dot; read as torquilla. No full stop is visible after it in the cut-out.",
+   "words": "Fig. 21.—Head of I. torquilla"
+  }
+ }
+}

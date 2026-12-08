@@ -1,0 +1,25 @@
+{
+ "bird": "Tetrax tetrax",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf811",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two birds on open ground with tufts of grass. The nearer one stands upright on long legs and has a dark neck crossed by two pale bands; the one behind crouches low and is finely mottled all over.",
+   "agrees": true,
+   "remark": "The figure is a wood engraving printed in black of two birds on bare ground with grass tufts: the nearer stands upright on long scaly legs with a black neck carrying a white V-shaped band above and a broad white band below, and the farther one is low and horizontal behind it, neck stretched forward to the right, finely freckled on head, neck and body with no neck bands. Everything the line says can be seen; the hind bird is on its feet (one foot and a slanting shank show behind the front bird's legs), stooping rather than sitting, which I take as within 'crouches low'. It leaves out that the upright bird's head is turned to the left while the other faces right, its finely barred back and wing and plain pale underparts, the distant hills and bushes in the background, and that there is no lettering on the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf811",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 525, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head OTIDIDAE (with the AE ligature) and the number 525, the middle 2 set small and slightly raised but plainly a 2; the figure fills the upper part of the page, above the heading THE LITTLE BUSTARD and the text. I searched all four quarters, most closely the grass and ground along the lower edge and in the corners, and found only engraved strokes for grass, stones and shadow: no name, initials or monogram that I could read. The author Saunders and the year 1899 are printed nowhere on these pictures, so that part cannot be judged from them; the rest agrees.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

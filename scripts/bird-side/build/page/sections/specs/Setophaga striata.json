@@ -1,0 +1,876 @@
+{
+ "bird": "Setophaga striata",
+ "slug": "blackpoll-warbler",
+ "name": "Blackpoll Warbler",
+ "sources": {
+  "wikipedia": "Blackpoll_warbler",
+  "wikidata": "Q27075924"
+ },
+ "why": [
+  "The lead is the fall flight over the Atlantic: the article opens with it and gives it a section of its own, with more numbers than for anything else about the bird. A child can hold on to one picture: a bird as light as a pen, in the air for days.",
+  "The article gives three averages for that flight, so the page opens with a ruler that sets them side by side and says that they differ. A second ruler shows what the bird weighs, on an average day and when it sets off. Range has the map: the winter land from the 1903 book, the breeding lands from one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The ocean flight",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In fall this warbler flies south over open water without a stop. Its goal is the Greater Antilles and South America’s north-eastern coasts. For a songbird that migrates, this is among the longest flights over water without a stop ever put on record.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The flight, on average",
+        "stat": {
+         "id": "dist",
+         "fig": "2,500",
+         "unit": "km",
+         "as": "averaging 2,500 km",
+         "on": [
+          "wp:lead/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "The route over water, on average",
+        "stat": {
+         "id": "route",
+         "fig": "3,000",
+         "unit": "km",
+         "as": "averages 3,000 km",
+         "on": [
+          "wp:Migration/p2/s9"
+         ]
+        }
+       },
+       {
+        "label": "Proven with a geolocator, on average",
+        "other": true,
+        "stat": {
+         "id": "tracked",
+         "fig": "2,540",
+         "unit": "km",
+         "as": "an average of 2540 km",
+         "on": [
+          "wp:Migration/p3/s1"
+         ]
+        }
+       }
+      ],
+      "note": "The three averages are all Wikipedia’s, and they do not agree."
+     }
+    },
+    {
+     "line": {
+      "id": "time1",
+      "say": "The route calls for about 72 to 88 hours of flying, possibly without a stop. With a tiny geolocator, biologists proved non-stop flights of 62 hours on average, and of up to 3 days; that works out at about 41 km/h.",
+      "on": [
+       "wp:Migration/p2/s9",
+       "wp:Migration/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "ready1",
+      "say": "To manage it, the bird nearly doubles its body weight at its staging areas beforehand. It also makes use of a shift in the usual wind direction, which steers it towards its goal.",
+      "on": [
+       "wp:Migration/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "ready1b",
+      "say": "On the way south over the Atlantic, each hour of flying burns 0.08 g of its fat.",
+      "on": [
+       "wp:Migration/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12.5–15",
+        "unit": "cm",
+        "as": "12.5 to 15 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "20–25",
+        "unit": "cm",
+        "as": "20 to 25 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "mass",
+        "fig": "9.7–21",
+        "unit": "g",
+        "as": "9.7 to 21 g",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "mass",
+        "label": "What a blackpoll can weigh",
+        "kind": "span"
+       },
+       {
+        "label": "An average bird",
+        "stat": {
+         "id": "avg",
+         "fig": "12–15",
+         "unit": "g",
+         "as": "between 12 and 15 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "What it can weigh on leaving the United States",
+        "other": true,
+        "stat": {
+         "id": "leaving",
+         "fig": "20",
+         "unit": "g",
+         "as": "more than 20 g",
+         "on": [
+          "wp:Migration/p2/s11"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "By the time it reaches South America it can have lost 4 grams or more."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male in summer has a black crown, a white face and a brown back streaked with dark. His underparts are white, streaked with black, and he shows two white wing bars.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An adult female is essentially a washed-out copy of the summer male: she lacks his strong head pattern, and her crown and face are shades of grey.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The species also stands out by its bright orangish-pink legs.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in coniferous woods, above all where spruce trees grow.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "No other warbler breeds as near to the tundra.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In the southern part of where it breeds, the higher parts of mountains are where it can be found, in woodland or brushy places.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Foraging_and_diet/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Foraging_and_diet/p1/s4",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Foraging_and_diet/p1/s6",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly insects. It seems to be far from choosy: it preys on a great many kinds of insects, grown ones and larvae, and on spiders.",
+      "on": [
+       "wp:Foraging_and_diet/p1/s2",
+       "wp:Foraging_and_diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Insects recorded as its prey include ants, aphids, gnats, lice, mosquitoes, termites, sawflies, locusts, cankerworms and webworms.",
+      "on": [
+       "wp:Foraging_and_diet/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food3",
+      "say": "In winter, and while it migrates, it will choose berries.",
+      "on": [
+       "wp:Foraging_and_diet/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "3–5 eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       },
+       "whose": "Rarely as many as 9.",
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 5",
+         "to": "eggs 5"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "12",
+        "unit": "days",
+        "as": "around 12 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is shaped like a cup. It is commonly built fairly low down in a conifer.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has it nest low in spruce-trees and other evergreens, sometimes on the ground, and line the nest with feathers in high latitudes.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book describes the eggs: white with a creamy or buff tinge, and dotted, spotted or blotched in very varied ways with shades of brown, grey and blackish.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "At only 10 days old, and not yet able to fly well, the young are out of the nest. In all, the parents feed their young for around two weeks.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "A mated female usually starts a second nest right away, and leaves the care of the fledged young to her mate.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "For a warbler it is fairly large, and yet fairly easy to miss: it forages in a rather inactive way and tends to perch in thick leaves near the canopy.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "People hear it more often than they see it, even though few known songs are pitched as high as this one.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "The song is simple: high “tsi” notes, repeated. The calls are thin “sits”.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s3",
+       "wp:Behavior_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mig1",
+      "say": "No other New World warbler migrates as far. That is likely why it is among the later warblers of spring: it travels overland through North America at some time between early May and the middle of June.",
+      "on": [
+       "wp:Migration/p1/s4",
+       "wp:Migration/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "mig1b",
+      "say": "A 1903 book says it migrates late in spring and brings up the rear-guard of the warbler hosts: once the black-polls come in force, the collecting season is about over.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-south-america",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Winters extralimital, in S. America",
+       "to": "Winters extralimital, in S. America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "N. Am., excepting Western and most of Middle Province",
+       "to": "N. Am., excepting Western and most of Middle Province"
+      },
+      "why": "the book takes the Western Province and most of the Middle Province out of the continent, and no area of the map’s set stands for those: the continent filled whole would hold lands the book sets apart"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "N. to the Arctic Ocean, Greenland, Alaska",
+       "to": "W. to Montana and Colorado"
+      },
+      "why": "limits (“N. to”, “W. to”): the book says how far north and how far west it goes, not that it fills those lands"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "Breeds from northern New England and Michigan and mountainous parts of New York",
+       "to": "Breeds from northern New England and Michigan and mountainous parts of New York"
+      },
+      "why": "a limit (“from”): the book says where the breeding range begins, not that it fills those lands; and no area of the map’s set is named New England"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "South America is filled whole, as “Winters”. The book’s “N. Am.” is not drawn: the book takes the Western Province and most of the Middle Province out of it, and the map has no areas for those. Greenland, Alaska, Montana and Colorado are limits in the book, and New England, Michigan and New York are where it has the breeding begin; none of them is drawn for the book’s words.",
+    "on": [
+     "range1",
+     "range2",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "US-NY",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s4",
+      "from": "New York"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The winter land, South America, is filled from a book of 1903; the rest of the book’s range, in the third line below, is not drawn for its words. Canada, Alaska and New York are filled as “Breeds” for a sentence of Wikipedia’s. Each land is filled whole, though the lines below name less: most of Canada, New York’s Adirondack Mountains, northern South America. New England, Virginia and the Antilles are not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding forests lie in the north of North America. They start in Alaska, take in most of Canada, and reach the north-eastern United States: New England and New York’s Adirondack Mountains.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In fall the birds gather in the north-eastern United States, as far south as Virginia, from the middle of August on. Part of their route then crosses the Atlantic Ocean and ends in the Antilles, Greater and Lesser, or in northern South America.",
+      "on": [
+       "wp:Migration/p2/s1",
+       "wp:Migration/p2/s2",
+       "wp:Migration/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book gives its range as North America except the Western Province and most of the Middle Province; north to the Arctic Ocean, Greenland and Alaska; west to Montana and Colorado. It has the bird winter in South America.",
+      "on": [
+       "range1",
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Double broods are common, and nests suffer little from predators and parasites. Together this makes the species highly productive each year.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Not every bird gets through the journey. Some fail, and often those are birds whose body weight is lower.",
+      "on": [
+       "wp:Migration/p2/s11",
+       "wp:Migration/p2/s12",
+       "wp:Migration/p2/s13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "This fairly small bird gets to weigh as much as a ballpoint pen.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 2013 a tiny geolocator, 0.5 g with its harness, rode on the back of each of 37 blackpolls of Nova Scotia and Vermont. In 2014 the scientists got five of the 37 back.",
+      "on": [
+       "wp:Migration/p3/s1",
+       "wp:Migration/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Count the kilometres flown for each gram of body weight, and only one bird in the comparison might beat the blackpoll: the ruby-throated hummingbird.",
+      "on": [
+       "wp:Migration/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Reinhold Forster, a German naturalist, formally described the bird in 1772. The specimens he worked from were collected close to the Severn River, which is on Hudson Bay’s west coast in Ontario, Canada.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Forster named it Muscicapa striata. “Striata” is Latin for “striated”; a 1903 book gives it as “striped”.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus today is Setophaga, a name made of two Ancient Greek parts that mean “moth” and “-eating”.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "During fall migration its plumage looks so much like the bay-breasted warbler’s that the two are sometimes called “baypoll warblers” together.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives an adult weight of 12.3 g.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "it lies inside the article’s span for an average bird, which the weight ruler shows; the page ran long"
+  },
+  {
+   "say": "A 1903 book measures it: length 5.25–5.75, extent 8.75–9.30.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit (the book measures in inches by habit), so the figures cannot stand on the page as a size; told in the doubts"
+  },
+  {
+   "say": "Summer also finds it on wooded islands along the coasts of the Maritime Provinces and of Maine.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the page ran long; the sentence says summer, not breeding, so Maine is not filled on the map either"
+  },
+  {
+   "say": "Its breeding range reaches the taiga; farther north it has been reported all through the boreal conifer forest.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "two hard words for a child of ten; the line on the tundra says how far north it goes"
+  },
+  {
+   "say": "Outside the breeding season the head is greenish, the upperparts greenish with dark streaks and the breast yellowish; the wing bars stay.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "Size and look has four tiles; the fall look is told under Its names, with the bay-breasted warbler"
+  },
+  {
+   "say": "A rare vagrant in western Europe, and yet among the more frequent passerines to wander over the Atlantic.",
+   "on": [
+    "wp:lead/p1/s7"
+   ],
+   "why": "the page ran long, and “vagrant” and “passerine” both need explaining"
+  },
+  {
+   "say": "Some come down on Bermuda and then go on; stops on islands show which ways the birds take.",
+   "on": [
+    "wp:Migration/p2/s6",
+    "wp:Migration/p2/s12"
+   ],
+   "why": "the page ran long; the lead keeps to the flight without a stop"
+  },
+  {
+   "say": "In autumn it is common north of Cape Hatteras in North Carolina and rare south of it.",
+   "on": [
+    "wp:Migration/p2/s4"
+   ],
+   "why": "the page ran long; Range names Virginia as the southern end of the gathering"
+  },
+  {
+   "say": "More than twenty-five scientific studies have looked at the flight over the ocean.",
+   "on": [
+    "wp:Migration/p1/s1"
+   ],
+   "why": "a count of studies, not a fact about the bird"
+  },
+  {
+   "say": "Nobody knows whether it feeds on insects during the flight.",
+   "on": [
+    "wp:Migration/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It travels at about 43 km/h; four tracked birds flew at 10.7 to 13.4 metres a second.",
+   "on": [
+    "wp:Migration/p2/s10",
+    "wp:Migration/p3/s3"
+   ],
+   "why": "a third and a fourth speed beside the one the lead gives; told in the doubts"
+  },
+  {
+   "say": "The tracking study found the spring way over land and the fall way over water to be very different.",
+   "on": [
+    "wp:Migration/p3/s4"
+   ],
+   "why": "the lines on spring and on fall already show it"
+  },
+  {
+   "say": "Some have suggested that it may specialise in the spruce budworm, but the numbers of the two do not plainly move together.",
+   "on": [
+    "wp:Foraging_and_diet/p1/s5"
+   ],
+   "why": "a suggestion that the same sentence takes back"
+  },
+  {
+   "say": "It feeds in a deliberate way, with a little flitting, hovering or hawking now and then; often it forages high up in trees.",
+   "on": [
+    "wp:Foraging_and_diet/p1/s1",
+    "wp:Foraging_and_diet/p1/s7"
+   ],
+   "why": "the page ran long; Behaviour has the inactive way of foraging"
+  },
+  {
+   "say": "Wing, tail, bill and leg bone are given as measures of their own.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "measures for a bird in the hand, not for a child of ten"
+  },
+  {
+   "say": "It has no subspecies; William Swainson, an English naturalist, set up the genus in 1827.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "Its names has four tiles already"
+  },
+  {
+   "say": "As a migrant it is common over much of North America.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "the page ran long; Range keeps to where it breeds and where it goes in fall"
+  },
+  {
+   "say": "Its spring migration is at its height late in May; by then most warblers are on the grounds where they breed.",
+   "on": [
+    "wp:Migration/p1/s6"
+   ],
+   "why": "the line on the late spring migration and the 1903 book under it say as much"
+  },
+  {
+   "say": "A 1903 book calls the adult male’s whole crown pure glossy black.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s line on the summer male has the black crown; the page ran long"
+  },
+  {
+   "say": "The tracker kept a record of light levels, from which a bird’s place could be estimated.",
+   "on": [
+    "wp:Migration/p3/s2"
+   ],
+   "why": "the page ran long; the fun fact keeps to the count of birds"
+  },
+  {
+   "say": "The hummingbird’s estimate is around 210–280 km for a gram, the blackpoll’s 233.",
+   "on": [
+    "wp:Migration/p3/s5"
+   ],
+   "why": "a unit that needs explaining; the fun fact says it in words"
+  },
+  {
+   "say": "A 1903 book writes its name “Black-poll Warbler”; the genus was formerly Dendroica.",
+   "on": [
+    "H:s",
+    "wp:Description/p1/s2"
+   ],
+   "why": "Its names has four tiles already"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nothreats",
+   "what": "threats",
+   "none": "whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Blackpoll warbler”, the revision of 17 October 2026: no sentence says whether its numbers rise or fall; one speaks of population trends without saying which way they go. Of dangers the article has those of the flight: some birds do not make it, and fatal obstacles and nocturnal accidents are named among the sources of data. Wikidata, item Q27075924, as it stood on 3 October 2026: the status alone. Coues, 1903, vol. 1, p. 326: nothing on it."
+  }
+ ],
+ "doubts": [
+  "The flight’s length: the article gives three averages. Its opening has 2,500 km; the part on migration has 3,000 km for the route over water; the tracking study has 2,540 km (between 2,270 and 2,770). All three stand on one ruler, and the line under it says that they do not agree.",
+  "The flight’s time and speed: one sentence has about 72 to 88 hours, the tracking study 62 hours on average and up to 3 days, which it turns into about 41 km/h. Two more speeds stand in the article (about 43 km/h; 10.7 to 13.4 metres a second for four tracked birds) and are not shown. The 62 hours are written with “h” in the article, a unit word the generator does not know, so they stand in a line and not as a figure.",
+  "The sentence wp:Migration/p3/s1 is two sentences of the article that the reader tool did not cut apart (the first ends with “km/h.”): the tracked flight, and the 37 birds of 2013. Lines that rest on either cite that one place.",
+  "The weight: the article’s span is 9.7 to 21 g, with an average bird at 12 to 15 g; Wikidata’s adult weight of 12.3 g (its source is a paper on avian body sizes) lies inside that and is not shown. More than 20 g is said of birds leaving the United States.",
+  "The wingspan: the article’s 20 to 25 cm stands alone. The card prints 22 cm (not shown). The 1903 book’s length and extent (5.25–5.75 and 8.75–9.30) come without a unit in the passage; they are inches by the book’s habit, which would be about 13.3–14.6 cm and 22.2–23.6 cm, inside the article’s spans, but the page does not show a figure whose unit its passage does not name.",
+  "The clutch: the article has 3–5 eggs, rarely up to 9; the 1903 book says “eggs 5”. Both are shown.",
+  "The nest: the article has it commonly low in a conifer; the 1903 book adds that it is sometimes on the ground. Both are shown, the book’s named as the book’s.",
+  "The map, North America: the book’s “N. Am.” is not drawn. The book takes the Western Province and most of the Middle Province out of it, and the map’s set has no area for either, so the continent filled whole (Mexico, Central America and the West Indies with it) would hold lands the book sets apart. The breeding lands are drawn from the article instead.",
+  "The map, the book’s limits: Greenland, Alaska, Montana and Colorado stand after “N. to” and “W. to” and are not filled for the book’s words. New England, Michigan and New York stand after “Breeds from”: read as where the breeding range begins, a limit, and not filled for the book’s words either. Michigan is so on no fill at all; the article does not name it.",
+  "The map, South America: filled whole as “Winters” for the book’s words. The article names only the continent’s north-eastern coasts and its north as where the fall flight ends, and the Antilles, Greater and Lesser, which no area of the map’s set names. The line under the map says so.",
+  "The map, the places from the article: Canada (“most of”, clause “part”), Alaska (“from”, clause “end”; it joins Canada) and New York (its Adirondack Mountains, clause “part”) are filled as “Breeds” for one sentence of the article’s opening. New England, named there too, is not filled: the set has its six states but no area of that name, and the sentence does not say which of them. Maine, where another sentence has the bird spend its summers on coastal islands, is not filled: the sentence does not say that it breeds there.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box gives the same category, without a year. The page can say nothing of why the bird is near threatened: the article does not say whether its numbers rise or fall, and the note in the sources says so. A first wording of that note also said that no threat was found; a second reader pointed to the fatal obstacles and the accidents at night that the article names as sources of data, so the note keeps to the numbers.",
+  "Conservation: beside the status the part has what the article says of how many young the species raises and of birds lost on the flight. Neither is said by the article to be a reason for the status, and the page does not join them to it.",
+  "The picture: the book’s heading names a figure (Fig. 181), but the packet sets none for this bird, so the page has no picture.",
+  "The Greek letters of the article’s sentence on the genus name are not shown; the page gives the two meanings only.",
+  "The lead says “songbird that migrates” for the article’s migratory songbird, and “put on record” for recorded; “fall” is the article’s word for the season.",
+  "Length: 60 statements, the upper end of the guide’s aim; the map with its legend takes eight of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

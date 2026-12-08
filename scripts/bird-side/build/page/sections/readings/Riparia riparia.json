@@ -1,0 +1,1322 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Riparia riparia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A sand martin’s nest lies at the far end of a tunnel bored into sand or gravel. Some tunnels are only a few inches long; others reach three or four feet.",
+   "key_sha256": "b9805705857b596e3fa34492c025eaaa7af30b836a16cf6e07bf3abd58e68dff",
+   "note": "Matches 'at the end […].'",
+   "rests_on": [
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sociable nester. From a dozen pairs to many hundred nest close to each other, depending on how much room there is.",
+   "key_sha256": "7982713b136bf7a2b3d200ace3eeb9079287624e6a5dcf750c2934ba8b4d1f35",
+   "note": "Matches 'sociable in its […].'",
+   "rests_on": [
+    "wp:Ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the nest is generally made in a bank: a natural one, such as an earth-cliff by a river or a lake, or a man-made one, such as a railway cutting, a sandpit or a gravel quarry.",
+   "key_sha256": "44be624eeea8180f6da75f709bcd2b57610afe47cd4c16d4fa68bd8a790f3fb8",
+   "note": "Saunders' 1899 Manual says 'generally in banks—whether natural, such as earth-cliffs ... by the sides of rivers and lakes, or artificial, such as railway-cuttings, sandpits and gravel quarries.' Leaving out the chalk-holes and the sawdust is no fault.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is brown, below it is white, and a narrow band of brown crosses its breast. Its bill is black and its legs are brown.",
+   "key_sha256": "a25da5ed1bde5d8188f738fad4c3a712c4a6029b585a099cbc3fbc55e0ce7a09",
+   "note": "Matches 'brown above, white […].'",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The upper bird in the old picture is a young one, the 1899 book says: the feathers of its upper parts are tipped with dull white, and its under parts are tinged with buff.",
+   "key_sha256": "149a9963bd06cea2aa84af6a9be821333913bef43f47110a24ca0ea38e0a7695",
+   "note": "Matches 'The young bird, shown in the upper figure of the woodcut, has the feathers of the upper parts tipped with dull white, and the under parts tinged with buff' (Saunders, 1899).",
+   "rests_on": [
+    "young"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "tell1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be told from similar swallows, the common house martin for one, by its small size, brown back, white throat and breast band, and by its quick, jerky flight.",
+   "key_sha256": "59211840ed8f5972c34cf8188d891deeec548e49ca4b290c52ca79b47e38bda9",
+   "note": "'Brown back and […].' The line names one of the examples.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats small insects. Most of them are gnats and other flies that spend the first part of their lives in water.",
+   "key_sha256": "63026abcd95d3850f102147ae54df28c9cbf779412a576afc0546a5aca07b9f9",
+   "note": "'Small insects, mostly […].' 'Mostly' is kept as 'Most of them.'",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At first the newly arrived birds flit about alone over the bigger waters, looking for early flies.",
+   "key_sha256": "0bacab24423c339332a4c657fce1bf243a612ea3d63270b27362062e5f53d7d5",
+   "note": "'At first, they […]' follows the sentence on arrival on the breeding grounds, so 'newly arrived' is carried. 'In Britain' is merely left out.",
+   "rests_on": [
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–5 eggs",
+   "key_sha256": "4de2cf8bf831115fcb84712b94510da33abfe417b58aede2327c5e0ed70ee0fe",
+   "note": "'Four or five […]' gives 4–5 eggs.",
+   "rests_on": [
+    "wp:Ecology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The burrow ends in a chamber. There lies the nest itself, a bed of feathers and straw. Before long it is full of parasites.",
+   "key_sha256": "43640e96d5b70088a751a20724d7ba4f2a65b70520a9ce08b73c24731517cbd2",
+   "note": "'The actual nest […].'",
+   "rests_on": [
+    "wp:Ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the gallery slants slightly upwards, and the nest at its end is made of a little dry grass and plenty of feathers.",
+   "key_sha256": "2de9afd529bdc145d6099d9ff5215fb54d3b682c5f5dd1886db3ac2867837ede",
+   "note": "The grounds say 'galleries slanting slightly upwards' and 'the nest is formed of a little dry grass with an abundance of feathers', from Saunders, 1899. The line keeps these words and names the year rightly.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white and are laid about mid to late May. Except at the most northerly breeding places, a second brood usually follows.",
+   "key_sha256": "fb3fcf7ac8ea70b5b7d8abe1c43d811b13b6bda02301c39e4d24b7ef48c0701c",
+   "note": "The grounds say 'white eggs are […]'. The line keeps the hedges 'about' and 'usually'.",
+   "rests_on": [
+    "wp:Ecology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "arr1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Britain no other member of its family reaches the breeding grounds as early: it comes from mid-March on, one or two weeks ahead of the barn swallow.",
+   "key_sha256": "8f7104a53f1221b9342f9355fb09eb47ec1441b2fe2073f4bb2357294967caae",
+   "note": "The grounds say 'In Britain ... the first of […]'. The line says the same in other words.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "dep1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also leaves early, at least from its more northerly places. Once September is over, the birds are as good as gone from the breeding range.",
+   "key_sha256": "6b7aca519ecad8f42778d98dd6b5c1c648efb510e6b58a9e3407fe97c2d68770",
+   "note": "The grounds say 'departs early, at […]' and 'essentially gone from […]'. The line's 'as good as gone' keeps the hedge 'essentially'.",
+   "rests_on": [
+    "wp:Ecology/p2/s5",
+    "wp:Ecology/p2/s7"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "roost1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In August the crowds at the night roost grow enormously, but their numbers swing a great deal as passing birds come and go.",
+   "key_sha256": "6382db4e2c4c022457c794d969334c9569e933ec7110945a8defbc021e5ff6d3",
+   "note": "The grounds say 'In August, the […]'. The line says no more than this.",
+   "rests_on": [
+    "wp:Ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song is an unbroken, gravelly twitter that the birds give in flight. Once they have settled at the roost it sinks to a quiet undertone, like talk.",
+   "key_sha256": "d2c0dcf9bd85d9da9258090146da568ee023ffffa9bb9b1348fbb3eaf3fb6409",
+   "note": "The grounds say 'a continuous gravelly […]' that 'becomes a conversational […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A harsh alarm call is heard when a falcon, a crow or some other suspected predator passes by and has to be driven off by the birds together.",
+   "key_sha256": "bb14d648f8d2c1cdedb397a527681c416677479aa9a0474434489249c5b5df70",
+   "note": "The grounds say 'The harsh alarm […]'. 'Driven off by the birds together' is a fair rendering of 'combined action'.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every area is filled whole: all of Norway for “some parts of Norway”, all of Asia for “across Asia”, the whole region Northern Africa for “the northern districts of Africa”. The United Kingdom and Ireland stand for “the British Islands”, and Mexico is drawn as part of the map’s Central America. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "874d3d050c4fcaa156396a5cd1f0232e9b14748a2e59eb4ef2e7369290f6eeeb",
+   "note": "The map's legend fills Norway, Asia, Northern Africa, and the United Kingdom with Ireland for the book's words as the line says. Mexico, named in the legend's words for 'Central America', is neither a separate area nor in the 'Named in the book, not drawn' list, which bears out the line's account.",
+   "rests_on": [
+    "nest1",
+    "nest5",
+    "range1",
+    "habitat2",
+    "range2",
+    "canary"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its summer range is wide. It takes in practically the whole Holarctic: Europe, Asia as far as the Pacific Ocean, and all of North America.",
+   "key_sha256": "f7be505cd5994b093b7f74ccb13d89fbc879ffec9aa9c5dc8564f05803877970",
+   "note": "The grounds say 'practically the whole […]'. The line keeps 'practically'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it goes to the east and south of Africa, to southern Asia and to South America.",
+   "key_sha256": "5cf048d6133a3f97e5752c30c3f3f6aaae12c29e7d2a4ff4a6b24336ca3c06b3",
+   "note": "The grounds say 'It winters in […]'. The line names the same places.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All year round it is generally found near larger waters: a river, a lake, even the ocean.",
+   "key_sha256": "0c85518fe40e3ce53012500ce71458cff8758795c6013a6de0064d4989855f94",
+   "note": "The grounds say 'generally found near […]'. The line keeps both the hedge and the time.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For nesting it has been seen to favour loess, a particular kind of ground.",
+   "key_sha256": "122ffe6b2b05d915c92eaafc185c232ef9443266b298df777549f2722d7144e5",
+   "note": "The grounds say 'It has been […]'. The line matches.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada’s Species at Risk Act lists the bird as Threatened (in its Schedule 1).",
+   "key_sha256": "4c45ceeee8112a6b514afab16af77fb6f44e7ddc5cec6efb58d52cd48dd57697",
+   "note": "The grounds say 'listed as Threatened […])'. Leaving out the reason is allowed.",
+   "rests_on": [
+    "wp:Ecology/p5/s3"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the world the bird is not rare, but its numbers are noted to be going down.",
+   "key_sha256": "33ba2d5827868094f56478be9b42be24073183dfc804ed452123fe1a47970e64",
+   "note": "The grounds say 'Globally, it is […])'. The line keeps this without adding anything.",
+   "rests_on": [
+    "wp:Ecology/p5/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "can98",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada’s sand martins lost in 40 years: 98%",
+   "key_sha256": "3e7bf9b25bedbf49ff971207a671e8fbaaf782312e5e21c1f347c57ba4e5dd04",
+   "note": "The grounds say 'loss of 98 […]'. The number, span and subject all match.",
+   "rests_on": [
+    "wp:Ecology/p5/s3"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some populations have shrunk, or are under threat because their habitat is being lost and broken up. That is why the bird has some national and local protection.",
+   "key_sha256": "0f70082e35e2bf9ece85c97fd3dd67210caf4f7ff1695cb6c35c4a84ed52a515",
+   "note": "The grounds say 'some national and […]'. The line keeps 'some' and the cause.",
+   "rests_on": [
+    "wp:Ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some parts of Norway, an 1899 book says, sand martins burrow into the turf roofs of peasants’ houses.",
+   "key_sha256": "38c5aa5d2b539456bc671e191ec7aaea2b1621c076f627f6f4c99b666e675e7c",
+   "note": "The grounds say 'In some parts of Norway the Sand-Martin burrows into the turf-covered roofs of the peasants’ houses'. They are cited as Saunders, 1899, a book, so the source and year are right.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book knows of nests in holes in old walls, in the cracks of a ruin, and even in huge heaps of sawdust.",
+   "key_sha256": "6dff4ed447eefe369a82ea8c11e1693bc84b63f180401925b3fd29e254ab1ee5",
+   "note": "The same 1899 book names 'holes in old walls', 'crevices of a ruin on Lough Cullen' and 'even in huge heaps of sawdust'. The line says only that the book knows of these, which the grounds carry.",
+   "rests_on": [
+    "nest5",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says overbearing house sparrows often turn small colonies out. Where large numbers gather, the sand martins are able to defy intruders.",
+   "key_sha256": "c046143cc1a2c2c6f79ef602d436adb83c76d7190c70388bed8eaee4a9ef2cd6",
+   "note": "The grounds say 'Small colonies are often ousted by the overbearing House-Sparrows, but where large numbers congregate, they are able to defy intruders'. The 1899 book is correctly named, and 'often' is kept.",
+   "rests_on": [
+    "ousted"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By mid-April sand martins are back in numbers in northern Ohio: about 10 days sooner than a hundred years ago.",
+   "key_sha256": "a2be3c96fc9eac6caebdc03c07b81e62f94aab16d1d685a92f818688c9bea818",
+   "note": "The grounds say 'In northern Ohio […]'. The line keeps 'about' and the time span.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in the Americas know it as the bank swallow. Two more names for the same bird: collared sand martin, and common sand martin.",
+   "key_sha256": "c71564e89af5627da5a4b04eb3812a5f2b8c54b155ea4345854beb11797ce666",
+   "note": "The source says \"also known as […]\". The line gives all three names.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Of the riverbank”: that is the meaning of the species part of its scientific name. The word is made from ripa, Latin for riverbank.",
+   "key_sha256": "83910c54cfcd0fc836ac619869e4e2c2f7bd979b1e3ba6d857f5c2adf06039df",
+   "note": "The source says \"The specific name […]'\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus first described the bird, in 1758, under the name Hirundo riparia. His whole description: a swallow of ash-grey, white on the throat and belly.",
+   "key_sha256": "d0f5345eecb706fa05cfe952935bcf9f4ee444c73bdc3065f1364f5592011b9a",
+   "note": "The source says \"first described by […]')\". This carries \"His whole description\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He already noted how it nests: in Europe, he wrote, it lives in winding holes in steep hills of sand.",
+   "key_sha256": "e971eca9e474bff4c71b4343e1a63ab6e75aa35d19f91bc3efc8a5c8b40877b0",
+   "note": "The source says \"Linnaeus already remarked […]')\". \"Steep hills of sand\" is a plain rewording.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Sand-Martin” and gives the scientific name as Cótile ripária.",
+   "key_sha256": "292a49a7ba9be72e04c7197fd3c261a37be0f8153edb4ce7d5a20fb5acdf1774",
+   "note": "The source reads \"THE SAND-MARTIN. Cótile ripária (Linnæus). [Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 167.]\". The kind of source, the year, the heading and the name all match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a weight. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Sand martin”, the revision of 2 December 2026: its section Description gives a weight in a list that follows the word “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. One sentence there speaks of the weight of another bird, the banded martin. Wikidata, item Q25909, as it stood on 4 December 2026: no mass. Saunders, 1899, pp. 167–168, in the passages held for this page: none.",
+   "key_sha256": "d2d812999c0718cf5dc7931310a20a006cc1f5b8ca6293314164c9c8ceb2540b",
+   "note": "The weight stands only in the list under Description after \"Measurements:\" (\"Weight: 11–16 g ...\"), and the only sentence on weight is about the banded martin (\"nearly double the weight\"). Wikidata lists no P2067, and no Saunders passage gives a weight."
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” is an 1899 book’s word; “flies” is Wikipedia’s word.",
+   "key_sha256": "9b4ad7493b67185520373e21659eddf6f1c98646ceea8b86e09678c9a7c740a5",
+   "note": "Wikipedia has \"mostly gnats and […]\" and Saunders has \"gnats and other insects\". The picture under \"insects\" is a flying beetle held as a stand-in. Wikipedia also says \"small insects\", but the line does not claim the word is only the book's.",
+   "rests_on": [
+    "wp:Ecology/p3/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “some of the Outer Hebrides and breeding sparingly in Orkney; while in 1887, Mr. A. H. Evans ascertained that it nested near Lerwick in the Shetlands”, and the map does not draw it: three groups of islands that the map’s set does not have as areas of their own; they lie inside the filled United Kingdom.",
+   "key_sha256": "d0c197de147d702dcf267063acf6178c163bbaf124cc5a93f73c4530259d1863",
+   "note": "The book's words name the Outer Hebrides, Orkney and the Shetlands within \"the British Islands\"; these are island groups, not areas of their own. The grounds do not show the map's set, but nothing in them contradicts the note.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the Færoes and Iceland the Sand-Martin has not yet been obtained, but on the Continent it is generally distributed from 70° N. lat. to the Mediterranean”, and the map does not draw it: of the first two the book says the bird had not been obtained there; “the Continent” is the mainland of Europe between two limits (“from … to”), and the only Europe of the map’s set holds the Færoes and Iceland as well.",
+   "key_sha256": "941038e2a602b45b36e9ab5655de7ec1b458e95501feed381f3dfd4d30b23ee6",
+   "note": "The book says \"In the Færoes and Iceland the Sand-Martin has not yet been obtained\" and \"on the Continent ... from 70° N. lat. to the Mediterranean\". These are a negative statement and a span between limits, as the note says; the omitted \"in summer\" is no fault.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Kamchatka”, and the map does not draw it: a limit (“to”): how far east across Asia the book follows the bird; Kamchatka lies inside the filled Asia.",
+   "key_sha256": "733bc6de784c6222f762adcb17f6fdd0bf5571c8ac95917078114107138f3c8c",
+   "note": "The book says \"Eastward, it is found across Asia to Kamchatka\". \"To\" marks the eastern limit of the range across Asia, as the note says.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “up to 68° N. lat. on the Mackenzie River; while it can be traced to Newfoundland”, and the map does not draw it: limits (“up to”, “traced to”): how far north and how far east the book follows the bird in America, and the first is a river.",
+   "key_sha256": "ecc408806a359bd42d1937347242ece76505185e9ae5bf5d8678f59d30c4d0b1",
+   "note": "The book says \"up to 68° N. lat. on the Mackenzie River\" and \"can be traced to Newfoundland\". Both are limits of the American range, and the first is given by a river.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the valley of the Amazon”, and the map does not draw it: the valley of a river; no area of the map’s set has that name.",
+   "key_sha256": "d8889c93e9cdfef6218d6990598fa7c5b1425dbd7cfcf68a9cf4650994c0a7e6",
+   "note": "The book says \"In winter it visits ... the valley of the Amazon\". That is a river valley, not the name of an area of the map's set.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Indian region, and South-eastern Africa down to Zanzibar”, and the map does not draw it: a region wider than India and a part of Africa told by a direction, neither of them the name of an area of the map’s set; Zanzibar is a limit (“down to”).",
+   "key_sha256": "a62072e4a871154ca6b37768276388fd3779adc0b74f1aa9897f829b16eecebc",
+   "note": "The book says \"the Indian region, and South-eastern Africa down to Zanzibar\". These are a region wider than India and a part of Africa told by a direction, and \"down to\" makes Zanzibar a limit.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Occasionally it wanders to the Canary Islands”, and the map does not draw it: the book has the bird there only as an occasional wanderer.",
+   "key_sha256": "81cf4bb606a8393dbca562bfc5bd8ae609234f35656901b21d19126b2c251cf6",
+   "note": "The book says \"Occasionally it wanders to the Canary Islands\", which gives the bird there only as an occasional wanderer.",
+   "rests_on": [
+    "canary"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Canada and four winter lands: South America, Southern Asia, and the regions Eastern Africa and Southern Africa. The first line below takes in Europe and all of North America; of Europe the map fills only the United Kingdom, Ireland and Norway, and of North America, as summer lands, only Alaska and Canada. Asia is filled whole. Northern Africa and Palestine, where the book has the bird breed, are in no line below.",
+   "key_sha256": "25dd8bfe5b6b19dbf034a6c7cc5edd760e67052589acbc433a786608b22033dd",
+   "note": "The map's own list matches: Lives UK, Ireland, Norway, Asia, Canada; Breeds Northern Africa, Palestine, Alaska; Winters including Eastern Africa, Southern Africa, Southern […], from the Wikipedia sentences. The book says it \"breeds ... in the northern districts of Africa, and abundantly in Egypt and Palestine\". Whether those two are in no line below cannot be checked from these grounds.",
+   "rests_on": [
+    "nest1",
+    "nest5",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "range2",
+    "wp:Ecology/p5/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “locally distributed throughout the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "db36acefe0566d355fc64ee634151b5ab21d1ff2f6ad44714e4304f3da74bfa7",
+   "note": "\"Locally distributed throughout the British Islands\" does carry \"Lives\". But \"British Islands\" is not the UK's name or an older name of it: it covers both the UK and Ireland.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “locally distributed throughout the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d09117489683a7054504f84e82e849d17466e96727bbbb413ead9550df1806d3",
+   "note": "\"Locally distributed throughout the British Islands\" covers Ireland. But the name spans two areas of the set and is not Ireland's own name.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In some parts of Norway the Sand-Martin burrows”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3f0a2ade0c618ec62da1470a7df8bf0546287fb755b0076c251dce23926632fa",
+   "note": "\"In some parts of Norway the Sand-Martin burrows into the turf-covered roofs\" names Norway and says the bird is there. The book means only parts of Norway, which is no fault under the rule.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Breeds”, for these words of the book: “it also breeds sparingly in the northern districts of Africa, and abundantly in Egypt and Palestine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "40380b5cc0ca154268cb46fc3ae277e69e705155c91781acd6db890b3a0a3b96",
+   "note": "\"Breeds sparingly in the northern districts of Africa, and abundantly in Egypt\" says it breeds there. But \"northern districts of Africa\" is more a direction than the name \"Northern Africa\", and it is unclear whether it covers all the lands the subregion holds, such as Sudan and Western Sahara.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “State of Palestine” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it also breeds sparingly in the northern districts of Africa, and abundantly in Egypt and Palestine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0d808afecaa8fbd686630790d362f0b97fd4973e277236dde683ec723e61fa2a",
+   "note": "\"Breeds ... abundantly in Egypt and Palestine\" names Palestine as a breeding place. The book's 1899 Palestine is the wider historic land that holds the State of Palestine.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “it is found across Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "146ca0ce0bf78c6222999d7cf7bb5e45c59612159f28dd1e0fded13c06a99555",
+   "note": "The book says \"Eastward, it is found across Asia to Kamchatka\", so it names Asia as a place where the bird is found. The book likely means northern Asia only, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds in large colonies in Alaska”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "07a0319b23a70d6f91bf4ff885f14b7ddb1c49e08138fd51d7e4da1a429d2556",
+   "note": "The book says \"it breeds in large colonies in Alaska\", which carries Breeds for Alaska.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Winters”, for these words of the book: “In winter it visits Mexico, Central America and the valley of the Amazon; and—in the Old World—China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "14fa59d3fc8312acac5ca5e1b4adf4225c7473d6e220ad8f26a33c1f02166c00",
+   "note": "The book says \"In winter it visits Mexico, Central America\", which names Central America, and also Mexico, as places it spends the winter.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it visits Mexico, Central America and the valley of the Amazon; and—in the Old World—China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "41805aa82a4f88f34601f7e449902cefd2a78eaebfc1581c8c425c91906b5d8e",
+   "note": "The book says \"In winter it visits ... in the Old World—China\", which names China as a winter place; the book may mean only part of it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "38dd131bf0a95636de73860124b5ffca34cd70b8355de9d6a6441078ef6c0ead",
+   "note": "The sentence names Canada for a conservation listing (\"listed as Threatened under ... SARA\") and a population loss. It only implies the bird lives there, saying something else of the land rather than naming it as a place of the bird.",
+   "rests_on": [
+    "wp:Ecology/p5/s3"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Eastern Africa”, “Southern Africa”, “Southern Asia” and “South America” are filled and listed under “Winters”, for these words of Wikipedia’s: “eastern and southern Africa, southern Asia, and South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b599d0dee9945521a1e596d6152b2bd6439025b976eefe4e8601060984ff6816",
+   "note": "The sentence says \"It winters in […]\", without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "93531a2ca162f58f578280352886ba959c1735f0638596fa04a49f2991feeba4",
+   "note": "The sentence says \"classified as a […] ... by the IUCN\", the same status, with no year.",
+   "rests_on": [
+    "wp:Ecology/p5/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3cad6b99d4ac96d363a9f5f8a78af4418d22e5b11067e193ae3451573b087017",
+   "note": "\"Considered threatened in California\" is a state status, not a Red List status of the bird.",
+   "rests_on": [
+    "wp:Ecology/p5/s4"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tunnel in the bank",
+   "key_sha256": "d11b1845a4d1b6bf68357158ada8bf9d809415c2bab7066110dcacda0835d526",
+   "note": "The grounds say the nests are […]\" and are made \"generally in banks\". The title claims no more.",
+   "rests_on": [
+    "wp:Ecology/p4/s2",
+    "wp:Ecology/p4/s1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "459be60f1ef0ddf55f66e18ed88c50a14f01d9b49264386d591da4b55f9b7ee6",
+   "note": "The book's \"Length 4·8\" inches is 12.2 cm, and it is a length, as the name says.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From an 1899 book.",
+   "key_sha256": "4fb66487ca8825410a299f4c14377e49faec78c2e1194ac219e46e1ebfa09992",
+   "note": "The grounds cite Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 168, which is a book of 1899. Its \"Length 4·8\" in. comes to about 12.2 cm.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing",
+   "key_sha256": "16ec0baa1112c8a3b3bb602b2f812c146152e63d39d3c73ad5f2b64a860b3651",
+   "note": "The book gives \"wing 4 in.\", which is about 10.2 cm, so the figure is the wing, as the name says.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the same book.",
+   "key_sha256": "0c8a353e36122eeed705dcacbe694c40d39bf952dc0cd96b32d37f32f515fcc3",
+   "note": "The wing figure comes from the same Saunders 1899 book, p. 168, as the length figure above it.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "f637384a9c75da2701198e883b1b7554aff92104de3b836b8e7cf3615071a360",
+   "note": "Wikidata gives \"wingspan: 0.27 metre\", and \"Wings spread\" is a plain name for the wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "5f4061652e3c220f14ceec37f2b01a3a4e2dbb80520aacf790a2160c2c715e54",
+   "note": "The 0.27 m figure is from Wikidata's item Q25909 (\"wingspan: 0.27 metre\").",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "cd6015edfa97ff37b30c8fdadc0751873084516b8722b0517921d22a3cceb5aa",
+   "note": "The book's \"Length 4·8\" in. is about 12.2 cm, so the row is the bird's length.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing",
+   "key_sha256": "7a1e7e2ff164d4e5404df66d70c364f6aaf0e70d17b466038d45f084137346e4",
+   "note": "The book's \"wing 4 in.\" is about 10.2 cm, so the row is the wing.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "12fbf738cd83b333fe0adb2625960c7dce4c8aa2a09bf3947258f696d3b0af54",
+   "note": "Everything under this title is a size figure (length, wing, wingspan) or a line on plumage, the young bird and telling it apart. \"Size and look\" claims nothing more than that.",
+   "rests_on": [
+    "len",
+    "wing",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "young",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "15978006f94a4a2a5d191c5d1130a5e66c874b6ebd57561fab3277b4b0c9a880",
+   "note": "The quotation is from Saunders' 1899 Manual: \"The eggs, usually 4–6 in number\". The page keeps the hedge \"usually\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the page shows \"wild\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "e7a2e652fdf45d7f367975378a0148023bd0c426b4376ed1d85e1f08f5df830d",
+   "note": "The title \"Where it lives\" heads range material from Saunders (1899) and Wikipedia: \"locally distributed throughout the British Islands\", \"found across Asia\", \"It winters in […]…\", and \"generally found near […]\". All of this is about where the bird is found, breeds, winters or nests, so the plain title claims nothing beyond it. Whether particular map fills (such as Canada, taken from a SARA-status sentence) are carried is a question for the map items, not for this title.",
+   "rests_on": [
+    "nest1",
+    "nest5",
+    "habitat2",
+    "wp:Ecology/p5/s3",
+    "range1",
+    "habitat2",
+    "range2",
+    "wp:lead/p1/s3",
+    "nest1",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "range2",
+    "range2",
+    "canary",
+    "nest1",
+    "nest5",
+    "range1",
+    "habitat2",
+    "range2",
+    "canary",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Every area is filled whole: all of Norway for “some parts of Norway”, all of Asia for “across Asia”. Mexico is drawn as part of the map’s Central America. “About this map” lists the places the book names that are not drawn, the British Islands among them.",
+   "key_sha256": "2918e048887eb22ba45bd859388e48f691e75ad0908a4c1fd40547ddd4e76807",
+   "note": "The legend fills Norway for \"In some parts of Norway\" and Asia for \"across Asia\". The book's \"Mexico, Central America\" appears on the map only as Central America, and Mexico is not in the not-drawn list. \"British Islands\" is in the \"Named in the book, not drawn\" list.",
+   "rests_on": [
+    "nest1",
+    "nest5",
+    "range1",
+    "habitat2",
+    "range2",
+    "canary"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “locally distributed throughout the British Islands, but upon the whole it is widely diffused, extending regularly to some of the Outer Hebrides and breeding sparingly in Orkney; while in 1887, Mr. A. H. Evans ascertained that it nested near Lerwick in the Shetlands”, and the map does not draw it: “the British Islands” is the name of a group of islands that holds more than one area of the map’s set and is the name of none of them; the Outer Hebrides, Orkney and the Shetlands are groups of islands that the set does not have as areas.",
+   "key_sha256": "4a585dad38f9dfbdd3db9baa59f0fcc1cb45109fbb864216cbf99d1a71fdddf1",
+   "note": "The book's \"throughout the British Islands … Outer Hebrides … Orkney … Shetlands\" is listed as not drawn. The map has England, Scotland and Wales as separate areas, so the British Islands span more than one area and are the name of none.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the northern districts of Africa”, and the map does not draw it: a part of a continent, told by a direction and not by the name of a land.",
+   "key_sha256": "3fcf505cbd1320cddd507c4d05312ffddc174b2ed46dfb57b297f1b4b02e4e8c",
+   "note": "The book says \"breeds sparingly in the northern districts of Africa\". That is a direction within a continent, and it is listed as not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add England, Scotland and Wales (for “Britain”) and four winter lands: South America, Southern Asia, and the regions Eastern Africa and Southern Africa. The first line below takes in Europe and all of North America; of Europe the map fills only those three and Norway, and of North America, as a summer land, only Alaska. Asia is filled whole. Egypt and Palestine, where the book has the bird breed, are in no line below.",
+   "key_sha256": "9b53afceafb8a618a7975c59cfd400e4f2b43d69a82d4530751809827db8ab7d",
+   "note": "Most of the note matches the map: the fills come from the 1899 book, Wikipedia adds \"Britain\" and the four winter lands, and Alaska is the only North American summer fill. But Palestine lies in Asia, which the summer line takes in (\"across Asia to […]\"), so it is unclear that Egypt and Palestine \"are in no line below\".",
+   "rests_on": [
+    "nest5",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "range2",
+    "wp:Ecology/p2/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “abundantly in Egypt and Palestine”. The legend’s word rests on: “it also breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f1502a38955d200ff89af6ac49ebc3c969b068bb5cfd7752de48b64d6d88732c",
+   "note": "The book says \"it also breeds sparingly in the northern districts of Africa, and abundantly in Egypt and Palestine\". Egypt is named, and breeding is stated.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “State of Palestine” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “abundantly in Egypt and Palestine”. The legend’s word rests on: “it also breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b86b2da1008b5ef44e7a79e2255687dd8660544dc4b8afae601bfd92f05181fc",
+   "note": "The book says \"breeds … abundantly in Egypt and Palestine\". In 1899 \"Palestine\" meant a region wider than the State of Palestine, so it is unclear the book's words carry breeding in this area as the map draws it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “England”, “Scotland” and “Wales” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Britain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4c7561cbc5aee2935451ebb1e94af83a29836fe84c27150aef27060ba2d8762a",
+   "note": "Wikipedia says \"In Britain, the […]\". That names Britain as a breeding place without a hedge, and England, Scotland and Wales make up Britain.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "653f4eb3bc99c4c7f98f0f2923e647a3384eeb4e9273cd06ee598c931cc78641",
+   "note": "The title \"Where it lives\" stands over the range, breeding and winter lines and the map. All of them say where the bird lives, and the title claims nothing more.",
+   "rests_on": [
+    "nest5",
+    "habitat2",
+    "range1",
+    "range1",
+    "habitat2",
+    "wp:Ecology/p2/s1",
+    "range2",
+    "wp:lead/p1/s3",
+    "nest1",
+    "range1",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "range2",
+    "range2",
+    "canary",
+    "nest1",
+    "nest5",
+    "range1",
+    "habitat2",
+    "range2",
+    "canary",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Every area is filled whole: all of Norway for “some parts of Norway”, all of Asia for “across Asia”. Mexico is drawn as part of the map’s Central America. “About this map” lists the places the book names that are not drawn, the British Islands among them.",
+   "key_sha256": "8eefa68ab5ee29b4f0ed518e560e7d972b7375dc96e6da909d51b6cd81f6e3be",
+   "note": "The legend fills Norway for “In some parts of Norway” and Asia for “it is found across Asia”. The book's “Mexico, Central America” is drawn as Central America, and Mexico is not in the not-drawn list. “the British Islands” does stand in “Named in the book, not drawn”.",
+   "rests_on": [
+    "nest1",
+    "nest5",
+    "range1",
+    "habitat2",
+    "range2",
+    "canary"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “Palestine”, and the map does not draw it: in 1899 the name of a region wider than the one area of the map’s set that has the name today.",
+   "key_sha256": "812a7481ee5ecd97995dbdcd5dbd5ad373a36065a0f9b768e17470c14ca3e9ea",
+   "note": "The grounds show only that the book names “Palestine” and that it is listed as not drawn. Nothing in the grounds says what Palestine meant in 1899, or that one area of the map's set bears the name today.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add England, Scotland and Wales (for “Britain”) and four winter lands: South America, Southern Asia, and the regions Eastern Africa and Southern Africa. The first line below takes in Europe and all of North America; of Europe the map fills only those three and Norway, and of North America, as a summer land, only Alaska. Asia is filled whole. Egypt is filled as a breeding land for the book’s words; the lines below do not speak of breeding in Africa.",
+   "key_sha256": "b8acd74d991ac62842dc08d23f39a355b511b4163ced3da08e9c5af6b0913851",
+   "note": "The map lists Breeds England, Scotland, Wales for Wikipedia's “Britain” and Winters Eastern Africa, Southern Africa, Southern Asia, South America for “eastern and southern […]”. Its European fills are only Norway and those three, its North American summer fill only Alaska, and Egypt is filled for “breeds … abundantly in Egypt”. The page lines speak only of a summer range and of wintering in Africa.",
+   "rests_on": [
+    "nest5",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "range2",
+    "wp:Ecology/p2/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it also breeds sparingly in the northern districts of Africa, and abundantly in Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "754beaa444ac72081586eb3587c6b697118b772ed87db20d4cf4e707d9b07b59",
+   "note": "The book says “it also breeds … abundantly in Egypt”, naming the area and saying the bird nests there, which carries “Breeds”.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "fe3b93bc9d51e0bc8bf338f200dbbbaedf191f30769be1411b04348e145797e7",
+   "note": "Everything under the title concerns where the bird is found: its breeding and winter range (“found across Asia”, “It winters in […]…”) and its habitat (“generally found near […]”). The title claims nothing more.",
+   "rests_on": [
+    "nest5",
+    "habitat2",
+    "range1",
+    "habitat2",
+    "wp:Ecology/p2/s1",
+    "range2",
+    "wp:lead/p1/s3",
+    "nest1",
+    "range1",
+    "range1",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "range2",
+    "range2",
+    "canary",
+    "nest1",
+    "nest5",
+    "range1",
+    "habitat2",
+    "range2",
+    "canary",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: the book does not say here how far its Palestine reaches, so the name is not matched to one area of the map.",
+   "key_sha256": "b6dd6baac3ae19a5b7860baba95b4698096079db04e8f3be7f46a6bb4ca10fa5",
+   "note": "The book does name Palestine ('breeds ... abundantly in Egypt and Palestine') and gives no bounds for it, so the note's reason for leaving it off the map matches the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "Every area is filled whole: the main part of Norway for “some parts of Norway”, all of Asia for “across Asia”. Mexico is drawn as part of the map’s Central America. “About this map” lists the places the book names that are not drawn, the British Islands among them.",
+   "key_sha256": "b0408f7ba6aa745d7df5928e0a3219532ad8cc8a92603ffa864a5018210ce099",
+   "note": "The legend fills Norway (main part) for \"some parts of Norway\" and Asia for \"across Asia\". Mexico, named in \"In winter it visits Mexico, Central America\", is in neither the fill list nor the not-drawn list, so it falls under Central America. The not-drawn list holds \"locally distributed throughout the British Islands…\".",
+   "rests_on": [
+    "nest1",
+    "nest5",
+    "range1",
+    "habitat2",
+    "range2",
+    "canary"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add England, Scotland and Wales (for “Britain”) and four winter lands: South America, Southern Asia, and the regions Eastern Africa and Southern Africa. The first line below takes in Europe and all of North America; of Europe the map fills only those three and Norway, and of North America, as a summer land, only Alaska. Asia is filled whole. Egypt is filled as a breeding land for the book’s words; the lines below do not speak of breeding in Africa.",
+   "key_sha256": "f98b9e8d141c8f9a70c3896888cc94f320367e473990e545fdfe6e1cf356ed2f",
+   "note": "The map lists Breeds: England, Scotland, Wales (for Wikipedia's \"Britain\") and Winters: Eastern Africa, Southern Africa, Southern Asia, South America (for Wikipedia's words). Of Europe only Norway and those three are filled; of North America the only summer land is Alaska (Breeds). Egypt rests on the book's \"breeds… abundantly in Egypt\", and the Wikipedia lines speak only of summer range and wintering.",
+   "rests_on": [
+    "nest5",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "range2",
+    "wp:Ecology/p2/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In some parts of Norway the Sand-Martin burrows”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0fe4d4adb7a6b154957cd4f745f6b7695d789cac8b3e130cb30ee7b8388b483f",
+   "note": "\"In some parts of Norway the Sand-Martin burrows into the turf-covered roofs\" says the bird is found in Norway, which carries \"Lives\". The book means only parts of Norway, which the rule allows.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Riparia riparia",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "951",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "c2689dac267d366ca511a3d28fe835f8198e537021c3a2e6c10b2c502b67ae39",
+   "note": "The title stands over the bird's range in breeding, wintering and summer lines, the map, and its habitat (\"generally found near […]… throughout the year\"). It claims nothing beyond these.",
+   "rests_on": [
+    "nest5",
+    "habitat2",
+    "range1",
+    "habitat2",
+    "wp:Ecology/p2/s1",
+    "range2",
+    "wp:lead/p1/s3",
+    "nest1",
+    "range1",
+    "range1",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "range2",
+    "range2",
+    "canary",
+    "nest1",
+    "nest5",
+    "range1",
+    "habitat2",
+    "range2",
+    "canary",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s2"
+   ]
+  }
+ ]
+}

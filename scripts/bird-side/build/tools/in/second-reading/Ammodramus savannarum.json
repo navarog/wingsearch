@@ -1,0 +1,61 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "savanna'rum (straight upright apostrophe as stress mark)",
+     "picture_has": "savanna′rum (slanting stress mark, a prime-like stroke after the syllable)",
+     "class": "accent"
+    },
+    {
+     "words_have": "passeri'nus (straight upright apostrophe as stress mark)",
+     "picture_has": "passeri′nus (slanting stress mark, a prime-like stroke after the syllable)",
+     "class": "accent"
+    }
+   ],
+   "note": "Both stress marks stand at the same places as in the words; only the form of the mark differs (print: slanting stroke like a prime; words: straight apostrophe). All letters, points, brackets and 'Fig. 272.' agree. The English names are set in capitals and small capitals (large Y, S, Q, S, G, S; the w of WINGED is a small capital), which agrees with the capitals of the words. 'sa-vanna' is divided at a line end; 'YELLOW-' / 'WINGED' is also divided at a line end, so the cut-out cannot show whether the hyphen belongs to the name.",
+   "words": "A. (C.) savanna'rum passeri'nus. (Lat. savannarum, of savannas, genitive plural of savanna, Spanish, sabana, a meadow. Lat. passerinus, sparrow-like. Fig. 272.) Yellow-winged Sparrow. Quail Sparrow. Grasshopper Sparrow.",
+   "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "'Cen-tral' divided at a line end.",
+   "words": "Eastern U. S. and southern Canada, W. to the Plains; breeds throughout its range; resident in the Southern States, elsewhere a migrant and summer visitant, extends in winter to some of the West India Islands, Mexico, and even Central America."
+  },
+  "habitat5-1": {
+   "same": true,
+   "words": "Abundant in rank herbage of old fields, but less frequently observed than it would be did it not hide so persistently."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "Print has curly double quotation marks, as the words have.",
+   "words": "It has a peculiar chirring note, like the stridulation of a grasshopper, which made me give the name of “Grasshopper Sparrows” to this subgeneric group."
+  },
+  "yellow-1": {
+   "same": true,
+   "words": "Adult ♂ ♀: Edge of wing conspicuously yellow; lesser wing-coverts greenish-yellow; a yellow loral spot; short line over eye buffy yellow."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 4.80–5.25"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 8.00–8.50"
+  },
+  "quail-1": {
+   "same": true,
+   "words": "This little Sparrow has a curious resemblance to a miniature Quail, whence the subgeneric name Coturniculus, diminutive of coturnix, a quail."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "The nest is built on the ground,"
+  },
+  "nest-2": {
+   "same": true,
+   "words": "of grasses, rather large for the size of the bird, and often somewhat domed or arched over; eggs 4–5, sometimes only 3, 0.72 × 0.60, crystal white, flecked with reddish-brown, in which markings a few neutral tints or blackish specks may also appear."
+  }
+ }
+}

@@ -1,0 +1,788 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sylvia borin",
+ "common": "Garden Warbler",
+ "card": {
+  "id": 557,
+  "common": "Garden Warbler",
+  "set": "promoUK",
+  "points": 1.0,
+  "wingspan_cm": 20,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "Despite the name, these are not strictly garden birds, spending most of their time in the cover of trees.",
+  "power": "Play an additional bird in this bird’s habitat. Pay its normal food and egg cost. Then lay 1 [egg] on both birds.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 171,
+   "page": "49",
+   "lines": [
+    [
+     171,
+     2
+    ],
+    [
+     171,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "49",
+     "text_layer": "THE GARDEN-WARBLER. Sylvia hortensis, Bechstein.",
+     "text": "THE GARDEN-WARBLER. Sylvia horténsis, Bechstein.",
+     "differences": [
+      {
+       "text_layer": "Sylvia hortensis, Bechstein",
+       "scan": "Sylvia horténsis, Bechstein"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Garden-Warbler”, Sylvia hortensis, Bechstein",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n170/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 171,
+   "page": "49",
+   "lines": [
+    [
+     171,
+     4
+    ],
+    [
+     171,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "49",
+     "text_layer": "Later in its arrival than the Blackcap, the Garden- Warbler seldom comes to us before the end of April or beginning of May, and is far more local than that species, although generally distributed over the greater part of England.",
+     "text": "Later in its arrival than the Blackcap, the Garden-Warbler seldom comes to us before the end of April or beginning of May, and is far more local than that species, although generally distributed over the greater part of England.",
+     "differences": [
+      {
+       "text_layer": "Garden- Warbler",
+       "scan": "Garden-Warbler"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n170/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 171,
+   "page": "49",
+   "lines": [
+    [
+     171,
+     19
+    ],
+    [
+     172,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "49",
+     "text_layer": "The Garden- Warbler is only a wanderer to the Faeroes; but south of 70° N. in Norway and about 65° N. in Finland and Russia, it is found breeding through Europe down to the shores of the",
+     "text": "The Garden-Warbler is only a wanderer to the Færoes; but south of 70° N. in Norway and about 65° N. in Finland and Russia, it is found breeding through Europe down to the shores of the",
+     "differences": [
+      {
+       "text_layer": "Garden- Warbler",
+       "scan": "Garden-Warbler"
+      },
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    },
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "]\\Iediterranean; it is, however, locally distributed, and although common in Southern Spain, is not known to breed in Sicily or Greece, yet it does so in Palestine.",
+     "text": "Mediterranean; it is, however, locally distributed, and although common in Southern Spain, is not known to breed in Sicily or Greece, yet it does so in Palestine.",
+     "differences": [
+      {
+       "text_layer": "]\\Iediterranean",
+       "scan": "Mediterranean"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n170/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n170/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 172,
+   "page": "50",
+   "lines": [
+    [
+     172,
+     3
+    ],
+    [
+     172,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "On migration it leaves Europe by the middle of October, and, passing through Asia Minor and Northern Africa, is found in winter down to Cape Colony.",
+     "text": "On migration it leaves Europe by the middle of October, and, passing through Asia Minor and Northern Africa, is found in winter down to Cape Colony.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 172,
+   "page": "50",
+   "lines": [
+    [
+     172,
+     5
+    ],
+    [
+     172,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "Eastward its range appears to be bounded by the Caspian and the Ural Mountains; but possibly it may extend as far as Omsk, on the Irtisch, in Siberia.",
+     "text": "Eastward its range appears to be bounded by the Caspian and the Ural Mountains; but possibly it may extend as far as Omsk, on the Irtisch, in Siberia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 172,
+   "page": "50",
+   "lines": [
+    [
+     172,
+     9
+    ],
+    [
+     172,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "The nest, rather loosely made of grass stems externally, but with a well-shaped inner cup of finer materials, is generally placed in low brambles, shrubs and ferns; sometimes among peas or in gooseberry-bushes in a garden.",
+     "text": "The nest, rather loosely made of grass stems externally, but with a well-shaped inner cup of finer materials, is generally placed in low brambles, shrubs and ferns; sometimes among peas or in gooseberry-bushes in a garden.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 172,
+   "page": "50",
+   "lines": [
+    [
+     172,
+     12
+    ],
+    [
+     172,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "The 4-5 eggs, laid from May 14th onward, are white, marbled and blotched with shades of greenishand buffish-brown; a good deal like one variety of those of the Blackcap, but never, as in that species, suffused with a reddish tint: they are also on the average a trifle larger and the shell is less glossy: measurements 75 by \"6 in.",
+     "text": "The 4–5 eggs, laid from May 14th onward, are white, marbled and blotched with shades of greenish- and buffish-brown; a good deal like one variety of those of the Blackcap, but never, as in that species, suffused with a reddish tint: they are also on the average a trifle larger and the shell is less glossy: measurements ·75 by ·6 in.",
+     "differences": [
+      {
+       "text_layer": "greenishand",
+       "scan": "greenish- and"
+      },
+      {
+       "text_layer": "75 by \"6",
+       "scan": "·75 by ·6"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 172,
+   "page": "50",
+   "lines": [
+    [
+     172,
+     17
+    ],
+    [
+     172,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "Incubation lasts 13 days, and only one brood is, as a rule, reared in the season.",
+     "text": "Incubation lasts 13 days, and only one brood is, as a rule, reared in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 172,
+   "page": "50",
+   "lines": [
+    [
+     172,
+     18
+    ],
+    [
+     172,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "The nestlings are fed largely on insects, particularly on the caterpillar of the white cabbage-butterfly; but later, peas, fruit of all kinds and berries, are largely consumed.",
+     "text": "The nestlings are fed largely on insects, particularly on the caterpillar of the white cabbage-butterfly; but later, peas, fruit of all kinds and berries, are largely consumed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 172,
+   "page": "50",
+   "lines": [
+    [
+     172,
+     21
+    ],
+    [
+     172,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "From its partiality to figs this bird has acquired the Italian name of Beccafico, which is, however, used as a comprehensive term for many other small species.",
+     "text": "From its partiality to figs this bird has acquired the Italian name of Beccafico, which is, however, used as a comprehensive term for many other small species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 172,
+   "page": "50",
+   "lines": [
+    [
+     172,
+     23
+    ],
+    [
+     172,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "Its song is continuous and mellow, though softer and less rich than that of the Blackcap; the alarm-note being a harsh teck, resembling the sound made by knocking two small pebbles together.",
+     "text": "Its song is continuous and mellow, though softer and less rich than that of the Blackcap; the alarm-note being a harsh teck, resembling the sound made by knocking two small pebbles together.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 172,
+   "page": "50",
+   "lines": [
+    [
+     172,
+     26
+    ],
+    [
+     172,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "In its habits the Garden- Warbler is rather more shy and skulking than most of its congeners; and it appears to be intolerant of rivalry, for it is often scarce in those districts where the Blackcap abounds, and common where that bird is scarce.",
+     "text": "In its habits the Garden-Warbler is rather more shy and skulking than most of its congeners; and it appears to be intolerant of rivalry, for it is often scarce in those districts where the Blackcap abounds, and common where that bird is scarce.",
+     "differences": [
+      {
+       "text_layer": "Garden- Warbler",
+       "scan": "Garden-Warbler"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 172,
+   "page": "50",
+   "lines": [
+    [
+     172,
+     36
+    ],
+    [
+     172,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "Length 575 in.; wing to the tip of the 3rd and longest quill 3 in.",
+     "text": "Length 5·75 in.; wing to the tip of the 3rd and longest quill 3 in.",
+     "differences": [
+      {
+       "text_layer": "575 in.",
+       "scan": "5·75 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 172,
+   "page": "50",
+   "lines": [
+    [
+     172,
+     36
+    ],
+    [
+     172,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "Length 575 in.",
+     "text": "Length 5·75 in.",
+     "differences": [
+      {
+       "text_layer": "575",
+       "scan": "5·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5·75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 172,
+   "page": "50",
+   "lines": [
+    [
+     172,
+     36
+    ],
+    [
+     172,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 172,
+     "page": "50",
+     "text_layer": "wing to the tip of the 3rd and longest quill 3 in.",
+     "text": "wing to the tip of the 3rd and longest quill 3 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n171/mode/1up"
+   ],
+   "label": "Wing, to the tip of the 3rd and longest quill",
+   "value": "3",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "7.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "nest2",
+     "range2",
+     "habitat1",
+     "nest3",
+     "nest4",
+     "nest5",
+     "food1",
+     "name1",
+     "voice3",
+     "voice4",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 171,
+   "parts": [
+    [
+     "It is not known",
+     "and Brecon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 171,
+   "parts": [
+    [
+     "In Scotland, although",
+     "in autumn."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 171,
+   "parts": [
+    [
+     "In Ireland the",
+     "districts (Ussher)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 172,
+   "parts": [
+    [
+     "Adult male in",
+     "eyelids white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "nest2",
+  "range2",
+  "habitat1",
+  "nest3",
+  "nest4",
+  "nest5",
+  "food1",
+  "name1",
+  "voice3",
+  "voice4",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

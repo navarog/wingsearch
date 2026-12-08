@@ -465,7 +465,7 @@
    "map_wikipedia": [
     {
      "area": [
-      "NOR",
+      "su-NOR",
       "SWE",
       "FIN",
       "su-RUE"
@@ -522,7 +522,7 @@
     }
    ],
    "map_note": {
-    "text": "Alaska is filled from a book of 1903. The other lands are filled, each whole, for sentences of Wikipedia’s that name them; for “Russia” the map fills Russia in Europe. The first line below gives a wider breeding range, as far as the Pacific coast and across the north of Asia; where it names no land of the map, nothing is drawn.",
+    "text": "Alaska is filled from a book of 1903. The other lands are filled for sentences of Wikipedia’s that name them, each whole but Norway, which is drawn as its main part; for “Russia” the map fills Russia in Europe. The first line below gives a wider breeding range, as far as the Pacific coast and across the north of Asia; where it names no land of the map, nothing is drawn.",
     "of": [
      "map1",
      "mapw1",
@@ -956,6 +956,7 @@
   "The bears: the sentence says that “owls” have fended off animals of a black bear’s size at their nests. It stands in this bird’s article, under Threats, and the fun fact takes it as said of this owl.",
   "“Raptor” is kept as the article’s word for the largest facial disc; a second reader could not be shown that it means every bird of prey.",
   "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s), the wingspan (among the candidates) and the litter size (above).",
-  "Length: 60 statements and about 1,340 words on the face, above the guide’s aim; the map’s legend with its thirteen lands and the two rulers take a good part of them. The cuts made for length are among the candidates. One food picture only (a rat for “rodents”, a pair already read): the article has the owl living almost wholly on small rodents, and the other prey is said in a line."
+  "Length: 60 statements and about 1,340 words on the face, above the guide’s aim; the map’s legend with its thirteen lands and the two rulers take a good part of them. The cuts made for length are among the candidates. One food picture only (a rat for “rodents”, a pair already read): the article has the owl living almost wholly on small rodents, and the other prey is said in a line.",
+  "Mended on 7 Dec 2026 for the owner’s ruling of that day: a land of Europe is drawn as its main part where the source speaks of the bird in Europe. Norway, named by a sentence of the article that begins with Europe, is drawn as its main part; Svalbard and Jan Mayen are no longer filled."
  ]
 }

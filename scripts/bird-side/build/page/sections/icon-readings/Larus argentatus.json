@@ -1,0 +1,23 @@
+{
+ "bird": "Larus argentatus",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crustaceans",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a rounded domed shell on top, two round eyes under its rim, and two big pincers held out in front; no walking legs drawn (could also be: a clam or mussel shell with a face, or a round face with a big moustache; crab is likelier)",
+   "verdict": "fits",
+   "note": "A crab is a plain, well-known example of the group of crustaceans.",
+   "round": "icons-701"
+  },
+  {
+   "icon": "lorc/egg-clutch",
+   "word": "eggs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a heap of about six or seven oval eggs piled together, seen from the side, two of them with a small crack in the shell (could also be: a cluster of buds, nuts or a pine cone; eggs is likelier because of the cracks)",
+   "verdict": "fits",
+   "note": "The picture shows a heap of oval eggs, two of them with cracked shells, which is the thing the word names.",
+   "round": "icons-701"
+  }
+ ]
+}

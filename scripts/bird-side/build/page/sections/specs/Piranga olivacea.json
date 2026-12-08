@@ -1,0 +1,881 @@
+{
+ "bird": "Piranga olivacea",
+ "slug": "scarlet-tanager",
+ "name": "Scarlet Tanager",
+ "sources": {
+  "wikipedia": "Scarlet_tanager",
+  "wikidata": "Q1193366"
+ },
+ "why": [
+  "The lead is the male’s colour: Wikipedia has the breeding male bright red, his wings and tail black, and the 1903 book calls the summer male crimson or scarlet. With it stand the yellow-olive female, the male’s duller dress outside the breeding season, and the two red relatives he differs from.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, the average weight while breeding against that at the start of migration, a nestling’s weight at hatching and at ten days, and fledgling success in small woods against wide forest, which stands under Habitat because this is a bird of big forest. The map is the 1903 book’s alone: the article names no land of the map’s set for the breeding or the winter range."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Scarlet, with black wings",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A male in the breeding season is bright red, and his wings and tail are black.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book calls the summer male crimson or scarlet, his wings and tail black.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The female is yellow-olive: olive on top and yellowish underneath.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Outside the breeding season the male looks much like a female, though his wings and tail stay darker.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "His red is intense and deep. The males of two relatives that occasionally live alongside it, the summer tanager as well as the northern cardinal, are red in a similar way but less deep in shade, and both lack the black wings.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–19",
+        "unit": "cm",
+        "as": "16 to 19 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "25–30",
+        "unit": "cm",
+        "as": "25 to 30 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "23.5–38",
+        "unit": "g",
+        "as": "23.5 to 38 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Average while breeding",
+        "stat": {
+         "id": "w-breed",
+         "fig": "25",
+         "unit": "g",
+         "as": "25 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Average as migration starts",
+        "other": true,
+        "stat": {
+         "id": "w-migr",
+         "fig": "35",
+         "unit": "g",
+         "as": "35 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "For a short while a young male wears a more complicated, patchy plumage, in between that of grown males and that of females.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its breeding home is deciduous forest in large stretches, above all where there are oaks.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Forest a breeding population needs to keep going, at least",
+       "stat": {
+        "id": "ha",
+        "fig": "10–12",
+        "unit": "ha",
+        "as": "at least 10 to 12 hectares",
+        "on": [
+         "wp:Behavior/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Fledgling success, western New York: scattered wood patches",
+        "stat": {
+         "id": "s22",
+         "fig": "22",
+         "unit": "%",
+         "as": "22%",
+         "on": [
+          "wp:Breeding/p1/s12"
+         ]
+        }
+       },
+       {
+        "label": "Fledgling success, western New York: wide, undisturbed forest",
+        "other": true,
+        "stat": {
+         "id": "s64",
+         "fig": "64",
+         "unit": "%",
+         "as": "as high as 64%",
+         "on": [
+          "wp:Breeding/p1/s12"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s7",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p2/s4",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behavior/p2/s7",
+        "from": "raspberries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly insects. Fruit is taken too, when there is plenty of it, and mainly at times when insects are scarce.",
+      "on": [
+       "wp:lead/p1/s7",
+       "wp:Behavior/p2/s3",
+       "wp:Behavior/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food high in the trees, often out of sight. Sometimes it flies out, catches insects in the air and returns to roughly the same perch; this style of hunting is known as sallying.",
+      "on": [
+       "wp:Behavior/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Flying insects of any kind are readily taken when they are common: cicadas, beetles, flies, dragonflies, grasshoppers, moths and butterflies, and bees, wasps and hornets are some of them. It also takes spiders, earthworms and snails.",
+      "on": [
+       "wp:Behavior/p2/s4",
+       "wp:Behavior/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "usually four eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "Eggs 3–5",
+         "to": "Eggs 3–5"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "11–14",
+        "unit": "days",
+        "as": "11 to 14 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "The young have left the nest by",
+       "stat": {
+        "id": "leave",
+        "fig": "9–12",
+        "unit": "days",
+        "as": "9–12 days",
+        "on": [
+         "wp:Breeding/p1/s9"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nst1",
+      "say": "A nest typically sits on a horizontal branch of a tree.",
+      "on": [
+       "wp:Threats_and_status/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nst1b",
+      "say": "A 1903 book finds it nesting in woods, groves and orchards, and calls the nest a rather loose and shallow build of twigs, fibres and rootlets.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "egg1",
+      "say": "Its eggs are light blue. Often they have a slight touch of green or of white.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "egg1b",
+      "say": "A 1903 book describes them as dull greenish-blue, fully spotted with brown and lilac.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Newly hatched, on average",
+        "stat": {
+         "id": "w-hatch",
+         "fig": "3.97",
+         "unit": "g",
+         "as": "3.97 g",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "By 10 days",
+        "other": true,
+        "stat": {
+         "id": "w-10d",
+         "fig": "20–22",
+         "unit": "g",
+         "as": "20–22 g",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ]
+        }
+       }
+      ],
+      "note": "What a nestling weighs."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p3/s3",
+      "from": "an immediately distinctive",
+      "to": "chip-churr"
+     },
+     "lead_in": "Its call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "Its song is a little like the American robin’s, only hoarser. It is only slightly different from what the western tanager and the summer tanager sing.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "arrive",
+      "say": "Males reach the breeding grounds between mid-May and early June. Females generally follow, by several days or as much as a week.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "brood",
+      "say": "It apparently cannot start a second brood when a first try at nesting has been disturbed.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Range and migration",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range2",
+       "from": "breeds nearly through U. S. range",
+       "to": "breeds nearly through U. S. range"
+      }
+     },
+     {
+      "area": [
+       "sub-caribbean",
+       "MEX",
+       "sub-central-america"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "winters in W. Indies",
+       "to": "Cent. Am."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "adjoining British Provinces",
+       "to": "adjoining British Provinces"
+      },
+      "why": "provinces told only by where they lie (“adjoining”): the book names none of them, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "W. to Kansas",
+       "to": "N. of Massachusetts"
+      },
+      "why": "a limit and a direction (“W. to”, “N. of”): the book says how far west the bird goes and north of where it is not common, not that it fills those lands; the four lands it names lie inside the United States, which is filled"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "northern S. Am.",
+       "to": "northern S. Am."
+      },
+      "why": "a part of a continent, told by a direction (“northern”); no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii, and draws it as “Breeds”, because the book has the bird breed nearly through its U. S. range. For “W. Indies, E. Mexico, Cent. Am.” the Caribbean, Mexico and Central America are filled whole as “Winters”. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1903: the United States (without Alaska and Hawaii) as “Breeds”, and the Caribbean, Mexico and Central America as “Winters”, each whole. The north-west of South America, where the first line below has the bird spend the winter, is not drawn. In that line Central America is a land it flies through; the map, after the book, marks it as a winter land.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds mainly in eastern North America. For the winter it flies through Central America to the north-west of South America, to mountain forest in the foothills of the Andes.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:lead/p1/s6",
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Around April it is on its way through Central America, and around October once more.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "By about May they start to arrive in numbers where they breed. In midsummer the move back south already begins, and by early October every bird is on its way.",
+      "on": [
+       "wp:Behavior/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "the same status, least concern, in a sentence that opens with an estimate of the bird’s numbers as of 2025.",
+      "on": [
+       "wp:Threats_and_status/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An estimate as of 2025 puts the world’s grown scarlet tanagers at 2.6 million. That number is expected to be falling, and in some areas populations are in decline.",
+      "on": [
+       "wp:Threats_and_status/p2/s5",
+       "wp:lead/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Often they are killed when they crash into things people have built, such as buildings, cars, and towers for TV and radio.",
+      "on": [
+       "wp:Threats_and_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It does best deep inside a forest: there it is less open to predators, and the brown-headed cowbird, a brood parasite, troubles it less.",
+      "on": [
+       "wp:Threats_and_status/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In small plots of broken-up forest it meets predation and brood parasitism at high rates, and from plots below a minimum size it is often missing altogether. Such breaking-up of forest is quite widespread.",
+      "on": [
+       "wp:Threats_and_status/p2/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Nests robbed by predators, in one study",
+       "stat": {
+        "id": "pred",
+        "fig": "69–78",
+        "unit": "%",
+        "as": "69–78%",
+        "on": [
+         "wp:Threats_and_status/p1/s4"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When it has caught a bee, a wasp or a hornet, it rakes the insect against a branch before eating it. That takes the stinger off.",
+      "on": [
+       "wp:Behavior/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is called a tanager, yet since 2009 it has been counted in the cardinal family. Before that it stood in the tanager family; several genetic studies then indicated that the Piranga tanagers are nearer kin of the cardinals and their allies.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says grown males often show odd colouring: a body of yellow, orange or flame colour, or red patches on the wing-coverts.",
+      "on": [
+       "odd"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The first half of its scientific name, Piranga, goes back to Tijepiranga, a Tupi name for some unknown small bird. The second half, olivacea, is from a Neo-Latin word that means olive-green; it describes the plumage of the females and the young.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Some scientists of the 19th century called the species erythromelas instead, from Greek words for red and black, going by male specimens.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Both sexes have a fairly stout, smooth bill of a pale horn colour.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the 1903 book calls the summer male’s bill and feet dark horn-colour; the two do not agree and neither is a thing a child would repeat (told in the doubts)"
+  },
+  {
+   "say": "A 1903 book gives a length of 6.75–7.00 and an extent of 11.00–12.00.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit, and one figure of “7.00” is broken type whose reading is not certain; the article’s figures in centimetres stand on the face (told in the doubts)"
+  },
+  {
+   "say": "A 1903 book has the winter male like the female, but his wings and tail black.",
+   "on": [
+    "range1"
+   ],
+   "why": "the article’s line on the male outside the breeding season stands in the lead; the page ran long (told in the doubts)"
+  },
+  {
+   "say": "A 1903 book has the female clear olive-green above and clear greenish-yellow below, her wings and tail dusky.",
+   "on": [
+    "female"
+   ],
+   "why": "the article’s line on the female says as much"
+  },
+  {
+   "say": "Of the four Piranga species that breed north of Mexico’s border it is the smallest, by a small margin.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "says little without the other three birds; the figures show its size"
+  },
+  {
+   "say": "It can also be found in young woods, and occasionally where many shade trees are planted in suburbs, parks and cemeteries; how well it does there varies.",
+   "on": [
+    "wp:Behavior/p1/s2"
+   ],
+   "why": "the page ran long; Habitat keeps the big forest and its numbers"
+  },
+  {
+   "say": "Among its fruits are mulberries, strawberries, chokeberries, huckleberries, raspberries and blackberries.",
+   "on": [
+    "wp:Behavior/p2/s7"
+   ],
+   "why": "a list; one of the berries stands under a food picture"
+  },
+  {
+   "say": "Now and then its prey is caught on the ground of the forest.",
+   "on": [
+    "wp:Behavior/p2/s2"
+   ],
+   "why": "the page ran long; Food keeps the hunt high in the trees"
+  },
+  {
+   "say": "Once the adults have come, it usually takes under two weeks until the nest is built and the eggs are laid.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long; Behaviour keeps when the males and the females come"
+  },
+  {
+   "say": "How far north a pair breeds decides when its young hatch and fledge: in the south of the range in June or early July, in the far north late, in August or even at the start of September.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "By ten days a nestling has 70% of a parent’s weight; the young are able fliers at an age of a few weeks.",
+   "on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "the 70% does not fit the article’s own average for a breeding adult (told in the doubts); Nesting is full"
+  },
+  {
+   "say": "Of 16 nests studied in Michigan, half brought out at least one fledgling.",
+   "on": [
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "another measure than the two figures from New York, which stand on one ruler"
+  },
+  {
+   "say": "When the weather turns unusually cold, they may die of exposure, or starve because insects are lacking.",
+   "on": [
+    "wp:Threats_and_status/p1/s1"
+   ],
+   "why": "Conservation has four tiles"
+  },
+  {
+   "say": "Apart from cowbirds, predators are the main direct reason why nests fail. Most nest robbers on record are birds: blue jays, common grackles, American crows; squirrels, chipmunks, raccoons, house cats and snakes rob many as well.",
+   "on": [
+    "wp:Threats_and_status/p1/s3",
+    "wp:Threats_and_status/p1/s5"
+   ],
+   "why": "a list of animals; the share of nests robbed in one study is shown as a figure"
+  },
+  {
+   "say": "Hawks of three kinds, merlins and several owls hunt it, from the time it fledges and all through its adult life.",
+   "on": [
+    "wp:Threats_and_status/p1/s6"
+   ],
+   "why": "a list of hunters; Conservation has four tiles"
+  },
+  {
+   "say": "It has no defence of its own against the cowbird: it came to breed deep in forest and did not meet that bird before forests were broken up.",
+   "on": [
+    "wp:Threats_and_status/p2/s2"
+   ],
+   "why": "needs brood parasitism explained, which no source in hand does; the line on the forest’s inside names the cowbird"
+  },
+  {
+   "say": "In Western Europe it is an extremely rare stray visitor.",
+   "on": [
+    "wp:Behavior/p1/s6"
+   ],
+   "why": "stray birds; the page ran long"
+  },
+  {
+   "say": "Females, young birds and males out of breeding dress can be told from summer tanagers, which are browner, and from western tanagers, which have bold white wing bars.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "a guide to telling three birds apart; the lead names the two red relatives"
+  },
+  {
+   "say": "A 1903 book gives the eggs as 0.95 × 0.65.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a measure without a unit"
+  },
+  {
+   "say": "A 1903 book says it is not common north of Massachusetts.",
+   "on": [
+    "range2"
+   ],
+   "why": "a note on numbers in 1903; the words stand in the map’s list as not drawn"
+  },
+  {
+   "say": "Wikidata says it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is given only as an item number, without a readable name, and neither the article nor the book speaks of the time of day"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length and the spread wings: Wikipedia gives 16 to 19 cm and 25 to 30 cm. The 1903 book’s “Length 6.75–7.00; extent 11.00–12.00” names no unit, and in the print the first figure after the point in “7.00” is broken type: it is read as 7.00, and the record of the second reading says that this reading is not certain. The page shows nothing of that passage and builds nothing on it. The card prints a wingspan of 28 cm (not shown).",
+  "The clutch: the article has usually four eggs, at times three to five, and as an exception one to six; the 1903 book has 3–5. The figure shows the article’s usual four, the book’s words stand under it.",
+  "The eggs’ colour: the article has light blue with a slight tinge of green or white and says nothing of spots; the 1903 book has dull greenish-blue, fully spotted with brown and lilac. Both are shown, the book’s as the book’s.",
+  "The bill: the article calls it pale and horn-coloured in both sexes, the 1903 book calls the summer male’s bill and feet dark horn-colour. Neither is shown; both are among the candidates.",
+  "The male outside the breeding season: the article says his wings and tail stay darker, the 1903 book says they are black. The article’s stands in the lead; the book’s is among the candidates.",
+  "The nestling’s weight: the article says 20–22 g at ten days is 70% of a parent’s weight, while its own average for a breeding adult is 25 g, of which 20–22 g would be 80 to 88%. The page shows the grams and not the share.",
+  "The weights: the sentence gives a span, 23.5 g to 38 g, and two averages; “average” is no hedge the generator knows, so it stands in the names of the two rows.",
+  "The forest needed: the sentence says “at least” before its 10 to 12 hectares, a hedge the generator does not know; it stands in the name over the figure. “Viable” is said as “to keep going”.",
+  "Fledgling success (22% and as high as 64%, western New York) is the article’s term and is not explained there; the names of the ruler’s two rows keep the term and the place, since a second reader doubted shorter names that could be read as figures for the bird everywhere. The Michigan study’s 50% counts nests that brought out one fledgling or more, another measure, and is not on the ruler.",
+  "The status: Wikidata’s least concern is of the Red List’s edition 2021.3. The article states the same status twice. Its sentence in the last part opens with the year 2025: the year stands with the estimate of the bird’s numbers, and the status follows in the same sentence. A second reader doubted a line that dated the status itself to 2025, so the line beside Wikidata’s status says only that the sentence gives the same status and opens with that estimate. The opening’s sentence names no year and is listed in status_read.",
+  "The map, the United States: “Eastern U. S.” fills the main part of the country whole, though the book means its east and gives Kansas, the Indian Territory and Texas as the western limit. “Breeds” rests on the book’s words that it breeds nearly through its U. S. range.",
+  "The map, the winter lands: “W. Indies” is read as the older name of the Caribbean, “Cent. Am.” as Central America, and “E. Mexico” fills Mexico whole. The article does not have the bird winter there: it has it fly through Central America to the north-west of South America. The map is the book’s, and the line under it says where the two differ.",
+  "The map, South America: the book’s “northern S. Am.” is not drawn. It is a part of a continent told by a direction; filled by the continent’s name it would paint all of South America for a bird that the article places in the Andean foothills of the north-west. So the land where the article has it winter is missing from the map, and the line under the map says so. A second reader may judge the other way; the rule of names fills a part’s land whole.",
+  "The map, Canada: the book’s “adjoining British Provinces” names no province and is not drawn; the article says eastern North America and names no province either. So no land north of the United States is filled, though both sources have the bird there.",
+  "The map, places from sentences: none. The article names no country, state or island of the map’s set as a place where the bird breeds or winters. Michigan and New York are named for two studies of nests and lie inside the book’s fill; Western Europe is named for stray birds.",
+  "Brood parasitism: the article uses the term and does not explain it, and neither does the book. The page uses the term once, calls the cowbird a brood parasite, and explains nothing it has no source for.",
+  "The book’s heading is not cited. It gives a second English name, Black-winged Redbird, and the species name erythromelas with its Greek roots in Greek letters; one of those letters carries a breathing mark that no font of a page holds, and the generator refuses a page whose box shows it. So the second name and the book’s use of erythromelas are not on the page (a request is written); the line on erythromelas under Its names is the article’s.",
+  "The picture: the packet sets no figure for this bird, so the page has no picture and opens with its lead.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The lead: the male’s red with black wings is taken as what the bird is known for; that science moved it out of the tanager family is the second fun fact.",
+  "Length: 58 statements and about 1,180 words on the face, above the guide’s aim; the map with its legend and its lines takes about 250 of them, and four rulers stand on the page. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s9",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

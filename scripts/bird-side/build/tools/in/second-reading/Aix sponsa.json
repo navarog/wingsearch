@@ -1,0 +1,53 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "spon'sa",
+     "picture_has": "spon′sa",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark after 'spon' is printed as a slanting accent stroke (like a prime, ′); the words put a straight typewriter apostrophe (U+0027) in that place. The mark is there in both and at the same place; only its form differs. All else agrees: the print has a space before the colon after 'betrothed' (spacing only), curly double quotation marks round THE BRIDE as in the words, and WOOD DUCK. SUMMER DUCK. THE BRIDE. in capitals and small capitals (type style).",
+   "words": "A. spon'sa. (Lat. sponsa, betrothed: i. e., as if in wedding dress. Fig. 636.) Wood Duck. Summer Duck. “The Bride.”",
+   "then": "kept: the mark after “spon” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Temperate North America, but especially U. S., breeding nearly throughout its range, wintering"
+  },
+  "nest1-2": {
+   "same": true,
+   "words": "chiefly in the South; Cuba; casually in Europe."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "This exquisite bird is commonly dispersed in wooded portions of the country near water; it nests usually in hollows of trees, whence the young scramble and drop out, or are transported in the bill of the parent."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The print has a short dash in (8–15), a multiplication sign in 2.00 × 1.50 and full stops on the line as decimal points, as in the words.",
+   "words": "Eggs about 12, but very variable in number (8–15), of pale buff or creamy color and the usual smooth shell and elliptical shape, about 2.00 × 1.50."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The pernicious spring shooting of the bird on its breeding grounds has made it rare in many places where it was once common."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Short dash between 18.00 and 20.00 and decimal points on the line, as in the words.",
+   "words": "Length 18.00–20.00"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "'extent' ends one line and 'about 28.00' begins the next.",
+   "words": "extent about 28.00"
+  },
+  "hybrid-1": {
+   "same": true,
+   "words": "In confinement or semi-domestication, as the bird is often kept for its beauty, it hybridizes freely with various other species, some of a different subfamily."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Poecile atricapillus",
+ "files": {
+  "sections/wikipedia/Black-capped_chickadee.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-capped_chickadee",
+   "fetched": "2026-12-06T15:48:05Z",
+   "bytes": 470768,
+   "sha256": "87cf6ca4d184cce2c4967fdb234174127a6d0d4b24a7eb3b116861a601c114ec",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q282687.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q282687.json",
+   "fetched": "2026-12-05T05:42:14Z",
+   "bytes": 142270,
+   "sha256": "8d0dcc8c0c21d1b2a5b79561b0930f1158039323d96e05478d49bd8ff792624a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q282687.html": {
+   "url": "https://www.wikidata.org/wiki/Q282687",
+   "fetched": "2026-12-06T15:48:15Z",
+   "bytes": 525108,
+   "sha256": "efb761e1bc926dea6cd0244a0bb7a337ebedcff72ce47f2790b4902e691d5ba6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

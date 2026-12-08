@@ -1,0 +1,54 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "vesperti'na (straight upright apostrophe as stress mark)",
+     "picture_has": "vesperti′na (slanting stress mark, a prime-like stroke after the syllable)",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark stands at the same place as in the words; only its form differs (print: slanting stroke like a prime; words: straight apostrophe). In 'Hesperus' the second e is a heavy, blotted letter (looks like a thick e); it cannot be read for certain but nothing else fits. Everything else agrees, 'Fig. 236.' included. The English name is set in capitals and small capitals (large E, G), which agrees with the capitals of the words.",
+   "words": "H. vesperti'na. (Lat. vespertina, of Hesperus. Fig. 236.) Evening Grosbeak.",
+   "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "In 'migrations' the dot of the first i is faint or missing in the print; the letter reads as i.",
+   "words": "Western U. S., northerly, and adjoining British Provinces, N. to the region of the Saskatchewan, E. regularly to Lake Superior, irregularly to Kansas, Kentucky, Ohio, Ontario, Quebec, New York, Pa., and New England; common in its ordinary range, but somewhat irregularly distributed, especially during its migrations, when it may appear unexpectedly in large roving flocks."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "Print has curly double quotation marks with the comma inside the closing mark, as the words have.",
+   "words": "In some places it is known as “sugar-bird,” from its fondness for the maple (Acer saccharinum)."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The nest and eggs remained unknown till those of its western variety were discovered in Yolo Co., Cala., May 10, 1886,"
+  },
+  "size3-1": {
+   "same": true,
+   "words": "This nest was in a pine tree at a height of 35 feet, in the fork of a limb, substantially built with a foundation of twigs upon which was a neat superstructure of fine rootlets; it contained 4 eggs, averaging 0.92 × 0.64, light bluish-green, spotted and blotched irregularly with dark brown and black."
+  },
+  "male-1": {
+   "same": true,
+   "note": "'Adult' ends one line and '♂:' begins the next.",
+   "words": "Adult ♂: General color sordid yellow, overlaid with a sooty-olive shade, deepest on fore parts, quite black on crown, clearest below behind."
+  },
+  "len-1": {
+   "same": true,
+   "note": "The range is divided at a line end after the dash: '7.50–' / '8.50'.",
+   "words": "Length 7.50–8.50"
+  },
+  "sun-1": {
+   "same": true,
+   "words": "In full plumage this is a bird of distinguished appearance, whose very name suggests the far-away land of the dipping sun, and the tuneful romance which the wild bird throws around the fading light of day;"
+  },
+  "nest1896-1": {
+   "same": true,
+   "words": "Another nest with eggs, taken June 18, 1896, in El Dorado Co., Cala., is figured in colors in the Nidologist for Sept. 1896."
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "bird": "Nestor notabilis",
+ "fills": [
+  {
+   "area": "NZ-CAN",
+   "kind": "lives",
+   "words": "in the Canterbury Province",
+   "fact": "map1"
+  },
+  {
+   "area": "NZ-OTA",
+   "kind": "lives",
+   "words": "in the snow-mountains of the Otago Province",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the slopes of the Southern Alps",
+   "why": "a range of mountains; no area of the map’s set has that name",
+   "fact": "nd1"
+  }
+ ]
+}

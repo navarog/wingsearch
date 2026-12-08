@@ -358,7 +358,7 @@
        "su-RUE",
        "TUR",
        "GRC",
-       "ITA"
+       "su-ITX"
       ],
       "kind": "lives",
       "word": {
@@ -369,7 +369,10 @@
       }
      },
      {
-      "area": "su-ESX",
+      "area": [
+       "su-ESX",
+       "su-PRX"
+      ],
       "kind": "lives",
       "word": {
        "id": "map2",
@@ -447,7 +450,7 @@
    },
    "which": {
     "id": "which",
-    "say": "Russia in Europe and Italy are filled whole, though the book says only their south; for the Spanish Peninsula, mainland Spain. The Canaries and Madeira, which the book says it visits, are not drawn, nor the Danube’s valley and the Mediterranean’s basin as places of their own. “About this map” lists other places the book names that are not drawn.",
+    "say": "Russia in Europe and the main part of Italy are filled whole, though the book says only their south; for the Spanish Peninsula, the main parts of Spain and Portugal. The Canaries and Madeira, which the book says it visits, are not drawn, nor the Danube’s valley and the Mediterranean’s basin as places of their own. “About this map” lists other places the book names that are not drawn.",
     "on": [
      "range6",
      "range7"
@@ -791,7 +794,7 @@
   "The beekeepers: the 1899 book says the bird was hated for its ravages on hives; the article says its effect on bee populations is small and that where it lives fewer than one worker bee in a hundred is eaten. Both are shown, each with its source.",
   "The map, Russia: the book says Southern Russia. It is drawn as Russia in Europe, filled whole, as on the other pages of this half that have a book’s south or north of Russia; the line under the legend says the book means only the south.",
   "The map, Turkey and Italy: the Turkey of 1899 was a wider land than the area of that name in the map’s set, which is what is filled. Italy is filled whole for Southern Italy.",
-  "The map, the Spanish Peninsula: read as the old name of the peninsula that holds Spain and Portugal. A first build filled the main parts of both; a second reader doubted Portugal, which the book’s words do not name, and that fill was taken out. The mainland of Spain is filled (the main part, since the book names the Canaries by themselves); Portugal is not.",
+  "The map, the Spanish Peninsula: read as the old name of the peninsula that holds Spain and Portugal. A first build filled the main parts of both; a second reader doubted Portugal, which the book’s words do not name, and that fill was taken out. On 7 Dec 2026 the owner ruled that the words are drawn as Spain and Portugal, main parts, and both are filled again (the main parts, since the book names the Canaries by themselves).",
   "The map, the Canaries and Madeira: the book says the bird visits them. They are not drawn: the map has no colour for a visit.",
   "The map, North Africa: a first build filled the set’s Northern Africa as “Lives” for the book’s words. A second reader doubted it: the area as the set has it holds Sudan, and the book’s North Africa may not. The book’s fill was taken out, and its words stand among the places not drawn. The same area is filled as “Breeds” for the article’s opening sentence, which names the north of Africa among the breeding lands (clause “named”); by the rule of the named lands it is filled whole, Sudan included. So the land is drawn for the newer source and not for the book, and a reader of the page should know that the set’s area is wider than either source need mean.",
   "The map, Wikipedia’s places: Western Asia, Northern Africa and Southern Africa are added as “Breeds” for the article’s opening (clause “named”: the direction before each name is part of the land’s own name in the map’s set). Western Asia in the set takes in Arabia; Turkey inside it keeps the book’s “Lives”. Southern Africa stands apart from the other fills: the sentence names it outright among the breeding lands and has no word of a cut-off population, so it is filled; the sentence after it calls those birds resident. Southern Europe is not added, because the generator refuses a fill that would paint over the book’s Italy; central Europe and tropical Africa are no areas of the set.",
@@ -799,6 +802,7 @@
   "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, a threat or a trend, so Conservation holds the status and the bird’s standing with beekeepers.",
   "The lead: bee-eating is taken as what the bird is known for; its colours stand under Size and look. The article’s sentence on the food speaks of bee-eaters, not of this species by name; a second reader doubted a first wording that began “It eats”, and the line now speaks of bee-eaters as the sentence does.",
   "Not used from Wikidata: the range map image and the six “main food source” statements (bee, wasps, termite, Odonata, butterfly, beetle), none of which names a source.",
-  "Length: 59 statements and about 1,050 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 250 of them. The cuts made for length are among the candidates."
+  "Length: 59 statements and about 1,050 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 250 of them. The cuts made for length are among the candidates.",
+  "Second pass of 7 Dec 2026 (the three rulings of that day): Italy, filled for the book’s “Southern Italy”, is drawn as its main part (a land of Europe is drawn as its main part where the source speaks of the bird in Europe); Sardinia and Sicily, which the set has apart, are no longer filled. The Canaries and Madeira, which the book has the bird visit, stay not drawn: the book names no season, and the question is put to the owner."
  ]
 }

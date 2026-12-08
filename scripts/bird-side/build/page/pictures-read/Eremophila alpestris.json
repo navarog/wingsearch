@@ -1,0 +1,25 @@
+{
+ "bird": "Eremophila alpestris",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf561",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird’s head and neck, seen from the side and facing right, with a short pointed bill. A dark band lies on the top of the head with a small pointed tuft sticking out behind it, a dark patch runs from the bill past the eye and down the cheek, and a dark band crosses below the pale throat.",
+   "agrees": true,
+   "remark": "The figure is a black-ink line engraving of a bird's head and neck only, in side view facing right, with a short pointed bill; a dark band lies across the front of the crown and ends behind in a small pointed tuft, a dark patch runs from the base of the bill under and past the eye and curves down the cheek, and a dark band crosses the neck below a white throat. Nothing the line says is missing from the picture and it names nothing that is not there. It leaves out the pale forehead and pale stripe over the eye between the crown band and the face patch, the eye drawn as a dark ball ringed with white dashes, the finely hatched grey nape and hindneck sloping to a point at the left, and that there is no body, no background and no lettering on the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-1-leaf561",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 505, in the lower part of the page. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C.",
+   "agrees": true,
+   "remark": "The printed page number at the top of the page is 505, beside the running head 'ALAUDIDAE: LARKS.', and the figure stands below the middle of the page, on the right-hand side next to Fig. 339, so 'the lower part of the page' holds (the line does not say it is the right-hand figure). The printed caption under it reads 'Fig. 340. - Shore Lark, nat. size. (Ad. nat. del. E. C.)', which is what the line quotes; I searched the four quarters and found no name, initials, monogram or title on the drawing itself, so the initials are in the caption only, as the line says. The author Coues and the year 1903 cannot be seen on these pictures, and the expansion 'drawn from nature by E. C.' is a reading of the Latin abbreviation, not something printed in full.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

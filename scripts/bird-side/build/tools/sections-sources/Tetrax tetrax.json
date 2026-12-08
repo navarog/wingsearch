@@ -1,0 +1,26 @@
+{
+ "bird": "Tetrax tetrax",
+ "files": {
+  "sections/wikipedia/Little_bustard.html": {
+   "url": "https://en.wikipedia.org/wiki/Little_bustard",
+   "fetched": "2026-12-06T15:55:38Z",
+   "bytes": 216581,
+   "sha256": "af2bc45e6925ac6889dc921c2886bbce904cf813c3da8e7b4d0ecb2dfb9c1f26",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q188601.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q188601.json",
+   "fetched": "2026-12-05T02:54:34Z",
+   "bytes": 176463,
+   "sha256": "a1ce6f77ddda46113acc1ecbfc9b918f9b7d3987bf5df27ec7924cbabea8c6fc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q188601.html": {
+   "url": "https://www.wikidata.org/wiki/Q188601",
+   "fetched": "2026-12-06T15:55:43Z",
+   "bytes": 627997,
+   "sha256": "a62ef5bdf2e1eaf2df4126bea50f914bb2162bb13b0f7be5a3d1ad5ab2a3076e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

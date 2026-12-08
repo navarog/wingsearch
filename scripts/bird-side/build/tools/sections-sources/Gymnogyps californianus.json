@@ -1,0 +1,26 @@
+{
+ "bird": "Gymnogyps californianus",
+ "files": {
+  "sections/wikipedia/California_condor.html": {
+   "url": "https://en.wikipedia.org/wiki/California_condor",
+   "fetched": "2026-12-06T15:54:35Z",
+   "bytes": 693931,
+   "sha256": "5400a4bb28c936d60de31505dca12e3e4cb4f9871428a5c47e0b20f106651154",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q194314.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q194314.json",
+   "fetched": "2026-12-05T02:38:58Z",
+   "bytes": 158814,
+   "sha256": "04385a0439778b064afcaa42ac148f718bf9c8bc1e903fbe94d09b6091bdf055",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q194314.html": {
+   "url": "https://www.wikidata.org/wiki/Q194314",
+   "fetched": "2026-12-06T15:54:45Z",
+   "bytes": 566452,
+   "sha256": "855e3f6f34e0df7c5d531fadee3cac791db318e870328c60186c5de8b6e11451",
+   "licence": "CC0 1.0"
+  }
+ }
+}

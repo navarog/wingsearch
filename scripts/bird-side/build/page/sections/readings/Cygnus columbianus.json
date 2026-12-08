@@ -1036,6 +1036,87 @@
    "rests_on": [
     "range2"
    ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Of England and Wales the book names only some parts of the coasts; both are filled whole. Scotland stands under “Lives”: the book names no season for it. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "37b6ff8418f7976a74fa374e4286eff9096be67297cc02c5adc489c9021a8b3c",
+   "note": "The book says \"in severe winters on some parts of the coasts of England and Wales\", and the legend fills both whole under Winters. The Scotland clause, \"in Scotland it is sometimes abundant\", names no season of its own, and the map lists the book's other places under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range2",
+    "range6",
+    "nest1",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "961",
+   "verdict": "doubt",
+   "line": "England, Wales, Scotland, Japan and China are filled from an 1899 book, the other lands for sentences of Wikipedia’s; each land is filled whole. Not filled: Korea, and the British Isles beyond England, Wales and Scotland. Alaska shows as a breeding land only.",
+   "key_sha256": "9b3de883a017154af2f6cd178d6be6ddb3540434f28d0497c57fb22c78adb276",
+   "note": "The sources of the fills and the unfilled Korea and other British Isles match the grounds, and Alaska is listed only under Breeds. But the map fills \"Denmark (main part)\", \"Netherlands (main part)\" and \"United States (main part)\", so \"each land is filled whole\" can be read to claim more than the map shows.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range6",
+    "wp:C._c._columbianus_distribution/p1/s1",
+    "wp:C._c._bewickii_distribution/p1/s6",
+    "wp:C._c._bewickii_distribution/p1/s3",
+    "wp:C._c._columbianus_distribution/p1/s4",
+    "wp:C._c._bewickii_distribution/p1/s1",
+    "wp:C._c._columbianus_distribution/p1/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:C._c._bewickii_distribution/p1/s3",
+    "wp:C._c._bewickii_distribution/p1/s6",
+    "wp:C._c._columbianus_distribution/p1/s3",
+    "wp:C._c._columbianus_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the areas “Denmark (main part)” and “Netherlands (main part)” are filled and listed under “Winters”, for these words of Wikipedia’s: “Denmark, the Netherlands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4d2461af23d7bb5a3c764b42d596308ff2d1d276968cfa0f5cdad06b8713ca24",
+   "note": "\"to winter in […]\" plainly names both lands as wintering places, with no hedge.",
+   "rests_on": [
+    "wp:C._c._bewickii_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus columbianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "962",
+   "verdict": "true",
+   "line": "England, Wales, Scotland, Japan and China are filled from an 1899 book, the other lands for sentences of Wikipedia’s; each land is filled whole; for the United States, for the Netherlands and for Denmark that is the main part. Not filled: Korea, and the British Isles beyond England, Wales and Scotland. Alaska shows as a breeding land only.",
+   "key_sha256": "5d5463ba46e1591b0fc4022b2eb1313afffa0ba90e1ec31814d03d6543b627f9",
+   "note": "The map statement agrees with the note. It has Scotland (Lives) and England, Wales, Japan and China (Winters) from the 1899 Saunders words. It has Alaska, Canada and Russia (Breeds) and Denmark, the Netherlands […] United States (Winters, each 'main part') from the Wikipedia sentences, and Alaska is listed under Breeds only. Korea and the rest of the British Isles stand nowhere in the fills, so the 'Not filled' line matches the map.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range6",
+    "wp:C._c._columbianus_distribution/p1/s1",
+    "wp:C._c._bewickii_distribution/p1/s6",
+    "wp:C._c._bewickii_distribution/p1/s3",
+    "wp:C._c._columbianus_distribution/p1/s4",
+    "wp:C._c._bewickii_distribution/p1/s1",
+    "wp:C._c._columbianus_distribution/p1/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:C._c._bewickii_distribution/p1/s3",
+    "wp:C._c._bewickii_distribution/p1/s6",
+    "wp:C._c._columbianus_distribution/p1/s3",
+    "wp:C._c._columbianus_distribution/p1/s4"
+   ]
   }
  ]
 }

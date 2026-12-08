@@ -1,0 +1,920 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Alauda arvensis",
+ "common": "Eurasian Skylark",
+ "card": {
+  "id": 551,
+  "common": "Eurasian Skylark",
+  "set": "promoUK",
+  "points": 5.0,
+  "wingspan_cm": 33,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "Skylarks are under threat in the UK—their population more than halved between 1980 and 2025.",
+  "power": "When another player draws a bonus card, draw 1 new bonus card, then discard 1 at the end of their turn.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 441,
+   "page": "249",
+   "lines": [
+    [
+     441,
+     2
+    ],
+    [
+     441,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "249",
+     "text_layer": "THE SKY-LARK. Alauda arvensis, Linneeus.",
+     "text": "THE SKY-LARK. Alauda arvensis, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Linneeus",
+       "scan": "Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Sky-Lark”, Alauda arvensis, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n440/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 441,
+   "page": "249",
+   "lines": [
+    [
+     441,
+     4
+    ],
+    [
+     441,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "249",
+     "text_layer": "This favourite songster, known also as the Laverock, is distributed throughout the British Islands (though local in the north of Scotland), and is especially abundant in the vicinity of arable or pasture land.",
+     "text": "This favourite songster, known also as the Laverock, is distributed throughout the British Islands (though local in the north of Scotland), and is especially abundant in the vicinity of arable or pasture land.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n440/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n440/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 441,
+   "page": "249",
+   "lines": [
+    [
+     441,
+     13
+    ],
+    [
+     441,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "249",
+     "text_layer": "In Scandinavia it nests as far north as lat. 70°, but is comparatively rare beyond the Arctic circle; while eastward it is found, in suitable localities, across Russia, Siberia, and Asia generally north of the Himalayas, as far as the coast of the Pacific, the Kuril and other islands, and Japan.",
+     "text": "In Scandinavia it nests as far north as lat. 70°, but is comparatively rare beyond the Arctic circle; while eastward it is found, in suitable localities, across Russia, Siberia, and Asia generally north of the Himalayas, as far as the coast of the Pacific, the Kuril and other islands, and Japan.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n440/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n440/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 441,
+   "page": "249",
+   "lines": [
+    [
+     441,
+     18
+    ],
+    [
+     441,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "249",
+     "text_layer": "In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt.",
+     "text": "In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n440/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n440/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 441,
+   "page": "249",
+   "lines": [
+    [
+     441,
+     19
+    ],
+    [
+     441,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "249",
+     "text_layer": "During the summer it is found throughout Europe, and even breeds sparsely in the southern portions of the Spanish Peninsula, while in the northwest dark-coloured residents are found on the higher grounds.",
+     "text": "During the summer it is found throughout Europe, and even breeds sparsely in the southern portions of the Spanish Peninsula, while in the north-west dark-coloured residents are found on the higher grounds.",
+     "differences": [
+      {
+       "text_layer": "northwest",
+       "scan": "north-west"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n440/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n440/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 441,
+   "page": "249",
+   "lines": [
+    [
+     441,
+     22
+    ],
+    [
+     442,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "249",
+     "text_layer": "In autumn a general southward movement takes place, and few Sky-",
+     "text": "In autumn a general southward movement takes place, and few Sky-",
+     "differences": []
+    },
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "Larks remain on the northern side of the Baltic; on Heligoland as many as 15,000 have been caught in a single night, and immense numbers are taken on passage, as well as in winter, in the south of Europe.",
+     "text": "Larks remain on the northern side of the Baltic; on Heligoland as many as 15,000 have been caught in a single night, and immense numbers are taken on passage, as well as in winter, in the south of Europe.",
+     "differences": [],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n440/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n440/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 442,
+   "page": "250",
+   "lines": [
+    [
+     442,
+     4
+    ],
+    [
+     442,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "The Sky-Lark visits Northern Africa, where a few breed on the slopes of the Atlas; its migrations extending regularly to the Canaries and occasionally to Madeira.",
+     "text": "The Sky-Lark visits Northern Africa, where a few breed on the slopes of the Atlas; its migrations extending regularly to the Canaries and occasionally to Madeira.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 442,
+   "page": "250",
+   "lines": [
+    [
+     442,
+     6
+    ],
+    [
+     442,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "An example was shot at Hamilton, Bermudas, on June 12th 1850; while the importation of this species to the United States, Australia and New Zealand is notorious.",
+     "text": "An example was shot at Hamilton, Bermudas, on June 12th 1850; while the importation of this species to the United States, Australia and New Zealand is notorious.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 442,
+   "page": "250",
+   "lines": [
+    [
+     442,
+     10
+    ],
+    [
+     442,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "The nest, often commenced in the first half of April, and placed on the ground in ' a hollow among growing crops, or under the shelter of some tuft, clod of earth &c., is made of dry grass, with a finer lining of the same.",
+     "text": "The nest, often commenced in the first half of April, and placed on the ground in a hollow among growing crops, or under the shelter of some tuft, clod of earth &c., is made of dry grass, with a finer lining of the same.",
+     "differences": [
+      {
+       "text_layer": "in ' a hollow",
+       "scan": "in a hollow"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 442,
+   "page": "250",
+   "lines": [
+    [
+     442,
+     13
+    ],
+    [
+     442,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "The 3-5 eggs are dull grey, thickly mottled and often zoned with olive-brown: measurements '94 by •68 in.",
+     "text": "The 3–5 eggs are dull grey, thickly mottled and often zoned with olive-brown: measurements ·94 by ·68 in.",
+     "differences": [
+      {
+       "text_layer": "'94",
+       "scan": "·94"
+      },
+      {
+       "text_layer": "•68",
+       "scan": "·68"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 442,
+   "page": "250",
+   "lines": [
+    [
+     442,
+     15
+    ],
+    [
+     442,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "Incubation lasts fourteen days, and two broods are generally produced in the season.",
+     "text": "Incubation lasts fourteen days, and two broods are generally produced in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 442,
+   "page": "250",
+   "lines": [
+    [
+     442,
+     16
+    ],
+    [
+     442,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "The food consists of insects and worms, with seeds of various kinds during the colder portion of the year, and some grit to aid digestion.",
+     "text": "The food consists of insects and worms, with seeds of various kinds during the colder portion of the year, and some grit to aid digestion.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 442,
+   "page": "250",
+   "lines": [
+    [
+     442,
+     18
+    ],
+    [
+     442,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "When the germination of wheat is delayed, and before the leaf is \"in two blades,\" the Sky-Lark does harm by biting the plantlet; but sentimental persons who own no wheat consider the bird's song to be ample compensation for the injury to farmers.",
+     "text": "When the germination of wheat is delayed, and before the leaf is “in two blades,” the Sky-Lark does harm by biting the plantlet; but sentimental persons who own no wheat consider the bird’s song to be ample compensation for the injury to farmers.",
+     "differences": [
+      {
+       "text_layer": "\"in two blades,\"",
+       "scan": "“in two blades,”"
+      },
+      {
+       "text_layer": "bird's",
+       "scan": "bird’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 442,
+   "page": "250",
+   "lines": [
+    [
+     442,
+     22
+    ],
+    [
+     442,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "Every one must be familiar with the rapturous thrill of the Sky-Lark, as, rising from the ground, it soars, still singing, until almost lost to sight; but it sometimes utters its song while on the ground, and, exceptionally, I have seen a bird — unmistakably of this species and not a Tree-Pipit— giving forth its joyous carol while swaying in the wind on the topmost branch of a tree some twenty feet in height.",
+     "text": "Every one must be familiar with the rapturous thrill of the Sky-Lark, as, rising from the ground, it soars, still singing, until almost lost to sight; but it sometimes utters its song while on the ground, and, exceptionally, I have seen a bird—unmistakably of this species and not a Tree-Pipit—giving forth its joyous carol while swaying in the wind on the topmost branch of a tree some twenty feet in height.",
+     "differences": [
+      {
+       "text_layer": "bird — unmistakably",
+       "scan": "bird—unmistakably"
+      },
+      {
+       "text_layer": "Tree-Pipit— giving",
+       "scan": "Tree-Pipit—giving"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "dust",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 442,
+   "page": "250",
+   "lines": [
+    [
+     442,
+     28
+    ],
+    [
+     442,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "Like other members of the family, the Sky-Lark is fond of dusting itself to get rid of insect parasites.",
+     "text": "Like other members of the family, the Sky-Lark is fond of dusting itself to get rid of insect parasites.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 442,
+   "page": "250",
+   "lines": [
+    [
+     442,
+     39
+    ],
+    [
+     442,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "average length 7-3 in.",
+     "text": "average length 7·3 in.",
+     "differences": [
+      {
+       "text_layer": "7-3",
+       "scan": "7·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "label": "Average length",
+   "value": "7·3",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "18.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 442,
+   "page": "250",
+   "lines": [
+    [
+     442,
+     39
+    ],
+    [
+     442,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "wing 4-3 in.",
+     "text": "wing 4·3 in.",
+     "differences": [
+      {
+       "text_layer": "4-3",
+       "scan": "4·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "4·3",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "10.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 442,
+   "page": "250",
+   "lines": [
+    [
+     442,
+     39
+    ],
+    [
+     442,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "250",
+     "text_layer": "The sexes are alike in plumage, but the female has shorter wings.",
+     "text": "The sexes are alike in plumage, but the female has shorter wings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n441/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "nest1",
+     "range1",
+     "range2",
+     "voice2",
+     "range3",
+     "range4",
+     "nest2",
+     "nest3",
+     "nest4",
+     "food1",
+     "voice3",
+     "size1",
+     "dust",
+     "number1",
+     "number2",
+     "sexes"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 441,
+   "parts": [
+    [
+     "A considerable emigration",
+     "in succession."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 441,
+   "parts": [
+    [
+     "The Sky-Lark only",
+     "in autumn."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 442,
+   "parts": [
+    [
+     "Like other members",
+     "insect parasites."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 442,
+   "parts": [
+    [
+     "The dimensions vary",
+     "wing 4-3 in."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "nest1",
+  "range1",
+  "range2",
+  "voice2",
+  "range3",
+  "range4",
+  "nest2",
+  "nest3",
+  "nest4",
+  "food1",
+  "voice3",
+  "size1",
+  "dust",
+  "number1",
+  "number2",
+  "sexes"
+ ]
+}

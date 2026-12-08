@@ -1,0 +1,81 @@
+{
+ "bird": "Sylvia borin",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "generally distributed over the greater part of England",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "common in Southern Spain",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "south of 70° N. in Norway and about 65° N. in Finland and Russia, it is found breeding",
+   "fact": "map3"
+  },
+  {
+   "area": "FIN",
+   "kind": "breeds",
+   "words": "south of 70° N. in Norway and about 65° N. in Finland and Russia, it is found breeding",
+   "fact": "map3"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "south of 70° N. in Norway and about 65° N. in Finland and Russia, it is found breeding",
+   "fact": "map3"
+  },
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "Germany",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "Ireland",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "only a wanderer to the Færoes",
+   "why": "the book calls the bird only a wanderer there",
+   "fact": "nd1"
+  },
+  {
+   "words": "through Europe down to the shores of the Mediterranean",
+   "why": "the book gives the continent with limits, by lines of latitude in the north and “down to” a sea in the south, and names lands of it where the bird is not known to breed",
+   "fact": "nd2"
+  },
+  {
+   "words": "is not known to breed in Sicily or Greece",
+   "why": "the book says the bird is not known to breed in either",
+   "fact": "nd3"
+  },
+  {
+   "words": "yet it does so in Palestine",
+   "why": "the book names it by itself, after ending the range in Europe at the shores of the Mediterranean and after two lands where the bird is not known to breed: a breeding place apart from the rest",
+   "fact": "nd4"
+  },
+  {
+   "words": "passing through Asia Minor and Northern Africa, is found in winter down to Cape Colony",
+   "why": "the first two are lands the book has it pass through on migration; the third is a limit (“down to”): how far south it is found in winter",
+   "fact": "nd5"
+  },
+  {
+   "words": "bounded by the Caspian and the Ural Mountains; but possibly it may extend as far as Omsk, on the Irtisch, in Siberia",
+   "why": "limits to the east: a sea, a range of mountains, and a place in Siberia that the book gives only as possible (“possibly it may extend as far as”)",
+   "fact": "nd6"
+  }
+ ]
+}

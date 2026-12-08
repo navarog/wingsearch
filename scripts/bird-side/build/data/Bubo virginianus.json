@@ -1,0 +1,817 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Bubo virginianus",
+ "common": "Great Horned Owl",
+ "card": {
+  "id": 136,
+  "common": "Great Horned Owl",
+  "set": "core",
+  "points": 8.0,
+  "wingspan_cm": 112,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "rodent": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These strong owls can kill large prey including skunks, cats, and dogs.",
+  "power": "Look at a [card] from the deck. If less than 100cm, tuck it behind this bird. If not, discard it.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 110,
+   "page": "630",
+   "lines": [
+    [
+     110,
+     8
+    ],
+    [
+     110,
+     9
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "630",
+     "text_layer": "B. virginia'nus. (Lat. virginianus, Virginian. Fig. 43.3.) Great Horned Owl. Hoot Owl. Cat Owl. American Grand Duke.",
+     "text": "B. virginia'nus. (Lat. virginianus, Virginian. Fig. 433.) Great Horned Owl. Hoot Owl. Cat Owl. American Grand Duke.",
+     "differences": [
+      {
+       "text_layer": "Fig. 43.3.",
+       "scan": "Fig. 433."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "B. virginianus, “Great Horned Owl”, “Hoot Owl”, “Cat Owl”, “American Grand Duke”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "mark",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 110,
+   "page": "630",
+   "lines": [
+    [
+     110,
+     9
+    ],
+    [
+     110,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "630",
+     "text_layer": "Distinguished by large size and conspicuous eartufts, our other species of similar stature being tuftless or nearly so.",
+     "text": "Distinguished by large size and conspicuous ear-tufts, our other species of similar stature being tuftless or nearly so.",
+     "differences": [
+      {
+       "text_layer": "eartufts",
+       "scan": "ear-tufts"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 110,
+   "page": "630",
+   "lines": [
+    [
+     110,
+     11
+    ],
+    [
+     110,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "630",
+     "text_layer": "Length nearly or about 2 feet; extent 4 or 5 feet; wing 14.00-16.00 inches; tail 8.00-10.00",
+     "text": "Length nearly or about 2 feet; extent 4 or 5 feet; wing 14.00–16.00 inches; tail 8.00–10.00",
+     "differences": [
+      {
+       "text_layer": "14.00-16.00",
+       "scan": "14.00–16.00"
+      },
+      {
+       "text_layer": "8.00-10.00",
+       "scan": "8.00–10.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extent",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 110,
+   "page": "630",
+   "lines": [
+    [
+     110,
+     12
+    ],
+    [
+     110,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "630",
+     "text_layer": "extent 4 or 5 feet",
+     "text": "extent 4 or 5 feet",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "4 or 5",
+   "unit": "feet",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "121.9–152.4",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 110,
+   "page": "630",
+   "lines": [
+    [
+     110,
+     15
+    ],
+    [
+     110,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "630",
+     "text_layer": "9 averaging much larger than ^.",
+     "text": "♀ averaging much larger than ♂.",
+     "differences": [
+      {
+       "text_layer": "9 averaging much larger than ^.",
+       "scan": "♀ averaging much larger than ♂."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "collar",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 110,
+   "page": "630",
+   "lines": [
+    [
+     110,
+     17
+    ],
+    [
+     110,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "630",
+     "text_layer": "A white collar on throat is the most constant colormark.",
+     "text": "A white collar on throat is the most constant color-mark.",
+     "differences": [
+      {
+       "text_layer": "colormark",
+       "scan": "color-mark"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eye",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 110,
+   "page": "630",
+   "lines": [
+    [
+     110,
+     33
+    ],
+    [
+     110,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "630",
+     "text_layer": "Bill and claws black; iris yellow; pupil always circular; wlien fully dilated as large as a finger-ring, contractile to size of a pea.",
+     "text": "Bill and claws black; iris yellow; pupil always circular; when fully dilated as large as a finger-ring, contractile to size of a pea.",
+     "differences": [
+      {
+       "text_layer": "wlien",
+       "scan": "when"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "power",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 110,
+   "page": "630",
+   "lines": [
+    [
+     110,
+     40
+    ],
+    [
+     110,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "630",
+     "text_layer": "This powerful bird, only yielding to the Great Gray Owl in linear dimensions, but not in bulk of body, and inferior to none in spirit or prowess, is a common inhabitant of North America at large, representing B. bubo of Europe.",
+     "text": "This powerful bird, only yielding to the Great Gray Owl in linear dimensions, but not in bulk of body, and inferior to none in spirit or prowess, is a common inhabitant of North America at large, representing B. bubo of Europe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "typical",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 110,
+   "page": "630",
+   "lines": [
+    [
+     110,
+     42
+    ],
+    [
+     110,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "630",
+     "text_layer": "The typical or ordinary form (atlanticus Cass.) occurs throughout Eastern N. Am., N. to Labrador, W. to the E. edge of the Great Plains.",
+     "text": "The typical or ordinary form (atlanticus Cass.) occurs throughout Eastern N. Am., N. to Labrador, W. to the E. edge of the Great Plains.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 110,
+   "page": "630",
+   "lines": [
+    [
+     110,
+     44
+    ],
+    [
+     110,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "630",
+     "text_layer": "It is non-migratory; breeds in all winter and early spring months (sometimes in December, often in January, usually February or March), laying in hollows of trees or rifts of rocks, occasionally on the ground, often in a bulky nest of sticks on the branches of tall trees, then appropriating and renovating that of a Crow, large Hawk, or Eagle.",
+     "text": "It is non-migratory; breeds in all winter and early spring months (sometimes in December, often in January, usually February or March), laying in hollows of trees or rifts of rocks, occasionally on the ground, often in a bulky nest of sticks on the branches of tall trees, then appropriating and renovating that of a Crow, large Hawk, or Eagle.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 110,
+   "page": "630",
+   "lines": [
+    [
+     110,
+     47
+    ],
+    [
+     110,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "630",
+     "text_layer": "Eggs usually 2 or 3, often 4, rarely more, and 2 the most frequent number, likely to hatch ^ and 9; they are thick-shelled, granular, unglossy, colorless, subspherical, about 2.1.5 X l-*0 in size; duration of incubation about three weeks.",
+     "text": "Eggs usually 2 or 3, often 4, rarely more, and 2 the most frequent number, likely to hatch ♂ and ♀; they are thick-shelled, granular, unglossy, colorless, subspherical, about 2.15 × 1.90 in size; duration of incubation about three weeks.",
+     "differences": [
+      {
+       "text_layer": "hatch ^ and 9;",
+       "scan": "hatch ♂ and ♀;"
+      },
+      {
+       "text_layer": "2.1.5 X l-*0",
+       "scan": "2.15 × 1.90"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hoot",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 110,
+   "page": "630",
+   "lines": [
+    [
+     110,
+     50
+    ],
+    [
+     111,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 110,
+     "page": "630",
+     "text_layer": "The young begin to hoot when about 4 months old. If taken early enough from the nest, they may become docile and even affectionate;",
+     "text": "The young begin to hoot when about 4 months old. If taken early enough from the nest, they may become docile and even affectionate;",
+     "differences": []
+    },
+    {
+     "leaf": 111,
+     "page": "631",
+     "text_layer": "but captive adults generally prove intractable.",
+     "text": "but captive adults generally prove intractable.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n109/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n110/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 111,
+   "page": "631",
+   "lines": [
+    [
+     111,
+     1
+    ],
+    [
+     111,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 111,
+     "page": "631",
+     "text_layer": "This Owl preys upon birds and quadrupeds up to the size of domestic f(jwls and rabbits, and is more destructive to poultry than any Hawk whatever; it often kills more than it can devour, only eating off the heads of its victims.",
+     "text": "This Owl preys upon birds and quadrupeds up to the size of domestic fowls and rabbits, and is more destructive to poultry than any Hawk whatever; it often kills more than it can devour, only eating off the heads of its victims.",
+     "differences": [
+      {
+       "text_layer": "f(jwls",
+       "scan": "fowls"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n110/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n110/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "day",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 111,
+   "page": "631",
+   "lines": [
+    [
+     111,
+     3
+    ],
+    [
+     111,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 111,
+     "page": "631",
+     "text_layer": "It is habitually abroad in the daytime, apparently not at all inconvenienced by sunlight.",
+     "text": "It is habitually abroad in the daytime, apparently not at all inconvenienced by sunlight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n110/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n110/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "mark",
+     "size",
+     "extent",
+     "female",
+     "collar",
+     "eye",
+     "power",
+     "typical",
+     "nest",
+     "eggs",
+     "hoot",
+     "food",
+     "day"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "number1",
+   "leaf": 110,
+   "parts": [
+    "wing 14.00-16.00 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 110,
+   "parts": [
+    "Feathering of feet nearly plain tawny."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 111,
+   "parts": [
+    "(Lat. arctieus, northern.)"
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form arcticus"
+  },
+  {
+   "item": "range2",
+   "leaf": 111,
+   "parts": [
+    [
+     "Boreal and alpine",
+     "Mt. region."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form arcticus"
+  },
+  {
+   "item": "name2",
+   "leaf": 111,
+   "parts": [
+    [
+     "U. to subdivide",
+     "p. 134)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form arcticus"
+  },
+  {
+   "item": "name3",
+   "leaf": 111,
+   "parts": [
+    "(Lat. pacificus, of the Pacific ocean.)"
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form pacificus"
+  },
+  {
+   "item": "range3",
+   "leaf": 111,
+   "parts": [
+    [
+     "Western N. Am.,",
+     "coast region."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form pacificus"
+  },
+  {
+   "item": "range4",
+   "leaf": 111,
+   "parts": [
+    [
+     "The smallest specimens",
+     "Lower California."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form pacificus"
+  },
+  {
+   "item": "name4",
+   "leaf": 111,
+   "parts": [
+    [
+     "B. Cal., etc.,",
+     "in A. 0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form pacificus"
+  },
+  {
+   "item": "name5",
+   "leaf": 111,
+   "parts": [
+    "(Lat. saturated, sc. with color.)"
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form saturatus"
+  },
+  {
+   "item": "range5",
+   "leaf": 111,
+   "parts": [
+    [
+     "Upper California to",
+     "interior N. Am."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form saturatus"
+  },
+  {
+   "item": "name6",
+   "leaf": 111,
+   "parts": [
+    "Orn. 40th Par. 1877, p. 572; Man. 1887, p. 263; A. 0."
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form saturatus"
+  },
+  {
+   "item": "cap433",
+   "leaf": 110,
+   "parts": [
+    [
+     "Fig. 433. -Great Horned Owl.",
+     "The Ooprey.)"
+    ]
+   ],
+   "why": "the caption of a figure that the page does not show: the cut stands beside the lines of the page, and the look for a place of a cut finds none"
+  }
+ ],
+ "uses": [
+  "mark",
+  "size",
+  "extent",
+  "female",
+  "collar",
+  "eye",
+  "power",
+  "typical",
+  "nest",
+  "eggs",
+  "hoot",
+  "food",
+  "day"
+ ]
+}

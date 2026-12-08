@@ -1,0 +1,26 @@
+{
+ "bird": "Spinus tristis",
+ "files": {
+  "sections/wikipedia/American_goldfinch.html": {
+   "url": "https://en.wikipedia.org/wiki/American_goldfinch",
+   "fetched": "2026-12-06T16:52:33Z",
+   "bytes": 313655,
+   "sha256": "4b8083b0af46ee99e8dc13639a6cc2a66d85f88cd24022208c247ff01e40ceff",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27075861.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27075861.json",
+   "fetched": "2026-12-05T02:35:18Z",
+   "bytes": 140687,
+   "sha256": "917a2d5665385c9053ef70299d7ea27b5493739e11b0e50bf548230bd6b6ca9c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075861.html": {
+   "url": "https://www.wikidata.org/wiki/Q27075861",
+   "fetched": "2026-12-06T16:52:49Z",
+   "bytes": 522973,
+   "sha256": "06e4319a4cd2597fb0d4fde01257da383f8265cf058397c14990a14ac610d650",
+   "licence": "CC0 1.0"
+  }
+ }
+}

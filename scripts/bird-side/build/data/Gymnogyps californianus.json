@@ -1,0 +1,670 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gymnogyps californianus",
+ "common": "California Condor",
+ "card": {
+  "id": 58,
+  "common": "California Condor",
+  "set": "core",
+  "points": 1.0,
+  "wingspan_cm": 277,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "There were just 22 of these scavengers alive in the 1980s, but now there are over 500.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     5
+    ],
+    [
+     182,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "P. california'nus. (Of California. Fig. 477.) Californian Condor. Queleli.",
+     "text": "P. california'nus. (Of California. Fig. 477.) Californian Condor. Queleli.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. californianus (the book puts the bird in the genus Pseudogryphus), “Californian Condor”, “Queleli”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     5
+    ],
+    [
+     182,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "Adult (J 9: Blackish, the feathers with bnjwner tips or edges, quite gray or even whitish on wingcoverts and inner quills; primaries and tail-feathers black; axillars and lining of M'ings white; bill yellowish, reddening on cere, and skin of head orange or reddish; iris said by some to be brown, by others carmine.",
+     "text": "Adult ♂ ♀: Blackish, the feathers with browner tips or edges, quite gray or even whitish on wing-coverts and inner quills; primaries and tail-feathers black; axillars and lining of wings white; bill yellowish, reddening on cere, and skin of head orange or reddish; iris said by some to be brown, by others carmine.",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9:",
+       "scan": "Adult ♂ ♀:"
+      },
+      {
+       "text_layer": "bnjwner",
+       "scan": "browner"
+      },
+      {
+       "text_layer": "wingcoverts",
+       "scan": "wing-coverts"
+      },
+      {
+       "text_layer": "M'ings",
+       "scan": "wings"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     5
+    ],
+    [
+     182,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "Adult (J 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "Length 4-4^ feet; extent about 9|- feet; said to be sometimes \"nearly 11 feet; \" wing 2^-3 feet; tail 1^-1 ^ feet",
+     "text": "Length 4–4½ feet; extent about 9½ feet; said to be sometimes “nearly 11 feet;” wing 2½–3 feet; tail 1¼–1½ feet",
+     "differences": [
+      {
+       "text_layer": "4-4^ feet",
+       "scan": "4–4½ feet"
+      },
+      {
+       "text_layer": "9|- feet",
+       "scan": "9½ feet"
+      },
+      {
+       "text_layer": "\"nearly 11 feet; \"",
+       "scan": "“nearly 11 feet;”"
+      },
+      {
+       "text_layer": "2^-3 feet",
+       "scan": "2½–3 feet"
+      },
+      {
+       "text_layer": "1^-1 ^ feet",
+       "scan": "1¼–1½ feet"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extent",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     5
+    ],
+    [
+     182,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "Adult (J 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "extent about 9|- feet",
+     "text": "extent about 9½ feet",
+     "differences": [
+      {
+       "text_layer": "9|- feet",
+       "scan": "9½ feet"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "9½",
+   "unit": "feet",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "289.6",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "weight",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     5
+    ],
+    [
+     182,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "Adult (J 9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "weight 20-25 lbs.",
+     "text": "weight 20–25 lbs.",
+     "differences": [
+      {
+       "text_layer": "20-25",
+       "scan": "20–25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nestlings",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     28
+    ],
+    [
+     182,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "Nestlings covered with whitish down.",
+     "text": "Nestlings covered with whitish down.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     29
+    ],
+    [
+     182,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "This great creature rivals the South American Condor in size, and like it is powerful enougli to destroy young or otherwise lielpiess animals as large as itself, though its usual food is carrion.",
+     "text": "This great creature rivals the South American Condor in size, and like it is powerful enough to destroy young or otherwise helpless animals as large as itself, though its usual food is carrion.",
+     "differences": [
+      {
+       "text_layer": "enougli",
+       "scan": "enough"
+      },
+      {
+       "text_layer": "lielpiess",
+       "scan": "helpless"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     36
+    ],
+    [
+     182,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "It formerly inhabited the whole of the Pacific coast region from British Columbia to Lower California, E. to Arizona, w^iere I saw it at Fort Yuma (mouth of the Gila) in 1865, and probably to some little portion of Utah; now much decreased in numbers, only locally distributed in Oregon and California, and restricted in the breeding season to California W. of the Sierras Nevadas S. of lat. 37°, including some parts of Lower California; known to have occurred in Arizona (Auk, July, 1899, p. 272). Casual in Alberta (Auk, Jan. 1897, p. 189).",
+     "text": "It formerly inhabited the whole of the Pacific coast region from British Columbia to Lower California, E. to Arizona, where I saw it at Fort Yuma (mouth of the Gila) in 1865, and probably to some little portion of Utah; now much decreased in numbers, only locally distributed in Oregon and California, and restricted in the breeding season to California W. of the Sierras Nevadas S. of lat. 37°, including some parts of Lower California; known to have occurred in Arizona (Auk, July, 1899, p. 272). Casual in Alberta (Auk, Jan. 1897, p. 189).",
+     "differences": [
+      {
+       "text_layer": "w^iere",
+       "scan": "where"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "columbia",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     42
+    ],
+    [
+     182,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "Early in this century it abounded on the Columbia river, as we learn from the accounts of Lewis and Clark, and others, who had diflSculty in keeping large game they had killed from the attacks of these formidable birds of prey.",
+     "text": "Early in this century it abounded on the Columbia river, as we learn from the accounts of Lewis and Clark, and others, who had difficulty in keeping large game they had killed from the attacks of these formidable birds of prey.",
+     "differences": [
+      {
+       "text_layer": "diflSculty",
+       "scan": "difficulty"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "shy",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     45
+    ],
+    [
+     182,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "They are still common in certain localities, and not likely to be soon exterminated, by poison or otherwise, as they are shy and sensible enough to betake themselves to the roughest country to breed in inaccessible places.",
+     "text": "They are still common in certain localities, and not likely to be soon exterminated, by poison or otherwise, as they are shy and sensible enough to betake themselves to the roughest country to breed in inaccessible places.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     47
+    ],
+    [
+     182,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "The nidification is like that of the Turkey Buzzard; but eggs whitisli, unmarked, narrowly elliptical, about 4.50 X 2.50.",
+     "text": "The nidification is like that of the Turkey Buzzard; but eggs whitish, unmarked, narrowly elliptical, about 4.50 × 2.50.",
+     "differences": [
+      {
+       "text_layer": "whitisli",
+       "scan": "whitish"
+      },
+      {
+       "text_layer": "4.50 X 2.50",
+       "scan": "4.50 × 2.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     48
+    ],
+    [
+     182,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "The general habits appear to be the same as those of the Turkey Buzzard; the flight is similar.",
+     "text": "The general habits appear to be the same as those of the Turkey Buzzard; the flight is similar.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "size",
+     "extent",
+     "weight",
+     "nestlings",
+     "food",
+     "range",
+     "columbia",
+     "shy",
+     "eggs",
+     "habits"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "number1",
+   "leaf": 182,
+   "parts": [
+    "tarsus 4.50-5.00 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look",
+  "size",
+  "extent",
+  "weight",
+  "nestlings",
+  "food",
+  "range",
+  "columbia",
+  "shy",
+  "eggs",
+  "habits"
+ ]
+}

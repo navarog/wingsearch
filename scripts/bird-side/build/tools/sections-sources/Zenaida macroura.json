@@ -1,0 +1,26 @@
+{
+ "bird": "Zenaida macroura",
+ "files": {
+  "sections/wikipedia/Mourning_dove.html": {
+   "url": "https://en.wikipedia.org/wiki/Mourning_dove",
+   "fetched": "2026-12-06T17:03:03Z",
+   "bytes": 361896,
+   "sha256": "99f7b87078ec590095bc929b2c2bba718dba3864123376d52df2c3a0f4b47ffc",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q750027.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q750027.json",
+   "fetched": "2026-12-05T02:43:48Z",
+   "bytes": 162385,
+   "sha256": "1be62ad958fe357fb74f4a6fb2cd6ba35e96c38fbbb4fb2316630d0b189e55c2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q750027.html": {
+   "url": "https://www.wikidata.org/wiki/Q750027",
+   "fetched": "2026-12-06T17:03:18Z",
+   "bytes": 599143,
+   "sha256": "52810dcdff3eb9ab7d934a3e072db689e33bbbd6ef41ba2f7ec55aba318f0eae",
+   "licence": "CC0 1.0"
+  }
+ }
+}

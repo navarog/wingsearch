@@ -1,0 +1,886 @@
+{
+ "bird": "Motacilla cinerea",
+ "slug": "gray-wagtail",
+ "name": "Gray Wagtail",
+ "sources": {
+  "wikipedia": "Grey_wagtail",
+  "wikidata": "Q201316"
+ },
+ "why": [
+  "The lead is the water: the article ties the breeding bird to running water without exception, and sets beside it the tail that wags and the low flight with its sharp call; the 1899 book finds the bird by streams near mountains or hills. A child by a stream can look for exactly that. No picture from the book is set for this bird, so the page opens with the lead alone.",
+  "Where the sources give numbers they are drawn: the length against the spread wings and the book’s wing, the clutch, the weeks on the eggs, the share of breeding that succeeds and the longest life. The 1899 book, a manual of British birds, stands beside the article in each part as the book’s statement, and gives two of the three fun facts. Habitat had no part of its own; it is in the lead and under Food."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A wagtail of running water",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "When it breeds, this wagtail is always found with running water.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It often wags its tail, as the other wagtails do. It flies low, rising and dipping, and often gives a sharp call on the wing.",
+      "on": [
+       "wp:lead/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Away from the breeding season, people may also see it at coasts, lakes and other wet places.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1899 book has it resident, or partly migratory, in those parts of the British Islands where streams run near mountains, or even hills. To the flat country and the sea-coast, it says, the bird comes chiefly on migration and in winter.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "18–19",
+        "unit": "cm",
+        "as": "around 18–19 cm",
+        "on": [
+         "wp:lead/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "An adult’s weight",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Wing, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "wing"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a slim wagtail, grey above and whitish below, with a yellow vent (the patch under the base of the tail). A narrow white stripe runs over the eye, and the ring round the eye is broken.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A breeding male’s throat is black, edged with whitish stripes like a moustache.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-book",
+      "say": "An 1899 book knows it easily by the yellow tints of its under parts and by its exceptionally long tail. The bird’s length, it says, depends on the tail’s, which is variable:",
+      "on": [
+       "habitat1",
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "len-quote",
+      "quote": "size2",
+      "from": "Length from 7 to 7·5 in.",
+      "to": "Length from 7 to 7·5 in."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p3/s1",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p3/s1",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats water animals without a backbone, of many kinds. Among them are beetles, mayflies and grown flies, and also molluscs and crustacea.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "food-book",
+      "say": "An 1899 book lists insects, of the water and others, with small molluscs and crustaceans.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It hunts for food on meadows and in shallow marshes, one bird alone or two together.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "3–6 speckled eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "usually 5 in number",
+         "to": "usually 5 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Time on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "about two weeks",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs-book",
+      "say": "In an 1899 book the eggs are greyish-white, mottled with pale clay-colour, and sometimes marked at the larger end with a few black hair-streaks. It gives their measures in inches:",
+      "on": [
+       "nest5"
+      ]
+     },
+     "more": {
+      "id": "eggs-size",
+      "quote": "nest5",
+      "from": "measurements ·75 by ·55 in.",
+      "to": "measurements ·75 by ·55 in."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is set on a bank near a fast stream or river, in between roots and stones.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest-book",
+      "say": "An 1899 book finds the nest usually near a stream, in a rugged part of a bank; often in a rough stone wall or a crevice of the rocks. It is made of moss, soft grass and fine roots, with plenty of hair for a lining.",
+      "on": [
+       "nest3",
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season2",
+      "say": "Breeding goes on from April to July. More than one brood may be raised, and a later brood has fewer eggs. The chicks fledge within a fortnight, which is two weeks.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s4",
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "broods-book",
+      "say": "An 1899 book says the first eggs are laid in April, that two broods are occasionally reared in a season, and that the male takes his share of sitting on the eggs.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In display, the male takes short flights upward and comes down slowly, fluttering, with a quick string of high chipping notes.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The call is one clear, sharp note. The song is made up of trills.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "voice-book",
+      "say": "An 1899 book writes the call-note as a sharply uttered “zis zi”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It also uses rocks that stand in water, and often perches in trees.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "habits-book",
+      "say": "An 1899 book says it is like its relatives in its constant, rapid movements, but perches on trees beside streams decidedly more than they do.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "ff2",
+      "say": "In winter it often feeds at roadsides. Flushed there, it gives a sharp call written “chi-cheep” and flies on up the road, then after some way turns round and goes back to the place it left.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ESC",
+       "su-PMD",
+       "su-PAZ"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "a resident, as it is also in the Canaries, Madeira and the Azores",
+       "to": "a resident, as it is also in the Canaries, Madeira and the Azores"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "those portions of the British Islands",
+       "to": "or even hills"
+      },
+      "why": "the book names a group of islands together, and of it only the portions where streams run near mountains or hills"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest2",
+       "from": "barely reaches the extreme south of Sweden",
+       "to": "beyond the latitude of Moscow"
+      },
+      "why": "three hedged lands: the bird “barely reaches” Sweden, is “very rare” in Northern Germany, and of Russia the book gives only a limit, a line of latitude"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest2",
+       "from": "the central and southern parts of Europe",
+       "to": "the basin of the Mediterranean"
+      },
+      "why": "parts of a continent told by directions (“central and southern”), and a limit (“down to”) that is the basin of a sea"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "across Asia",
+       "to": "Somali-land in Africa"
+      },
+      "why": "a direction and limits (“Eastward … across … to”, “as far south as”, “down to”): the book says how far the bird goes in summer and in winter, and names these lands as the ends"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The Canaries, Madeira and the Azores are filled for the book’s words, as “All year”. The book’s British Islands are not drawn for its words: the United Kingdom and Ireland are filled for a sentence of Wikipedia’s. The book’s other lands, in Europe, across Asia and for the winter, are not drawn either: “About this map” says why.",
+    "on": [
+     "habitat1",
+     "nest2",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "IRN",
+      "TUR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Iran, Turkey"
+     }
+    },
+    {
+     "area": [
+      "GBR",
+      "IRL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "British Isles"
+     }
+    },
+    {
+     "area": [
+      "su-NOR",
+      "SWE"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw11",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Scandinavia"
+     }
+    },
+    {
+     "area": "sub-western-europe",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "western Europe"
+     }
+    },
+    {
+     "area": "sub-eastern-europe",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "eastern Europe"
+     }
+    },
+    {
+     "area": "sub-central-asia",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "central Asia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Only the three island groups are filled from a book of 1899. Sentences of Wikipedia’s add the United Kingdom and Ireland, Western Europe, Norway’s main part and Sweden for “Scandinavia”, Eastern Europe, Central Asia, Iran and Turkey. Central Asia and Eastern Europe are each filled whole, though their sentence has the bird breeding there mainly along chains of mountains, and though the book has it in Russia hardly beyond the latitude of Moscow. Sweden is filled whole, though the book has the bird barely reaching its extreme south. Siberia, Korea and Japan, Southeast Asia and Africa, named in the lines below, are not drawn; nor is the south of Europe, where the book has the bird fairly common.",
+    "of": [
+     "map2",
+     "mapw4",
+     "mapw10",
+     "mapw11",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "nd1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a widespread bird. Tropical parts of Africa and Asia take in several populations that breed in Eurosiberia and then migrate.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1899 book has it fairly common in the mountainous, and even the rolling, ground of central and southern Europe, and in summer eastward across Asia as far as Japan. In winter, it says, the bird goes as far south as the Indo-Malayan islands, and in Africa down to Somali-land.",
+      "on": [
+       "nest2",
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "One race breeds in the north-east of Asia: in Siberia, and on as far as Korea and Japan. These birds winter in Southeast Asia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The Canary Islands, Madeira and the Azores each have an island form of their own.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Longest life, living wild",
+       "stat": {
+        "id": "life",
+        "fig": "8",
+        "unit": "years",
+        "as": "maximum of 8 years",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s8"
+        ]
+       }
+      },
+      {
+       "kicker": "Breeding success",
+       "stat": {
+        "id": "success",
+        "fig": "80",
+        "unit": "%",
+        "as": "about 80%",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A kestrel may sometimes hunt one. And sometimes a common cuckoo is its brood parasite: a bird that has its young raised by another.",
+      "on": [
+       "wp:Behaviour_and_ecology/p5/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff-lourdes",
+      "say": "The writer of an 1899 book saw a nest behind a pair of votive crutches (crutches left as an offering) at the entrance to the grotto at Lourdes, in the Pyrenees, where he found the bird very abundant.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff-dax",
+      "say": "At the baths of Dax, in the Landes, a pair of these birds kept about the courtyard of the hotel. They used to go in at the open windows of its crowded corridors, as if quite at home, to look for flies: so an 1899 book tells.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Some records tell of adult wagtails feeding chicks that were not their own, but a dipper’s.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Marmaduke Tunstall gave the bird its scientific name, Motacilla cinerea, in a work of 1771 called Ornithologia Britannica.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In Latin, Motacilla is the pied wagtail’s name. The word is really a small form of the word motare, which means “to move about”; but from medieval times its ending, cilla, was wrongly taken to mean “tail”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3",
+      "say": "The second word, cinerea, means “ash-grey” in Latin and comes from cinis, the word for ashes.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book heads its account “The Grey Wagtail” and gives the scientific name as Motacilla melanope. In Wikipedia’s article melanope is one race of the bird, described as the birds that breed in central Asia and eastern Europe, mainly along mountain chains.",
+      "on": [
+       "H:s",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In Ireland a clutch usually has five eggs; on the Canary Islands clutches are typically smaller.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s6"
+   ],
+   "why": "a detail of two places; the clutch itself is shown as a figure, and the page stood at sixty statements"
+  },
+  {
+   "say": "It looks rather like the yellow wagtail, but with less yellow underneath: only at the throat and at the vent.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "needs a second bird that the page does not show; the look has two lines already"
+  },
+  {
+   "say": "Wikidata gives a second mass, 1.91 gram, marked as birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "“birth weight” is an odd word for a bird that hatches, and the page cannot say from a source what it means here"
+  },
+  {
+   "say": "In winter it often feeds along roadsides.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ],
+   "why": "said in the second fun fact, with what the bird does there"
+  },
+  {
+   "say": "It may build its nest on something people have made, when that stands near a stream.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "the small line under the nest says as much of Europe"
+  },
+  {
+   "say": "On the Canary Islands the breeding season is longer and less clear-cut than it is at higher latitudes.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ],
+   "why": "“higher latitudes” is hard for a child of ten; the smaller clutches of those islands are shown"
+  },
+  {
+   "say": "Adults often carry ticks that can hold the germ of Lyme disease, and so might spread it over a wide region.",
+   "on": [
+    "wp:Behaviour_and_ecology/p5/s1"
+   ],
+   "why": "a fact about a sickness of people more than about the bird; the page ran long"
+  },
+  {
+   "say": "A kind of one-celled parasite, Isospora, is known in it.",
+   "on": [
+    "wp:Behaviour_and_ecology/p5/s2"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "The article says that three subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ],
+   "why": "the sentence heads a list that is no running text, and the article’s part on the range names more forms than three; told in the doubts"
+  },
+  {
+   "say": "Its nearest relatives are probably some of the blue-headed wagtails and the citrine wagtails, but how it is related to them is unclear.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "a matter of family trees and genes; not for a child of ten"
+  },
+  {
+   "say": "The first-named form is from the west of Europe; Scandinavia, the Mediterranean and the British Isles are among its lands.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the map’s legend shows these lands for the same sentence; Range has three tiles under the map"
+  },
+  {
+   "say": "The race melanope breeds mainly along the Urals, the Tien Shan and the Himalayas, and winters in Asia and Africa.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a list of mountain ranges; Its names says where that race breeds, and the first line of the range names Africa and Asia"
+  },
+  {
+   "say": "The bird is spread over the Palearctic in several well-marked populations.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the first line of the range says the same from the article’s opening, without the hard word"
+  },
+  {
+   "say": "Wikidata: diel cycle, diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is given only as an item’s number, with no words for the work; and that a small bird is about by day is no news to a child"
+  },
+  {
+   "say": "In Europe the nest is often in a hole in something people have built.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "the 1899 book’s rough stone wall stands in the small line under the nest; the part has room for one small line there"
+  },
+  {
+   "say": "The eggs are speckled.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ],
+   "why": "the 1899 book’s line says how the eggs look, in more words"
+  },
+  {
+   "say": "Wikidata gives 13 days for the time on the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "it agrees with the article’s figure, which stands; the page stood over sixty statements"
+  },
+  {
+   "say": "When breeding fails, the main cause is that eggs or chicks are taken by predators.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "the page stood over sixty statements; the share that succeeds is shown as a figure"
+  },
+  {
+   "say": "The white-throated dipper, in some regions, nests in habitat of the same kind as this wagtail does.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ],
+   "why": "the page stood over sixty statements; the fun fact stands without it"
+  },
+  {
+   "say": "Birds are known to come back each winter to the very same place, sometimes a small garden in a town.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s2"
+   ],
+   "why": "a fun fact before the new book came; the book’s two stories are the ones a child would repeat, and Fun facts holds three"
+  },
+  {
+   "say": "Small groups of them roost together in winter.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ],
+   "why": "the page stood over sixty statements"
+  },
+  {
+   "say": "It sometimes turns up on the islands west of Alaska, and as a vagrant it has been known in California, further south.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "stray birds far from the range; the page stood over sixty statements"
+  },
+  {
+   "say": "An 1899 book: the nest is occasionally among the stems of a shrub.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the rarest of the book’s places for a nest; the line names the usual and the frequent ones"
+  },
+  {
+   "say": "An 1899 book: across Asia the bird is found south of about 67 degrees north, and to Persia, Turkestan, the Himalayas and Northern China.",
+   "on": [
+    "range2"
+   ],
+   "why": "a list of limits; the line of the range keeps the farthest, Japan, and “About this map” shows the book’s words"
+  },
+  {
+   "say": "An 1899 book: it barely reaches the far south of Sweden, is very rare in Northern Germany, and in Russia is hardly found beyond the latitude of Moscow.",
+   "on": [
+    "nest2"
+   ],
+   "why": "where the bird was scarce in 1899; “About this map” shows the words, and the line of the range says where the book has it fairly common"
+  },
+  {
+   "say": "An 1899 book calls it a beautiful species.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "an opinion, not a fact about the bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book changed on 7 Dec 2026: the bird’s book is now Saunders’s manual of British birds (1899), which has it as Motacilla melanope. Nothing of the earlier book that the first form of this page rested on is left: its local names, its measured male and its range are gone from the page.",
+  "The length: Wikipedia gives around 18–19 cm; the 1899 book 7 to 7·5 inches, which is about 17.8 to 19.1 cm, so the two agree. Wikipedia’s stands as the figure; the book’s stands in a line in its own words and unit, since the passage is no number of the proved data and gives a span that depends on the tail. The book’s wing (3·3 in., shown as 8.4 cm) is a number and stands on the ruler; the page cannot say from the book how the wing was measured.",
+  "The wingspan and the weight: the article gives neither. Wikidata’s 26 cm (its source is an address of the British Trust for Ornithology’s BirdFacts) and its adult weight of 17.4 gram (from a paper on avian body sizes) are shown and named as Wikidata’s. The card prints a wingspan of 26 too. Wikidata’s other mass, 1.91 gram, is marked “birth weight” and is not shown.",
+  "The clutch: Wikipedia’s 3–6 stands as the figure, the book’s “usually 5 in number” under it; they do not disagree. Wikidata’s “litter size” is 4.6, a number with a fraction and by its look a mean; it is not shown.",
+  "Time on the eggs: the article says about two weeks, Wikidata 13 days (its source: the British Trust for Ornithology). They agree; the article’s stands and Wikidata’s is among the candidates.",
+  "Broods: the article says more than one brood may be raised, the book that two are occasionally reared. Both are shown, each as its source’s. The article’s season runs from April into July; the book has the first eggs in April.",
+  "Breeding success: the article gives about 80% in the same sentence as Ireland’s usual clutch, and does not say whether the share is Ireland’s alone. The page shows the figure without a place, as the sentence’s own clause does.",
+  "The name: the 1899 book has the bird as Motacilla melanope (its heading sets a stress mark on the o, which the page’s line leaves out); the article has Motacilla cinerea, with melanope as one race of it. The page says whose statement each is, under Its names. The article’s box lists Motacilla melanope as a synonym, but the box is no sentence and is not cited.",
+  "The call: the article writes it “chi-cheep”, the book “zis zi”. Both stand under Behaviour and voice, each as its source’s.",
+  "The range: the 1899 book has the bird barely reaching Sweden and very rare in Northern Germany; the article has the first-named form in the west of Europe with Scandinavia among its lands. The book winters it down to Somali-land in Africa and the Indo-Malayan islands; the article in tropical Africa and Asia. Each stands on the page as its own source’s, and nothing is corrected.",
+  "The map, the book’s fills: the Canaries, Madeira and the Azores are “All year” for the book’s “a resident, as it is also in”. A first form also filled the United Kingdom as “Lives” for “the British Islands”; a second reader doubted it (round 631: the book’s word is the name of a wider group of islands, not of that land), so the book’s words are listed as not drawn, and the United Kingdom and Ireland are filled for the article’s “British Isles” instead.",
+  "The map, the book’s places not drawn: Sweden and Northern Germany (hedged), Russia (a limit of latitude), the central and southern parts of Europe (a wide phrase) with the basin of the Mediterranean (a limit), and the whole of the book’s sentence on Asia, the winter and Africa (a direction and limits; Persia, Turkestan, the Himalayas, Northern China, Japan, the Indo-Malayan islands and Somali-land are ends there).",
+  "The map, places from sentences, each by the clause “named”: Iran and Turkey (lands of a form the article counts with the first-named one), the United Kingdom and Ireland as “Lives” (the article’s “British Isles”, a name that carries both lands; the Isle of Man is not added), Western Europe as “Lives” (the first-named form is from there), Eastern Europe as “Breeds”, and Central Asia too (where the article has the race melanope breed). The last three are subregions of the map’s set, wider than a country: taken because their names stand in the sentences and the book’s words for the Continent fill nothing. None holds land that the book fills. Germany is thus filled inside Western Europe, though the book of 1899 has the bird very rare in its north. Ireland as “Breeds”, for the sentence on the usual clutch there, was in a first form and is left out: the land is filled once.",
+  "The map, added on 7 Dec 2026 by the ruled table of words: Norway’s main part and Sweden for the article’s “Scandinavia”. The map, not added: the Azores, Madeira and the Canary Islands from the article’s sentence on island forms (the book fills them now), Southeast Asia (the set’s area of that name is very wide, and an earlier build that filled it was refused by the checker beside a book’s fill of India), Africa and Asia as whole continents, Korea and Japan (an end of a range that would stand apart from the other fills), the islands west of Alaska and California (hedged), the Mediterranean region (no area of that name), the Caucasus, the Urals, the Tien Shan and the Himalayas (mountains).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box does, with the same status, and a box is not cited.",
+  "Subspecies: one sentence says three are recognised and heads a list; the part on the range names more forms (among them caspica, melanope, robusta and canariensis). The page gives no count.",
+  "Words explained from no source: the vent as the patch under the base of the tail, the stripe over the eye for the article’s “supercilium”, a brood parasite as a bird whose young another raises, a fortnight as two weeks, votive crutches as crutches left as an offering, the book’s “allies” as relatives. A second reader holds each.",
+  "The book’s two stories (the nest at Lourdes, the pair at Dax) are told as what its writer saw in the 1890s or before; the page does not say that the bird does so today.",
+  "Wikidata: no statement of the item has a Cornell Lab site as its only reference. Not used: the range map image (no source, and a file of someone else’s), “diel cycle: diurnality” (its source is an item’s number without words), the litter size and the birth weight (above)."
+ ]
+}

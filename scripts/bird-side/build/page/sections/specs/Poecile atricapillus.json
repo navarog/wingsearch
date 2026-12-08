@@ -1,0 +1,958 @@
+{
+ "bird": "Poecile atricapillus",
+ "slug": "black-capped-chickadee",
+ "name": "Black-Capped Chickadee",
+ "sources": {
+  "wikipedia": "Black-capped_chickadee",
+  "wikidata": "Q282687"
+ },
+ "why": [
+  "The lead is the call that names the bird: the article’s opening counts its voice as what it is famous for, and the 1903 book calls it well-known by its notes. The call cannot be spelt in a line of ours without copying, so it is written out once, in a block of Wikipedia’s own words; the lines under it tell what the count of dees means.",
+  "Numbers are drawn where the sources have them: the 1903 book’s length against its spread wings (the article gives neither in a sentence), two heights above the sea, the usual life against the longest on record. The packet names no figure of the book, so the page has no picture. The book’s one line on the range names a part of a continent, which the map cannot fill, so the map rests on three places from sentences of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Named for its call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is named after its own most familiar call.",
+      "on": [
+       "wp:Vocalization/p4/s1",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book calls it well-known by its familiar habits and peculiar notes.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:lead/p1/s5",
+      "from": "its fee-bee song",
+      "to": "chick-a-dee-dee-dee call"
+     },
+     "lead_in": "Its song and its call, as Wikipedia writes them"
+    },
+    {
+     "line": {
+      "id": "dees",
+      "say": "How many dees the call has is a signal. A study showed that their number tells how great the danger from predators nearby is.",
+      "on": [
+       "wp:Vocalization/p5/s4"
+      ]
+     },
+     "more": {
+      "id": "dees2",
+      "say": "Alarm calls set off by small, dangerous birds of prey tended to carry extra dees: typically four rather than two.",
+      "on": [
+       "wp:Vocalization/p5/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "owl",
+      "say": "A pygmy owl is a prime danger to chickadees. One call that warned of such an owl held 23 dees.",
+      "on": [
+       "wp:Vocalization/p5/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "len"
+       },
+       "whose": "A 1903 book’s figure."
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "ext",
+        "number": "ext"
+       },
+       "whose": "A 1903 book’s figure."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "10–14",
+        "unit": "g",
+        "as": "10–14 g",
+        "on": [
+         "wp:Description/p1/s10"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "ext",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its cap and its bib are black and its cheeks white. The belly is white, the sides are buff, and the back, wings and tail are grey.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "In general male and female are alike, but the male’s bib is larger.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives where trees grow: in forests, of conifers and of leaf-shedding trees alike, in willow thickets, and in city parks and suburbs.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Most common, typically, at heights below",
+        "stat": {
+         "id": "elev1",
+         "fig": "750",
+         "unit": "m",
+         "as": "below 750 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Known at heights",
+        "other": true,
+        "stat": {
+         "id": "elev2",
+         "fig": "3,200",
+         "unit": "m",
+         "as": "up to 3,200 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_foraging/p1/s1",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p2/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet_and_foraging/p1/s3",
+        "from": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In summer a large part of its food is insects, caterpillars above all. In winter seeds and berries count for more, but the eggs and pupae of insects are eaten too, when it can get them.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s1",
+       "wp:Diet_and_foraging/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "At a feeder it readily takes sunflower seeds. Commonly it flies with a seed to a tree and hammers it open on a branch.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s5",
+       "wp:Diet_and_foraging/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cache1",
+      "say": "It commonly stores food away, which is called caching: mostly seeds, sometimes insects as well. Each item is put by itself, in places such as a knothole, bark, dead leaves or a cluster of conifer needles.",
+      "on": [
+       "wp:Diet_and_foraging/p2/s1",
+       "wp:Diet_and_foraging/p2/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long it can remember where a store is",
+       "stat": {
+        "id": "mem",
+        "fig": "28",
+        "unit": "days",
+        "as": "up to 28 days",
+        "on": [
+         "wp:Diet_and_foraging/p2/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "6–8",
+        "unit": "eggs",
+        "as": "usually six to eight eggs",
+        "on": [
+         "wp:Breeding/p2/s9"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "11–14",
+        "unit": "days",
+        "as": "11–14 days",
+        "on": [
+         "wp:Breeding/p2/s10"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the young stay in the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "12–16",
+        "unit": "days",
+        "as": "12–16 days",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in a hole in a tree, 1 to 7 metres above the ground. The pair either digs out the hole together, or takes a natural hollow, or uses an old woodpecker nest once more.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: white, with fine dots of reddish brown that crowd together at the big end.",
+      "on": [
+       "wp:Breeding/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest3",
+      "say": "Only the female sits on the eggs, and the male feeds her while she does. Both parents feed the nestlings.",
+      "on": [
+       "wp:Breeding/p2/s10",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Searching for food, it hops along the branches of trees. Sometimes it hovers or hangs upside down, and it may make a short flight to catch an insect in the air.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Chickadees often gather in flocks in winter. Birds of many other kinds often feed in these flocks too: titmice, nuthatches and warblers, for example.",
+      "on": [
+       "wp:Movement_and_roosting/p1/s1",
+       "wp:Movement_and_roosting/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A flock has a strict order of rank. As a rule the older, more experienced birds stand above the younger ones, and males stand above females.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Dominance_hierarchy/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Length of a typical flight",
+       "stat": {
+        "id": "flight1",
+        "fig": "15",
+        "unit": "m",
+        "as": "less than 15 m",
+        "on": [
+         "wp:Movement_and_roosting/p2/s2"
+        ],
+        "q": "under"
+       }
+      },
+      {
+       "kicker": "Its speed in such a flight",
+       "stat": {
+        "id": "flight2",
+        "fig": "20",
+        "unit": "km/h",
+        "as": "around 20 km/h",
+        "on": [
+         "wp:Movement_and_roosting/p2/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "Eastern N. Am.",
+       "to": "Eastern N. Am."
+      },
+      "why": {
+       "id": "map1w",
+       "say": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+       "on": [
+        "voice1"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "from the Middle States northward",
+       "to": "from the Middle States northward"
+      },
+      "why": "a stretch told by a direction (“from … northward”), and no area of the map’s set is named “the Middle States”"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole, which is more land than the book means: it has the bird from the Middle States northward.",
+    "on": [
+     "voice1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-AK",
+      "CA-YT"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "western Alaska",
+      "to": "southern Yukon"
+     }
+    },
+    {
+     "area": [
+      "CA-BC",
+      "CA-AB",
+      "CA-SK",
+      "CA-MB",
+      "CA-ON",
+      "CA-QC",
+      "CA-NB",
+      "CA-NS",
+      "CA-PE",
+      "CA-NL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "the Canadian provinces"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Canada and the main part of the United States are filled from a book of 1903, each whole; the second line below says how far the range reaches in the United States. Alaska, Yukon and ten provinces are filled for a sentence of Wikipedia’s, Alaska and Yukon each whole though the sentence says western Alaska and southern Yukon.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It does not migrate. Its range runs from western Alaska through the south of Yukon and all the provinces of Canada, with British Columbia at the western end and Newfoundland at the eastern.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the United States, in the south-west, the range reaches northern California; it crosses northern Nevada and also New Mexico, and goes on through the Midwest to New Jersey. Higher up in the Appalachian Mountains it can be found as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In British Columbia it is missing from Vancouver Island, Haida Gwaii and some other places; the chestnut-backed chickadee lives there instead.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book places it in eastern North America, from the Middle States northward, and calls it very abundant.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are thought to be going up. Yearly counts of birds, the Christmas Bird Count among them, point to a rise.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "As of 2025, an estimate puts all the mature birds of the species together at 43 million.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long most live",
+        "stat": {
+         "id": "life",
+         "fig": "2.5",
+         "unit": "years",
+         "as": "roughly 2.5 years",
+         "on": [
+          "wp:Breeding/p4/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The longest life on record",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "12",
+         "unit": "years",
+         "as": "12 years",
+         "on": [
+          "wp:Breeding/p4/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Some die because of people: they fly into windows, or swallow pesticide. Pets such as cats are a danger to them as well.",
+      "on": [
+       "wp:Conservation/p2/s1",
+       "wp:Conservation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A part of its brain, the hippocampus, changes size through the year: it is largest in October and smallest in February.",
+      "on": [
+       "wp:Diet_and_foraging/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It is believed to grow so that the bird can remember where its stores of food are, and to shrink as the stores get used up.",
+      "on": [
+       "wp:Diet_and_foraging/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "On cold winter nights it can let its body cool by up to 12 °C below the 42 °C or so that is normal for it. That saves energy.",
+      "on": [
+       "wp:Metabolism/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Not many birds can do such a thing.",
+      "on": [
+       "wp:Metabolism/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "When something unusual disturbs the entrance of her nest, a female sitting on eggs may let out an explosive hiss, like a snake’s.",
+      "on": [
+       "wp:Breeding/p2/s11"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "It is probably a way of putting off animals that rob nests.",
+      "on": [
+       "wp:Breeding/p2/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Atricapillus, the second word of its scientific name, means “black-haired”. It is put together from two Latin words: ater for black, and capillus for the hair on the head.",
+      "on": [
+       "wp:Taxonomy/p1/s7",
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book calls it the Black-capped Titmouse and the Common Chickadee.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Maine and Massachusetts have it as their state bird, and the Canadian province of New Brunswick has it as its provincial bird.",
+      "on": [
+       "wp:lead/p4/s2",
+       "wp:State_and_provincial_bird/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It has 16 kinds of vocal sounds, used to pass on many sorts of information.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "a count with nothing to set beside it; the lead keeps to the one call"
+  },
+  {
+   "say": "The song is two whistled notes, clear and simple, the first higher than the second; mostly males sing it.",
+   "on": [
+    "wp:Vocalization/p2/s1",
+    "wp:Vocalization/p2/s2"
+   ],
+   "why": "the block in the lead writes the song out; the lead keeps to the call that names the bird"
+  },
+  {
+   "say": "The call is built of as many as four units, named A to D; the D unit is the “dee”.",
+   "on": [
+    "wp:Vocalization/p4/s5"
+   ],
+   "why": "too fine for a child of ten"
+  },
+  {
+   "say": "Other birds heed the alarm too; red-breasted nuthatches were seen to answer the calls for greater danger more strongly.",
+   "on": [
+    "wp:Vocalization/p6/s3",
+    "wp:Vocalization/p6/s4"
+   ],
+   "why": "the lead has four tiles already; a fact about another bird"
+  },
+  {
+   "say": "A gargling sound, usually a male’s threat to another male, is learnt young and is one of the most complex calls.",
+   "on": [
+    "wp:Vocalization/p7/s1",
+    "wp:Vocalization/p7/s4"
+   ],
+   "why": "the page ran long; the figures are of one population"
+  },
+  {
+   "say": "Where other species make the surroundings noisy, males were found to sing at a higher pitch.",
+   "on": [
+    "wp:Vocalization/p10/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Where winters are very cold, birds with a feeder to go to have double the chance of living through one, set against birds without.",
+   "on": [
+    "wp:Diet_and_foraging/p4/s3"
+   ],
+   "why": "a strong fact, weighed as a fun fact; the three shown are things the bird itself does"
+  },
+  {
+   "say": "It has been known to eat fat from dead mammals.",
+   "on": [
+    "wp:Diet_and_foraging/p1/s4"
+   ],
+   "why": "Food has four tiles already"
+  },
+  {
+   "say": "For the first day it can even remember which of its stores are the better ones.",
+   "on": [
+    "wp:Diet_and_foraging/p2/s4"
+   ],
+   "why": "the page ran long; the 28 days are the figure that matters"
+  },
+  {
+   "say": "Its hippocampus is larger than that of other chickadees, and larger still in birds of harsher climates such as Alaska’s.",
+   "on": [
+    "wp:Diet_and_foraging/p3/s1",
+    "wp:Diet_and_foraging/p3/s2"
+   ],
+   "why": "the fun fact on the brain keeps to the change through the year"
+  },
+  {
+   "say": "It sleeps in thick plants or in holes, usually alone.",
+   "on": [
+    "wp:Movement_and_roosting/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It tends to keep out of large open spaces and flies along lines of trees or through woods.",
+   "on": [
+    "wp:Movement_and_roosting/p2/s3"
+   ],
+   "why": "the page ran long; Habitat keeps three tiles"
+  },
+  {
+   "say": "Birds of high rank get at food more easily in winter and are in better condition for it.",
+   "on": [
+    "wp:Dominance_hierarchy/p1/s3"
+   ],
+   "why": "the page ran long; the line on rank says who stands above whom"
+  },
+  {
+   "say": "It moults once a year, from July or August on, usually for two to three months.",
+   "on": [
+    "wp:Moult/p1/s1"
+   ],
+   "why": "no part of the page takes the moult"
+  },
+  {
+   "say": "Pairs form from late autumn into winter; nesting lasts from the end of April until June.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "Nesting has four tiles already"
+  },
+  {
+   "say": "An egg measures 1.52 by 1.22 cm on average; the 1903 book has 0.58 by 0.47, in inches.",
+   "on": [
+    "wp:Breeding/p2/s9",
+    "nest1"
+   ],
+   "why": "two measures of one egg make no ruler a child can read; the clutch is the figure shown"
+  },
+  {
+   "say": "A 1903 book: the nest is in holes of trees, stumps or fences, made of grasses, mosses, hair, fur and feathers; the eggs are 6–8, white, sprinkled with reddish-brown dots and spots.",
+   "on": [
+    "nest1"
+   ],
+   "why": "agrees with the article, which says more; the book’s clutch is the same as the article’s"
+  },
+  {
+   "say": "A 1903 book gives the extremes too: length 4.75–5.50, extent 7.50–8.50, in inches.",
+   "on": [
+    "size2"
+   ],
+   "why": "a measure inside a quotation is no figure for a ruler; the book’s two averages are drawn"
+  },
+  {
+   "say": "After leaving the nest the young are fed for several weeks more, though they can catch food themselves within a week.",
+   "on": [
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "Nesting has four tiles already"
+  },
+  {
+   "say": "It usually breeds once a year, for the first time at one year old.",
+   "on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "Nesting has four tiles already"
+  },
+  {
+   "say": "Its hunters are mainly birds of prey: owls, hawks and shrikes; snakes, opossums, squirrels and raccoons rob nests.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1",
+    "wp:Predators_and_parasites/p1/s2"
+   ],
+   "why": "the page ran long; Conservation keeps the dangers that come from people"
+  },
+  {
+   "say": "It looks very like the Carolina chickadee; the voice is the surest way to tell the two apart.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ],
+   "why": "a note for someone with both birds before him; Size and look has four tiles"
+  },
+  {
+   "say": "Linnaeus named it Parus atricapillus in 1766; in 1998 it was moved to the genus Poecile.",
+   "on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "dry for a child of ten; Its names keeps the meaning of the name and the names people gave it"
+  },
+  {
+   "say": "Nine subspecies are recognised.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "a count that needs “subspecies” explained"
+  },
+  {
+   "say": "It belongs to the family of the tits.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the page ran long; the 1903 book’s name “Titmouse” says as much"
+  },
+  {
+   "say": "Calgary has had it as official bird since 2022, and Ottawa voted it its unofficial bird in 2015.",
+   "on": [
+    "wp:State_and_provincial_bird/p1/s2",
+    "wp:State_and_provincial_bird/p1/s3"
+   ],
+   "why": "two cities more after two states and a province"
+  },
+  {
+   "say": "A male’s wing is 63.5–67.5 mm long and a female’s 60.5–66.5 mm; the tail, the bill and the tarsus are given for both sexes too.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ],
+   "why": "the page ran long; two spans that nearly cover each other make a ruler a child of ten learns little from"
+  },
+  {
+   "say": "It keeps to one kind of place all year, though some irregular wandering may happen in winter.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the page ran long; the first range line says that it does not migrate"
+  },
+  {
+   "say": "The female alone builds the nest in the hole: coarse stuff such as moss below, a lining of finer stuff such as hair; a nest box is taken too.",
+   "on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the page ran long; Nesting keeps the hole, the eggs and who sits on them"
+  },
+  {
+   "say": "The chickadees call when they come upon plenty of food, and this holds a mixed flock together.",
+   "on": [
+    "wp:Movement_and_roosting/p1/s3"
+   ],
+   "why": "the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Length and wingspan: no sentence of the article gives either (it gives the wing, the tail, the bill and the tarsus). The 1903 book’s two averages stand on the face: 5.25 inches (13.3 cm) and an extent of 8.00 inches (20.3 cm). The card prints a wingspan of 19 cm, which is the low end of the book’s extremes (7.50–8.50 inches); the card’s figure is not shown.",
+  "Weight: Wikipedia’s 10–14 g stands on the face. Wikidata’s 13 gram, marked as an adult’s weight, with a paper as its source, lies inside it and is not shown.",
+  "Clutch: the article’s Breeding part says usually six to eight, its opening says 6–8 on average, and the 1903 book says 6–8. They agree; the Breeding sentence stands, with its “usually”.",
+  "The call: no line of ours can spell the call, because its five syllables alone make a row of five words of the article; it is shown once in the marked block, and the lines speak of “dees”. The count of dees (23; four where two are usual) has no unit the generator knows, so it stands in lines and not on a ruler.",
+  "The lead: the voice is taken as what the bird is known for, as the article’s opening says. The opening also calls it known for storing food; that stands under Food and among the fun facts.",
+  "Body temperature: the generator has no unit for degrees Celsius, so the 12 and the 42 degrees stand in a line. The population of 43 million cannot stand as a figure either (the generator reads the number 43) and is said in a line, with its “estimated” and its year.",
+  "The height above the sea: the sentence hedges with “typically” well before the 750 m, so the hedge stands in the name of the row.",
+  "The map, the book: the 1903 book’s only words on the range are “Eastern N. Am., from the Middle States northward”. That is a part of a continent told by a direction, and a limit; by the rule of names neither is drawn, and a second reader of a book’s place is told to refuse a direction or an area that holds land the words do not cover. The first layout filled Canada and the main United States for the same words on another bird’s page; a writer may not add such a ruling. So the page has no fill of the book’s, and the book’s words stand in a line under the map. The book’s account is of the eastern form alone, which is why it says “Eastern”.",
+  "The map, the sentences: three places. Alaska and Yukon for the sentence that starts the range in western Alaska and takes it through southern Yukon (clause “part”). The ten provinces for the same sentence’s “the Canadian provinces”; the three territories’ other two, the Northwest Territories and Nunavut, stay plain, as no sentence names them. The main part of the United States for the opening’s “northern United States” (clause “part”): filled whole, which is far more land than the bird has there.",
+  "The map, the United States: the guide says to take the smallest areas the sentences name. One sentence names northern California, northern Nevada, New Mexico, the Midwest and New Jersey, but as the places the range reaches, not as the lands the bird fills: filling only those would leave Washington, Oregon, Idaho, Montana, New York and New England plain, between filled lands, and the page’s own box says that an area is filled whole where a sentence means a part. So the country is filled for the opening’s words and the line under the map says that only a part is meant. Minnesota and Pennsylvania, named in the sentences on feeders, lie inside the fill. This is the choice I am least sure of.",
+  "The map, British Columbia: the article says the bird is missing from Haida Gwaii, the Gulf Islands, Vancouver Island and some of the Sunshine Coast. The map’s set has no area for any of them, so the province is filled whole and the line under the second range line says where it is missing.",
+  "Nevada and New Mexico: the sentence sets “northern” before the first of the two and does not say whether it is meant of the second too. The line keeps their order and says “northern Nevada and also New Mexico”.",
+  "The 1903 book’s range (eastern North America, from the Middle States northward) is narrower than the article’s, which reaches Alaska. Both are shown; the note under the map says so.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article states the same status twice and names no year for it; its population estimate is dated 2025.",
+  "The 1903 book’s description (crown, nape, chin and throat black, parted by the white sides of the head) is headed with the sign for a female in the proved text; the page describes the look from the article and does not use the passage.",
+  "Not used from Wikidata: the habitat statements and the range map image, which name no source.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. The book’s “Eastern N. Am.” now fills Canada and the main part of the United States (ruled). Wikipedia’s place for the northern United States is taken out: the generator lets no sentence name again a land the book’s map shows as the same kind."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

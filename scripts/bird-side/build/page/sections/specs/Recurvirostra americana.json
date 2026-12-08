@@ -1,0 +1,930 @@
+{
+ "bird": "Recurvirostra americana",
+ "slug": "american-avocet",
+ "name": "American Avocet",
+ "sources": {
+  "wikipedia": "American_avocet",
+  "wikidata": "Q469992"
+ },
+ "why": [
+  "The lead is the bill: long, black, bent upward near its tip and swung sideways through shallow water. The article opens with that way of feeding, the genus is named for the bent bill, and the 1903 book says more of the bill than of anything else.",
+  "The book’s leaves hold no figure of the bird, so the lead carries numbers in a picture’s place: how long this large wader is, and how wide with its wings spread. Under Size and look the two stand on one ruler with the 1903 book’s wider wings. The life span stands under Conservation, which is titled for it. The map is the 1903 book’s United States, with two provinces of Canada and Mexico added from sentences of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The upturned bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A large wading bird, the American avocet has a long black bill that ends in a point and bends slightly upward toward the tip.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "40–51",
+        "unit": "cm",
+        "as": "40–51 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "68–76",
+        "unit": "cm",
+        "as": "68–76 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Much of the time it is looking for food, in shallow water or out on mud flats. Often it swings its bill from one side to the other in the water, after crustaceans and insects.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The bill is more than twice as long as the bird’s small, round head.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book says the bill varies in shape, from nearly straight to strongly bent back and hooked.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Wings spread, 1903 book",
+        "other": true,
+        "kind": "span",
+        "stat": {
+         "id": "span-book",
+         "number": "ext"
+        }
+       }
+      ],
+      "note": "The 1903 book’s span of the wings reaches much further than Wikipedia’s. That book calls the bird’s size extremely variable."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "275–420",
+        "unit": "g",
+        "as": "275–420 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has, for an adult:",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067:2"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its back is black and white and its belly white. The legs are long, thin and a pale grey-blue; the feet are slightly webbed.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "For the breeding season the head and neck turn a brassy orange, which runs some way down onto the breast. Afterwards white and grey feathers take the place of the bright ones.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Shallow lakes, prairie ponds, marshes and beaches are where it breeds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "The water of the wetlands it breeds in may be anything from fresh to extremely salty.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1903 book says it abounds in the West, above all in alkaline country, and loves shallow alkaline pools.",
+      "on": [
+       "habitat2",
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "brine shrimp"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s8",
+        "from": "flies"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “brine shrimp”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In winter it eats a great many brine shrimp. In the breeding season it goes on eating them, but its main food then is brine flies.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It finds food by sight and by touch. By sight it mostly pecks at flies; it will also plunge its head and neck under water, or snatch an insect out of the air.",
+      "on": [
+       "wp:Food_and_feeding/p1/s7",
+       "wp:Food_and_feeding/p1/s8",
+       "wp:Food_and_feeding/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "around three to five eggs",
+        "on": [
+         "wp:Breeding/p1/s9"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "A 1903 book has:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "Eggs 3–4",
+         "to": "Eggs 3–4"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "23–25",
+        "unit": "days",
+        "as": "23 to 25 days",
+        "on": [
+         "wp:Breeding/p1/s12"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks from hatching until they should fly",
+       "stat": {
+        "id": "fledge",
+        "fig": "4–5",
+        "unit": "weeks",
+        "as": "four to five weeks",
+        "on": [
+         "wp:Breeding/p1/s18"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a shallow dip in the ground, lined with pebbles, feathers, grass or other small things. Some avocets leave theirs with no lining at all.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "They nest near water, often beside black-necked stilts; the usual spot is a small island or a mucky shore.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "By day the two parents take turns at sitting on the eggs. At night the female alone sits.",
+      "on": [
+       "wp:Breeding/p1/s13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "Newly hatched chicks can walk and can feed themselves. Both parents look after them.",
+      "on": [
+       "wp:Breeding/p1/s17",
+       "wp:Breeding/p1/s14"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Each pair has a territory of its own and defends it against predators and against other avocets.",
+      "on": [
+       "wp:Anti-predator_behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "While sitting on eggs they mostly just tend the nest. But if the eggs are in danger right then, they may call loudly and fly at the threat.",
+      "on": [
+       "wp:Anti-predator_behavior/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "A 1903 book says its clamour is unceasing when its breeding places are invaded.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It uses three different calls. Its common call, a loud “wheep”, is given again and again. The excited call sounds similar, but gets faster instead of keeping an even beat.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "The third is named the broken wing call. It is quite unlike the other two: a screech of distress, alarming and not tuneful.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds in a migrating flock",
+       "stat": {
+        "id": "flock",
+        "fig": "50–300",
+        "unit": "birds",
+        "as": "50 to 300 avocets",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "USA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "U. S.",
+       "to": "U. S."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "British Provinces",
+       "to": "British Provinces"
+      },
+      "why": "a name for several provinces together, not the name of one land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "N. in the interior to the Saskatchewan and Mackenzie River regions",
+       "to": "N. in the interior to the Saskatchewan and Mackenzie River regions"
+      },
+      "why": "a limit (“N. … to”): the book says how far north the bird goes, and tells it by the regions of two rivers"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "S. in winter from Louisiana",
+       "to": "to Cuba, Jamaica, and Guatemala"
+      },
+      "why": "a limit (“from … to”): the book says between which lands the bird is found in winter, not that it fills each of them"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "only casual in New England",
+       "to": "only casual in New England"
+      },
+      "why": "the book says the bird comes there only casually"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States is filled whole, though the 1903 book calls the bird rare in the east and only casual in New England. Alberta and Saskatchewan are filled whole, though Wikipedia’s sentence says parts of them; so is Mexico, where its sentence speaks of two coasts. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "wp:Distribution_and_habitat/p1/s3",
+     "wp:Distribution_and_habitat/p1/s7"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CA-AB",
+      "CA-SK"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Alberta",
+      "to": "Saskatchewan"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s7",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States is filled from a book of 1903; Alberta and Saskatchewan, as breeding lands, and Mexico, as a winter land, for sentences of Wikipedia’s. Inside the United States the map does not show where the bird breeds and where it winters: the lines below say that. Cuba, Jamaica and Guatemala, where the book ends the winter range, are not drawn.",
+    "of": [
+     "map1",
+     "nd3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding grounds lie mostly near the Rocky Mountains, on their eastern side. They run north as far as southern Canada and take in parts of Saskatchewan and Alberta; southward they go down to parts of Texas, Oklahoma and New Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It winters mainly on coasts: Florida, Georgia and the two Carolinas on the Atlantic; Texas, Florida and Mexico on the Gulf of Mexico; Mexico and California on the Pacific.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Avocets once lived over the greater part of the United States. Then they were wiped out on the East Coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Shooting and trapping made its numbers fall until the 1900s. In that time the bird was wiped out along the greater part of the United States’ eastern coast.",
+      "on": [
+       "wp:Threats_and_conservation_status/p1/s1",
+       "wp:Threats_and_conservation_status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "By 1918 avocets had become protected by a law named Migratory Bird Treaty Act, and they still are.",
+      "on": [
+       "wp:Threats_and_conservation_status/p1/s3",
+       "wp:Threats_and_conservation_status/p1/s12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "New dangers have come since then. Poisons such as selenium, methylmercury and DDT have built up in its habitats in recent years, and natural wetlands are shrinking fast.",
+      "on": [
+       "wp:Threats_and_conservation_status/p1/s4",
+       "wp:Threats_and_conservation_status/p1/s5",
+       "wp:Threats_and_conservation_status/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Even so, the count of avocets has held steady. In the east of the United States it has even gone up steadily over the last few years, says the National Audubon Society.",
+      "on": [
+       "wp:Threats_and_conservation_status/p1/s11"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long it lives",
+       "stat": {
+        "id": "life",
+        "fig": "9–15",
+        "unit": "years",
+        "as": "typically live between 9 and 15 years",
+        "on": [
+         "wp:Lifespan/p1/s1"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When an avocet dives at a predator, it makes its calls copy the Doppler effect: it sounds as if it were coming faster than it is, which is more frightening.",
+      "on": [
+       "wp:Anti-predator_behavior/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An avocet may pretend to be sitting on eggs at a spot that has no nest at all, and then do the same at other spots close by.",
+      "on": [
+       "wp:Anti-predator_behavior/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says the bill is like whalebone and bends as easily as the bones of a corset, and that it gets its full curve only in old birds that have poked in the mud with it for years.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People also call it blue shanks, after its legs of pale grey-blue.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book gives two more names: “Irish Snipe” and Blue-stocking.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The genus name, Recurvirostra, joins two Latin words: recurvus, which means bent or curved backwards, and rostrum, which means bill.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Johann Friedrich Gmelin, a naturalist from Germany, formally described the bird in 1789 and coined its scientific name, Recurvirostra americana.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A predator that comes near the colony finds itself ringed by several grown avocets.",
+   "on": [
+    "wp:Anti-predator_behavior/p1/s3"
+   ],
+   "why": "the page ran long; the line on the eggs in danger and the two fun facts tell how the bird meets a predator"
+  },
+  {
+   "say": "A 1903 book saw it hold head and neck under for some moments while it probed soft, slimy ooze with its bill.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s line on feeding already has the head and neck under water; Food keeps three tiles"
+  },
+  {
+   "say": "There are three more avocets in its genus: the red-necked, the pied and the Andean.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the page ran long; Its names keeps the names of this bird"
+  },
+  {
+   "say": "It has been known to act as a parasite on the nests of other birds.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "the sentence does not say what the bird does at the other nest, and the page cannot explain the word from its sources; the game card’s own line says the same and is the game’s"
+  },
+  {
+   "say": "On the breeding grounds brine flies and their larvae can be so many that bare mud often looks black with them.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "a fact about the flies more than about the bird; the page ran long"
+  },
+  {
+   "say": "Scraping, filtering and scythe feeding are among the ways it feeds by touch.",
+   "on": [
+    "wp:Food_and_feeding/p1/s10"
+   ],
+   "why": "three names the article does not explain; the lead tells the sideways sweep of the bill in plain words"
+  },
+  {
+   "say": "It will also open and shut its bill again and again while it moves its head along the top of the water.",
+   "on": [
+    "wp:Food_and_feeding/p1/s9"
+   ],
+   "why": "the line on feeding by sight has three ways already"
+  },
+  {
+   "say": "For feeding it tends to prefer places where the ground is of fine stuff.",
+   "on": [
+    "wp:Food_and_feeding/p1/s1"
+   ],
+   "why": "the article’s word for the ground is a hard one, and plainer words would say more than the sentence does"
+  },
+  {
+   "say": "It usually pecks as it walks or wades along the shore, and it can swim to reach more feeding ground; a 1903 book says it swims with perfect ease once out of its depth.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3",
+    "food1"
+   ],
+   "why": "the page ran long; Behaviour keeps the defence of the nest, the calls and the flocks"
+  },
+  {
+   "say": "A 1903 book calls it not a wary bird, easy to come close to as it wades about in small flocks.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long; the book’s line on the alkaline pools, from the same passage, stands under Habitat"
+  },
+  {
+   "say": "The male sits more in the first eight days, the female in the 16 days after them.",
+   "on": [
+    "wp:Breeding/p1/s15"
+   ],
+   "why": "eight and 16 days make 24, inside the 23 to 25 days of the figure, but the line needs the figure beside it to be read; Nesting is full"
+  },
+  {
+   "say": "Once breeding is over they flock together in large numbers, at times hundreds of birds.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "no figure to draw; the flock on migration is shown with its numbers"
+  },
+  {
+   "say": "Pairs quickly take a territory once they reach the breeding grounds, and all season they display to each other; either sex may begin, and preening is often part of it.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the sentence’s word for the displays is not one for a child of ten; the territory is told under Behaviour"
+  },
+  {
+   "say": "They nest on the ground where few plants or none grow around.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the nest line says the ground; the card’s nest type stands beside it"
+  },
+  {
+   "say": "Nests are built where a predator would find it hard to get.",
+   "on": [
+    "wp:Anti-predator_behavior/p1/s2"
+   ],
+   "why": "the small line under the nest names the islands, which says it by example"
+  },
+  {
+   "say": "One study of the breeding seasons of 1968 and 1969 suggests that four eggs give the best rate of hatching.",
+   "on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "the sentence about the study does not follow the sentence it speaks of, and “this number” there is not surely the four"
+  },
+  {
+   "say": "Some stay all year in central California and in several states of Mexico.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ],
+   "why": "Range has three lines under the map; the two that tell of breeding and of winter matter more"
+  },
+  {
+   "say": "On migration it lands in almost every state of the western United States; flocks travel to the breeding sites in spring, most around April or May.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the size of the flocks is shown as a figure; Range is full"
+  },
+  {
+   "say": "Wetlands that grow saltier harm its breeding; young birds in very salty places often have to fight weight loss and the loss of water from the body.",
+   "on": [
+    "wp:Threats_and_conservation_status/p1/s9",
+    "wp:Threats_and_conservation_status/p1/s10"
+   ],
+   "why": "Conservation has four tiles; the line on poisons and shrinking wetlands tells the threats"
+  },
+  {
+   "say": "What the poisons do is much disputed; they may harm breeding, since chicks are hit harder than grown birds by changes around them.",
+   "on": [
+    "wp:Threats_and_conservation_status/p1/s6"
+   ],
+   "why": "a disputed effect, hedged twice; the page says only that the poisons have built up"
+  },
+  {
+   "say": "Farmland and places of industry have become a second kind of home for it.",
+   "on": [
+    "wp:Threats_and_conservation_status/p1/s8"
+   ],
+   "why": "the page ran long; the other half of the sentence, on the wetlands, is shown"
+  },
+  {
+   "say": "Gmelin worked from the account of John Latham, an English bird man who had described and drawn the bird in 1785; Latham in turn cited William Dampier and Thomas Pennant.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a chain of books; one line on who named the bird is enough for a child"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "needs the word explained"
+  },
+  {
+   "say": "Audubon tells in his Birds of America of a day spent stalking and spying on avocets.",
+   "on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "about a man and his book more than about the bird"
+  },
+  {
+   "say": "It preens its feathers.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "true of most birds; nothing a child would repeat"
+  },
+  {
+   "say": "A 1903 book gives the bill as “3.50, more or less”, in inches, and the bare part of the leg above the joint as 2.50.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book’s measures here are no figures of the data and name no unit in the passage; the page shows the length and the spread wings"
+  },
+  {
+   "say": "A 1903 book: the eggs are as variable in size, shape and markings as the parents.",
+   "on": [
+    "nest2"
+   ],
+   "why": "says little without the book’s line on how variable the parents are; the book’s clutch is shown"
+  },
+  {
+   "say": "A 1903 book: the summer bird’s neck and head are cinnamon or chestnut-brown, the tail pearl-gray, the eye red, sometimes brown, the legs dull blue.",
+   "on": [
+    "look"
+   ],
+   "why": "the article’s colours stand on the face (brassy orange, a pale grey-blue); the two sources use other colour words for the same parts, told in the doubts"
+  },
+  {
+   "say": "A 1903 book: the bird is migratory, but breeds throughout its regular North American range.",
+   "on": [
+    "migr"
+   ],
+   "why": "the line on the breeding grounds is the article’s, which names the lands"
+  },
+  {
+   "say": "In a 1903 book it is rare in the east of the United States, and only casual in New England.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the line under the map’s legend already says so"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 40–51 cm, the 1903 book 16.00–20.00 inches, which is 40.6–50.8 cm. They agree; Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The spread wings: Wikipedia gives 68–76 cm, the 1903 book an “extent” of 28.00–38.00 inches, which is 71.1–96.5 cm (the book sets an exclamation mark after it). The two do not agree at the upper end. Both are shown on one ruler, and the line under it says so. The book’s “extent” is taken as the spread of the wings, as on the other pages that rest on this book. Wikidata’s wingspan of 68 cm names as its only source the printed handbook that came before one of the sites this page links and never copies: it is not shown. No statement of the item rests only on an address of one of those sites. The card prints 79.",
+  "The weight: Wikipedia’s 275–420 g stands on the face. Wikidata’s adult weight of 316 g lies inside it and is shown under it, named as Wikidata’s. Wikidata’s other mass, 28.7 g, is marked “birth weight”; the item does not say what was weighed, and it is not shown.",
+  "The clutch: Wikipedia has three to five eggs, hedged with “around”, and four most often; the 1903 book “Eggs 3–4”. Both are shown. Wikidata’s “litter size” of 4 agrees with the article’s most common number and is not shown as a third figure.",
+  "The colours: the article calls the breeding head and neck brassy orange and the legs a pastel grey-blue; the 1903 book says cinnamon or chestnut-brown and dull blue. The article’s words stand on the face; the book’s are among the candidates. “Pale” stands for the article’s “pastel”.",
+  "The names: the article gives blue shanks, the 1903 book’s heading “Irish Snipe” and Blue-stocking. Each is told as its source’s.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a Red List status; two sentences say the bird was wiped out on the East Coast, which the generator’s search takes for words of a status. Both are named in status_read, and the lines of Range and Conservation rest on them.",
+  "The law: two sentences name one law (Migratory Bird Treaty Act), one with “by 1918”, one as the Act “of 1918”. The page says the bird had become protected by 1918 and still is; it leaves “the” out before the Act’s name to stay clear of a row of five words of the article.",
+  "The numbers of birds: the article says that the count has held steady and, after the National Audubon Society, has been rising in the east for some years; it names no year and no count. The page says it as the article does.",
+  "The parasite: one sentence says the bird has been known to use other birds’ nests as a parasite, and the game card’s own fact says so too. The sentence does not say how, and the page does not show it (candidates).",
+  "The Doppler effect: the article says the bird, alone among birds, makes its calls copy that effect as it dives at a predator. The page tells what the sentence tells of it (the bird sounds faster than it is) and does not explain the effect itself, for which it has no source. “Uniquely” is left out.",
+  "The map, the United States: the book’s “U. S.” fills the country whole, Alaska and Hawaii with it, since the book does not name those far parts by themselves. The book itself calls the bird rare in the east and only casual in New England, and the article says it was wiped out on the East Coast: the line under the legend says the first, the third line under the map the second. Kind “Lives”: the book’s sentence that the bird breeds throughout its regular North American range does not say that this range is the whole of the United States.",
+  "The map, not drawn from the book: “British Provinces” (a name for the provinces north of the United States together; filling Canada whole for it would paint the Arctic for a bird the book lets go north only to the regions of two rivers); those river regions (a limit); the winter range, which the book gives as “from Louisiana, Texas, and southern California to Cuba, Jamaica, and Guatemala” (a limit of the kind “from … to”; the three near ends lie inside the filled United States, the three far ends would stand apart); New England (only casual). Utah, which another passage of the book names among the alkaline regions where the bird abounds, lies inside the filled United States and is not listed by itself.",
+  "The map, from Wikipedia: Alberta and Saskatchewan as “Breeds” (the sentence says parts of them: clause “part”), Mexico as “Winters” (the sentence has wintering grounds in Mexico on two coasts: clause “named”). Three areas. Not added: the states of the United States that the sentences name as breeding or winter lands (they lie inside the book’s fill, and there are more than a map of six places holds; the two lines under the map name them); the Mexican states and central California with birds all year (a list of six names for a small part of the range).",
+  "The old range: the article says the bird was once found over the greater part of the United States; the 1903 book says “U. S. and British Provinces” and already calls it rare in the east. The two agree; each is told as its source’s.",
+  "The food pictures: “brine shrimp” under the picture of a shrimp is a new pair, which a reader of pictures has yet to hold against the word. “Flies” under the fly was read before; the word is from the sentence on pecking at flies, and the line beside it says brine flies. The card’s food (invertebrate, seed) is the game’s; no source in hand names seeds.",
+  "Length: 58 statements; the map with its legend and the two lines about it, the ruler and the fixed lines take about a third of the words on the face. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p1/s1",
+   "why": "it tells that the bird was wiped out on one coast of one country; it names no Red List status and no year of one"
+  },
+  {
+   "on": "wp:Threats_and_conservation_status/p1/s2",
+   "why": "it tells that the bird was wiped out on most of one coast of one country; it names no Red List status and no year of one"
+  }
+ ]
+}

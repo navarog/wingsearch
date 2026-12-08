@@ -995,6 +995,147 @@
     "wp:Description/p1/s5",
     "nest5"
    ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "Each area is filled whole, though the book mostly names a part of it: Russia in Europe for the south of Russia, and the main parts of France and Spain for the south of the one and the east of the other. North Africa, Abyssinia, Burma and Ceylon are drawn as the map’s Northern Africa, Ethiopia, Myanmar and Sri Lanka. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "f322cc3c040f672010e7852eb23b9ecce74e17a3db1ab76426b8412f8fb76656",
+   "note": "The book names parts: \"the south of Russia\", \"the south (and exceptionally the north) of France, and the east of Spain\", \"marshy parts of Italy\", \"Northern India\". Its North Africa, Abyssinia, Burma and Ceylon match the drawn Northern Africa, Ethiopia, Myanmar and Sri Lanka, and the map has a \"Named in the book, not drawn\" list.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "range4",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, except the Americas, the United Kingdom, Sweden and Denmark, which sentences of Wikipedia’s add. The first line below names Africa, Asia and southern Europe; of those the map draws only the lands that the book names.",
+   "key_sha256": "8da9111e2ca96c0a50fbfdddd11caf427a06c936f4c097dc340ada90e57e0060",
+   "note": "The legend takes Russia, Italy, France, Spain, Northern Africa, Ethiopia, India, Myanmar and Sri Lanka from Saunders 1899. The Americas, UK, Sweden and Denmark come from the Wikipedia sentences. Of the first line's \"Africa, Asia and southern Europe\", only lands the book names are drawn.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "range4",
+    "range4",
+    "nest6",
+    "wp:lead/p1/s2",
+    "wp:Presence_in_Great_Britain/p1/s1",
+    "wp:Nordic_countries/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the south of Russia, it is still common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3eb871b8dee3d5eee8a435b50cfbe6f3f4eb452aa7c052da33e9d16d887890aa",
+   "note": "\"in the Black Sea district, however, and the south of Russia, it is still common\" says the bird is found in Russia, which fits Lives. The book means only the south of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "12d441a0bbd627a0c9f230e353ff29763c7c27bd513f985b8ca0235f81aaeea7",
+   "note": "\"it visits the south (and exceptionally the north) of France\" says the bird is found in France. Only the north is called exceptional, so the south is no straggler record. The book means mainly a part of the area, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bc479c7b111d6a40010359e7170259495ffa20a18c1a5e3eba6e153168af1463",
+   "note": "\"it visits ... the east of Spain\" says the bird is found in Spain, which fits Lives. The book means only the east of the area, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Each area is filled whole, though the book mostly names a part of it: Russia in Europe for the south of Russia, and the main parts of Italy, France and Spain for the marshy parts of the first, the south of the second and the east of the third. North Africa, Abyssinia, Burma and Ceylon are drawn as the map’s Northern Africa, Ethiopia, Myanmar and Sri Lanka. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "3b2650c5a56eba989e57a3fcf19703618f1bca52ad264dbf2cdd1f7891c01b83",
+   "note": "The book names parts: \"the south of Russia\", \"the marshy parts of Italy\", \"the south ... of France\", \"the east of Spain\". It also names \"North Africa\", \"Abyssinia\", \"Burma\" and \"Ceylon\", which the legend draws as Northern Africa, Ethiopia, Myanmar and Sri Lanka. The map's text does carry a \"Named in the book, not drawn\" list.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "range4",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, except the Americas, the United Kingdom, Sweden and Denmark, which sentences of Wikipedia’s add. The first line below names Africa, Asia and southern Europe; of those the map draws only the lands that the book names.",
+   "key_sha256": "88dd8e943050f4eda392db23b5f1bb915f5d0777b429a72ce6215f5ba55965e1",
+   "note": "The legend credits the Americas, UK, Sweden and Denmark to Wikipedia's sentences and all other fills to the 1899 Saunders book. The first line, \"in the Americas, Africa, Asia and southern Europe\", does name Africa, Asia and southern Europe, and only the lands the book names are drawn.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "range4",
+    "range4",
+    "nest6",
+    "wp:lead/p1/s2",
+    "wp:Presence_in_Great_Britain/p1/s1",
+    "wp:Nordic_countries/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "916d99a3d344677e95e3ccbc378f781a94869abe9d5ef57750275b2c5c36f651",
+   "note": "\"in the marshy parts of Italy it is not infrequent, especially in winter\" says the bird is found in Italy, which carries Lives. The book means only the marshy parts, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the areas “Sweden” and “Denmark (main part)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Sweden in 2012 and in Denmark”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "13195688af718df335150c4fce2c8143bf3f692c1583456f7475285b8e5bc369",
+   "note": "\"The first breeding […]\" names both lands as places where the bird bred, without a hedge, so Breeds is carried.",
+   "rests_on": [
+    "wp:Nordic_countries/p1/s2"
+   ]
   }
  ]
 }

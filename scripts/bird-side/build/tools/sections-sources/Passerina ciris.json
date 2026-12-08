@@ -1,0 +1,26 @@
+{
+ "bird": "Passerina ciris",
+ "files": {
+  "sections/wikipedia/Painted_bunting.html": {
+   "url": "https://en.wikipedia.org/wiki/Painted_bunting",
+   "fetched": "2026-12-06T16:53:56Z",
+   "bytes": 223619,
+   "sha256": "9ad63762964cafff2e815efba7d4c0c29bb0fbd91b1d79eb82a6532d344eb687",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q932970.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q932970.json",
+   "fetched": "2026-12-05T02:44:29Z",
+   "bytes": 139406,
+   "sha256": "0160ab9e31b3fc28deb42b4de25670664c90d49a5a68cc45a1ce20f6800632f8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q932970.html": {
+   "url": "https://www.wikidata.org/wiki/Q932970",
+   "fetched": "2026-12-06T16:54:12Z",
+   "bytes": 510011,
+   "sha256": "0913a5c39f42f47026448feb500c3e56ef4b9b6add96ad77af5a2c6e4af17a26",
+   "licence": "CC0 1.0"
+  }
+ }
+}

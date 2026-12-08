@@ -1,0 +1,729 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male violet cuckoo is glossy violet on his head, his neck and all his upper parts.",
+   "key_sha256": "93db37a9da052fddf264a825477508cba76d68d55f28987f380c9d428349165b",
+   "note": "The book carries the neck: \"Head and neck all round and upper breast with all the upper parts glossy violet\". The article also says \"glossy violet feathers […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "male"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Showiest of all are the chin and upper breast: a violet that is brightly iridescent.",
+   "key_sha256": "b54344ae3c9793c67a435af8a3f39ee868029fd6168d34958ec3ba50140beb81",
+   "note": "\"The most spectacular […]\" is the same claim in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The belly is white, crossed by broad bars of violet, green or black.",
+   "key_sha256": "4eafd0a72a313fa229a527c04ec6df8d442a627ee454195b37fe9f7f82f81d0f",
+   "note": "\"The belly is […]\" names the same colours; only the order is changed.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book describes broad cross-bars, white by turns with violet or green, on his lower breast and belly, on the lining of the wings and on the feathers under the tail.",
+   "key_sha256": "3b08358a8b5f973707a3e8e6bfa194fdf22166a0078b2f97ac0a1d69cd25185c",
+   "note": "The 1895 Blanford book, under \"Male\", says \"lower breast, abdomen, wing-lining, and under tail-coverts marked with alternating broad cross-bars of white and violet or green\". The source kind and year match.",
+   "rests_on": [
+    "male"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book gives the bird’s measures as bare figures, with no unit named beside them:",
+   "key_sha256": "5291bfd2af44b719558d50284a9ff64ba8a642223c19652a978c0ab603477cad",
+   "note": "The 1895 book gives \"Length about 6·5; tail 2·8; wing 4; tarsus ·6; bill from gape ·75\" with no unit named. The line only introduces those figures.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "fem1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female’s upper parts are greenish bronze and mottled; her crown is dark brown.",
+   "key_sha256": "8db1f2768ea1cbd9c741e27d9ccbbd4e6af785d98b1bfa87872afd1e11bcd9d6",
+   "note": "\"The females have […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "fem1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "White marks lie round the eyes; sometimes the forehead has them too.",
+   "key_sha256": "3bcd2c98896b04d61788ad417bd9d5e107800bf18cf2e50b3deb1601f2d7f5e2",
+   "note": "\"There are white […]\": the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By an 1895 book the male’s bill is orange-yellow. In females and young birds only the base of the bill is orange, and its end part is dark brown.",
+   "key_sha256": "a8dae2777e87584c52d160b51c94a3d5895ad6bf00b06214abf4acdea83f2d43",
+   "note": "The 1895 book says \"In males the bill is orange-yellow\" and \"In females and young birds only the base of the bill is orange, terminal portion dark brown (Oates)\". The book itself states this, though it credits Oates for it.",
+   "rests_on": [
+    "bill"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "eye1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Round the eye of a mature male runs a red ring.",
+   "key_sha256": "e50a672eeb6aa2b4c1d2f800809361e849ee2c820a0ca77b9feaa11cd03f3658",
+   "note": "\"Mature males also […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is barred above in reddish brown and greenish bronze, with a bright reddish-brown crown. Its under parts are white with brown bars.",
+   "key_sha256": "2722daf96875960fe1ba22978726fefc2a6bbf7f75c711afdb071309b37e4a08",
+   "note": "\"Juveniles have barred […] ..., a bright rufous crown ... and brown-barred […]\". \"Rufous\" is rendered as reddish brown.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its natural home is forest in tropical or subtropical lands: moist forest of the lowlands, and mangrove forest.",
+   "key_sha256": "7847b2a43bffdd75a5d4d7210e0a25b3199ae60989db1336e41ec039db82d1ee",
+   "note": "The line matches \"subtropical or tropical […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is seen in gardens and orchards too, and where rubber trees are planted.",
+   "key_sha256": "1b0210230ba056edf503bbaaa3733915e782ec6d706a58e44a91822e542c9124",
+   "note": "The line matches \"also seen in […]\"; \"where rubber trees are planted\" is a plainer wording of rubber plantations.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The highest it occurs: up to 1,500 m",
+   "key_sha256": "319fe1320b250da895783866e5056e9e5a2fab76dd6f47f4d35e8b5ec1642152",
+   "note": "The sentence says \"from lowlands up […]\"; the line keeps the number, the unit and the \"up to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "low",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mainly found below: 700 m",
+   "key_sha256": "acb59336d50ec191a91d418cf71541cd754e846ea04ef942c8ec29d86b9ff8d5",
+   "note": "The sentence says \"but mainly below […]\"; the line keeps the \"mainly\" and the figure.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By an 1895 book it is found in dense groves.",
+   "key_sha256": "f3924f6687eda4a409e6266080d57ad182aa11a448963131086b7563df8f3540",
+   "note": "Blanford's 1895 book says \"this Cuckoo is found in dense groves\", citing Oates; \"an 1895 book\" is the right kind of source and year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an insect eater, but it will eat fruit too.",
+   "key_sha256": "21ef83d1c68b794ecfe9370d8b52b6135a896042d163db447dade411850c6b23",
+   "note": "The line matches \"insectivorous but they […].\"",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By an 1895 book it lives mainly on caterpillars.",
+   "key_sha256": "7ecab55ae35264d884caaea8d491022a9616b5e34f95249d8ce46f213f5b5b60",
+   "note": "The 1895 book says it \"lives mainly on caterpillars\" (citing Oates); the line keeps the \"mainly\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To find food it creeps up and down the branches; it can also catch insects in flight.",
+   "key_sha256": "87340bb91110b150c6e1040ae32848e6231baa755d919595dfca5a0ff1296f58",
+   "note": "The line matches \"forage by creeping […]\"; catching insects in flight is a plain wording of flycatching.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cuckoos are brood parasites: a cuckoo’s egg is laid in the nest of another bird. Sunbirds and spiderhunters are the hosts on record for the violet cuckoo.",
+   "key_sha256": "3eca2a987721e154da2243a99a37864a8b2cb48536072b13c351efd30be2d3b2",
+   "note": "The line matches \"brood parasites and […]\" and \"Host species recorded […].\"",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spiderhunters are small birds, relatives of the sunbirds.",
+   "key_sha256": "351343ad3ff4b6a8facdede754fcd8e6b9e261a324a1e047f42a3393620efe37",
+   "note": "The line matches \"spiderhunters (... small birds related […]).\"",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In many kinds of cuckoo the chick has been watched throwing the host’s chicks from the nest. Of the violet cuckoo this has not been recorded so far.",
+   "key_sha256": "671ed32b14a8a931d33d960c4c3620074718ccda94ab80f66c88b005ee00c7d9",
+   "note": "The line matches \"The chicks of […].\"",
+   "rests_on": [
+    "wp:Behaviour/p3/s4"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says of this cuckoo that its egg is unknown.",
+   "key_sha256": "e07a150293854d30269769f035c384a30e60e92ff1f9e50d0be53d15c813a0d1",
+   "note": "Blanford's 1895 Fauna of British India says \"Its egg is unknown.\"",
+   "rests_on": [
+    "egg"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To draw mates, the males are busy and vocal while the breeding season lasts.",
+   "key_sha256": "b85dd624f1f58903c5473ee74b4ca972e5e77917f7170bfc930446abd5989fbd",
+   "note": "The line plainly restates \"The males are […].\"",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After mating, a female turns secretive while she searches for nests that suit her eggs.",
+   "key_sha256": "bc7b14f197128f54cfb8742d69809be9f44ee8676f6df63924fb23e8cdcdb502",
+   "note": "The line restates \"Once they have […].\"",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book, on the word of Oates, calls it a silent bird that is quiet in its movements.",
+   "key_sha256": "7b4f4216dca9a301167e6207799486fe90e152c67ac7b8ca3d4537ab121097b7",
+   "note": "The 1895 book says \"According to Oates … it is a silent bird and quiet in its movements.\"",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Burma” is drawn as Myanmar: the site’s own match of an old name. The Andaman and Nicobar Islands are filled for the book’s words as well. “About this map” lists what the book names that is not drawn: the two ends of its range, and the Malay Peninsula.",
+   "key_sha256": "bb7ad25587bdb6fcc1837e44f89fecc77e9e2f894f367dde04025718d5fd8414",
+   "note": "The legend draws \"throughout Burma\" as Myanmar and fills Andaman and Nicobar for \"Found also in the Andaman and Nicobar Islands\". The not-drawn list holds the range's start (Dibrugarh, Cachar, Tipperah), its end (Sumatra, Borneo, Java) and the Malay Peninsula.",
+   "rests_on": [
+    "dist"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the north-east of India its range reaches Southeast Asia, the Philippines, Palawan and the Greater Sundas.",
+   "key_sha256": "6c89daeaa4f05ae667066d955be50bb4b3d53e47d64b64c2a249364855329c72",
+   "note": "The line has the same places as \"from north-eastern […]\", in another order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Southern birds stay where they are all year. Northern ones, for example those of Bangladesh and Assam, seem to be migrants.",
+   "key_sha256": "a7bc717c2381886ff2509f27105b6f1d827b2d8fa252d9520727e6a2c72f72cd",
+   "note": "The line keeps the hedge of \"Southern populations are […]\" as \"seem to be\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Reports call it uncommon everywhere in its range.",
+   "key_sha256": "94fb9f7cabb6f902b9d2fdfe2b6cbe1dbfafaa908682db8d2777da280b12c86c",
+   "note": "The line keeps the hedge of \"reported to be […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1895 book found it nowhere common in the lands it names.",
+   "key_sha256": "ebe8af9af530df4549b6af74fdfc544d013fdd62554e1460ac398aef5ffe7ca9",
+   "note": "\"but nowhere common\" stands in the sentence on the mainland-to-Java range. The Andaman and Nicobar Islands are named in a separate sentence (\"Found also…\"), so \"in the lands it names\" may say more than the book does.",
+   "rests_on": [
+    "dist"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is wide, and for that reason the IUCN does not count it as threatened.",
+   "key_sha256": "23a3dafda675530a75e1911275eefc77fb64e88e02efb17369fa2507dff3213f",
+   "note": "The grounds say \"because it has […]\". The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One source suggests that habitat loss puts it under threat in parts of its range.",
+   "key_sha256": "b6d29925a8b32124ebe9a9412ede7afa659d83623b387216478d49b6de32ab4c",
+   "note": "The grounds say \"one source suggests […]\". The line keeps the hedge \"one source suggests\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hairy caterpillars get a shaking: these cuckoos have been seen to do it, so that the stomach contents come out before they eat.",
+   "key_sha256": "8f91f857abdff3cd16173d4e6610ed7a3a069ee2d0483e88d7b4082a6fcba1b3",
+   "note": "The grounds say \"They have been […]\". The line keeps \"have been seen\" and the purpose, and it is no more ambiguous than the source about what is eaten.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1895 book lists green eyelids with red edges, and an orange mouth.",
+   "key_sha256": "e962629b5757c1e5e8d38fb73779f5677d440766e7e072f742236e0983195674",
+   "note": "The book gives \"eyelids green, the edges red; mouth orange\" under \"In males\". The line drops that, so it can be read as true of all birds; for females the book speaks only of the bill.",
+   "rests_on": [
+    "bill"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the cuckoos: its family is Cuculidae.",
+   "key_sha256": "a30bdb2e88ef08ae08d249c44d1113554e05bcaf2666abacb2d2dd0633df722b",
+   "note": "The grounds say \"a species of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book already calls it by the two names it has today: Chrysococcyx xanthorhynchus, the Violet Cuckoo.",
+   "key_sha256": "844f0ff3ce7a42477077a6e9b0b58881de3e3ad21eb30430ffa8e69ae06b1b92",
+   "note": "The 1895 book heads its account \"Chrysococcyx xanthorhynchus. The Violet Cuckoo.\" The article today calls it \"The violet cuckoo […])\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Violet cuckoo”, the revision of 3 April 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q470370, as it stood on 14 November 2026: no mass. Blanford, 1895, pp. 221–222, in the passages held for this page: none.",
+   "key_sha256": "6ea942ce6b55c26a55cb76858720a223f67246822ed7ff82f8a228804ee0a44f",
+   "note": "No sentence, box row, caption or list item of the article gives a weight. Wikidata has only P141, and the book passages give no weight."
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Violet cuckoo”, the revision of 3 April 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q470370, as it stood on 14 November 2026: no wingspan. Blanford, 1895, pp. 221–222, in the passages held for this page: the only measure of a wing is “wing 4”; no spread of the wings is given.",
+   "key_sha256": "e9334d84808f04314ce7cebae126238d6b660127532fcbe030245365223bf035",
+   "note": "The article and Wikidata give no wingspan. The book has only \"wing 4\" in its measures, which is a wing length, not a spread."
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Violet cuckoo”, the revision of 3 April 2026: no sentence, list, caption or row of the box gives a number of eggs. Wikidata, item Q470370, as it stood on 14 November 2026: no clutch size. Blanford, 1895, pp. 221–222, in the passages held for this page: the book says only that the egg is unknown.",
+   "key_sha256": "595727b9e4f9d54671e54417926fd656ee55ba36040d6c1ec494ea04e2b8744d",
+   "note": "The article speaks of brood parasitism but gives no number of eggs, and Wikidata has no clutch size. The book says only \"Its egg is unknown.\""
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word is an 1895 book’s.",
+   "key_sha256": "c6d1eba852d61423292dd523415075896752067909342fe92e8ecf7cd9cd1363",
+   "note": "The word \"caterpillars\" comes from Blanford 1895, p. 222: \"lives mainly on caterpillars\" (citing Oates).",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From Dibrugarh in Assam, Cachar and Tipperah”, and the map does not draw it: a limit (“From …”): these words tell where the book’s range begins.",
+   "key_sha256": "9fe5c79bcba8ab5cfcb427710d7693ed1090f3be9b3ab1ba941dfb4cb754a9c9",
+   "note": "The book's words \"From Dibrugarh in Assam, Cachar and Tipperah\" open the range with \"From …\", so they mark where it begins. The map, as given, does not draw them.",
+   "rests_on": [
+    "dist"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Malay Peninsula”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "3d6972e80cd5701bb8d331cdd8b480f4b1b645a1ac1ece194bc6315e4ac3271b",
+   "note": "The book names \"the Malay Peninsula\", and the map's list does not include it. The fixed set of names is not among the grounds, so I could check only that the map, as given, leaves it out.",
+   "rests_on": [
+    "dist"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Sumatra, Borneo, and Java”, and the map does not draw it: a limit (“to …”): the far end of the book’s range; and no area of the map’s set has any of the three names.",
+   "key_sha256": "d182af40db99d266d94ecc4f6620aa4a98f61b4050cd04d7a78684b5373450be",
+   "note": "\"to Sumatra, Borneo, and Java\" is the far end of the book's range. The map, as given, names it among \"Named in the book, not drawn\".",
+   "rests_on": [
+    "dist"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Myanmar and the Andaman and Nicobar Islands are filled from a book of 1895, Assam and Bangladesh for a sentence of Wikipedia’s. The first line below reaches further: Southeast Asia as a whole, the Philippines, Palawan and the Greater Sundas are not drawn.",
+   "key_sha256": "a9f2a865d22b6ad0d4ecbdfb3f51f2239ae97727a77888d80dd37030280400ee",
+   "note": "The map fills Myanmar and Andaman and Nicobar from Blanford (1895) and Assam and Bangladesh from the Wikipedia sentence. The article's \"north-eastern India […]\" does reach further than the filled areas, which match the note.",
+   "rests_on": [
+    "dist",
+    "dist",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “throughout Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4a08c9614de1cdda9de038263d7bb18d3c623b33db7ce09e7b98c1b8a91758a4",
+   "note": "The book's \"throughout Burma\" uses the older name of Myanmar and says the bird is found across it, which carries \"Lives\".",
+   "rests_on": [
+    "dist"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Andaman and Nicobar” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Found also in the Andaman and Nicobar Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "99f5f7c25c6add334968337f6c02e29412e2d227da7f5f349acb4877f46a0843",
+   "note": "The book's \"Found also in the Andaman and Nicobar Islands\" names the area and says the bird is found there.",
+   "rests_on": [
+    "dist"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Assam” is filled and listed under “Lives”, for these words of Wikipedia’s: “Assam”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ce5de3a1ac12aec0c61008b645b8e1d13880a9c1d971bb880971796e3da99c3e",
+   "note": "The sentence says \"northern populations in […] … appear to be migratory\", so it names Assam as a place where the bird has populations. The hedge \"appear\" is about migration, not about the bird being there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bangladesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bangladesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ee06ec0408da817b24a88c644ef3dc3b2de8ddb0b38049c8c01e3dbb18204c14",
+   "note": "The sentence says \"northern populations in […]\", so it names Bangladesh as a place where the bird has populations. The hedge \"appear\" is about migration, not about the bird being there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "14f03d9881e5dab7c089c7cea6176cc089ff5577f102c75ec059243c93fc62fd",
+   "note": "\"not considered to […]\" agrees with least concern. The sentence states no other Red List status and no year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6dc9f08c788a2a6602dae145cdf7c0be368609863f4388edb7af67ceb0c98ce0",
+   "note": "\"one source suggests […]\" comes from an unnamed source and speaks of parts of the range. It is not a Red List status and gives no year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s violet gloss",
+   "key_sha256": "3161d98f2a7ee0a40dcb0ff97371b6de5fe113a354f8c3c8b404f02660c970e2",
+   "note": "The grounds say \"The males have […]\", and the 1895 book gives \"upper parts glossy violet\". The title claims nothing more than the male's violet gloss, which the lines under it describe.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "male",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "male"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9f0c96b1521dbbceb5745c2380627da0d3bfb90e99cc24b551f86f003a5ba0a2",
+   "note": "Under the title stand the 1895 measures (\"Length about 6·5; tail 2·8; wing 4...\") and descriptions of the plumage, bill and eye-ring of male, female and young. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "size1",
+    "size1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "bill",
+    "wp:Description/p1/s5",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The words lead into what the card prints, \"nest: none\", and claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1895 book traced it from Assam through Burma to Java, and found it nowhere common there.",
+   "key_sha256": "76610e9a053309227e8959ef4636755072751eb4c14b07ed54017decf54063e7",
+   "note": "The 1895 Blanford book gives the range 'From Dibrugarh in Assam … throughout Burma and the Malay Peninsula to Sumatra, Borneo, and Java, but nowhere common.' Leaving out the Malay Peninsula, Sumatra, Borneo and the islands is no fault, and 'found' here only restates what the book reports.",
+   "rests_on": [
+    "dist"
+   ]
+  },
+  {
+   "bird": "Chrysococcyx xanthorhynchus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "By an 1895 book the male has green eyelids with red edges, and an orange mouth.",
+   "key_sha256": "8c9670b0de40d46256864206232e20a84cf37cee4c075d44ff7a8ea44d3bc737",
+   "note": "The 1895 book says 'In males … eyelids green, the edges red; mouth orange,' which is said of the male, as the line says.",
+   "rests_on": [
+    "bill"
+   ]
+  }
+ ]
+}

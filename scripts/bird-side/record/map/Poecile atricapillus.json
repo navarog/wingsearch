@@ -1,0 +1,112 @@
+{
+ "bird": "Poecile atricapillus",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Eastern N. Am.",
+   "fact": "map1",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Eastern N. Am.",
+   "fact": "map1",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "US-AK",
+   "kind": "lives",
+   "words": "western Alaska, through southern Yukon",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-YT",
+   "kind": "lives",
+   "words": "western Alaska, through southern Yukon",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "lives",
+   "words": "the Canadian provinces",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-AB",
+   "kind": "lives",
+   "words": "the Canadian provinces",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-SK",
+   "kind": "lives",
+   "words": "the Canadian provinces",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-MB",
+   "kind": "lives",
+   "words": "the Canadian provinces",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "lives",
+   "words": "the Canadian provinces",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-QC",
+   "kind": "lives",
+   "words": "the Canadian provinces",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-NB",
+   "kind": "lives",
+   "words": "the Canadian provinces",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-NS",
+   "kind": "lives",
+   "words": "the Canadian provinces",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-PE",
+   "kind": "lives",
+   "words": "the Canadian provinces",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-NL",
+   "kind": "lives",
+   "words": "the Canadian provinces",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from the Middle States northward",
+   "why": "a stretch told by a direction (“from … northward”), and no area of the map’s set is named “the Middle States”",
+   "fact": "nd1"
+  }
+ ]
+}

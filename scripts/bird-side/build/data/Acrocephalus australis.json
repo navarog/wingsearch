@@ -1,0 +1,546 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Acrocephalus australis",
+ "common": "Australian Reed Warbler",
+ "card": {
+  "id": 270,
+  "common": "Australian Reed Warbler",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 21,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "These birds like to perch on dense, vertical wetland vegetation like reeds and rushes.",
+  "power": "Play another bird in your [wetland]. Pay its normal cost with a 1 [egg] discount.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 416,
+   "page": "402",
+   "lines": [
+    [
+     416,
+     1
+    ],
+    [
+     416,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "402",
+     "text_layer": "Sp. 246. CALAMOHERPE AUSTRALIS, Gould. Rerp-WARBLER.",
+     "text": "Sp. 246. CALAMOHERPE AUSTRALIS, Gould. Reed-Warbler.",
+     "differences": [
+      {
+       "text_layer": "Rerp-WARBLER.",
+       "scan": "Reed-Warbler."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Reed-Warbler”, Calamoherpe australis, Gould: the card's bird under an older name of its genus",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other bird in this build is (“Lewin’s Honey-eater.”).",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "syn1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 416,
+   "page": "402",
+   "lines": [
+    [
+     416,
+     3
+    ],
+    [
+     416,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "402",
+     "text_layer": "Reed- Warbler, Lewin, Birds of New Holland, pl. 18.",
+     "text": "Reed-Warbler, Lewin, Birds of New Holland, pl. 18.",
+     "differences": [
+      {
+       "text_layer": "Reed- Warbler",
+       "scan": "Reed-Warbler"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "syn2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 416,
+   "page": "402",
+   "lines": [
+    [
+     416,
+     4
+    ],
+    [
+     416,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "402",
+     "text_layer": "Acrocephalus australis, Gould, Birds of Australia, fol., vol. iii. pl. 37.",
+     "text": "Acrocephalus australis, Gould, Birds of Australia, fol., vol. iii. pl. 37.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 416,
+   "page": "402",
+   "lines": [
+    [
+     416,
+     6
+    ],
+    [
+     416,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "402",
+     "text_layer": "This bird does not inhabit Tasmania, but is universally dispersed among the sedgy sides of rivers and lagoons, both in South Australia and New South Wales; I also observed it in great abundance on the banks of the rivers to the northward of Liverpool Plains; in all these localities it is strictly migratory, arriving in September, and departing again before the commencement of winter.",
+     "text": "This bird does not inhabit Tasmania, but is universally dispersed among the sedgy sides of rivers and lagoons, both in South Australia and New South Wales; I also observed it in great abundance on the banks of the rivers to the northward of Liverpool Plains; in all these localities it is strictly migratory, arriving in September, and departing again before the commencement of winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 416,
+   "page": "402",
+   "lines": [
+    [
+     416,
+     12
+    ],
+    [
+     416,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "402",
+     "text_layer": "In its general economy it closely resembles its European congeners, but possesses a still louder and more melodious song than any of them, except the Calamoherpe turdoides.",
+     "text": "In its general economy it closely resembles its European congeners, but possesses a still louder and more melodious song than any of them, except the Calamoherpe turdoides.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "late",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 416,
+   "page": "402",
+   "lines": [
+    [
+     416,
+     15
+    ],
+    [
+     416,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "402",
+     "text_layer": "It is rather a late breeder, scarcely ever beginning this natural duty before the month of November.",
+     "text": "It is rather a late breeder, scarcely ever beginning this natural duty before the month of November.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 416,
+   "page": "402",
+   "lines": [
+    [
+     416,
+     17
+    ],
+    [
+     416,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "402",
+     "text_layer": "The nest, like that of the Reed-Warbler of Europe, is suspended from two or three reeds at about two feet. above the surface of the water, and is composed of the soft skins of reeds and dried rushes.",
+     "text": "The nest, like that of the Reed-Warbler of Europe, is suspended from two or three reeds at about two feet above the surface of the water, and is composed of the soft skins of reeds and dried rushes.",
+     "differences": [
+      {
+       "text_layer": "feet. above",
+       "scan": "feet above"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 416,
+   "page": "402",
+   "lines": [
+    [
+     416,
+     20
+    ],
+    [
+     416,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "402",
+     "text_layer": "The eggs, which are four in number, ten lines long by seven lines broad, are of a greyish white, thickly marked all over with irregular blotches and markings of yellowish brown, umber brown, and bluish grey, intermingled together without any appearance of order or arrangement.",
+     "text": "The eggs, which are four in number, ten lines long by seven lines broad, are of a greyish white, thickly marked all over with irregular blotches and markings of yellowish brown, umber brown, and bluish grey, intermingled together without any appearance of order or arrangement.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 416,
+   "page": "402",
+   "lines": [
+    [
+     416,
+     26
+    ],
+    [
+     416,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "402",
+     "text_layer": "The food consists of insects of various kinds.",
+     "text": "The food consists of insects of various kinds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 416,
+   "page": "402",
+   "lines": [
+    [
+     416,
+     27
+    ],
+    [
+     416,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "402",
+     "text_layer": "The sexes are so precisely alike that dissection must be resorted to to distinguish them.",
+     "text": "The sexes are so precisely alike that dissection must be resorted to to distinguish them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 416,
+   "page": "402",
+   "lines": [
+    [
+     416,
+     29
+    ],
+    [
+     416,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "402",
+     "text_layer": "All the upper surface olive-brown; wings and tail brown, margined with olive-brown; all the under surface tawny or deep buff, fadmg mto white on the throat; under mandible fleshy white, remainder of the bill and the legs olive horncolour; irides brown.",
+     "text": "All the upper surface olive-brown; wings and tail brown, margined with olive-brown; all the under surface tawny or deep buff, fading into white on the throat; under mandible fleshy white, remainder of the bill and the legs olive horn-colour; irides brown.",
+     "differences": [
+      {
+       "text_layer": "fadmg mto",
+       "scan": "fading into"
+      },
+      {
+       "text_layer": "horncolour",
+       "scan": "horn-colour"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "syn1",
+     "syn2",
+     "habitat1",
+     "voice2",
+     "late",
+     "size1",
+     "nest1",
+     "food1",
+     "sexes",
+     "look"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 416,
+   "parts": [
+    "Reed- Warbler, Lewin, Birds of New Holland, pl. 18."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 416,
+   "parts": [
+    [
+     "Acrocephalus australis, Gould,",
+     "iii. pl. 37."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "syn1",
+  "syn2",
+  "habitat1",
+  "voice2",
+  "late",
+  "size1",
+  "nest1",
+  "food1",
+  "sexes",
+  "look"
+ ]
+}

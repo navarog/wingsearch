@@ -1,0 +1,41 @@
+{
+ "bird": "Callipepla californica",
+ "fills": [
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "Lower portions of California, Oregon, Washington, and British Columbia",
+   "fact": "map1"
+  },
+  {
+   "area": "US-OR",
+   "kind": "lives",
+   "words": "Lower portions of California, Oregon, Washington, and British Columbia",
+   "fact": "map1"
+  },
+  {
+   "area": "US-WA",
+   "kind": "lives",
+   "words": "Lower portions of California, Oregon, Washington, and British Columbia",
+   "fact": "map1"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "lives",
+   "words": "Lower portions of California, Oregon, Washington, and British Columbia",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "S. to Monterey",
+   "why": "a limit (“S. to”): the book says how far south the bird goes, and no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Pacific coast region",
+   "why": "a stretch of coast, told by its sea; no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

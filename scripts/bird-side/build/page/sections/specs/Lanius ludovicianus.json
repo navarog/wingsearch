@@ -1,0 +1,904 @@
+{
+ "bird": "Lanius ludovicianus",
+ "slug": "loggerhead-shrike",
+ "name": "Loggerhead Shrike",
+ "sources": {
+  "wikipedia": "Loggerhead_shrike",
+  "wikidata": "Q430863"
+ },
+ "why": [
+  "The lead is the impaling: Wikipedia’s opening has the nickname butcherbird and the prey spiked on a thorn or on wire, and the 1903 book calls that habit the most remarkable fact about shrikes. The card’s own line on the bird is about the same habit.",
+  "Where the sources give numbers they are drawn: the bird’s own weight against the top of the range of its prey, and the days on the eggs against the days to fledging. The article gives no length, so the 1903 book’s measure stands in its own words. The map is the book’s, with three places in Canada from a sentence of Wikipedia’s; the bird’s story today is its decline, so Conservation tells that with its figures."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf428",
+  "alt": "An old black-and-white picture of a bird perched on a twig among long pine needles, seen from the side and facing left. It has a hooked bill, a dark band through the eye, a pale throat and belly, a grey back, and dark wings and tail with white marks.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap235"
+  },
+  "credit": "From Coues, 1903, p. 372, in the upper part of the page. The picture is signed L. A. Fuertes."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The butcherbird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This hunting bird is small and its talons are weak. So it relies on spiking its prey on thorns or barbed wire, which makes the eating easier.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its nickname is the butcherbird, because it eats flesh: small birds and small mammals, lizards, amphibians and insects, for example.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book says of all true shrikes, not of this one alone, that the most remarkable fact about them is their habit of impaling prey on thorns or sharp twigs.",
+      "on": [
+       "impale"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A healthy adult weighs",
+       "stat": {
+        "id": "weight",
+        "fig": "45–60",
+        "unit": "g",
+        "as": "45–60 g",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "wingtail",
+      "say": "Its wing is about 9.70 cm long, and its tail about 9.83 cm.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "size-book",
+      "say": "A 1903 book has “length 8.00–8.50; wing and tail each 4.00 or little more”, and names no unit beside the numbers.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown bird is grey on top; its breast is white to pale grey. A black mask runs across its eyes as far as the bill.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Its black wings carry a clear white patch, and its black tail has white edges. The short black bill ends in a hook.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It needs open country: room to look for food, high perches, and places for a nest. It prefers open pasture and grassland where the plants are short.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For nesting it seems to like hawthorn and red-cedar trees best. Hawthorn has thorns and cedar has needles like pins: they guard the shrike and hide it from predators.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p2/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p2/s2",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p2/s2",
+        "from": "reptiles"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p2/s2",
+        "from": "amphibians"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a rat for “rodents”, a snake for “reptiles” and a frog for “amphibians”. The four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food. It also eats arachnids, small birds, bats, rodents, amphibians and reptiles.",
+      "on": [
+       "wp:Diet/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "A healthy adult shrike"
+       },
+       {
+        "label": "Prey size, top of the range",
+        "other": true,
+        "stat": {
+         "id": "prey-max",
+         "fig": "25",
+         "unit": "g",
+         "as": "25 g",
+         "on": [
+          "wp:Diet/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Wikipedia’s article gives prey as a range of sizes: from insects of 0.001 g to mice or reptiles of 25 g."
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Yet again and again it has been seen to kill prey bigger than itself: it spears the animal’s neck or head, and twists. Wikipedia’s article gives both: a range of prey sizes that ends at 25 g, and this.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–8",
+        "unit": "eggs",
+        "as": "4 to 8 eggs",
+        "on": [
+         "wp:Reproduction/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs, on average",
+        "stat": {
+         "id": "incub",
+         "fig": "16",
+         "unit": "days",
+         "as": "16 days",
+         "on": [
+          "wp:Reproduction/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "Days to fledging, on average",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "19",
+         "unit": "days",
+         "as": "about 19 days",
+         "q": "about",
+         "on": [
+          "wp:Reproduction/p2/s8"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a bulky cup built from grass and twigs.",
+      "on": [
+       "wp:Reproduction/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is usually placed in dense trees and shrubs that stand alone or in small clusters, anywhere from near the ground to more than 4 m up.",
+      "on": [
+       "wp:Reproduction/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Sitting on the eggs begins when the last egg but one has been laid, so the young do not all hatch at the same time.",
+      "on": [
+       "wp:Reproduction/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Father and mother both feed the nestlings. After fledging, the young may stay close by and rely on the adults for another 3 to 4 weeks.",
+      "on": [
+       "wp:Reproduction/p2/s7",
+       "wp:Reproduction/p2/s8",
+       "wp:Reproduction/p2/s9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Hunting and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a sit-and-wait hunter. From a high perch it scans its surroundings, then hawks or dives after prey; searching this way, without flying, does not use up its energy.",
+      "on": [
+       "wp:Diet/p3/s2",
+       "wp:Diet/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The perches it likes best are about 4.0 m above the ground: usually the outer branches of a tree, or telephone wires.",
+      "on": [
+       "wp:Diet/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its strong, hooked bill can cut through the neck of small animals with a backbone. Bigger prey it pushes down onto something sharp, barbed wire or a thorn for example; then it can tear off flesh, with the spike as its anchor.",
+      "on": [
+       "wp:Diet/p3/s8",
+       "wp:Diet/p3/s9",
+       "wp:Diet/p3/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An alarmed shrike spreads out its tail feathers and gives a shriek written “schgra-a-a”.",
+      "on": [
+       "wp:Vocalization/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Eastern and Southern U. S.",
+       "to": "Eastern and Southern U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habitat1",
+       "from": "resident",
+       "to": "resident"
+      }
+     },
+     {
+      "area": "BHS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "known to occur in the Bahamas",
+       "to": "known to occur in the Bahamas"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "frange",
+       "from": "Mexico",
+       "to": "Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "the S. Atlantic States",
+       "to": "the S. Atlantic States"
+      },
+      "why": "a group of states told by a direction; no area of the map’s set has that name, and it lies inside the filled United States"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "N. to New England",
+       "to": "W. to the Great Plains"
+      },
+      "why": "limits (“N. to”, “W. to”): the book says how far such birds reach, not that they fill those lands; and neither name is an area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "frange",
+       "from": "Middle and Western N. Am.",
+       "to": "Middle and Western N. Am."
+      },
+      "why": "parts of a continent, told by directions; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "frange",
+       "from": "N. to the Saskatchewan",
+       "to": "and even New England"
+      },
+      "why": "limits (“N. to”, “E. to”): the book says how far north and east this form reaches, not that it fills those lands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Eastern and Southern U. S.”; the map fills the United States whole, without Alaska and Hawaii, as “All year” because the book calls the bird resident. Mexico is filled for words the book says of one form of the bird, its White-rumped Shrike. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "habitat1",
+     "frange",
+     "H:f"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-ON",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Reproduction/p2/s1",
+      "from": "southern Ontario"
+     }
+    },
+    {
+     "area": "CA-QC",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Reproduction/p2/s1",
+      "from": "Quebec"
+     }
+    },
+    {
+     "area": [
+      "CA-AB",
+      "CA-SK",
+      "CA-MB"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Reproduction/p2/s1",
+      "from": "Canadian prairie provinces"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States without Alaska and Hawaii, the Bahamas and Mexico are filled from a book of 1903; Ontario, Quebec and Canada’s three prairie provinces for a sentence of Wikipedia’s. Each land is filled whole. New England is filled with the rest of the United States, though the last line below says the bird has died out there.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in half-open country from the south of Ontario, from Quebec and from Canada’s prairie provinces southward to Mexico.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Once it was widespread across the south of Canada, Mexico and the contiguous United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Today it is missing from most of the north-eastern United States. It has died out in every state of New England, and in Nova Scotia and New Brunswick too.",
+      "on": [
+       "wp:Conservation_status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Two subspecies are called critically endangered: the eastern one, in Canada, and the one of San Clemente Island. The island’s is the only one that the United States lists by law as endangered.",
+      "on": [
+       "wp:Conservation_status/p1/s3",
+       "wp:Conservation_status/p1/s4",
+       "wp:Conservation_status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Since the 1960s there have been fewer and fewer of these shrikes in North America. Why is still unclear; loss of habitat, contamination by pesticides and disturbance by people have been suggested.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Canada, fewer than 35 pairs of the eastern subspecies are known to breed.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "An experimental programme begun in 2001 moves captive pairs into large enclosures in Ontario, set in shrike habitat. There they nest and bring up their young; the young are set free at the time they would naturally leave their parents.",
+      "on": [
+       "wp:Conservation_status/p1/s7",
+       "wp:Conservation_status/p1/s8",
+       "wp:Conservation_status/p1/s9"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Young set free each year, since 2004",
+       "stat": {
+        "id": "released",
+        "fig": "90",
+        "unit": "young",
+        "as": "over 90 young",
+        "q": "over",
+        "on": [
+         "wp:Conservation_status/p1/s10"
+        ]
+       }
+      },
+      {
+       "kicker": "Share that came back to breed a year later",
+       "stat": {
+        "id": "returned",
+        "fig": "2–6.5",
+        "unit": "%",
+        "as": "between 2% and 6.5%",
+        "on": [
+         "wp:Conservation_status/p1/s10"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Parent shrikes do not show their nestlings how to impale prey; the movement seems to be inborn.",
+      "on": [
+       "wp:Diet/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Yet a young shrike must try it on a real spike during one key stretch of its growing up; otherwise it never learns to use the movement on one.",
+      "on": [
+       "wp:Diet/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A shrike has been seen chasing down another bird and stealing the prey that bird had just caught.",
+      "on": [
+       "wp:Diet/p4/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Nests have been recorded on things people built: utility poles, houses, a movable cattle pen, even a cable line of a solar farm.",
+      "on": [
+       "wp:Reproduction/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Loggerhead” is a word much like “blockhead”. It points to the bird’s head, which is unusually large for its body.",
+      "on": [
+       "wp:Taxonomy/p1/s9",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Brisson, a French zoologist, described it in 1760 from a Louisiana specimen and used the Latin name Lanius ludovicianus. Linnaeus adopted that name in 1766.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Wikipedia’s article reads the scientific name as something like “Louis’ butcher”. A 1903 book explains ludovicianus as “of Louisiana”.",
+      "on": [
+       "wp:Taxonomy/p1/s8",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On average it weighs 50 g.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the span of a healthy adult’s weight stands as the figure and on the ruler; the mean lies inside it"
+  },
+  {
+   "say": "Next to the northern shrike it is smaller and a darker grey; its black mask is larger and covers the whole eye, and its bill is shorter.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ],
+   "why": "the page passed 60 statements; a comparison helps only a reader who knows the other bird"
+  },
+  {
+   "say": "Male and female are coloured alike and hard to tell apart in the field, though several studies report differences in plumage and size.",
+   "on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7"
+   ],
+   "why": "the page passed 60 statements"
+  },
+  {
+   "say": "The bill has a tomial tooth that helps it tear into prey.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "a hard word that the sources in hand do not explain"
+  },
+  {
+   "say": "It has even eaten venomous snakes, the water adder for one.",
+   "on": [
+    "wp:Diet/p2/s3"
+   ],
+   "why": "the page passed 60 statements; the three fun facts are things the bird does that no other part tells"
+  },
+  {
+   "say": "The kill is so fast that the animal suffers a whiplash injury; the shrike’s strong neck makes up for its weak talons.",
+   "on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s3"
+   ],
+   "why": "the page passed 60 statements; the line before it tells the spearing and the twist"
+  },
+  {
+   "say": "It may also leave food fastened on the thorn as a store and come back to it later.",
+   "on": [
+    "wp:Diet/p3/s11"
+   ],
+   "why": "the page passed 60 statements; the hunting line keeps to the kill and the anchor"
+  },
+  {
+   "say": "It is no true bird of prey: it lacks the big, strong talons such birds have.",
+   "on": [
+    "wp:Diet/p3/s1"
+   ],
+   "why": "the lead already says that its talons are weak"
+  },
+  {
+   "say": "A 1903 book calls shrikes, as a group, bold and spirited birds that quarrel among themselves and bully weaker kinds.",
+   "on": [
+    "bold"
+   ],
+   "why": "said of the book’s whole subfamily, not of this bird; the lead already gives the book’s word on the group once"
+  },
+  {
+   "say": "A 1903 book has the true shrikes feed on insects and on such small birds and quadrupeds as they can overpower.",
+   "on": [
+    "prey"
+   ],
+   "why": "said of the subfamily; the article says the same of this bird, with more kinds of prey"
+  },
+  {
+   "say": "A 1903 book says true shrikes build a rather rude and bulky nest of twigs and lay 4–6 speckled eggs.",
+   "on": [
+    "nestf"
+   ],
+   "why": "said of the subfamily; the article gives this bird’s own clutch and nest"
+  },
+  {
+   "say": "In winter prey is scarce, and shrikes may then be underweight and short of energy.",
+   "on": [
+    "wp:Diet/p3/s5"
+   ],
+   "why": "the page passed 60 statements"
+  },
+  {
+   "say": "Insects are eaten in flight; animals with a backbone usually take longer to handle.",
+   "on": [
+    "wp:Diet/p3/s6"
+   ],
+   "why": "the page passed 60 statements"
+  },
+  {
+   "say": "The male courts in flight: he dances wildly in the air, flies fast up and down and now and then chases the female; he fans his tail and flutters his wings.",
+   "on": [
+    "wp:Reproduction/p1/s4",
+    "wp:Reproduction/p1/s5",
+    "wp:Reproduction/p1/s6"
+   ],
+   "why": "the page passed 60 statements; Nesting has its four tiles"
+  },
+  {
+   "say": "They pair one male with one female, yet a male is known to start a second nest with another female before the young of the first have fledged.",
+   "on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "the page passed 60 statements; not a thing for a child of ten"
+  },
+  {
+   "say": "Clutches grow larger, on average, the farther north the nest is.",
+   "on": [
+    "wp:Reproduction/p2/s3"
+   ],
+   "why": "the page passed 60 statements"
+  },
+  {
+   "say": "Often nestlings do not live long after hatching; the adults may eat the dead ones, throw them out or feed them to the others.",
+   "on": [
+    "wp:Reproduction/p2/s11",
+    "wp:Reproduction/p2/s12"
+   ],
+   "why": "true and striking, but grim for a page a child reads"
+  },
+  {
+   "say": "The oldest one on record reached an age of twelve and a half years.",
+   "on": [
+    "wp:Reproduction/p2/s13"
+   ],
+   "why": "a record by itself is no fun fact by the rule, and Conservation has its four tiles"
+  },
+  {
+   "say": "It is the one shrike that lives in North America and nowhere else; the northern shrike, a relative found north of it, lives in Siberia too.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the page passed 60 statements; Range keeps three lines under the map"
+  },
+  {
+   "say": "One subspecies lives only on San Clemente, an island of California; in the years 1983 to 1988 as few as 5 to 10 birds were left.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "the page passed 60 statements; the line beside the status names the island’s subspecies"
+  },
+  {
+   "say": "The south-eastern subspecies does not migrate.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "needs the subspecies explained; the map’s “All year” is the 1903 book’s word"
+  },
+  {
+   "say": "Captive birds have been kept since 1997 by the Toronto Zoo and by McGill University.",
+   "on": [
+    "wp:Conservation_status/p1/s6"
+   ],
+   "why": "the page passed 60 statements; the line on the programme of 2001 tells what is done with the captive pairs"
+  },
+  {
+   "say": "The fall in numbers is strongest in the Midwest, New England and the Mid-Atlantic.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "the last line of Range names the lands the bird is gone from"
+  },
+  {
+   "say": "A 1903 book lists a western form under names of its own: White-rumped Shrike, Common American Shrike.",
+   "on": [
+    "H:f"
+   ],
+   "why": "the page passed 60 statements; the line under the map’s legend names that form"
+  },
+  {
+   "say": "The male is generally far the more vocal of the two. He gives a harsh, territorial shriek; her song is lower and softer than his.",
+   "on": [
+    "wp:Vocalization/p1/s8",
+    "wp:Vocalization/p1/s9"
+   ],
+   "why": "the page passed 60 statements; the alarm shriek is the one call kept"
+  },
+  {
+   "say": "Nestlings call “tcheek” and “tsp” soon after hatching; a female begging for food says “mak”, a male offering it “wuut” or “shack”.",
+   "on": [
+    "wp:Vocalization/p1/s6",
+    "wp:Vocalization/p1/s7"
+   ],
+   "why": "the page passed 60 statements; the alarm shriek is the one call kept"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: no sentence of the article gives one (it gives the wing, the tail and the weight). The 1903 book’s measure names no unit, so it stands in the book’s own words and is no figure; the page does not guess the unit.",
+  "The wing, the tail and the height of a perch: each sentence sets its hedge before a measure in inches or feet, and the metric figure follows in brackets. A figure’s own words would lose the hedge, so each stands in a line with “about”.",
+  "The wingspan: no sentence of the article gives one. Wikidata’s 32 cm (its source is a page of New York State’s Department of Environmental Conservation) is shown and named as Wikidata’s; the card prints 30.",
+  "The weight: the article gives a mean of 50 g, and for a healthy adult a span of 45–60 g. The span is the figure; the mean is among the candidates.",
+  "The prey: one sentence of the article has the bird kill prey larger than itself, another gives the size of prey as reaching 25 g, which is under the bird’s own weight. Both are shown as the article has them: the ruler, with the bird’s weight above a row named as the top of that range and a note that the range is Wikipedia’s, and the line after it, which says that the article gives both. The page does not settle it.",
+  "“Hawks” in the hunting line is the article’s own verb; the page does not explain it from another source.",
+  "The clutch: the article’s sentence has the female lay her 4 to 8 eggs into a cup and does not use the word clutch. The 1903 book’s 4–6 is said of the whole subfamily and is not shown.",
+  "The book’s passages on habits (bold, prey, impale, nestf) are said of its subfamily, the True Shrikes. Only the one on impaling is used, in the lead, and the line says that it is said of all true shrikes.",
+  "The map, the book: “Eastern and Southern U. S.” fills the main part of the United States whole, as “All year” for the book’s “resident”. The Bahamas are filled as “Lives” for “known to occur”. Mexico is filled as “Lives” for the range of the form excubitorides, the book’s White-rumped Shrike, which Wikipedia counts as the western subspecies of this bird; the line under the legend says so. The limits (New England, the Great Plains, the Saskatchewan, Ohio, New York, Canada) and the parts told by directions are not drawn.",
+  "The map, the article: Ontario (clause “part”), Quebec (clause “named”) and the three prairie provinces, Alberta, Saskatchewan and Manitoba (clause “named”, one name for three areas of the set), are filled as “Breeds” for the sentence on where the bird breeds. Mexico, the end of that sentence, is the book’s fill already. Canada as a whole is not filled: its sentence speaks of the past, and the provinces are the smaller areas.",
+  "The map, New England: the article says the bird has died out in every state of New England, and the book’s fill of the United States holds them. They are not taken out: “New England” is one name for six areas of the set, and with them the page would change more than about six areas. The line under the map says that New England is still filled. Nova Scotia and New Brunswick, named with it, are filled by nothing.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. The article names no Red List category of the species. Three of its sentences speak of a status of a subspecies (the eastern one in Canada, the island one, and the island one’s listing in the United States); all three stand beside the status, so none is left for status_read.",
+  "The name: the article reads the scientific name as something like “Louis’ butcher” and derives ludovicianus from a Late Latin form of Louis; the 1903 book explains it as “of Louisiana”, and the article itself says the first specimen came from Louisiana. Both readings are shown, each as its source’s.",
+  "Not used from Wikidata: statements without a reference of their own, and the range map image (a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": []
+}

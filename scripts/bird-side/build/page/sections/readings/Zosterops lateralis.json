@@ -1,0 +1,871 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Māori it is the tauhou: the “stranger” or, word for word, the “new arrival”.",
+   "key_sha256": "cda748346b9a4cc24d0952aaee5c82fb166fe761222e1f42c3cec0f8939846ad",
+   "note": "The ground says 'Its Māori name […]\"', and the line says just that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was first recorded in New Zealand in 1832. In 1856 it came in larger numbers.",
+   "key_sha256": "0a1d77900fa991a8018afd704f5a181d1386817e07235958fb208a7cdf8d7ef0",
+   "note": "The grounds give 'first recorded in 1832' and 'arrived in greater […] the line keeps both.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People assume that a storm blew a flock on migration off to the east.",
+   "key_sha256": "82032871d5c940be93810d59574040ccef8693ef2852348167920ffbd4c1dc9e",
+   "note": "'it is assumed […]' is rendered faithfully, and the assumption is kept as an assumption.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it appeared on the north side of Cook’s Strait in the winter of 1856, for the first time in the memory of the oldest native people there.",
+   "key_sha256": "05ad9b8a8ca62e4d73c88143a5f3313504e329893c8843b0877a6e86001ea4c7",
+   "note": "Buller's History of the Birds of New Zealand, 1873, says 'appeared on the north side of Cook's Strait, for the first time within the memory of the oldest native inhabitants, in the winter of 1856'. The source kind and the year match.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A week later came word of large flocks of the “tau-hou”, the stranger. The book says they stayed three months, then left as suddenly as they had come.",
+   "key_sha256": "113699af1dabbce1f227662a88264edd9880cb9d004f3ea79a0c7640fbc7ff14",
+   "note": "The book has 'A week later he brought intelligence that large flocks had appeared, and that the \"tau-hou\" (stranger) swarmed' and 'remained with us for three months, and then departed as suddenly as they had come'. The line follows both.",
+   "rests_on": [
+    "habits1",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11–13 cm",
+   "key_sha256": "25b1b21a702a608c3b627a8b0c85337caaf1914a0589bc41cab28c2abad4563d",
+   "note": "'11 to 13 […]' matches the figure, the unit and the name 'How long'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 10 g",
+   "key_sha256": "d98ceed77e370976cdb5ac6e220985a89507324203da360fdb8e2b4bc2c571e4",
+   "note": "'around 10 g […]' gives the figure, and the hedge 'around' is kept as 'about'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Round its eye runs a ring of white feathers that is easy to see.",
+   "key_sha256": "23fc9645e6e48fbc0fa092b06727ed6e21bb0be60a6a53a0495f915170f16f0b",
+   "note": "'a conspicuous ring […]' is plainly restated.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule the wings are olive-green and the back grey or olive-green. The throat is lighter, yellow or grey; the flanks are chestnut, pale buff or a shade between.",
+   "key_sha256": "650943480035b432e29dfa07dec3ade18e3b3870908933e51ba14c8ace0389ec",
+   "note": "'Generally' is kept as 'As a rule'. 'olive-green wings', 'grey or olive […]' and 'flanks that range […]' are all rendered faithfully; leaving out the undertail is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats spiders and small insects, and a great deal of nectar and fruit. Berries are part of its diet too.",
+   "key_sha256": "10ca5bf583971b1154e02b22010f90d2a0726b5a6517d5eb2bff785170994d0c",
+   "note": "The grounds say 'feed on small […]', and the diet 'includes ... berries'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Behaviour/p4/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says a flock searches leaves, flowers and cracks in the bark for the small insects and aphids that are its main food.",
+   "key_sha256": "269c50fe5dded7c30e5febb7d937b2ef2de821de1ce917d866f58d327662190c",
+   "note": "Buller 1873 says they search 'among the leaves and flowers, and in the crevices of the bark, for the small insects and aphides on which they principally subsist'. 'Main food' keeps 'principally'.",
+   "rests_on": [
+    "food6"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When food is short in winter it comes to bird tables for all sorts of food: sugar water, bread, cooked meat, even solid lumps of fat.",
+   "key_sha256": "867d27062fa8e8afdec0ac84e2c2e203455cd4c8be8f8c978d9ec48a11f0be4a",
+   "note": "The ground says 'When food is […]'. The line adds nothing to this.",
+   "rests_on": [
+    "wp:Behaviour/p4/s3"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "7a8fdf54b584375dbb470ca05739ee16986f07016cd9e40f1435032918b93191",
+   "note": "'They lay two […]' matches 2–4 eggs.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "indep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young independent at: 3 weeks",
+   "key_sha256": "501687cb26139f5caa53125549d04bad9a4ce5b3db2fa7d0e8b10d98ef3dcded",
+   "note": "'The juveniles are […]' matches the line.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "breed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Can breed at: 9 months",
+   "key_sha256": "6ecfc0bdd9628ea0a8a9ca00b5251fe97881c228bf941eea6f5b43e32e2697f2",
+   "note": "'able to breed […]' matches the line.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: about 11 days",
+   "key_sha256": "b7a1c53b429aecc363eb5ea3006383fe54b270bca5aea86661d9f3619080bf4a",
+   "note": "'The eggs hatch […]': the line keeps the figure and the hedge 'about'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days more to fledging: 10 days",
+   "key_sha256": "0d09ab73e66b0ccd4c459cb2daf7429f854372dec4bad393f1536e84fd1eda40",
+   "note": "'the young fledge […]' matches 'Days more to fledging: 10 days'. The 'about' in the source stands with the 11 days.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a tiny cup that hangs from a forked branch, out at the edge of a small tree or shrub. Grass, moss, hair, spider web and thistledown go into it.",
+   "key_sha256": "a0cb8740d3898403f3e21f960ad1acd3291e8a7c20a6e17362c7d384033e2f91",
+   "note": "'a tiny cup […]' carries every part of the line.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding time is spring and early summer, mostly September to December. The eggs are pale blue. In one breeding season two broods may be raised, sometimes three.",
+   "key_sha256": "cb50f7aa89eaa7d89b0c43d831af57ddf724c163174fec23c7812fa24aa946df",
+   "note": "The grounds say 'breed in spring […]'. 'Mostly', 'may' and 'sometimes' are all kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one case an 1873 book reports, the birds began to sit on 16 October; their young hatched on 25 October and left the nest on 4 November.",
+   "key_sha256": "3e2ed60e81fcf59f0127bd85743068db3b8a164e0d94986523bc6b15fcf1c7e9",
+   "note": "Buller 1873, reporting Mr. Potts, says 'commenced incubation on October 16, the young were hatched on October 25, and left the nest on November 4'. The source kind and year are right, and 'in one case' keeps 'In one instance'.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Late in summer they form flocks, and many of the Australian birds migrate north, by the coast and the ranges. They feed busily by day and fly long distances by night.",
+   "key_sha256": "5785f9518a305c7b391b923c8400db6c4d1a54de3fbebd4ea07cee21a4550fe1",
+   "note": "Matches \"In late summer […].\" \"Many\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it flies and keeps company in flocks, except in the breeding season, when it is seen singly or in pairs.",
+   "key_sha256": "ad3e70f469c32ddc79d76d91351d446a30eae6d0b31ae0390060b389776313e9",
+   "note": "Matches \"flying and consorting in flocks, except in the breeding-season, when they are to be observed singly or in pairs.\" The source is Buller's 1873 book.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of Tasmania’s silvereyes cross Bass Strait and spread into New South Wales, Victoria and south-east Queensland. Wikipedia calls that astonishing for birds 12 cm long that weigh only a few grams.",
+   "key_sha256": "a3ca01544a22276062824e98692186b11479e53ed2145844f5b4028745100c5f",
+   "note": "Matches \"Most of the […].\"",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book gives it a soft, plaintive cry, repeated at short intervals. On the wing, and above all in a flock, it utters a quick twittering note.",
+   "key_sha256": "a8e84f3833e1162b4687f9e6a46bedc8b39c9a1e093c185640094d13178f510e",
+   "note": "Matches \"a soft plaintive cry, repeated at short intervals; but on the wing, and especially when consorting in a flock, it utters a rapid twittering note.\" The source is the 1873 book.",
+   "rests_on": [
+    "voice9"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canterbury is filled whole for the book’s words that the bird begins nesting there. The north side of Cook’s Strait, which the book also names, is not drawn.",
+   "key_sha256": "b516c9241e84a062206dc04aaaf8d22b68e0bd5962194c6de9b7be28db87c253",
+   "note": "The legend fills Canterbury under Breeds for \"in Canterbury, this species begins nesting early in October\". The map lists \"on the north side of Cook's Strait\" as named in the book but not drawn.",
+   "rests_on": [
+    "nest7",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a native of New Zealand, Australia and these islands in the south-west of the Pacific: Fiji, Vanuatu, the Loyalty Islands, New Caledonia and Lord Howe.",
+   "key_sha256": "34def6eb66259b04660911ac6ffd1efc1bd25492939a2b75a6c0a8f958f3cdfd",
+   "note": "Same lands as \"native to Australia […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in French Polynesia too.",
+   "key_sha256": "dfca49bcf9d07d1defa6e17ab982030b9d377963564a034a5ec88300bef33882",
+   "note": "Matches \"It is found […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is anything from common to abundant along the well-watered coast of tropical Queensland and all through the fairly fertile south-east and south-west of Australia, Tasmania included.",
+   "key_sha256": "9bb4f92b023e83ab9a7a23e76097a8cf685b05cf93e654ed06bcf542c26e40f7",
+   "note": "Matches \"common to abundant […]\". Leaving out the other details is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Anywhere in its range that has plants growing it is likely to turn up, open grassland apart: in forest, in scrub, on land used for horticulture and in town gardens.",
+   "key_sha256": "320943e16fd15a282c5505b3361f0be9c12bcfc22ee27575525bea66e31ccb3e",
+   "note": "\"liable to be […]\" is rendered faithfully, and the hedge \"liable\" is kept as \"likely\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems to have brought itself to New Zealand, and so it is protected there as a native species.",
+   "key_sha256": "ac0671a9c2ed63b5db004c110408dfc5ea5e513bc60638e79b59bdeb4898a489",
+   "note": "\"As an apparently […]\" keeps both the hedge (\"seems\") and the causal link.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does gardens and orchards a valuable service by eating insects that harm the produce: the diamondback moth, scale insects and aphids among them.",
+   "key_sha256": "cc02030cfe906790e2a0657b037502ea887354af2fad5b60e2b1728e61a36d11",
+   "note": "Grounds: \"perform a valuable […].\" The line matches this.",
+   "rests_on": [
+    "wp:Horticulture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book agrees: it takes plums, cherries, figs and other soft fruits, but far more than makes up for that by its war on the insects of fruit trees and vegetables.",
+   "key_sha256": "e65448cb0e64e08ef13b1e72e11976efd74fadb4b4178da035432d414dbc83bf",
+   "note": "Buller's 1873 History of the Birds of New Zealand says it eats \"plums, cherries, figs, gooseberries, and other soft fruits\" but \"far more than compensates\" by its \"war\" on insects that \"affect our fruit-trees and vegetables\". Leaving out gooseberries is no fault.",
+   "rests_on": [
+    "food9"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, some home gardeners, grape growers and orchard owners count it a serious pest.",
+   "key_sha256": "0eabab0107464bc3488692d44c6f0700f3479b49e9facc94324c296170f81ecf",
+   "note": "Grounds: \"some orchardists, grape […]\". The hedge \"some\" is kept.",
+   "rests_on": [
+    "wp:Horticulture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is so small that bird nets do not stop it. It slips through the mesh, in and out, whenever it likes.",
+   "key_sha256": "ed2f2fd662600bc44eb99890e64e7bf2a246b55f9618a48ca61ca0a2d21ede4d",
+   "note": "Grounds: \"being so small […].\" The line matches this.",
+   "rests_on": [
+    "wp:Horticulture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says settlers commonly called it the “Blight-bird”.",
+   "key_sha256": "77ad078e7146cbb37adcfc2c4799bd5fdfd77c0e50647bb462d2b6371748ebc1",
+   "note": "The 1873 book says settlers called it these names \"and quite as commonly the 'Blight-bird'\". That carries \"commonly called\".",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It showed itself a blessing, the book says, by preying on a harmful aphid known as “American blight” and checking its spread.",
+   "key_sha256": "5819810fc84508af7f7a4b9ca5441caa3c95f80c530ed5635d8f46561d536c31",
+   "note": "The same 1873 book, p. 81: \"proclaimed themselves a blessing by preying on and arresting the progress of that noxious aphis known as 'American blight'\". The line matches this.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A silvereye named Honey is the main character of a set of children’s books, among them “Honey and Bear”. Ursula Dubosarsky wrote them and Ron Brooks drew the pictures.",
+   "key_sha256": "fc1d4d878b5ab2c3a9cc3dedf65bad94c86238bb31e640dfe6d4407f9bfe6c36",
+   "note": "Grounds: \"main character, Honey […].\" The line matches this.",
+   "rests_on": [
+    "wp:In_literature/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its English names are silvereye and wax-eye. In New Zealand and Australia it is sometimes called white-eye, a name more commonly used for its whole genus, Zosterops, or its whole family.",
+   "key_sha256": "dff8f30cdffd09baa63579bd15666ce9d8fad69d52a15b008d45c08bf6174962",
+   "note": "Grounds: \"The silvereye or […]\" and \"In Australia and […]\". The hedges \"sometimes\" and \"more commonly\" are kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book lists Ring-eye, Wax-eye, White-eye and Silver-eye as settlers’ names, all for the circlet of white feathers round its eyes.",
+   "key_sha256": "16c759d8fb456fa7e017bca539627b65dc641342f6a5cb08206388ee5e3568d4",
+   "note": "The 1873 book: \"By the settlers it has been variously designated as Ring-eye, Wax-eye, White-eye, or Silver-eye, in allusion to the beautiful circlet of satiny-white feathers which surrounds the eyes\". The line matches this.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English ornithologist, was the first to describe it, in 1801. He named it Sylvia lateralis.",
+   "key_sha256": "bad1e08ee0e65aad08d328c90d95a934031e9002a92f0b51ed546a7ee44b0587",
+   "note": "Grounds: \"first described by […].\" The line matches this.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has 17 subspecies. In Australia their ranges overlap.",
+   "key_sha256": "8e5c67b0ff159238051b03e389bd6bcfb8979327ecdb4f37784531288b4b21c7",
+   "note": "The grounds say \"There are 17 subspecies\" and \"Within Australia ... the ranges of […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the other islands where it lives tends to have a single subspecies, and so only one kind of plumage is seen there.",
+   "key_sha256": "deb011b18e27d0059a6f9361b3b155f515f7ded0d80783ca69d0be8e78b40cff",
+   "note": "The line keeps the hedge of \"tend to host […]\" as \"tends to have a single subspecies\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Silvereye”, the revision of 6 December 2026: no sentence, list or caption gives one. Wikidata, item Q313394, as it stood on 12 November 2026: no wingspan. Buller, 1873, pp. 80–86, in the passages held for this page: a total length only.",
+   "key_sha256": "621a31eab5450d0020eef9e51e5f5b06ebc7b6377890e57d4c2f1f6c2d2ff2de",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata has no P2050 statement, and the book passages give only \"Total length 5 inches\"."
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book’s figure lies inside the span that Wikipedia gives.",
+   "key_sha256": "af26598bfdc45459d62034c73fdd4ce0770e55102c107d3aa9662d7bbb4b7e20",
+   "note": "The book's \"Total length 5 inches\" is 12.7 cm, which lies within Wikipedia's \"11 to 13 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a cherry for “fruits”. All three words are an 1873 book’s.",
+   "key_sha256": "f89a7345bd4b37fbc5d77ea276cd9ef40c9651792e01c33f47f5b222a0ad0586",
+   "note": "The book has \"small insects\", \"small caterpillars\" and \"soft fruits\", with \"cherries\" among the fruits. The beetle and the cherry are stand-ins for \"insects\" and \"fruits\", as the line says.",
+   "rests_on": [
+    "food6",
+    "food8",
+    "food9"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the north side of Cook’s Strait”, and the map does not draw it: one side of a strait, not a land; no area of the map’s set has that name.",
+   "key_sha256": "6ea79c088645a02716968a863a31d499fffd7178e88b107444081aa907e462b7",
+   "note": "\"It appeared on the north side of Cook's Strait\" names one side of a strait, not an area of the map's set, so leaving it undrawn is right.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canterbury is marked from a book of 1873; the six other lands are filled for sentences of Wikipedia’s. Australia is filled whole, though the second line below names only parts of it. Lord Howe and the Loyalty Islands, named in the first line below, have no fill of their own.",
+   "key_sha256": "9a8655d64bde5fc189b8525efe763b9bf5a7ac44e5de1e14fe4d783b9cbaf4d5",
+   "note": "The map lists Canterbury as Breeds from the 1873 book, and Australia, New Zealand, New Caledonia, Vanuatu, Fiji and French Polynesia as Lives (six lands). The second line names only parts of Australia, and Lord Howe and the Loyalty Islands have no fill of their own.",
+   "rests_on": [
+    "nest7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canterbury” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Canterbury, this species begins nesting early in October”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "110a936602eabd11a4b46221cad5a7e75c3c592bc355314504bfc0e21df1da6c",
+   "note": "\"in Canterbury, this species begins nesting early in October\" says the bird nests in Canterbury, which carries Breeds. The book may mean only part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "642ca5759f9675301fc8796c786a5bc1bbc23c9b2210999f932000932024ae3a",
+   "note": "\"The silvereye is […]\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "92589102f868a22b4187a6f8ddc11624c3ac2190e24f5771c3b3157c4e1bd405",
+   "note": "\"The silvereye is […]\" names New Zealand as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Caledonia” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Caledonia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "731595025bc63198bedfd66a112ee80c20606caf74ad46b7c5756e2db337ec54",
+   "note": "\"The silvereye is […] ... New Caledonia\" names the land as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Vanuatu” is filled and listed under “Lives”, for these words of Wikipedia’s: “Vanuatu”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4528d2997433fb9bbc1dcc6b1ed306310cb28adfbcd47aeb6e45869f628034ea",
+   "note": "\"native to ... Vanuatu\" names the land as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Fiji” is filled and listed under “Lives”, for these words of Wikipedia’s: “Fiji”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9f8d80d13717c9e730e597668cade6444f736a3eb32f358486ca7270526b0bba",
+   "note": "\"native to ... and Fiji\" names the land as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “French Polynesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “French Polynesia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6ce7c4fc0235f7fda3143223e12cf0146bd2e87433b7cbaa818c22470e90812d",
+   "note": "\"It is found […]\" says the bird is found there, with no hedge, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The stranger",
+   "key_sha256": "ef2dd123bd0739ba19cbaa790d2fa8fff7aed70eb6e693a9a9e3391e61cbd2eb",
+   "note": "The article gives \"tauhou, means 'stranger'\", and Buller's 1873 book names the flocks the \"tau-hou\" (stranger). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "range4",
+    "habits1",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7f433ecd1ae315c14c3d521e29383e0915012fc973001a5bf88aa93f0483b537",
+   "note": "\"11 to 13 […]\" is a length, so the row name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in an 1873 book",
+   "key_sha256": "87aae13e22c587f7e3d898c1cf9b50988ff5b130b69b062c7ff04bfa8d89981f",
+   "note": "Buller's 1873 History of the Birds of New Zealand gives \"Total length 5 inches\", which is 12.7 cm. The book and year match.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7e7e766c5550d46f4dbe481a31c98351efa41e3b8bea5452d43f3771ab832f14",
+   "note": "What stands under the title is the length, the weight, the eye-ring and the colours, so \"Size and look\" covers it and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "ab8a9b5e65e9bd14157699cfd87a0cc0564f08f7d50f85a5a45037029d29ad13",
+   "note": "The quote \"generally three in number (sometimes four)\" is from Buller, A History of the Birds of New Zealand, 1873, so the source and year are right.",
+   "rests_on": [
+    "nest10"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which is exactly what the label stands over.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "1cead4370f84dfb278800b4b8343cf8bc7dcef10cc35fc8770a42c1c51a7eb11",
+   "note": "The part holds flocking, migration, foraging by day and flying by night, and the book's 'soft plaintive cry' and 'rapid twittering note'. That is behaviour and voice, and the title claims no more.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "nest4",
+    "wp:Behaviour/p3/s1",
+    "voice9"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "e328e09131916b7faf87a6720c43716e9d028fdb50d3bacc89303cf250b5a11d",
+   "note": "The part holds the native range ('native to Australia […]…', 'found in French Polynesia'), where it is common, its habitats ('any vegetated area… forest, scrub') and the map with the book's Canterbury nesting. All of this is where it lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "nest7",
+    "range4",
+    "nest7",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Zosterops lateralis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and people",
+   "key_sha256": "5f7c581dbe07b4daab3f42f5c2f1bd95004b8dfa201cb877bf439a5a46dd9e21",
+   "note": "The part holds the Red List status 'least concern' from Wikidata, its protection 'as a native […]', and how people meet it: a 'valuable service […] 'a serious pest' to some growers. That fits 'Conservation and people'.",
+   "rests_on": [
+    "wd:P141",
+    "wp:lead/p2/s3",
+    "wp:Horticulture/p1/s1",
+    "food9",
+    "wp:Horticulture/p1/s2"
+   ]
+  }
+ ]
+}

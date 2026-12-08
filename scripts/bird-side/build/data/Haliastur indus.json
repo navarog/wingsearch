@@ -1,0 +1,883 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Haliastur indus",
+ "common": "Brahminy Kite",
+ "card": {
+  "id": 367,
+  "common": "Brahminy Kite",
+  "set": "asia",
+  "points": 6.0,
+  "wingspan_cm": 125,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "This bird is revered as the representation of Garuda, carrier of the god Vishnu.",
+  "power": "Choose any 3 [die]. Roll them up to 3 times. Each time, if you roll at least 1 [fish] or [rodent], cache 1 here. If not, stop and return all food cached here this turn.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 383,
+   "page": "372",
+   "lines": [
+    [
+     383,
+     29
+    ],
+    [
+     383,
+     29
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 383,
+     "page": "372",
+     "text_layer": "1228. Haliastur indus. The Bmlminy Kite . (Pig. 79, p. 312.)",
+     "text": "1228. Haliastur indus. The Brahminy Kite. (Fig. 79, p. 312.)",
+     "differences": [
+      {
+       "text_layer": "Bmlminy Kite .",
+       "scan": "Brahminy Kite."
+      },
+      {
+       "text_layer": "(Pig.",
+       "scan": "(Fig."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Haliastur indus, “The Brahminy Kite”: the card's bird",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n383/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "adult",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 384,
+   "page": "373",
+   "lines": [
+    [
+     384,
+     3
+    ],
+    [
+     384,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "373",
+     "text_layer": "Coloration . Adult . Whole head, neck, and lower parts down to the middle of the abdomen white, each feather with a dark brown shaft-line; primaries black, except the basal portions of the inner webs, which, hke the rest of the plumage above and below, are chestnut",
+     "text": "Coloration. Adult. Whole head, neck, and lower parts down to the middle of the abdomen white, each feather with a dark brown shaft-line; primaries black, except the basal portions of the inner webs, which, like the rest of the plumage above and below, are chestnut",
+     "differences": [
+      {
+       "text_layer": "Coloration . Adult .",
+       "scan": "Coloration. Adult."
+      },
+      {
+       "text_layer": "hke",
+       "scan": "like"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 384,
+   "page": "373",
+   "lines": [
+    [
+     384,
+     28
+    ],
+    [
+     384,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "373",
+     "text_layer": "Length of female about 19; tail 8*5; wing 15; tarsus 2; mid¬ toe without daw 1*5; bill from gape 1*4. Males very little less.",
+     "text": "Length of female about 19; tail 8·5; wing 15; tarsus 2; mid-toe without claw 1·5; bill from gape 1·4. Males very little less.",
+     "differences": [
+      {
+       "text_layer": "8*5",
+       "scan": "8·5"
+      },
+      {
+       "text_layer": "mid¬ toe",
+       "scan": "mid-toe"
+      },
+      {
+       "text_layer": "daw",
+       "scan": "claw"
+      },
+      {
+       "text_layer": "1*5",
+       "scan": "1·5"
+      },
+      {
+       "text_layer": "1*4",
+       "scan": "1·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 384,
+   "page": "373",
+   "lines": [
+    [
+     384,
+     30
+    ],
+    [
+     384,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "373",
+     "text_layer": "Throughout India, Ceylon, and Burma, common on the sea-coast, and near nvers, marshes, and large tanks, rare in the drier parts of the country and in hill forest.",
+     "text": "Throughout India, Ceylon, and Burma, common on the sea-coast, and near rivers, marshes, and large tanks, rare in the drier parts of the country and in hill forest.",
+     "differences": [
+      {
+       "text_layer": "nvers",
+       "scan": "rivers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name10",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 384,
+   "page": "373",
+   "lines": [
+    [
+     384,
+     32
+    ],
+    [
+     384,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "373",
+     "text_layer": "This bird does not range further to the westward; eastward it is found in China, •Cochin-China, Siam, and the Malay Peninsula; and closely allied forms or subspecies known as H. intermedius and H. gerrenera with the dark stripes very narrow in the first and wanting in the second, are found throughout the Malay Archipelago ana Northern Australia.",
+     "text": "This bird does not range further to the westward; eastward it is found in China, Cochin-China, Siam, and the Malay Peninsula; and closely allied forms or subspecies known as H. intermedius and H. gerrenera with the dark stripes very narrow in the first and wanting in the second, are found throughout the Malay Archipelago and Northern Australia.",
+     "differences": [
+      {
+       "text_layer": "•Cochin-China",
+       "scan": "Cochin-China"
+      },
+      {
+       "text_layer": "ana Northern",
+       "scan": "and Northern"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 384,
+   "page": "373",
+   "lines": [
+    [
+     384,
+     39
+    ],
+    [
+     384,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "373",
+     "text_layer": "The Brahminy Kite shows considerable resemblance to the Common Kite in its flight and habits, especially in seizing its food in its claws during a swoop, but it is rarely seen away from water.",
+     "text": "The Brahminy Kite shows considerable resemblance to the Common Kite in its flight and habits, especially in seizing its food in its claws during a swoop, but it is rarely seen away from water.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 384,
+   "page": "373",
+   "lines": [
+    [
+     384,
+     42
+    ],
+    [
+     384,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "373",
+     "text_layer": "It abounds in Calcutta and many other ports, perching on the rigging of ships and feeding on refuse thrown overboard.",
+     "text": "It abounds in Calcutta and many other ports, perching on the rigging of ships and feeding on refuse thrown overboard.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 384,
+   "page": "373",
+   "lines": [
+    [
+     384,
+     44
+    ],
+    [
+     384,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "373",
+     "text_layer": "It also picks small fish off the surface of the water with its daws, and captures frogs or crabs in paddy-fields and marshes.",
+     "text": "It also picks small fish off the surface of the water with its claws, and captures frogs or crabs in paddy-fields and marshes.",
+     "differences": [
+      {
+       "text_layer": "daws",
+       "scan": "claws"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 384,
+   "page": "373",
+   "lines": [
+    [
+     384,
+     46
+    ],
+    [
+     384,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "373",
+     "text_layer": "At other times it feeds on insects, or robs Crows or Kites.",
+     "text": "At other times it feeds on insects, or robs Crows or Kites.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 384,
+   "page": "373",
+   "lines": [
+    [
+     384,
+     47
+    ],
+    [
+     384,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "373",
+     "text_layer": "Small birds are seldom assailed by it unless sickly or weak, but Mr. Bainey saw a Brahminy Kite kill and eat a King¬ fisher (Alcedo isjpida) that had carried off a small fish on which the Kite was in the act of stooping.",
+     "text": "Small birds are seldom assailed by it unless sickly or weak, but Mr. Rainey saw a Brahminy Kite kill and eat a Kingfisher (Alcedo ispida) that had carried off a small fish on which the Kite was in the act of stooping.",
+     "differences": [
+      {
+       "text_layer": "Bainey",
+       "scan": "Rainey"
+      },
+      {
+       "text_layer": "King¬ fisher",
+       "scan": "Kingfisher"
+      },
+      {
+       "text_layer": "isjpida",
+       "scan": "ispida"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cry1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 384,
+   "page": "373",
+   "lines": [
+    [
+     384,
+     50
+    ],
+    [
+     384,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "373",
+     "text_layer": "The cry is Kite-like, a",
+     "text": "The cry is Kite-like, a",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cry2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 385,
+   "page": "374",
+   "lines": [
+    [
+     385,
+     2
+    ],
+    [
+     385,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "374",
+     "text_layer": "peculiar squealing sound, uttered on the wing.",
+     "text": "peculiar squealing sound, uttered on the wing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n385/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n385/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 385,
+   "page": "374",
+   "lines": [
+    [
+     385,
+     2
+    ],
+    [
+     385,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "374",
+     "text_layer": "The breedingseason is from December to February to the southward, later in Northern India, and two eggs, or occasionally three, are laid in a stick-nest placed on a tree and sometimes lined with leaves or other material.",
+     "text": "The breeding-season is from December to February to the southward, later in Northern India, and two eggs, or occasionally three, are laid in a stick-nest placed on a tree and sometimes lined with leaves or other material.",
+     "differences": [
+      {
+       "text_layer": "breedingseason",
+       "scan": "breeding-season"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n385/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n385/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 385,
+   "page": "374",
+   "lines": [
+    [
+     385,
+     6
+    ],
+    [
+     385,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "374",
+     "text_layer": "The eggs are greyish white, unspotted or scantily speckled or blotched with reddish brown, and measure about 2*02' by T65.",
+     "text": "The eggs are greyish white, unspotted or scantily speckled or blotched with reddish brown, and measure about 2·02 by 1·65.",
+     "differences": [
+      {
+       "text_layer": "2*02'",
+       "scan": "2·02"
+      },
+      {
+       "text_layer": "T65",
+       "scan": "1·65"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n385/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n385/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name11",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 385,
+   "page": "374",
+   "lines": [
+    [
+     385,
+     9
+    ],
+    [
+     385,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "374",
+     "text_layer": "The name of Brakminy Kite is due to the association of this bird with Vishnu.",
+     "text": "The name of Brahminy Kite is due to the association of this bird with Vishnu.",
+     "differences": [
+      {
+       "text_layer": "Brakminy",
+       "scan": "Brahminy"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n385/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n385/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "adult",
+     "size2",
+     "habitat1",
+     "name10",
+     "food1",
+     "food2",
+     "food3",
+     "food4",
+     "food5",
+     "cry1",
+     "cry2",
+     "nest1",
+     "nest2",
+     "name11"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 383,
+   "parts": [
+    [
+     "Haliastur indus, Blyth",
+     "J. A. 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 383,
+   "parts": [
+    "B. xxxvii, pt. 2, p. 16; xli, pt. 2,p. 230, King, J. A. 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 383,
+   "parts": [
+    "B. xxxix, pt. 2, p. 93; Hume, iv. §* E. p. 51, id. 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 383,
+   "parts": [
+    [
+     "F. i, p. 160;",
+     "Sharpe, Cat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 383,
+   "parts": [
+    "F. iii, p. 448; ix, p. 374; Fairbank, 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 383,
+   "parts": [
+    [
+     "F. vii, p. 75;",
+     "Scully, 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 383,
+   "parts": [
+    [
+     "F. x, p. 12;",
+     "Murray, Vert."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 383,
+   "parts": [
+    "Zool. 8md, p. 90; Barnes, Birds Bom. p. 54; Hume, 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name9",
+   "leaf": 383,
+   "parts": [
+    "F. xi, p. 15; Oates, in Hume's N. fy E. 2nd ed. iii, p. 170."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 384,
+   "parts": [
+    [
+     "Prom this plumage",
+     "in winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 384,
+   "parts": [
+    [
+     "Bill bluish horn;",
+     "Legge )."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "adult",
+  "size2",
+  "habitat1",
+  "name10",
+  "food1",
+  "food2",
+  "food3",
+  "food4",
+  "food5",
+  "cry1",
+  "cry2",
+  "nest1",
+  "nest2",
+  "name11"
+ ]
+}

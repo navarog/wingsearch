@@ -1,0 +1,26 @@
+{
+ "bird": "Mniotilta varia",
+ "files": {
+  "sections/wikipedia/Black-and-white_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-and-white_warbler",
+   "fetched": "2026-12-06T15:49:07Z",
+   "bytes": 340201,
+   "sha256": "9a4cc2d454a83f18e1b8c65c36110b60b35d14e77a308597e33ba8eabd26e932",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q669888.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q669888.json",
+   "fetched": "2026-12-05T05:42:24Z",
+   "bytes": 146766,
+   "sha256": "597510ff8bea3ba146610993b74a1eaea5a0f2078cebab1770a2842b7569d387",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q669888.html": {
+   "url": "https://www.wikidata.org/wiki/Q669888",
+   "fetched": "2026-12-06T15:49:18Z",
+   "bytes": 535450,
+   "sha256": "5d3430c7f3604a7caed5ffed68b0820d08b6710f7bb51ab5acc18d652174655f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

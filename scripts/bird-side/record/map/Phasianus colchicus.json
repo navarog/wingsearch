@@ -1,0 +1,91 @@
+{
+ "bird": "Phasianus colchicus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "it is met with in nearly every country of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "it inhabits portions of Asia Minor, Turkey",
+   "fact": "map2"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "China",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TWN",
+   "kind": "lives",
+   "words": "Taiwan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CO",
+   "kind": "lives",
+   "words": "Colorado, Idaho, Montana, Wyoming",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ID",
+   "kind": "lives",
+   "words": "Colorado, Idaho, Montana, Wyoming",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-MT",
+   "kind": "lives",
+   "words": "Colorado, Idaho, Montana, Wyoming",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-WY",
+   "kind": "lives",
+   "words": "Colorado, Idaho, Montana, Wyoming",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "up to the southern districts of Sweden and Norway",
+   "why": "a limit (“up to”): the book says how far north in Europe the bird is met with",
+   "fact": "nd1"
+  },
+  {
+   "words": "the banks of the Colchian Phasis—the modern Rion",
+   "why": "a river; the book names no land there",
+   "fact": "nd2"
+  },
+  {
+   "words": "Roumelia",
+   "why": "an old name of a region in the south-east of Europe, not the name of one land; it lies inside Europe, which is filled",
+   "fact": "nd3"
+  },
+  {
+   "words": "along the southern shores of the Caspian about as far as Astrabad",
+   "why": "a stretch of the shore of a sea, with a limit (“about as far as”); the book names no land there",
+   "fact": "nd4"
+  },
+  {
+   "words": "the various species which inhabit Afghanistan, Turkestan, Mongolia, and China",
+   "why": "the book places other species of pheasant in these lands, and says a desert cuts this bird off from them",
+   "fact": "nd5"
+  },
+  {
+   "words": "some of the Outer Hebrides",
+   "why": "a group of small islands off Scotland; they lie inside Europe, which is filled",
+   "fact": "nd6"
+  }
+ ]
+}

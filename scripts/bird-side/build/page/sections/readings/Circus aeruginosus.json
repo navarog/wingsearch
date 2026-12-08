@@ -1,0 +1,825 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts the way harriers typically do: in a low glide above flat, open ground, searching for prey. It holds its wings in a shallow V, and its legs often dangle.",
+   "key_sha256": "9a49a98153a6b9ed3b91386a72580c3a228d78f10479720148a11d83fcbc63f4",
+   "note": "The grounds say \"gliding low over […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 48–56 cm",
+   "key_sha256": "f05e2c64f30e23513c220117b61d570bec9c86b6830614a70a9dca9dc9e0308e",
+   "note": "The grounds say \"48 to 56 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 115–130 cm",
+   "key_sha256": "98eff11620eaa2473124438d75539558260725c9ae180ed315f976a3ab68f94e",
+   "note": "The grounds say \"a wingspan of […]\". \"Its wings, spread\" names the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is bigger than Europe’s other harriers: a bulky bird whose wings are fairly broad.",
+   "key_sha256": "124be9b3cbe8e439e7ece1d8e38b45977421dd5af0a31cdbb5708a46c45115b3",
+   "note": "The grounds say \"a large, bulky […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book calls it a more powerful bird than the smaller harriers, yet very like them in its movements. Occasionally, the book says, it flies at a considerable height, like a buzzard.",
+   "key_sha256": "e19aa070ce6ea8a907d6c9bcb3be2db04c5d386000c8122a45379dec95da7b2f",
+   "note": "The grounds say \"Though a more powerful bird its movements are very similar to those of the smaller Harriers, but it occasionally flies at considerable elevations like a Buzzard\". The source is Blanford's book of 1895, which matches the line.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 400–650 g",
+   "key_sha256": "b82b7c005d78d15e0bf4091d1768c6f99bee40bcbe91ced15982aa7d346788ed",
+   "note": "The grounds say \"a weight of […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 550–800 g",
+   "key_sha256": "924c0b6abc2a0d1afa7b89874e4814d0a6fa95300651a9d0d2b70b3f541bc0fd",
+   "note": "The grounds say \"550 to 800 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is mostly reddish-brown; streaks of a lighter yellowish colour show most on his breast. His shoulders and head are mostly pale, a greyish yellow. Seen flying, he looks three-coloured: brown, grey and black.",
+   "key_sha256": "2a87a314cc8c3a0e9d10c2878781ebcd4f0d27c5401bfa90f100e47c4b7d0e2e",
+   "note": "The grounds say \"mostly a cryptic […]\" and \"flying males appear […]\". The line carries each of these.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is chocolate-brown almost all over. Her throat, her shoulders and the top of her head are clearly lighter, of a yellowish colour.",
+   "key_sha256": "4ed45a64d2450c3b1003ea6b494d142a0e16bff1d028eaf35299c049ee0c196e",
+   "note": "The grounds say \"almost entirely chocolate-brown\" and \"top of the […]\". \"Clearly lighter\" renders \"conspicuously lighter\", and the line drops the worn-plumage variation, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is strongly tied to wetlands, above all to wetlands with plenty of common reed. So are the other marsh harriers.",
+   "key_sha256": "dbad4a506981c8d5b44d67777371edf8bbc9266d3e6a3d8f78e52b47cec377e2",
+   "note": "The grounds say \"Like the other […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can also be found in other open country, grassland and farmland for example, especially where such land borders on marshland.",
+   "key_sha256": "dc5e39c102f88d5c0be7707e34713d74ff100da19b74f74203ce818ae602b567",
+   "note": "The ground says 'can also be […]'. The line keeps 'can' and the examples, and 'especially' matches 'particularly'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "hab-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book finds it commonly about swampy plains or at the edges of large pieces of water. Sometimes, it says, the bird may be met hunting over dry grass plains.",
+   "key_sha256": "24d2756e51797bc1f51e4809220d1c029c3e9d265639f333635cd13cfd9c31fc",
+   "note": "The ground is Blanford 1895: 'commonly found about swampy plains or on the edges of large pieces of water, sometimes it may be met with hunting over dry grass plains'. The hedges 'commonly', 'sometimes' and 'may' are kept, and the year and kind of source are right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small birds are part of its food too.",
+   "key_sha256": "c0d2ff2a07e1cd8f07d3c7cc5c5985ac00f06d47f1b50d98757509b85e795b0f",
+   "note": "The ground lists 'small birds' among the things 'It feeds on', so they are part of its food.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book names fish and eggs among its food, and small or weakly birds. It often carries off wounded snipe or teal, the book says, or makes a meal of a wounded duck that is too heavy for it to carry.",
+   "key_sha256": "77830d3b576e650454475c5632e0be93e7fcc393aa30509c349ec8a6e883a768",
+   "note": "The ground is Blanford 1895: 'frogs, fish, insects, small or weakly birds, and eggs, and often carries off wounded snipe or teal, or makes a meal off a wounded duck that is too heavy for it to carry'. The line keeps 'often' and adds nothing.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–8 eggs",
+   "key_sha256": "716210e292ae665825cb4f2f8292fe92e211013101f6b3af6cd4ea3a65066779",
+   "note": "The ground says 'between three and […]', so the figure 3–8 eggs matches. The fig label drops 'normal', which is a slight simplification but does not change the figure.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 31–38 days",
+   "key_sha256": "cc836e751fc597ff29f098ade7c0afe9eb5ed560bba09cc8274157f4eef9abd3",
+   "note": "The ground says 'The eggs are […]', which matches the figure and its label.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young fledge: 30–40 days",
+   "key_sha256": "58f0d26ef0acdf477b0839408b6c799c30be39e630ad1bf5d5a0705acfa12315",
+   "note": "The ground says 'the young birds […]', which matches the figure and its label.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest lies on the ground and is built of grasses, reeds and sticks. Usually it is in a reedbed, though the bird will nest in fields of crops too.",
+   "key_sha256": "d4fc02b83cad34ab990461c15f8eb6633d6be612d234033316956ff5dba01937",
+   "note": "The grounds say 'The ground nest […]' and 'usually built in […]'. 'Fields of crops' is a plain rendering of 'arable fields', and 'usually' is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book has it nesting like other harriers: a nest of grass or straw, on the ground or among reeds.",
+   "key_sha256": "527a9d65f032df65fa42c2a904c9d49c87c0d8b78078c513cba20cbb018aadad",
+   "note": "The ground is Blanford 1895, p. 388: 'Like other Harriers, it makes its nest of grass or straw on the ground or amongst reeds'. The source and year are right, and the line only leaves out the egg details.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white and oval. One that has just been laid shows a bluish or a greenish tinge.",
+   "key_sha256": "8c41cb89536b55b87e19da0a74209c86a57f010433a8355d62785176d048361b",
+   "note": "The ground says 'oval in shape […]'. 'Just been laid' is a plain rendering of 'recently laid'.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book calls the eggs either pure white or slightly spotted, and gives their size as about 2 by 1·5 inches.",
+   "key_sha256": "fd58ca362db21cdfcb9478147ef34eaab0ef12131184adbd440dccc84357d06e",
+   "note": "The 1895 Blanford text says the eggs \"are either pure white or slightly spotted and measure about 2 by 1·5 inches\". The line keeps the hedge \"about\", and the source and year are right.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male often has two females as mates, and occasionally three.",
+   "key_sha256": "da0a44322f27f0d4facf3ec3cdced5e9fa660fece735103ccd3864ea1e73a33f",
+   "note": "The ground says \"males often pair […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually a pair is together for one breeding season only. Some pairs, though, stay with each other for several years.",
+   "key_sha256": "dc89c8b5dff379a2d9ce97d1b31632cf38ed78b20d93c792c4f437dde2eb85db",
+   "note": "The ground says \"Pair bonds usually […]\". \"Usually\" and \"some\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While breeding it holds a territory. In winter, too, it seems less sociable than the other harriers; those often gather in big flocks.",
+   "key_sha256": "bc6fc150cc865321cfca0d291ce6728c6d0f2435e8ff355b8657329f0a869205",
+   "note": "The ground says \"territorial bird in […]\". The hedges \"seems\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India, Sri Lanka (the book’s Ceylon) and Myanmar (its Burma) are filled whole, though the book says “in suitable localities”. Europe is filled whole, though Wikipedia’s sentence says nearly every country of it and names regions where the bird is absent. The book’s “greater part of Asia, Europe, and Africa” is not drawn.",
+   "key_sha256": "53ebbc461a71b3ce96ccbf5a7f1d8f3b56f2b1198cb1e9d7072069fc882d80a2",
+   "note": "The legend shows India, Sri Lanka and Myanmar filled as Winters for \"throughout India, Ceylon, and Burma\", and the book's words include \"in suitable localities\". Europe is filled as Breeds, while Wikipedia says \"almost every country […]\". The map text lists \"the greater part of Asia, Europe, and Africa\" as not drawn.",
+   "rests_on": [
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across a wide range: from north-western Africa and Europe to the north of the Middle East and to Central Asia.",
+   "key_sha256": "5a927aa0bee7d6c3d63c8d8e03e00841596d27ef3af53b40c0f3314f00fa2f3f",
+   "note": "The ground says \"wide breeding range […]\". The line only reorders these places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in nearly every country of Europe, though not in mountain regions or in subarctic Scandinavia.",
+   "key_sha256": "d177d2f78926be66df885d9b582cdc7e9286831f59292dfc7db3f1e3ac4e2e78",
+   "note": "The ground says \"breeds in almost […]\". \"Nearly every\" keeps the hedge of \"almost every\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most populations are migrants, or disperse. Some birds spend the winter in milder parts of western and southern Europe. Others fly to Africa (the Great Lakes region, the Nile basin, the Sahel), or to Myanmar, the Indian subcontinent or Arabia.",
+   "key_sha256": "af63feed8b10477f6f5424ff744df113e4b3b8e15e74d586129c9fb7ad56e9b2",
+   "note": "The grounds say \"Most populations ... are migratory or dispersive\" and \"Some birds winter […]\". All places and hedges match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One subspecies lives in Tunisia, Algeria and Morocco, and stays there all year.",
+   "key_sha256": "c96d84eda6eca098ebffc50453efba1f2064959a0516e0d8a646176e152cc333",
+   "note": "The ground says \"The all-year […]\". The line correctly says this of one subspecies, not the species.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book found it common in suitable places throughout India, Ceylon and Burma from September, or sometimes earlier, till April or May. Though as a rule a migrant, the book says, it appears to breed in India occasionally.",
+   "key_sha256": "793d5992448b755f02024e75e46361020f14950956fe985bca5594339e44ee55",
+   "note": "The 1895 book says \"Common in suitable localities throughout India, Ceylon, and Burma from September or sometimes earlier, till April or May\". It also says \"though migratory as a rule, appears occasionally to breed in India\". The hedges are kept.",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the 19th century until late in the 20th it declined in many areas. The causes were persecution, the destruction of its habitat, and too much use of pesticides. Many countries now protect it.",
+   "key_sha256": "b0f9dbe32c322f7723f1f5d32895331e1e6062f7c302871559d1bc32875e1632",
+   "note": "Matches 'declined in many […]' and 'now a protected […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some threats remain. Birds on migration are shot in the Mediterranean region, disturbance while they breed can harm them, and lead shot can poison them. But the threats have largely been averted.",
+   "key_sha256": "a48de3c5216951921e8b6db67222dc14fcc105eecdbc8528a18381fbd3cc8c3c",
+   "note": "'A number of threats', 'shooting of birds […]' and 'largely averted' are all kept, hedges included.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Great Britain it had likely died out by the time the 19th century ended. Then, in 1911, a single pair bred at Horsey in Norfolk.",
+   "key_sha256": "efa375cc3cfba80082c506cd7f38192b76822125d74867b02acd6bb621e5af1a",
+   "note": "'Likely extinct by […]' keeps its hedge, and 'A single pair […]' matches.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It came back in Ireland too; there it had died out in 1918.",
+   "key_sha256": "d3ba191568ab0c8e8c1d76340b930ee655ac31e0be08083d958b7ea4fa51e438",
+   "note": "Matches 'made a comeback […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "gb-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females rearing young by 2006, at least: 265 females",
+   "key_sha256": "b934f353ea84612caa3a35893ea1ee6a4cee0df97c63be49f6366535f041e969",
+   "note": "'By 2006 ... recorded at least […]': the number, the 'at least' and the year are kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "gb-y",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young those females were rearing: 453 young",
+   "key_sha256": "9e65c94abf4f6fdb31c48c2e132eeff2844addf347d842df11a27ae1b6d8d2c2",
+   "note": "'265 females rearing […]': the 453 is the young those females were rearing.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each November/December, around 100 of these harriers are seen sharing a roost in a national park in Rajasthan, India. They pick tall grassland. Where people disturb that too much, they roost on floating carpets of water hyacinth instead.",
+   "key_sha256": "d40c08ed67f0be749367cfc338698500cd27b44cd53cf7cb338116d04a97a778",
+   "note": "Matches 'Keoladeo National Park […]', the tall grassland, and the water hyacinth 'where this is […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such roosts may be chosen for the early warning they give: a predator sneaking up on the resting birds would rustle noticeably through the plants.",
+   "key_sha256": "9cc48485d3baa57a37ff0bccfa20d5217a12fded00b32799b282f276170eacb2",
+   "note": "The hedge 'may be to […]' is kept, and the line matches 'conspicuously rustle through […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rare form of this bird has largely dark feathers. A young bird of that form may look entirely black when it flies.",
+   "key_sha256": "ff1e9f99b7e365b4e081916c77c47ffe76b3f9347c450d1f17b2a1b411e0175f",
+   "note": "Matches 'rare hypermelanic morph […]' and 'Juveniles of this […]'.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has even been recorded in the Americas. The confirmed records: Guadeloupe in winter 2002/2003, Puerto Rico in 2004 and 2006, Bermuda in December 2015.",
+   "key_sha256": "8e6785e2c756da13f988c0d0e2274efde60ac16152e60b6a27446c8de55f7aec",
+   "note": "The confirmed records are 'Guadeloupe (winter of […] 'Bermuda (December 2015)'. The line rightly leaves out the unconfirmed 1994 Virginia report.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it the western marsh harrier, and gives Eurasian marsh harrier as another name for it.",
+   "key_sha256": "4b4ad8fd2db428918df3754821a5cfa52d1db7d583af3c76d6ae87c4c9e1769e",
+   "note": "The article opens \"The western marsh […])\" and says \"It is also […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It used to be plain “marsh harrier”: a number of its relatives were counted as the same species then. Now those relatives are generally treated as species of their own.",
+   "key_sha256": "dcf2a9c494c948709b7a36794d6c7460c8636cc1c680d147cd65c03416f96169",
+   "note": "The grounds say \"Formerly, a number […]'\" and \"now generally considered […] hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book heads its account “The Marsh-Harrier”.",
+   "key_sha256": "ff538d248431209d7ee554ff0c8561bc465efdef1b9a1ccb4767bb614159b837",
+   "note": "The 1895 book's heading reads \"1237. Circus æruginosus. The Marsh-Harrier.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it for science in 1758 and named it Falco aeruginosus. Aeruginosus means “rusty” in Latin.",
+   "key_sha256": "b9c10554d21b3a806acad9d4dfef3e3c877b5519ccda0289877f706252970e52",
+   "note": "The grounds say \"described by Carl […]\" and \"aeruginosus is Latin […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a beetle for “insects” and a snake for “reptiles”. “Frogs” and “insects” are an 1895 book’s words; “small mammals” and “reptiles” are Wikipedia’s.",
+   "key_sha256": "d17ef916c5a565ac6c93bddc2d04315894d5f92ac5db6ea76877b9b40f7951b3",
+   "note": "The rat, beetle and snake pictures are recorded as stand-ins for small mammals, insects and reptiles. On the page, \"frogs\" and \"insects\" are cited to Blanford 1895 and \"small mammals\" and \"reptiles\" to the Wikipedia sentence. The line says nothing of the unread frog picture.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "food1",
+    "food1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the greater part of Asia, Europe, and Africa”, and the map does not draw it: the book gives three continents here by their greater part alone, and names no land in them.",
+   "key_sha256": "b9e65489855165861e95f45aec09a21ff29a9c22a51d5a7b05444a907777dab9",
+   "note": "The book says \"ranges over the greater part of Asia, Europe, and Africa\" and names no single land. The map lists this as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "India, Sri Lanka and Myanmar are filled from a book of 1895; Europe, Morocco, Algeria, Tunisia, Turkey, Iraq and Iran for sentences of Wikipedia’s. Europe is filled whole, also its mountains and subarctic Scandinavia, where a line below says the bird does not breed. Central Asia, and the winter lands in Africa and Arabia, are not drawn.",
+   "key_sha256": "1405656ae13ed1c382cf3516d169f218e13e42fd52c4f0a38dd167687ecee769",
+   "note": "The map lists Lives: Turkey, Iraq, Iran; Breeds: Europe; Winters: India, Sri Lanka, Myanmar (from the book); All year: Morocco, Algeria, Tunisia. Europe is filled whole although the article says the bird \"is absent from […]\". Central Asia, the African winter lands (Sahel, Nile basin, Great Lakes) and Arabia appear nowhere on the map.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “throughout India, Ceylon, and Burma”. The legend’s word rests on: “from September or sometimes earlier, till April or May”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ba1ce3127d49b5b78cd25a7c5a3c462dab0f1d18786fa8260130c137316073cd",
+   "note": "The book says \"Common ... throughout India ... from September or sometimes earlier, till April or May\", which is a stay over the winter months. The book's India of 1895 was British India, so the area matches by name; any part the book means only in part is allowed under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “throughout India, Ceylon, and Burma”. The legend’s word rests on: “from September or sometimes earlier, till April or May”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "62693da6ace890151e10e597f8ef96166609ca6559cc7dcbe0b116ddef6d23fc",
+   "note": "\"Ceylon\" is the older name of Sri Lanka. The book says the bird is common there \"from September or sometimes earlier, till April or May\", which supports \"Winters\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “throughout India, Ceylon, and Burma”. The legend’s word rests on: “from September or sometimes earlier, till April or May”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7d59d84d8a099edb7dabc9d1bb19e8691cae7b13b4f88787586154bc27424088",
+   "note": "\"Burma\" is the older name of Myanmar. The book says the bird is common there \"from September or sometimes earlier, till April or May\", which supports \"Winters\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c39de77fa98905d19ff1777674bc7fa4a3645974553a89373f3a9beef5b2a633",
+   "note": "\"It breeds in […]\" says the bird breeds in Europe. The exceptions (mountains, subarctic Scandinavia) are parts left out, which the rule's part-fills-whole clause allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Morocco”, “Algeria” and “Tunisia” are filled and listed under “All year”, for these words of Wikipedia’s: “Morocco, Algeria, and Tunisia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3e8eea41c7c6361585235b976e035eb4cdcb09b542b4b29e23a3a73d86059b12",
+   "note": "\"The all-year […]\" names all three lands as places where the bird stays the whole year, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Turkey”, “Iraq” and “Iran” are filled and listed under “Lives”, for these words of Wikipedia’s: “Turkey, Iraq, and Iran”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2dc2faf9377e72116c86f6b5864c69062b760958765db7b925add7d15ad19374",
+   "note": "\"In the Middle […]\" names each land as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "79f66b1c3bea619b5518bc7357c265f0cdbb9da18684187eb7be3861fcd6ea7f",
+   "note": "The sentence says \"classified as Species […]\". That is the same status, and it gives no year, so no newer one.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The low glide",
+   "key_sha256": "a1e0f7f6dfe4b29d5b4bd32dd45925755a0fb8327d7023d525d215d561b0b2f5",
+   "note": "The part opens with \"gliding low over […]\", which the title names. The title claims nothing beyond it, and the 1895 book's \"occasionally flies at considerable elevations\" does not go against it.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1b55d446fef75c8f88bd0e560cf19772ce0b16c5d25e47b3f29be6e145a67dcf",
+   "note": "The part gives weights (\"400 to 650 g … in males and […] … in females\") and the plumage of male and female, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a normal clutch.",
+   "key_sha256": "b018b9981d43d9903fa5f4cf076807dfbe885bc37a347ec16ff0d6ad7ca93d65",
+   "note": "The words match \"There are between […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says:",
+   "key_sha256": "7b789ea06eaa24efd300d741461ca0e78087a351ec11a77a6d84ab1d785d6aa0",
+   "note": "The ground is Blanford, The Fauna of British India: Birds, vol. III, 1895, which is a book of 1895, and it says \"lays 4 or 5 eggs\".",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which is what stands under the words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Circus aeruginosus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a beetle for “insects” and a snake for “reptiles”. “Frogs” and “insects” are an 1895 book’s words; “small mammals” and “reptiles” are Wikipedia’s.",
+   "key_sha256": "1a88fe3d28023c59ad8d87a387c6bf6e7da307de702c77a7c6db318d67a536e1",
+   "note": "Wikipedia's \"It feeds on […]\" carries \"small mammals\" and \"reptiles\". Blanford's 1895 book (\"It lives on frogs, fish, insects…\") carries \"frogs\" and \"insects\", and the rat, beetle and snake pictures are fairly named as stand-ins for their words.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "food1",
+    "food1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  }
+ ]
+}

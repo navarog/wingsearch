@@ -1,0 +1,26 @@
+{
+ "bird": "Aix sponsa",
+ "files": {
+  "sections/wikipedia/Wood_duck.html": {
+   "url": "https://en.wikipedia.org/wiki/Wood_duck",
+   "fetched": "2026-12-06T15:49:44Z",
+   "bytes": 262500,
+   "sha256": "f55fcf9bded940cce2d76251faffe663df1ec48aa306f3fcbab5b410ffbbb8a5",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q322159.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q322159.json",
+   "fetched": "2026-12-05T02:48:57Z",
+   "bytes": 179774,
+   "sha256": "9cd59c211e3696bb190dbb11340cbb770d0c64731d6cfc97a53bdb174e1efaa6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q322159.html": {
+   "url": "https://www.wikidata.org/wiki/Q322159",
+   "fetched": "2026-12-06T15:49:54Z",
+   "bytes": 668573,
+   "sha256": "d76ddf08d57aa64f717d8044def121d3420a972aa41b354965e3694f93a49e1e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

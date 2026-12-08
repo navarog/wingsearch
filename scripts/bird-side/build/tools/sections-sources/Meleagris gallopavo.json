@@ -1,0 +1,26 @@
+{
+ "bird": "Meleagris gallopavo",
+ "files": {
+  "sections/wikipedia/Wild_turkey.html": {
+   "url": "https://en.wikipedia.org/wiki/Wild_turkey",
+   "fetched": "2026-12-06T15:47:08Z",
+   "bytes": 494026,
+   "sha256": "34ced861cefa711a5718fb6807a41b590237b31342f2c1ee4109b0e7779966cc",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26844.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26844.json",
+   "fetched": "2026-12-05T02:48:47Z",
+   "bytes": 186362,
+   "sha256": "856f5ab3ec83b24cd47e374e63c17a1fba0103567f33686d67d0270e51a123bf",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26844.html": {
+   "url": "https://www.wikidata.org/wiki/Q26844",
+   "fetched": "2026-12-06T15:47:18Z",
+   "bytes": 686109,
+   "sha256": "758393e5e7b605d5d3c15a7c1b1d8b8f09e99bf727248cf38da023caf4463fe0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

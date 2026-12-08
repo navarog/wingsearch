@@ -1087,6 +1087,447 @@
     "nest1",
     "range2"
    ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "India, Sri Lanka (the book’s Ceylon), Myanmar (its Burma) and Afghanistan are filled whole, though of Afghanistan the book names only the hills, and though the book adds that to the southward the bird is of rare occurrence. “About this map” lists what is not drawn.",
+   "key_sha256": "a8162a9f0ed02474a7d53a285f4848d449f3fe474e43ec98627bb3eab22b1591",
+   "note": "The book names \"India, Ceylon, or Burma\" and \"the hills of Afghanistan\", and says \"to the southward is of rare occurrence\". The line says all of this, including that only the hills of Afghanistan are named, and claims nothing more.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The book names “and even in Australia”, and the map does not draw it: a far land that the book names by itself, with “even”; the page does not fill a far land for an old book’s words alone.",
+   "key_sha256": "1d7ae88ebe258a635d2a740504a468d704d0ea6fc4e90ef91a5ba05d4bed31b0",
+   "note": "The book says \"and even in Australia\" right after \"the greater part of the Old World\", and the map's account lists it as named but not drawn. The note matches both.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "Filled from a book of 1895, but for Europe and Africa (Wikipedia’s). Europe is filled whole; the second line below names Iceland and the Faroe Islands for vagrants. The rest of Asia, named in the first line below, is not drawn. The book also finds the bird “even in Australia”; Australia is not filled, and no line below names it.",
+   "key_sha256": "f5876f29ac3867f37f7d409a40c80a1865da9e408fc3b9b28136c32d236f212b",
+   "note": "Europe and Africa rest on Wikipedia's sentences and the rest on the 1895 book. The vagrant line names Iceland and the Faroe Islands, the first line names Asia, and no line below names Australia.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "951",
+   "verdict": "doubt",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in almost any part of India, Ceylon, or Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "87f2b7f04cbeca8f0c6453ba4f941d2618b765b2857d90c9780cbb30371fe7ab",
+   "note": "Ceylon is the older name for Sri Lanka, and the book says the bird \"may be found\" there from July to April. But the same sentence adds \"to the southward is of rare occurrence\", which may cover Ceylon and come close to the rule's 'only a straggler' exclusion.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "951",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "ec2ca090219c9ca38ca995866ad47a18d8e200842b4df0a597226970b6d84c32",
+   "note": "The title stands over the map's lives, breeds and winters areas and the range lines (\"widespread summer migrant […]\", the vagrants). As a plain heading for the range it claims nothing beyond them.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "range1",
+    "range1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "range3",
+    "range1",
+    "range2",
+    "nest1",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "which",
+   "kind": "say",
+   "round": "952",
+   "verdict": "true",
+   "line": "India, Sri Lanka (the book’s Ceylon), Myanmar (its Burma) and Afghanistan are filled whole, though of Afghanistan the book names only the hills, and though the book adds that to the southward the bird is of rare occurrence. “About this map” lists what is not drawn.",
+   "key_sha256": "8eb04b26a70451f0bd4edec0fc47fa367105f20c338cf6a347f387391f2f4267",
+   "note": "The book says the bird 'may be found in almost any part of India, Ceylon, or Burma, but to the southward is of rare occurrence' and is 'common throughout … the hills of Afghanistan'. The line gives the fills as the legend shows them and keeps both the hills-only limit and the southward hedge.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "952",
+   "verdict": "true",
+   "line": "Filled from a book of 1895, but for Europe and Africa (Wikipedia’s). Europe is filled whole; the second line below names Iceland and the Faroe Islands for vagrants. The rest of Asia, named in the first line below, is not drawn. The book also finds the bird “even in Australia”; Australia is not filled, and no line below names it.",
+   "key_sha256": "795df2ec26ecb6b5d70e7028e0f0fcc0a2a76fe69a0d583c4b6f702a917466fc",
+   "note": "The legend fills Europe and Africa from Wikipedia and the rest from the 1895 book. The second line below names Iceland and the Faroe Islands as vagrant places, the first names Asia, and no line below names Australia, which the book has as 'and even in Australia'.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "nest1",
+    "range1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "952",
+   "verdict": "doubt",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “may be found in almost any part of India, Ceylon, or Burma, but to the southward is of rare occurrence”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8fd6252c64ecd8049a81db797cffb801713d20cc0bb3e53e5d9eb5e15c6189bb",
+   "note": "Ceylon is the older name of Sri Lanka and the book says the bird 'may be found' there. But the same sentence adds 'to the southward is of rare occurrence', which may well cover Ceylon, and the rule does not fill a place where the bird is only a straggler.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "952",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "f960891523ae7af59d7fa66b1451c7d91a2d704695e6526274f9528a7a3bc411",
+   "note": "A plain section title over the map, its legend and the range lines (found in India, Ceylon and Burma, breeding in Europe, wintering in Africa, vagrants). It claims nothing beyond them.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "nest1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "range1",
+    "range1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "range3",
+    "range1",
+    "range2",
+    "nest1",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "which",
+   "kind": "say",
+   "round": "953",
+   "verdict": "true",
+   "line": "India, Sri Lanka (the book’s Ceylon), Myanmar (its Burma) and Afghanistan are filled whole, though of Afghanistan the book names only the hills, and though the book adds that to the southward the bird is of rare occurrence. “About this map” lists what is not drawn.",
+   "key_sha256": "831d48c79d057990a53da8d7a2ede5272f776468af18b841ec06e3b73d3fb8d3",
+   "note": "The book says the bird \"may be found in almost any part of India, Ceylon, or Burma, but to the southward is of rare occurrence\" and names only \"the hills of Afghanistan\". The line keeps both limits and says the four lands are filled whole, as the legend shows.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "953",
+   "verdict": "true",
+   "line": "Filled from a book of 1895, but for Europe and Africa (Wikipedia’s). Europe is filled whole; the second line below names Iceland and the Faroe Islands for vagrants. The rest of Asia, named in the first line below, is not drawn. The book also finds the bird “even in Australia”; Australia is not filled, and no line below names it.",
+   "key_sha256": "1c27a02b2e3810ff85d739d79e55c23caaca33c4f330dbc4e2e93139ab7faa7e",
+   "note": "The legend fills Europe and Africa from Wikipedia's words and the rest from Blanford 1895. The page's vagrant line names Iceland and the Faroe Islands, its first line names Asia, which is not filled, and the book's \"even in Australia\" is listed as not drawn and named in no line on the page.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "nest1",
+    "range1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "953",
+   "verdict": "doubt",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The Cuckoo, in the months from July to April, may be found in almost any part of India, Ceylon, or Burma, but to the southward is of rare occurrence”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "60ec85983b252d25c044c7f8a897f7baddb5a9423e37c40569409de1daade316",
+   "note": "The book names Ceylon among the lands where the bird \"may be found\", but adds \"to the southward is of rare occurrence\". Ceylon may well lie in that rare south, and the page's rule leaves out a place where the bird is only a straggler, so it is unclear the words carry a whole-area \"Lives\" fill.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "953",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "4b7c3a5dc69dbdf0d1dd2c6bd8c2a4b81ceaaadc66a3bfb726a1300847083d3f",
+   "note": "The title stands over the book's and Wikipedia's words on where the bird is found, breeds, winters and strays (\"may be found in almost any part of India…\", \"summer migrant to […]\"). It claims nothing more than they say.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "nest1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "range1",
+    "range1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "range3",
+    "range1",
+    "range2",
+    "nest1",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "which",
+   "kind": "say",
+   "round": "954",
+   "verdict": "true",
+   "line": "India, Myanmar (the book’s Burma) and Afghanistan are filled whole, though of Afghanistan the book names only the hills. Sri Lanka (its Ceylon) is left plain, since the book’s “to the southward is of rare occurrence” can be read of it. “About this map” lists what else is not drawn.",
+   "key_sha256": "c89b1b989e42a544f32eb1ef91a2e85a5b58eba5154049c25a2290a079acc7b2",
+   "note": "The book says it \"may be found in almost any part of India, Ceylon, or Burma\" and is \"common throughout … the hills of Afghanistan\", which carries Lives for India, Myanmar and Afghanistan. That it means only parts of these lands is no fault under the rule, and the line says so for Afghanistan. Leaving Ceylon plain claims nothing the book does not say, and the line hedges its reason (\"can be read of it\").",
+   "rests_on": [
+    "range1",
+    "range2",
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "954",
+   "verdict": "true",
+   "line": "Filled from a book of 1895, but for Europe and Africa (Wikipedia’s). Europe is filled whole; the second line below names Iceland and the Faroe Islands for vagrants. The rest of Asia, named in the first line below, is not drawn. The book also finds the bird “even in Australia”; Australia is not filled, and no line below names it.",
+   "key_sha256": "b2daa42c8ea83f04ef3b68a7de2f65a537538f498e27ea5bb90c7809a2427150",
+   "note": "Europe and Africa rest on Wikipedia's \"breeding in Europe\" and \"winters in Africa\"; the rest is filled from the 1895 book. The second line below names Iceland and the Faroe Islands as vagrants, and the first names Asia. No line below names Australia, though the book's \"even in Australia\" does.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "954",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "005beb1c3a0d4e4f95385c40438ef419a4ecd28e89d2c6f9c198c38637b973cd",
+   "note": "Everything under the title is about range: where the bird is found, breeds and winters, its vagrant records, and its open-land habitat. \"Where it lives\" claims nothing beyond these.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "range2",
+    "range1",
+    "range1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "range3",
+    "range1",
+    "range2",
+    "nest1",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler",
+   "key_sha256": "a58289f20ca4427be14ea987d44f86f101cc4d63c981413d95d2cd8df4f9cc35",
+   "note": "The line reports the owner's ruling; it does not misstate the book. The book's words \"to the southward is of rare occurrence\" call the bird rare, not a straggler, which is what the ruling speaks of.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "India, Myanmar (the book’s Burma) and Afghanistan are filled whole, though of Afghanistan the book names only the hills. Sri Lanka (its Ceylon) is filled whole too, though the book’s “to the southward is of rare occurrence” can be read of it. “About this map” lists what else is not drawn.",
+   "key_sha256": "49472afd319829296e3269c4b0580737539373cf5de223c554a40b5eec4a260a",
+   "note": "The book names \"the hills of Afghanistan\" only, and its \"to the southward is of rare occurrence\" can be read of Ceylon; the line says both. The map's own description lists \"Named in the book, not drawn\", which bears out the pointer to \"About this map\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "Filled from a book of 1895, but for Europe and Africa (Wikipedia’s). Europe is filled whole; the second line below names Iceland and the Faroe Islands for vagrants. The rest of Asia, named in the first line below, is not drawn. The book also finds the bird “even in Australia”; Australia is not filled, and no line below names it.",
+   "key_sha256": "c66e2a21be3e6e318d9681a86c2e3b54d1f68b981730cc48d370de7e8b8189b1",
+   "note": "Europe and Africa come from Wikipedia and the rest from the 1895 book. The second line below names Iceland and the Faroe Islands as vagrant places, and the first line names Asia, which is not drawn. The book's \"even in Australia\" is not filled, and no line below names Australia.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range2",
+    "range1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in almost any part of India, Ceylon, or Burma, but to the southward is of rare occurrence”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "47a29a75def999de720ba390da5c23832aef0dac4de19dd2523ab5ec98c0e311",
+   "note": "Ceylon is the older name of Sri Lanka. \"may be found in almost any part of … Ceylon\" says the bird is found there, which fits Lives. The hedge \"to the southward is of rare occurrence\" is covered by the ruling that a land a book calls rare is filled.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cuculus canorus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "961",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "5863c7ff163cdcb2ad14283b13da257b3791cd24294cad1c4d0b67e71303b8e9",
+   "note": "The title stands over where the bird lives, breeds and winters, from the book and from Wikipedia. The vagrant line under it says plainly that those birds \"strayed\", so the title claims nothing more than its grounds.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range2",
+    "nest1",
+    "wp:Lifespan_and_demography/p1/s2",
+    "wp:lead/p2/s1",
+    "range1",
+    "range1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "range3",
+    "range1",
+    "range2",
+    "nest1",
+    "range3",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest1",
+    "range2"
+   ]
   }
  ]
 }

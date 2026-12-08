@@ -1,0 +1,934 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This kingfisher can often be met far from any water. There it eats prey of many kinds: crabs, small rodents, amphibians, small reptiles, even birds.",
+   "key_sha256": "c25b2cffca78105b963b7872addaab5497b3415b543a672f96f75796cdcb1e1a",
+   "note": "The line keeps \"can often be […]\" and \"a wide range […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says its habits are very different from those of two other Indian kingfishers: it does catch fish by plunging after them, but only occasionally, and rarely.",
+   "key_sha256": "2f0353f60719d8635512b1b6c395108c9256479f1eb05ce911a9e63415a4ddcf",
+   "note": "The grounds say \"its habits are very different from those of the other two Kingfishers\" (Alcedo ispida and Ceryle varia, both called Indian birds) and \"occasionally, but rarely, catches fish by plunging after them\". The source is Blanford's Fauna of British India, a book of 1895.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the 1895 book it lives chiefly on insects and small lizards, and sometimes on mice or land-crabs.",
+   "key_sha256": "eb19db8081f6e24673395b50afb78d1c7431e3a26fd43f364e8dec8fb48ad468",
+   "note": "The line repeats \"it lives chiefly on insects and small lizards, and sometimes on mice or land-crabs\" with its hedges. The source is the 1895 book.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In south Asia people see it often: it sits out in the open inside its territory, on a wire or some other exposed perch.",
+   "key_sha256": "dce73af507d310e92d2eebe7d9187c82f5939e6392a09afcc1abf59d2bdb4bde",
+   "note": "The grounds say \"perches conspicuously on […]\".",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of the bird: 27–28 cm",
+   "key_sha256": "a87ca3e2db4b172b88cf3afc217a7db4e6f87e6da5aec4c57042309971c29214",
+   "note": "The grounds say \"27–28 cm […]\" of the bird.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "tunnel",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a nest tunnel: 50 cm",
+   "key_sha256": "a77dbf900c993017d0a2383ed64ecff54112040809012c6cb5b1b1d756a21f84",
+   "note": "The grounds say \"The nest is […]...\". The line gives that figure and leaves out the noted 3-foot tunnel, which is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s back, tail and wings are bright blue. Head, shoulders and flanks are chestnut, and so is the lower belly; the breast and throat are white.",
+   "key_sha256": "47f054c33ead6f0c60030ffc44269ccd6bcdf13db89afc45fd1caa803dc8bd89",
+   "note": "The grounds say \"adult has a […]\" and \"head, shoulders, flanks […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike. A young bird looks like a grown one, only duller.",
+   "key_sha256": "642d129cbcb356611152f72877aceafe02d605c7da8c5b6734878bb8b240372c",
+   "note": "The grounds say \"Sexes are similar […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The big bill is bright red, and so are the legs.",
+   "key_sha256": "b6cada6d104c55f489205cc4d9a9ee959d3b7bf83edec3b2aa782f3d5047de17",
+   "note": "The grounds say \"The large bill […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it flies, large patches of white show on its blue and black wings.",
+   "key_sha256": "39f3b7a0c4ecb717071c5c143d08c2cbdb10b9b15c8ee496c3f271e52705ed4d",
+   "note": "The grounds say \"In flight, large […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies fast and straight, and its short, rounded wings whirr.",
+   "key_sha256": "65fe84585585edfb750caa7dbe593d617093798be7bc6cf103ef2cb576853e2a",
+   "note": "The line restates \"rapid and direct […]\" in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it hunts is mainly this: big crustaceans, earthworms, insects, lizards, snakes, rodents, frogs and fish.",
+   "key_sha256": "6baea8a159fc943e606c339e6a418a2a1099f1c9463a733abf9f2bfc5fdca044",
+   "note": "The line keeps the hedge \"mainly hunts\" and the same eight prey kinds: \"large crustaceans, insects […]\". Only the order is changed.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young get mostly invertebrates to eat: animals without a backbone.",
+   "key_sha256": "83e7b4808a4962a7fc71a569c5d9d0a992f4eb77fa17dd28358e2b547a9c5e64",
+   "note": "\"fed mostly on invertebrates\" keeps its hedge as \"mostly\". The added gloss only explains the word and adds nothing.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–7 eggs",
+   "key_sha256": "a8bf5bd7c1bbfd12306891f8ea0d4b67264a33d0f6f9dbf8cd896efd1d735355",
+   "note": "\"A single clutch […] ... eggs is typical\" carries \"usually 4–7 eggs\": the number, the span and the hedge match.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs: time to hatch: 20–22 days",
+   "key_sha256": "b781cf36f6da31e493751059e5b80298cb4b0096299b92d5be426e3b1ad80c09",
+   "note": "\"The eggs take […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks: time to fledge: 19 days",
+   "key_sha256": "030543f432932d2c200f4e775bbd45414e638f1f8222166d3bbbc72c1874a6af",
+   "note": "\"the chicks fledge […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a tunnel dug in a bank of earth. To begin, both birds fly into a suitable wall of mud, until there is a dent that gives them a hold to perch on. Then they perch and dig on with their bills.",
+   "key_sha256": "ace2126538bf89a0c3cbbed5d68460a1b8193d505b5249e7b89c3ada670ec52a",
+   "note": "The line follows \"a tunnel ... in an earth bank\", \"both birds flying […]\" and \"perch and continue […]\". It leaves out the tunnel length, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book finds the burrow generally in the bank of a stream or tank, sometimes in a well or on a cliff.",
+   "key_sha256": "0f6f53f24e470f910ffbe7b0a1dce0286a8d18746f60b0e940dce60cc957c331",
+   "note": "Blanford's Fauna of British India, 1895, says the burrow \"is generally made in the bank of a stream or tank, sometimes in a well, or on a cliff\". The hedges and the year both match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book has the white, rounded eggs lie in a chamber at the end of the burrow.",
+   "key_sha256": "a616b1c5746e480822077cbacb51c4a4e32d0a311e0b004abe3901a151687ada",
+   "note": "The 1895 book has \"white rounded eggs in a chamber at the end of the usual burrow\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding starts as the monsoon sets in. The 1895 book has it breed from March to July.",
+   "key_sha256": "82ac84088e82a816b1359f02fc83dbe07ed578e0f0765d1aca6e320917863f6b",
+   "note": "\"begins breeding at […]\" carries the first sentence. The 1895 book's \"breeds from March to July\" carries the second, which is credited to the right book and year.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it calls loudly in the morning from a perch that stands out, such as a wire or the top of a building in a town.",
+   "key_sha256": "83a10895f9c4117783a8c569be45d3228e29598e738848a9d82acc1f07100af4",
+   "note": "The grounds say \"call loudly in […]\". The line matches this and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "disp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its courtship display it flicks its wings stiffly open for one or two seconds, so that the white “mirrors” on the wings show.",
+   "key_sha256": "eabb7336cdf4166b3ecb2923b75af42fb6a88e490532fcd667c71b3e6ef9a4d4",
+   "note": "The grounds say \"in its courtship […]\". \"One or two seconds\" is the same span.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "disp1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also lifts its bill high and shows its white throat and front.",
+   "key_sha256": "e580a5a7d9ba8341626216fe34c0708dcc5334f3b16f4091fd454bf1b78a7e2d",
+   "note": "The grounds say \"raise their bill […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female’s call of invitation is fast and long drawn out, and written “kit-kit-kit”.",
+   "key_sha256": "07a4ad67c30fa0d8f69285280ac31db3dee45c6d5ce80a443405860d5051e3af",
+   "note": "The grounds say \"The female in […]\". \"Fast and long drawn out\" is a plain rendering of \"rapid and prolonged\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book tells of a screaming cry, given almost always in flight.",
+   "key_sha256": "1a20a488f0af65279296117bca7c4b9e5b8742e62062ef6c2d3cbefbed0e4248",
+   "note": "The grounds say \"screaming cry, almost always uttered during flight\" and cite Blanford's Fauna of British India, 1895. The year, the kind of source and the hedge \"almost always\" are all kept.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is filled whole, though the 1895 book leaves out the Himalayas but for a moderate height in the west. Burma is drawn as Myanmar, Ceylon as Sri Lanka and Persia as Iran. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "0f90ce80bbcfd335dcec8802f7f1d21e4f22ba229ff110ab4eae7f13bfba2a25",
+   "note": "The legend maps Burma, Ceylon and Persia to Myanmar, Sri Lanka and Iran. The book's \"except in the Himalayas, into which this species only penetrates up to a moderate elevation to the westward\" is stated honestly. The not-drawn list matches \"Named in the book, not drawn\".",
+   "rests_on": [
+    "dist",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found widely in Asia. Its range starts at the Sinai, runs eastward across the Indian subcontinent, and reaches China and Indonesia.",
+   "key_sha256": "98c5fc7c37770de2c8c3db82ace0993fbf1c72aba93974e9282f65e2d8560504",
+   "note": "The grounds say \"widely distributed in […]\". The line matches this.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over much of that range it stays all year, though some populations may move short distances.",
+   "key_sha256": "b160dc57e4b2b288d9d60d399f9f652ef2cdfc64c31597c2855e7e84e777ff32",
+   "note": "The grounds say \"a resident over […]\". The hedges \"much of\", \"some\" and \"may\" are all kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common bird of many kinds of country, mostly open land on the plains where there are wires, trees or other things to perch on.",
+   "key_sha256": "212c415351858eedfd9477ce14fb2897fd0d73de287e1f8dbf47caa1a69a360e",
+   "note": "The grounds say \"a common species […]\". The hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has also been seen in the Himalayas at 7500 feet. An 1895 book says it enters those mountains only up to a moderate height, towards the west.",
+   "key_sha256": "35d9c43f82be573b4f0494fd0923adc9ce03b37e881ffb381d0cd0d9609130df",
+   "note": "The grounds say \"has been seen […]\", and the 1895 Blanford book says \"only penetrates up to a moderate elevation to the westward\". Both parts of the line are faithful.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "dist"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is spread widely, and its populations are under no threat.",
+   "key_sha256": "4a7597e555c174936cc92efc60c0332e75c5cdb16decc69244674274e85de20f",
+   "note": "The ground says \"widespread and populations […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is growing.",
+   "key_sha256": "79e0dd1701ac08fde8be2975be61bb174056af8107402c1f457d3e8c14d821fc",
+   "note": "The ground says \"The range of […]\". \"Growing\" is a plain rewording.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People of the 1800s hunted these birds: the bright feathers went onto hats as decoration.",
+   "key_sha256": "b782721fec90894a41dd5106a5f695a5406814b07e4149271dc2258e1f4c6ec8",
+   "note": "The ground says \"In the 1800 […]\". The line adds nothing beyond this.",
+   "rests_on": [
+    "wp:Mortality/p2/s1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At night, lights have sometimes been seen to draw these birds in, most of all in the monsoon season, which suggests that the species is partly migratory.",
+   "key_sha256": "5aed815c029d33eea824a06c8ca4424987c47e576a59826dbe8b32e5d229b937",
+   "note": "The line keeps the hedges \"sometimes\" and \"especially during the […]\". It also keeps \"suggesting that they […]\".",
+   "rests_on": [
+    "wp:Movements/p1/s1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of captive birds it is noted that they bathe regularly, yet rarely drink water.",
+   "key_sha256": "4bbe739032e589a3b02d2746d317589fe98c837d13bb63e5940ba27344ba2532",
+   "note": "The ground says \"In captivity... rarely drinks water […]\". The line is faithful to it.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest tunnels have been recorded in a haystack, too.",
+   "key_sha256": "d50ba52184c9a744fff8fca1d12a3808c8153a3574d885c07a5d91af19d40c6e",
+   "note": "The ground says \"Nest tunnels in […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book adds that in Cachar one observer described this bird as building a rough nest of moss among rocks or large stones.",
+   "key_sha256": "a8fd2d9f27c827a17b408fc24f64f647567a55d5daa44848034a3a42b9fbdf6d",
+   "note": "Blanford's Fauna of British India, 1895, p. 133, says that in Cachar E. C. Stuart Baker described \"a roughly constructed nest of moss amongst rocks or large stones\". Calling him \"one observer\" is fair.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the white-breasted kingfisher. An 1895 book heads its account “The White-breasted Kingfisher”.",
+   "key_sha256": "ca664a0250a752baf31627e5fdf73ea273391c0964f4a4037525617222145474",
+   "note": "Wikipedia gives \"also known as […]\". Blanford's 1895 account is headed \"The White-breasted Kingfisher\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described it formally for the first time in 1758, under the name Alcedo smyrnensis.",
+   "key_sha256": "c0722163c67a3ae79e10f899bbed021809e43061a79ac5fe73952a2bef2eecad",
+   "note": "The grounds say \"first formally described […]\". They also say \"He coined the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Smyrnensis is a word made from Smyrna, the name of a city that is İzmir today and lies in Turkey.",
+   "key_sha256": "6ce62a3fcb2d9d454344f3cee7b71234aefbcf2d7b3de6f0c192f3e8bc041bf7",
+   "note": "The ground says \"an adjective for […] Smyrna (now İzmir […]\". \"A word made from Smyrna\" is a fair plain rewording.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Linnaeus cited a book of 1738 by Eleazar Albin, which described the “Smirna Kingfisher” and showed it on a plate. The bird Albin had was kept in alcohol. William Sherard, a botanist, had collected it; he was Britain’s Consul at Smyrna from 1703 to 1716.",
+   "key_sha256": "f475e29a95faa104a96af287c2b63755b37512f425bf48c82c2a28c139b80e85",
+   "note": "Matches 'Natural History of […]\"'. It also matches 'preserved in alcohol … collected by the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Local names include kilkila in Hindi, vichuli in Tamil, ponman in Malayalam and pilihuduwa in Sinhalese.",
+   "key_sha256": "23332315e7e3241fff6778443af1385bcfb30826f4cafb5786b155e8cee24763",
+   "note": "Each name is in the list: 'Hindi: kilkila', 'Tamil: vichuli', 'Malayalam: ponman', 'Sinhalese: pilihuduwa'. Leaving the others out is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, Halcyon, was introduced in 1821 by William Swainson. In Greek mythology Halcyon is a bird’s name, generally linked with the kingfisher.",
+   "key_sha256": "255b30f7d822a19804648ce24905aa8ef39c4b3b5bfb36ef7a7db0002f449eb2",
+   "note": "Matches 'introduced by … William Swainson in 1821' and 'a name for […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “White-throated kingfisher”, the revision of 18 November 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q735158, as it stood on 5 December 2026: no mass. Blanford, 1895, pp. 132–133, in the passages held for this page: none.",
+   "key_sha256": "8eed86a5736b902143ec2a13d2dc1f9ed38111af5e49b5a9362791dc5311eb95",
+   "note": "No sentence, list, caption or box row of the article gives a weight. The Wikidata statements have no P2067 mass, and the book passages give no weight."
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-throated kingfisher”, the revision of 18 November 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q735158, as it stood on 5 December 2026: no wingspan. Blanford, 1895, pp. 132–133, in the passages held for this page: the only measure of a wing is “wing 4·7”; no spread of the wings is given.",
+   "key_sha256": "55c7d8162ac7b4a4ee116eb1806d60dc833b18008cbba5dbc4eefd4f27afe6e6",
+   "note": "Neither the article nor Wikidata gives a wingspan. The book's only wing measure is 'wing 4·7' in [size1], as the line says."
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article also notes one nest whose tunnel was 3 feet long.",
+   "key_sha256": "2d6c970646176b24f7cfdc1608dce860d3084c266d98bba74494f47b6f31fde3",
+   "note": "Matches '50 cm long […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a rat for “rodents”, a frog for “amphibians” and a snake for “reptiles”. The four words are Wikipedia’s.",
+   "key_sha256": "99bc7d877e136bc1337750b4189ea82bccfd134e649a1e4e9c85218e47a601a1",
+   "note": "'insects' and 'rodents' are in the Feeding sentence, and 'reptiles' and 'amphibians' are in lead s3. The readers' descriptions of the pictures fit beetle, rat (or mouse), frog and snake.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s2",
+    "wp:Feeding_and_diet/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “except in the Himalayas”, and the map does not draw it: a range of mountains, where the book has the bird only up to a moderate height in the west; no area of the map’s set has that name.",
+   "key_sha256": "cc434b3369503cc2adc6d50eecd0af3d540842135333f3e9db1101ba109d9673",
+   "note": "Matches 'except in the Himalayas, into which this species only penetrates up to a moderate elevation to the westward'. A range of mountains is no area of the map's set.",
+   "rests_on": [
+    "dist"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Malay Peninsula, Cochin China”, and the map does not draw it: no area of the map’s set has either name.",
+   "key_sha256": "51967e47ccd920cf0a24b289da0dad4bc4764691a415c0d0dea56263db99da00",
+   "note": "The book does name 'the Malay Peninsula, Cochin China'. The set of map names is not among the grounds, but neither is the name of a present-day country.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Southern China”, and the map does not draw it: a limit (“to”): the book says how far the range runs that way.",
+   "key_sha256": "6f03cc46fe8e90486853b438114a09042aa3d128d0c172262520fc8d4b8d9052",
+   "note": "The book's words are 'ranges throughout … &c., to Southern China'. 'To' here marks a limit of the range.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Baluchistan”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "ab16e3517aa516ea4201101b9b51bd01fdca0e2894fb40166ee1658643d70356",
+   "note": "The book says the bird ranges \"through Persia and Baluchistan\". Baluchistan is a region, not an area name the map can fill, so it is rightly left undrawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Asia Minor and Cyprus”, and the map does not draw it: a limit (“to”): the book says how far west the range runs.",
+   "key_sha256": "e6f843392bbfdabb86392f3b46fe455c77672e95e79b5149f509500a410008f2",
+   "note": "\"westwards ... to Asia Minor and Cyprus\" is a limit that marks how far west the range runs. Under the rule a limit is not filled.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "India, Myanmar, Sri Lanka and Iran are filled from a book of 1895. China is added for a sentence of Wikipedia’s, which names it as an end of the range. The Sinai and Indonesia, named in the first line below, are not drawn; nor is the Indian subcontinent as a whole.",
+   "key_sha256": "258dc9a4a1136dd3e3508d1d69e1463051b6b57ea6f2449ab4aadbc4391c0c96",
+   "note": "The map lists India, Myanmar, Sri Lanka and Iran from the 1895 book, and China from Wikipedia's \"to China\". The Sinai, Indonesia and \"the Indian subcontinent\" from that sentence are not among the fills.",
+   "rests_on": [
+    "dist",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Throughout India, Burma, and Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "13fb46bc8006f43744670c6208881cdae38bc7de284305c62b5780e745ff8355",
+   "note": "\"Throughout India\" says the bird is found there. The Himalayan exception covers only part of India, which the rule allows.",
+   "rests_on": [
+    "dist"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Throughout India, Burma, and Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b81536e11a1db6090b1af4499e37383889af6b2ed41c191ea876b9de354fcf9d",
+   "note": "\"Throughout ... Burma\": Burma is the older name of Myanmar, and the book says the bird is found throughout it.",
+   "rests_on": [
+    "dist"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Throughout India, Burma, and Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "936146c703dc6a7be38a9406ee25ac30cbd97bb8e98456b3ed53cc6702bb2ed9",
+   "note": "\"Throughout ... Ceylon\": Ceylon is the older name of Sri Lanka, and the book says the bird is found there.",
+   "rests_on": [
+    "dist"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8b93c84fc2dee98ecf7b63504b877e6f0e4a95d6c31bf632d453473a73bafc78",
+   "note": "\"it ranges ... westwards through Persia\": Persia is the older name of Iran, and \"ranges through\" says the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” is filled and listed under “Lives”, for these words of Wikipedia’s: “China”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "98940a6ea4968aaa111bf76f203ce056707e40d1ee203564cec675e96a91e564",
+   "note": "\"widely distributed in […]\" names China as the end of the range, which is the clause the page says it fills by. The sentence does not say which part of China is meant.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "10e586ca8f1e47fe4813981537e35b922a4c32a84cb475e961a627a6befa8867",
+   "note": "The sentence speaks of a split by the IUCN […] in 2014, not of a Red List status. 2014 is not newer than 2021.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c93af9f87031bb4c4b0d0f41b98dc44d1113f21a540a835bc260a57226482fc6",
+   "note": "\"populations are not threatened\" names no other Red List status and gives no year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A kingfisher often far from water",
+   "key_sha256": "7b0e74a1fc73c645232f9f116489a32108aa4d324325c050a663a4330ad1afe7",
+   "note": "The source says \"It can often […]\", so the title keeps the hedge \"often\" and claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "food1",
+    "food1",
+    "wp:Feeding_and_diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Size and look",
+   "key_sha256": "c52353cf71153515103b3aabe976dc2fa2c52b675df10bf1d0a56e9f184fb9fa",
+   "note": "Under \"Size and look\" stands the figure \"50 cm\", which the source gives for the nest tunnel (\"a tunnel (50 […] ...)\"), not for the bird. The title can be read as saying the bird measures 50 cm. The rest (27–28 cm length, plumage, bill, flight) fits the title.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Breeding/p1/s6",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says:",
+   "key_sha256": "b1f76e9852d622fd65146294aa2c4f2e8577c217cadb2e77ad8134aee7f4ba0d",
+   "note": "The quoted words \"laying 4 to 7 white rounded eggs\" come from Blanford, The Fauna of British India: Birds, vol. III, 1895, which is a book of 1895.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a633652398d2463afa82e31062d98881ada3fb56a81e178c1406b1f3c1a20508",
+   "note": "What stands under the title is behaviour (morning calling from perches, courtship wing-flicks, raising the bill) and voice (\"kit-kit-kit\", the screaming cry). It claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "91cc44741566c94cdf5ead05ab45eae4511a008f80fe80abc5319d2be7006ccf",
+   "note": "What stands under the title is the bird's range (\"widely distributed in […]...\", the 1895 book's \"Throughout India, Burma, and Ceylon\"), its residency and its habitat. That is where it lives.",
+   "rests_on": [
+    "dist",
+    "range2",
+    "wp:lead/p1/s1",
+    "dist",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "dist",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "dist"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "181e9f94e5727e2840aee59f95d943a01f26c110c921ddd5851046f1dda571de",
+   "note": "The title stands over the length ('27–28 cm ... in length'), the plumage, bill and legs, and the look in flight. The line on rapid, direct flight is more about how it moves than how it looks, but the title claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Halcyon smyrnensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The bird’s own length",
+   "key_sha256": "37f8251a24fb38dd1d804fd78b69e0b2901bc70d13ce538ee9cf1d5ece92353a",
+   "note": "'This is a […]' gives the bird's own length, which is what the row's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  }
+ ]
+}

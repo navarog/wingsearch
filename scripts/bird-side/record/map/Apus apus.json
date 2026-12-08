@@ -1,0 +1,75 @@
+{
+ "bird": "Apus apus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Throughout Europe our Swift is abundant in summer",
+   "fact": "map5"
+  },
+  {
+   "area": "MAR",
+   "kind": "breeds",
+   "words": "Morocco and Algeria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DZA",
+   "kind": "breeds",
+   "words": "Morocco and Algeria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ISR",
+   "kind": "lives",
+   "words": "Israel, Lebanon and Syria, the Near East across Turkey",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LBN",
+   "kind": "lives",
+   "words": "Israel, Lebanon and Syria, the Near East across Turkey",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SYR",
+   "kind": "lives",
+   "words": "Israel, Lebanon and Syria, the Near East across Turkey",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Israel, Lebanon and Syria, the Near East across Turkey",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "up to 70° N. lat.",
+   "why": "a limit (“up to”): how far north in Scandinavia the book has the bird",
+   "fact": "nd5"
+  },
+  {
+   "words": "as far as Archangel",
+   "why": "a limit (“as far as”): how far in Russia the book has the bird",
+   "fact": "nd1"
+  },
+  {
+   "words": "In Asia it breeds to the north of the Western Himalayas; while on migration it visits the Punjab and has occurred in the Andaman Islands",
+   "why": "a part of a continent, told by a direction from a range of mountains, and the map draws whole areas; the Punjab is named for birds on migration, which the page takes for birds on their way; of the Andaman Islands the book says that the bird “has occurred” there, which the page takes for a straggler",
+   "fact": "nd2"
+  },
+  {
+   "words": "on migration it visits Madagascar and the extreme south of Africa, and is said to breed in Natal",
+   "why": "Madagascar and the far south of Africa are named for birds on migration, which the page takes for birds on their way, and the far south of Africa is a part of a continent, told by a direction; of Natal the book only passes on what is said (“is said to breed”)",
+   "fact": "nd3"
+  }
+ ]
+}

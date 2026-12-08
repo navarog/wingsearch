@@ -1,0 +1,64 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals as given. Second line is set in capitals and small capitals (large A, the rest small capitals) with an acute on the A and a diaeresis on the E of CHRYSÁËTUS; (Linnæus). has the æ ligature.",
+   "words": "THE GOLDEN EAGLE. Aquila chrysáëtus (Linnæus)."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The print divides breeding-/places at the line end, so the hyphen of 'breeding-places' stands at a line end and cannot be told apart from a dividing hyphen; all else agrees.",
+   "words": "Its present breeding-places are confined to the Highlands and to the islands off the western coast, where, owing to the protection afforded by many of the proprietors of deer-forests, its numbers have, to some extent, recovered from the destructiveness of grouse-preservers."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "It no longer, however, nests in the Orkneys, and has never been known to do so in the Shetlands."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "In Ireland a few pairs remain in the north and west, but their years are numbered."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "south-/ward divided at a line end in the print.",
+   "words": "The Golden Eagle inhabits the mountains as well as some of the forests of Europe, from Lapland to the Mediterranean; North Africa; Asia, as far east as the Amur and Southern Japan, and southward to the Himalayas; and also America north of lat. 35°; but it is unknown in Iceland or Greenland."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "The maximum of size appears to be attained in the lofty ranges of Central Asia and the Himalayas, but some American birds are very large."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest—placed on the ledge of a crag in mountainous regions, but often in a tree, and occasionally on the ground—is usually a large platform of sticks, lined with softer materials and the fresh tufts of Luzula sylvatica."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "some-/times divided at a line end in the print.",
+   "words": "The eggs, laid early in April, are 2 and sometimes 3 in number, while an exceptional instance of 4 was recorded by the late Sir J. W. P. Campbell-Orde."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Double curly quotes round Black Eagle, (comma inside) and single curly quotes round calves, as given.",
+   "words": "In Scotland the “Black Eagle,” as it is called (and some equivalent of that name prevails wherever the bird is known), feeds to a great extent upon mountain-hares, while on the Continent it eats marmots and similar animals; it also takes grouse and other birds, lambs, occasionally fawns and the ‘calves’ of red deer, and, when pressed by hunger, it does not refuse carrion."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "Its note is a shrill squeal, ending in an abrupt bark."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Length 32–36 in.; wing 24–27 in.; the female being decidedly larger than the male."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after 'in.'; that lies after the last word given.",
+   "words": "Length 32–36 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after 'in.'; that lies after the last word given.",
+   "words": "wing 24–27 in."
+  }
+ }
+}

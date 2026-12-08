@@ -1,0 +1,1106 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is a middle-sized blackbird whose head is yellow. The grown male’s head and breast are yellow; the rest of him is mainly black.",
+   "key_sha256": "43d225a1a1d52a56a7cc7dd3cf0a8965a1b70851a08524ce2f1c8b792546ec34",
+   "note": "Matches \"a medium-sized […]\"; the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown female is brown for the most part, and her throat and breast are a dull yellow.",
+   "key_sha256": "8fca30b040a6ba19e0c89e3b50908560f28f09f57a010efe75b8ac6d4bd8cce2",
+   "note": "Matches \"The adult female […]\"; \"for the most part\" keeps \"mainly\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it a fine large species, picked out by its yellow head among the several blackbirds that troop together in the West.",
+   "key_sha256": "f65f4370689fcac87a29708e681c560d1f958321a105e785f7f91f13904a6790",
+   "note": "Follows \"A fine large species, conspicuous by its yellow head among the several Blackbirds that troop together in the West\". The grounds show Coues's Key, 1903, a book.",
+   "rests_on": [
+    "known"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1903 book the male’s whole head, neck and breast are rich yellow, “orange in high feather”, but for a small black space round the eye and the bill.",
+   "key_sha256": "7c64af660118470032c5e41ae6493ea2c3cc0db13d527e92f9595237dc107c12",
+   "note": "Follows \"Black, including lores and small space around eye and bill; whole head otherwise, neck, and breast, rich yellow, orange in high feather\". Leaving out the lores, which lie between eye and bill, is an omission and not a fault.",
+   "rests_on": [
+    "male"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 21–26 cm",
+   "key_sha256": "2c0bfc74ae1a74b347a431f4d9af46fe0e967fd4b499627f57acf19e5f0bfcc9",
+   "note": "\"They measure 8.3 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 42–44 cm",
+   "key_sha256": "ba1deaade3371445678cd4c54c951cc9d19a58aab58c09ea582bfe3764f1728f",
+   "note": "\"with a wingspan […])\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 44–100 g",
+   "key_sha256": "4a4e38a7564aacba3b52a3042a78cb10c5ce1f197554cccf278f1565511b7694",
+   "note": "\"a weight of […])\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male has a white patch on the wing as well; sometimes it can be seen only when he flies. Grown birds have a pointed bill.",
+   "key_sha256": "e7104269a6bd09b21cc7dc7bd68f1034796ee04c10be18398ae1b3b928ba1d14",
+   "note": "Matches \"they have a […]\" and \"Adults have a […]\"; the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds, male or female, are brown, and their yellow is duller than a grown male’s. On a young male’s wing there are some white patches too.",
+   "key_sha256": "b8013f6ea91b7dfb2ab029e22834874e041da6a47e5311766930d2ebc83c5386",
+   "note": "Matches \"Immature members of […]\" and \"Immature males also […]\".",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in marshes, particularly among plants such as common reeds, bulrush and cattails.",
+   "key_sha256": "b51704e6beb68b9a48771e493e18712755871859e8c3a10dcd762c442ce60d3d",
+   "note": "Matches \"The breeding habitat... are marshes..., particularly in plants […]..., bulrush..., and common reeds\". Leaving out North America is an omission only.",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book found it generally, though irregularly, spread over the prairies. It flocked about ranches and settlements, and gathered in colonies to breed in marshy spots, sloughs and coulées.",
+   "key_sha256": "eedb8ed97b92fdb2a7ed28cd8cd6f0aded0155591d42e88c3aeda12a861c8ca5",
+   "note": "Matches \"Its distribution is general on the prairies, but irregular; it flocks about ranches and settlements, and collects in colonies to breed in marshy spots, sloughs, and coulées\" (Coues, 1903).",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds are what it eats for the greater part of the year. All through the summer months it eats insects.",
+   "key_sha256": "61762a12e6db2d04e01bab18b87881d244efdac49a46102bb93728ee3f7b59d3",
+   "note": "Matches \"eat seeds for […]\".",
+   "rests_on": [
+    "wp:Food/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It forages on the ground, in fields or in marshes, and sometimes catches insects in the air. It also flips stones over, and takes insects off the top of the water.",
+   "key_sha256": "7045aa19c199666efb1bdb8ff35822c1de3a63c59f63631933e472db791c90a5",
+   "note": "Matches \"forage in marshes […]\" and \"flipping over stones […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Food/p1/s2",
+    "wp:Food/p1/s4"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With the birds of the Northern Great Plains, sunflowers are fairly popular. A study pointed to a difference: more sunflower than grain for the males, the other way round for the females.",
+   "key_sha256": "087cf968b1add72813e21d757baeb4a53dd740fcf348b6e6c0dc467888fc1e85",
+   "note": "Keeps \"fairly popular\" and \"a study indicating\". The male and female preferences are given the right way round.",
+   "rests_on": [
+    "wp:Food/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female mainly feeds her newly hatched young on insects of the order Odonata, to which dragonflies and damselflies belong.",
+   "key_sha256": "b87c8dd0e8bc44a88aac3234ed9c0f2c56fb7ed43a13bf33de3dbaaeb17c1df5",
+   "note": "\"primarily\" is rendered as \"mainly\", and the order Odonata \"includes dragonflies and damselflies\".",
+   "rests_on": [
+    "wp:Food/p1/s6"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds the nest out of marsh plants and fastens it to them, above open water.",
+   "key_sha256": "04a44586f2a4fb8acbf95c78bc5db262cca740d9e535a2379f9bdb45b771b22b",
+   "note": "Matches \"built with and […]\".",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: a light but large nest with a thick brim, of dried reeds and grasses slung to growing ones, not far above the water; “5–6 inches in outside diameter, and about as deep”, and usually built late in May and in June.",
+   "key_sha256": "4dcf94765ca9256c4639afc27e3fa2a70a2071b6257ced9c4cf80d8f949f13cb",
+   "note": "Matches \"light but large thick-brimmed fabric of dried reeds and grasses, slung to growing ones, at no considerable elevation above the water\". The size quote and \"usually built late in May and in June\" are as the 1903 book gives them.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour, in the 1903 book: pale greyish-green, spotted with reddish and other browns and with neutral tints, but seldom scrawled.",
+   "key_sha256": "e768d270d34efcc8031cbb27b2a2cd5534f975bbeb59d7f9169a620e346c9134",
+   "note": "Matches \"pale grayish-green, spotted ... with reddish and other browns, and neutral tints, but seldom scrawled\" (1903). The comparisons to other genera are only left out.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male is very territorial while the birds breed and nest. Much of his time goes on chasing intruders off, or on displaying, perched on the stalks of reeds.",
+   "key_sha256": "bf8def1b24bf05f2272211dd82960746954a3da33f383ff4355350b7b443803c",
+   "note": "Matches \"During the breeding […]\".",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in colonies. Often the red-winged blackbird is a close neighbour in the same habitat.",
+   "key_sha256": "2aa83e888d4c6d956ae662043cea53a1b5c1490427054005094d28cb01046607",
+   "note": "Matches \"nest in colonies […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often migrates in huge flocks along with birds of other species. Outside the nesting period it often feeds in flocks as well, often with related species.",
+   "key_sha256": "8077ef3f6ed1346b3833e1579eac684259d60851ae4ca5c4d53494a469e81c5b",
+   "note": "Matches 'often migrate in […]' and 'Outside the nesting […]', and every 'often' is kept.",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p1/s2",
+    "wp:Food/p1/s7"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When they migrate, the males travel apart from the females.",
+   "key_sha256": "28c9a784d5661f391ee3cf5bf0c534bf3c1650f119a22ef0cbdeda77d262551d",
+   "note": "'When migrating, males […]' carries the line.",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "ahead",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring, males typically reach the marshes before females by: 2–3 weeks",
+   "key_sha256": "659644d0ab0040e3b2f58e41828d3abfe712b363c7b94031caf73113697780f1",
+   "note": "'Males typically arrive […]': the figure, the unit, 'typically' and 'spring' all match.",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males have been observed to sing songs of two kinds: the “buzz song” and the “accent song”.",
+   "key_sha256": "a80628c807efb872432870713de5c30c602df319d2e58e2bc4bed561f4cceeb0",
+   "note": "'have been observed […]\"' carries the line, and the hedge 'observed' is kept.",
+   "rests_on": [
+    "wp:Songs_and_calls/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The buzz song is much higher in pitch, and in the dense marshes it echoes less well; so it is typically for birds close by, and the accent song for birds farther off in the marshes.",
+   "key_sha256": "e64cdf99ffb2c7760d284e511f050efbc68024dc2eecc99365b964a57fd36e5b",
+   "note": "'much higher pitch… thus do not […]… further in the marshes' carries the line.",
+   "rests_on": [
+    "wp:Songs_and_calls/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the book says “Western U. S.”; for the western British Provinces the map fills Western Canada. Mexico is filled whole for “S. into Mexico”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "fa3d2edd4e18f6eed09698280cff4b7a666f8b68c9baef0e8151315d99108352",
+   "note": "The note gives the map's fills as the legend shows them (United States main part and Western Canada for 'Western U. S. and British Provinces', Mexico for 'S. into Mexico'). It openly says the fill is wider than the book's words, and the 'Named in the book, not drawn' list exists as stated.",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the marshes of North America, mainly westward of the Great Lakes.",
+   "key_sha256": "957677fc8bd2eea1dd9fb6808f91b89b7b2dbc97a692b795cf73d57bcf9339fe",
+   "note": "'marshes in North […])': the hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it migrates to the south-west of the United States and to Mexico.",
+   "key_sha256": "99127d0fecf7738be01c576271b852152051eccf0460a67c1b3fe9f87282cc62",
+   "note": "'migrate in the […]' carries the line.",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a vagrant it has reached western Europe, but extremely rarely; some of those records are suspected to be of birds that escaped from captivity.",
+   "key_sha256": "ca4d5b9b8d4629dad87a384bdf69d7995e6522ec8ae3e16291e861a534e26e1d",
+   "note": "'extremely rare vagrant […]': 'extremely', 'some' and 'suspected' are kept.",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States it is a permanent resident in two regions only: Arizona and California’s Lower Colorado River Valley, and the San Joaquin Valley.",
+   "key_sha256": "5bde1dad03d073da2d27e298c977115e238f51964240d1cf10d43888a8de1a81",
+   "note": "'The only regions […]' names exactly two regions, which carries 'two regions only'.",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically lives in wetlands, so the number of birds depends on the state those wetlands are in.",
+   "key_sha256": "9ba6040a7a16aa1b0e4513f43f270ab9cd9301d12987a961199a72b6f15071c0",
+   "note": "Matches 'typically reside in […]'. The hedge 'typically' is kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Herbicides and pesticides, drainage projects and other ways to protect crops affect how healthy wetlands are; in consequence the number of birds goes up and down.",
+   "key_sha256": "ac88692ae8ce5aebb5519c7536ec8b7511a9823b447b99833e12775a92f0a193",
+   "note": "Matches 'drainage projects, herbicides […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At present its numbers are stable, and over the long term they will likely stay so.",
+   "key_sha256": "92dd094b3edeceb25c00e52d1bad11351b2b6a9c0bcd18016a13bd6e76ff795c",
+   "note": "Matches 'Currently ... stable and will […]'. The hedge 'likely' is kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of prey occasionally hunt its flocks.",
+   "key_sha256": "ff4a39df95334114573ed6c21def836e00cca448b477ec3de6a0f3bd3effa7cf",
+   "note": "'Raptors occasionally prey […]'. 'Birds of prey' is a plainer word for raptors, and 'occasionally' is kept.",
+   "rests_on": [
+    "wp:Natural_threats/p2/s1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Media outlets reported a flock, migrating to Chihuahua in Mexico, that was seen to drop dead early in the morning of February 7, 2022. Experts thought it most likely that a predatory bird was chasing the flock, so that some birds flew into one another, into the ground and into buildings close by.",
+   "key_sha256": "a1ad4f199907c588173803e4006a5eab3d3935c9209c3f4dad0fa200bec11068",
+   "note": "The date, the place and 'media outlets reported' match. 'most likely ... a predatory bird ... chasing them, which […]' is rendered faithfully.",
+   "rests_on": [
+    "wp:Natural_threats/p2/s2",
+    "wp:Natural_threats/p2/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song sounds like a rusty hinge grating.",
+   "key_sha256": "a32cbbec9836341383563993d95211753b9d31277f7db63a74e9aae352b12758",
+   "note": "'This bird's song […]'.",
+   "rests_on": [
+    "wp:Songs_and_calls/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a flock forages in the uplands it takes a “rolling” formation: birds from the back of the flock fly forward and feed at the front.",
+   "key_sha256": "a124d1bb9b264c5974260d19c518a20569caca47b44dd92a1051d36f8d89878a",
+   "note": "'Foraging methods take […]'.",
+   "rests_on": [
+    "wp:Food/p1/s5"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Research suggests that a female chooses where to breed by how well that place did in earlier years: how many young there were for each breeding female.",
+   "key_sha256": "506917c50e62e7a100e8da8d4c4141c8f9f80ede28a6e2e46ac1bb62478e7b93",
+   "note": "'Research suggests that […]'. The hedge 'suggests' is kept.",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The scientific name is built from two words: xanthous, which is Greek for yellow, and cephalus, for head.",
+   "key_sha256": "7647d9c7fef8904a1a18f361d18dc50c411c4ceba5b0e8b8599f2e4d28d5f1e4",
+   "note": "'derives from the […]'. The line calls only xanthous Greek, as the source does.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other species belongs to its genus, Xanthocephalus.",
+   "key_sha256": "62d9687c979942c3d15d62fea12c2268e753aab94a488b9741643daf9d87ba53",
+   "note": "'It is the […]'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Xanthocephalus xanthocephalus says the same word twice. A 1903 book calls such a name a tautonym, and thinks it sad that the rules of the A. O. U. require it to be kept up, when there were so many names to choose from.",
+   "key_sha256": "89f83f1164571fa09bb492d5b67ab3b3942f29cc0d73da91ef69b4f4d2789897",
+   "note": "Coues 1903 says \"it is sad to think that the A. O. U. rules require us to perpetuate the tautonym above adopted\" and speaks of \"all these names to select from\". The name X. xanthocephalus repeats the word, as the first ground shows.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "tautonym",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s range. The two below are Wikidata’s weights of a grown male and a grown female: the male is the heavier.",
+   "key_sha256": "f16935eb587404503484b449fbc76163b46396533be4ee7764f79ceec2861707",
+   "note": "Wikipedia gives \"a weight of […])\". Wikidata gives adult weights of 89.3 g for the male and 49.7 g for the female, so the male is the heavier.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "8adaa4dfb6f544c6102346d7f9210d46ce39248ddc79461cda96549fa1228f44",
+   "note": "The picture under \"insects\" is a beetle, judged a stand-in. Both \"seeds\" and \"insects\" stand in Wikipedia's sentence \"These birds eat seeds ... and insects throughout […]\".",
+   "rests_on": [
+    "wp:Food/p1/s1",
+    "wp:Food/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to lat. 58°”, and the map does not draw it: a limit told by a line of latitude; the map draws whole areas and no such line.",
+   "key_sha256": "1769d9a1855ae4ea8a86ddc1380af431b89c90175efe17d0841482feb5d5c4b8",
+   "note": "\"N. to lat. 58°\" is a northern limit given by a line of latitude, not a named area, so the map cannot draw it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “E. regularly to Illinois, Iowa, Wisconsin, etc.”, and the map does not draw it: a limit (“E. … to”): the book says how far east it regularly goes; the three states lie inside the land already filled.",
+   "key_sha256": "ec705df3851ac3253006d98252e053b954e399a6826f88303843a09ff1d71ee8",
+   "note": "\"E. regularly to Illinois, Iowa, Wisconsin, etc.\" is an eastward limit. These states lie in \"United States (main part)\", which the map in note-8's grounds fills whole; note-4's own grounds do not show the map.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “casually to Ontario, Quebec, Pennsylvania, New York, New England, District of Columbia, S. Carolina, and Florida”, and the map does not draw it: the book says it comes to these lands only casually, as a straggler.",
+   "key_sha256": "c7d8c2f23060329c82b39eded313d9e66bc34b309b5731a9e958e8f553a98b9a",
+   "note": "The book says \"casually to ... Pennsylvania, New York, New England, District of Columbia, S. Carolina, and Florida\". But the map fills \"United States (main part)\" whole as Breeds, so these US lands are in fact filled, and \"the map does not draw it\" can mislead. Ontario and Quebec are rightly left out.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “accidentally to Cuba and Greenland”, and the map does not draw it: the book says it came there by accident, not that it lives there.",
+   "key_sha256": "a0db6758a0f83bb12de5db022f0cf9f4d0e9a1d0e51758dfde131cf95dfd3d33",
+   "note": "\"accidentally to Cuba and Greenland\" names only accidental visits, and neither land is filled on the map.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from New Mexico to Manitoba”, and the map does not draw it: the two ends of a stretch (“from … to …”); both lie inside the lands already filled.",
+   "key_sha256": "db203fa1b5e878d3d237faa574d106388b78fde71b759c0b0490c6a07ea4aab9",
+   "note": "\"I have myself found it breeding from New Mexico to Manitoba\" gives the ends of a stretch. New Mexico lies in the filled United States (main part) and Manitoba in the filled Western Canada, per the map grounds of note-8.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. The main part of the United States is filled whole, though the first line below has the bird breeding mainly westward of the Great Lakes. Mexico is “Lives”; the second line has the bird there in winter. Arizona and California are “All year” for a sentence of Wikipedia’s, which names two valleys there.",
+   "key_sha256": "2a5138bf90c5aae23a2b5201ed4032842913c23bdad32a24353f36f8293505b0",
+   "note": "The map grounds list Lives: Mexico; Breeds: United States (main part), Western Canada; All year: Arizona, California. The note rightly says the Wikipedia sentence names only \"the San Joaquin […]\", and that the breeding line says \"mainly west of […]\" and the winter line names Mexico.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "range1",
+    "wp:Migration,_habitat,_and_breeding/p1/s3",
+    "wp:Migration,_habitat,_and_breeding/p2/s1",
+    "wp:Migration,_habitat,_and_breeding/p1/s1",
+    "wp:Migration,_habitat,_and_breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Western U. S. and British Provinces”. The legend’s word rests on: “collects in colonies to breed in marshy spots, sloughs, and coulées, anywhere in its general range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "332ab08f44c4c3130938b184c825a2804febc1f06e0818ff8dea1b28248d9813",
+   "note": "The book says \"Western U. S.\" and sets the eastern states apart: \"casually to ... Pennsylvania, New York, New England, District of Columbia, S. Carolina, and Florida\". Filling the whole \"United States (main part)\" as Breeds therefore takes in lands the book calls casual only, which the rule says are not filled.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Western Canada (Canada)” (a region of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Western U. S. and British Provinces”. The legend’s word rests on: “collects in colonies to breed in marshy spots, sloughs, and coulées, anywhere in its general range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "70ba5a1aed491f9ef8a667756a99e239279fac24c5a6289b7b8df677df9a113d",
+   "note": "The book's words are \"Western U. S. and British Provinces\". \"British Provinces\" means Canada at large, not the region Western Canada, so it is unclear the name means this area. Breeding \"anywhere in its general range\" and the breeding the author found as far as Manitoba fit only part of Western Canada, and the range is limited \"N. to lat. 58°\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. into Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "38a249fa1cc89372807dde62c0defd3ea7d041c5faed6e2b3b4ed823287b1524",
+   "note": "\"S. into Mexico\" says the range runs into Mexico, so the bird is found there; this is not only a limit. The book means only part of Mexico, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Arizona” and “California” are filled and listed under “All year”, for these words of Wikipedia’s: “Arizona and California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a99da5203a1a87d2b3728e0f8d971d0fc4253e151770bc16cf25cf3022e586d5",
+   "note": "\"permanent residents are […]\" names parts of both states where the bird stays all year. A part fills the land under the ruling.",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The yellow head",
+   "key_sha256": "c1c3458b5de8753c395a6519fe84be1d6380c918cd46b195bfd213ade59a66d9",
+   "note": "\"a medium-sized […] Coues' \"conspicuous by its yellow head\" carry the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "known",
+    "male"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "5086fe4ff43be84bd2f9ce41473979f4793b9815bd83aae687ecdcf4ad2453d1",
+   "note": "\"They measure 8.3 […]\" is its length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "85be6d8508100124f45084c225b7a1a1d6d0bfdd3877cc75793381774fe4d49e",
+   "note": "\"a wingspan of […])\" matches \"wings, spread\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "e4692662a85f234ee3050814c1bcf7c85f98df6c582441d91615613828f68f2d",
+   "note": "\"a weight of […])\" is its weight.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a male",
+   "key_sha256": "434f127d75c47380d4c6e8443f9005ed3d65ccbf1de4b7b2dc7c5628eaf29f36",
+   "note": "Wikidata gives \"mass: 89.3 gram\", marked male and adult weight.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a female",
+   "key_sha256": "eb4541a64ca7d2fc65141b01f90e304ba1a4217dbd1e1fe3525361adce8e8eac",
+   "note": "Wikidata gives \"mass: 49.7 gram\", marked female and adult weight.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a89b730edc56e44a334feb04eaf2ace0d0a226c42c009bd1ca25345cdb3a4bcd",
+   "note": "The rows below are the measurements and the description of the plumage and bill, which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "8a902cf5b268495b3f304feface1038d15812d3626130409b71f8f804502618e",
+   "note": "The book gives \"eggs 2–6, usually 3–4\" in its account of the nest, which is the number of eggs laid in one nest, i.e. a clutch.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words.",
+   "key_sha256": "446c5b2d475c146d6e7efde58d0ce7de0c7815a34d3ac30f18455eb024c7b099",
+   "note": "The source is a book, Coues, Key to North American Birds, vol. 1, 1903, and the figure \"2–6, usually 3–4\" is quoted from it.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b87e484a9b27581b94acc751e943ddafcd0c92c87dd2342d03e31d8896c9cf72",
+   "note": "What stands under the title is territorial display, colonial nesting, flocking, migration and the two song types (\"accent song\", \"buzz song\"), all behaviour or voice.",
+   "rests_on": [
+    "wp:Migration,_habitat,_and_breeding/p2/s4",
+    "wp:Migration,_habitat,_and_breeding/p2/s3",
+    "wp:Migration,_habitat,_and_breeding/p1/s2",
+    "wp:Food/p1/s7",
+    "wp:Migration,_habitat,_and_breeding/p1/s5",
+    "wp:Migration,_habitat,_and_breeding/p1/s6",
+    "wp:Songs_and_calls/p1/s2",
+    "wp:Songs_and_calls/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and threats",
+   "key_sha256": "be9e51c570613b8ee160db4189ce21f04e779f2bf2e1cc97abee4bfa68a4a085",
+   "note": "Under the title stand the IUCN status (least concern), dependence on wetland conditions, effects of drainage and pesticides, stable numbers, raptor predation and the 2022 deaths: all conservation or threats.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3",
+    "wp:Natural_threats/p2/s1",
+    "wp:Natural_threats/p2/s2",
+    "wp:Natural_threats/p2/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "For “Western U. S.” the map fills the region West of the United States, which in the map’s set takes in Alaska and Hawaii; the book names neither. Mexico is filled whole for “S. into Mexico”. Canada, the book’s “British Provinces”, is not drawn: “About this map” lists it with the other places left out.",
+   "key_sha256": "2afe5d22d080884ab823f62b9c211b5d085fad8096e9f1e0ffd85b6a1e1deb17",
+   "note": "The legend and map text do support the West region as \"Breeds\", Mexico as \"Lives\" and \"British Provinces\" as named but not drawn. Nothing in the grounds says what the West region holds, so the claim that it \"takes in Alaska and Hawaii\" is not carried.",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “British Provinces”, and the map does not draw it: no area of the map’s set has that name; it means Canada at large, which is not filled whole, since the book has the bird only casually in Ontario and Quebec.",
+   "key_sha256": "817fbd81b8d53a4ac6b5697728804356f2076ef5f473a6d309a06e617a88eab4",
+   "note": "The map text lists \"British Provinces\" under \"Named in the book, not drawn\". The book has the bird only \"casually to Ontario, Quebec\", which supports not filling Canada whole.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “E. regularly to Illinois, Iowa, Wisconsin, etc.”, and the map does not draw it: a limit (“E. … to”): the book says how far east it regularly goes, not that it fills those states.",
+   "key_sha256": "a7ee872e6596661a02ae80888e786bcaa2dd086d2d613137f180445be8f80075",
+   "note": "\"E. regularly to Illinois, Iowa, Wisconsin, etc.\" is a limit of eastward reach, and the map lists it as not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “casually to Ontario, Quebec, Pennsylvania, New York, New England, District of Columbia, S. Carolina, and Florida”, and the map does not draw it: the book says it comes to these lands only casually, as a straggler.",
+   "key_sha256": "c7d8c2f23060329c82b39eded313d9e66bc34b309b5731a9e958e8f553a98b9a",
+   "note": "The book says \"casually to Ontario, Quebec, … and Florida\". Calling this \"only casually, as a straggler\" is a plain rewording, and the map lists these places as not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “from New Mexico to Manitoba”, and the map does not draw it: the two ends of a stretch (“from … to …”), not lands of their own.",
+   "key_sha256": "e4cb960b5c7687225992323d02b0585aaa1972e8ce32f47f2d0b4ef82a858140",
+   "note": "\"I have myself found it breeding from New Mexico to Manitoba\" names the two ends of a stretch, and the map lists the phrase as not drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1903, but for Arizona and California, which a sentence of Wikipedia’s on two valleys marks “All year”. The rest of the United States and Canada are left plain, though the first line below has the bird breeding mainly westward of the Great Lakes. In Mexico, drawn as “Lives”, the second line has it in winter.",
+   "key_sha256": "bfe2352e1bf58f51af41514ac8d245f25017f106bb91e39065c4dee3f887b42a",
+   "note": "The grounds carry each part. Coues 1903 is the book. \"permanent residents … San Joaquin Valley […]\" gives All year for those two states. \"mainly west of […]\" gives the breeding line, and \"migrate in the […]\" gives the winter line.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "range1",
+    "wp:Migration,_habitat,_and_breeding/p1/s3",
+    "wp:Migration,_habitat,_and_breeding/p2/s1",
+    "wp:Migration,_habitat,_and_breeding/p1/s1",
+    "wp:Migration,_habitat,_and_breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “West (United States of America)” (a region of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Western U. S.”. The legend’s word rests on: “collects in colonies to breed in marshy spots, sloughs, and coulées, anywhere in its general range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0fdd7d91ab187247bc5a5c807c3c03560a3996569c7f1091e33bd56ac5464179",
+   "note": "The book does name \"Western U. S.\" as range and says it breeds \"anywhere in its general range\". The grounds do not show what the map's West region holds, so it is unclear whether the area covers lands the book's \"Western U. S.\" does not.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book’s main range, “Western U. S. and British Provinces”, is not drawn: either land filled whole would take in the eastern lands where the book has the bird only casually. Mexico is filled whole for “S. into Mexico”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "0ff2196e8e9317333f8ccc20795a5d992dd327524e1a99789376f0c75ebdba45",
+   "note": "The book gives \"Western U. S. and British Provinces\" as the main range and \"casually to Ontario, Quebec, Pennsylvania, New York, New England… Florida\", so either land filled whole would take in those eastern places. The map shows \"Lives: Mexico\" for \"S. into Mexico\" (the book means only part of Mexico, which the rule allows), and the undrawn places are listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Western U. S. and British Provinces”, and the map does not draw it: the book means the western parts of two lands; either land filled whole would take in the eastern states and provinces where the book has the bird only casually.",
+   "key_sha256": "002f3bc3c762ab19631144019a06a4c21261e2be2e5040a33c2d55e86c637bbb",
+   "note": "The book has \"Western U. S. and British Provinces\" but \"casually to Ontario, Quebec\" and to eastern states, so reading the main range as the western parts of both lands is borne out. Filling either land whole would cover those casual areas.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "From a book of 1903 the map fills Mexico alone, as “Lives”; the second line below has the bird there in winter. Arizona and California are “All year” for a sentence of Wikipedia’s on two valleys there. Where the bird breeds, by the first line, is not drawn: the rest of North America is left plain.",
+   "key_sha256": "b45d14a7b057f12231c4ea3774582d23527cc03dd51b1cc246da5c52a922a9ce",
+   "note": "The map fills only Mexico from the 1903 book, as \"Lives\", and the second line has the bird migrating \"to the south-west of the United States and to Mexico\" for winter. Arizona and California are \"All year\" for the sentence on \"the San Joaquin […]\", and the breeding marshes \"mainly west of […]\" are left unfilled.",
+   "rests_on": [
+    "range1",
+    "wp:Migration,_habitat,_and_breeding/p1/s3",
+    "wp:Migration,_habitat,_and_breeding/p2/s1",
+    "wp:Migration,_habitat,_and_breeding/p1/s1",
+    "wp:Migration,_habitat,_and_breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "For the book’s “Western U. S.” the main part of the United States is filled whole, though the book means the west of it. Mexico is filled whole for “S. into Mexico”. The book’s “British Provinces” are not drawn. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "3e7fd14d995cf7df22c34632585314f2944f18ca23214ba53f33bdc1ecf392a6",
+   "note": "The legend and map grounds show \"Western U. S.\" filled as United States (main part), \"S. into Mexico\" filled as Mexico, and \"British Provinces\" listed as \"Named in the book, not drawn\". The line matches all of this.",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "The book names “British Provinces”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "136f51c64b98b67bd7397d90c5773bf58613c4f1cddaf03e19b21d1c104ce895",
+   "note": "The grounds show \"British Provinces\" among the places not drawn. They do not give the names of the map's set, so the claim that no area has that name cannot be checked, and the book's name may mean the same land as an area such as Canada.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "From a book of 1903 the map fills the main part of the United States and Mexico, as “Lives”; the second line below has the bird in Mexico in winter. Arizona and California are “All year” for a sentence of Wikipedia’s on two valleys there. Canada is left plain, though the first line below names North America and not its lands.",
+   "key_sha256": "a033b2502f8743ca4cf0b4766062d2bdb71d96fa9be2c9c02b7a12d2fc4a80e1",
+   "note": "\"These birds migrate […]\" carries Mexico in winter. \"The San Joaquin […]\" carries the two valleys, and \"marshes in North America\" names no country. The book is dated 1903.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Migration,_habitat,_and_breeding/p1/s3",
+    "wp:Migration,_habitat,_and_breeding/p2/s1",
+    "wp:Migration,_habitat,_and_breeding/p1/s1",
+    "wp:Migration,_habitat,_and_breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1d162f73ddc8a088d2117e055c82b06b1ba53338824f4703e76166f5470d876e",
+   "note": "The book gives the bird's range as \"Western U. S.\", which names the United States. The rule allows filling the whole area though the book means only the west of it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xanthocephalus xanthocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The book names “British Provinces”, and the map does not draw it: the book does not say which provinces it means, and no area of the map’s set is named so.",
+   "key_sha256": "01cca4fa0c15e21c7a644788bea48be54c123ed5a824c83fd6f2a9511abbaa04",
+   "note": "The book says only \"Western U. S. and British Provinces, N. to lat. 58°\" and names no particular province there (Ontario and Quebec appear only later, as \"casually\"), so leaving the area undrawn fits the grounds. The map's set of area names is not among the grounds; I took the claim that none is named \"British Provinces\" as a description of the page.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

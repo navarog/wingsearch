@@ -1,0 +1,823 @@
+{
+ "bird": "Tetrax tetrax",
+ "slug": "little-bustard",
+ "name": "Little Bustard",
+ "sources": {
+  "wikipedia": "Little_bustard",
+  "wikidata": "Q188601"
+ },
+ "why": [
+  "The lead is the male’s spring show, the one thing both sources dwell on: Wikipedia has him stamping and leaping, and the 1899 book watched him do it on one small spot for hours, calling and jumping. The picture beside it shows his banded neck.",
+  "The article is short (31 sentences), so the 1899 book carries much of Nesting, Food and the map. Numbers are drawn where a source has them: the length against the spread wings, and a grown bird’s weight against Wikidata’s weight at birth. The map is the book’s, with Central Asia added from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf811",
+  "alt": "An old black-and-white engraving of two birds on open ground with tufts of grass. The nearer one stands upright on long legs and has a dark neck crossed by two pale bands; the one behind crouches low and is finely mottled all over.",
+  "credit": "From Saunders, 1899, p. 525, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The stamp and the leap",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male little bustard puts on a showy display: he stamps his feet and leaps into the air.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book describes it. In April the male picks a spot about three feet across and spends several hours a day on it, his head and neck thrown back, his wings partly spread and his tail up.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "He cries “prut, prut”, the book says; at the end of each call he jumps up, and he strikes the ground in a peculiar way as he comes down.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Male and female usually make no sound. The male, though, has a call that stands out: “prrt”, like someone blowing a raspberry.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "42–45",
+        "unit": "cm",
+        "as": "42–45 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "90–110",
+        "unit": "cm",
+        "as": "90–110 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "830",
+        "unit": "g",
+        "as": "830 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "How heavy"
+       },
+       {
+        "label": "At birth, on Wikidata",
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067"
+        },
+        "other": true
+       }
+      ],
+      "note": "The first row is Wikipedia’s weight for the bird. The second is Wikidata’s “birth weight”."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In breeding dress the male is brown on top and white underneath. His head is grey and his neck black, edged with white at the top and at the bottom.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The female has no such bold neck pattern, nor has the male outside the breeding season. Young birds look like females.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open grassland and on farmed land that is left undisturbed, where the plants stand tall enough to hide it.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book found it very common on broken or rolling ground in the Spanish Peninsula. In France the book places it on undulating plains that stretch across the country.",
+      "on": [
+       "range3",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a rat for “rodents” and a snake for “reptiles”. The four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an omnivore: its food comes from plants and from animals alike.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book has a longer list: herbs, grain, insects, slugs, small snails, frogs, field-mice and more.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "3 to 5 eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "3–4 in number",
+         "to": "3–4 in number"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1899 book calls the nest slightly made, of dry grass, and set on the ground among plants high enough to hide the bird.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The book describes the eggs as very glossy, olive-brown or pale green, clouded with darker patches, and often “beautifully zoned with rufous”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest3",
+      "say": "The first clutch is laid about the end of May, the book says, and a second often follows in the later part of July.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its walk is slow and stately. A bird that is disturbed tends to run off instead of flying.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is a sociable bird that keeps company with its own kind, most of all in winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "An 1899 book: the males fight over the females. Yet while the hens sit on their eggs the males do not gather in flocks; each is to be found near a hen.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-FXX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "it has greatly increased of late years",
+       "to": "from Marne to La Vendée"
+      }
+     },
+     {
+      "area": [
+       "su-ESX",
+       "su-PRX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "In the Spanish Peninsula it is very common",
+       "to": "In the Spanish Peninsula it is very common"
+      },
+      "why": {
+       "id": "map2w",
+       "say": "a ruling of the map’s owner (7 Dec 2026): for a book’s “the Spanish Peninsula” the main parts of Spain and Portugal are filled",
+       "on": [
+        "range3"
+       ]
+      }
+     },
+     {
+      "area": [
+       "su-ITX",
+       "su-ITY",
+       "su-ITD"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "to the north of Italy it is only a visitor",
+       "to": "Sicily and Sardinia"
+      }
+     },
+     {
+      "area": [
+       "TUR",
+       "GRC",
+       "su-RUE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range3",
+       "from": "Turkey, Greece, and Southern Russia",
+       "to": "Turkey, Greece, and Southern Russia"
+      }
+     },
+     {
+      "area": [
+       "DZA",
+       "TUN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "name1",
+       "from": "In Africa north of the Sahara it is abundant",
+       "to": "Algeria and Tunisia"
+      }
+     },
+     {
+      "area": "EGY",
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "name1",
+       "from": "it is, however, rare in Egypt",
+       "to": "it is, however, rare in Egypt"
+      }
+     },
+     {
+      "area": "DEU",
+      "kind": "winters",
+      "word": {
+       "id": "map7",
+       "word": "habitat1",
+       "from": "chiefly a winter-visitor to Germany",
+       "to": "chiefly a winter-visitor to Germany"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "winters",
+      "word": {
+       "id": "map8",
+       "word": "range4",
+       "from": "its winter-quarters in North-western India",
+       "to": "its winter-quarters in North-western India"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "along the valley of the Danube",
+       "to": "the Balkan Peninsula"
+      },
+      "why": "the valley of a river, and a peninsula that many lands share, with no settled edge; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "Eastward it extends to Turkestan",
+       "to": "the lofty Pamir plateau"
+      },
+      "why": "a direction with a limit (“eastward … to”), and a high plateau that the bird crosses on migration; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "wanderer",
+       "from": "never more than a wanderer to the British Islands",
+       "to": "never more than a wanderer to the British Islands"
+      },
+      "why": "the book has the bird there only as a wanderer, which the page takes for a straggler"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book, each land is filled whole though the book says less: France for its plains, the mainland of Italy though the bird only visits the north, the part of Russia in Europe for “Southern Russia”, India for its north-west, Egypt though the book calls the bird rare there. For “the Spanish Peninsula” the main parts of Spain and Portugal are filled. Of Africa north of the Sahara, Algeria, Tunisia and Egypt are drawn, which the book names. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "habitat1",
+     "range3",
+     "range4",
+     "name1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-central-asia",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Central Asia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899, but for Central Asia, which is marked “Breeds” for a sentence of Wikipedia’s. That sentence, on which the first line below rests, names Southern Europe and Western Asia too: these are not filled as areas of their own, only the lands in them that the book names. Hungary, Poland and Great Britain, in the other lines, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "map6",
+     "map7",
+     "map8",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding lands are Southern Europe and the western and central parts of Asia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The birds furthest south in Europe mostly stay all year; other populations move further south for the winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Once it bred in more places, and now and then as far north as Poland. A population of central Europe, which bred in Hungary’s grassland, died out several decades ago.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "France has breeding birds, yet Great Britain sees one very rarely, as a vagrant.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "An 1899 book called it never more than a wanderer to the British Islands, first noticed there in 1751.",
+      "on": [
+       "wanderer"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are going down all across its range, because it is losing its habitat.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In 1899 a book could still write that it had greatly increased of late years on the plains across France.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In December 2013 Cypriot newspapers reported that a little bustard had been found dead in the Buffer Zone of the United Nations. Poachers, hunting there against the law, had shot it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7",
+       "wp:Distribution_and_habitat/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Cyprus sees this bird very rarely: before that, the last official record there was of December 1979.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Tracking has shown that male little bustards migrate at night.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "On the way those males stop often, in croplands with irrigation and without.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book knew it to cross the lofty Pamir plateau on migration, bound for winter quarters in north-western India.",
+      "on": [
+       "range4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In Algeria and Tunisia, the same book says, it was well known as the “Poule de Carthage”.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758. He grouped it with the rest of the bustards, under the name Otis tetrax.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1899 book still uses that name: its account is headed “Otis tétrax, Linnæus”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today it has a genus to itself, Tetrax, which Thomas Forster introduced in 1817. No other bird belongs to it.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Tetrax is a Latin word for a gamebird; which gamebird, nobody has identified.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The 1899 book explains the French name, Canepetière, by the male’s cry of “prut, prut”.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "No bustard of the Palearctic is smaller, yet this one is still as big as a pheasant.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "“Palearctic” is a word the page cannot explain from its sources; the three figures say how big the bird is"
+  },
+  {
+   "say": "When it flies, a lot of white shows on its long wings.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; the look keeps to the neck pattern, which the picture shows"
+  },
+  {
+   "say": "Below, the female has darker marks than the male.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a fine point; the line on the female says what she lacks"
+  },
+  {
+   "say": "An 1899 book gives the wing as 9·5 inches (24.1 cm).",
+   "on": [
+    "wing"
+   ],
+   "why": "the folded wing of a specimen; beside the spread wings of 90–110 cm it would puzzle a child"
+  },
+  {
+   "say": "An 1899 book measures the eggs: 1·95 by 1·5 inches.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the book’s measure is no number of the data and would have to stand as a quotation in inches; Nesting is full"
+  },
+  {
+   "say": "An 1899 book has it reach the plains of France about the end of March or early in April, and leave in September.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "Range has its three tiles; the article says in general that populations outside the far south migrate"
+  },
+  {
+   "say": "An 1899 book: most of the records in the British Islands were from the colder half of the year.",
+   "on": [
+    "wanderer"
+   ],
+   "why": "a detail of British records; the small line keeps the year 1751"
+  },
+  {
+   "say": "An 1899 book calls it tolerably plentiful along the valley of the Danube and in the Balkan Peninsula.",
+   "on": [
+    "range3"
+   ],
+   "why": "the words stand in the map’s box among the places not drawn"
+  },
+  {
+   "say": "Tracked males were heading for more productive farmland to spend the time after breeding.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "hard to say plainly; the fun fact keeps the night flights and the stops"
+  },
+  {
+   "say": "Linnaeus gave Europe as the place the species was described from; this was later narrowed to France.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "needs “type locality” explained; not for a child of ten"
+  },
+  {
+   "say": "Other bustards have a display of this kind as well.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "about the family; the lead keeps to this bird"
+  },
+  {
+   "say": "A male’s choice of habitat is not markedly different from a female’s.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the page passed 60 statements; it says what does not differ, which a child would not miss"
+  },
+  {
+   "say": "It is considered to have no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the page passed 60 statements; “subspecies” would need explaining"
+  },
+  {
+   "say": "The ground is where the female lays her eggs.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the book’s line on the nest and the card’s nest type say it already"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 42–45 cm, the 1899 book 17 inches, which is 43.2 cm and lies inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia’s 90–110 cm stands alone. Wikidata has 110 cm and names the Handbook of the Birds of the World, a work this site links and never copies; it is not shown. The card prints 110.",
+  "The clutch: Wikipedia has 3 to 5 eggs, the 1899 book 3–4. Both are shown. Wikidata’s “litter size” is 3.5: no whole number, by its look a mean, and not shown.",
+  "Days on the eggs: the article gives none. Wikidata’s 21 days names the Handbook of the Birds of the World as its source and may not be shown; Nesting has no such figure.",
+  "The weight at birth: Wikidata’s only mass is 41 gram, marked “birth weight”, from a paper on avian body sizes. It is drawn under the grown bird’s 830 g and named as Wikidata’s “birth weight” (as the Carolina Chickadee’s page does); the item does not say whether a newly hatched chick or an egg is meant.",
+  "The call: Wikipedia writes it “prrt”, the 1899 book “prut, prut”. Each stands with its source. The article calls both sexes usually silent; the book has the male calling for hours a day in April. The page takes the two as the rule and the display.",
+  "The display: the book’s account (April, a spot about three feet across) is of 1899 and gives feet, not metres; it is told as the book’s, in the book’s unit.",
+  "France then and now: the 1899 book has the bird greatly increased there of late years; the article has the species declining over its whole range. Both are shown under Conservation, the book’s with its year.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. No sentence of the article names a status; the generator found none to list, and the writer, reading all 31, found none either.",
+  "The map, France and Italy: the main parts are filled, not the whole lands, as on the Dartford Warbler’s page: the whole “France” of the map’s set holds lands overseas, and a book of 1899 on British birds means the lands in Europe. Of Italy the book writes “to the north of Italy it is only a visitor, though resident in the south as well as Sicily and Sardinia”: read as the north and the south of Italy. The mainland, Sicily and Sardinia are drawn together as “Lives”; the legend keeps the book’s word “resident”.",
+  "The map, Russia: “Southern Russia” stands in the book’s list of lands of Europe, and the east is told after it by a direction (“Eastward it extends to Turkestan”). So the area “Russia (in Europe)” is filled, not the whole land to the Pacific. The Rosy Starling’s page filled Russia whole for the same two words; a reader may hold either.",
+  "The map, Germany and India: drawn as “Winters” for the book’s words. The article names neither. The India of 1899 reached further north-west than today’s; today’s India is filled whole, by the rule of names, and no other land for those words.",
+  "The map, Africa: Algeria and Tunisia are filled for the book’s sentence that has the bird abundant north of the Sahara and well known in those two lands (the sentence gives a local name there, but says first that the bird is abundant). “Africa north of the Sahara” itself fills nothing: a part of a continent told by a direction. Egypt was first filled, since rare is more than a straggler; a second reader doubted that “rare” is a settled presence, so Egypt stands among the places not drawn.",
+  "The map, Spain and Portugal: the book has the bird very common “in the Spanish Peninsula”, its stronghold then as now. The page first filled the main parts of Spain and Portugal for those words; a second reader held that a peninsula’s name is the name of neither land (false for Portugal, doubt for Spain), so both stay plain and the words stand among the places not drawn. The article names neither land, and its “Southern Europe” cannot be filled (below). The line under the map says so. This is the map’s largest gap.",
+  "The map, not drawn besides: the Balkan Peninsula (the book lists it beside Turkey and Greece, which are drawn; which other lands it would hold has no settled answer), the valley of the Danube, Turkestan, the Pamir, the British Islands. Marne and La Vendée, the ends of the French plains, stand in the legend inside the words France is filled for.",
+  "The map, from Wikipedia: “Central Asia” is the name of an area of the map’s set (five lands), and the article’s sentence names it outright as a breeding land, where the book gives only a direction; it is filled as “Breeds”, clause “named”. The same sentence names Southern Europe and Western Asia, which are areas of the set as well. Southern Europe is not filled: it would paint over the book’s fill of Italy, which the generator refuses. Western Asia is not filled: that area holds some twenty lands as far as Yemen and Oman (the Green Woodpecker’s writer left it out for the same reason). Hungary cannot be marked “Not here”: no book’s fill covers it. Poland (an occasional northern end, in the past), Great Britain and Cyprus (a very rare vagrant or visitor) are not filled.",
+  "Cyprus: the article’s sentence on the dead bird names a buffer zone of the United Nations and Cypriot newspapers, not Cyprus itself; the next sentence but one does. The page says “Cypriot newspapers” and names Cyprus only in the small line.",
+  "The picture: two birds; the page does not say which is the male, since the book’s cut carries no lettering. The article’s words on the breeding male’s neck match the nearer bird.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "The map’s frame: India, filled by the rule of names, and Algeria and Tunisia widen the picture to the frame “Africa and Europe”, the smallest of the list that holds every fill; the filled lands lie in its upper half. A request is written.",
+  "Length: 60 statements and about 1,200 words on the face; the map’s legend in the book’s own words, with the lines beside it, takes some 330 of them. Three lines were cut to get down to sixty and stand among the candidates.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. The book’s “the Spanish Peninsula” now fills the main parts of Spain and Portugal (ruled) and its “rare in Egypt” fills Egypt (ruled: rare is not a straggler)."
+ ],
+ "status_read": []
+}

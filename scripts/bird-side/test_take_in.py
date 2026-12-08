@@ -25,6 +25,8 @@ on that folder and on changed copies of it:
                              of the map's source), each among the files a list takes: each refused, exit 2;
   a scan's picture           among the records of the scans, of which a list takes the records: refused, exit 2;
   a folder of sources        at the hand-over's top, with a pinned article in it: refused, exit 2;
+  more files of the build    than the list of them shows (200 lines): exit 1, a file that was here and changes is
+                             listed before the new ones, and the list says how many it does not show;
   a page the record lacks    refused, exit 2.
 
 So a change to take-in.py or to pieces.py that breaks the way in fails in `npm run test:data`
@@ -216,6 +218,19 @@ def cases(given):
     shutil.rmtree(folder)
     yield ('a folder of pinned sources at the top of the hand-over: refused, and the article is named',
            code == 2 and 'refused, and nothing written' in said and 'sources/sections/wikipedia/Avis nova.html' in said, said)
+
+    # ---- more files of the build than the list of them shows
+    folder = copy_of(given)
+    for k in range(201):
+        write(folder, 'build/data/a-new-file-%03d.json' % k, '{}\n')
+    write(folder, 'build/tools/works.json', read(folder, 'build/tools/works.json') + '\n')
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    listed = said.split('The build:\n', 1)[1].split('\n') if 'The build:\n' in said else []
+    yield ('more files of the build than the list of them shows: a file that was here and changes is listed before the new ones, '
+           'and the list says how many it does not show',
+           code == 1 and listed[:1] == ['  changed: %s/build/tools/works.json' % pieces.HOME]
+           and '  and 2 more that are not listed here: 2 new, 0 changed' in listed, said)
 
     # ---- a page the record does not name
     folder = copy_of(given)

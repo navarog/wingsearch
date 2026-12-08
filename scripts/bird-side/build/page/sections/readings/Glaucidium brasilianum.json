@@ -1,0 +1,1177 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small songbirds gather round this owl and mob it as it sits up in the treetops. Their bustle often makes the owl easy to find.",
+   "key_sha256": "c51994b21beba21ea4b7c13798ed9a9703c4091f3eb2286ba1a62751416ffa87",
+   "note": "Matches \"often easily located […]\"; \"treetops\" is a plain word for canopy.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "mob",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds seen mobbing one owl: up to 40 birds",
+   "key_sha256": "23eebd78f15d07c7417a341c4b3517799a126884f1dbcca96c0ba95a77c165ab",
+   "note": "\"up to 40 […]\": the number and the hedge are kept, and the figure is said of the mobbing birds.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birdwatchers can copy its call with ease. They do it to bring out small songbirds that are eager to mob the owl.",
+   "key_sha256": "537d85fc8411b225c9fa4c3a6f308947cc6978e86587c31b558d880af8b9028a",
+   "note": "Restates \"easily mimicked by […]\".",
+   "rests_on": [
+    "wp:Call/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: usually 15 cm",
+   "key_sha256": "d40f788d10fffcd69dc07200d5ea53fb7529c2b35a68c123aded661794c3e10c",
+   "note": "\"typically 15 cm\": \"usually\" keeps the hedge, and the number and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small, stocky owl whose feet and claws are very big for its body. Male and female look alike, but females are slightly bigger and often redder.",
+   "key_sha256": "c67f61cec811d3663d7d6a597bddb16e1d0d84e45e4a6d2cacb999e558503491",
+   "note": "Matches \"stocky with disproportionately […]\" and \"Sexes are similar […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its crown has long pale streaks, its wings have white spots, and its underside is heavily streaked with white. Bold white eyebrows stand over its face.",
+   "key_sha256": "f35a1d81dfc2f9d8213181093b0e3a760f86b2ef81e8c8be4edab0fcb856d8de",
+   "note": "\"elongated white/buff streaks\" on the crown, white spots on the \"wing coverts\" (wings, in plainer words), \"heavily streaked white\" underparts and \"prominent white supercilia […]\" are all carried.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its colour varies a great deal: from grey-brown birds whose tails are barred in black and white to rich rufous (reddish-brown) birds whose tails are plain rufous.",
+   "key_sha256": "9e6a8cdb629b36476b2a8177c020b71aa087f4edceaf2a60c73458fc7a8af7af",
+   "note": "Matches \"highly variable, ranging […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes a “red phase”, deep rufous-red all over the upper parts, and says birds are found at every step between it and the normal state, in both sexes.",
+   "key_sha256": "fd21fa823e870fce2a1efaf3f18922a001f0b9608e9c75f75caacd22875fdabc",
+   "note": "Coues, Key to North American Birds, 1903, says \"Entire upper parts deep rufous-red\", \"every degree of transition … from the normal state\" and \"common to both sexes\"; the kind of source and the year are right.",
+   "rests_on": [
+    "red",
+    "stages"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats a wide range of animals: mammals, birds, amphibians, reptiles, and invertebrates such as insects.",
+   "key_sha256": "592fbe3fac9ce6e25ac6995ed07f43a7c99ef9e7285862ea6593236cbb7b3b69",
+   "note": "Matches \"a wide range […]\"; the insects as an example of invertebrates are carried by \"Documented prey includes insects\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Prey on record includes insects such as crickets, cicadas and grasshoppers, and also scorpions.",
+   "key_sha256": "a9e0954472514bc821e3636ffe3ae4f523be0a432d38aab2cf8010f99b130cf0",
+   "note": "Matches \"Documented prey includes […]\"; listing scorpions apart from the insects claims nothing extra.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also goes for small reptiles, such as skinks, whiptails and racerunners, and for birds, thrushes and eared doves among them.",
+   "key_sha256": "009c72383b53b6ec94ccac61f2fb6ea5519aeec3dd7b8d49fdfdef0fb1ff0707",
+   "note": "The grounds name six-lined racerunners […] and Texas spotted whiptails, and creamy-bellied thrushes […]. The line names the same kinds in plainer words.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–7 eggs",
+   "key_sha256": "d2ebb4fba73dbe1b6f57192c6bf82cdf2293c6d67d8e41bb5c5eebda3e551203",
+   "note": "\"lay one to […]\" gives 1–7 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 28 days",
+   "key_sha256": "d118730825771b480a3bdc63223fd806e2c7d5fea53d6235baa9615ff7bf6514",
+   "note": "\"Incubation lasts approximately […]\": the hedge is kept as \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the young take to fledge: 27–30 days",
+   "key_sha256": "7f077e589baf72e88a2f8ed6083a31f4faecf27844e2596a8033fcfcb607ce98",
+   "note": "\"a fledging period […]\" gives 27–30 days.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "nestline",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in cavities: hollows in trees and in column-shaped cacti.",
+   "key_sha256": "cea32a4b29090ba7423867a909851df2185fcb1597bf1c5b58a5e470045a0eff",
+   "note": "\"cavity nesting species […]\" says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "nest-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has its eggs laid in holes in trees, in April and May.",
+   "key_sha256": "f9559281783097e02605fde0b1151b0be9ffb5860ff5c058bd26b611cfc23077",
+   "note": "The ground is Coues, Key to North American Birds, 1903: \"laid in holes in trees, April, May\". That matches the line's kind of source, year and words.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are white.",
+   "key_sha256": "a6ed95d95827103f9374cce552080ac96cb0efd37a692fdb84836cb5ac7bb756",
+   "note": "\"lay one to […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds between late winter and early spring.",
+   "key_sha256": "a0d50342485423649022a5462f1150f1241dbf87f81ec3dc6f3bd82096a816bd",
+   "note": "\"The breeding season […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mainly active in the twilight of dusk and dawn, though it often hunts in daylight too.",
+   "key_sha256": "81f03fe119cc7cb2ad234143d48e6954397ceaaf2990b5741c04e742189ef8f8",
+   "note": "\"primarily crepuscular, though […]\" becomes \"mainly\" and \"often\". The hedges are kept and crepuscular means dusk and dawn.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls in whistles with a steady beat: hoo-hoo-hoo-hoo.",
+   "key_sha256": "98541cdb881be296770d2119e225d1585ede27a1861a152ccaf1d43f14c0bc32",
+   "note": "\"a rhythmic, whistled […]\" is carried by the line. Leaving out the hedged pitch (\"typically pitched in […]\") is no fault.",
+   "rests_on": [
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Arizona is filled whole, though Wikipedia’s sentence speaks of its south-central part; the rest of the United States is left plain. The 1903 book’s places are not drawn: “About this map” says why.",
+   "key_sha256": "0011da113934aab4c7ea9747228d93ce04e36ee400843f1204dedee68dafad16",
+   "note": "The legend fills \"Arizona\" under Lives and lists no other part of the United States. The sentence's words are \"south-central Arizona\", and the map lists the book's \"Texas to Arizona and Southern California\" as \"Named in the book, not drawn\". What \"About this map\" says is not in the grounds.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2",
+    "wp:lead/p1/s1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found from the south-west of the United States south through Mexico and Central America into South America. Argentina, Paraguay, Bolivia and Brazil are among its countries there.",
+   "key_sha256": "ec92c1e3e18b6e4e3be9a670917b3ba54e53ecee593b5c975683b7756e139d62",
+   "note": "\"found in the […]\". \"Among its countries\" keeps the \"including\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its range as Texas to Arizona and Southern California, and southward.",
+   "key_sha256": "862e6c6c9d7c5ba3480b19a7090ec7467ce7fe8f7bcb7503b1a04ea91aa0798a",
+   "note": "Coues, Key to North American Birds, 1903, is a book of 1903 and says \"Texas to Arizona and Southern California, and southward.\"",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of half-open country with trees.",
+   "key_sha256": "01cb1335e3fe8258f571da69a11a791d912f12650b393191036851e92812e125",
+   "note": "\"lives in a […]\". The line leaves out the regions, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all pygmy owls it is the one spread most widely across South and Central America. People think it is among the most common owls of those regions.",
+   "key_sha256": "a31c80ef81b1748272f5eb344eee5e9ad0518f09090c33f2cba43362ce4bf997",
+   "note": "\"the most widely […]\". The line keeps both the scope and the hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The northernmost subspecies, whose common name is cactus ferruginous pygmy owl, used to be listed as endangered under the Endangered Species Act of the United States. In 2006 it was taken off the list.",
+   "key_sha256": "a0ba2f45f773460d291a08e73c0958902377f793813849063c86d794bb2c22ca",
+   "note": "\"G. b. cactorum […]\" and \"was delisted in 2006\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range goes on across the border into Sonora, in Mexico.",
+   "key_sha256": "521fee5afa97c52899cd10e21caa4125c8866bb65b84d28e813f276c35cff9b2",
+   "note": "\"Its range extends […].\" Here the range is the subspecies' range, as the context gives it.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4",
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In south-central Arizona that listing shielded it from losing its habitat and from buffel grass fires.",
+   "key_sha256": "dcca5bc4ce95d5cfa05acf06106100aa545a00d5a030f0f72e9894638b004606",
+   "note": "\"This protected it […]\", said of the listing.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2",
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Buffel grass takes fire very readily. The flames spread to cacti, and so the owl’s main habitat burns.",
+   "key_sha256": "3bb393ca658acf8d1b7ff775813e1e2be50b3e2e23a7161a2a336652aad9ca5f",
+   "note": "\"Buffel grass catches […].\"",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The back of its neck bears two dark spots. Birders often call them “false eyes”.",
+   "key_sha256": "2f3f7c4fa61b6109a76c398fdfda869c49d5a7251c43529c3d0d1d0b7c2456d8",
+   "note": "\"two dark spots […]\". The line keeps \"often\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its whistled call typically has one musical pitch: E flat.",
+   "key_sha256": "993bdf49c4cfb11f00eaa15d4f10848e46886bff39b386fc3475970b974dc9f3",
+   "note": "The grounds say the call is \"typically pitched in […]\", and the hedge is kept. But \"one musical pitch\" can be read to claim the call never varies in pitch, which the grounds do not say.",
+   "rests_on": [
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often flies in a wavy line, up and down, much as many kinds of woodpecker do.",
+   "key_sha256": "694f070d1e6687f8d3f4dd99932381ebdc7e15e43b6098db7ef3beef2a2f27fd",
+   "note": "\"The flight is […]\": the hedge \"often\" and \"many\" are both kept.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, gave it its first formal description in 1788. He named it Strix brasiliana and so grouped it with other owls in the genus Strix.",
+   "key_sha256": "15894234b119eada60f4e3db57fb93e8ecbd6a291bb2ff8e0dabe118bcc3a876",
+   "note": "The grounds say \"formally described in […]\" and \"Strix brasiliana, grouping […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His description goes back in the end to a small owl called “Caburé”, which Georg Marcgrave set down in 1648 in his Historia Naturalis Brasiliae.",
+   "key_sha256": "9588c5d5d2dfc2e4408c1053b31dcd4c1c757fb23cf05dcfc248604cbbc0f145",
+   "note": "\"his original description […]\". Leaving out the indirect citation is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is placed in the genus Glaucidium, beside 28 other small owls. That name comes from glaukidion, Ancient Greek for “little owl” or “owlet”.",
+   "key_sha256": "4b15c39b39de491e8ec634b669bcd44cdab6f28a6e49824c35c26893dae513c6",
+   "note": "The grounds say \"classified alongside 28 […]\" and \"Ancient Greek glaukidion […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists it as G. phalænoides, the Ferruginous Pygmy Owl. Its earlier editions, 1872 to 1890, had G. ferrugineum; the author then identified the bird with the old Strix phalænoides of Daudin, of 1800.",
+   "key_sha256": "5bef88376a0fa4746b55fbdc1ca4eb18d59d8fe97c76ce2027686b6aad13ad51",
+   "note": "Coues 1903 gives \"G. phalænoides … Ferruginous Pygmy Owl\" and \"G. ferrugineum of all previous editions of the Key, 1872–1890\". It says \"now identified with the old Strix phalænoides of Daudin’s Traité, ii, 1800\", and the line's \"then\" means in that 1903 edition.",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thirteen subspecies are recognised. Trinidad and other regions have subspecies of their own, found nowhere else.",
+   "key_sha256": "c1402db8f936e342ee7e439bd5bd23de9d17e76e3a8a90f96e577e5d5c106fb9",
+   "note": "The grounds say \"Thirteen subspecies are recognized\" and \"Trinidad, along with […]\". \"Found nowhere else\" is a plain rendering of \"endemic\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both of the book’s lengths lie above Wikipedia’s figure; all three are shown.",
+   "key_sha256": "55a72826e3ef73afcfcfb5deb6f50ddc76b9353fb0d66a80d790bdd3023fade7",
+   "note": "The book's \"about 6.50\" in (16.5 cm) for the male and \"7.00 or more\" in (17.8 cm) for the female both lie above Wikipedia's \"typically 15 cm\". The page shows all three lengths.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "lenm",
+    "lenf",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a snake for “reptiles” and a frog for “amphibians”. All three words are Wikipedia’s.",
+   "key_sha256": "a883412d850eb2ff78c08fa151866f4bc6f3b7532729687e91fa36607d59cea1",
+   "note": "\"insects\", \"reptiles\" and \"amphibians\" all stand in Wikipedia's diet sentences. The readers described a beetle, a snake and a frog, each judged a stand-in.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Texas to Arizona and Southern California”, and the map does not draw it: the ends of a stretch (“… to …”), which are limits: the book does not name the lands between them.",
+   "key_sha256": "9e07d36cf8a429cd5971960f43204bb2ee3988f545596339d7396aa0ce20d193",
+   "note": "The book reads \"Texas to Arizona and Southern California, and southward\". That is a stretch given by its ends, which names no lands between them, so the map leaving it undrawn is rightly described.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “and southward”, and the map does not draw it: a direction, not a land.",
+   "key_sha256": "7b0d2eb47c64feda13013f3ca1639447268a5e594ee3fcbd092c4a3b400bc526",
+   "note": "The book's words \"Texas to Arizona and Southern California, and southward\" end in \"and southward\", which is a direction and names no land, so leaving it undrawn is right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every fill is for a sentence of Wikipedia’s; the 1903 book’s places, in the small line below, are not drawn. Of the south-west of the United States, which the first line below names, only Arizona is filled, and of South America only the four countries that line names.",
+   "key_sha256": "b40ab456d03cd0c3806919de2abd164090b65c24d2c514bd9ab5b45a3431c5f5",
+   "note": "The map lists Lives: Arizona, Mexico, Central America, Brazil, Bolivia, Paraguay, Argentina, each for a Wikipedia sentence, and the book's places are \"Named in the book, not drawn\". Of the south-west US only Arizona is filled, and of South America only the four countries the line names.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Arizona” is filled and listed under “Lives”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "77c3798f8ad9752b55740e0abf3f184eaaea696f510662e9a00ec2a959106856",
+   "note": "The garbled sentence \"It This protected […]\" is about protection, not where the bird lives. Its \"it\" may mean the listed subspecies cactorum rather than the bird, so it is unclear the sentence carries a \"Lives\" fill.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "28018bcaf9d0ca207189277114672db8dc9bcc022d348e45dabad4f193e513ea",
+   "note": "\"found in the […]\" names Mexico as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0ce5554897fd0ee9c057bbca0e3db04cc33a051c603ca3d045b35818fc32d9fe",
+   "note": "\"extending south through […]\" names Central America as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fda82d961ace80d87c29bb6eaaf86639e6f32b59e5cd3897506301b8de532255",
+   "note": "\"into South America […]\" names Brazil as a country of its range.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "56023507552a898c530c8c96abb1dc50c46fd318e6ddcb2a7418fe270f302ca9",
+   "note": "\"including countries like […]\" names Bolivia as a country of its range.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Paraguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7cba60e779c7aed59e4208003be7f030963bbb1da3fe3f176ad14a8ce24e7dbb",
+   "note": "\"including countries like […]\" names Paraguay as a country of its range.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "973699ded527daf169825591c932de7c524cc8fb0724d3000a17d7d3c190aeb1",
+   "note": "\"including countries like […]\" names Argentina as a country of its range.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2ceee9a1d470f8f60edf24c0e0c9ce4f1558262ea461f58f2f52415f821bc28c",
+   "note": "The sentence speaks only of the subspecies G. b. cactorum being \"listed Endangered species […]\". That is a national listing of a subspecies, not a Red List status of the bird.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a50f5fd04f7ce00337eda527587adb9d53beb6d78027dac9ba7b0d89800efa1f",
+   "note": "\"G. b. cactorum […]\" speaks of a subspecies alone being delisted, not of a Red List status of the bird. It states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9c0a8d15454db20814c50f6c85ff693b559335a7ef0b0d9a7c2b64426b9b7393",
+   "note": "\"Imperiled Subspecies by NatureServe ... species as a […]\" are NatureServe ranks, not Red List (IUCN) statuses.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "They were of 11 species.",
+   "key_sha256": "4933b649958f1190b9f00de2422bba6867bd09b84198321a93bec0e701cd36fa",
+   "note": "\"up to 40 […]\" carries \"They were of 11 species.\"",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mobbed by small birds",
+   "key_sha256": "4ab14a740557b3e03d4c47bba5c44dc8903938385082e7b5cc599448645eed06",
+   "note": "\"small songbirds that […]\" and \"draw out small […]\" carry \"Mobbed by small birds\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Call/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a grown male",
+   "key_sha256": "2257f4dfc4f88f85bbe16e8c52ef1e52d48e3ba68f7d687d935ae3d2d217f36a",
+   "note": "Wikidata gives \"mass: 66.3 gram; sex or gender: male organism; role: adult weight\", which matches \"How heavy, a grown male\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "a6fe33a5aa8a7daafbf12ff7cbe5eda7fca1faa5b7418db5074baed7d9512a62",
+   "note": "The 66.3 g figure comes from Wikidata's item Q518608, so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, also on Wikidata:",
+   "key_sha256": "50396722d2c6abbbb85a2a098fe991c30f50359e21ce8e9d739b075f61e33ddf",
+   "note": "Wikidata gives \"mass: 73 gram; sex or gender: female organism; role: adult weight\", which matches \"A grown female, also on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dark bars across the tail, in a 1903 book",
+   "key_sha256": "f82d5e7e8e593831610a79c747659366db9fea84d4a64caba96ecaa9b6a1d237",
+   "note": "Coues 1903 says the tail is \"crossed with 7 to 9 bars of blackish-brown\". \"Dark bars across the tail, in a 1903 book\" fits the kind of source, the year and the words.",
+   "rests_on": [
+    "tail"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its length",
+   "key_sha256": "5178b1a6c54aa7008dd7b87a14fa8c80cc5b1ba3c20d3117aeb7485b739e8fa3",
+   "note": "The sentence says \"small, typically 15 cm\" but does not name the measure as length. \"Its length\" is likely meant, but the ground does not say so.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, in a 1903 book",
+   "key_sha256": "ea9a57340a36ea64b6c9bb9a6a052163ecabb0989e8465486b936bdd61b7e641",
+   "note": "Coues 1903 says \"Length of ♂ about 6.50\" (inches, about 16.5 cm). The row name \"A male, in a 1903 book\" fits the sex, the source and the year.",
+   "rests_on": [
+    "lenm"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, in a 1903 book",
+   "key_sha256": "81b87677567cc5d65f8f4987f0ac0f122ff2818b86e5a6a83e836629b07cf38f",
+   "note": "The row stands over \"♀ larger: length 7.00 or more\" from Coues, Key to North American Birds, 1903. \"A female, in a 1903 book\" claims nothing more.",
+   "rests_on": [
+    "lenf"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings spread, 1903 book",
+   "key_sha256": "297b4329bfa2fcb0d34bef6384efa4f7c71ee53eb30a48ddb99affeb193038c1",
+   "note": "The row stands over \"Length of ♂ about 6.50; extent 14.50\" (Coues, 1903). Here \"extent\" means the spread of the wings and follows the male's measurement, so \"a male's wings spread\" is a fair name. Whether the source's \"about\" also governs the extent is a matter for the figure, not this label.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "049a51a092b2ce0ecfb1fa24b9fa9ee693f7a6f7cf6fd22d122165dc50c9ddde",
+   "note": "Under \"Size and look\" stand the size (\"typically 15 cm\"), the weights, the tail bars, the lengths and the plumage descriptions. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "tail",
+    "lenm",
+    "lenf",
+    "ext",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "red",
+    "stages"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "df92f1e2d7b7dedda39bbdb635a87b6020e6c6a650f91a6dadf1518ada66ca2e",
+   "note": "\"A 1903 book says:\" stands over \"3–4 in number\" from Coues, Key to North American Birds, vol. 2, 1903. The book and its year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which the label introduces without adding anything.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ba5aa1becb66812522391a44b6db3c97b1878b93c6adcfafbb7e1bce2fab8108",
+   "note": "Under \"Behaviour and voice\" stand the activity line (\"primarily crepuscular … frequently hunts during daylight\") and the call (\"hoo-hoo-hoo-hoo\"). Both fit the title.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-15",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "11c1b1fb613310524d6a60d3ad3920edee72114de0e5f0b630c4c33c64f6ef16",
+   "note": "Under \"Where it lives\" stand the range sentence (southwestern United States, Mexico, Central America, Brazil, Bolivia, Paraguay, Argentina), the 1903 book's range, the habitat (\"semi-open wooded habitats\") and the map. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "range2",
+    "range2",
+    "wp:Status_and_conservation/p1/s2",
+    "wp:lead/p1/s1",
+    "range2",
+    "wp:lead/p1/s1",
+    "range2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "len",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How big: usually 15 cm",
+   "key_sha256": "a03e1a186c1e1b7e33d01e151d1f1b3606697b2aa6b3e5b7740b243c6d1c9280",
+   "note": "The ground says \"typically 15 cm\", and \"usually 15 cm\" keeps that hedge. The ground does not say what the 15 cm measures, so the loose name \"How big\" claims no more than it does.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United States is left plain: Wikipedia’s sentence names only its south-west, and no state. In South America only the four countries that the sentence lists are filled. The 1903 book’s places are not drawn: “About this map” says why.",
+   "key_sha256": "1677210c8e4d2b91e317bc6aeb7e7c810e6796d3b51cb002c878e91f7a006ede",
+   "note": "The sentence names only the \"southwestern United States\", with no state. The map fills only Brazil, Bolivia, Paraguay […] in South America. The book's \"Texas to Arizona and Southern California\" is listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The whistles of its call are typically pitched at the note E flat.",
+   "key_sha256": "11be344961c3c0746928e0b88599f3f598b59d90759f382c43acce53c3c64378",
+   "note": "The ground says \"a rhythmic, whistled […]\", and the line keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Wikipedia does not say what its figure measures. The book’s two are lengths, and both lie above it.",
+   "key_sha256": "6ae647987e3c9dc7d5e4d47ec754496d5e0c6fc198046f37554a6bc435c0f8b3",
+   "note": "Wikipedia gives only \"typically 15 cm\" and does not say what it measures. The book's male length (6.50 in, about 16.5 cm) and female length (7.00 in or more, 17.8 cm) are both above it. But \"the book's two\" can be read as saying the book gives only two figures, while the page also shows its \"extent 14.50\" (wings spread).",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "lenm",
+    "lenf",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Every fill is for a sentence of Wikipedia’s; the 1903 book’s places, in the small line below, are not drawn. The south-west of the United States, which the first line below names, is not filled, and of South America only the four countries that line names.",
+   "key_sha256": "94dd6afd42af708893996e358b239b479eb8f0d309e3e63e7bc523f551a2e659",
+   "note": "Every fill rests on the Wikipedia sentence (\"Mexico, Central America … Brazil, Bolivia, Paraguay […]\"). The book's places are \"Named in the book, not drawn\", and the \"southwestern United States\" is not among the filled lands.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its size, in Wikipedia",
+   "key_sha256": "175cd5b8083cb87e807230ea4bc5472455c747c84fcd7acd3388934ef09b234e",
+   "note": "The label stands over \"usually 15 cm\" from Wikipedia's \"typically 15 cm\". \"Its size\" claims no particular measure, which fits a sentence that names none.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male’s length, 1903 book",
+   "key_sha256": "fa3a209ebd6892915ebb8db60fc08a55ab7570d5545a2eab608036c60eb0e87a",
+   "note": "The book says \"Length of ♂ about 6.50\", which is a male's length; 6.50 in is about 16.5 cm. The 1903 book is Coues, 1903.",
+   "rests_on": [
+    "lenm"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A female’s length, 1903 book",
+   "key_sha256": "9782d9504439278dedd94d7a44108b895c13eb2ed9c2ba359b4cc90f12797b98",
+   "note": "The book says \"♀ larger: length 7.00 or more\", which is a female's length; 7.00 in is 17.8 cm, and the page keeps \"or more\".",
+   "rests_on": [
+    "lenf"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-15",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "9fe6b2936126003d3e943ba47c7229b89bfa7003844a2ff3a618cf7a80d59098",
+   "note": "Everything under the title is range or habitat: \"found in the […] … Argentina\", \"Texas to Arizona and Southern California\", and \"lives in a […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "range2",
+    "range2",
+    "wp:lead/p1/s1",
+    "range2",
+    "wp:lead/p1/s1",
+    "range2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Wikipedia does not say what its figure measures. The book’s lengths of a male and of a female both lie above it.",
+   "key_sha256": "fd72a160d3c8f029929a0509d328637e9a7825cea7a87888d6c701bd7a9007c0",
+   "note": "Wikipedia says only 'small, typically 15 cm' and does not name what is measured. Coues 1903 gives '♂ about 6.50' (16.5 cm) and '♀ … length 7.00 or more' (17.8 cm), and both lie above 15 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "lenm",
+    "lenf",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "nestline",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Its nest is a cavity: it lays its eggs in hollows of trees and of column-shaped cacti.",
+   "key_sha256": "ca3063cdd244b9149f1a4cec8935dc2474aec7900b49334f62a2b03e42cbf8a9",
+   "note": "The ground says \"a cavity nesting […]\" its eggs. The line says only that, in plainer words, and leaves out the egg count.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The United States is left plain: Wikipedia’s sentence names only its south-west, and no state. In South America only the four countries that the sentence lists are filled.",
+   "key_sha256": "e6ab6063f7f7860f1feed8d200cd4e29ea98ac43153b3d134245e07c7f64e334",
+   "note": "The sentence says \"southwestern United States\" and names no state. It lists \"Brazil, Bolivia, Paraguay […]\" in South America, and the map fills exactly those four there.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "Every fill is for a sentence of Wikipedia’s. No part of the United States is filled, though the first line below names its south-west; of South America only the four countries that line names are filled.",
+   "key_sha256": "5be0cd18741c04deb4ee224e5aec82a30e5184d9f8ce690a36941693b1427aec",
+   "note": "The fills match the sentence and no US area is filled. But in the grounds the first line below is \"Mexico\"; the line that names the south-west and the four countries (\"It is found from the south-west of the United States…\") stands last, so it is unclear which line \"the first line below\" means.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "label-15",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "d31e0a1433257194e3e27c15ce8e3b3dd5d637f6f57139eb2afc5f10b412d49c",
+   "note": "Everything under the title speaks of where the bird lives: the range sentence (\"found in the […]… South America\"), the 1903 range \"Texas to Arizona and Southern California, and southward\", and \"lives in a […]\". The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "range2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Glaucidium brasilianum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Every fill is for a sentence of Wikipedia’s. The line below that begins “It is found” names the south-west of the United States, of which no part is filled, and South America, of which only the four countries it lists are filled.",
+   "key_sha256": "68bb6fd20936ed42ea76af4bb68d07a01fffda10cdad011fa37bb57aab05d287",
+   "note": "The map lists Lives for Mexico, Central America, Brazil, Bolivia, Paraguay […], all grounded in the one sentence \"found in the […]\". No US area is filled and only the four named South American countries are, as the note says.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Recurvirostra americana",
+ "files": {
+  "sections/wikipedia/American_avocet.html": {
+   "url": "https://en.wikipedia.org/wiki/American_avocet",
+   "fetched": "2026-12-05T19:32:06Z",
+   "bytes": 237951,
+   "sha256": "68199a746efb9a17818acb46fca4849a396fb86538cdccbf60bfacb15365a6d1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q469992.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q469992.json",
+   "fetched": "2026-12-05T02:34:57Z",
+   "bytes": 146927,
+   "sha256": "41b0d016125bff55fc570a2bfd88a022ad1ba84da9ac75ffd7d35340e5425f41",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q469992.html": {
+   "url": "https://www.wikidata.org/wiki/Q469992",
+   "fetched": "2026-12-06T17:06:41Z",
+   "bytes": 533494,
+   "sha256": "00ec99a62aa6c8f40b6767797ff3f80d323920ae99c960d61162ff8b58518d62",
+   "licence": "CC0 1.0"
+  }
+ }
+}

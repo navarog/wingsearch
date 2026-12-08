@@ -1,0 +1,782 @@
+{
+ "bird": "Histrionicus histrionicus",
+ "slug": "harlequin-duck",
+ "name": "Harlequin Duck",
+ "sources": {
+  "wikipedia": "Harlequin_duck",
+  "wikidata": "Q331179"
+ },
+ "why": [
+  "The lead is the name. The article opens with Harlequin, the stage character in bright dress, and the 1903 book explains the Latin name by a stage-player and calls the markings fantastic. The book’s account has no figure, so the page has no picture and the male’s colours are told in words under Size and look.",
+  "No sentence of the article gives a length or a wingspan (they stand in a table), so the 1903 book’s two measures of the male stand on a ruler; the clutch, the days on the eggs and the eggs’ two measures are the article’s. The map is the book’s three continents with Greenland and its two breeding states, and two lands from a sentence of Wikipedia’s; the lines beside it say how much less land the article names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Dressed to play a part",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small sea duck is named after Harlequin, a character in colourful clothes from the commedia dell’arte, a theatre of Italy.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its scientific name comes from histrio, the Latin word for an actor. A 1903 book explains: the bird is decked out in various colours, as if to play a part.",
+      "on": [
+       "wp:lead/p1/s3",
+       "gname"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book finds this one species of its genus remarkable for its fantastic markings: the male is patched with different colours.",
+      "on": [
+       "gone"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A male’s length",
+       "stat": {
+        "id": "len",
+        "number": "lenm"
+       },
+       "whose": "From a 1903 book."
+      },
+      {
+       "kicker": "A male’s wings, spread",
+       "stat": {
+        "id": "span",
+        "number": "extm"
+       },
+       "whose": "From a 1903 book."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "A male’s length"
+       },
+       {
+        "of": "span",
+        "label": "His wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A breeding male is slate blue, dark on head and neck and mostly lighter on the body, with chestnut sides.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "His white marks: before the eye a big crescent, behind it a small round dot, down the neck’s side a bigger oval spot, and between head and breast a collar edged with black.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lookf",
+      "say": "Three white patches mark the head of a female; her feathers are brownish grey, less colourful than a male’s.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "sizef",
+      "say": "A 1903 book gives its measures for the male; the female, it says, is at or under the lowest or the average of them.",
+      "on": [
+       "size4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds along cold streams whose water moves fast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is usually found near white water and pounding surf.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It migrates, though over no great distance. Most birds winter by rocky shores along the Pacific and the Atlantic coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s3",
+        "from": "crustaceans"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s. Molluscs, which it eats too, have no picture here."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects, crustaceans and molluscs are what it eats.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It gets its food by diving or by swimming below the surface, and it dabbles too.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–8",
+        "unit": "eggs",
+        "as": "4 to 8 eggs",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 6–8–10",
+         "to": "eggs 6–8–10"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "27–29",
+        "unit": "days",
+        "as": "27–29 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An egg’s length",
+        "stat": {
+         "id": "egg-len",
+         "fig": "5.1–6.2",
+         "unit": "cm",
+         "as": "5.1–6.2 cm",
+         "on": [
+          "wp:Breeding/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "An egg’s width",
+        "other": true,
+        "stat": {
+         "id": "egg-wid",
+         "fig": "3.6–4.1",
+         "unit": "cm",
+         "as": "3.6–4.1 cm",
+         "on": [
+          "wp:Breeding/p2/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Usually the nest lies on the ground close to a stream, in a spot that is well hidden.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: the nest is on the ground, under rocks and the like, or (with a question mark) in the hollow of a tree or stump; it is made of weeds, grasses and the parents’ down.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book calls the eggs pale buff or creamy.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A harlequin duck keeps to one mate. Pairs form during winter, the mating season, and their bonds last for more than one year.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The males rarely take part in caring for the young.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Courting starts in a young duck’s first winter. A female finds success by her second year; a male rarely forms a lasting bond before his fourth winter.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Male and female alike choose their mate and defend their bond, to show that they are faithful to their partner.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "con-europe",
+       "con-asia",
+       "con-north-america"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Europe, Asia, North America, northerly and chiefly coastwise, but also in interior",
+       "to": "Europe, Asia, North America, northerly and chiefly coastwise, but also in interior"
+      }
+     },
+     {
+      "area": "GRL",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "Greenland",
+       "to": "Greenland"
+      }
+     },
+     {
+      "area": [
+       "US-CO",
+       "US-CA"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "breeds in Rocky Mts. of U. S., as in Colorado",
+       "to": "Sierra Nevadas of California"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "S. in winter to Middle States and California",
+       "to": "S. in winter to Middle States and California"
+      },
+      "why": "the book gives these as a limit: how far south the bird goes in winter"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "not common on Atlantic coast beyond northern New England",
+       "to": "not common on Atlantic coast beyond northern New England"
+      },
+      "why": "the book names a coast and a limit here, and says the bird is not common beyond it"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "Rocky Mts. of U. S.",
+       "to": "Rocky Mts. of U. S."
+      },
+      "why": "a range of mountains; the book names the United States only as the land the range lies in"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "lat. 38° in Sierra Nevadas",
+       "to": "lat. 38° in Sierra Nevadas"
+      },
+      "why": "a line of latitude and a range of mountains"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range1",
+       "from": "north, as from Newfoundland to Alaska",
+       "to": "north, as from Newfoundland to Alaska"
+      },
+      "why": "a direction and a limit (“from … to”): the book gives the two lands as the ends of a stretch"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe, Asia and North America are filled whole, though the book adds “northerly and chiefly coastwise”. Colorado and California are filled whole as “Breeds”, though the book means the mountains it names in them. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "ISL",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Iceland"
+     }
+    },
+    {
+     "area": "RUS",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Russia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The three continents, Greenland, Colorado and California are filled from a book of 1903; Iceland and Russia are marked “Breeds” for a sentence of Wikipedia’s, Russia whole though the sentence means its east. The first line below names far less land than the map fills. Greenland keeps the book’s “Lives”, though that line has the bird breeding there, and western Europe is filled, where the second line knows only a very rare migrant.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Iceland, in Greenland, in the east of Russia, and in the north-west and the north-east of North America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In western Europe it turns up as a very rare migrant.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book has it going south in winter to the “Middle States” and California, but not common on the Atlantic coast beyond northern New England.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In eastern North America its numbers are falling, and the population there is considered endangered.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Two possible causes are named: hydroelectric projects, which take away habitat, and oil spills near the coast, which kill birds.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "After a dive it bounces like a cork: its smooth, tightly packed feathers hold a lot of air and make it float extremely well.",
+      "on": [
+       "wp:Behaviour/p1/s4",
+       "wp:Behaviour/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The trapped air is vital, too, for keeping so small a body warm in chilly water.",
+      "on": [
+       "wp:Behaviour/p1/s4",
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A pair can “divorce”: one partner or the other may leave to go after a better mate. This is uncommon, though.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is the only living species of its genus. Two more harlequin ducks, prehistoric ones, are known from fossils: one from Oregon, and one that lived in California.",
+      "on": [
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Among its other names are glacier duck, totem pole duck, white-eyed diver, blue streak, squeaker, and lords and ladies.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2",
+      "say": "A 1903 book gives Painted Duck, Mountain Duck, Rock Duck, Lord and Lady, and Squealer; Wikipedia’s article has “squeaker” and “lords and ladies”.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "George Edwards, an English naturalist, pictured and described this duck in 1747, in a book on uncommon birds. His etching was made from a preserved bird brought from Newfoundland to London.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "oldname",
+      "wpq": "wp:Taxonomy/p1/s2",
+      "from": "The Dusky and Spotted Duck",
+      "to": "The Dusky and Spotted Duck"
+     },
+     "lead_in": "What he called it in English"
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Carl Linnaeus named it Anas histrionica in 1758, placing it among the geese, swans and ducks of the genus Anas. Its genus of today, Histrionicus, was set up by René Lesson in 1828.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The book has it breeding in the Rocky Mountains of the United States, as in Colorado, in the Sierra Nevada of California at latitude 38°, and northward, as from Newfoundland to Alaska.",
+   "on": [
+    "range1"
+   ],
+   "why": "the legend of the map shows these words of the book as they run; the page ran long"
+  },
+  {
+   "say": "A 1903 book gives the grown male an olive bill, a reddish-brown iris and greyish-blue feet with dusky webs and pale claws.",
+   "on": [
+    "look"
+   ],
+   "why": "the look has its two lines from the article; the bill’s colour differs between the two sources (see the doubts), and neither is shown"
+  },
+  {
+   "say": "The article gives a blue-grey bill and a reddish eye.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "against the 1903 book’s olive bill; told in the doubts, not on the face"
+  },
+  {
+   "say": "The male has a black stripe over the crown with chestnut at each side of it, and a white bar with black edges between breast and sides.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long; the look keeps the marks a child can find first"
+  },
+  {
+   "say": "The male’s tail is black and pointed, the wing patch a metallic blue, and white inner wing feathers show on the folded wing.",
+   "on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ],
+   "why": "feather names that need explaining; not for a child of ten"
+  },
+  {
+   "say": "The female’s three patches: one round behind the eye, a bigger one between eye and bill, a small one over the eye.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "the line on the female says there are three; where each sits is a detail"
+  },
+  {
+   "say": "A 1903 book also measures the male’s folded wing, tail, tarsus and bill.",
+   "on": [
+    "size4"
+   ],
+   "why": "measures of parts; the page keeps the length and the spread of the wings"
+  },
+  {
+   "say": "A 1903 book gives the eggs as 2.10 × 1.60 to 2.40 × 1.75, in inches by the book’s custom.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s two measures of the egg stand on a ruler; the book’s are no figure of the proved data and name no unit"
+  },
+  {
+   "say": "The article says no subspecies are accepted.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the article’s own box lists two subspecies, one marked as disputed; and the word needs explaining"
+  },
+  {
+   "say": "In the winter mating season the males are in what the article calls an alternate plumage.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "a term the page cannot explain from its sources"
+  },
+  {
+   "say": "The two fossil ducks were first put in other genera; the one from Oregon is of the Miocene, the one of California of the Late Pliocene.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "names and ages beyond a child of ten; the fun fact keeps the two places"
+  },
+  {
+   "say": "Harlequin is Arlecchino in Italian and Arlequin in French.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the lead keeps to who Harlequin is"
+  },
+  {
+   "say": "The article explains histrionicus as theatrical, or as harlequin-like.",
+   "on": [
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "the lead already gives the Latin word for an actor, from the article and from the book"
+  },
+  {
+   "say": "Linnaeus gave a short description and pointed to the work of Edwards.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "Its names has four tiles already"
+  },
+  {
+   "say": "The air in the feathers is what keeps so small a bird warm.",
+   "on": [
+    "wp:Behaviour/p1/s5"
+   ],
+   "why": "shown as the small line under the first fun fact; kept here in case that line is cut"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs. Wikipedia gives it only in a table of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Harlequin duck”, the revision of 23 November 2026: a table under the heading “Standard Measurements”, in the section Description, has a row for the weight; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, pp. 932–933: none. Wikidata, item Q331179, as it stood on 13 November 2026: no mass.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: no sentence of the article gives one; its table of measurements has 15–17 in (380–430 mm), which this page does not cite. The 1903 book’s male, 16.00–17.00 inches (40.6–43.2 cm), stands on the face and lies at the top of the table’s span.",
+  "The wingspan: the 1903 book’s word is “extent”, 24.00–27.00 inches (61.0–68.6 cm) for the male; the page calls it the wings, spread, as earlier pages do for this book. The article’s table has 26 in (660 mm), inside the book’s span; the card prints 61.",
+  "The weight: the article has it only in the table (600 g); the note in the sources says so. Neither the book nor Wikidata gives one.",
+  "The clutch: the article has 4 to 8, the 1903 book “6–8–10”. Both are shown, the article’s as the figure.",
+  "The nest: the article has it usually on the ground by a stream; the 1903 book names a hollow tree or stump first, with a question mark, then the ground under rocks. Both are shown and the question mark is told.",
+  "The eggs’ size: the article’s 5.1–6.2 by 3.6–4.1 cm is shown; the book’s 2.10 × 1.60 to 2.40 × 1.75 (inches, about 5.3 × 4.1 to 6.1 × 4.4 cm) is close to it and stands among the candidates.",
+  "The bill: the article calls it blue-grey, the 1903 book olivaceous. Neither is shown; both stand among the candidates.",
+  "The names: the 1903 book has “Squealer” and “Lord and Lady” where the article has “squeaker” and “lords and ladies”. The small line under the names says whose each is.",
+  "Subspecies: one sentence of the article says none are accepted, and the article’s box lists two, one marked disputed. The page says nothing of subspecies.",
+  "The book’s two passages on the Latin name and on the markings are said of the genus Histrionicus, which the book gives one species. The first lead line from the book rests on the genus’s etymology; the second says “this one species of its genus”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s box says the same; that is no sentence. The one sentence that speaks of a status says the population of eastern North America is declining and counted as endangered; it names no list, no body and no year, so it stands as a plain line under the status and is named in status_read, not beside the status.",
+  "The map, the continents: the book’s list “Europe, Asia, North America” fills the three continents whole by the rule of names, though the book adds that the bird is northerly and chiefly on the coasts. The line under the legend and the line under the map say so. Greenland is filled from the book as “Lives”: the book names it last, after a semicolon, and it is not certain that “breeds” reaches it.",
+  "The map, Wikipedia’s lands: Iceland (named) and Russia (a part: the sentence says its east) are added as “Breeds”. Greenland could not be: a sentence’s fill may not paint over the whole of a book’s fill, so it keeps “Lives”, and the line under the map says that the article has the bird breeding there. North America’s north-west and north-east are not added: a part of a continent named by the continent, and the book’s fill of the continent would be painted over.",
+  "The map, not drawn: the Middle States and California as a winter limit, the Atlantic coast beyond northern New England, the Rocky Mountains, the Sierra Nevada at latitude 38°, and Newfoundland to Alaska (“from … to”, read as the two ends of a stretch). California is drawn all the same, as a breeding place, for the book’s other words. The article names Newfoundland only as where a specimen of 1747 came from; that is no place of the map.",
+  "Wikidata’s only other statement is a range map image without a source: not shown, and nothing is read from a map of someone else’s. No statement of the item rests on a reference to a Cornell Lab site.",
+  "Food pictures: the picture under “crustaceans” (the build’s shrimp) is a new pair that a reader of pictures has yet to read. A second reader doubted a note that said what that picture shows while it is unread (round 601), so the note names only the beetle, read as a stand-in for “insects”. Should the reader of pictures call the shrimp a stand-in, the note has to name it too; should it not fit, the tile goes and the line under it carries the word. No picture is held for molluscs, so they stand in the line and in the note. The card’s food (invertebrate, fish) is the game’s; no source in hand names fish.",
+  "The block of Wikipedia’s words is the English name of 1747: five words that cannot be told in other words.",
+  "The fun fact on the fossils is of the genus as much as of the species; it is kept because it says of this bird that it is the only living one of its genus.",
+  "The lead: the name and the dress are taken as what the bird is known for; the bounce after a dive stands among the fun facts.",
+  "Length: 56 statements and about 1,070 words on the face, above the guide’s aim; the map’s legend keeps the book’s long phrases and, with the two lines beside the map, takes some 260 of them. The book’s breeding places as a line of their own were cut for length and stand among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p2/s1",
+   "why": "it speaks of one population, that of eastern North America, and names no list, no body and no year: no Red List status of the species. The page says it in a plain line under the status."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals, THE PUFFIN. with full stop. Second line: the Latin name is set in small capitals with the acute accents on the e of Fratércula and the first a of árctica, then (Linnæus). in brackets with the æ ligature.",
+   "words": "THE PUFFIN. Fratércula árctica (Linnæus)."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Even in winter it is seldom altogether absent from British waters; while from the end of March to early in April or May—according to latitude—it begins to return to its breeding-places, which it leaves with great regularity in the latter part of August."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'lunde' and 'ey' are in italics; no comma or other mark between 'lunde' and 'puffin' or between 'ey' and 'island'.",
+   "words": "At the present day comparatively few nest in the Isle of Wight, or on the mainland of Dorsetshire, Devon and Cornwall; but numbers breed in the Scilly Islands, and myriads burrow in the slopes of Lundy Island, which consequently received its name (lunde puffin, ey island) from the Scandinavian rovers who formerly resided there."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'Flam-borough' is divided at a line end.",
+   "words": "Many haunts exist in Wales, as well as a few in the Isle of Man; but the Flamborough range of cliffs, and some of the Farne Islands, are the only resorts known on the east side of England."
+  },
+  "range3-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Norway—especially",
+     "picture_has": "Norway—-especially",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. At the end of the second line the dash after 'Norway' is followed by a second, short stroke with a small gap between them, so the mark looks like a long dash and a hyphen; 'especially' begins the next line. It may be one dash lengthened to fill the line. The second dash, 'circle—as', is a single clean dash. All letters agree, Færoes has the æ ligature.",
+   "words": "This species is the most abundant of the rock-birds which visit the Færoes, and there are vast colonies on the coast of Norway—especially north of the Arctic circle—as well as in Iceland.",
+   "then": "kept: the dash is printed in two pieces, a short stroke and a long one with a hair's gap between them, as a dash is lengthened to fill out its line; it stands between the same two words and is set as one dash, as the other dash of the passage is"
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Southward, our form breeds on the Atlantic coast of America down to the Bay of Fundy, migrating in winter as far as Massachusetts."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The mark after 'June' has a short, faint lower stroke; it looks like a semicolon, but a colon cannot be ruled out for certain.",
+   "words": "Returning to Europe, the Puffin nests on many of the smaller Channel Islands, as well as on the coast of France, and I observed numbers off the Berlengas Islands in June; while in winter the bird is not uncommon in the Mediterranean as far east as Sicily, and it has wandered to the Canary Islands."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Raised points in 2·25 and 1·6; old-style figures.",
+   "words": "In May a single egg is deposited in the fissure of a cliff, or at some distance down a burrow in short turf or loose soil; it is at first of a dull white, freckled or even zoned with pale brown or lilac, but the rough granular shell soon becomes stained: measurements 2·25 by 1·6 in."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "In some places the eggs are laid under stones, or without cover on ledges."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The dash after 'parents' stands at a line end and is a single clean dash.",
+   "words": "Incubation lasts fully a month, and the nestlings, which are covered at first with black down, remain for about three weeks in their retreat; being fed with herring-fry and other small fishes, carried transversely in the bills of their parents—as many as eight at a time."
+  },
+  "food2-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "distances—sometimes",
+     "picture_has": "distances-—sometimes",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. The dash after 'distances' is longer than the dash in 'miles—on' and seems to be in two pieces: a short stroke next to 'distances', a very small gap, then the long dash. It may be one dash with a worn place. All letters and the other marks agree.",
+   "words": "Crustaceans and other marine creatures are also eaten; the birds going out to procure food with great regularity, and flying long distances—sometimes fifty miles—on the quest.",
+   "then": "kept: the dash is printed in two pieces, a short stroke and a long one with a hair's gap between them, as a dash is lengthened to fill out its line; it stands between the same two words and is set as one dash, as the other dash of the passage is"
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Old-style figures; small letter l in 'length'. The print goes on with a comma and 'wing 6 in.' after 'in.'",
+   "words": "length 13 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "The print goes on with ' ;' after 'in.'",
+   "words": "wing 6 in."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "In autumn the horny frontal sheath of the bill is shed in several pieces, and the bill is consequently much smaller in winter, as well as duller in colour."
+  }
+ }
+}

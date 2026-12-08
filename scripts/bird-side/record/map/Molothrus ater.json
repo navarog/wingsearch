@@ -1,0 +1,28 @@
+{
+ "bird": "Molothrus ater",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Temperate N. Am.",
+   "fact": "map1",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Temperate N. Am.",
+   "fact": "map1",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "S. in winter through Mexico",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": []
+}

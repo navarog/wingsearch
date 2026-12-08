@@ -1,0 +1,26 @@
+{
+ "bird": "Rynchops niger",
+ "files": {
+  "sections/wikipedia/Black_skimmer.html": {
+   "url": "https://en.wikipedia.org/wiki/Black_skimmer",
+   "fetched": "2026-12-06T17:02:37Z",
+   "bytes": 189389,
+   "sha256": "49abe60541455fb0d99bfc1d78a3ab57c9a2a42f8be4589301967076712da87d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q516662.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q516662.json",
+   "fetched": "2026-12-05T02:37:10Z",
+   "bytes": 151760,
+   "sha256": "6492d11412eb3af2191b862a97713f7d9bf6a5a1197bce315cf8d3f71e332141",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q516662.html": {
+   "url": "https://www.wikidata.org/wiki/Q516662",
+   "fetched": "2026-12-06T17:02:47Z",
+   "bytes": 550224,
+   "sha256": "15610350e82e51dffbd5af4715a897fefb9a8a852e1521a64d98d2a00e6baf89",
+   "licence": "CC0 1.0"
+  }
+ }
+}

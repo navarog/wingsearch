@@ -1,0 +1,313 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Vermivora cyanoptera",
+ "common": "Blue-Winged Warbler",
+ "card": {
+  "id": 45,
+  "common": "Blue-Winged Warbler",
+  "set": "core",
+  "points": 8.0,
+  "wingspan_cm": 20,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "This warbler especially likes to nest on the edges between forest and fields.",
+  "power": null,
+  "color": null,
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 367,
+   "page": "311",
+   "lines": [
+    [
+     367,
+     52
+    ],
+    [
+     367,
+     52
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "311",
+     "text_layer": "H. pi'nus. (Lat.^mws, a pine-tree. Fig. 168.) Blue-winged Yellow Warbler.",
+     "text": "H. pi'nus. (Lat. pinus, a pine-tree. Fig. 168.) Blue-winged Yellow Warbler.",
+     "differences": [
+      {
+       "text_layer": "(Lat.^mws,",
+       "scan": "(Lat. pinus,"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "H. pinus, “Blue-winged Yellow Warbler”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n364/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 368,
+   "page": "312",
+   "lines": [
+    [
+     368,
+     2
+    ],
+    [
+     368,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "312",
+     "text_layer": "Length about 4.75; extent 7.50",
+     "text": "Length about 4.75; extent 7.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n365/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n365/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 368,
+   "page": "312",
+   "lines": [
+    [
+     368,
+     4
+    ],
+    [
+     368,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "312",
+     "text_layer": "Eastern U. S., N. to Massachusetts and Minnesota, W. to Kansas, Indian Territory, and Texas; common, migratory, breeding in most of range, wintering extralimital in Mexico and Central America.",
+     "text": "Eastern U. S., N. to Massachusetts and Minnesota, W. to Kansas, Indian Territory, and Texas; common, migratory, breeding in most of range, wintering extralimital in Mexico and Central America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n365/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n365/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 368,
+   "page": "312",
+   "lines": [
+    [
+     368,
+     7
+    ],
+    [
+     368,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "312",
+     "text_layer": "Nest on the ground; eggs 4-5, 0.67 X 0.48, white, sprinkled with reddish-brown and blackish dots chiefly abounding near the large end, laid late in May and early in June.",
+     "text": "Nest on the ground; eggs 4–5, 0.67 × 0.48, white, sprinkled with reddish-brown and blackish dots chiefly abounding near the large end, laid late in May and early in June.",
+     "differences": [
+      {
+       "text_layer": "0.67 X 0.48",
+       "scan": "0.67 × 0.48"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n365/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n365/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 367,
+   "page": "311",
+   "lines": [
+    [
+     367,
+     52
+    ],
+    [
+     367,
+     54
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "311",
+     "text_layer": "Adult $: Fore part of crown and entire under parts rich yellow; upper parts yellow-olive, becoming slaty-blue on wings and tail",
+     "text": "Adult ♂: Fore part of crown and entire under parts rich yellow; upper parts yellow-olive, becoming slaty-blue on wings and tail",
+     "differences": [
+      {
+       "text_layer": "Adult $:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n364/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n364/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "nest1",
+     "nest2",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 367,
+   "parts": [
+    [
+     "Wings ■with two",
+     "under tail-coverts"
+    ],
+    {
+     "leaf": 368,
+     "p": [
+      "312 SYSTEMA TIC",
+      "bill blue-black."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 368,
+   "parts": [
+    "N. Lawrence, of N. Y.) Lawrence's Warbler."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 368,
+   "parts": [
+    "(Of Cincinnati, Ohio, where discovered.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 368,
+   "parts": [
+    "Length 4.75; wing 2.50; tail 1.85; bill 0.44."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "nest1",
+  "nest2",
+  "look1"
+ ]
+}

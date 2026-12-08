@@ -1,0 +1,67 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals as in the words; second line in small capitals (type style) with the stress marks on Y of Cypselus and A of apus, and the ligature in Linnaeus, all as in the words.",
+   "words": "THE SWIFT. Cýpselus ápus (Linnæus)."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "Double curly quotation marks, set off with thin spaces in the print; the comma after Deviling stands inside the closing marks, as in the words.",
+   "words": "The Swift, often called “Screecher” and “Deviling,” is an abundant migrant to the British Islands."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "To Ireland it is a regular visitor, and, though uncommon in some parts of the west, it is plentiful in Mayo and Sligo."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "Ligature in Faeroes and the degree sign after 70 as in the words.",
+   "words": "To the Færoes the Swift is an occasional visitor, but it is found in Scandinavia up to 70° N. lat., and in Russia as far as Archangel."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "In Asia it breeds to the north of the Western Himalayas; while on migration it visits the Punjab and has occurred in the Andaman Islands."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "Throughout Europe our Swift is abundant in summer, often arriving in the sunny south early in March, though not until June in Lapland; while on migration it visits Madagascar and the extreme south of Africa, and is said to breed in Natal."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Holes under the eaves of cottages and other buildings, church towers, crevices in sea-cliffs, quarries, chalk-pits, as well as hollow trees, are the sites selected by the Swift for breeding; and to these it returns year after year."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "A few bits of straw and grass, with some feathers, collected on the wing and glued together by the viscous secretion of the bird, form its usual nest, but it sometimes robs of their dwellings Martins, House-Sparrows, and even Starlings."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The point before 65 is a raised point, as in the words.",
+   "words": "The eggs, laid late in May or early in June, are 2 in number, and when more are found in the same nest, they may be the produce of two females; they are oval, rough in texture, and dead-white: measurements 1 in. by ·65 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Incubation lasts eighteen days, and as a rule only one brood is produced in the season; backward young being abandoned by their parents when the time arrives for emigration."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Insects taken on the wing form the food, and the indigestible portions are rejected in the shape of pellets."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "The wild, screeching note is sometimes startling when uttered by birds sweeping by at lightning speed, and often in the worst of weather, for the Swift seems to revel in the storm."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 6.8, as in the words.",
+   "words": "wing 6·8 in."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Raised point in 6.75, as in the words; the print goes on with a semicolon after in., which lies after the last word given.",
+   "words": "Length (to the tip of the tail) 6·75 in."
+  }
+ }
+}

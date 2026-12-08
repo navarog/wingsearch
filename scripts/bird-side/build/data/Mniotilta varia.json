@@ -1,0 +1,450 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Mniotilta varia",
+ "common": "Black-and-White Warbler",
+ "card": {
+  "id": 577,
+  "common": "Black-and-White Warbler",
+  "set": "promoUS",
+  "points": 2.0,
+  "wingspan_cm": 20,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Black-and-white warblers probe for insects behind tree bark, often while upside down.",
+  "power": "Roll any 1 [die]. From the supply, gain either 1 of that food or 1 food showing on the opposite side.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 363,
+   "page": "307",
+   "lines": [
+    [
+     363,
+     24
+    ],
+    [
+     363,
+     25
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "307",
+     "text_layer": "M. var'ia. (Lat. varia, variegated. Fig. ]G4.) Varied Creeping Warbler. Whitepoll Warbler. Black- anu- white Creeper.",
+     "text": "M. var'ia. (Lat. varia, variegated. Fig. 164.) Varied Creeping Warbler. White-poll Warbler. Black-and-white Creeper.",
+     "differences": [
+      {
+       "text_layer": "Fig. ]G4.",
+       "scan": "Fig. 164."
+      },
+      {
+       "text_layer": "Whitepoll",
+       "scan": "White-poll"
+      },
+      {
+       "text_layer": "Black- anu- white",
+       "scan": "Black-and-white"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "M. varia, “Black-and-white Creeper”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 363,
+   "page": "307",
+   "lines": [
+    [
+     363,
+     25
+    ],
+    [
+     363,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "307",
+     "text_layer": "^, adult: Black; edges of feathers of upper parts, coronal, superciliary, and maxillary stripes, tips of greater and median wing-coverts, outer edges of inner secondaries and inner edges of quills and tail-feathers, and spots on inner webs of lateral tail-feathers, white; under parts white, with black streaks on throat, sides, and crissuin; bill and feet black.",
+     "text": "♂, adult: Black; edges of feathers of upper parts, coronal, superciliary, and maxillary stripes, tips of greater and median wing-coverts, outer edges of inner secondaries and inner edges of quills and tail-feathers, and spots on inner webs of lateral tail-feathers, white; under parts white, with black streaks on throat, sides, and crissum; bill and feet black.",
+     "differences": [
+      {
+       "text_layer": "^, adult:",
+       "scan": "♂, adult:"
+      },
+      {
+       "text_layer": "crissuin",
+       "scan": "crissum"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 363,
+   "page": "307",
+   "lines": [
+    [
+     363,
+     37
+    ],
+    [
+     363,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "307",
+     "text_layer": "Eastern N. Am.; N. to the ^- ^^ Fur Countries; W. to the Plains; accidental in California (Pasadena, Auk, 189G, p. 200); migratory; breeds throughout most of its range; winters from the southern border southward to the West Indies, Central America, and northern South America.",
+     "text": "Eastern N. Am.; N. to the Fur Countries; W. to the Plains; accidental in California (Pasadena, Auk, 1896, p. 260); migratory; breeds throughout most of its range; winters from the southern border southward to the West Indies, Central America, and northern South America.",
+     "differences": [
+      {
+       "text_layer": "the ^- ^^ Fur",
+       "scan": "the Fur"
+      },
+      {
+       "text_layer": "189G, p. 200",
+       "scan": "1896, p. 260"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 363,
+   "page": "307",
+   "lines": [
+    [
+     363,
+     40
+    ],
+    [
+     363,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "307",
+     "text_layer": "A common bird of woodland, thicket, and swamp, generally seen scrambling actively about the trunks and larger branches of the trees, rather like a Nuthatch than like a Creeper, the tail not being used as a prop.",
+     "text": "A common bird of woodland, thicket, and swamp, generally seen scrambling actively about the trunks and larger branches of the trees, rather like a Nuthatch than like a Creeper, the tail not being used as a prop.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 363,
+   "page": "307",
+   "lines": [
+    [
+     363,
+     43
+    ],
+    [
+     363,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "307",
+     "text_layer": "Nest on the ground or in a stump, of bark-strips, mosses, grasses, leaves, hair, etc.; eggs 4-5, 0.70 X 0.52, white, profusely marked with reddish and other dots.",
+     "text": "Nest on the ground or in a stump, of bark-strips, mosses, grasses, leaves, hair, etc.; eggs 4–5, 0.70 × 0.52, white, profusely marked with reddish and other dots.",
+     "differences": [
+      {
+       "text_layer": "0.70 X 0.52",
+       "scan": "0.70 × 0.52"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 363,
+   "page": "307",
+   "lines": [
+    [
+     363,
+     36
+    ],
+    [
+     363,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "307",
+     "text_layer": "Length 5.00-5.25",
+     "text": "Length 5.00–5.25",
+     "differences": [
+      {
+       "text_layer": "5.00-5.25",
+       "scan": "5.00–5.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5.00–5.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.7–13.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 363,
+   "page": "307",
+   "lines": [
+    [
+     363,
+     36
+    ],
+    [
+     363,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "307",
+     "text_layer": "extent 8.25-8.75",
+     "text": "extent 8.25–8.75",
+     "differences": [
+      {
+       "text_layer": "8.25-8.75",
+       "scan": "8.25–8.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n360/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "8.25–8.75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.0–22.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "habitat1",
+     "habitat2",
+     "nest1",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 363,
+   "parts": [
+    [
+     "Length 5.00-5.25; extent",
+     "nat. size."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 363,
+   "parts": [
+    "(Ad. nat. del. 2.75; tail 2.25; bill nearly 0.50."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 363,
+   "parts": [
+    [
+     "KOfx^aos, kompsos, dressy,",
+     "proper name.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 363,
+   "parts": [
+    [
+     "Coloration highly variegated;",
+     "feet pale."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 363,
+   "parts": [
+    [
+     "Two distinct sj)ecies",
+     "of America."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "habitat1",
+  "habitat2",
+  "nest1",
+  "len",
+  "ext"
+ ]
+}

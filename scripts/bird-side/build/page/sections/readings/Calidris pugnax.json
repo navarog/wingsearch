@@ -1123,6 +1123,69 @@
     "wp:Distribution_and_habitat/p1/s1",
     "wp:Distribution_and_habitat/p3/s3"
    ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "Europe and Africa are filled whole for the book’s wide words, and the main part of France whole though the book says only its north. Siberia is drawn as Russia in Asia, Holland as the main part of the Netherlands, Burma as Myanmar.",
+   "key_sha256": "fc3bd405b31ed0f31a60a2e10a418a2c985abdbe7802cc6730fe575316eebb0e",
+   "note": "The line matches the legend and map. Europe is filled under Lives for \"found over the rest of Europe\" and Africa under Winters for \"extending down both sides of Africa\". France (main part) is filled for \"the north of France\", and Siberia, Holland and Burma are drawn as Russia (in Asia), Netherlands (main part) and Myanmar.",
+   "rests_on": [
+    "range4",
+    "nest2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899. Sweden, Finland and Norway (its main part alone) are added as breeding lands for a sentence of Wikipedia’s. Great Britain, named in the first line below, has no fill of its own; New Guinea and Australia, named in the second, are not drawn. France and the Netherlands are drawn as their main parts, in Europe, though the book names only the north of France and Holland.",
+   "key_sha256": "85d21061724b6f81f662c8065bfab1cf778f10b289e55a3eeef8e7ddc42e47c0",
+   "note": "The fills come from Saunders 1899, and Sweden, Finland and Norway (main part) are added for Wikipedia's breeding counts. Great Britain has no fill of its own and New Guinea and Australia are not drawn, as the map shows. France and the Netherlands are drawn as main parts for \"the north of France\" and \"Holland\".",
+   "rests_on": [
+    "range4",
+    "nest2",
+    "nest3",
+    "nest2",
+    "range4",
+    "nest3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it nests in Poland, Germany, Holland, Belgium, and the north of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "110317af0a1a68b678daa37082e606fd5a092dfcaa4f215de598a61fa50e0267",
+   "note": "The book says \"it nests in Poland, Germany, Holland\". \"Holland\" is an older, shorter name for the Netherlands, and \"nests\" carries Breeds.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it nests in Poland, Germany, Holland, Belgium, and the north of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ecc7ee3abbae70dd8bf93f5c1e44de6983a661f177f49d3246e61a971c9061f3",
+   "note": "The book says \"it nests in ... the north of France\", which names France and carries Breeds. The book means only the north, which is no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
   }
  ]
 }

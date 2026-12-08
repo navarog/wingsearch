@@ -1,0 +1,54 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "a'ter (straight upright apostrophe as stress mark)",
+     "picture_has": "a′ter (slanting stress mark, a prime-like stroke after the syllable)",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark stands at the same place as in the words; only its form differs (print: slanting stroke like a prime; words: straight apostrophe). The point after 'Lat' is faint and sits a little high, but is a point. Everything else agrees, 'Fig. 315.' included. The English names are set in capitals and small capitals; the large capitals are the first letter of each name only (HEADED, BUNTING, TROOPIAL, BIRD, EYE begin with small capitals), which agrees with the words. 'COW-' / 'BUNTING' and 'COWPEN-' / 'BIRD' are divided at line ends, so the cut-out cannot show whether those two hyphens belong to the names; the other hyphens stand within a line.",
+   "words": "M. a'ter. (Lat. ater, black. Fig. 315.) Brown-headed Blackbird. Cow Blackbird. Common Cowbird. Cow-bunting. Cow-troopial. Cowpen-bird. Buffalo-bird. Lazy-bird. Clodhopper. Cuckold. Shiny-eye.",
+   "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Temperate N. Am., S. in winter through Mexico; migratory, abundant, gregarious, polygynous, polyandrous, parasitic."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Like the European Cuckoo, it builds no nest, laying its eggs by stealth in nests of various other birds, especially Warblers, Vireos, and Sparrows; and it appears to constitute, furthermore, a remarkable exception to the rule of conjugal affection and fidelity among birds."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Print has a curly apostrophe in 'Cowbird’s', as the words have.",
+   "words": "The Cowbird’s egg hatches in 10 or 11 days, and thus sooner than that of most birds; this obviously confers additional advantage."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Print has a curly apostrophe in 'Cowbirds’', as the words have.",
+   "words": "The list of birds in whose nests Cowbirds’ eggs have been found is now about 100, and includes a large number of Finches, Warblers, Chats, Greenlets, Wrens, Larks, Thrushes, Gnatcatchers, Flycatchers, etc.; there seems to be really little choice."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "Egg usually single; sometimes 2, 3, and even 4 are found in a nest; they range 0.75–1.00 × 0.60–0.70, averaging 0.85 × 0.65, and are white or whitish, fully speckled and dashed with browns and neutral tints, in very variable details of pattern."
+  },
+  "male-1": {
+   "same": true,
+   "note": "'steel-' / 'blue' is divided at a line end, so the cut-out cannot show whether the hyphen belongs to the word.",
+   "words": "Adult ♂: Lustrous green-black, with steel-blue, purple, and violet iridescence."
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 13.50"
+  },
+  "lenf-1": {
+   "same": true,
+   "note": "The mark after '7.50' (outside the words given) is worn and looks like a colon rather than a semicolon.",
+   "words": "Length 7.00–7.50"
+  }
+ }
+}

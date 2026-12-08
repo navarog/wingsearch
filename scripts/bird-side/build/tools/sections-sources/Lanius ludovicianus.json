@@ -1,0 +1,26 @@
+{
+ "bird": "Lanius ludovicianus",
+ "files": {
+  "sections/wikipedia/Loggerhead_shrike.html": {
+   "url": "https://en.wikipedia.org/wiki/Loggerhead_shrike",
+   "fetched": "2026-12-06T17:09:02Z",
+   "bytes": 287626,
+   "sha256": "9032583b36bf5d113ffc4396d809f3b32bb99dc9d3a2a25736e59c626f96f565",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q430863.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q430863.json",
+   "fetched": "2026-12-05T02:43:22Z",
+   "bytes": 132766,
+   "sha256": "0f98fa1fe80a6f60908bdfc96dda05de459049cdd31ece934c9aab576bc2f47d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q430863.html": {
+   "url": "https://www.wikidata.org/wiki/Q430863",
+   "fetched": "2026-12-06T17:09:07Z",
+   "bytes": 493866,
+   "sha256": "975960fde653d5fd0570d74fc279225395e04a78a1fe09cecf90484adc420dec",
+   "licence": "CC0 1.0"
+  }
+ }
+}

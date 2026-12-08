@@ -1,0 +1,823 @@
+{
+ "bird": "Dryobates minor",
+ "slug": "lesser-spotted-woodpecker",
+ "name": "Lesser Spotted Woodpecker",
+ "sources": {
+  "wikipedia": "Lesser_spotted_woodpecker",
+  "wikidata": "Q184518"
+ },
+ "why": [
+  "The lead is the bird’s size: Wikipedia has it as the smallest woodpecker of Europe, and both the article and the 1899 book say that it is easily missed, small and high in tall trees. A child can hold on to that.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, the span of weights against the average of fifty weighed birds, and the bird against the burrow it nests in. Habitat is told in the lead and has no part of its own. The map is the 1899 book’s alone."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf479",
+  "alt": "An old black-and-white engraving of a small bird clinging to the slanting trunk of a tree, seen from behind, with its head turned to the right. It has a pale cheek and a short pointed bill, and its dark back and folded wings are crossed by pale bars.",
+  "credit": "From Saunders, 1899, p. 277, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Europe’s smallest woodpecker",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is the smallest of Europe’s woodpeckers.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is small and spends most of its time high up, at the top of tall trees in parks and woods. That is why it is often overlooked.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book says much the same: small, and partial to tall trees such as elms and poplars, it frequently escapes notice.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "If one is spotted on a trunk, its bars may give it away at once: narrower ones run across its lower back, and broad ones mark its wings.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14–16.5",
+        "unit": "cm",
+        "as": "14 to 16.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "24–29",
+        "unit": "cm",
+        "as": "24 to 29 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "17–25",
+        "unit": "g",
+        "as": "17 to 25 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "What adults weigh"
+       },
+       {
+        "label": "Average of 50 weighed in Great Britain",
+        "other": true,
+        "stat": {
+         "id": "avg",
+         "fig": "19.8",
+         "unit": "g",
+         "as": "19.8 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male’s crown is crimson; the female’s is white.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its upper back and nape are black, and lower down the back has black and white bars. Underneath it is white, streaked on the flanks.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Ecology/p2/s3",
+        "from": "insect larvae"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, an 1899 book’s word. “Insect larvae” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Between autumn and spring it mainly hunts insect larvae that live in wood. It often finds them in thin dead branches on living trees.",
+      "on": [
+       "wp:Ecology/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the breeding season it eats more insects that live on the surface, on the leaves and bark of trees.",
+      "on": [
+       "wp:Ecology/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Chicks in the nest are fed mainly on surface-living insects, aphids and larvae for example.",
+      "on": [
+       "wp:Ecology/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–8",
+        "unit": "eggs",
+        "as": "Five to eight highly polished white eggs",
+        "on": [
+         "wp:Ecology/p4/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "6–7 eggs",
+         "to": "6–7 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "How high up the hole may be",
+       "stat": {
+        "id": "high",
+        "fig": "10–20",
+        "unit": "m",
+        "as": "as high as 10–20 m",
+        "on": [
+         "wp:Ecology/p3/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The burrow, from side to side",
+        "stat": {
+         "id": "hole",
+         "fig": "2.5–5",
+         "unit": "cm",
+         "as": "2.5–5 cm",
+         "on": [
+          "wp:Ecology/p3/s3"
+         ]
+        }
+       },
+       {
+        "label": "Nesting cavity below the entrance: often this or more",
+        "stat": {
+         "id": "deep",
+         "fig": "30",
+         "unit": "cm",
+         "as": "30 cm",
+         "on": [
+          "wp:Ecology/p4/s1"
+         ]
+        }
+       },
+       {
+        "of": "len",
+        "label": "The grown bird’s length",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a hole the bird digs out itself. It does not always carry the chips away, and a litter of them can show where a nesting hole is.",
+      "on": [
+       "wp:Ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: the hole is often made in the highest branches of poplars and other tall trees, but sometimes at a very moderate height, in oaks, chestnuts, fruit trees, hawthorns or pollard willows.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white with a high polish, and lie on chips and wood dust. As a rule there is a single brood.",
+      "on": [
+       "wp:Ecology/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Wikipedia’s article puts the laying in the second half of May; an 1899 book, about the middle of May.",
+      "on": [
+       "wp:Ecology/p4/s2",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "Its call is a “keek”, said again and again. For a bird this small it is loud.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "call1b",
+      "say": "An 1899 book calls the usual note an often repeated “keek”, and says the male also makes a vibrating noise.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "drum1",
+      "say": "It also makes a vibrating rattle. With experience, a listener can tell it from the rattle of the larger great spotted woodpecker.",
+      "on": [
+       "wp:Ecology/p1/s1",
+       "wp:Ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "drum1b",
+      "say": "It has this in place of a song. It may be heard at any time, but most often early in the year, when courtship begins.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "Its habits are much like the great spotted woodpecker’s. When it bounds from one tree to the next it looks stumpy in the same way, almost like a triangle.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "fly1b",
+      "say": "An 1899 book says its flight and general habits hardly differ from those of its congener, a bird of the same genus, except perhaps that it is extremely restless.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "res1",
+      "say": "Its populations are mostly resident, which means they stay all year, but to some degree they can be nomadic and wander.",
+      "on": [
+       "wp:Ecology/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "res1b",
+      "say": "Old holes are where it roosts when night comes.",
+      "on": [
+       "wp:Ecology/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "generally distributed throughout the greater part of Europe",
+       "to": "generally distributed throughout the greater part of Europe"
+      }
+     },
+     {
+      "area": "RUS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "in Russia it is found",
+       "to": "in Russia it is found"
+      }
+     },
+     {
+      "area": "TUR",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "common in Southern Russia and Turkey",
+       "to": "common in Southern Russia and Turkey"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "In Scandinavia the Lesser Spotted Woodpecker breeds",
+       "to": "lat. 70°"
+      },
+      "why": "the book names a wide region here and no single land in it, and gives a limit there (“as far north as lat. 70°”)"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "up to Archangel",
+       "to": "the Petchora and the Ob"
+      },
+      "why": "limits (“up to”, “to lat. 67°”): the book says how far north in Russia the bird is found"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "eastward, to the Pacific",
+       "to": "eastward, to the Pacific"
+      },
+      "why": "a direction and a limit (“eastward, to”): the book says how far east the range runs"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, though the book says only “the greater part” of it; Russia and Turkey are filled whole too. “Scandinavia”, where the book says the bird breeds, has no fill of its own. “About this map” lists it with the limits that are not drawn.",
+    "on": [
+     "range3",
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1899 alone, and all of it as “Lives”: Scandinavia, where the book has the bird breeding (the line on it below), is not marked by itself. The Palearctic region, which is the range in Wikipedia’s word (the small line below), is not drawn as such.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "An 1899 book has it spread through the greater part of Europe. Eastward, towards the Pacific, it says, the range reaches rather less far north.",
+      "on": [
+       "range3",
+       "habitat2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Wikipedia’s article gives its range as the Palearctic region.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Scandinavia it breeds as far north as 70° of latitude, the 1899 book says.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In England, the 1899 book found it rather common near London and along the valley of the Thames.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A report of 2017 put the number in the United Kingdom at around 2,000. Since 2009 it had almost halved.",
+      "on": [
+       "wp:Ecology/p5/s4"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "The blame, said the British Ornithology Trust, lay with the modern habit of quickly clearing dead trees from woodland and parks. That takes away the decaying wood these birds like best to nest in.",
+      "on": [
+       "wp:Ecology/p5/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Its numbers commonly go up and down from year to year.",
+      "on": [
+       "wp:Ecology/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It chips rotten wood away to reach larvae that bore into it. Often the litter under the tree is the first sign of insects attacking the upper branches.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its scientific name, Dryobates minor, is put together from Ancient Greek words for “woodland” and “walker” and the Latin word for “smaller”.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On the head of a young bird there is crimson, more or less, whether it is male or female.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, listed it in 1758 as Picus minor.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It used to be counted in the genus Dendrocopos, and some authorities still list it there.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book heads its account “The Lesser Spotted Woodpecker” and writes the scientific name as Déndrocopus minor. Wikipedia’s article calls the spelling Dendrocopus incorrect; it writes Dendrocopos.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The 1899 book also calls it the little “Barred” Woodpecker.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The male also has a brown forehead and two black stripes on the face.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a detail of the face; the look keeps to the crown and the bars"
+  },
+  {
+   "say": "The outer feathers of the tail are barred too.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the bars are in the lead already"
+  },
+  {
+   "say": "Legs and bill are slate-grey.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "the page ran long; the look has two lines"
+  },
+  {
+   "say": "It looks much the same in every season.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "says what does not happen; not worth a child’s while"
+  },
+  {
+   "say": "Both parents help to sit on the eggs.",
+   "on": [
+    "wp:Ecology/p4/s3"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "Now and then it uses an old hole or a natural hollow, or makes one bigger.",
+   "on": [
+    "wp:Ecology/p4/s4"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "The hole is usually a good way above the ground.",
+   "on": [
+    "wp:Ecology/p3/s2"
+   ],
+   "why": "the figure of the height says it with a number"
+  },
+  {
+   "say": "Its burrow is smaller than the great spotted woodpecker’s.",
+   "on": [
+    "wp:Ecology/p3/s3"
+   ],
+   "why": "the width is shown on a ruler, against the bird’s own length"
+  },
+  {
+   "say": "Linnaeus gave Europe as the place the bird came from; that is now narrowed to Sweden.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "needs the idea of a type locality; not for a child of ten"
+  },
+  {
+   "say": "Friedrich Boie, a German naturalist, had first brought in the genus name Dryobates in 1826.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "Its names has four tiles and three naturalists would be one too many"
+  },
+  {
+   "say": "An 1899 book: the eggs are like the Wryneck’s, but more ivory-like and creamy-white, and slightly smaller, ·75 by ·57 in.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a comparison with another bird that the page does not show; the measure is in inches and no figure of the packet"
+  },
+  {
+   "say": "An 1899 book gives the wing as 3·7 in., which is 9.4 cm.",
+   "on": [
+    "number2"
+   ],
+   "why": "the wing of a skin, easily taken for the spread of the wings, which Wikipedia gives"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 26 centimetres.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside Wikipedia’s span, which stands on the face"
+  },
+  {
+   "say": "In Britain the 1899 book calls it less widely spread than the great spotted woodpecker, but the more numerous of the two in many parts of southern England.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a comparison of the 1890s with a bird the page does not show"
+  },
+  {
+   "say": "An 1899 book: common in Southern Russia and Turkey, but in other parts of the south of Europe rare, or overlooked.",
+   "on": [
+    "range3"
+   ],
+   "why": "Range has three lines under the map; Russia and Turkey are on the map"
+  },
+  {
+   "say": "In 1816 Carl Ludwig Koch, a German naturalist, moved it to the genus Dendrocopos.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps the first name and the names the 1899 book uses"
+  },
+  {
+   "say": "Thirteen subspecies of it are recognised.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the page ran long; a bare count that the page cannot explain to a child"
+  },
+  {
+   "say": "Winter cold may act directly on how many survive the winter, because the birds lose heat. Spring weather works indirectly on breeding, through the food supply.",
+   "on": [
+    "wp:Ecology/p5/s3"
+   ],
+   "why": "hard for a child of ten (a direct and an indirect effect); the line above it says that the numbers go up and down"
+  },
+  {
+   "say": "An 1899 book says its food is almost entirely insects that haunt timber.",
+   "on": [
+    "food2"
+   ],
+   "why": "the book’s word “insects” stands under a food picture already"
+  },
+  {
+   "say": "After a study of DNA that came out in 2015, a revised classification put the bird in the genus Dryobates.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "needs genera and DNA explained; not for a child of ten"
+  },
+  {
+   "say": "An 1899 book: in Russia it is found up to Archangel, and up to 67° of latitude in the valleys of the Petchora and the Ob.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran long; the limits stand behind “About this map”"
+  },
+  {
+   "say": "The 1899 book adds the midlands of England, Northamptonshire above all, to the places where it was rather common.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page ran long; the line keeps London and the Thames"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 14 to 16.5 cm; the 1899 book’s 6 inches are 15.2 cm and lie inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia’s 24 to 29 cm stands alone. Wikidata’s 26 centimetres (its reference is an address of the British Trust for Ornithology’s BirdFacts) lies inside it and is not shown; the card prints 26.",
+  "The clutch: the article has five to eight eggs, the 1899 book 6–7. Both are shown, the book’s under Wikipedia’s.",
+  "The laying: the article puts it in the second half of May, the 1899 book about the middle of May. One small line says both, each with its source.",
+  "The name of the genus: the 1899 book writes Déndrocopus, and the article calls Dendrocopus an incorrect spelling of Dendrocopos. The page says whose statement each is and corrects neither.",
+  "The trust: the article names the British Ornithology Trust. The page keeps the name as the article writes it; Wikidata’s reference for the wingspan is an address of the British Trust for Ornithology, which may be the same body under its usual name. No source in hand says so.",
+  "The count of 2017: the sentence does not say whether its 2,000 are birds or pairs. It stands in a line, not as a figure with a unit.",
+  "The rattle: the article says with experience it can be told from the rattle of a larger kind, which it does not name there. The page reads that as the great spotted woodpecker, which the sentence before it names.",
+  "The Palearctic region: the article gives the range in this one word and no source in hand explains it. The page gives it as the article’s word; the 1899 book’s Europe and Russia stand beside it.",
+  "The map, Europe: the book says the bird is spread through the greater part of Europe and does not say which part is left out. By the rule of names the continent is filled whole (Iceland and Ireland with it), and the line under the legend says that the book says less. If a second reader had not taken the fill, Europe would have gone to the places not drawn.",
+  "The map, England: the book’s southern half of England lies inside the filled Europe and has the same kind (Lives), so it is no fill of its own; a line of Range tells what the book says of England.",
+  "The map, Scandinavia: a first build drew Norway’s main part and Sweden as Breeds for the book’s “Scandinavia”. The second reader answered false for both (the name is no name of either land), so Scandinavia is listed with the places not drawn, and both lands keep the Lives of the filled Europe. No land of the map is marked Breeds; a line of Range says where the book has the bird breeding.",
+  "The map, Russia and Turkey: Russia is filled whole, though the book says the bird reaches less far north towards the Pacific. The Turkey of 1899 was a wider land than the one the map’s set has; the area of that name is filled.",
+  "The map, Wikipedia: no place is added from the article. It names Great Britain for a sample of weighed birds and the UK for a count; both lie inside the filled Europe, and a fill of the United Kingdom would say the book’s map once more. Sweden is named only as the place the first description is tied to.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence on a status.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s). No statement of the item has for its only reference an address of a site that this project links and never copies.",
+  "The picture: no lettering was read on the cut, so it has no caption; the description says only what the engraving shows.",
+  "Length: 56 statements and about 1,100 words on the face, above the guide’s aim; the map with its legend and its two lines, three rulers and the fixed lines take a good part of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

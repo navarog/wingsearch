@@ -1,0 +1,997 @@
+{
+ "bird": "Fratercula arctica",
+ "slug": "atlantic-puffin",
+ "name": "Atlantic Puffin",
+ "sources": {
+  "wikipedia": "Atlantic_puffin",
+  "wikidata": "Q26685"
+ },
+ "why": [
+  "The lead is the bill: the article puts the puffin’s nicknames down to its big, colourful bill and its looks, tells how the bill keeps a row of fish and how it shrinks and fades once breeding is over; the 1899 book adds that parents carry as many as eight fishes at a time.",
+  "The packet sets no figure of the book, so the page opens with its lead. Numbers are drawn where the sources give them: the bird against its wings and its standing height, two weights, the bird against its fish, the days on the egg and to fledging, Europe’s and Iceland’s share, and Lundy then and now. Habitat has no part of its own: the island colonies stand under Nesting, the open sea under Range. The map is the 1899 book’s, with places from Wikipedia’s sentences for lands the book’s passages do not name."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bright bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "bill1",
+      "say": "Its big, colourful bill, striking look and waddling walk have earned the puffin nicknames such as “sea parrot” and “clown of the sea”.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "bill2",
+      "say": "In a single dive it can take several small fish: its grooved, muscular tongue keeps the first ones in the beak while it goes on catching. Notches like a saw’s along the beak’s edges, pointing inwards, help to keep the row in place.",
+      "on": [
+       "wp:Food_and_feeding/p2/s2",
+       "wp:Food_and_feeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "bill2b",
+      "say": "An 1899 book: the parents carry small fishes crosswise in the bill, as many as eight at a time.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill3",
+      "say": "The bright plates of the bill grow in spring. When breeding is over they are shed, and the beak looks narrower, with a duller tip and a darker grey base.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "28–30",
+        "unit": "cm",
+        "as": "28 to 30 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "47–63",
+        "unit": "cm",
+        "as": "47 to 63 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Standing on land",
+       "stat": {
+        "id": "stand",
+        "fig": "20",
+        "unit": "cm",
+        "as": "about 20 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "of": "stand",
+        "label": "Its height, standing",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight in northern Iceland",
+        "stat": {
+         "id": "w-north",
+         "fig": "650",
+         "unit": "g",
+         "as": "about 650 g",
+         "on": [
+          "wp:Taxonomy_and_etymology/p4/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Weight in the Faroes",
+        "other": true,
+        "stat": {
+         "id": "w-faroe",
+         "fig": "400",
+         "unit": "g",
+         "as": "400 g",
+         "on": [
+          "wp:Taxonomy_and_etymology/p4/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Crown and back are black, the cheek patches light grey, the body and underparts white. Male and female look the same; usually the male is a little bigger.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats almost nothing but fish. Now and then, above all nearer the coast, it also takes shrimp and other crustaceans, molluscs and worms.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The puffin itself"
+       },
+       {
+        "label": "Shallow-bodied fish eaten",
+        "stat": {
+         "id": "fish-max",
+         "fig": "18",
+         "unit": "cm",
+         "as": "as long as 18 cm",
+         "on": [
+          "wp:Food_and_feeding/p1/s4"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Its usual prey",
+        "other": true,
+        "stat": {
+         "id": "fish-usual",
+         "fig": "7",
+         "unit": "cm",
+         "as": "around 7 cm",
+         "on": [
+          "wp:Food_and_feeding/p1/s4"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An adult is estimated to need 40 of these small fish a day. Sand eels, sprats, capelin and herring are the kinds eaten most often.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4",
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "a single white egg",
+        "on": [
+         "wp:Reproduction/p3/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the egg is sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "39–45",
+        "unit": "days",
+        "as": "around 39–45 days",
+        "on": [
+         "wp:Reproduction/p4/s1"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "incub-book",
+         "word": "food1",
+         "from": "fully a month",
+         "to": "fully a month"
+        }
+       }
+      },
+      {
+       "kicker": "Days to fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "34–50",
+        "unit": "days",
+        "as": "34 to 50 days",
+        "on": [
+         "wp:Reproduction/p7/s1"
+        ]
+       },
+       "also": {
+        "label": "In their retreat, says an 1899 book:",
+        "stat": {
+         "id": "fledge-book",
+         "word": "food1",
+         "from": "about three weeks",
+         "to": "about three weeks"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the egg"
+       },
+       {
+        "of": "fledge",
+        "label": "Until the chick fledges",
+        "other": true
+       }
+      ],
+      "note": "How long a chick needs depends on how much food there is."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Puffins nest in colonies, mostly on small islands, safe there from mammals that hunt on the ground, such as foxes and rats. They dig a burrow on a grassy clifftop or move into a ready-made hole, a rabbit’s for one.",
+      "on": [
+       "wp:Reproduction/p2/s2",
+       "wp:Reproduction/p2/s3",
+       "wp:Predators_and_parasites/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The egg is big for the bird: on average 61 mm long and 42 mm wide, and about 62 g. Its white shell usually has no marks and soon gets muddy.",
+      "on": [
+       "wp:Reproduction/p3/s4",
+       "wp:Reproduction/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book has the new egg dull white, freckled or even zoned with pale brown or lilac, and soon stained.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "To fish it swims under water, “flying” with half-spread wings for paddles and steering with its feet.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It swims fast, can dive quite deep, and can stay down a minute at most.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How fast it can fly",
+       "stat": {
+        "id": "speed",
+        "fig": "80",
+        "unit": "km/h",
+        "as": "80 km/h",
+        "on": [
+         "wp:At_sea/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Out at sea it is typically silent, though in flight it sometimes makes soft purring sounds. At the colony it keeps quiet above ground, but from inside its burrow comes a growl a little like a chainsaw being revved.",
+      "on": [
+       "wp:Description/p4/s3",
+       "wp:Description/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-WLS",
+       "IMN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Many haunts exist in Wales",
+       "to": "a few in the Isle of Man"
+      }
+     },
+     {
+      "area": "su-ENG",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "the only resorts known",
+       "to": "the east side of England"
+      }
+     },
+     {
+      "area": "FRO",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "the rock-birds which visit the Færoes",
+       "to": "the rock-birds which visit the Færoes"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "ISL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range3",
+       "from": "vast colonies on the coast of Norway",
+       "to": "as well as in Iceland"
+      }
+     },
+     {
+      "area": "su-FXX",
+      "kind": "breeds",
+      "word": {
+       "id": "map5",
+       "word": "nest3",
+       "from": "nests on many of the smaller Channel Islands",
+       "to": "on the coast of France"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest2",
+       "from": "the Isle of Wight",
+       "to": "Lundy Island"
+      },
+      "why": "islands and counties, and no area of the map’s set has any of their names"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range5",
+       "from": "the Atlantic coast of America",
+       "to": "as far as Massachusetts"
+      },
+      "why": "a coast of a continent, told by its ocean, and two limits (“down to”, “as far as”); “America” is no one area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest3",
+       "from": "many of the smaller Channel Islands",
+       "to": "many of the smaller Channel Islands"
+      },
+      "why": "a group of islands; the book means only its smaller ones and names none of them"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest3",
+       "from": "off the Berlengas Islands",
+       "to": "wandered to the Canary Islands"
+      },
+      "why": "no area of the map’s set is named for the Berlengas, and the birds were seen off them, at sea; the Mediterranean is a sea and Sicily a limit (“as far east as”); to the Canary Islands the bird has only wandered"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Wales, the Isle of Man, England, the Faroes, the main part of Norway, Iceland and mainland France are each filled whole; the book speaks of haunts, cliffs and coasts. The smaller Channel Islands, where the book has the bird nest, are not drawn. “About this map” lists all that the book names and the map does not draw.",
+    "on": [
+     "range2",
+     "range3",
+     "nest3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "IRL",
+      "GBR"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Ireland",
+      "to": "Britain"
+     }
+    },
+    {
+     "area": [
+      "CA-NL",
+      "GRL",
+      "CA-NS"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Greenland",
+      "to": "Nova Scotia"
+     }
+    },
+    {
+     "area": "US-ME",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Tourism/p1/s2",
+      "from": "Maine"
+     }
+    },
+    {
+     "area": "RU-MUR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s6",
+      "from": "Murmansk"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for the places marked “Wikipedia”. Iceland, the main part of Norway and the Faroes are “Lives” for the book’s words; the first line below names them as breeding lands. Of Russia only Murmansk is drawn. Not drawn: the last line’s open ocean, and North Carolina and the Mediterranean, its southern ends in winter.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Norway, Iceland, Britain, Ireland, the Faroe Islands and Russia, in Greenland, Nova Scotia and Newfoundland and Labrador. Its southern ends are Brittany in France and, in the west, Maine.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Share found in Europe",
+        "stat": {
+         "id": "share-eu",
+         "fig": "90",
+         "unit": "%",
+         "as": "More than 90%",
+         "on": [
+          "wp:Distribution/p1/s3"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "In Iceland’s colonies alone",
+        "other": true,
+        "stat": {
+         "id": "share-isl",
+         "fig": "60",
+         "unit": "%",
+         "as": "60%",
+         "on": [
+          "wp:Distribution/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It passes autumn and winter on the open ocean, in cold northern seas. In winter it may range south as far as North Carolina and the Mediterranean Sea.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:Distribution/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Until 2015 its status was Least Concern; that year it was changed to Vulnerable. BirdLife International said in 2018 that extinction threatens it.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2",
+       "wp:Status_and_conservation/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Since 2000 puffin numbers have dropped sharply in Greenland, the Faroe Islands, Norway and Iceland. If the trend holds, then between 2000 and 2065 Europe’s puffins are estimated to shrink by 50–79%.",
+      "on": [
+       "wp:Status_and_conservation/p2/s7",
+       "wp:Status_and_conservation/p2/s10"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Possible causes: more hunting by gulls and skuas; foxes, dogs, cats and rats brought to some nesting islands; drowning in fishing nets; poisonous residues; less food; a changing climate.",
+      "on": [
+       "wp:Status_and_conservation/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Lundy, 1939",
+        "stat": {
+         "id": "lundy-then",
+         "fig": "3,500",
+         "unit": "pairs",
+         "as": "3,500 pairs",
+         "on": [
+          "wp:Status_and_conservation/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Lundy, 2000",
+        "other": true,
+        "stat": {
+         "id": "lundy-now",
+         "fig": "10",
+         "unit": "pairs",
+         "as": "10 pairs",
+         "on": [
+          "wp:Status_and_conservation/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "On Lundy rats were the main cause: they had multiplied on the island and ate eggs and young chicks. After the rats were removed, a young puffin was seen in 2005: the island’s first home-raised chick in 30 years, it is believed.",
+      "on": [
+       "wp:Status_and_conservation/p1/s6",
+       "wp:Status_and_conservation/p1/s7",
+       "wp:Status_and_conservation/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Once a year, out at sea, the puffin drops all its main wing feathers at once. It then goes a month or two without flying at all.",
+      "on": [
+       "wp:At_sea/p2/s6",
+       "wp:At_sea/p2/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A young puffin leaves the nest by night. Not yet able to fly properly, it gets to the sea walking, running and flapping.",
+      "on": [
+       "wp:Reproduction/p7/s8",
+       "wp:Reproduction/p7/s9",
+       "wp:Reproduction/p7/s10"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "On Heimaey, an island of Iceland, children by tradition rescue young puffins that get confused, perhaps by street lights, and land in the village; they let them go at the sea.",
+      "on": [
+       "wp:In_culture/p4/s1",
+       "wp:In_culture/p4/s2",
+       "wp:In_culture/p4/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "To bring puffins back to an island in Maine, people moved 954 young ones there from Newfoundland and set up puffin decoys: the newcomers were to think a colony was already there.",
+      "on": [
+       "wp:On_land/p3/s6",
+       "wp:Status_and_conservation/p5/s3",
+       "wp:Status_and_conservation/p5/s5",
+       "wp:Status_and_conservation/p5/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Fratercula comes from Medieval Latin and means “little friar”: the bird’s black and white feathers look like a monk’s robes.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Puffin” was first a word for the salted, fatty meat of young Manx shearwaters, which are no relatives. The Atlantic puffin got the name much later, possibly because it nests in a similar way.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s3",
+       "wp:Taxonomy_and_etymology/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Lundy, a British island, has its name, people say, from lund-ey: Norse for “puffin island”. An 1899 book gives the same: lunde, puffin, and ey, island.",
+      "on": [
+       "wp:In_culture/p2/s2",
+       "nest2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book: in autumn the bill’s horny front sheath comes off in several pieces; the winter bill is much smaller and duller.",
+   "on": [
+    "range6"
+   ],
+   "why": "says what the line from the article says of the bill after breeding; cut to keep the page at 60 statements once the Channel Islands were listed as not drawn"
+  },
+  {
+   "say": "Its fishing grounds are often 100 km or more out from the nest; with young to feed it goes only half as far.",
+   "on": [
+    "wp:Reproduction/p5/s1"
+   ],
+   "why": "the page ran long; Food keeps to the fish themselves"
+  },
+  {
+   "say": "An 1899 book has the birds fly long distances for food, sometimes fifty miles.",
+   "on": [
+    "food2"
+   ],
+   "why": "goes with the line on the fishing grounds, which was cut for length"
+  },
+  {
+   "say": "Northern puffins are typically bigger than southern ones.",
+   "on": [
+    "wp:lead/p2/s7"
+   ],
+   "why": "the two weights on the ruler show it"
+  },
+  {
+   "say": "Wikidata gives an adult’s weight as 376 g.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the item names no place for its bird; the article’s two weights, each with its place, stand on the ruler"
+  },
+  {
+   "say": "Now and then it nests in a crevice or among rocks; an 1899 book has eggs laid under stones in some places, or on ledges with no cover.",
+   "on": [
+    "wp:Reproduction/p2/s2",
+    "nest5"
+   ],
+   "why": "the page ran long; the nest line keeps to the burrow and the islands"
+  },
+  {
+   "say": "A new chick wears fluffy black down and can stand at once; it puts on about 10 g a day.",
+   "on": [
+    "wp:Reproduction/p4/s4",
+    "wp:Reproduction/p4/s5",
+    "food1"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "Usually a chick fledges after 38–44 days.",
+   "on": [
+    "wp:Reproduction/p7/s2"
+   ],
+   "why": "the wider span of the sentence before stands as the figure; a third row on the ruler of days was cut for length"
+  },
+  {
+   "say": "By 2014 the island in Maine had 148 nesting pairs.",
+   "on": [
+    "wp:Status_and_conservation/p5/s10"
+   ],
+   "why": "the page ran long; the fun fact keeps to the decoys"
+  },
+  {
+   "say": "Another name is the common puffin; the 1899 book heads its account “The Puffin”.",
+   "on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ],
+   "why": "plain, and the page ran long"
+  },
+  {
+   "say": "A young puffin may be called a puffling.",
+   "on": [
+    "wp:In_culture/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The makers of the newer Star Wars films had to leave Skellig Michael’s puffins in peace; by computer they turned them into film creatures called porgs.",
+   "on": [
+    "wp:In_culture/p5/s1",
+    "wp:In_culture/p5/s2"
+   ],
+   "why": "about film makers more than about the bird; the three fun facts are things the bird does, or that are done for it"
+  },
+  {
+   "say": "One puffin that carried a tracker covered 7,700 km of ocean in 8 months.",
+   "on": [
+    "wp:Distribution/p2/s6"
+   ],
+   "why": "one bird’s journey; Range is full"
+  },
+  {
+   "say": "The Isle of May had five pairs in 1958, and twenty years later 10,000.",
+   "on": [
+    "wp:On_land/p3/s8"
+   ],
+   "why": "a rise at one colony; Conservation shows Lundy’s fall, and the page ran long"
+  },
+  {
+   "say": "Counts of single colonies: nearly 40,000 pairs on the Farne Islands in 2013; over 43,000 puffins on Skomer; Craigleith down from 28,000 pairs to a few thousand as tree mallow spread.",
+   "on": [
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p4/s2"
+   ],
+   "why": "lists of places and counts; Conservation is full"
+  },
+  {
+   "say": "Europe holds 4,770,000 to 5,780,000 pairs; in 2018 the world’s adults were put at 12 to 14 million.",
+   "on": [
+    "wp:Distribution/p1/s3",
+    "wp:Status_and_conservation/p1/s4"
+   ],
+   "why": "no ruler of the build reaches past one million, and a figure written in millions is read as its bare number; the shares of Europe and Iceland stand on a ruler instead"
+  },
+  {
+   "say": "In flight it typically keeps 10 m above the sea; its wings, small for its weight, must beat several times a second.",
+   "on": [
+    "wp:Description/p4/s1",
+    "wp:At_sea/p2/s2",
+    "wp:At_sea/p2/s3"
+   ],
+   "why": "the page ran long; the speed is the figure shown"
+  },
+  {
+   "say": "It gets rid of the salt it swallows partly through glands in its nostrils.",
+   "on": [
+    "wp:Food_and_feeding/p2/s4"
+   ],
+   "why": "weighed as a fun fact; the three shown are easier to picture"
+  },
+  {
+   "say": "An 1899 book: even in winter it is seldom quite gone from British waters; it comes back to its breeding places between the end of March and May and leaves them late in August.",
+   "on": [
+    "nest1"
+   ],
+   "why": "Range is full, and the article’s line on the winter at sea stands"
+  },
+  {
+   "say": "Newfoundland and Labrador, a province of Canada, has it as its official bird.",
+   "on": [
+    "wp:lead/p4/s3"
+   ],
+   "why": "about people; no part of the page is for it"
+  },
+  {
+   "say": "Pennant formally gave the name puffin to this bird in 1768; arctica points to the north, by way of the Greek word for the bear and its constellation.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p2/s5",
+    "wp:Taxonomy_and_etymology/p2/s2"
+   ],
+   "why": "Its names has three tiles and the page ran long"
+  },
+  {
+   "say": "In the Faroes puffins were caught in the air with a net on a pole 3.6 m long; a skilled hunter could take 200 to 300 birds daily.",
+   "on": [
+    "wp:Hunting/p2/s2",
+    "wp:Hunting/p2/s5"
+   ],
+   "why": "about hunting more than about the bird; not for the fun facts"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 28 to 30 cm; the 1899 book’s 13 inches are 33.0 cm and lie above that span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird), the book’s behind the “i”.",
+  "The book’s “wing 6 in.” (15.2 cm) is by its size the folded wing, which the passage does not say; it is not shown, for a reader would take it for the spread wings (47 to 63 cm in the article; the card prints 53).",
+  "The wingspan: Wikipedia’s span stands alone. Wikidata’s 55 cm (its source: the British Trust for Ornithology) lies inside it and is not shown.",
+  "The weight: the article’s sentences give no weight of the bird as such, only two examples, each of one subspecies in one place; both stand on a ruler, named for their places. Wikidata’s adult weight of 376 g (its source is a paper on body sizes of birds) lies under both and names no place; it is not shown.",
+  "Days on the egg: the article has about 39–45 days, the 1899 book “fully a month”. Both are shown.",
+  "Days to fledging: the article has 34 to 50; the 1899 book keeps the nestlings “about three weeks” in their retreat, about half as long. Both are shown, the book’s under the figure with words that say what it is; the page cannot settle whether the book means the same thing.",
+  "The egg: the article calls the shell white and usually unmarked; the 1899 book has it freckled or even zoned with pale brown or lilac at first. Both are shown (“zoned” is said as “ringed”). The book’s measures of the egg (2·25 by 1·6 in., about 57 by 41 mm) lie near the article’s averages and are not shown.",
+  "The clutch: both sources have one egg; only the article’s is shown as the figure. The article adds that a second may be laid when the first is lost early; that is not shown.",
+  "The status: Wikidata’s Vulnerable is of the Red List’s edition 2021.3. The article’s sentence on the change of 2015 names an older year and the older status; it is shown beside Wikidata’s all the same, with BirdLife International’s report of 2018, so that nothing about the status is kept back. Two more sentences are caught by the generator’s words (“at risk”); both speak of attacks by other birds.",
+  "The map, the book’s kinds: the book’s haunts, resorts, visits and colonies are drawn as “Lives”; only France and the Channel Islands, where the book says “nests”, are “Breeds”. So Iceland, Norway and the Faroes are “Lives”, though the article names all three as breeding lands: the generator lets no fill of Wikipedia’s cover a whole fill of the book’s. The line under the map says so.",
+  "The map, France: filled as the main part of France, not as the whole land. The guide says to take the whole land where the book does not name its far parts by themselves; the whole land of the map’s set holds French Guiana and islands of other oceans, which the 1899 book’s “coast of France” cannot mean. The smallest area that holds the name was taken.",
+  "The map, the Channel Islands: the book has the bird nest on many of the smaller ones. A first form filled the set’s two areas of the group, Guernsey and Jersey (the guide: a name that holds several areas fills each). A second reader called both false: the words name neither area, and “smaller” does not point to them. They are now listed as not drawn; on a map of the world neither would be seen.",
+  "The map, England: filled whole for the book’s resorts on its east side. The counties and islands of the passage before (the Isle of Wight to Lundy) are no areas of the set and are listed as not drawn. Scotland is in none of the book’s passages that the page holds.",
+  "The map, the places from the article: Ireland and the United Kingdom (for “Britain”) as “Breeds”, in one row of names; on the map England and Wales keep the book’s “Lives”, so the row adds Scotland and Northern Ireland. If “Britain” is read as the island alone, Northern Ireland is filled too far. Greenland, Newfoundland and Labrador and Nova Scotia as “Breeds” (named outright); Greenland is filled whole, though another sentence speaks of its west coast. Maine as “Breeds” for the puffins that nest on islands off its coast (clause “part”); the opening sentence names it as a southern end. Murmansk as “Lives” for the sentence that has colonies there (the smaller area is taken, and Russia as a whole stays unfilled).",
+  "The map, not added from the article: Russia whole; Novaya Zemlya, Shetland, Orkney, the Westman Islands and the other islands that are no areas of the set (Spitzbergen lies inside the filled Norway); North Carolina and the Mediterranean (how far south it may range in winter: a limit and a sea). The line under the map names these two and the open ocean as not drawn.",
+  "The map’s frame is the whole world: the set has no smaller frame that holds both shores of the North Atlantic.",
+  "Food pictures: none. The build has no picture of a fish, the main food; the shrimp and the crab it does hold would show only what the bird eats now and then.",
+  "The ruler of fish keeps the article’s “shallow-bodied” in a row’s name; the page cannot say from its sources what a child should picture by it.",
+  "Lundy: the 1899 book has “myriads” burrowing there; the article counts 3,500 pairs in 1939 and 10 in 2000. Only the two counts stand on the ruler. For the island’s name the article says “reputed” and gives a second explanation (a word for a copse); the book states the puffin island as fact. The line keeps the article’s hedge and names the book.",
+  "The lead: the bill is taken as what the bird is known for; the nicknames stand in its first line.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Length: 60 statements and about 1,290 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 300 of them and seven rulers add their numbers. The cuts made for length are among the candidates.",
+  "The readers’ doubts: a row’s name on the ruler of shares, first “Of all puffins, in Europe”, could be read as every kind of puffin; it now reads “Share found in Europe”. The reason why the smaller Channel Islands are not drawn first said that the set has no area of that name, which its reader could not check; it now says what the book’s words show.",
+  "The map, the order of three lands: Newfoundland and Labrador stands before Greenland in the list of the areas filled for one sentence of the article. In the sentence’s own order the map’s words ran six words alongside it, which the checker does not let a text of a page do; the builder changed the order after the first proof run.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. Norway is drawn as its main part (map ruling 1): the book speaks of the coast of Norway and names neither Svalbard nor Jan Mayen."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s5",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  },
+  {
+   "on": "wp:lead/p4/s1",
+   "why": "no status: the risk it speaks of is an attack by gulls and skuas"
+  },
+  {
+   "on": "wp:Predators_and_parasites/p1/s4",
+   "why": "no status: the risk it speaks of is from hunters in the sky, when the birds come ashore"
+  }
+ ]
+}

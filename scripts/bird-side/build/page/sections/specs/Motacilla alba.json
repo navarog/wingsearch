@@ -1,0 +1,835 @@
+{
+ "bird": "Motacilla alba",
+ "slug": "white-wagtail",
+ "name": "White Wagtail",
+ "sources": {
+  "wikipedia": "White_wagtail",
+  "wikidata": "Q25399"
+ },
+ "why": [
+  "The lead is the tail: Wikipedia calls the wagging the habit that is easiest to see and the source of the name, and it gives three guesses at the reason. The page has no picture, so the lead carries a ruler: the 1903 book measured the whole bird and its tail, and the two bars show how much of the bird is tail.",
+  "Where the sources give numbers they stand as figures: length, weight and spread wings, the clutch and the days to hatching and fledging, the longest life. The map is the 1903 book’s three continents, with four places from Wikipedia’s sentences; the winter journeys stay in words under it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The wagging tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird wags its long tail nearly all the time. No habit of its is easier to see, and it gave the bird its common name.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The whole bird, in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "label": "Its tail alone, same book",
+        "other": true,
+        "stat": {
+         "id": "tail",
+         "number": "tail"
+        }
+       }
+      ],
+      "note": "By these two measures the tail is about half of the bird’s length."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Common as this wagging is, why the bird does it is poorly understood.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Two ideas have been put forward: the wagging may drive prey out of hiding, or show other wagtails that the bird gives way.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In 2004 a study had another idea: the wagging tells animals that might hunt the bird that it is watching out.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16.5–19",
+        "unit": "cm",
+        "as": "16.5 to 19 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "Average weight",
+       "stat": {
+        "id": "weight",
+        "fig": "25",
+        "unit": "g",
+        "as": "25 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A 1903 book’s male in summer: black head with a broad white mask, ashy back, mostly white below. The tail is black; its two outer feathers on each side are mostly white.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In winter, the book says, there is less black; on the fore breast it forms a crescent.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "kinds1",
+      "say": "There are 9 to 11 subspecies of it in all. Head, back and wing colours, or other features, set them apart.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "kinds1b",
+      "say": "In Great Britain and Ireland the commonest subspecies is the pied wagtail, whose back is black.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open country is its home, often close to water and to where people live.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For feeding it likes bare ground best: there it can spot its prey and chase it.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In towns, car parks and other paved places have become feeding grounds for it.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It lives in many kinds of places. Deserts are not among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of its food is insects of land and water and other small animals without a backbone. The exact mix differs from place to place.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "On the menu: dragonflies, spiders, worms, small snails, crustaceans, and maggots out of dead animals. Flies matter most of all.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Where it does not migrate, it goes on eating insects all winter. That is somewhat unusual: most other insect-eating birds of temperate lands migrate, or turn to more plant food.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–8",
+        "unit": "eggs",
+        "as": "Three to eight eggs",
+        "on": [
+         "wp:Breeding/p1/s9"
+        ]
+       },
+       "whose": "Most often 4 to 6.",
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 3–5",
+         "to": "eggs 3–5"
+        }
+       }
+      },
+      {
+       "kicker": "Days before hatching starts",
+       "stat": {
+        "id": "hatch",
+        "fig": "12",
+        "unit": "days",
+        "as": "12 days",
+        "on": [
+         "wp:Breeding/p1/s12"
+        ]
+       },
+       "also": {
+        "label": "Sometimes as late as",
+        "stat": {
+         "id": "hatch-late",
+         "fig": "16",
+         "unit": "days",
+         "as": "16 days",
+         "on": [
+          "wp:Breeding/p1/s12"
+         ]
+        }
+       }
+      },
+      {
+       "kicker": "Days until the chicks fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "12–15",
+        "unit": "days",
+        "as": "between 12 and 15 days",
+        "on": [
+         "wp:Breeding/p1/s13"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a second brood, a female of the subspecies personata builds the nest alone: a rough cup of leaves, grass, twigs and other plant stuff. The lining is soft and has animal hair in it.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It sits in a hole or a crack: traditionally in the bank of a ditch or river, but buildings, bridges and walls serve too.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: cream, often with a faint turquoise or bluish-green tint, and with heavy reddish-brown spots. Average size: 21 mm by 15 mm.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book puts the nest on the ground and calls the eggs white, speckled all over with brown.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "par1",
+      "say": "Male and female both build: he starts the nest and she finishes it. Both also sit on the eggs; she generally does it for longer, and at night.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s11"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male and a female form a pair (they are monogamous) and defend a territory for breeding.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It calls “chissick”, a sharp sound. Compared with a pied wagtail’s version, the call is a little softer.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cuckoo1",
+      "say": "The common cuckoo is known to use the white wagtail as a host. A wagtail whose nest has been used this way typically deserts it.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "cuckoo1b",
+      "say": "A theory of Moksnes and others why: the wagtail is not big enough to shove the cuckoo’s egg out, and its bill is too short to pierce it.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "roost1",
+      "say": "In winter, a number of cities see large flocks come together to roost. Dublin is a notable one.",
+      "on": [
+       "wp:Status/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "con-europe",
+       "con-africa",
+       "con-asia"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "wide distribution in Europe, Africa, and Asia",
+       "to": "wide distribution in Europe, Africa, and Asia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "occasional in Greenland",
+       "to": "occasional in Greenland"
+      },
+      "why": "the book calls the bird only occasional there: a straggler, not a bird of that land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each continent the book names is filled whole, though the book says only that the bird is widely spread there. Greenland, “occasional” in the book, is not drawn.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MAR",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Morocco"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": [
+      "su-INX",
+      "sub-south-eastern-asia"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "India, and Southeast Asia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe, Africa and Asia are filled whole from a book of 1903. Of Africa the lines below say less: breeding in parts of the north, wintering in the tropical and subtropical parts. Morocco, Alaska, India and South-Eastern Asia are marked for sentences of Wikipedia’s; the Middle East and the Mediterranean are not marked as winter lands.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most of Asia and Europe is its breeding ground, up to latitude 75°N, and so are parts of North Africa.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Morocco’s mountains and western Alaska have breeding white wagtails too; in Alaska they are scarce.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Europe’s western half and the Mediterranean are mild enough for it to stay all year. Over much of its other range it is a migrant.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Northern Europe’s breeders spend the winter round the Mediterranean and in Africa’s tropical and subtropical parts. Birds of Asia move to India, Southeast Asia and the Middle East, and North America’s birds winter in tropical Asia too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The number of white wagtails is put at 130 to 230 million. Their range is large: an estimated 10 million square kilometres and more.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It has done well beside people: things people build give it places to nest, and more open ground gives it places to look for food.",
+      "on": [
+       "wp:Status/p1/s6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "The longest life known in the wild",
+       "stat": {
+        "id": "life",
+        "fig": "12",
+        "unit": "years",
+        "as": "about 12 years",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "One nest was discovered inside a walrus’s skull.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It will nest in the company of other animals: above all in beavers’ dams, where there are any, and also inside golden eagles’ nests.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Latvia has it as its national bird, and Latvian folk songs often mention it.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described it in 1758 and named it Motacilla alba. It still carries that name.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The Latin word alba means “white”; a 1903 book explains the name the same way.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Motacilla, the genus name, is Latin and first meant “little mover”. Certain writers of the Middle Ages took it for “wag-tail”, and that gave rise to “cilla”: a new word for “tail”, and false Latin.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The subspecies of East Asia are slightly longer and measure up to 21 cm.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the page ran long; the length of most birds stands as the figure, and a ruler of two lengths said little"
+  },
+  {
+   "say": "Up to fledging the chicks get food from both parents, and they are still fed for a week more afterwards.",
+   "on": [
+    "wp:Breeding/p1/s13"
+   ],
+   "why": "the page ran long; the days to fledging stand as a figure"
+  },
+  {
+   "say": "For most, breeding lasts April to August and begins later in the north.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; Nesting has four tiles already"
+  },
+  {
+   "say": "The song matters little for a territory; a male draws a female with a string of contact calls.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "the page ran long; the call written out is the voice a child can listen for"
+  },
+  {
+   "say": "The climate’s change may be shifting when it migrates.",
+   "on": [
+    "wp:Status/p1/s9"
+   ],
+   "why": "the page ran long; a “may” without a figure"
+  },
+  {
+   "say": "In Europe its numbers appear steady.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "the page ran long; the count of birds and the status say that it is doing well"
+  },
+  {
+   "say": "Several countries have put it on stamps, Iceland, Iran and Vietnam among them.",
+   "on": [
+    "wp:lead/p3/s1",
+    "wp:In_culture/p1/s1"
+   ],
+   "why": "about people more than about the bird; Latvia’s national bird is the better fact of that kind"
+  },
+  {
+   "say": "Latvia’s society of bird students carries it in its logo.",
+   "on": [
+    "wp:In_culture/p1/s3"
+   ],
+   "why": "the same: about people, and Latvia is told already"
+  },
+  {
+   "say": "The pied wagtail bears the name of William Yarrell, a naturalist; people have sometimes called it water wagtail, or willie wagtail in Ireland.",
+   "on": [
+    "wp:Description/p2/s2",
+    "wp:In_culture/p2/s1"
+   ],
+   "why": "the page ran long; names of one subspecies, and Its names keeps to the species’ own"
+  },
+  {
+   "say": "An Australian bird of another species is called willie wagtail as well.",
+   "on": [
+    "wp:In_culture/p2/s1"
+   ],
+   "why": "about another bird"
+  },
+  {
+   "say": "Male pied wagtails are black where the nominate kind is pale grey; pied females and young birds are dark grey there.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "needs “nominate subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "In winter every subspecies with a black throat gets a white chin and throat, and some of the black-backed birds go grey on the back.",
+   "on": [
+    "wp:Description/p2/s9"
+   ],
+   "why": "the 1903 book’s line on the winter dress stands on the page; two lines on it would be one too many"
+  },
+  {
+   "say": "Up to six subspecies may meet on the winter grounds in Southeast Asia or India, where telling them apart can be hard.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "a matter for people who watch birds there, hedged twice"
+  },
+  {
+   "say": "One subspecies, the black-backed wagtail, may be a species of its own.",
+   "on": [
+    "wp:Subspecies/p1/s4"
+   ],
+   "why": "a question for scientists, not a fact a child would repeat"
+  },
+  {
+   "say": "Its nearest relatives seem to be wagtails that are black and white too, the wagtail of Japan among them.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "a matter of family trees; hard for a child of ten"
+  },
+  {
+   "say": "Tiny young fish have been recorded in its food.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ],
+   "why": "the page ran long; a rare item beside the main foods"
+  },
+  {
+   "say": "A 1903 book gives the egg as 0.80 by 0.60 of an inch.",
+   "on": [
+    "nest1"
+   ],
+   "why": "agrees with the article’s 21 mm by 15 mm; the book’s measure is no number of the proved data and could stand only as a quotation in inches"
+  },
+  {
+   "say": "In the Arctic it is missing only where July is colder than 4 °C.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "an isotherm is hard for a child of ten; the line gives the latitude"
+  },
+  {
+   "say": "The pied wagtail now also breeds on the nearby mainland of Europe.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a detail of one subspecies"
+  },
+  {
+   "say": "Its numbers are not thought to come near the Red List’s mark for a decline: a fall of more than 30% within ten years, or within three generations.",
+   "on": [
+    "wp:Status/p1/s3"
+   ],
+   "why": "the status tile says what Least Concern means; the mark itself is hard"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 16.5 to 19 cm, the 1903 book about 7.00 inches, which is 17.8 cm and lies inside Wikipedia’s span. Wikipedia’s stands as the figure under Size and look. The book’s length is not behind that figure’s “i” but in the lead’s ruler, beside the book’s own tail (3.75 inches, 9.5 cm): two measures of one book can be set against each other, a tail from one source against a length from another could not.",
+  "The tail: only the book measures it. The line under the lead’s ruler says “about half”; by the two numbers it is a little more than half (0.54), and the book’s length is itself an “about”.",
+  "The wingspan: the article’s sentences give none. Wikidata’s 0.26 metre (its source is a paper on the flight speeds of birds) is shown and named as Wikidata’s, in metres as the item has it, so it stands on no ruler with the centimetres. The game card prints 28 cm; the card’s figure is not shown.",
+  "The weight: the article gives one figure and calls it the average; the name over the figure says so.",
+  "The clutch: Wikipedia has three to eight with four to six as the usual number, the 1903 book 3–5. Both are shown.",
+  "Where the nest is: the 1903 book says on the ground, Wikipedia says in a crevice or a hole (a bank, a wall, a bridge, a building). Both are shown, each as its source’s; they cannot be ranked from here.",
+  "The egg’s colour: cream with a faint tint and reddish-brown spots in Wikipedia, white speckled with brown in the 1903 book. Both are shown. The sizes agree (the book’s 0.80 by 0.60 of an inch is about 20 mm by 15 mm) and only Wikipedia’s is shown.",
+  "The hatching: the sentence gives 12 days and, in brackets, a later figure of 16 days with “sometimes”. Both stand, the second under the first with the sentence’s hedge as its name.",
+  "How far it breeds: the article’s opening says the bird breeds in most of the two continents, its part on the range says the whole of Eurasia up to 75°N apart from the coldest Arctic. The line says “most of”.",
+  "The subspecies: the opening says between 9 and 11; the part on subspecies says nine are generally accepted and two more by some authors. The page says 9 to 11.",
+  "The map, the book: its words name Europe, Africa and Asia, and by the rule of names each continent is filled whole as “Lives”. That fills all of Africa, where the article has the bird breeding only in parts of the north and wintering in the tropical and subtropical parts; it also fills the deserts, where the article says the bird is missing. The line under the map says the first; the deserts are said under Habitat only. Greenland, “occasional” in the book, is not drawn.",
+  "The map, places from sentences: Morocco (breeds; the sentence names its mountains: clause “part”), Alaska (breeds; the sentence says western Alaska: clause “part”) and India with South-Eastern Asia (winters; clause “named”). Alaska’s birds are called scarce and a toehold in the opening; I did not take that for a cut-off population, since Alaska lies across a strait from the filled Asia. India is marked as a winter land though the article also knows subspecies of the Himalayas and one recorded breeding in a valley of Kashmir.",
+  "The map, not added: the Middle East and the Mediterranean (no area of the set has these names), tropical and subtropical Africa (a part of a continent the book already fills), Ireland and Great Britain (inside the filled Europe; the sentence is about one subspecies), Latvia (named for the national bird, not as a place of the bird), Kashmir (one subspecies “recorded” breeding in one valley).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. Four sentences of the article speak of the status or of the Red List’s measure; all agree and none names a year.",
+  "The cuckoo: the article says the bird is a host of the common cuckoo and typically deserts a nest that has been parasitised. The page does not spell out how a cuckoo uses a host; the small line under it speaks of the cuckoo’s egg, which the theory’s sentence calls the intruding one.",
+  "The nest’s stuff: the only sentence that lists it is about second broods of the subspecies personata, where the female builds alone. A first wording told it of the nest in general; a second reader doubted that, so the line now tells it as the sentence does, of that subspecies’ second nest.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The picture: the packet sets no figure of the book, so the page has no picture and opens with its lead and a ruler.",
+  "The life span stands under Conservation, which is titled for it: one figure, the longest life known in the wild.",
+  "Length: 58 statements and about 1,100 words on the face, above the guide’s aim; the map’s legend with four kinds of place, its two lines and the fixed lines take a large share. The cuts made for length are among the candidates.",
+  "The map, India: for the sentence’s “India, and Southeast Asia” the areas “India (main part)” and “South-Eastern Asia” are filled. The set’s South-Eastern Asia holds India’s islands in the Bay of Bengal, so the two together are the whole of India and South-Eastern Asia, and what is drawn is the same as with the area “India”. A first spec named the area “India”; the checker cannot hold that beside South-Eastern Asia (its test of the places that rest on Wikipedia asks each path of South-Eastern Asia for a colour of its own, and the islands’ paths have none where the whole land under them is filled). The builder changed the area after the first proof run."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "it names the Red List’s measure of a decline and says the bird is not thought to come near it; no other status, no year"
+  },
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s8",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

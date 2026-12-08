@@ -1,0 +1,901 @@
+{
+ "bird": "Larus argentatus",
+ "slug": "european-herring-gull",
+ "name": "European Herring Gull",
+ "sources": {
+  "wikipedia": "European_herring_gull",
+  "wikidata": "Q28236"
+ },
+ "why": [
+  "The lead is the call: Wikipedia has the loud laughing call as the thing people know this gull by, a sound that often stands for the seaside, and it tells of the long call, the alarm and the bark.",
+  "The article gives male and female by length and by weight, so both stand on rulers, with the 1899 book’s one length beside them. Its long part on gulls and people is spread over Habitat, Behaviour and Conservation. On the map only Scotland is the 1899 book’s; four lands are filled for a sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf1013",
+  "alt": "An old black-and-white engraving of a gull standing on flat ground, seen from the side and facing left, with dark rocks and water behind it. Its head, neck and underside are white, its back and wing grey, its wingtip dark with white spots, and its feet webbed.",
+  "credit": "From Saunders, 1899, p. 673, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The laughing call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Herring gulls are noisy birds. Their loud call, which sounds like laughing, is very well known; in countries like the United Kingdom people often take it as a sign of the seaside.",
+      "on": [
+       "wp:Voice/p1/s1",
+       "wp:Voice/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Best known of all is the harsh “long call”, which tells other birds where a gull’s ground ends. The gull starts it with its head bowed and lifts the head as the call goes on.",
+      "on": [
+       "wp:Voice/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "When alarmed it yelps; when anxious it gives a low bark.",
+      "on": [
+       "wp:Voice/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A male’s length",
+       "stat": {
+        "id": "len-m",
+        "fig": "60–67",
+        "unit": "cm",
+        "as": "60–67 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "125–155",
+        "unit": "cm",
+        "as": "125 to 155 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len-m",
+        "label": "A male"
+       },
+       {
+        "label": "A female",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "55–62",
+         "unit": "cm",
+         "as": "55–62 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Length in an 1899 book",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "1,050–1,525",
+         "unit": "g",
+         "as": "1,050–1,525 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "710–1,100",
+         "unit": "g",
+         "as": "710–1,100 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown gull in breeding plumage is white on its head and underside, and light grey on its back and the top of its wings. Its black wingtips carry white spots, the “mirrors”.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "An 1899 book has it breeding on the coasts of the British Islands wherever steep rocks or lone “stacks” give it a safe place.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Britain these gulls are in streets and gardens all year. Street lights let them feed at night; there is food thrown away or put out, there are few predators, and towns and cities have warm, quiet rooftops to nest on.",
+      "on": [
+       "wp:Interactions_with_humans/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s4",
+        "from": "crustaceans"
+       }
+      },
+      {
+       "icon": "lorc/egg-clutch",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "eggs"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "grain",
+        "to": "grain"
+       }
+      }
+     ],
+     "tiles_note": "A crab stands for “crustaceans”. “Crustaceans” and “eggs” are Wikipedia’s words; “grain” is an 1899 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its diet is varied: fish, crustaceans and some plants. It scavenges too, eating carrion (animals found dead) and food that people leave behind or that it steals from them.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Refuse from sewage outflows, landfill sites and rubbish dumps can be as much as half of what the bird eats.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Other birds lose eggs and young to it, other gulls too; and it robs lapwings or plovers of what they have caught.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1899 book: it may sometimes be seen inland, looking for worms, slugs, grubs and the like, and for newly-sown grain; but it gets its main food along the shore or on the sea.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "Two to four eggs",
+        "on": [
+         "wp:Courtship_and_reproduction/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "up to 3 in number",
+         "to": "up to 3 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28–30",
+        "unit": "days",
+        "as": "28–30 days",
+        "on": [
+         "wp:Courtship_and_reproduction/p2/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days from hatching to flying",
+       "stat": {
+        "id": "fly",
+        "fig": "35–40",
+        "unit": "days",
+        "as": "35–40 days",
+        "on": [
+         "wp:Courtship_and_reproduction/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A pair picks the place for its nest together and returns to it in later years. The eggs, usually three, lie on the ground or on a cliff ledge, in a colony, and the big gull defends them hard.",
+      "on": [
+       "wp:Courtship_and_reproduction/p1/s5",
+       "wp:Courtship_and_reproduction/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: the nest is made of herbage, usually on a cliff ledge; it may be on flat ground, or even in a tree, as in some parts of North America.",
+      "on": [
+       "nestform"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Usually an egg is olive-brown, with blotches or speckles of a dark colour. Both parents sit on the eggs.",
+      "on": [
+       "wp:Courtship_and_reproduction/p2/s2",
+       "wp:Courtship_and_reproduction/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book: on some of the low Frisian Islands immense numbers nest, above all on Sylt, where 40,000 to 50,000 eggs are taken for eating in a season.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chicks1",
+      "say": "Chicks hatch with open eyes and a coat of fluffy down, and can walk about within hours. To show it is hungry, a young gull pecks the red spot of an adult’s bill; the parent then typically brings up food for it.",
+      "on": [
+       "wp:Courtship_and_reproduction/p2/s4",
+       "wp:Courtship_and_reproduction/p3/s1",
+       "wp:Courtship_and_reproduction/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A flock has a loose pecking order: a bird’s place in it goes by its size, its strength and how aggressive it is.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Herring gulls keep almost only to one mate, and a pair may stay together for life, as long as it succeeds in hatching its eggs.",
+      "on": [
+       "wp:Courtship_and_reproduction/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A town gull that knows people swoops down with little fear to steal food out of their hands. A 2019 study showed that some gulls are less ready to snatch food near people if the experimenter looks them in the eye.",
+      "on": [
+       "wp:Interactions_with_humans/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "While they are breeding, these gulls “dive bomb” people whom they take for a danger to chicks and eggs, and try to strike them with wings and claws.",
+      "on": [
+       "wp:Interactions_with_humans/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-SCT",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "colonies may be found on islets in lochs",
+       "to": "in some parts of Scotland"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book speaks of colonies there, in the lines where it tells where the bird breeds and nests",
+       "on": [
+        "habitat1",
+        "nest1"
+       ]
+      }
+     },
+     {
+      "area": [
+       "GBR",
+       "IRL"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "on the coasts of the British Islands",
+       "to": "afford a suitable refuge"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest2",
+       "from": "It is abundant on the coasts of Scandinavia",
+       "to": "It is abundant on the coasts of Scandinavia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest2",
+       "from": "and the Baltic",
+       "to": "and the Baltic"
+      },
+      "why": "the Baltic is a sea, and the book names no land on it"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest2",
+       "from": "some of the low Frisian Islands",
+       "to": "especially on Sylt"
+      },
+      "why": "a group of islands and one island of the group; the book names no land they belong to, and no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "down the western sea-board of Europe",
+       "to": "stretching out to the Azores"
+      },
+      "why": "a coast of a continent, told by a direction, and a limit (“stretching out to”): the book says how far the range reaches"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "america",
+       "from": "In America it has been found",
+       "to": "in winter to 20° N."
+      },
+      "why": "“America” is no one area of the map’s set; the Parry Islands and the degrees of latitude are limits (“from … down to”, “to”)"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nestform",
+       "from": "as in some parts of North America",
+       "to": "as in some parts of North America"
+      },
+      "why": "a part of a continent, and the book does not say which part; it is named by the way, in a sentence on where the nest stands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Scotland is filled whole for the book, which speaks of islets in lochs in some parts of it. For the book’s “British Islands” the United Kingdom and Ireland are filled, and for its “Scandinavia” the main part of Norway and Sweden, each whole, though the book speaks of their coasts. America, where the book also has the bird, is not drawn.",
+    "on": [
+     "habitat1",
+     "nest1",
+     "nest2",
+     "america",
+     "nestform"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "ISL",
+      "su-FXX"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Iceland",
+      "to": "France"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Scotland, the United Kingdom, Ireland, the main part of Norway and Sweden are filled from a book of 1899; Iceland and mainland France for a sentence of Wikipedia’s, which names Ireland and the United Kingdom too. The lines below say more than the map: the other lands on Europe’s northern and western coasts are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds all along Europe’s coasts in the north and the west. France, Ireland, the United Kingdom and Iceland are among the lands of north-western Europe where it breeds.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Many herring gulls stay in one place all year, in Ireland, Britain and Iceland for example, or on the shores of the North Sea. Some move farther south for the winter, above all those that live in colder areas.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The gulls of France mostly stay. Northern birds leave in winter, generally for coasts in the north-west of Europe.",
+      "on": [
+       "wp:Distribution/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In the United Kingdom this gull has stood since 2009 on a red list, the one for birds of conservation concern.",
+      "on": [
+       "wp:Distribution/p1/s2",
+       "wp:Interactions_with_humans/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fall in the UK in 25 years",
+       "stat": {
+        "id": "fall",
+        "fig": "50",
+        "unit": "%",
+        "as": "50%",
+        "on": [
+         "wp:Interactions_with_humans/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Oldest age on record",
+       "stat": {
+        "id": "oldest",
+        "fig": "49",
+        "unit": "years",
+        "as": "49 years",
+        "on": [
+         "wp:Courtship_and_reproduction/p4/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Across the United Kingdom the species as a whole is going down markedly, though in towns it is increasing.",
+      "on": [
+       "wp:Interactions_with_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In towns far more gulls stay alive than on the coast: of the grown town birds, fewer than 5 in 100 die in a year. A pair commonly raises three chicks a year.",
+      "on": [
+       "wp:Interactions_with_humans/p4/s1",
+       "wp:Interactions_with_humans/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A herring gull may drum its feet on the ground for a long while, in a way that looks a little like Irish stepdancing. The shaking soil drives earthworms up, and the gull eats them.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The shaking is thought to copy a digging mole, from which a worm flees upward.",
+      "on": [
+       "wp:Diet/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The herring gull has been seen to catch goldfish with bread: it used bits of it as bait.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It can drink seawater and not fall ill: glands above its eyes take out the extra salt, which drips off the tip of the bill. Still, it would rather drink fresh water when there is some.",
+      "on": [
+       "wp:Diet/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Latin. “Decorated with silver” is the meaning of argentatus, and Larus seems to have been a word for a gull or another large seabird.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book says its name is supposed to come from its habit of following shoals of herring-fry, that is, of young herring.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Yet it has no special liking for herrings: in stomachs that were examined, echinoderms and crustaceans made up a greater part than fish.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Several other gulls used to be counted in this species and are now normally held to be separate, the Caspian gull and the yellow-legged gull among them.",
+      "on": [
+       "wp:Subspecies/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its American relative has the long call too.",
+   "on": [
+    "wp:Voice/p1/s4"
+   ],
+   "why": "the page ran long; what the 1899 book says of America is told in the doubts"
+  },
+  {
+   "say": "Chicks and fledglings beg with a high “peep”, said over and over, and flick the head; grown town gulls do the same when people feed them.",
+   "on": [
+    "wp:Voice/p2/s1",
+    "wp:Voice/p2/s2"
+   ],
+   "why": "the lead has three tiles on calls already"
+  },
+  {
+   "say": "The bill is yellow and bears a red spot; bare yellow skin rings the pale eye; pink is the normal colour of the legs, but they can be yellowish, above all in the Baltic.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ],
+   "why": "the page ran long; the red spot is told under Nesting, where the young peck at it"
+  },
+  {
+   "say": "Young birds up to their first winter are mostly brown; adult plumage comes at four years of age on average.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4"
+   ],
+   "why": "the page ran long; Size and look keeps the grown bird"
+  },
+  {
+   "say": "Male and female wear the same plumage; grown males are often the larger.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "the two rulers show it in numbers"
+  },
+  {
+   "say": "An 1899 book: now and then it goes to low marshy ground, and colonies may be found on islets in lochs in some parts of Scotland.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page ran long; Habitat keeps the book’s cliffs and the article’s towns"
+  },
+  {
+   "say": "Very big town colonies, mostly of this gull and the lesser black-backed gull, now live in Aberdeen, London, Swindon, Gloucester, Bristol and Cardiff.",
+   "on": [
+    "wp:Interactions_with_humans/p2/s2"
+   ],
+   "why": "a list of towns, and the colonies are of two kinds of gull"
+  },
+  {
+   "say": "It may dive after prey from the water’s surface or plunge in, but it floats so well that it typically gets no deeper than 1–2 m.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "the page ran long; the figure’s hedge stands far from it in the sentence"
+  },
+  {
+   "say": "It can often be seen letting prey with a shell fall from high up, so that the shell breaks.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "Fun facts has three, and the other three are rarer"
+  },
+  {
+   "say": "It can see ultraviolet light.",
+   "on": [
+    "wp:Behaviour/p2/s1"
+   ],
+   "why": "the sentence is mostly on what has long been believed of its sight; the one plain fact in it says little to a child without more"
+  },
+  {
+   "say": "Some gulls used to people go into shops and make off with food.",
+   "on": [
+    "wp:Interactions_with_humans/p3/s2",
+    "wp:Interactions_with_humans/p3/s3"
+   ],
+   "why": "Behaviour has the theft from people’s hands already"
+  },
+  {
+   "say": "To an extent it also eats fruit, nuts, grains, seeds, tubers and roots.",
+   "on": [
+    "wp:Diet/p1/s7"
+   ],
+   "why": "the first line of Food says “some plants”; a list"
+  },
+  {
+   "say": "An 1899 book calls it a great robber of eggs, like other large gulls, and says it had much to do with the decrease of the Gannets on Lundy Island.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the article’s line on stolen eggs says as much of today"
+  },
+  {
+   "say": "An 1899 book: the eggs are often laid by the first week in May; the ground colour is not rarely green, pale blue or reddish-buff.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the article’s line gives the usual colour; the book’s measure of the egg is in inches inside the passage"
+  },
+  {
+   "say": "The parents generally feed the chicks until the age of 11 or 12 weeks, and longer if the young go on begging.",
+   "on": [
+    "wp:Courtship_and_reproduction/p3/s4"
+   ],
+   "why": "Nesting has four tiles already"
+  },
+  {
+   "say": "Herons, corvids, harriers and the great black-backed gull prey on the colonies; birds of prey and seals now and then take grown birds that are not nesting.",
+   "on": [
+    "wp:Courtship_and_reproduction/p2/s5",
+    "wp:Courtship_and_reproduction/p4/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The law protects it: from January 2010 on, Natural England has let it be killed only under a licence for the single case.",
+   "on": [
+    "wp:Interactions_with_humans/p1/s2"
+   ],
+   "why": "the page ran long; the rule of one body, hard to tell shortly"
+  },
+  {
+   "say": "It has been recorded on all of Europe’s coasts, the Mediterranean too, and now and then inland; vagrants are on record from Turkey, Cyprus and Israel.",
+   "on": [
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s2"
+   ],
+   "why": "the page ran long; a vagrant’s land is no place of the map"
+  },
+  {
+   "say": "It learns that most devices for scaring birds are harmless and then takes no notice of them; spikes, wires and nets on roofs mostly fail too.",
+   "on": [
+    "wp:Interactions_with_humans/p6/s2",
+    "wp:Interactions_with_humans/p6/s3"
+   ],
+   "why": "more about people’s trouble with the gulls than about the bird; Behaviour is full"
+  },
+  {
+   "say": "Grown males usually win quarrels over food and boundaries; grown females typically have their way when a nesting place is chosen.",
+   "on": [
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "the page ran long; the line on the pecking order stands"
+  },
+  {
+   "say": "It may rinse food in water before swallowing it.",
+   "on": [
+    "wp:Diet/p1/s9"
+   ],
+   "why": "Fun facts has three"
+  },
+  {
+   "say": "The sentence that gives the days until a young bird flies also has it fledge at five weeks of age, or six.",
+   "on": [
+    "wp:Courtship_and_reproduction/p3/s3"
+   ],
+   "why": "the days are shown as a figure; the weeks say the same span once more"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "What the bird is: the 1899 book’s Herring-Gull is a wider bird than the article’s. The book has it in America too, from the Parry Islands down to about 40° as a breeder; the article speaks of an American relative and says several gulls once counted in this species are now normally held separate. The page takes from the book what it says of the British Islands, of Europe’s coasts, of food, nest and eggs; America is not drawn, and the line on the nest keeps the book’s words on trees in North America as the book’s.",
+  "The book’s heading as the packet gives it holds a second name, the Yellow-legged Herring-Gull (Larus cachinnans). Whether that name heads this account or the next one could not be told from the packet, so the page says nothing of it.",
+  "The length: the article’s opening says up to 66 cm; its Description gives 60–67 cm for the male and 55–62 cm for the female. The page shows the Description’s two spans. The 1899 book’s 24 inches (61.0 cm), of a bird whose sex it does not give, stands as a row of its own.",
+  "The wingspan: Wikipedia’s 125 to 155 cm stands alone. Wikidata’s 1.34 metre (its source: a paper on the flight speeds of birds) lies inside it and is not shown; the card prints 140.",
+  "The clutch: Wikipedia has two to four, usually three; the 1899 book “up to 3”. Both are shown; “usually three” is said in the line under the figures.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status of the IUCN. Two of its sentences tell of a red list in the United Kingdom since 2009, one of them naming a bird-protection society as the one that placed the gull there; that listing stands as the second line of the status tile, as a country’s own.",
+  "The fall of 50% in 25 years is said of the UK population; the sentence names no years, so the page cannot say which 25.",
+  "The map, the British Islands and Scandinavia: a first form filled the United Kingdom and Ireland as “Breeds” for the book’s “British Islands”, and the main part of Norway and Sweden as “Lives” for its “Scandinavia”. A second reader doubted all four: neither name is the name of one area. Both now stand among the places named and not drawn. The United Kingdom and Ireland are filled all the same, for a sentence of Wikipedia’s; Norway and Sweden are not filled, though the book has the bird abundant on the coasts of Scandinavia, for no sentence of the article names them.",
+  "The map, Scotland: the book’s one fill. It is drawn as “Breeds” for the colonies on islets in lochs that the book places in some parts of Scotland, in the lines where it tells where the bird breeds; the book does not use the word “breeds” of Scotland itself. Scotland lies inside the United Kingdom, which Wikipedia’s sentence fills with the same word.",
+  "The map, America: the book’s “America” is no one area and is told by limits of latitude; “some parts of North America” stands in the sentence on the nest. Neither is drawn. By the rule of names a part of a continent named by the continent’s name could fill the whole continent; the page does not fill it, and the second reader held the reason given.",
+  "The map, Wikipedia: Ireland, the United Kingdom, Iceland and mainland France are filled as “Breeds” for the sentence that lists breeding lands of north-western Europe (clause “named”: “much of” there is said of north-western Europe, not of a land). France is drawn as its main part, in Europe, not with its lands overseas. Not added: “All year” for Ireland, Britain and Iceland from the article’s opening (one word a land; the breeding sentence names them outright); Israel, Cyprus and Turkey (vagrants).",
+  "The lead: the laughing call is taken as what the bird is known for, on the article’s word that it is particularly well known. Its life in towns and its theft of food would have been the other choice; they stand under Habitat, Behaviour and Conservation.",
+  "The food pictures: a crab under “crustaceans” and a clutch of eggs under “eggs” are new pairs that the reader of pictures has not yet read. Fish, the first food the article names, has no picture in the build and is said in the line.",
+  "The 40,000 to 50,000 eggs taken on Sylt are the 1899 book’s, told in its present tense; no newer source in hand speaks of it.",
+  "Length: 60 statements and about 1,300 words on the face; the map with its legend and lines takes some 270 of them. The cuts made for length are among the candidates.",
+  "The map, the British Islands and Scandinavia again: the United Kingdom and Ireland are now filled as “Breeds” for the book’s “British Islands” and Norway and Sweden as “Lives” for its “Scandinavia”; the Baltic alone stays among the places not drawn. The place from Wikipedia’s sentence now holds Iceland and mainland France only: the generator lets no sentence paint over a whole fill of the book’s, and the book fills the other two lands the sentence names. The builder made these changes in the second pass (7 Dec 2026), after the second reader held the page against the guide (“a name that holds several areas fills each of them”) and against the Snow Bunting’s landed page; each new place and the two lines of the map were read again. Norway is drawn as its main part: the whole land of the map’s set holds Svalbard, which is no part of Scandinavia."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Interactions_with_humans/p7/s2",
+   "why": "no status: the risk it speaks of is to the gulls’ chicks, from a bird of prey"
+  }
+ ]
+}

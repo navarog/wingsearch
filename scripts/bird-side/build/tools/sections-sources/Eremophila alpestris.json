@@ -1,0 +1,26 @@
+{
+ "bird": "Eremophila alpestris",
+ "files": {
+  "sections/wikipedia/Horned_lark.html": {
+   "url": "https://en.wikipedia.org/wiki/Horned_lark",
+   "fetched": "2026-12-06T16:56:48Z",
+   "bytes": 258707,
+   "sha256": "b5f5a8d079829e513f2a27ceba7337939acbd91c5e31e1a849705433d81354c5",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q207249.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q207249.json",
+   "fetched": "2026-12-05T02:42:40Z",
+   "bytes": 182035,
+   "sha256": "f87dc0c3f0555fcb236541ab5ee7d105a6f10fdbf2837e1c32cee60f17301734",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q207249.html": {
+   "url": "https://www.wikidata.org/wiki/Q207249",
+   "fetched": "2026-12-06T16:56:58Z",
+   "bytes": 659651,
+   "sha256": "bd2691c6c06cd1cff2158aa564abd9c77a001eb1a26c69df3a4980b1dba7964d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

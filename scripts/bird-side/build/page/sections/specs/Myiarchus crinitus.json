@@ -1,0 +1,774 @@
+{
+ "bird": "Myiarchus crinitus",
+ "slug": "great-crested-flycatcher",
+ "name": "Great Crested Flycatcher",
+ "sources": {
+  "wikipedia": "Great_crested_flycatcher",
+  "wikidata": "Q1052057"
+ },
+ "why": [
+  "The lead is the snake skin in the nest: the 1903 book says the bird is noted for it, and the article still counts shed snakeskin among the things the nest is made of, beside tape and plastic. A child can repeat that a bird builds with snake skins.",
+  "Wikipedia gives the length, the spread wings and the weight in metric, so the body stands on a ruler with its wings; the clutch, the two spans of two weeks and the height of the nest holes are figures. The packet sets no figure of the book, so the page has no picture. The map is the 1903 book’s (the United States and Canada), with Florida, Mexico and Central America from sentences of the article. The article has no part on conservation, so that part is short: the status, the book’s word “abundant”, and how widespread the bird is."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The snakeskin nest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A 1903 book says this bird is noted for a habit: it uses cast-off snake skins in building its nest.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The nest is made mostly of plant stuff, such as leaves, moss and grasses. Bits of snakeskin that a snake has shed go into it too, along with feathers and pieces of animal fur.",
+      "on": [
+       "wp:Breeding/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "So do things made by people: plastic objects, cloth, tape and strings, for example.",
+      "on": [
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Time to build the nest",
+       "stat": {
+        "id": "build",
+        "fig": "2–4",
+        "unit": "days",
+        "as": "2 to 4 days",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book has the nest in hollows of trees, filled with trash of the most mixed kinds, sometimes heaped up in astonishing bulk.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "17–21",
+        "unit": "cm",
+        "as": "usually measure between 17–21 cm",
+        "q": "usually",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "quote": "size2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "34",
+        "unit": "cm",
+        "as": "around 34 cm",
+        "q": "about",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "27–40",
+        "unit": "g",
+        "as": "usually weighs between 27–40 g",
+        "q": "usually",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds are brownish on top and yellow underneath, with a grey throat and breast. They have a bushy crest and a long tail of rusty brown. Male and female are alike.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It is a large bird that eats insects, and it belongs to the family of the tyrant flycatchers.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Which habitat it picks may differ slightly from one population to the next. Most often it is found breeding in forests of deciduous trees, and at the edges of mixed woods and of clearings.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It tends to favour places where the canopy is open, such as second-growth forest, or woods where some of the trees have been picked out and cut. It seems to avoid places where conifers dominate, Canada’s boreal forest for one.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It is seldom found on the ground: mostly it lives in the tops of trees.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "crickets"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”, and an insect that could as well be a grasshopper for “crickets”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats insects and other animals without a backbone. It will also eat a small share of berries and small fruits.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A fruit or berry is swallowed whole. Later the bird brings the pit up again.",
+      "on": [
+       "wp:Food_and_feeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The prey it prefers includes bees and wasps, crickets, grasshoppers, beetles, moths and butterflies.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It hunts in several ways. The one seen most often is rather passive: it sits and waits. Perched high in the canopy, it looks in every direction, often bobbing its head.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1",
+       "wp:Food_and_feeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hunt1b",
+      "say": "When it spots possible prey it swoops down. If the first dive misses, it gives chase.",
+      "on": [
+       "wp:Food_and_feeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–8",
+        "unit": "eggs",
+        "as": "4-8 eggs",
+        "on": [
+         "wp:Breeding/p4/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "number 4–8, usually 5 or 6",
+         "to": "number 4–8, usually 5 or 6"
+        }
+       }
+      },
+      {
+       "kicker": "Time on the eggs, on average",
+       "stat": {
+        "id": "incub",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "two weeks",
+        "on": [
+         "wp:Breeding/p4/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Time in the nest after hatching",
+       "stat": {
+        "id": "fledge",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "typically spend another two weeks",
+        "q": "usually",
+        "on": [
+         "wp:Breeding/p4/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For its nest it prefers a cavity that is big enough and has a big enough opening, whether it formed naturally or was dug out by another species. It also uses nest boxes and other things built by people.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Both parents look over possible sites. The female does almost all the building, and the male stays close and guards her.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Height of most chosen holes",
+       "stat": {
+        "id": "high",
+        "fig": "2–6",
+        "unit": "m",
+        "as": "2 and 6 m",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book describes the eggs: buff or rich cream, heavily covered with countless sharp, scratchy markings of purplish chestnut or purplish chocolate, mostly lengthwise. It calls the pattern unique outside this bird’s genus, and says the eggs are laid in May and June.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Only the female sits on the eggs. Both parents feed the nestlings, mostly with insects, and the female comes more often.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A male sings a song of three parts. Two short whistles come first: “wheerreep”, and then a higher “whee”. A low, soft “churr” follows.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "It is named the dawn song; twilight song is another name for it. It is meant for a mate a short way off.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "One loud “whee-eep” is perhaps the sound most typical of this bird. Mates call it out to keep in touch, and so do parents and their young.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice3",
+      "say": "When it is stressed or excited in a meeting with neighbours, it gives a fast, rising “huit, huit, huit”. A quick run of harsh rasps means alarm or stress, and is often heard when neighbours quarrel over territory.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "voice3b",
+      "say": "A 1903 book gives the bird a loud, harsh voice and a quarrelsome nature.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Eastern U. S. and adjoining portions of Canada",
+       "to": "Eastern U. S. and adjoining portions of Canada"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range2",
+       "from": "breeds throughout its N. Am. range",
+       "to": "breeds throughout its N. Am. range"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "west to Manitoba",
+       "to": "about half of Texas"
+      },
+      "why": "limits (“west to”): the book says how far west the bird goes, not that it fills those lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "S. to Mexico",
+       "to": "in winter"
+      },
+      "why": "limits (“S. to”): the book says how far south the bird goes in winter, not that it winters all through those lands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Eastern U. S. and adjoining portions of Canada”; the map fills the United States, without Alaska and Hawaii, and Canada, each whole. “Breeds” is drawn because the book has the bird breed throughout its North American range. The book’s western limits, and its southern limits in winter, are not drawn for the book’s words; two of them, Mexico and Central America, are filled for sentences of Wikipedia’s.",
+    "on": [
+     "range1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-FL",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "southern peninsular Florida"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "southern Mexico"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States (without Alaska and Hawaii) and Canada are filled from a 1903 book, each land whole, though the first lines below have the bird in parts of them only. Florida is marked “All year”, and Mexico and Central America “Winters”, each whole, for sentences of Wikipedia’s that name parts of them. South America and the Caribbean, named in the last line below, are not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng3",
+     "rng4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In summer it breeds all over the eastern and mid-eastern United States and in parts of the central states. That includes Florida’s north and south, parts of Texas, the middle of Oklahoma, and the east and middle of North Dakota.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Canada has it only in the south of Manitoba, the far south of Ontario’s St-Lawrence forest, Quebec, the north-east of Nova Scotia, and some of Prince Edward Island.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In winter it is found on the Yucatán Peninsula and across most of the south of Mexico, and its winter range runs on along Central America’s coasts.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng4",
+      "say": "In the south of the Florida peninsula it can be found all year round. Migrants go to South America and Mexico, and also to the Caribbean and Florida.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2",
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A 1903 book calls it an abundant bird, spread locally and irregularly through woodland.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In North America no other member of its genus, Myiarchus, is as widespread.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is called a flycatcher, yet flies are only a small share of its food, and so are spiders.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It can brake suddenly and hover to pick an insect or a small fruit off a leaf or a trunk. Sometimes it crashes into the leaves as it does so.",
+      "on": [
+       "wp:Food_and_feeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "To start mating, a male drops from a high perch towards a female. If she retreats, he sometimes hovers near her hiding place, then goes back to the perch and dives again, until mating succeeds.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Crinitus, the second word of its scientific name, means “long-haired” in Latin. It comes from crinis, the word for hair.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book explains crinitus as haired, that is, crested.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758. He counted it among the thrushes: he gave it the name Turdus crinitus, in the genus Turdus.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Today it is one of the 22 species of the genus Myiarchus, a genus that Jean Cabanis, a German ornithologist, introduced in 1844.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Said faster and again and again, the “whee-eep” call often tells that predators are near the nest or the young.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "the page stood at 60 statements; Its voice keeps three tiles"
+  },
+  {
+   "say": "A male and a female keep together as a pair; if both live through the winter, the two may pair again in later years.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the page stood at 60 statements; the courting dive among the fun facts is the better fact of the pair"
+  },
+  {
+   "say": "Pairs have been seen trying to mate from the first day of building until the young hatch; people think it is the male’s way to keep the female from other males.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "Building starts in the middle of April at the earliest, in the south of the range; in the north (Manitoba is named) it may be June.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "Nesting has four tiles; the book’s May and June for the eggs stand in the line on the eggs"
+  },
+  {
+   "say": "Inside, the nest measures 7 to 9 centimetres across.",
+   "on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5"
+   ],
+   "why": "the sentence with the figure does not say by itself what the diameter is of, and a figure rests on one sentence; Nesting was full"
+  },
+  {
+   "say": "A pair has one clutch.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "the figure over it shows the eggs of that clutch; “1 clutches” reads badly as a figure"
+  },
+  {
+   "say": "Linnaeus went by an older account: Mark Catesby, an English naturalist, had described and drawn the bird as the “crested fly-catcher”.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page stood at 60 statements; Its names keeps Linnaeus and the genus"
+  },
+  {
+   "say": "Linnaeus gave “America” as the place the bird came from; in 1898 Outram Bangs narrowed that down to South Carolina.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a matter for specialists, not for a child of ten"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "needs “subspecies” explained"
+  },
+  {
+   "say": "A 1903 book: it migrates chiefly in April and May and in August and September; it winters chiefly outside the book’s lands, but a few remain on the extreme southern border.",
+   "on": [
+    "range2"
+   ],
+   "why": "Range has its four tiles; the border is no area of the map’s set, and the article’s Florida says as much for today"
+  },
+  {
+   "say": "Most of the continent’s east and mid-west has the bird.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the first range line says the same with the states named"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Great crested flycatcher”, the revision of 23 November 2026: no sentence says whether its numbers rise or fall. Of dangers the article has only predators near the nest and the young, which one of the bird’s calls often signals. Wikidata, item Q1052057, as it stood on 4 December 2026: nothing on it. Coues, 1903, vol. 1, pp. 518–519: the book calls the bird abundant, and says nothing of numbers rising or falling."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 17–21 cm as the usual span. The 1903 book gives a length of 8.00–9.00 and an extent of about 13.00 in a passage that names no unit; they are shown in the book’s own words behind the “i” of the length, and the page does not guess the unit. Read as inches they would be about 20–23 cm and 33 cm: the book’s length would then lie at and above the upper end of Wikipedia’s.",
+  "The wingspan: Wikipedia’s figure of about 34 cm stands alone. The game card prints 33; it is not shown.",
+  "The clutch: Wikipedia has 4 to 8 eggs, the 1903 book 4–8 and usually 5 or 6. They agree, and both are shown. Wikidata’s “litter size” is 5.7, from a paper on clutch sizes: a number with a fraction, by its look a mean, and not shown.",
+  "Hedges: “usually” (the length, the weight) and “typically” (the time in the nest) are taken into the figures’ own words. “On average” (the time on the eggs) and “most” (the height of the holes) are words the generator does not know as hedges; they stand in the names over those figures.",
+  "The inner diameter of 7–9 cm: its sentence does not say what it is the diameter of; only the sentence before it shows that the nest is meant. It is not a figure and is kept among the candidates.",
+  "The sexes: the article says in one short sentence that the species has no sexual dimorphism. The page says that male and female are alike.",
+  "The habitat: the article’s list of breeding places can be read in two ways: the edges belong to the clearings and to the mixed woodlands alike, or to the clearings alone, with mixed woodland a habitat by itself. The page takes the first reading.",
+  "The map, the book: its words for the breeding range fill the main part of the United States and Canada, each whole, as “Breeds” for the book’s words that the bird breeds throughout its North American range. The book means the east of the one and the adjoining portions of the other; the rule of names fills a named land whole. The lands after “west to” (Manitoba and seven states) are limits and lie inside the fill. The lands after “S. to” (Mexico, Central America, Colombia) are limits of the winter range and are not filled for the book’s words. The book’s few birds that stay in winter on the extreme southern border are not drawn either: a border is no area of the map’s set.",
+  "The map, the article: Florida is “All year” for the sentence on the south of the peninsula (clause “part”). Mexico and Central America are “Winters” for the sentence on the winter range, which names most of the south of Mexico and, of Central America, the coasts (clause “part” for both). In the map’s set the area Central America holds Mexico too; Mexico is named as a place of its own so that the legend lists it. Not filled: South America and the Caribbean, which one sentence names as lands the birds migrate to (a continent and a group of islands, with no country named); the Yucatán Peninsula (the set has a state of that name, not the peninsula; it lies inside Mexico); the provinces of Canada and the states that the sentences on the breeding range name (inside the book’s fill).",
+  "Canada: the map fills it whole for the book’s words. The article limits the bird there to parts of a few provinces in the south and east. Both stand: the map with the book’s words, the article’s in the small line under the first range line, and the line under the map says that the map shows more.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence that speaks of a status, so status_read is empty and the status tile has no second line.",
+  "Conservation: the article says nothing of threats or of numbers, and a note in the sources says so. The part has the status, the 1903 book’s word that the bird is abundant, and the article’s word that no member of its genus is more widespread in North America.",
+  "The picture: the book’s heading names a figure (Fig. 348), but the packet sets none, so the page has no picture.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and the litter size (above).",
+  "The article’s text has stray reference numbers in brackets in two sentences on the nest holes; the page takes nothing from them.",
+  "Length: 60 statements; what was cut for length is among the candidates."
+ ],
+ "status_read": []
+}

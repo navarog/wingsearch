@@ -1,0 +1,1160 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Larus argentatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Herring gulls are noisy birds. Their loud call, which sounds like laughing, is very well known; in countries like the United Kingdom people often take it as a sign of the seaside.",
+   "key_sha256": "a70a1c2eb62d60534f9a444f97c077b2dad2547d775fed17b85d1146e94a09dd",
+   "note": "'noisy', 'loud, laughing call […]' carry the line, and the hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Best known of all is the harsh “long call”, which tells other birds where a gull’s ground ends. The gull starts it with its head bowed and lifts the head as the call goes on.",
+   "key_sha256": "c9076436c37995b975fd282af9a3f545881ba748216de408caa8ba4ef3d81963",
+   "note": "'most distinct and […]' and 'initially with its […]' carry the line.",
+   "rests_on": [
+    "wp:Voice/p1/s4"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When alarmed it yelps; when anxious it gives a low bark.",
+   "key_sha256": "45fac6448657c652313b6cf850c49c0dd808b99c7b0b4d88daa2736d3cc1942a",
+   "note": "'a yelping alarm […]' carries the line.",
+   "rests_on": [
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length: 60–67 cm",
+   "key_sha256": "7715275256115df230eadddfa0e3133f364a49306f79c9a4e4735ab56eb82a35",
+   "note": "'The male European […]' matches the number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 125–155 cm",
+   "key_sha256": "0e939e4554def33d73feaf6f3a58b515b511ba02a2526ae710a3b3e8994b190c",
+   "note": "'The wingspan can […]' matches, and 'Wings spread' names the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female: 55–62 cm",
+   "key_sha256": "97a5b32fce8b1f5fa53dd88a71f017ffc959b2702e9ce655e10dda422723e83a",
+   "note": "'the female is […]' matches. The name 'A female' does not say 'length', but the cm unit and the sentence show it is her length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 1,050–1,525 g",
+   "key_sha256": "3b9087a29ab92b4865b0661483b485c76a609da35c88e8e86f9a9bcd37f5431b",
+   "note": "The male 'weighs 1,050–1,525 g' matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 710–1,100 g",
+   "key_sha256": "afb43a3beef19f3b97a9008c5c9f2213bedfc79ab487c40c4f3aadb0fc5ab54c",
+   "note": "The female 'weighs 710–1,100 g' matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown gull in breeding plumage is white on its head and underside, and light grey on its back and the top of its wings. Its black wingtips carry white spots, the “mirrors”.",
+   "key_sha256": "e176a8c5f9b99254d5cac12f4f5ce7f40c0072035db7f7b663fbbe8c0fb272c8",
+   "note": "'Adults in breeding […]' and 'wingtips are black […]' carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has it breeding on the coasts of the British Islands wherever steep rocks or lone “stacks” give it a safe place.",
+   "key_sha256": "3a0514686c0bc749bfef56265376c0c08a31120eeb4926b2c0b233ae12ecfbcb",
+   "note": "Saunders' Manual of 1899 is a book of that year, and it says 'breeding wherever precipitous rocks or isolated stacks afford a suitable refuge' on 'the coasts of the British Islands'. 'Safe place' is a plain rendering of 'suitable refuge'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Britain these gulls are in streets and gardens all year. Street lights let them feed at night; there is food thrown away or put out, there are few predators, and towns and cities have warm, quiet rooftops to nest on.",
+   "key_sha256": "d672278823c23443fa1761a3a3fbbea297ddddf5ac4d16e51d95d6c31255996a",
+   "note": "Grounds: 'found all year […] and intentionally left-out food, 'relative lack of predators', 'warm and undisturbed […]'. The line leaves some things out but adds nothing.",
+   "rests_on": [
+    "wp:Interactions_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its diet is varied: fish, crustaceans and some plants. It scavenges too, eating carrion (animals found dead) and food that people leave behind or that it steals from them.",
+   "key_sha256": "34ed16707fb4da9c5ed4474c06ed90e2dc02da84f5c3dc4e9345567d0cd69022",
+   "note": "Grounds: 'varied diet, including […]'. The line keeps 'some plants'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Refuse from sewage outflows, landfill sites and rubbish dumps can be as much as half of what the bird eats.",
+   "key_sha256": "a6e92190b864660d86ea4b95c67c3b04819358910272c4c7eaf2ba9526e1c13b",
+   "note": "Grounds: 'scavenge from garbage […]'. The hedge 'up to half' is kept as 'can be as much as half'.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other birds lose eggs and young to it, other gulls too; and it robs lapwings or plovers of what they have caught.",
+   "key_sha256": "6f1521bc8b0f5b8c30d6cc3caaaff9c7dd2f694f8fd9c007188e8c093bc94518",
+   "note": "Grounds: 'steals the eggs […])' and 'robbing plovers or […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: it may sometimes be seen inland, looking for worms, slugs, grubs and the like, and for newly-sown grain; but it gets its main food along the shore or on the sea.",
+   "key_sha256": "87c7bee5bff7b2d5827ab4cb43fd0040b0e791ca36b46c90352764f36b3ba1ac",
+   "note": "Grounds: Saunders, An Illustrated Manual of British Birds, 1899: 'may sometimes be seen inland, searching for worms, slugs, grubs &c., and newly-sown grain; but its principal food is obtained along the shore or on the sea'. Hedge and year both match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "48cb3f67f6b74e0910d054a6acd36c776834a03cfc6d01713d50f53b2ea84976",
+   "note": "Grounds: 'Two to four […]'. The span 2–4 matches.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 28–30 days",
+   "key_sha256": "f20da1eae22b107c4f959dc88a1cac3e2facaabd5c549a2def282e1c8bc02f6c",
+   "note": "Grounds: 'incubated by both […]'.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to flying: 35–40 days",
+   "key_sha256": "944ccd3236847b2d0957566d848341774d84a4c16e1fa057241a8bd2fba7ebcc",
+   "note": "Grounds: 'able to fly […]'.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p3/s3"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair picks the place for its nest together and returns to it in later years. The eggs, usually three, lie on the ground or on a cliff ledge, in a colony, and the big gull defends them hard.",
+   "key_sha256": "158c4a253aa37764ef79721cb226afe8e18c1c910101db8cfbc012df7819dd2c",
+   "note": "Grounds: 'chosen by both […]' and 'usually three, are […]'.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p1/s5",
+    "wp:Courtship_and_reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the nest is made of herbage, usually on a cliff ledge; it may be on flat ground, or even in a tree, as in some parts of North America.",
+   "key_sha256": "8b472edf1cb01255936aef4355ace41b4e75a9fbcc74ab72bf1fb0ccba17cfd9",
+   "note": "Grounds: Saunders 1899: 'formed of herbage, is usually on the ledges of cliffs, but may be on flat ground, or even on trees, as in some parts of North America'. The hedges 'usually' and 'may' are kept.",
+   "rests_on": [
+    "nestform"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually an egg is olive-brown, with blotches or speckles of a dark colour. Both parents sit on the eggs.",
+   "key_sha256": "c72f20b9a67ac5d2ff97394ab72ebf98909395a888d287285f46cfa1d88f4acb",
+   "note": "The grounds say \"usually olive-brown […]\" and \"incubated by both parents\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p2/s2",
+    "wp:Courtship_and_reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: on some of the low Frisian Islands immense numbers nest, above all on Sylt, where 40,000 to 50,000 eggs are taken for eating in a season.",
+   "key_sha256": "eb6410b3da21dac1ca2fd2cdb52cc6a7e9c36691c09fdcfea537a978f53ad6c1",
+   "note": "This follows Saunders 1899 closely: \"immense numbers nest on some of the low Frisian Islands, especially on Sylt, where from 40,000–50,000 eggs are taken for eating in a season.\" The source kind and year match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "chicks1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks hatch with open eyes and a coat of fluffy down, and can walk about within hours. To show it is hungry, a young gull pecks the red spot of an adult’s bill; the parent then typically brings up food for it.",
+   "key_sha256": "58b5ed1558d258366400b1705da749dbad698fbe647680e096a22be3b7591cb0",
+   "note": "Each part is in the grounds: \"hatch with their […] … to indicate hunger\" and \"Parents then typically […]\". The hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p2/s4",
+    "wp:Courtship_and_reproduction/p3/s1",
+    "wp:Courtship_and_reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flock has a loose pecking order: a bird’s place in it goes by its size, its strength and how aggressive it is.",
+   "key_sha256": "5b6ee17292929c0d4625f04855285511a738a08b72d7ce6a062b56d67669d3d0",
+   "note": "The grounds say \"a loose pecking […]\". The line says the same.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Herring gulls keep almost only to one mate, and a pair may stay together for life, as long as it succeeds in hatching its eggs.",
+   "key_sha256": "3040357b04211a7ef9a76e119b52c127a35ac6b9a54eadc64e4fecd802b00b81",
+   "note": "The grounds say \"almost exclusively sexually […]\". The hedges \"almost\" and \"may\" are both kept.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A town gull that knows people swoops down with little fear to steal food out of their hands. A 2019 study showed that some gulls are less ready to snatch food near people if the experimenter looks them in the eye.",
+   "key_sha256": "b5f61cfbfb56ad3c2b242ddb217805712891cbff0d7e43da5c1535674bd60630",
+   "note": "The grounds say \"Once familiar with […]\", and that a 2019 study found \"some gulls are […]\". \"Some\" and the year are kept.",
+   "rests_on": [
+    "wp:Interactions_with_humans/p5/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While they are breeding, these gulls “dive bomb” people whom they take for a danger to chicks and eggs, and try to strike them with wings and claws.",
+   "key_sha256": "9833a36c8b3a9e30d586dbdcd895a234218003e12b9e405a1163d182a200cd60",
+   "note": "The grounds say \"During the breeding season … 'dive bomb' and […]\". The line leaves details out but adds nothing.",
+   "rests_on": [
+    "wp:Interactions_with_humans/p5/s2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United Kingdom and Ireland are drawn for the book’s “British Islands”, Norway and Sweden for its “Scandinavia”; each is filled whole, though the book speaks of coasts. America, where the book also has the bird, is not drawn.",
+   "key_sha256": "7de01a756b8c150621005297d4fab05c779fae1f5841388646f0cbfe71d358e7",
+   "note": "The legend draws \"British Islands\" as the United Kingdom and Ireland, and \"Scandinavia\" as Norway (main part) and Sweden, filled although the book says \"on the coasts\". The book's America sentence is listed as \"Named in the book, not drawn\". \"Filled whole\" means the land and not only its coast; Norway is drawn as its main part only.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "america",
+    "nestform"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds all along Europe’s coasts in the north and the west. France, Ireland, the United Kingdom and Iceland are among the lands of north-western Europe where it breeds.",
+   "key_sha256": "2925b31c021fc84bfede8c37ff94191bf7a961320ee8d860f34b166c4e1be58a",
+   "note": "The grounds say \"breeds throughout the […]\" and \"breed in much […]\". \"Among\" matches \"including\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many herring gulls stay in one place all year, in Ireland, Britain and Iceland for example, or on the shores of the North Sea. Some move farther south for the winter, above all those that live in colder areas.",
+   "key_sha256": "3f9b4cacccdd43ed12f1721331df2c55df6f9556b564e4c0066c0560ae5812ff",
+   "note": "The grounds say \"Some … especially those resident […]\". The hedges \"some\" and \"many\" are kept.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The gulls of France mostly stay. Northern birds leave in winter, generally for coasts in the north-west of Europe.",
+   "key_sha256": "b15ddc1564dbd3aa4e02b95e48bde80b1728405f0efbe94aa10a49971ee6389a",
+   "note": "The line matches \"mainly resident\" and \"northern populations migrate […]\", and keeps both hedges.",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United Kingdom this gull has stood since 2009 on a red list, the one for birds of conservation concern.",
+   "key_sha256": "3bb4d0ab0c2286901cdaa263c1cbc2a61d73786c795246167cd5bad0580695ec",
+   "note": "The line matches \"Since 2009, herring […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "wp:Interactions_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall in the UK in 25 years: 50%",
+   "key_sha256": "d5037d564bd881a5fb5a55b7ada4f46ff4d2645c49252acde4363c1292b911d0",
+   "note": "The grounds say \"has decreased by […]\" of the UK population, which matches the figure, span and name.",
+   "rests_on": [
+    "wp:Interactions_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oldest age on record: 49 years",
+   "key_sha256": "ca8b7873c8b4d79dc5a968a45f7cdf182782fab65ef96fb94aa4e6dd1efe9105",
+   "note": "The grounds say \"a maximum age […]\", which the line gives as the oldest age on record.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the United Kingdom the species as a whole is going down markedly, though in towns it is increasing.",
+   "key_sha256": "8e759e88ef27dabe138a74e0f52a785b8b99d7b6b691384f96a38ffa0ef25d4b",
+   "note": "The line matches \"when taken as […]\".",
+   "rests_on": [
+    "wp:Interactions_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In towns far more gulls stay alive than on the coast: of the grown town birds, fewer than 5 in 100 die in a year. A pair commonly raises three chicks a year.",
+   "key_sha256": "6ce65b262044af46eb54fca229503ae8c9d4759dea13ab8121763d40a777893a",
+   "note": "The grounds say \"survival rate for […]%\" and \"each … pair commonly rears […]\". The hedge \"commonly\" is kept.",
+   "rests_on": [
+    "wp:Interactions_with_humans/p4/s1",
+    "wp:Interactions_with_humans/p4/s2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A herring gull may drum its feet on the ground for a long while, in a way that looks a little like Irish stepdancing. The shaking soil drives earthworms up, and the gull eats them.",
+   "key_sha256": "f98fc4cfde76239f34d1b6c810fc8beb74c5fa377ad2a6ab7af18a824398732b",
+   "note": "The line keeps \"may be observed\", \"prolonged periods\" and \"superficially resembles Irish stepdancing\", and matches \"driving earthworms to […]\".",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shaking is thought to copy a digging mole, from which a worm flees upward.",
+   "key_sha256": "274b07f19d109d02d7d25e8a07cb815592d837045afa9ba1fb9814114dcba3ac",
+   "note": "The line keeps the hedge of \"thought to mimic […]\".",
+   "rests_on": [
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The herring gull has been seen to catch goldfish with bread: it used bits of it as bait.",
+   "key_sha256": "7014e9ca4fa85fff54f564b0343c996be32b0b7dc3300fa9f26b2904df1745e1",
+   "note": "The line matches \"has been observed […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can drink seawater and not fall ill: glands above its eyes take out the extra salt, which drips off the tip of the bill. Still, it would rather drink fresh water when there is some.",
+   "key_sha256": "37511cc7a9b92d63e18861c67445fd21c13f840646e74075abd57a04367c4fb4",
+   "note": "The line matches \"consuming seawater without […]\" and \"drinks fresh water […]\". It leaves out the nostrils, which is not a fault.",
+   "rests_on": [
+    "wp:Diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Latin. “Decorated with silver” is the meaning of argentatus, and Larus seems to have been a word for a gull or another large seabird.",
+   "key_sha256": "103e93ef354e8370599d7dd30a00b8a0d2a79560a12997a59a56ded326e439d9",
+   "note": "The grounds say the name \"is from Latin\", that Larus \"appears to […] that \"argentatus means decorated […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says its name is supposed to come from its habit of following shoals of herring-fry, that is, of young herring.",
+   "key_sha256": "9a65fb4b988e9f26c4938ce61f2919365d419a5fc8f8b87a6faca7f07479f46b",
+   "note": "Saunders 1899 says the \"trivial name is supposed to be owing to its habit of following shoals of herring-fry\"; the hedge \"supposed\" is kept, and \"young herring\" is a plain gloss of \"herring-fry\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet it has no special liking for herrings: in stomachs that were examined, echinoderms and crustaceans made up a greater part than fish.",
+   "key_sha256": "808b0b083293fb2390549f432e45e93782d3a303099783e320202881cbe8c532",
+   "note": "\"no special preference […]\"; leaving out the clause on nestlings is not a fault.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several other gulls used to be counted in this species and are now normally held to be separate, the Caspian gull and the yellow-legged gull among them.",
+   "key_sha256": "3a3c9c8fc784054243713409367330c11d2fb12e51731e8a61a2b94abcfb17f5",
+   "note": "\"Several other gulls […] … the Caspian gull\"; \"normally\" is kept and \"among them\" matches \"e.g.\"",
+   "rests_on": [
+    "wp:Subspecies/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A crab stands for “crustaceans”. “Crustaceans” and “eggs” are Wikipedia’s words; “grain” is an 1899 book’s word.",
+   "key_sha256": "09e67bdcfa8d0d3448bf6913bd5f906fdf0ecea939353ff8a99be5edc11a0843",
+   "note": "\"crustaceans\" and \"eggs\" stand in Wikipedia sentences and \"newly-sown grain\" in Saunders 1899; the picture under \"crustaceans\" is lorc/crab, so a crab stands for the word.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Diet/p1/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “and the Baltic, and immense numbers nest on some of the low Frisian Islands, especially on Sylt”, and the map does not draw it: the Baltic is a sea, and the book names no land on it; for the Frisian Islands and Sylt the map’s set has no area.",
+   "key_sha256": "b1da7be21b59289c2365dd8571775496019286c5848578b67912f35cbddf80b3",
+   "note": "The grounds do not give the map's set of areas. The book says \"immense numbers nest\" on Sylt, a single island and not only a group of islands, so it is unclear whether an area of the set (such as the land Sylt belongs to) could carry a Breeds fill. The claim that \"the map's set has no area\" for it cannot be checked.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down the western sea-board of Europe, stretching out to the Azores”, and the map does not draw it: a coast of a continent, told by a direction, and a limit (“stretching out to”): the book says how far the range reaches.",
+   "key_sha256": "22e9f20211110ec6feaaeceb74d6809655ba2a9d002fa0bc4cc31790204c83b5",
+   "note": "\"ranges down the western sea-board of Europe, stretching out to the Azores\" gives a direction along a coast and a limit; it names no area as a place where the bird is found.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In America it has been found on the coasts and inland waters, from the Parry Islands (lat. 75° N.) down to about 40° (breeding), and in winter to 20° N.”, and the map does not draw it: “America” is no one area of the map’s set; the Parry Islands and the degrees of latitude are limits (“from … down to”, “to”).",
+   "key_sha256": "8564224ce1c89c73c727a8b609360c254efa9e6aade9fe50355d8267146af970",
+   "note": "\"In America … from the Parry Islands (lat. 75° N.) down to about 40° … and in winter to 20° N.\" gives a continent and range limits, so the note's account of it is right.",
+   "rests_on": [
+    "america"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as in some parts of North America”, and the map does not draw it: a part of a continent, and the book does not say which part; it is named by the way, in a sentence on where the nest stands.",
+   "key_sha256": "8bdaa64cc5a47101491df52ecb1ab06608f242f47e80e8da893f3969a905840e",
+   "note": "\"may be on flat ground, or even on trees, as in some parts of North America\" names an unspecified part, in passing, in a sentence about where the nest is placed.",
+   "rests_on": [
+    "nestform"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United Kingdom, Ireland, Norway and Sweden are filled from a book of 1899; Iceland and mainland France are added for a sentence of Wikipedia’s. The lines below say more than the map: the other lands on Europe’s northern and western coasts are not drawn.",
+   "key_sha256": "6c07a1ce3c4a3a385ecf5de274f58c7de71428aec2cd702e38be37960da17702",
+   "note": "The map lists Lives: Norway, Sweden (from \"coasts of Scandinavia\") and Breeds: UK, Ireland (from \"British Islands, breeding\"), with Iceland and France (main part) from \"breed in much […] … France\". The page's line \"breeds throughout the […]\" indeed covers more lands than the map draws.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the coasts of the British Islands, breeding”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "62a35436035c3e6723d3f497aaca5a0945d551a4f1b97b8f0f6fee6ee9670421",
+   "note": "The book does say the bird is 'breeding' 'on the coasts of the British Islands'. But 'British Islands' is not a name or older name of the United Kingdom: it covers the United Kingdom and Ireland together, so it is unclear whether it carries this one area.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the coasts of the British Islands, breeding”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "62006229a02ed8b6e4f7d5ee462eaf892d0be6641fcdddbec77b65a64341899b",
+   "note": "The book does say 'on the coasts of the British Islands, breeding'. But 'British Islands' does not name Ireland alone; it is a name covering the United Kingdom and Ireland at once.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is abundant on the coasts of Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "15e1452fd023ab7d38bcfff5e150c1cfb2ffd2d360c7f88e24214be210248937",
+   "note": "'It is abundant on the coasts of Scandinavia' does carry 'Lives', but 'Scandinavia' is a region of several lands, not a name or older name of Norway. The book also means only the coasts.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is abundant on the coasts of Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5e8422d1617eb2fbb2f2a283a567299e8858b3f58fa2112c0bf74a53044643cb",
+   "note": "'It is abundant on the coasts of Scandinavia' does carry 'Lives', but 'Scandinavia' names a region holding several areas of the map, not Sweden by its own or an older name.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Iceland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c299c758d89969b25504367aeea68d1d6ee3ff2c3f16e596ca681c1f7cc8f29d",
+   "note": "'Herring gulls breed […]' names Iceland directly as a breeding place, with no hedge on it.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “France”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2adce92f1d7eca7f6b3084ab1d519509d10f6eadf6311150e5d8667d54bdf4fb",
+   "note": "'Herring gulls breed in … north-western Europe, including … France' names France directly as a breeding place; the hedge 'much of' is said of Europe, not of France.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5202c5b0dbdd8c4b07c7681cad782a73760061fbd6ddd7d49c530dc77ccd5edd",
+   "note": "The sentence is about how the gulls fight back against birds of prey ('may actually pose […]'). It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Interactions_with_humans/p7/s2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The laughing call",
+   "key_sha256": "791327e1d5b99d5d421f2e3c2c02ae3e857fa02973c15bfc282e5d9310f7b56f",
+   "note": "'Their loud, laughing […]' carries the title. The part also covers the long call and the alarm and anxiety calls, which the title leaves out but does not contradict.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s4",
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male",
+   "key_sha256": "13583c40e8be8a7c8f1dcc1553434884dc64374bb02450cb366bba576fff807d",
+   "note": "'The male European […] … long' matches the row name 'A male' and the figure 60–67 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in an 1899 book",
+   "key_sha256": "03677c26199ab4a660128d054f9ea3a5be4fb067903f4167049eeeb9de781b2d",
+   "note": "'Length 24 in.' from Saunders' manual of 1899; 24 in is 61.0 cm, and the row is a length from an 1899 book.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, spread",
+   "key_sha256": "421035d402b680e8ce5694c7e12bae343b51401b0e8ffbc3acf13138a181e640",
+   "note": "The row name \"Wings, spread\" stands over 125–155 cm, which the sentence gives as the wingspan (\"The wingspan can […]\"). It claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "439987e09a978342d86ff2d8327c0b266ea82a9f3d69e4998178ed3a5ad3be85",
+   "note": "The title \"Size and look\" covers lengths, wingspan and weights, which are size, and the breeding-plumage description, which is look. It claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "0d309ab30cd25a4be617e85d9421008e65586c4c76014f4550d16306c092d769",
+   "note": "The ground is a book, Howard Saunders' An Illustrated Manual of British Birds, dated 1899. So \"An 1899 book\" names the right kind of source and year.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The words introduce what the game card prints (\"nest: wild\"), and the page shows \"wild\". It claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book speaks of colonies there, in the lines where it tells where the bird breeds and nests",
+   "key_sha256": "834240ba2b87c4ced8e4417cbf050917f5740639c6d9d88293e636b329c49021",
+   "note": "The book says \"colonies may be found on islets in lochs in some parts of Scotland\" right after \"breeding wherever precipitous rocks… afford a suitable refuge\" and \"nests on the chalk-cliffs\". So it speaks of colonies in the breeding lines.",
+   "rests_on": [
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scotland is filled whole for the book, which speaks of islets in lochs in some parts of it. The book’s “British Islands” and “Scandinavia” each name several lands together, and neither is drawn for the book; the United Kingdom and Ireland are filled for a sentence of Wikipedia’s. America, where the book also has the bird, is not drawn.",
+   "key_sha256": "66e38dd5ca4300d99a08b0daf0877ae8a42461f7c2048cf360acdec12cb5d336",
+   "note": "The map's words list Scotland under Breeds for the book, and the UK and Ireland for Wikipedia's \"Iceland, the United […]\". \"British Islands\" and \"Scandinavia\" are listed as not drawn, and the picture spans only 31° W to 38° E, so America is not drawn.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "nest2",
+    "america",
+    "nestform",
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “on the coasts of the British Islands”, and the map does not draw it: “the British Islands” is no one area of the map’s set: the name holds several lands together.",
+   "key_sha256": "68c14fd5ac6c4e5c4ddea08ba3da1d12c9dd42a4e0448e68a9ffc46d61955334",
+   "note": "The book says \"on the coasts of the British Islands\", a name that covers several lands, and the map lists it as named but not drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “It is abundant on the coasts of Scandinavia and the Baltic”, and the map does not draw it: “Scandinavia” is no one area of the map’s set, for the name holds several lands together; the Baltic is a sea, and the book names no land on it.",
+   "key_sha256": "fd2cc2f64d7fa7ef9e6cf8cf6b1f40affda0c390224162813ab3407252ef4c4b",
+   "note": "The book's words are \"abundant on the coasts of Scandinavia and the Baltic\". Scandinavia covers several lands, the Baltic is a sea, and the book names no land on it.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “some of the low Frisian Islands, especially on Sylt”, and the map does not draw it: a group of islands and one island of the group; the book names no land they belong to, and no area of the map’s set has either name.",
+   "key_sha256": "731c868a8eabf68cbea8bda6c0216a3b4e721712d2997c4a941b9f871612f520",
+   "note": "The book says \"some of the low Frisian Islands, especially on Sylt\" and names no country they belong to.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scotland is filled from a book of 1899; Ireland, the United Kingdom, Iceland and mainland France for a sentence of Wikipedia’s. The lines below say more than the map: the other lands on Europe’s northern and western coasts are not drawn.",
+   "key_sha256": "63b4ca9d1dbbe26557b1046c8265fc3f0049dae8f95b0c59376da3a76d376cec",
+   "note": "The map's words fill Scotland from the 1899 book and Iceland, UK, Ireland and France (main part) from Wikipedia's sentence. The page line \"breeds throughout the […]\" says more than the map draws.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “colonies may be found on islets in lochs in some parts of Scotland”. The legend’s word rests on: the book speaks of colonies there, in the lines where it tells where the bird breeds and nests. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "215c584011a901790e571a03fe70759a68191c1db1281eeebf6ae751e78efe08",
+   "note": "\"Colonies may be found on islets in lochs in some parts of Scotland\" stands among the book's breeding and nesting lines, and it names Scotland. The book means only some parts of Scotland, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Iceland”, “United Kingdom”, “Ireland” and “France (main part)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Iceland, the United Kingdom, Ireland and France”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "71ed567541d0bb750bb207094e66d8d9e85454f7387c8fb699cb4c85dee3607f",
+   "note": "Wikipedia says \"Herring gulls breed […]\". That names each land as a breeding place, with no hedge on them.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A crab stands for “crustaceans”. “Crustaceans” and “eggs” are Wikipedia’s words; “grain” is an 1899 book’s word.",
+   "key_sha256": "54d55aa061e4916b802d13773bf4cc89ed9c2505a9899b1b6506ac4bc26c01dc",
+   "note": "Wikipedia has \"crustaceans\" and \"steals the eggs\", and Saunders' 1899 Manual has \"newly-sown grain\", so the source kinds and the year match. The crab picture fits \"crustaceans\"; the note makes no diet claim that drops the book's \"may sometimes\" hedge.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Diet/p1/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "616",
+   "verdict": "true",
+   "line": "Scotland is filled whole for the book, which speaks of islets in lochs in some parts of it. For the book’s “British Islands” the United Kingdom and Ireland are filled, and for its “Scandinavia” Norway and Sweden, each whole, though the book speaks of their coasts. America, where the book also has the bird, is not drawn.",
+   "key_sha256": "15553c5755cd613daf7f2a7591e072895be5238920ca5f596459a3689049375e",
+   "note": "The book says \"colonies may be found on islets in lochs in some parts of Scotland\", \"on the coasts of the British Islands, breeding…\", \"abundant on the coasts of Scandinavia\" and \"In America it has been found…\". The map lists America as named but not drawn, so the line matches its grounds.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "nest2",
+    "america",
+    "nestform"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "616",
+   "verdict": "true",
+   "line": "The book names “and the Baltic”, and the map does not draw it: the Baltic is a sea, and the book names no land on it.",
+   "key_sha256": "b345908a9b4a88e2ec226b1ca204c848515c71dcdbc7cbeaca3ee3c615f091b0",
+   "note": "The book says \"abundant on the coasts of Scandinavia and the Baltic\". The Baltic is a sea and no land on it is named, and the map lists it as not drawn.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "616",
+   "verdict": "true",
+   "line": "Scotland, the United Kingdom, Ireland, Norway and Sweden are filled from a book of 1899; Iceland and mainland France for a sentence of Wikipedia’s, which names Ireland and the United Kingdom too. The lines below say more than the map: the other lands on Europe’s northern and western coasts are not drawn.",
+   "key_sha256": "086b448c75587cc73d7748e06b995992604c0c8ac8e04b99a2c5ddc22899a98b",
+   "note": "Scotland, the UK, Ireland, Norway and Sweden rest on Saunders 1899. Iceland and France rest on \"including Iceland, the […]\" says more than the map draws.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "nest2",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "616",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the coasts of the British Islands, breeding wherever precipitous rocks or isolated ‘stacks’ afford a suitable refuge”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "56d70c36fdf2ede44dfec696ed8bac1cd363baee30222100205330d26491fba2",
+   "note": "The book says \"on the coasts of the British Islands, breeding wherever precipitous rocks…\". The British Islands contain the whole United Kingdom, so this is a breeding statement that covers the area; the book means only its coasts, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "616",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the coasts of the British Islands, breeding wherever precipitous rocks or isolated ‘stacks’ afford a suitable refuge”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9acf53272da5a8e9dd5bb1857382709d9f28adf3644cec4cbd844cd42d041dae",
+   "note": "\"on the coasts of the British Islands, breeding…\" covers Ireland, which is part of the British Islands. Breeding is stated; only the coasts are meant, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "616",
+   "verdict": "true",
+   "line": "On the map the area “Norway” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is abundant on the coasts of Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2d6dcf2a170dc08496e6798b4ecd35311f793b55c290a90fdf524395970ca492",
+   "note": "\"It is abundant on the coasts of Scandinavia\" says the bird is found in Scandinavia, which includes Norway, so \"Lives\" fits. Only the coasts are meant, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "616",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is abundant on the coasts of Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5e8422d1617eb2fbb2f2a283a567299e8858b3f58fa2112c0bf74a53044643cb",
+   "note": "\"It is abundant on the coasts of Scandinavia\" says the bird is found in Scandinavia, which includes Sweden, so \"Lives\" fits. Only the coasts are meant, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "616",
+   "verdict": "true",
+   "line": "On the map the areas “Iceland” and “France (main part)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Iceland, the United Kingdom, Ireland and France”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d8c78948a0cd02733392638df9799ba7c8e450fc619ef6d193af9847df57d45e",
+   "note": "\"Herring gulls breed […]\" names Iceland and France as breeding lands. The hedge \"much of\" applies to north-western Europe, not to the named lands.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "618",
+   "verdict": "true",
+   "line": "Scotland is filled whole for the book, which speaks of islets in lochs in some parts of it. For the book’s “British Islands” the United Kingdom and Ireland are filled, and for its “Scandinavia” the main part of Norway and Sweden, each whole, though the book speaks of their coasts. America, where the book also has the bird, is not drawn.",
+   "key_sha256": "50a32fdf54a81cc0c6963c8ea9980a931b30601f2e2b6a2d7d0c56bb6c042f9b",
+   "note": "The book has \"colonies may be found on islets in lochs in some parts of Scotland\", \"on the coasts of the British Islands, breeding\" and \"abundant on the coasts of Scandinavia\". Filling whole areas where the book means only parts is no fault under the rule, and the map grounds list America as named in the book but not drawn.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "nest2",
+    "america",
+    "nestform"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "618",
+   "verdict": "true",
+   "line": "Scotland, the United Kingdom, Ireland, the main part of Norway and Sweden are filled from a book of 1899; Iceland and mainland France for a sentence of Wikipedia’s, which names Ireland and the United Kingdom too. The lines below say more than the map: the other lands on Europe’s northern and western coasts are not drawn.",
+   "key_sha256": "5f72663ead9e8a9073dbecdfd15e019f5d1759ac02a4696d1d2e22e3d6b9216d",
+   "note": "The map's words list Scotland, the United Kingdom, Ireland, Norway (main part) and Sweden from the 1899 book. Iceland and France (main part) come from \"including Iceland, the […]\", and the page's line \"throughout the northern […]\" indeed covers more than the drawn lands.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "nest2",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus argentatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "618",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is abundant on the coasts of Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "15e1452fd023ab7d38bcfff5e150c1cfb2ffd2d360c7f88e24214be210248937",
+   "note": "\"It is abundant on the coasts of Scandinavia\" says the bird is found in Scandinavia, a name that holds Norway, which fits \"Lives\". The book means only Norway's coasts, which is no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  }
+ ]
+}

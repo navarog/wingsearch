@@ -1,0 +1,26 @@
+{
+ "bird": "Pastor roseus",
+ "files": {
+  "sections/wikipedia/Rosy_starling.html": {
+   "url": "https://en.wikipedia.org/wiki/Rosy_starling",
+   "fetched": "2026-12-06T15:53:17Z",
+   "bytes": 279080,
+   "sha256": "5121ea811c3423aab0a368fb2d50fe97ae211a85575a865b814c0c76b90ba41d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q20823352.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20823352.json",
+   "fetched": "2026-12-05T05:27:29Z",
+   "bytes": 171200,
+   "sha256": "d406ca05fd207fe812fc3a69215c4a3dacce2d8344a304be1aaf64b23d24f5f0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q20823352.html": {
+   "url": "https://www.wikidata.org/wiki/Q20823352",
+   "fetched": "2026-12-06T15:53:27Z",
+   "bytes": 603754,
+   "sha256": "abf89a6dc1d70032d3d7503f644ffce4ee8b5192a4fbaa78b35b6b8ecf9b0814",
+   "licence": "CC0 1.0"
+  }
+ }
+}

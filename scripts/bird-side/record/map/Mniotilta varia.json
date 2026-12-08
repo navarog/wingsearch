@@ -1,0 +1,101 @@
+{
+ "bird": "Mniotilta varia",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Eastern N. Am.",
+   "fact": "map1",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Eastern N. Am.",
+   "fact": "map1",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "US-FL",
+   "kind": "winters",
+   "words": "Florida",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "the West Indies",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to the Fur Countries; W. to the Plains",
+   "why": "directions and limits (“N. to”, “W. to”), and no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "accidental in California",
+   "why": "the book says it came there by accident, not that it lives there",
+   "fact": "nd2"
+  },
+  {
+   "words": "winters from the southern border southward to the West Indies, Central America, and northern South America",
+   "why": "limits (“from … southward to”): the book says between which ends the bird winters, not that it fills those lands",
+   "fact": "nd3"
+  }
+ ]
+}

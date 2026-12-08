@@ -1,0 +1,1011 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue jay is noisy and bold, and it can be very aggressive towards other birds.",
+   "key_sha256": "0b8efe90493843f75285be768243a5c23c7e89826cc2f69bb2f799188a8939c6",
+   "note": "The grounds say \"a noisy, bold […]\" and \"can be very […]\". The line keeps the \"can\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the jay “one of our handsomest birds, of the worst possible reputation”. It probably destroys more nests, eggs and young of other birds, the book says, than any shrike or hawk.",
+   "key_sha256": "2054a07ef634f9f5f8ca8e3a4052ca9469fe4b705704baff46956ef0a5a35eae",
+   "note": "The quote matches Coues, Key to North American Birds, 1903. The book's \"probably destroys more nests, eggs, and young of other birds than any Shrike or Hawk\" is kept with its hedge.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "diet-plant",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Plant matter in its food, by the Audubon Society’s estimate: 75%",
+   "key_sha256": "b795bba8401e7d5257a6318bb9de5266b907b3c07243f91751f9b36a0bdf42ec",
+   "note": "The grounds say \"the Audubon Society […]\". The line gives the same estimate and source, and \"plant matter\" is a plain word for vegetable matter.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "diet-bird",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bird material in its food, in one study: 1%",
+   "key_sha256": "2483fb53a8136082dd59542db297585cb2bb681fc00b6c787bb947596ea236c3",
+   "note": "The grounds say \"only 1% of […]\". The line keeps the figure and \"in one study\".",
+   "rests_on": [
+    "wp:Behavior/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may raid nests of other birds and steal eggs and chicks from them. Yet this may be less common than is typically thought.",
+   "key_sha256": "600703e273c6cd43bb7f8b526deb970909a3b7553391aca9235a7cbde2b559d6",
+   "note": "The grounds say \"may raid other […]\". Both hedges are kept, and leaving out nests is no fault.",
+   "rests_on": [
+    "wp:Behavior/p2/s7",
+    "wp:Behavior/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can also be of use to other birds: it may chase hawks and owls, and smaller birds often know its alarm call and hide.",
+   "key_sha256": "0a6e7954017987d837004b16f9ed4aa64d310c7ea8976876ce0f2f0b1ed67512",
+   "note": "The grounds say \"can be beneficial […]\". The \"may\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 22–30 cm",
+   "key_sha256": "f38cfff22a17f600e37937ff320fbe5d3fd980475272c38cb3a0318a04571165",
+   "note": "The grounds say \"measures 22–30 […]\". The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 34–43 cm",
+   "key_sha256": "492ec82cc0de14cada80128b119de9b633c54a1ab680bf411870f1cc2c7d8146",
+   "note": "The grounds give \"a wingspan of […]\", and the line gives this as wings spread.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 70–100 g",
+   "key_sha256": "b994a6fa9fa64a971b7cc9362f500bfe225d045f15e776c0748ca2344410d8c0",
+   "note": "The grounds say \"weighs 70–100 g\". The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail, wings, back and crest are blue, between lavender-blue and mid-blue. The face is white and the underside off-white; a black collar goes round the neck and on up both sides of the head.",
+   "key_sha256": "70d4e972123063a8102f028694efce88d4fd04f6eb9aa3395a9df7caed13b640",
+   "note": "The grounds say \"lavender-blue to […]\". They also say \"underside is off […]\". The line says only this.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look almost the same; he is a little larger.",
+   "key_sha256": "5907838ac1c46dfb32ffe7d74be99d9e44291160d3512e119c0d8c24f1360550",
+   "note": "Matches \"Males and females […].\"",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of places across its large range, from Florida’s pine woods to the spruce and fir forests in the north of Ontario.",
+   "key_sha256": "0936ad78de98b0fbc292a9136965f8fd5d23e94f7877d551eed105d878f8f206",
+   "note": "Matches \"occupies a variety […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Denser forests hold fewer blue jays. It prefers mixed woodland with oak and beech trees.",
+   "key_sha256": "019a0641677af285ad1e719817d838a148ef8180c44edfda92d21aba203bd567",
+   "note": "\"Fewer blue jays\" is a fair plain reading of \"less abundant in […]\", and the mixed woodland with oaks and beeches is as the source gives it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has adapted very well to what people do. It turns up in parks, and it is common where people have their homes.",
+   "key_sha256": "290752b70edcf9d57de827a45accb7254f6aac9e3969b2ec0e3ef817dbcc1340",
+   "note": "Matches \"adapted to human […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds and nuts are its main food. It also eats soft fruits and many kinds of small animals without a backbone, and occasionally a small animal that has one.",
+   "key_sha256": "0a544a801f9345dbe1f27c7defdd29bbb4e7508afb5200e8f402c36c5a29cc4a",
+   "note": "Matches \"feeds mainly on […]\". \"Many kinds\" is carried by \"small invertebrates of […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its strong black bill cracks nuts, which it usually holds with its feet. It particularly loves peanuts in the shell.",
+   "key_sha256": "20579beca1d667f4a4461583ddaa9c0dbcc534d5606defff0fadda52faf981a0",
+   "note": "Matches \"strong black bills […].\"",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may hide seeds and nuts to eat later. How much food it stores away differs widely from one jay to the next.",
+   "key_sha256": "83af078e0494a34dd57ba83f08992cf2d0e2f362a8aee032dd171438cacf1f54",
+   "note": "\"may hide to […]\" is kept, and \"to what extent […]\" is carried. The \"sometimes\" of caching is covered by the line's \"may\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "brood",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the female broods the young: 8–12 days",
+   "key_sha256": "4153d8b0797013872dd73a8a66e6d547ca27673721c8b966a8b3eafd9147f1bb",
+   "note": "Matches \"brooded by the […].\"",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching until the young fledge: usually 17–21 days",
+   "key_sha256": "e1e80f941a169ff39ca9a17e0ab5477831248e523593fd7a4c4212169de0e6b8",
+   "note": "Matches \"The young fledge […]\", and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p3/s5"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blue jays typically pair for life. Male and female build the nest together: an open cup among a tree’s branches. They prefer an evergreen, but any tree or big bush that suits may be used.",
+   "key_sha256": "6bccb044c69085a9e59d1a7cc4871b59b9c3659bb2e2aa68bdd812b59602bd4b",
+   "note": "Matches \"typically form monogamous […]\" and \"Any suitable tree […].\"",
+   "rests_on": [
+    "wp:Reproduction/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: light brown or bluish, with spots of a darker brown. A clutch may be anything from two eggs to seven.",
+   "key_sha256": "99f7b2fe022463c8f4376cff4a8e28bdaccd9b474df6184207d1bb4552855248",
+   "note": "The ground gives \"two to seven […]\", and the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are sat on for 16 to 18 days. While the female is brooding them, the male feeds her.",
+   "key_sha256": "d6a9f04ddec233125f770aa1e780b09a7dde885cbde4c9bf7b91ac2f649d0426",
+   "note": "The grounds give \"incubated over 16 […]\" and \"The male feeds […].\"",
+   "rests_on": [
+    "wp:Reproduction/p3/s4",
+    "wp:Reproduction/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "crest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can raise or lower its crest according to its mood: fully up when excited or aggressive, flat when resting or feeding among other jays, bristling out like a brush when frightened.",
+   "key_sha256": "4149aea8413c6e70ef5d25992b1b715b6b97443e409e98baa205049a56beec99",
+   "note": "Each of the crest's states matches the grounds: \"fully raised\" when excited or aggressive, \"flattened\" when feeding among other […], and \"bristles outwards, brushlike\" when frightened.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How fast it flies when unprovoked: about 32–40 km/h",
+   "key_sha256": "add5d6b4d7469bd2b68eaa8397784c59711fef3e144f97537e7b5e210fd368cf",
+   "note": "The ground has \"roughly 32–40 […] ... when unprovoked\". The line keeps the same span, unit and hedge (\"about\"), and the name says what the figure is.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unprovoked, it flies fairly slowly, with slow wing beats and with tail and body level. In the open that makes it an easy catch for owls and hawks.",
+   "key_sha256": "79738f746346fb80ebdba649fc749f6cc37486a2ad9dccef3411f0f556c88f34",
+   "note": "The grounds give \"moderately slow flier ... when unprovoked\", \"body and tail […]\" and \"easy prey for […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3",
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sound most often recognised is its alarm call: a loud scream, almost like a gull’s. Among themselves, close together, jays use quiet calls; one, often called the “rusty pump”, squeaks like an old water pump worked by hand.",
+   "key_sha256": "fc8d7bb2475b4695bd5ac923639ee3aafa22f9eb75daee249d31c3cb797cfe73",
+   "note": "The grounds give \"most commonly recognized […]\", quiet calls used \"among themselves in proximity\", and \"often referred to […]'\" for its resemblance to an old hand […].",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4",
+    "wp:Vocalizations/p2/s1",
+    "wp:Vocalizations/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the book has the bird in the east, west only to the central plains. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "d858d2fa2666c3d9082bd3406ba57e83112bea4cce21ac9b289e5a909929526d",
+   "note": "The legend fills \"United States (main part)\" for the book's \"especially U. S.\", while the book has \"Eastern N. Am. ... W. to the central plains\". The map's notes list \"Named in the book, not drawn\", so the line describes the page correctly.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs from southern Canada down through the east and the middle of the United States, as far south as Florida and north-eastern Texas.",
+   "key_sha256": "c2dac85f12a346c13a50b7d0833d0777ac88d5094382c3b3d50cfbbf7b1c8aca",
+   "note": "The ground has \"from southern Canada […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the west it stops where the dry pine forest and scrub of its close relative, Steller’s jay, begins: generally in the foothills on the eastern side of the Rocky Mountains.",
+   "key_sha256": "ec63b0fc347baad2c48502188f984d03bf442762944f7f7a3802349ecc4a752e",
+   "note": "The ground has \"western edge ... stops where the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the far north of its range it may pull back several hundred kilometres southward, yet some stay all winter in every part of the range. Why they migrate at the times they do, no one has firmly worked out.",
+   "key_sha256": "c916a7605084a5035eb63f34f30416fb4e60c593cdf9d5c6631eaa0b0aaac9e5",
+   "note": "The grounds give \"may withdraw several […]\" and \"no one has […]\"; the line keeps the hedges \"may\" and \"some\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p3/s9"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in one loose flock on migration: 5–250 birds",
+   "key_sha256": "b920bd51f683c62a52e7e7b92dbf3a7835125316698a0637b7a7822acc66eb28",
+   "note": "The grounds say \"in loose flocks […]\" on its daytime migration. The figure, its span and its name match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 1966 to 2015 its numbers fell along the Atlantic coast. Across the north of its range they grew, by more than 1.5% a year.",
+   "key_sha256": "3bfd18265d890b1527f1fdd2b1bf695703db203ae6398e167ef5d95af2c0b2f8",
+   "note": "The grounds give \"From 1966 to 2015\", \"a population decline […]\" and \"a greater than […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In recent decades the West Nile virus has been a common cause of death among blue jays. Despite several big local losses, they do not seem on the whole to have been thinned out by it.",
+   "key_sha256": "088f037acdd0a1d189464b90a33bda90d57cdfe1fc67b28a124eecd7da62905e",
+   "note": "\"A common cause […]\" and \"despite several major […]\" are given faithfully, with the hedge \"seem\" kept.",
+   "rests_on": [
+    "wp:Reproduction/p4/s7",
+    "wp:Reproduction/p4/s8"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A more usual life span, for wild birds that grow up: about 7 years",
+   "key_sha256": "8fa7418c5aca5b5dbea635a39bcfbe2f529262d96861483c7d22ac4e47eed367",
+   "note": "\"A more common […]\": the figure, the hedge \"about\" and the scope are kept.",
+   "rests_on": [
+    "wp:Reproduction/p4/s6"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The oldest wild one known, at least: 26 years",
+   "key_sha256": "ca35908a4fda750d77cf8669a896c654670930b36fea65e76a468d23d154b9e5",
+   "note": "The sentence says \"at least 26 […]\" of a banded bird. Saying \"at least 26 years\" is not wrong, but it drops the 11 months, so the figure is not the sentence's own.",
+   "rests_on": [
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue of a blue jay is no pigment. It comes from what the inner structure of its feathers does to light: crush a blue feather, and the blue is gone.",
+   "key_sha256": "21e84e4b9300b4c92befe3597740bdf40188e75fd66100a1441e81b84ed32fdb",
+   "note": "The grounds say the colour \"is not derived […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A blue jay can copy the cries of the hawks that live near it so well that at times it is hard to tell which bird is calling.",
+   "key_sha256": "ce7754e298ce09a0e7eb43441bf3dc4c02c9e01f583f24873505a4f5e7685d73",
+   "note": "The grounds say they \"can also copy […]\". \"At times\" keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Possibly it is testing whether a hawk is close by; possibly it means to frighten away other birds, which may be its rivals for food.",
+   "key_sha256": "6e47246e6080bae0f3ff338b111941457dfdd163e806bd26f52b4ed65aa6eef1",
+   "note": "Both reasons keep the source's \"possibly\": \"possibly to test […]\" and \"possibly to scare […]\". The rivals keep their \"may\".",
+   "rests_on": [
+    "wp:Behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blue jays use tools. With a piece of bark, a wild one was seen helping itself to catch a spider; captive ones have used strips of newspaper to get food.",
+   "key_sha256": "a7dec1294129affe9d62f978656b40f9095f5ca6e722489a0efd7c98f684736c",
+   "note": "The grounds say tool use is confirmed \"both in captivity […]\". They also give \"a piece of […]\" for a wild bird and \"strips of newspaper […]\" for captive birds. The line matches.",
+   "rests_on": [
+    "wp:Behavior/p4/s3",
+    "wp:Behavior/p4/s4",
+    "wp:Behavior/p4/s5"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name “jay” comes from the bird’s noisy, chattering nature. It is used for many more birds of that family, and another word for jays is jaybirds.",
+   "key_sha256": "c4879c5b1646d9fc4b07f023214ace0bafcb9cbb5ce7f6cb2e523bf39b056a33",
+   "note": "The grounds say the name \"derives from the […]\", and that \"Jays are also […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name, Cyanocitta, comes from Greek words for “blue” and for “chattering bird” or “jay”. Cristata is Latin for crested, as a 1903 book also says, and is meant of the jay’s blue crest.",
+   "key_sha256": "39d07a9c31923e301e09b236077dff95e398e8d240c77cf6b5829180f386a3ee",
+   "note": "The grounds give Greek kyaneos (blue) and kitta/kissa (chattering bird […] Latin cristata (crested) 'referring to the […]'. Coues's Key, dated 1903 in the grounds, gives 'Lat. cristata, crested'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Prince Edward Island, a province of Canada, has the blue jay as its provincial bird. The Toronto Blue Jays, a Major League Baseball team, took the bird as their symbol.",
+   "key_sha256": "d82e673f279663f2900543b0c91ccf8d86982d5d1601e96a8a0c712d9e799922",
+   "note": "The grounds say 'provincial bird of […]' and 'adopted as the […]'.",
+   "rests_on": [
+    "wp:Mascots_and_symbols/p1/s1",
+    "wp:Mascots_and_symbols/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first figure is an estimate; the second comes from a single study.",
+   "key_sha256": "d8de2d73286b01131cb94d3b89b79efb216e1f6d748377a598e4d4d0ea7db2ae",
+   "note": "The 75% figure is what 'the Audubon Society estimates', and the 1% figure is from 'one study', as the note says.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Behavior/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Eastern N. Am.”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "e1f1e05fb56c88a0ca9af98651b9f30c1b66a26b9df9eb0ee67b0a37e7b4c1b0",
+   "note": "'Eastern N. Am.' is a part of a continent named by a direction, and no area of the map's set has that name.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Hudson’s Bay”, and the map does not draw it: a direction and a limit (“N. to”), and the limit is a bay.",
+   "key_sha256": "472883e9b519c13ca61bb9a9950de0677152ab8eb1204719610737f1fa5814d9",
+   "note": "'N. to Hudson's Bay' is a direction and a limit, and Hudson's Bay is a bay.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. to the central plains”, and the map does not draw it: a direction and a limit (“W. to”); no area of the map’s set has that name.",
+   "key_sha256": "49bad4c9617f61c20d5de1550dd281ad3beb35ea8d82f7444ddd68121b754ecf",
+   "note": "'W. to the central plains' is a direction and a limit, not a named area of the map's set.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole from a book of 1903, though the lines below end the range at the Rocky Mountains’ foothills. Five lands of Canada are filled for sentences of Wikipedia’s, each whole; the lines below say southern Canada.",
+   "key_sha256": "a4fbc411837b2dec081b3825ada7722763f3c3a86d6881c8557e008cd44d1fd9",
+   "note": "The map fills 'United States (main part)' under Breeds from the 1903 book, while the lines below end the range 'generally in the […]'. Five Canadian areas are filled (Nova Scotia, Québec, Manitoba, Ontario, Newfoundland and Labrador), and the lines below say 'southern Canada'.",
+   "rests_on": [
+    "nest1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest one wore a band. Fishing gear had caught it, and it was dead when found.",
+   "key_sha256": "e83b7e2704098338dd7edb6ec2b5fe9e0a254b529594edcf9669e53412a334f1",
+   "note": "The ground says the 'oldest known […]'.",
+   "rests_on": [
+    "wp:Reproduction/p4/s6",
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “especially U. S.”. The legend’s word rests on: “breeding throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1ad665ed5e01bc951ac037f045aa7ad4630143e5677a1df4cc4474674438136a",
+   "note": "The book says the bird is found in 'Eastern N. Am., especially U. S.' and is 'breeding throughout its range', so 'U. S.' names the area and the Breeds word is carried. The book means only the part east of the central plains, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Newfoundland and Labrador” is filled and listed under “All year”, for these words of Wikipedia’s: “Newfoundland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d301cceea20d85d3dc9af84c26115aff0b7e746a77c5ca7403cc0d170e5b2910",
+   "note": "'Resident populations are […]' carries All year. Newfoundland is a part of Newfoundland and Labrador, and the named ruling lets a part fill the whole land.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nova Scotia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nova Scotia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "894163a88df1e7e41958246146ae80f637c679be2534f6cd7505754ed54acdda",
+   "note": "The sentence names Nova Scotia within \"the northern part […]\", so it says the bird lives there, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Québec” and “Manitoba” are filled and listed under “Lives”, for these words of Wikipedia’s: “southern Quebec, and […]”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f74089cd19949f1c48409dc70ff22b394fcf5b3c83985a48eae59dd850e2b67a",
+   "note": "\"southern Quebec, and […]\" are named as part of \"the northern part […]\". Only the south of each land is meant, which the part rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Ontario”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e6352f0af6c967502ca1b53ff098383d69d3745bc2836699003816bd7687446a",
+   "note": "\"The blue jay […]\" says the bird lives there. Only northern Ontario is meant, which the part rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird with a bad name",
+   "key_sha256": "2f930756284aca2bb63f93ad05be4a72c2f9aa0a3229b6212662605dcf2ab4b3",
+   "note": "The 1903 book's \"of the worst possible reputation\" and the article's \"not as common as […]\" (of nest raiding) carry \"a bad name\". The title speaks of the bird's name, not of its deeds, so the tempering lines under it do not go against it.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:lead/p2/s3",
+    "nest2",
+    "wp:Diet/p1/s1",
+    "wp:Behavior/p2/s8",
+    "wp:Behavior/p2/s7",
+    "wp:Behavior/p2/s8",
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "665b47552176b9cb8259f4e27107f5a5c9f3832c0e2af92a8493d31359897413",
+   "note": "\"measures 22–30 […]\" is its length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c0c5a2c1f75a852cd71765b825f0ad1c45fb4ac77add2202b75ce064c97cbbeb",
+   "note": "\"with a wingspan […]\" is the spread wings, not the wing alone.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a82209928a645ea692f45c7aac6e556c7761136acc08b3e3e8cadafc4421490c",
+   "note": "The part gives the measures, weight and plumage, and that \"Males and females […]\". That is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "262006d0df0ba8fce675ef3f8025d3efcc8f55284791d7ef8c1e545240e19c1b",
+   "note": "\"usually between 3 […]\" is the eggs in a clutch.",
+   "rests_on": [
+    "wp:Reproduction/p3/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "3fffd4822627e68a90c1e7a240ad47a0a0133955237fcb811819c56d7974922e",
+   "note": "The ground is Coues, Key to North American Birds, 1903: \"3–6 in number, usually 4 or 5\". So the kind of source (a book) and the year are right.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "52db1557bb2b4acca300124cfa4ffed48504db2cf183692324253549cd111d39",
+   "note": "The title fits what stands under it: crest raised or lowered […]' and slow, level flight are behaviour, and the alarm call and 'rusty pump' calls are voice. It claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3",
+    "wp:Behavior/p1/s4",
+    "wp:Vocalizations/p1/s4",
+    "wp:Vocalizations/p2/s1",
+    "wp:Vocalizations/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "299a754e0e6055606e7c331422eb20a6d5e290b51f6d8750e36b4f1c8e651cfd",
+   "note": "Under the title stand the IUCN 'least concern' status, population changes 1966–2015 and West Nile virus losses, which are conservation, and a lifespan of 'around 7 years' and the oldest bird of 'at least 26 […]', which are life span. The title claims nothing more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Reproduction/p4/s7",
+    "wp:Reproduction/p4/s8",
+    "wp:Reproduction/p4/s6",
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Whole years the oldest known wild one had lived, at least: 26 years",
+   "key_sha256": "48fcf7ff15ef1179a43f3c0133dc40c25ab419deda3c79f2aa5704ff5ec9e64a",
+   "note": "The ground says \"at least 26 […]\", so 26 whole years, held as \"at least\", matches. The name \"oldest known wild one\" is the sentence's \"oldest known wild […]\".",
+   "rests_on": [
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The oldest one was 26 years and 11 months old at the least. It wore a band; fishing gear had caught it, and it was dead when found.",
+   "key_sha256": "9884ec46fd507b875ed698e3c5edbc561d7f6e974e21e2dae0d22c3b03f3757d",
+   "note": "The ground carries each part: \"at least 26 […]\", \"banded\", and \"found dead after […]\". The note drops \"known wild\", but it sits beside the figure that names it, so it claims nothing more.",
+   "rests_on": [
+    "wp:Reproduction/p4/s6",
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "the book has the bird “breeding throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "33ba6123f347851555465e6106253c469ef1990adce47fb933903d8163c6dc21",
+   "note": "The book says \"breeding throughout its range\", word for word. The line names the ruling of 7 Dec 2026 for \"Eastern N. Am.\", which I take as given.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "For the book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole, which is more land than the book means: it has the bird north to Hudson’s Bay and west only to the central plains. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "c2f0bca5a439d28e94b032f617922b83083be532927448b7e5112ea658797101",
+   "note": "The book gives \"N. to Hudson's Bay; W. to the central plains\", so filling Canada and the main part of the United States whole is more land than it means. The map's words list these as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "The book names “especially U. S.”, and the map does not draw it: the main part of the United States is already filled, for “Eastern N. Am.”.",
+   "key_sha256": "4212455ccb8fa943f551139b2a66516e8e4c2d940ba9b09addbbc0d72d93cb94",
+   "note": "The book does say \"Eastern N. Am., especially U. S.\". But this item's grounds do not show that the map fills the main part of the United States for \"Eastern N. Am.\"; only other items' grounds show that.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "Canada and the main part of the United States are filled whole from a book of 1903, though the lines below name only southern Canada and end the range at the Rocky Mountains’ foothills. Newfoundland is “All year” for a sentence of Wikipedia’s.",
+   "key_sha256": "3941db02d9ae5934be631749f9b3b86284aa33d60adc8b1ad96c80c4e1a01d91",
+   "note": "Wikipedia says the range stops \"generally in the […]\", and the line drops the hedge \"generally\". The rest holds: \"southern Canada\", the 1903 book, and \"Resident populations are […]\" for \"All year\".",
+   "rests_on": [
+    "nest1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: the book has the bird “breeding throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b6752793db75284054fbc5e49b22d7ec6f022a9d378edb7e77baf19dbb8f91b2",
+   "note": "The book has the bird in \"Eastern N. Am.\" and \"breeding throughout its range\", and the ruling fills Canada whole for those words. The book means only part of Canada: north to Hudson's Bay and west to the central plains.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: the book has the bird “breeding throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "989d752e8c4396848ee8ca67a65c9f3237918a8bfe6f70d91793f4c1e22ab651",
+   "note": "The book has the bird in \"Eastern N. Am., especially U. S.\" and \"breeding throughout its range\", and the ruling fills the main part of the United States whole. The book means only its eastern part, west to the central plains.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The book names “especially U. S.”, and the map does not draw it: the book names the United States here only as the part of “Eastern N. Am.” where the bird is most at home (“especially”), not as a range of its own.",
+   "key_sha256": "626d3a1513aa8fc92440add02cf5d3bf799ef1a1985a0a42e72549143d72f604",
+   "note": "The book reads \"Eastern N. Am., especially U. S.\" and the map's rule lists \"especially U. S\" under \"Named in the book, not drawn\". The line's \"most at home\" is a plain reading of \"especially\", not a separate range.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta cristata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled whole from a book of 1903, though the lines below name only southern Canada and end the range, generally, in the foothills east of the Rocky Mountains. Newfoundland is “All year” for a sentence of Wikipedia’s.",
+   "key_sha256": "fda6f3af4f917944846c2fa8342c808e1468e597fa2c0b3d6f7d0c7a99e2fc81",
+   "note": "The map fills Canada and the United States (main part) under Breeds from Coues 1903 (\"breeding throughout its range\"). The page's lines name \"southern Canada\" and \"generally in the foothills on the eastern side of the Rocky Mountains\", and Newfoundland is All year for \"Resident populations are […]\".",
+   "rests_on": [
+    "nest1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

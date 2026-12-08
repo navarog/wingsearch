@@ -1,0 +1,679 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dryobates minor",
+ "common": "Lesser Spotted Woodpecker",
+ "card": {
+  "id": 558,
+  "common": "Lesser Spotted Woodpecker",
+  "set": "promoUK",
+  "points": 2.0,
+  "wingspan_cm": 26,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The smallest of all European woodpeckers, there are now fewer than 2,000 of these birds in the UK.",
+  "power": "Discard 1 [invertebrate] to lay 2 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 479,
+   "page": "277",
+   "lines": [
+    [
+     479,
+     3
+    ],
+    [
+     479,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 479,
+     "page": "277",
+     "text_layer": "THE LESSER SPOTTED WOODPECKER. Dendrocopus minor (Linnceus).",
+     "text": "THE LESSER SPOTTED WOODPECKER. Déndrocopus minor (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Dendrocopus minor (Linnceus)",
+       "scan": "Déndrocopus minor (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Lesser Spotted Woodpecker”, Dendrocopus minor (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n478/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 479,
+   "page": "277",
+   "lines": [
+    [
+     479,
+     5
+    ],
+    [
+     479,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 479,
+     "page": "277",
+     "text_layer": "Owing to its small size and its partiality for tall trees, such as elms and poplars, this little \" Barred \" Woodpecker frequently escapes observation; but, though less widely distributed than the preceding species, it is the more numerous in many parts of the southern half of England",
+     "text": "Owing to its small size and its partiality for tall trees, such as elms and poplars, this little “Barred” Woodpecker frequently escapes observation; but, though less widely distributed than the preceding species, it is the more numerous in many parts of the southern half of England",
+     "differences": [
+      {
+       "text_layer": "\" Barred \"",
+       "scan": "“Barred”"
+      }
+     ]
+    },
+    {
+     "leaf": 479,
+     "page": "277",
+     "text_layer": "being, in fact, rather common near London and along the valley of the Thames, as well as in the midlands, especially Northamptonshire.",
+     "text": "being, in fact, rather common near London and along the valley of the Thames, as well as in the midlands, especially Northamptonshire.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n478/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n478/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 479,
+   "page": "277",
+   "lines": [
+    [
+     479,
+     17
+    ],
+    [
+     479,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 479,
+     "page": "277",
+     "text_layer": "In Scandinavia the Lesser Spotted Woodpecker breeds as far north as lat. 70°, while in Russia it is found up to Archangel and to lat. 67° in the valleys of the Petchora and the Ob; though eastward, to the Pacific, its northerly range is rather less extensive.",
+     "text": "In Scandinavia the Lesser Spotted Woodpecker breeds as far north as lat. 70°, while in Russia it is found up to Archangel and to lat. 67° in the valleys of the Petchora and the Ob; though eastward, to the Pacific, its northerly range is rather less extensive.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n478/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n478/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 479,
+   "page": "277",
+   "lines": [
+    [
+     479,
+     24
+    ],
+    [
+     480,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 479,
+     "page": "277",
+     "text_layer": "Our bird is generally distributed throughout the greater part of Europe; but, though common in Southern Russia",
+     "text": "Our bird is generally distributed throughout the greater part of Europe; but, though common in Southern Russia",
+     "differences": []
+    },
+    {
+     "leaf": 480,
+     "page": "278",
+     "text_layer": "and Turkey, yet in other parts of the south it is either comparatively rare or has been overlooked.",
+     "text": "and Turkey, yet in other parts of the south it is either comparatively rare or has been overlooked.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n478/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n478/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 480,
+   "page": "278",
+   "lines": [
+    [
+     480,
+     4
+    ],
+    [
+     480,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 480,
+     "page": "278",
+     "text_layer": "The nest-hole is often made in the highest branches of poplars and other tall trees, but sometimes at very moderate elevations in oaks, chestnut- and fruit-trees, hawthorns, or pollard willows.",
+     "text": "The nest-hole is often made in the highest branches of poplars and other tall trees, but sometimes at very moderate elevations in oaks, chestnut- and fruit-trees, hawthorns, or pollard willows.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 480,
+   "page": "278",
+   "lines": [
+    [
+     480,
+     6
+    ],
+    [
+     480,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 480,
+     "page": "278",
+     "text_layer": "The 6-7 eggs, laid about the middle of May, resemble those of the Wryneck; but their texture is more ivory-like and their colour more creamy-white, while they are slightly smaller: measurements 75 by •57 in.",
+     "text": "The 6–7 eggs, laid about the middle of May, resemble those of the Wryneck; but their texture is more ivory-like and their colour more creamy-white, while they are slightly smaller: measurements ·75 by ·57 in.",
+     "differences": [
+      {
+       "text_layer": "75 by •57",
+       "scan": "·75 by ·57"
+      },
+      {
+       "text_layer": "6-7",
+       "scan": "6–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 480,
+   "page": "278",
+   "lines": [
+    [
+     480,
+     10
+    ],
+    [
+     480,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 480,
+     "page": "278",
+     "text_layer": "The food consists almost entirely of timber-haunting insects.",
+     "text": "The food consists almost entirely of timber-haunting insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 480,
+   "page": "278",
+   "lines": [
+    [
+     480,
+     11
+    ],
+    [
+     480,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 480,
+     "page": "278",
+     "text_layer": "The usual note is an often repeated keek, but the male further produces a vibrating noise like that made by the preceding species.",
+     "text": "The usual note is an often repeated keek, but the male further produces a vibrating noise like that made by the preceding species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 480,
+   "page": "278",
+   "lines": [
+    [
+     480,
+     13
+    ],
+    [
+     480,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 480,
+     "page": "278",
+     "text_layer": "In flight and general habits this bird hardly differs from its congener, except perhaps in its extreme restlessness.",
+     "text": "In flight and general habits this bird hardly differs from its congener, except perhaps in its extreme restlessness.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 480,
+   "page": "278",
+   "lines": [
+    [
+     480,
+     19
+    ],
+    [
+     480,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 480,
+     "page": "278",
+     "text_layer": "Length 6 in.; wing 37 in.",
+     "text": "Length 6 in.; wing 3·7 in.",
+     "differences": [
+      {
+       "text_layer": "37 in.",
+       "scan": "3·7 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 480,
+   "page": "278",
+   "lines": [
+    [
+     480,
+     19
+    ],
+    [
+     480,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 480,
+     "page": "278",
+     "text_layer": "Length 6 in.",
+     "text": "Length 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 480,
+   "page": "278",
+   "lines": [
+    [
+     480,
+     19
+    ],
+    [
+     480,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 480,
+     "page": "278",
+     "text_layer": "wing 37 in.",
+     "text": "wing 3·7 in.",
+     "differences": [
+      {
+       "text_layer": "37",
+       "scan": "3·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n479/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "3·7",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "9.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat2",
+     "range3",
+     "food1",
+     "nest1",
+     "food2",
+     "voice1",
+     "habits1",
+     "size1",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 479,
+   "parts": [
+    [
+     "In Yorkshire it",
+     "extremely rare."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 479,
+   "parts": [
+    [
+     "Forms which vary",
+     "the Caucasus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 480,
+   "parts": [
+    [
+     "There also it",
+     "a resident."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 480,
+   "parts": [
+    [
+     "O. Pickard-Cambridge has",
+     "ago {Cf."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 480,
+   "parts": [
+    [
+     "An American Golden-winged",
+     "in 1836."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 480,
+   "parts": [
+    [
+     "As regards the",
+     "and Prof."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 480,
+   "parts": [
+    [
+     "Donovan's statement in",
+     "is unsubstantiated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat2",
+  "range3",
+  "food1",
+  "nest1",
+  "food2",
+  "voice1",
+  "habits1",
+  "size1",
+  "number1",
+  "number2"
+ ]
+}

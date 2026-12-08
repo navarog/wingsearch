@@ -1,0 +1,107 @@
+{
+ "bird": "Anas acuta",
+ "fills": [
+  {
+   "area": "GBR",
+   "kind": "lives",
+   "words": "a regular visitor to Great Britain",
+   "fact": "map1"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "breeds",
+   "words": "It breeds abundantly in the northern portions of Europe; in tolerable numbers in Holland",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "winters",
+   "words": "During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan",
+   "fact": "map3"
+  },
+  {
+   "area": "EGY",
+   "kind": "winters",
+   "words": "During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan",
+   "fact": "map3"
+  },
+  {
+   "area": "TUR",
+   "kind": "winters",
+   "words": "During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan",
+   "fact": "map3"
+  },
+  {
+   "area": "CHN",
+   "kind": "winters",
+   "words": "During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan",
+   "fact": "map3"
+  },
+  {
+   "area": "JPN",
+   "kind": "winters",
+   "words": "During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan",
+   "fact": "map3"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada, Alaska and the Midwestern United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USK",
+   "kind": "breeds",
+   "words": "Canada, Alaska and the Midwestern United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-region-midwest",
+   "kind": "breeds",
+   "words": "Canada, Alaska and the Midwestern United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RUS",
+   "kind": "breeds",
+   "words": "Russia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the northern portions of Europe",
+   "why": "a part of a continent, told by a direction (“the northern portions”), not a land named by its own name",
+   "fact": "nd5"
+  },
+  {
+   "words": "down to lat. 50°",
+   "why": "a limit (“down to”), given as a line of latitude and not as a land",
+   "fact": "nd1"
+  },
+  {
+   "words": "over the rest of the Continent",
+   "why": "a part of a continent (“the rest of”), and the continent is not named by its own name",
+   "fact": "nd6"
+  },
+  {
+   "words": "the Indian region as far south as Borneo",
+   "why": "no area of the map’s set has the name “the Indian region”, and Borneo is named as its limit (“as far south as”)",
+   "fact": "nd2"
+  },
+  {
+   "words": "its summer-range northward in Asia extending up to lat. 72° on the Yenesei",
+   "why": "a direction and a limit (“northward … up to”); the limit is a line of latitude on a river",
+   "fact": "nd3"
+  },
+  {
+   "words": "it has been met with up to 72° N. lat. in Alaska, and thence eastward to Labrador; its winter migrations reaching to the West Indies and Panamá",
+   "why": "limits and a direction (“up to 72° N. lat.”, “eastward to”, “reaching to”): the book says how far the bird goes, and “met with” need not mean more than that it was recorded in Alaska",
+   "fact": "nd4"
+  }
+ ]
+}

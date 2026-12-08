@@ -352,7 +352,7 @@
      {
       "area": [
        "DEU",
-       "NLD"
+       "su-NLD"
       ],
       "kind": "lives",
       "word": {
@@ -386,6 +386,16 @@
        "word": "range2",
        "from": "a resident species in England",
        "to": "a resident species in England"
+      }
+     },
+     {
+      "area": "LUX",
+      "kind": "winters",
+      "word": {
+       "id": "map4",
+       "word": "habitat1",
+       "from": "Luxembourg in winter",
+       "to": "Luxembourg in winter"
       }
      }
     ],
@@ -439,16 +449,16 @@
       "word": {
        "id": "nd6",
        "word": "habitat1",
-       "from": "visiting Belgium in autumn and Luxembourg in winter",
-       "to": "visiting Belgium in autumn and Luxembourg in winter"
+       "from": "visiting Belgium in autumn",
+       "to": "visiting Belgium in autumn"
       },
-      "why": "the book has the bird only visit these two lands, the one in autumn and the other in winter; the map has no colour for a visit"
+      "why": "the book has the bird visit this land in autumn, and the legend has no word for that season"
      }
     ]
    },
    "which": {
     "id": "which",
-    "say": "Germany, Russia in Europe and Russia in Asia are filled whole, though the book means parts of them; Holland is drawn as the Netherlands, Austro-Hungary as today’s Austria and Hungary. Belgium and Luxembourg, which the book has the bird only visit, are not drawn. “About this map” lists the other places the book names that are not drawn.",
+    "say": "Germany, Russia in Europe and Russia in Asia are filled whole, though the book means parts of them; Holland is drawn as the Netherlands, Austro-Hungary as today’s Austria and Hungary. Luxembourg, which the book has the bird visit in winter, is filled as a winter land; Belgium, which it visits in autumn, is not drawn. “About this map” lists the other places the book names that are not drawn.",
     "on": [
      "habitat1",
      "habitat4",
@@ -458,8 +468,8 @@
    "map_wikipedia": [
     {
      "area": [
-      "ESP",
-      "FRA"
+      "su-ESX",
+      "su-FXX"
      ],
      "kind": "lives",
      "rule": "end",
@@ -471,7 +481,7 @@
     },
     {
      "area": [
-      "DNK",
+      "su-DNK",
       "SWE"
      ],
      "kind": "breeds",
@@ -499,6 +509,7 @@
      "map1",
      "map2",
      "map3",
+     "map4",
      "mapw1",
      "mapw2",
      "mapw3",
@@ -951,12 +962,12 @@
   "The winter of 1946–47: the article counts the pairs of the next summer as half a dozen at most, with “around”. The page says “around six pairs at the most”: a run of the article’s words would otherwise stand on the page.",
   "The lead: the moustache is taken as what the bird is known for. That it is the one species of its family stands under Its names, its many broods under Nesting, its reed beds under Habitat.",
   "The map, England: “All year” for the book’s resident species. The article has the bird breed in Scotland (three sites, one of them the largest of the United Kingdom), in one place in Wales and, in very small numbers, in Ireland. None of the three is filled: Wales and Ireland are named for one place or a very small population, and Scotland was left out to keep the places from the article to five lands. The line under the map says that only England is filled.",
-  "The map, Germany and Holland: the book has the bird rare in Holstein and in Germany east of the Moselle; Germany is filled whole as “Lives”, since the book says the bird is found there, and Holstein is no area of the set. Holland is drawn as the area Netherlands, the whole land, as the guide rules where the book names no far parts by themselves.",
-  "The map, Belgium and Luxembourg: the book has the bird visit them, in autumn and in winter. They are not drawn: the map has no colour for a visit, and the same choice is made on every page of this half.",
+  "The map, Germany and Holland: the book has the bird rare in Holstein and in Germany east of the Moselle; Germany is filled whole as “Lives”, since the book says the bird is found there, and Holstein is no area of the set. Holland is drawn as the main part of the Netherlands (ruled on 7 Dec 2026: a land of Europe is drawn as its main part where the source speaks of the bird in Europe); the islands in the Caribbean are no longer filled.",
+  "The map, Belgium and Luxembourg: the book has the bird visit them, in autumn and in winter. On 7 Dec 2026 the owner ruled that a land the book gives the bird as a visitor of a season is filled, with the season as the legend’s word. Luxembourg is filled as “Winters”. Belgium is not drawn: the legend has no word for autumn, and the question is put to the owner.",
   "The map, Austro-Hungary: drawn as Austria and Hungary, the two lands the name is made of. The empire of 1899 held more (lands that are the Czech Republic, Slovakia, Croatia and others today); those are not filled, and the line under the legend says how the name is drawn.",
   "The map, Russia: the book’s South Russia is drawn as Russia in Europe; the South Russia of 1899 reached into what is Ukraine today, which is not filled. Southern Siberia is drawn as Russia in Asia, as the first layout drew a book’s “Siberia” and as every page of this half does.",
   "The map, Turkestan and Yarkand: not drawn. No area of the set has either name; Turkestan covers about what the set calls Central Asia and a part of western China, and the book names Central Asia itself only as the far end of a change in colour. The article’s sentences name no land there that the map could fill.",
-  "The map, from the article: Spain and France are filled as “Lives”, each as the whole land of the set, by the clause “end” (the sentence has the range run from them, and France touches the lands the book fills). Denmark and Sweden, and Finland, are “Breeds” by the clause “named”. Not added: the British Isles of the same sentence (two lands, and England is filled), Estonia, the Netherlands (filled for the book), China (named for a height record), the Manchurian region (no area has that name, and it would stand apart), Turkey and Syria (one subspecies, possibly gone), Cyprus, Iran and the lands of strays.",
+  "The map, from the article: Spain and France are filled as “Lives”, each as its main part (ruled on 7 Dec 2026), by the clause “end” (the sentence has the range run from them, and France touches the lands the book fills). Denmark (its main part, by the same ruling: Bornholm is no longer filled) and Sweden, and Finland, are “Breeds” by the clause “named”. Not added: the British Isles of the same sentence (two lands, and England is filled), Estonia, the Netherlands (filled for the book), China (named for a height record), the Manchurian region (no area has that name, and it would stand apart), Turkey and Syria (one subspecies, possibly gone), Cyprus, Iran and the lands of strays.",
   "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s one sentence on it says the bird is not thought to be threatened and names no year; the article’s box, which is no sentence, says Least Concern.",
   "The 1899 book’s doubt that birds from the Continent would ever replace England’s, and the article’s ringed birds of 1965, stand together as one fun fact, each with its own source; the book’s is told as the book’s view.",
   "Not used from Wikidata: the range map image (it names no source, and a page reads nothing from a map of someone else’s).",

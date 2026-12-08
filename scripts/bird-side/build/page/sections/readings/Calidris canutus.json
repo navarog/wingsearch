@@ -1,0 +1,1083 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Calidris canutus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every year some red knots leave the Arctic for the far southern end of South America, and later fly the whole way back.",
+   "key_sha256": "cf93f9c2b2ec47b9e008c4278613e416093bd6d99fe95414916203e7b5920ecf",
+   "note": "The grounds say \"every year some […]\". The line keeps \"some\" and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "dist",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far some fly, one way: over 14,000 km",
+   "key_sha256": "ee71ff55562380dac040128ec5c064894953012d4b796345f6ce558722bf3091",
+   "note": "\"travel more than […]\": the figure is given for the trip one way, and \"over\" keeps \"more than\".",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "leg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One stage of the trip: about 2,400 km",
+   "key_sha256": "fd82caa93964824a57b17e3f33253108c4ddd35d02d80595a841661a61b3dd24",
+   "note": "\"broken into various […]\": the number, the unit and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Stopover_sites_and_food_availability/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before it sets off, a red knot can double its weight.",
+   "key_sha256": "0b43a864d9ec8517e87967b3fbd2609e01e32baa09c4eb51d15215c56c961dbe",
+   "note": "\"Red knots can […].\" The line keeps \"can\".",
+   "rests_on": [
+    "wp:Description_and_anatomy/p4/s2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 23–26 cm",
+   "key_sha256": "71f7eb30df6e290294be2513e2c36969666d70cc34232fccbc18025d118c60a6",
+   "note": "\"measuring 23–26 […]\": the figure is the length, as the line names it.",
+   "rests_on": [
+    "wp:Description_and_anatomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 47–53 cm",
+   "key_sha256": "55ce5a5c0581204a5935127cb2a0a7d6a1198bd506f80aa1e6d886a1ae39a703",
+   "note": "\"with a 47 […]\": the figure is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description_and_anatomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 100–200 g",
+   "key_sha256": "0d603b8bb7238345c658571c0e359811868e338d80e7be98e322f49e4c3f5b2f",
+   "note": "\"The weight varies […]\": the span and unit match.",
+   "rests_on": [
+    "wp:Description_and_anatomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In breeding plumage its face, throat and breast are cinnamon, and it is mottled grey above; an 1899 book calls cheeks, throat and breast chestnut. In winter it is pale grey all over.",
+   "key_sha256": "aceb1c5fa3b1d68847d35a4d486aed39ec903c9c07a27342aa9fd0a2611f75ca",
+   "note": "The grounds give \"mottled grey on […] \"uniformly pale grey\" for winter. The 1899 book (Saunders) says \"cheeks, throat and breast chestnut\".",
+   "rests_on": [
+    "wp:Description_and_anatomy/p1/s5",
+    "wp:Description_and_anatomy/p1/s4",
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests on moist tundra in the far north, from June to August. For the winter it moves to sea coasts, where it feeds on mudflats.",
+   "key_sha256": "5b3cab35d5dafc64611e791c86aab11feb9f94ed3a5c0dec11a37a545d62a533",
+   "note": "The grounds say \"breed in the […]\" and \"in the far north\". They say it \"migrates to coasts […]\" and is \"feeding in mudflats […]\".",
+   "rests_on": [
+    "wp:Description_and_anatomy/p2/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_migration/p1/s1",
+    "wp:Diet_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it most abundant in Great Britain on the sand-banks and mud-flats of the eastern estuaries.",
+   "key_sha256": "55ae91c240c7e14184d2aa7eb32e772593d52c2e40540028fd62fa3f1a1f14b8",
+   "note": "Saunders (1899): \"Nowhere in Great Britain is the Knot more abundant than on the extensive sand-banks and mud-flats of the estuaries on the east\". That supports the line's words \"most abundant\" in the eastern estuaries.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it breeds it eats mostly larvae, spiders and arthropods, pecked from the surface, and some plant material.",
+   "key_sha256": "8ae8fa5b45b0a6681f2573300c616a39e5f97eedb9fa7a50d7e4c67455d2b7ea",
+   "note": "The grounds say 'On the breeding […]'. The line keeps 'mostly' and 'some'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter and on migration it eats prey with hard shells, such as mussels and small crabs. It swallows them whole, and its muscular stomach crushes them.",
+   "key_sha256": "5708e01c7e41eceb5f2ffc60787302eb936811399c93f3030b403deac3df67ae",
+   "note": "The grounds say 'on the wintering […]'. The line only leaves things out.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Horseshoe crabs spawn in Delaware Bay in spring, just when the knots arrive. Large numbers of the birds feed on the eggs: rich food, easy to digest.",
+   "key_sha256": "aadbc210ef4885c82fe561051b8cfc073a13d9cf7c966f75d1ff15ed5f6ac832",
+   "note": "The grounds say 'In Delaware Bay […]'. The line matches.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 22 days",
+   "key_sha256": "7d0bd27c08f6630d9411a4d5bc9bcd131613005345222ca842c8ed83a047b169",
+   "note": "The grounds say 'The incubation period […]'. 'About 22 days' keeps the hedge, and the name fits incubation.",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, a shallow scrape in the ground, is lined with moss, lichens and leaves. It is usually inland, near water.",
+   "key_sha256": "e1836bec690fcaca8124b4104ccff5e8825a14574809a22bf0ba3520da3c3cf8",
+   "note": "The grounds say 'nests on the […]' and 'a shallow scrape […]'. The line keeps 'usually'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are light olive to a deep olive buff, and slightly glossy. Both parents sit on them, sharing the work equally.",
+   "key_sha256": "a10cf1f06ef7884077d40b23b0c33190ff03eff0181a2df296e7890f239fa6ba",
+   "note": "The grounds say 'light olive to […]' and 'Both parents incubate […]'. The line matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks hatch covered in down, and within a day they have left the nest. The mother leaves before they can fly; the father stays until they have fledged, and the young birds fly their first migration alone.",
+   "key_sha256": "a0cfe7f5e87183ba9dbaed797f9eadc36f7cfd7d118bbfe0a218add07c4d576e",
+   "note": "The grounds say the chicks are […]' and 'move away from […]'. They also say 'The female leaves […]'. The line matches all of these.",
+   "rests_on": [
+    "wp:Breeding/p2/s12",
+    "wp:Breeding/p2/s13",
+    "wp:Breeding/p2/s19",
+    "wp:Breeding/p2/s20"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not breeding, the red knot gathers in enormous flocks. An 1899 book calls it remarkably gregarious.",
+   "key_sha256": "a33f4c7f52e6b03e1ec45152ed18f5a859c2604f2f409ca4da1321548a7643d5",
+   "note": "The grounds say 'forms enormous flocks […]'. Saunders's An Illustrated Manual of British Birds, 1899, says 'The Knot is remarkably gregarious', so the line names the right kind of source and year.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Feeding alone, it rarely calls. A flock in flight gives a low “knutt”, of one syllable; migrating birds call “knuup-knuup”.",
+   "key_sha256": "0b764a192ecc17f28ea710b21083fe79a2a5de131f5db215075ddda44ab6958a",
+   "note": "The grounds say 'When foraging singly […]', a flock in flight gives 'a low monosyllabic […] migrating birds give 'a disyllabic knuup-knuup'. The line matches.",
+   "rests_on": [
+    "wp:Description_and_anatomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "disp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A displaying male circles high on quivering wings, then tumbles to the ground with his wings held up. His display song sounds fluty: “poor-me”.",
+   "key_sha256": "b128dc6442d0d1ab9d17a607374eb84a96d2e2feda8174514ef4e28d0ef1e0c1",
+   "note": "The sentence 'The display includes […]...' does not say who displays. Only the song sentence names 'the male', so 'A displaying male' may claim more than the grounds carry.",
+   "rests_on": [
+    "wp:Description_and_anatomy/p2/s6",
+    "wp:Description_and_anatomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For its size it lives long. One ringed in northern Scotland in October 1978 was seen alive in the Netherlands over 27 years later, in February 2006.",
+   "key_sha256": "6f3f0a98d75b8c1593711f5df175783c689897a0281e8b5ef33de2670b6b95b9",
+   "note": "The ground says 'long-lived for […] ... in October 1978' and 'resighted still alive […]'. 'Over 27 years' fits that span.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "England, Scotland and Wales are filled for the book’s “Great Britain”, and Greenland whole, though the book places the breeding grounds chiefly in its north. Australia and New Zealand are “Lives”: the book says only that the bird reaches them.",
+   "key_sha256": "6176b201bdd035a9cc2923ff0625a62732fd5b318557d2c1b109d4f927a72d7f",
+   "note": "The legend and map grounds show England, Scotland and Wales filled for 'in Great Britain', Greenland filled as Breeds for 'chiefly in North Greenland', and Australia and New Zealand as Lives for 'it reaches Australia and New Zealand'. The line drops the book's 'appear to be', but it only describes the map and openly notes the 'chiefly'.",
+   "rests_on": [
+    "range1",
+    "nest2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the high Arctic, all round the pole. In winter it is on coasts all over the world, from Shetland in the north to Tierra del Fuego in the south.",
+   "key_sha256": "84ad1f80c201d9178276038dd54806568e5bd4998e590e7442bd6ea4c1259160",
+   "note": "The ground says 'circumpolar distribution in […])'.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Knots that breed in North America spend the winter on coasts of Europe and South America. Those of Eurasia winter in Australia, New Zealand, Papua New Guinea and Africa.",
+   "key_sha256": "3bd4df357c9e5da83a40365b8c2e8f3abb98f400cfd75db1c5492a3ddf0c844f",
+   "note": "The ground says 'North American breeders […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it is rated least concern. In the United States the rufa subspecies was listed as threatened under the Endangered Species Act in the late fall of 2014.",
+   "key_sha256": "810a1d382ba2f8b7ebebf0d30a0f88615b4e272bb441cc9011c3ca31a63bdbf3",
+   "note": "The grounds say 'In Europe ... evaluated as least concern' and 'Late in the […]'. Leaving out the global near-threatened listing is an omission, not a fault.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Conservation_efforts/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The world holds about 1.1 million red knots. In recent years their numbers seem to have steadied, but at a low level.",
+   "key_sha256": "917d3eebda9c3b47d2f3b572d7c47ca93171abf5f5618aa25f3c7fc7a6462344",
+   "note": "The grounds say 'a large population […]' and 'populations appear to […]'. The hedge is kept as 'seem'.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over-harvesting of horseshoe crabs and a changing climate both threaten red knots greatly.",
+   "key_sha256": "504f7921bef2b4904be7abc92acd26dd031664dd0434ab904a39d74a7188dd81",
+   "note": "The ground says 'horseshoe crab over […]'. The line leaves out 'Indirect', which is an omission, not an addition.",
+   "rests_on": [
+    "wp:Threats/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the 1980s to the 2000s the numbers counted in winter in Tierra del Fuego and in spring in Delaware Bay fell by about 75 percent.",
+   "key_sha256": "28e5e403bb19c74445ce2dbf78a5cd60b96eb7b39354949f473effb42ab1497c",
+   "note": "The ground says 'numbers in Tierra […]'.",
+   "rests_on": [
+    "wp:Dependence_on_horseshoe_crab_eggs_as_food_source/p2/s3"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A red knot can tell where molluscs lie buried under wet sand: its bill senses changes in the water’s pressure.",
+   "key_sha256": "1d7c7d9dd586a3947d075cd32f9d4d6b49ae4437a9c08ddab7c4f9cf30d3abb9",
+   "note": "The ground says 'detect molluscs buried […]'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its gizzard, where swallowed prey is broken up, grows thicker on the hard food of winter and shrinks on the softer food of the breeding grounds.",
+   "key_sha256": "fde2033e2081380b91e2937aaee8344d9ed1988097ba12050843526a57804baf",
+   "note": "The grounds say the gizzard 'increases […]'. They also say prey is swallowed whole and broken up 'in their gizzard'.",
+   "rests_on": [
+    "wp:Description_and_anatomy/p4/s6",
+    "wp:Diet_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such a change can be very fast, taking as few as six days.",
+   "key_sha256": "8049c1e2762a646b0979eeb80d6f7accddd1051346fdc9169fbf6bce028de1e7",
+   "note": "The ground says \"can be very […]\". The line keeps both the \"can\" and the span.",
+   "rests_on": [
+    "wp:Description_and_anatomy/p4/s7"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says knots used to be caught in nets and fattened for the table, down to the end of the 1600s.",
+   "key_sha256": "f0df6a35bcb32319e792ee584df929447b813ab9b00b7c24c865ab1ae00b934c",
+   "note": "The ground says \"down to the end of the 17th century it was captured in nets and systematically fattened for the table\". The line matches it, and Saunders 1899 is the book named.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Knot” most likely imitates the bird’s grunting call; the word is first found in 1452, written “Knottys”. An 1899 book writes the call “knut, knut”.",
+   "key_sha256": "d9ecd7b3601792392810c1b18e42869e6502d9a039bfae657be318ae2cc83bcc",
+   "note": "The line keeps the hedge \"most likely onomatopoeic\" and has \"first attested as […]\" right. The 1899 book gives the call as \"knut, knut\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1586 William Camden suggested that the knot was called after King Canute, the king in the legend of the tide, because it feeds along the tide line. Linnaeus accepted this, and so its scientific name is canutus.",
+   "key_sha256": "082cef0d5bd8b3344f7a18fe2d4f2a9d4970a5f5205485cb65145fa0a8108fcc",
+   "note": "The ground has \"Linnaeus's acceptance of […]\" and \"referring to the […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "History gives no ground for this as the origin of the name. An 1899 book, which dates Camden’s idea to 1607, calls it a fond idea.",
+   "key_sha256": "f90074e91d92ae6e630b990fb0543be6d9b7de5592676705fcc5e65a3928948c",
+   "note": "The ground says \"There is no […]\". The 1899 book has \"Camden (1607)\" and calls it \"the fond idea\".",
+   "rests_on": [
+    "wp:Etymology/p1/s3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The trip is flown in stages. Each ends at a stopping place visited every year.",
+   "key_sha256": "6d1dbd5822b6c7fb34b484164d5c21d30a16ff56e138c53fd9d5c21ac1a772bf",
+   "note": "The ground says \"broken into various segments ... each ending at […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s2",
+    "wp:Stopover_sites_and_food_availability/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Larvae” and “small crabs” are Wikipedia’s words.",
+   "key_sha256": "502e0a673874ef4424fedc8d6405ce8078272a11faea0024bafee30da14614c4",
+   "note": "Both \"larvae\" and \"small crabs\" stand word for word in the Wikipedia sentence on diet.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “especially on the Humber; but in the Hebrides and down the west side of Scotland it is comparatively rare until the Solway is reached, whence it becomes plentiful in suitable situations down to Cornwall”, and the map does not draw it: these words say where in Great Britain it is plentiful or rare; Great Britain is filled whole.",
+   "key_sha256": "be415ed7fb95fd9af8284e38db1b2163f7781f3c9b7b987b8ee6349ae917e3de",
+   "note": "The quoted words only grade how abundant or rare it is in parts of Great Britain. The opening \"Nowhere in Great Britain is the Knot more abundant\" places the bird in Great Britain as a whole.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Arctic America”, and the map does not draw it: a part of a continent, told by its zone; no area of the map’s set has that name.",
+   "key_sha256": "c3c32d079292bfe233aad3b254ae5e2eb0e1d906060bb7da0488dcd342c2ec3c",
+   "note": "\"Arctic America\" names a zone of a continent, not a single land. The map's set was not given to me, but such a name is unlikely to be one of its areas.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “occurs sparingly in China and Japan on migration”, and the map does not draw it: the book has it there sparingly, and on migration.",
+   "key_sha256": "a3460c08c1795daa34186881ee10770c3b94b766006e94d80215f18dddb59f45",
+   "note": "The book's words are \"occurs sparingly in China and Japan on migration\". The note gives both the hedge \"sparingly\" and \"on migration\" correctly.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the coasts of Western Europe, and passes down the west side of Africa to Damara-land”, and the map does not draw it: the coasts of a part of a continent, and a route told by a direction and a limit (“down … to”); the map’s set has a “Western Europe”, which holds inland countries too, and the book’s coasts are not matched to it.",
+   "key_sha256": "b52a270399949eab628f5aaad5bb560e8e996eda975a3f47858ce37ac69b1eb5",
+   "note": "The map's list confirms the passage is 'Named in the book, not drawn', and 'coasts of Western Europe' and 'passes down … to Damara-land' are a coast and a route. But no ground shows that the map's set has a 'Western Europe' area holding inland countries, so that part of the line cannot be checked.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in America it is well-known on the Atlantic sea-board, as well as on the Great Lakes and in the Mississippi Valley, and exceptionally visits Jamaica and Brazil”, and the map does not draw it: a coast, lakes and a river’s valley (not the state named for the river) are no lands of the map’s set; Jamaica and Brazil the bird visits only exceptionally.",
+   "key_sha256": "c3395cb9e112407b4d77b33a851804822531727fc43c6f6487809c9dc64c108c",
+   "note": "The map's list puts this passage under 'Named in the book, not drawn'. 'Atlantic sea-board', 'Great Lakes' and 'Mississippi Valley' are a coast, lakes and a valley, and 'exceptionally visits Jamaica and Brazil' supports the reason given for those two.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899 and, where the legend says “Wikipedia”, from the article. Alaska is filled whole for its north-west. Of Europe only Great Britain and Iceland are drawn; Papua New Guinea, named in the second line below, is not.",
+   "key_sha256": "f309d7670ddb67980fd5630d44ed462c03010fd7051b00fe1e7e175ab3d650c3",
+   "note": "Alaska stands under Breeds for 'north-western Alaska'. The only European areas filled are England, Scotland, Wales and Iceland. Papua New Guinea, named in the second line ('Those of Eurasia winter in … Papua New Guinea'), is in none of the map's lists.",
+   "rests_on": [
+    "range1",
+    "nest2",
+    "nest2",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_migration/p1/s8",
+    "wp:Distribution_and_migration/p1/s5",
+    "wp:Distribution_and_migration/p1/s9",
+    "wp:Distribution_and_migration/p1/s4",
+    "wp:Distribution_and_migration/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in Great Britain”. The legend’s word rests on: “large numbers remain with us until the following May”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4517671fa38d095a0d933b1c9e05dd0bbff04aa39e4c611e59f48904e36616a1",
+   "note": "The words judged are 'in Great Britain', a name for a larger land holding England, Scotland and Wales, not a name of England itself. The sentence does name Humber and Cornwall, but only as a river and a limit ('down to Cornwall'). 'remain with us until the following May' does carry Winters.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in Great Britain”. The legend’s word rests on: “large numbers remain with us until the following May”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2db61b45185a676f3147a4893275c5f64a4a604f31bd0c2f009e17828aefec96",
+   "note": "'in Great Britain' covers several areas of the set and is not a name of Scotland. Scotland is named in the sentence ('down the west side of Scotland it is comparatively rare'), but that clause is not the words the fill rests on. Winters rests fairly on 'remain with us until the following May'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in Great Britain”. The legend’s word rests on: “large numbers remain with us until the following May”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d3b2d4de929584a5a43eb7f8e71543b66fc6d0d7afef949932725873301f8adf",
+   "note": "Wales is not named at all; the fill rests only on 'in Great Britain', a name that covers several areas of the set. The west-coast span 'from the Solway … down to Cornwall' is a limit. Winters rests on 'remain with us until the following May'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “To Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5c7ba6fda1896c2f59a7097dcd341560b5ad5b74693a3aaeffcf846eaafbce42",
+   "note": "'To Iceland … the Knot is a visitor on the way to its breeding-grounds' says the bird is found there. That fits Lives, and a regular visitor is not a straggler.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Greenland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “which appear to be chiefly in North Greenland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9ec9f76c2aa4217d259c7affedfa750b81c76227e4006a0a5a9b5e44be9884a5",
+   "note": "'breeding-grounds, which appear to be chiefly in North Greenland' is hedged ('appear to be'), and that hedge is lost in a plain Breeds fill. Filling the whole of Greenland for North Greenland is allowed by the rule, and the book calls the south only a visiting place.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it reaches Australia and New Zealand”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d28e78b631b1af573a98f2ff23567e18ea6f9ff08ce750876223470d2d7e8c87",
+   "note": "'on migration, when it reaches Australia and New Zealand' says the bird is found in Australia, which fits Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it reaches Australia and New Zealand”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9095aa7ea4c0595e913229151700403b8cd099be9ffcc971b15bcff60bb6aa39",
+   "note": "'on migration, when it reaches Australia and New Zealand' says the bird is found in New Zealand, which fits Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Canada (Canada)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “far north of Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2341b28c757490662f7a7775d2161b0a31f323298c205a85a77b5fb8b174c20d",
+   "note": "The sentence says the bird \"breeds in tundra […]\", which carries a Breeds fill for Northern Canada.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “north-western Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9d015c7874b2feb9f61163e46608962902aebbbd25a849627991a9920d6fd90d",
+   "note": "\"C. c. roselaari […] ... north-western Alaska\" is said without a hedge; only the wintering is hedged with \"apparently\". North-western Alaska is a part of Alaska, so the part-fills-whole clause applies.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s8"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chukchi Autonomous Okrug” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Chukchi Peninsula”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0c975226de37ba00bb10b399fde3b708603d81b233f479fddd9bad38a2d70315",
+   "note": "\"C. c. rogersi […]\" is said without a hedge. The peninsula lies within the Chukchi Autonomous Okrug, so this is really a part of the area rather than the land as the clause puts it, but the sentence does say the bird breeds there.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Winters”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ada61fc6cb4067247eaec24cfaf8f0e4f8864025ec60f6028318081e938f6e2a",
+   "note": "\"C. c. rufa ... winters South America\" is plain and unhedged.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s9"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Western Africa” and “Southern Africa” are filled and listed under “Winters”, for these words of Wikipedia’s: “western and southern Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "274a7b21a50b565e12d1efedd26b3de8cb69e75c38a3d08e8598f56ce8d9e409",
+   "note": "The sentence says the bird goes \"down to winter […]\" without a hedge; the \"possibly\" in that sentence applies only to Yakutia.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2cf822d8bb6a46e5988c9b9f148962fee382d1a92940aed086971c410a0f75ca",
+   "note": "The sentence speaks of a lawsuit over US listing of endangered species under the Department of […]. That is not a Red List status, and it gives no other status or newer year.",
+   "rests_on": [
+    "wp:Conservation_efforts/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole trip, one way",
+   "key_sha256": "96b560ca2825cac9e17d6296e543cd59b907eb36d146691323aadde40d182865",
+   "note": "The birds \"travel more than […]\", so the 14,000 km figure is one way.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One stage of it",
+   "key_sha256": "80db6f3c14131dbbd3196b5c1e2042844ee91c8b420e807a195de34a9fd49255",
+   "note": "The expeditions are \"broken […] ... each\", so the figure is one stage of the trip.",
+   "rests_on": [
+    "wp:Stopover_sites_and_food_availability/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long journey",
+   "key_sha256": "df9567ee669c4f23b6135474d0fe10f11d30abeab7ae8b545f8e82c15c65b7e2",
+   "note": "The part rests on \"one of the […]\" and \"more than 14,000 km\", so the title \"The long journey\" claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s2",
+    "wp:Distribution_and_migration/p1/s2",
+    "wp:Stopover_sites_and_food_availability/p1/s4",
+    "wp:Description_and_anatomy/p4/s2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "08269a38e82977973b97a2ca18b6f63d497afa22cd78445a5bf78d25d5a9395b",
+   "note": "The sentence says \"measuring 23–26 cm ... long\", which is the bird's length and not its wingspan.",
+   "rests_on": [
+    "wp:Description_and_anatomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "40367a93e2337ff0bf41080e174f694db8d52dafc5134fc0b70c0e7ab45e0c03",
+   "note": "The sentence gives \"a 47–53 […]\", so \"Its wings, spread\" names the figure correctly.",
+   "rests_on": [
+    "wp:Description_and_anatomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "169ccabb724c6f9e24ce0781c351726345c926594881106dc9327b8b84186814",
+   "note": "\"The weight varies […]\" is a weight, so \"How heavy\" fits it.",
+   "rests_on": [
+    "wp:Description_and_anatomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male, by Wikidata",
+   "key_sha256": "5259831b812382579f6eb859c92ee9876030c585fabc70d2e49f3779e57ce105",
+   "note": "Wikidata gives \"mass: 126 gram; sex or gender: male organism; role: adult weight\", which matches \"A grown male, by Wikidata\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, by Wikidata",
+   "key_sha256": "dd0be39754eafe2747308fb6a1ed95063238a88c4db7f7bb0d270195c056a093",
+   "note": "Wikidata gives \"mass: 148 gram; sex or gender: female organism; role: adult weight\", which matches \"A grown female, by Wikidata\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "599d79e065873cab957349ffd421bea6608fca2864a709fc8a1b2cdd269ce806",
+   "note": "The part holds length, wingspan and weights (size) and the breeding and winter plumage (look). The title claims nothing more than these.",
+   "rests_on": [
+    "wp:Description_and_anatomy/p1/s1",
+    "wp:Description_and_anatomy/p1/s1",
+    "wp:Description_and_anatomy/p4/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description_and_anatomy/p1/s5",
+    "wp:Description_and_anatomy/p1/s4",
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "32a7b6bacbb24a7f50b259f3e9a361c4a3e691852da5a88cd99ce96db106345a",
+   "note": "\"The female lays […]\" is the number laid at one nesting, which is a clutch. The figure keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "52eb3a6f0f182e18e662e76ffa23c605f0ca2f7eb8744211b64a2baafa0e9d3a",
+   "note": "Under the title stand flocking, calls (\"knutt\", \"knuup-knuup\"), the display and the display song, which are behaviour and voice. The longevity record sits with them but the title claims nothing beyond what is there.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "habits1",
+    "wp:Description_and_anatomy/p2/s3",
+    "wp:Description_and_anatomy/p2/s6",
+    "wp:Description_and_anatomy/p2/s5",
+    "wp:Distribution_and_migration/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "disp1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In display the bird circles high on quivering wings, then tumbles to the ground with its wings held up. The male’s display song sounds fluty: “poor-me”.",
+   "key_sha256": "46acdff81f8222616f3833532ac2f4e09f12e8da8d6c440e910545ba74672e54",
+   "note": "The line matches \"circling high with […]\" and \"The display song […].\"",
+   "rests_on": [
+    "wp:Description_and_anatomy/p2/s6",
+    "wp:Description_and_anatomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United Kingdom is filled for the book’s “British coasts”, and Greenland whole, though the book speaks of its south. Australia and New Zealand are “Lives”: the book says only that the bird reaches them.",
+   "key_sha256": "8a0e80ace2ce746d0e8a86d46e6e3c6c87b0a533fcfed75342fe93a87c4dfd97",
+   "note": "The legend fills the United Kingdom for \"British coasts\" and Greenland for \"the south of Greenland\". The book says only \"it reaches Australia and New Zealand\", and those two are shown under Lives.",
+   "rests_on": [
+    "name1",
+    "nest2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “its breeding-grounds, which appear to be chiefly in North Greenland and Arctic America”, and the map does not draw it: the book says only where the breeding grounds appear to be; Greenland is filled for the visitor to its south, and no area of the map’s set is named Arctic America.",
+   "key_sha256": "b8efb8ec45cbdf4d77e403a5af589d14625211a4247466798acab12d9854981e",
+   "note": "The book hedges with \"appear to be chiefly in North Greenland and Arctic America\". Greenland is filled for \"the south of Greenland\", and Arctic America is no single area of the map.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the coasts of Western Europe, and passes down the west side of Africa to Damara-land”, and the map does not draw it: the coasts of a part of a continent, and a route told by a direction and a limit (“down … to”).",
+   "key_sha256": "ffd117836bef7a51a58105539faa6c6bcb1f0fa07dd0fa41b1464ea833a2b3d2",
+   "note": "\"the coasts of Western Europe\" names part of a continent's coasts. \"passes down the west side of Africa to Damara-land\" is a route told by a direction and a limit.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1899 and, where the legend says “Wikipedia”, from the article. Alaska is filled whole for its north-west. Of Europe only the United Kingdom and Iceland are drawn; Papua New Guinea, named in the second line below, is not.",
+   "key_sha256": "05d87a53e957b58b2abedef2ba7101f619681e97a612313b2dffdb60e390c96e",
+   "note": "The legend's sources are the 1899 book and Wikipedia. Alaska is filled for \"north-western Alaska\". The map lists only the United Kingdom and Iceland in Europe and does not draw Papua New Guinea, which the line about Eurasian birds names.",
+   "rests_on": [
+    "name1",
+    "nest2",
+    "range3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_migration/p1/s8",
+    "wp:Distribution_and_migration/p1/s5",
+    "wp:Distribution_and_migration/p1/s9",
+    "wp:Distribution_and_migration/p1/s4",
+    "wp:Distribution_and_migration/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “a regular visitor to the British coasts”. The legend’s word rests on: “large numbers remain with us until the following May”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5e4da61e886613b7a4cbfe5b5a7b41ed5d4101d600db48a890662870856beb2b",
+   "note": "\"regular visitor to the British coasts\" names Britain, part of the UK, which the rule allows. Birds arriving in August and \"large numbers remain with us until the following May\" carry Winters. Only Britain is meant, not Northern Ireland.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “To Iceland and the south of Greenland the Knot is a visitor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8df43dc1b2a0c9577e39b53d265ad066260961f8232274afc0dbe84e11e9a191",
+   "note": "\"To Iceland ... the Knot is a visitor\" says the bird is found there, which carries Lives.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “To Iceland and the south of Greenland the Knot is a visitor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a9be656b08aa075313ccd7684217d123340d1efff7a8f10a2637a00cab42b236",
+   "note": "\"the south of Greenland the Knot is a visitor\" says the bird is found there, which carries Lives. The book means only the south, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ffb0687529c438f25c2ac340f9b8ecdd85706f008f43d4b5c61dc1c9adb536ee",
+   "note": "The part covers flocking (\"enormous flocks\", \"remarkably gregarious\"), calls, display and song, and longevity. Longevity is life history more than behaviour, but the title claims nothing the grounds lack.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "habits1",
+    "wp:Description_and_anatomy/p2/s3",
+    "wp:Description_and_anatomy/p2/s6",
+    "wp:Description_and_anatomy/p2/s5",
+    "wp:Distribution_and_migration/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calidris canutus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "“Larvae” and “small crabs” are Wikipedia’s words.",
+   "key_sha256": "601742d76c42f6137ef7c13af23c3d8149a4bff158c07afe09c856e2e8a582ed",
+   "note": "Both \"larvae\" and \"small crabs\" appear word for word in the Wikipedia sentence (\"spiders, arthropods, larvae\"; \"gastropods and small crabs\"), and the note claims only that they are Wikipedia's words.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  }
+ ]
+}

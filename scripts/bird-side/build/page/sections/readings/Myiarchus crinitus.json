@@ -1,0 +1,876 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says this bird is noted for a habit: it uses cast-off snake skins in building its nest.",
+   "key_sha256": "f9110fad617cd5cab9b20e98363ae5ce47ae408cde1c0c16a5b96886d685a5b3",
+   "note": "Coues 1903 says the bird is \"noted for its habitual use of cast-off snake-skins in the structure of its nest\". The line keeps the habit, the source and the year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is made mostly of plant stuff, such as leaves, moss and grasses. Bits of snakeskin that a snake has shed go into it too, along with feathers and pieces of animal fur.",
+   "key_sha256": "1757468a479322a5a0dfccd6e4e0f30d1a1902f6608988c0819f176ee9cdaef5",
+   "note": "The grounds say \"composed mostly of […]\". The hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So do things made by people: plastic objects, cloth, tape and strings, for example.",
+   "key_sha256": "732042a2211ff0dcaee7a89588e7c651839d55eda93fb27a228d12719d433df8",
+   "note": "The grounds list \"artificial materials (ex […])\". The line gives these as examples, as the source does.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "build",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time to build the nest: 2–4 days",
+   "key_sha256": "061c6c10763d1e3fe6b72fb5966016eb91d3259d6c520b89e83551875cc7e251",
+   "note": "The grounds say \"built within 2 […]\", which matches the figure, its unit and its span.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the nest in hollows of trees, filled with trash of the most mixed kinds, sometimes heaped up in astonishing bulk.",
+   "key_sha256": "b834c703ba6c520f06ba113a50da95d9c5349f860cf592379c691072ebf41076",
+   "note": "Coues 1903 says \"Nest in hollows of trees and similar retreats, which are filled with trash of the most miscellaneous description, sometimes accumulated in astonishing bulk\". Leaving out \"similar retreats\" is an omission, not a fault, and \"sometimes\" is kept.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: usually 17–21 cm",
+   "key_sha256": "368656388ed20170ba9a795c6feb35507b91dca4f2cb34f3f58069e1b0b605a4",
+   "note": "The grounds say \"usually measure between […] ... in length\". The hedge and the span are kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: about 34 cm",
+   "key_sha256": "f5a8b4d7ab966e9f95b50077ab5144f8fcfb61e6ffb7c98270b92ea64affcc6d",
+   "note": "The grounds say \"a wingspan of […]\". The line rightly gives this as the wingspan and keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: usually 27–40 g",
+   "key_sha256": "6d55a15212e29601de25b810fcd632658eefdaa18a6af211e4cc43e15cd26498",
+   "note": "The grounds say \"usually weighs between […]\", and the line keeps \"usually\" and the span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds are brownish on top and yellow underneath, with a grey throat and breast. They have a bushy crest and a long tail of rusty brown. Male and female are alike.",
+   "key_sha256": "df47fe32630f76fb5e6125133758ca3a6c876c5b3444e67a6151e5381ee61d1c",
+   "note": "The grounds say \"brownish on the […]\" and \"no sexual dimorphism\". The line says all of this and no more.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a large bird that eats insects, and it belongs to the family of the tyrant flycatchers.",
+   "key_sha256": "d1e56c7143756d0c84c911714d5107ef89089dc4de480e745f4e4f195c5023c8",
+   "note": "The grounds say \"a large insect […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Which habitat it picks may differ slightly from one population to the next. Most often it is found breeding in forests of deciduous trees, and at the edges of mixed woods and of clearings.",
+   "key_sha256": "8cb0e05a930671d84f7e960f7b56768f93c6fc536667c2dc6303d3ea8c962cea",
+   "note": "Matches 'may vary slightly […]'; the hedges are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to favour places where the canopy is open, such as second-growth forest, or woods where some of the trees have been picked out and cut. It seems to avoid places where conifers dominate, Canada’s boreal forest for one.",
+   "key_sha256": "6cbe470e444eef7aced92424e3233e39afb2d2d8bfdcf2e53b6eabf0ec44445e",
+   "note": "'show a tendency […]' are kept with their hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is seldom found on the ground: mostly it lives in the tops of trees.",
+   "key_sha256": "9c318a9edece94849f309b28ccdfd9063da9912b4542ad33d557e19e97124018",
+   "note": "Matches 'dwells mostly in […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats insects and other animals without a backbone. It will also eat a small share of berries and small fruits.",
+   "key_sha256": "dc0bd68b868c73dd941ed152660754976da06703c234b38a88a1475f67da967f",
+   "note": "Matches 'primarily an insectivore […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fruit or berry is swallowed whole. Later the bird brings the pit up again.",
+   "key_sha256": "209ccf26835c120e542152b2452477e16d149bd9de3c35d8befb0013a625c27c",
+   "note": "Matches 'swallowed whole and […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The prey it prefers includes bees and wasps, crickets, grasshoppers, beetles, moths and butterflies.",
+   "key_sha256": "fd11994534312478bcc8f0f1e9074a0f213ed53d5de8599430c63b6131c1f7b0",
+   "note": "Matches 'it prefers prey […]'. Leaving out the flies and spiders is no fault.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts in several ways. The one seen most often is rather passive: it sits and waits. Perched high in the canopy, it looks in every direction, often bobbing its head.",
+   "key_sha256": "9867d20f061d89bed4fc0971e00b3dde43cddcd00f76d10fb8f92ce3aaa7e520",
+   "note": "Matches 'a variety of […]' and 'Perched in high […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "hunt1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it spots possible prey it swoops down. If the first dive misses, it gives chase.",
+   "key_sha256": "a143d33ce9bac82a8736bb34c2899688855d357e6014cd3551106b428616a15a",
+   "note": "Matches 'Once they have […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–8 eggs",
+   "key_sha256": "f0b1826a7d9dc37532ab0f97f60cdbe3054c6f6042c99a1a7753728836123689",
+   "note": "Matches 'a single clutch […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time on the eggs, on average: 2 weeks",
+   "key_sha256": "9e734179a6e48e5b30a4507a428ba84ccbb5b826b17d0709a468c1d389a9b1aa",
+   "note": "Matches 'incubated on average […]'; the hedge 'on average' is kept.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time in the nest after hatching: usually 2 weeks",
+   "key_sha256": "bba6f1f62e51d4b866c5601a261dc86d2fc708f063ab8a4f56ed6ad706d74fb9",
+   "note": "The grounds say \"typically spend another […]\", so \"usually 2 weeks\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For its nest it prefers a cavity that is big enough and has a big enough opening, whether it formed naturally or was dug out by another species. It also uses nest boxes and other things built by people.",
+   "key_sha256": "e7e8cfdb679c71f81d91a0a153bfc6d46612f6aab44b33a293736b24624a2b80",
+   "note": "This matches \"Cavities that are […].\"",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents look over possible sites. The female does almost all the building, and the male stays close and guards her.",
+   "key_sha256": "eb3a409dd789dc0244e4bc435c5a8629097fb7d96b7c0e269d781df28ad5c32c",
+   "note": "This matches \"both parents will […].\"",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height of most chosen holes: 2–6 m",
+   "key_sha256": "4ec16913c8f49e6c62df11c023532cd43a38044048d232119773b7804d7273ec",
+   "note": "The grounds say \"Most chosen cavities […] … off the forest ground\". The number, unit and hedge are the same.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs: buff or rich cream, heavily covered with countless sharp, scratchy markings of purplish chestnut or purplish chocolate, mostly lengthwise. It calls the pattern unique outside this bird’s genus, and says the eggs are laid in May and June.",
+   "key_sha256": "3b5702d752022509506126498df3b3866f86dde793f51c9880808214c2b34fa8",
+   "note": "The grounds are Coues, Key to North American Birds, 1903: \"eggs unique (outside this genus) in pattern: ground color buff or rich creamy, heavily overlaid with numberless markings of purplish-chestnut, or purplish-chocolate … sharp and scratchy, mostly lengthwise … laid in May and June.\" The book and year are right. Leaving out the paler markings is only an omission.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. Both parents feed the nestlings, mostly with insects, and the female comes more often.",
+   "key_sha256": "b82c6b99688eb42cc43c70e62d8e10811a24a9c8c6843cc5bca6acafa95ee385",
+   "note": "This matches \"incubated … by the female only\" and \"fed an insect […].\"",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male sings a song of three parts. Two short whistles come first: “wheerreep”, and then a higher “whee”. A low, soft “churr” follows.",
+   "key_sha256": "a827cda116e0a34f4b331f1034047543453658e745c10b7da295125e47adf7cc",
+   "note": "This matches \"three-part song […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is named the dawn song; twilight song is another name for it. It is meant for a mate a short way off, and typically grows stronger just before dawn.",
+   "key_sha256": "19811534d78e18121c1caddc270fcad61c605c62f35db6830ecf4a64fce8237c",
+   "note": "The grounds read \"indicating periods of […]\". It is unclear whether the song or the low-disturbance periods are what intensify, so \"typically grows stronger just before dawn\" may read more into the sentence. The names \"dawn song (or […])\" and \"meant to be […]\" are carried.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One loud “whee-eep” is perhaps the sound most typical of this bird. Mates call it out to keep in touch, and so do parents and their young.",
+   "key_sha256": "9c3ea9f32e14f432f0ff8293dc4f9852f467b4282cb1c7f16665292c4d8c5295",
+   "note": "This matches \"The most characteristic […]\"; the hedge \"perhaps\" is kept.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "voice3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is stressed or excited in a meeting with neighbours, it gives a fast, rising “huit, huit, huit”. A quick run of harsh rasps means alarm or stress, and is often heard when neighbours quarrel over territory.",
+   "key_sha256": "f0c9115ece28d5ad37699d5ca13d093545af1d15d11176a891ee4473fa6a1fed",
+   "note": "This matches \"fast ascending huit […]\" and \"A rapid succession […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "voice3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the bird a loud, harsh voice and a quarrelsome nature.",
+   "key_sha256": "cbb41e497a104c185ee195262a7de54875fe65779cee4eac9d251ad3ff33f060",
+   "note": "Coues 1903 says \"of loud harsh voice and quarrelsome disposition\", and the line keeps both the source kind and the year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “Eastern U. S. and adjoining portions of Canada”; the map fills the United States, without Alaska and Hawaii, and Canada, each whole. “Breeds” is drawn because the book has the bird breed throughout its North American range. The book’s western limits, and its southern limits in winter, are not drawn for the book’s words; two of them, Mexico and Central America, are filled for sentences of Wikipedia’s.",
+   "key_sha256": "1b7d1e8443ebe0847abad281dd160d347e1654037d0fd9e93b3ec2d5cf58ce3c",
+   "note": "The book's words name the eastern U.S. and \"adjoining portions of Canada\", and \"breeds throughout its N. Am. range\" carries Breeds. The book means only parts of both lands, which is no fault under the rule. The legend shows the western and winter limits are not drawn for the book, and that Mexico and Central America are filled for Wikipedia's words.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it breeds all over the eastern and mid-eastern United States and in parts of the central states. That includes Florida’s north and south, parts of Texas, the middle of Oklahoma, and the east and middle of North Dakota.",
+   "key_sha256": "d290a03600e5b2743cf0fa587924bd2d7e5a352aac4b4cd195dd7fb4ec7f4bc5",
+   "note": "This follows \"all eastern, mid […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada has it only in the south of Manitoba, the far south of Ontario’s St-Lawrence forest, Quebec, the north-east of Nova Scotia, and some of Prince Edward Island.",
+   "key_sha256": "829c33be9c9bfbb6d848c4e88ffe5894ce8cac7fd34a106ac8384d3ba9dfdc47",
+   "note": "\"Limited to\" carries \"only\", and the list of places is kept as the sentence gives it, including \"extreme southern portions […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is found on the Yucatán Peninsula and across most of the south of Mexico, and its winter range runs on along Central America’s coasts.",
+   "key_sha256": "f7c41c7f4ac69de0f562bbd1e9ca9cead79d74dacf3943eb929e19f0011a4cd6",
+   "note": "This follows \"most of southern […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the south of the Florida peninsula it can be found all year round. Migrants go to South America and Mexico, and also to the Caribbean and Florida.",
+   "key_sha256": "2377055d86c7beb26a979ba00e899a700ac864affe66e25423b815af04538587",
+   "note": "This follows \"In southern peninsular Florida ... can be found […]\" and \"migrate to Mexico […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it an abundant bird, spread locally and irregularly through woodland.",
+   "key_sha256": "4b8fadedaac4173d9fd746b5b5688321236034ffcfce9fb3067ac9e89fd4408e",
+   "note": "Coues 1903 says \"An abundant bird, locally and irregularly distributed in woodland\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America no other member of its genus, Myiarchus, is as widespread.",
+   "key_sha256": "91fd49950e76790877e46da0d44ba592a4433c337e6affdf0ccb7e3c2191b5d1",
+   "note": "This restates \"the most widespread […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is called a flycatcher, yet flies are only a small share of its food, and so are spiders.",
+   "key_sha256": "20c03813ca65c45305befa1527aeb819421189c13a1e9fbb69270ae8cf2dc4d7",
+   "note": "This follows \"flies, along with […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can brake suddenly and hover to pick an insect or a small fruit off a leaf or a trunk. Sometimes it crashes into the leaves as it does so.",
+   "key_sha256": "259dc65926d0ada93e420835381c051a956ce00c6e61e3b9b83babec9a307b80",
+   "note": "This follows \"abruptly braking and […]\". Dropping \"other surfaces\" is only an omission, and the line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To start mating, a male drops from a high perch towards a female. If she retreats, he sometimes hovers near her hiding place, then goes back to the perch and dives again, until mating succeeds.",
+   "key_sha256": "6ef8353d3c71aef8b537409ef4aa7cfdb02f278ee4282a6f66262cbd299d1019",
+   "note": "The line follows the grounds' \"males swooping down […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crinitus, the second word of its scientific name, means “long-haired” in Latin. It comes from crinis, the word for hair.",
+   "key_sha256": "bda6b510feb6abbad6b8b4d7df19c2cdb8f83b817a5fffa6b9c1ad075c281da6",
+   "note": "The grounds say \"crinitus is Latin […]')\", which is what the line says.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains crinitus as haired, that is, crested.",
+   "key_sha256": "e38d26f1f83149341658bb809566bfb85461b8453ede93ed5afd225884b8b969",
+   "note": "Coues, Key to North American Birds, 1903, p. 518 has \"Lat. crinitus, haired, i. e. crested\". The source is rightly named as a book of 1903.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758. He counted it among the thrushes: he gave it the name Turdus crinitus, in the genus Turdus.",
+   "key_sha256": "1db142288a49bce05ec3661e6132a993f469a83755288bd3ef65e38e4b7ae840",
+   "note": "The grounds give \"formally described in […]\" and \"placed it with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is one of the 22 species of the genus Myiarchus, a genus that Jean Cabanis, a German ornithologist, introduced in 1844.",
+   "key_sha256": "9820fbd5656b19c525c3e277e1dd3fb4b059306c6667324f1772da573d88720b",
+   "note": "The grounds give \"now one of […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: whether its numbers rise or fall. Read for it: Wikipedia, “Great crested flycatcher”, the revision of 23 November 2026: no sentence says whether its numbers rise or fall. Of dangers the article has only predators near the nest and the young, which one of the bird’s calls often signals. Wikidata, item Q1052057, as it stood on 4 December 2026: nothing on it. Coues, 1903, vol. 1, pp. 518–519: the book calls the bird abundant, and says nothing of numbers rising or falling.",
+   "key_sha256": "a42f81bb4b1dc792ef8d61ff2aa6e1e526adbb9fe51607e473e447cd2d35c00e",
+   "note": "No sentence, list or box row of the article speaks of a population trend; the only predators named are in \"A faster repetition […]\". Wikidata has only the status, clutch size and map, and Coues has \"An abundant bird\" with nothing on rising or falling numbers."
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”, and an insect that could as well be a grasshopper for “crickets”. The three words are Wikipedia’s.",
+   "key_sha256": "a778e5afc771155bdcd6083e89684f9b4387a8d7230adbe444e7395f549a05a9",
+   "note": "\"beetles\" and \"crickets\" stand in the food sentence and \"berries\" in \"small fruits and berries\", so all three words are Wikipedia's. The readers' notes describe a scarab-like beetle and an insect that could be a grasshopper, both held as stand-ins.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “west to Manitoba, Minnesota, Iowa, Missouri, Kansas, Nebraska, Arkansas, and about half of Texas”, and the map does not draw it: limits (“west to”): the book says how far west the bird goes, not that it fills those lands.",
+   "key_sha256": "9fcdd62b501000562d8cc317c79627b4b671adc4871ade772069f559ef901538",
+   "note": "Coues writes \"Eastern U. S. ... west to Manitoba, Minnesota, ... and about half of Texas\". This is a western limit of the range, not a statement that the bird fills those lands, so leaving it undrawn is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. to Mexico, Central Am., and U. S. of Colombia in winter”, and the map does not draw it: limits (“S. to”): the book says how far south the bird goes in winter, not that it winters all through those lands.",
+   "key_sha256": "559a2e1eb27d3ad77d7859561cfa97f230e09d20a784f8177c920a518d1c6228",
+   "note": "Coues writes \"S. to Mexico, Central Am., and U. S. of Colombia in winter\". This is a southward limit for winter, as the note says. The map's Mexico and Central America fills rest on Wikipedia, not on these words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii) and Canada are filled from a 1903 book, each land whole, though the first lines below have the bird in parts of them only. Florida is marked “All year”, and Mexico and Central America “Winters”, each whole, for sentences of Wikipedia’s that name parts of them. South America and the Caribbean, named in the last line below, are not drawn.",
+   "key_sha256": "83840f43730e155cc1b49e9274266bd3ec9fde3e4334aab923303b3a165a13c6",
+   "note": "The note matches the map line \"Breeds: United States (main part), Canada. Winters: Mexico, Central America. All year: Florida\". It rightly admits that its grounds name only parts: \"Eastern U. S. and adjoining portions of Canada\", \"southern peninsular Florida\", \"most of southern Mexico\", \"coasts of Central America\". South America and the Caribbean stand in \"They migrate to […]\" and are not drawn.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S. and adjoining portions of Canada”. The legend’s word rests on: “breeds throughout its N. Am. range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eb99ce5bef7af506fdcba8ebef0dbc34e1ae5c31418fc6a1c8c272c8065d5c54",
+   "note": "The book names \"Eastern U. S.\" as range and says the bird \"breeds throughout its N. Am. range\". It means only the eastern part, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S. and adjoining portions of Canada”. The legend’s word rests on: “breeds throughout its N. Am. range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3a617295375f9d013df1f26381df536c85ec41d04bf60f40c89c68c3ee8bc718",
+   "note": "The book names \"adjoining portions of Canada\" as range and says it \"breeds throughout its N. Am. range\". It means only a part of Canada, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” is filled and listed under “All year”, for these words of Wikipedia’s: “southern peninsular Florida”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5c6f4daa4b7e07543314bfd193db7d99a7dfb2a18ca9d24a78da25d675d0e4a2",
+   "note": "\"In southern peninsular […]\" carries All year. It names only a part, which the clause allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "10b43f8cf2f9291cd04d16c64fc818ff2f0c83c4fb5c8440c8fb3426e326114a",
+   "note": "\"Its winter range […]\" carries Winters for a part of Mexico, filled whole by the clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c0f731ea8dbbaf8f4d097b04d480c8e07abe3f4f75056d32e4410c2621fe895b",
+   "note": "The winter range \"extends along the […]\". That is a part of the land, filled whole by the clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The snakeskin nest",
+   "key_sha256": "2e4ee4c6cd1c392adec16d428e7b3d6fb2036993d3581b042eefd22b575bba63",
+   "note": "The book says the bird is \"noted for its habitual use of cast-off snake-skins in the structure of its nest\". The lines under the title speak of that nest.",
+   "rests_on": [
+    "nest1",
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s4",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "e7e91240d2001d13d1fc07dcc1f6b66c04d7f7b7c5a14783a881bd4754bcf208",
+   "note": "\"usually measure between […] ... in length\" is the length the row names.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "42e3c3e12918b74683c82867e65b7d8844a14cad70ce2dd16c07c5efcb38736f",
+   "note": "\"with a wingspan […]\" is the spread of the wings.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9e430990324b184161c934074a39d4154f1970d4f707ae89bb92dbc7684e4c17",
+   "note": "Under the title stand the length, wingspan and weight figures and the plumage description. \"Size and look\" claims no more than these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "1f9a11565af5241eacc5b6b29afe51e475eb142fd10b1f9eea90779fe37c505c",
+   "note": "The quotation \"number 4–8, usually 5 or 6\" is from Coues, Key to North American Birds, 1903, a book.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The card prints \"nest: cavity\", and the page shows \"cavity\" under this label, which claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "fb91407e77a6f4bc68bcb3ac6a295caba836e069a755a2be35efb62f8d879459",
+   "note": "Everything under the title is about the bird's song and calls (the three-part dawn song, \"whee-eep\", \"huit, huit, huit\", the rasps, the 1903 book's \"loud harsh voice\"). \"Its voice\" claims nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s4",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is named the dawn song; twilight song is another name for it. It is meant for a mate a short way off.",
+   "key_sha256": "c49298fbdeb6b935a311cd3856228fd7ee9d8bac35f50c1111330c03ffd473a5",
+   "note": "The grounds say \"It is appropriately […])\" and \"This song is […].\" The line says no more than that, and leaving out the rest of the clause is no fault.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Myiarchus crinitus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "e2974130afa1acae1b8966d715942728ead6c4255cec45d656303f35b6484e79",
+   "note": "Everything under the title is the bird's song, its calls and, from Coues 1903, its \"loud harsh voice\". \"Its voice\" claims nothing beyond those grounds.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s4",
+    "nest1"
+   ]
+  }
+ ]
+}

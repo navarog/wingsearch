@@ -1,0 +1,26 @@
+{
+ "bird": "Pyrocephalus rubinus",
+ "files": {
+  "sections/wikipedia/Scarlet_flycatcher.html": {
+   "url": "https://en.wikipedia.org/wiki/Scarlet_flycatcher",
+   "fetched": "2026-12-06T17:07:43Z",
+   "bytes": 174226,
+   "sha256": "6851fa85139dc8b129a607f44121a8128e913caa9660932f589fed4044daa00d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q572657.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q572657.json",
+   "fetched": "2026-12-05T05:37:31Z",
+   "bytes": 129589,
+   "sha256": "7c747e51ecc73122721081c8c88582ceda98393f57e912385f30b4fb8ec61057",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q572657.html": {
+   "url": "https://www.wikidata.org/wiki/Q572657",
+   "fetched": "2026-12-06T17:07:59Z",
+   "bytes": 469337,
+   "sha256": "981dfa79bde266cfd644c8d3c0ccc9046da96081a92abf2ad365a2afbebd85f4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

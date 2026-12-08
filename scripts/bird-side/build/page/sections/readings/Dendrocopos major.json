@@ -1,0 +1,1280 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dendrocopos major",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drums on dead branches and trees, and now and then on suitable things that people have made. Drumming keeps the two adults of a pair in touch and announces that a territory is owned.",
+   "key_sha256": "d4c2044d460d7fd87fbe798f4fbb33f9d054323d99c85857278018d6656b25f4",
+   "note": "Grounds: drumming on 'dead […]'. 'Now and then' keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives, no other woodpecker drums as fast: around 10 to 16 strikes each second. The sound carries far. A burst typically lasts one second, but the bird repeats it often.",
+   "key_sha256": "812281d90a0aef5e6ea7a425a2c08b020098b90fb6814bedacf7884050e5a33f",
+   "note": "Grounds: 'faster than for […]', and 'far-carrying'. The hedges 'around' and 'typically' are kept.",
+   "rests_on": [
+    "wp:Voice/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both sexes drum, but the male far more often, and mostly between mid-January and the time when the young have fledged.",
+   "key_sha256": "090d6c60430f55d0b22e5f4058dc1644278fca1ca3c8b0186ebc19dc670647c3",
+   "note": "Grounds: 'Both sexes drum […].' 'Mostly' is kept.",
+   "rests_on": [
+    "wp:Voice/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the male often makes a loud, vibrating noise by hammering rapidly with his bill on the bark of a tree.",
+   "key_sha256": "8600a07aeb8a6a43ecfacd364e53730cb1d97fd8e507a0da170db2d9cfed7756",
+   "note": "The ground is Saunders, An Illustrated Manual of British Birds, 1899: 'the male often makes a loud vibrating noise by rapidly hammering with his bill on the bark of a tree.' The line has the right kind of source and year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 20–24 cm",
+   "key_sha256": "44120d10bbe5045206c560836d2bc86fad55908e2644fd808d073389570ee91c",
+   "note": "Grounds: 'is 20–24 […]'. The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 34–39 cm",
+   "key_sha256": "cf4bb753df2a220c83af8d2ef3e89e726189179b77eb540fe5bc72f6c9e21049",
+   "note": "Grounds: 'has a 34 […]'. This is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 70–98 g",
+   "key_sha256": "6ee119e7d4ddeca7307f6633fd22d81d1b16e253b6d91bcf5fa0de2765ba35fe",
+   "note": "Grounds: 'weighs 70–98 […])'. The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Medium-sized and pied: black and white. Above, it is a glossy blue-black, with a large white patch on the shoulder; the lower belly and the feathers under the tail are scarlet.",
+   "key_sha256": "b71e857b15d79469af4f76e9fbde9c3d10a5555c5a7c8e12862383f8f2e64193",
+   "note": "Grounds: 'medium-sized woodpecker […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s nape, the back of the neck, has a patch of crimson; a female has none there and otherwise looks like him. On a young bird the top of the head is red.",
+   "key_sha256": "d16f9c0b3a0f88c75410d52c9316df7f1b9a180f0369f844c35682c41783644d",
+   "note": "Grounds: 'Males have a […]', and 'The crown of […]'. The line only leaves out the detail about young females.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is at home in woodland of many kinds: broadleaf, conifer or a mix of the two. It also lives in places that have been altered, such as olive groves, gardens and parks.",
+   "key_sha256": "f79d38653431fb2c3dcd2409502baf0c6b595ff67ec913ad5fe262e1af24ea8c",
+   "note": "Grounds: 'a wide variety […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "alt-eu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe: up to 2,000 m",
+   "key_sha256": "537078aa86f2b2b42b53302c810c05178714cebdd4b0d2e1a93350ff2e9dd098",
+   "note": "The ground says \"up to 2,000 […]\"; the line keeps the number, the unit and the \"up to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "alt-mar",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Morocco, up to: 2,200 m",
+   "key_sha256": "edf1ed606b998a32de0ec5396a4c2642fef3f013af53206f932609a9f1610fe6",
+   "note": "The ground gives \"2,200 m (7,200 […]\" under the same \"up to\"; the line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "alt-asia",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Central Asia, up to: 2,500 m",
+   "key_sha256": "f3ac0059d81194dd4d47c1f03a58953295f5a54bf918fc3b00d692eebbcfdb25",
+   "note": "The ground gives \"2,500 m (8,200 […]\" under the same \"up to\"; the line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats animals and plants alike. It digs the larvae of beetles out of trees and takes many other small creatures without backbones, among them spiders, ants and grown beetles.",
+   "key_sha256": "ce4f134b8dad4f42f4f9b3d35fd49346847fe7b6114454b20c02de09c5bc19c5",
+   "note": "\"Omnivorous\" is rendered as eating animals and plants, and \"many other invertebrates […]\" as small creatures without backbones; nothing is added.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may raid the nests of tits and other birds that breed in holes, taking eggs and chicks.",
+   "key_sha256": "426b652ca01392a5446e9d091c8402a9ca31db5d4b3e48f81c4bd2ddb5b9eadb",
+   "note": "The ground says \"other cavity-nesting […]\"; the line keeps the \"may\".",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep it chisels for larvae: up to 10 cm",
+   "key_sha256": "083198876fcd40f1adbdeeefc22d45077aada23faa7fd6c385c197c0bfca45fc",
+   "note": "The ground says \"chiselling holes up […]\"; the line keeps the number, the unit and the \"up to\".",
+   "rests_on": [
+    "wp:Feeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "tongue",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tongue can reach past the bill: 40 mm",
+   "key_sha256": "f5f34539bbf2349a77d21063fd84abdd65c46d8c29a54198375e2e7d3ea67a5e",
+   "note": "The ground says the tongue \"can extend to […]\"; the line's name says \"can reach past the bill\", so the \"can\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It chisels a hole to get at a larva and traps the soft insect with its tongue, which is covered in bristles and sticky spit. The tongue’s bone has long, bendy “horns” that wind round the skull and can slide forward; that is why it reaches so far.",
+   "key_sha256": "37452eee68d36ac5c490a2d43ca6708e83c43ee8c88d935ed0c2dba4d22ec3bc",
+   "note": "The ground says \"trapping the soft […]\". It also says the hyoid's \"long flexible 'horns […]\" are why it extends \"so far\".",
+   "rests_on": [
+    "wp:Feeding/p4/s1",
+    "wp:Feeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "4d9e0150ed07fcf23be24b6c6e28cae2a0ba7a8ae87bdf4ed275c92bc10acc54",
+   "note": "The ground says \"The typical clutch […]\". The line drops \"typical\" and so reads as a fixed span.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 10–12 days",
+   "key_sha256": "fda9e9ace39063736caceaef60ed4a56aa76da3fd530c1f574b756ecc4bd11fc",
+   "note": "The ground says the eggs are incubated \"for 10–12 […]\"; the line matches.",
+   "rests_on": [
+    "wp:Breeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: 20–23 days",
+   "key_sha256": "2e81db485e2c89ea9a42d90070ead372da857e701c0f1715becb9af133c22226",
+   "note": "\"The young fledge […].\" The figure, the unit and the span all match.",
+   "rests_on": [
+    "wp:Breeding/p5/s5"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The pair dig a new nest hole, normally in a tree, which may be living or dead; the male does most of the chiselling. The hole has no lining, though chips of wood from the digging may cover its floor.",
+   "key_sha256": "e532574d84a2980c3d1923e6dd4d8c976f22f84fa81860796af9d9b1fc0802fd",
+   "note": "Grounds: \"The pair excavate […]\" and \"the hole is […]… may cover the base\". The hedges \"normally\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "hole",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep the nest hole is: 25–35 cm",
+   "key_sha256": "6caaddf9e2f3cadb6e310c86212a556cd545b92f521e276206874a5351d3cb53",
+   "note": "\"The nest cavity […]… deep\". The figure is given as the cavity's depth, as the sentence says.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are glossy white. One measures 27 mm by 20 mm and weighs about 5.7 g.",
+   "key_sha256": "281f61264d29354a7161f5a6c25e33aa6b5def892ddd89a5b71258f1f4179b52",
+   "note": "\"glossy white eggs […]\". The sizes and the hedge \"about\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Much of its time goes on climbing trees, and its body is fitted for that. On each foot two toes point forward and two point back. Its stiff tail feathers prop it against the trunk.",
+   "key_sha256": "b188df7ec509efa1449872b51a41493451c37d732dc55f585f60e604d8658da1",
+   "note": "\"spends much of […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hammering makes great forces, which could harm the bird. A muscle braces the hinge between the skull and the upper half of the bill against the shock, and the outer layer of that upper half takes up much of the force. Narrow nostrils give protection from flying bits.",
+   "key_sha256": "c5d66c063336feaf1a84dc6f634f978a6fe6e6d8639b2e567d61eabc90409b2d",
+   "note": "\"potentially damaging\" becomes \"could harm\", with the hedge kept. The hinge is \"tensioned by a […]\", the outer layer \"absorbs much of […]\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2",
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "terr1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is strongly territorial. A territory is typically about 5 ha, kept all year round, and mainly the male defends it.",
+   "key_sha256": "b8ba096265961054fc9d61f4fa2ae63978aee08363f37f942748b0582ed1cc7f",
+   "note": "\"strongly territorial, typically […]\". The hedges \"typically\", \"about\" and \"mainly\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "roost1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By night, and sometimes by day, it roosts in old nest holes that other woodpeckers dug.",
+   "key_sha256": "3593c47999397e6d7940f9514a802f8d124db813a381d382668e20189c13e524",
+   "note": "\"roost at night […]\".",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a sharp “kik”. When disturbed, a bird may repeat it as a wooden rattle.",
+   "key_sha256": "32c6b458d31d20e277555ad258fbb04a169de379175dca58aa7e19a8a1e5703d",
+   "note": "\"a sharp kik […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "England, Wales and Scotland are each filled whole, though the book has the bird in the wooded parts of England, scarce in Wales and, in Scotland, only lately found breeding in the south-east. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "ae39cfc24b55e785cbe5c0be6bdb33d4a902f1bbe094a7c126c4558aee4a6ba7",
+   "note": "The descriptions of England, Wales and Scotland match the book's words. But the line says \"About this map\" lists the places the book names that are not drawn, and that list gives only the British Islands, the Færoes and Scandinavia. The book also names Heligoland (\"regularly visits Heligoland in autumn\"), which the map does not draw and the list leaves out, so the line claims a fuller list than the page shows.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "range2",
+    "habitat1",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs right across Europe and Asia, with Ireland at one end and Japan at the other, and in North Africa between Morocco and Tunisia. It is missing only where the land is too cold or too dry for the woods it needs.",
+   "key_sha256": "bf2f759417894b49a710f4535c76017b67e4f22bccf2c48c54730e4188ce2fad",
+   "note": "Matches \"ranges across Eurasia […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it stays all year where it lives. In the north of its range, though, big movements can happen when pine and spruce cones are short.",
+   "key_sha256": "d44d2f8e55e04bb005f9fe3c84c3793e13d35c57fd23d4ef35323487b99cc587",
+   "note": "\"Mostly\" keeps the hedge of \"mainly resident year-round\". \"Big movements can happen\" keeps \"sizeable movements can occur\", tied to cone shortages \"in the north […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds tend to wander from where they hatched: often as far away as 100 to 600 km, and now and then up to 3,000 km.",
+   "key_sha256": "3713c8b4592e8167e85739ab1fcee0861d1dbd58ee56b744675fcb65a4de5849",
+   "note": "\"Tendency to wander\", \"often as far […]\" and \"sometimes up to […]\" are kept with their hedges; \"now and then\" renders \"sometimes\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate puts the number of these woodpeckers at 73.7 to 110.3 million in all, 35% of them in Europe.",
+   "key_sha256": "c6e38818e40dba231585e3ae5f6ffb6474d97c0b065180d0cb28f7e2bc0973ed",
+   "note": "The line keeps \"is estimated at […]\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe its numbers have grown: forests were planted, which gives it places to breed, and there is more dead wood to be had. It gains, too, from being at ease in many kinds of woodland and close to people.",
+   "key_sha256": "2daf3c69e4473a3c552169070caac98aec909530dbf42f4eb867f9308607ccff",
+   "note": "This follows \"increased in Europe […]\". It also follows \"flexibility with regard […]\".",
+   "rests_on": [
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hard winters are a problem for it, and woodland broken into small pieces can cause trouble locally.",
+   "key_sha256": "cab32cafc80b5bbf206c8f7709bb416144ec3f944694f75c1f340d460d11a08a",
+   "note": "This matches \"Harsh winters are […].\"",
+   "rests_on": [
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oldest known age: over 11 years",
+   "key_sha256": "8e581656c1e0c3f5a7cf1624f4d3052ebe99a5e0cd4a019975494a7068f50c5e",
+   "note": "The source says \"the maximum known […]\". \"Over 11 years\" drops only \"just\" and claims no more.",
+   "rests_on": [
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even in the early 1900s people believed that this drumming might come from the voice. Only in 1943 was it proved at last to be purely mechanical: no voice is in it.",
+   "key_sha256": "c6b5df49dfe6af60a21c3d172ceb8dbee16705d03cdeefa85fcff469b83447ca",
+   "note": "This follows \"As late as […]\". \"No voice is in it\" only restates \"purely mechanical\".",
+   "rests_on": [
+    "wp:Voice/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ireland lost this woodpecker in the 1600s, when its forests were cut down. The bird has come back by itself: in 2007 nesting was first proved, in County Down, and by 2021 it had reached every county but Mayo.",
+   "key_sha256": "234d5b4a11cb47f4444b265efc6eacedb2b21781ece6ec9f3e4e6d5633b8805c",
+   "note": "The grounds say \"extirpated in Ireland […]\" \"due to deforestation\" and \"naturally recolonised\". They also give \"first proven nesting […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will hammer hard things on an “anvil”: above all the cones of larch, spruce and pine, but also nuts, fruit and insects with hard bodies.",
+   "key_sha256": "8f73d8a07ff7cb4f18aa59465209e477314f81ffa6a0e22afc94018711a30156",
+   "note": "This matches \"use an 'anvil […]\". \"Above all\" renders \"particularly\".",
+   "rests_on": [
+    "wp:Feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dendrocopos, the first half of its scientific name, is built from two Greek words: kopos means “striking” and dendron means “tree”. The second half, major, is from the Latin maior, “greater”.",
+   "key_sha256": "348361a7bac2e9652c7c339bdd57c6e03f42c0c43fb62089b4afea6d5ac42a7b",
+   "note": "The grounds give Dendrocopos as Greek dendron \"tree\" plus kopos \"striking\", and major as Latin maior \"greater\". The line says no more.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the bird in 1758 and called it Picus major. In 1816 Carl Ludwig Koch, a German naturalist, moved it to the genus it is in now.",
+   "key_sha256": "942e92f688100405a126fb5a3ca2252844fee033573cbbe4df73f00dbc95af6d",
+   "note": "The grounds give \"described by Carl […] … 1758 … Systema Naturae as […]\" and \"moved to its […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Heights above sea level. It is found from sea level up to the tree line.",
+   "key_sha256": "57e07185a204b93d69f125f123e9fb86862f2860087cc6fef6660cb1119c8c11",
+   "note": "\"It occurs from […]\" carries the line. The heights beside it (2,000 m, 2,200 m, 2,500 m) are the sentence's figures.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Insect larvae” and “ants” are Wikipedia’s words; “acorns” is an 1899 book’s.",
+   "key_sha256": "5be8778d506c85ed7f9772c1f53733229e7367d8b846881ddc2f74c14239b773",
+   "note": "\"insect larvae\" and \"ants\" stand in Wikipedia sentences. \"acorns\" stands in Saunders's 1899 Manual (\"nuts, acorns &c. are eaten\").",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Feeding/p1/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “nowhere in the British Islands can it be considered abundant”, and the map does not draw it: “the British Islands” is no one area of the map’s set, for the name holds several lands together; England, Wales and Scotland, which the book goes on to name, are drawn.",
+   "key_sha256": "44e4381badcd00a4f3674aa103eb06ce1c7ce2d0e6940b567eb118e95e9434ff",
+   "note": "The grounds give only the sentence \"nowhere in the British Islands can it be considered abundant\". That this name holds several lands is fair, but the claim that the book goes on to name England, Wales and Scotland and that these are drawn is not carried by this item's grounds.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has wandered to the Færoes”, and the map does not draw it: the book says the bird has wandered there, which the page takes for a straggler.",
+   "key_sha256": "12bf72593cc701c39dab1855398da3793c3d87a481753b79d7562dd9adb3b5f9",
+   "note": "\"This Woodpecker has wandered to the Færoes\" is wandering, which the page may take for a straggler, so the place is rightly not drawn.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Scandinavia, where it breeds up to 70° N. lat.”, and the map does not draw it: “Scandinavia” is no one area of the map’s set, for the name holds several lands together.",
+   "key_sha256": "1a1357ee778e00e5e3572a81ca9038c7ba21821fa55110e361f33c296d4a9b13",
+   "note": "The book's words are \"Scandinavia, where it breeds up to 70° N. lat.\". Scandinavia covers several lands, so it is no one area of the map's set.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the five lands marked “Wikipedia”. The first line below says far more than the map: only lands that a source names one by one are filled, not the rest of Europe, nor Asia as far as Japan.",
+   "key_sha256": "6a15e239b369638362d36235365f9dd91cd1daee95829b10188ea02806fb123d",
+   "note": "The map lists England, Wales, Scotland and the Canary Islands from the 1899 book, and five lands from Wikipedia (Ireland, Northern Ireland, Morocco, Algeria, Tunisia). The range line \"from Ireland to Japan\" does say far more than what is filled.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "range2",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “fairly distributed throughout the wooded portions of England”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "adfdc663484c35b0d85d39c5c58c303b39a8a05cf4f363c6191237b26f1a4944",
+   "note": "\"fairly distributed throughout the wooded portions of England\" says the bird is found in England. The book means only the wooded parts, which is no fault under the rule.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “scarce in Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b97eb13605c18ba56b8372474a9109d65549f92af0e3f34c7bd9018035f81b85",
+   "note": "\"scarce in Wales (where it is increasing in Brecon)\" says the bird is present, though scarce. That carries \"Lives\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Scotland, where it formerly nested up to the Moray basin, it has only recently been found breeding in the south-east”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9145464dc39634962e127f5bf569f497eb350733cde092b7bbae0f68572311ad",
+   "note": "The book says the bird \"has only recently been found breeding in the south-east\" of Scotland, so it is found there. It means only the south-east, which the rule allows. \"up to the Moray basin\" is a past limit, but it is not what carries the fill.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Canaries our northern form occurs”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a424c3cd9eedc0c854fa4f659ae3964423469b3a03d92d7439341d6b64c377db",
+   "note": "\"In the Canaries our northern form occurs\" names the Canaries as a place where the bird is found, which fits \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Ireland” and “Northern Ireland” are filled and listed under “Lives”, for these words of Wikipedia’s: “Ireland and Northern Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b4338d0688083c99abc980bc163206672162d1b3d1e52b04ced786609604a5df",
+   "note": "\"the populations in […]\" says the bird has populations in both lands, with no hedge. The sentence is about ancestry, but it still states the birds are present there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” is filled and listed under “Lives”, for these words of Wikipedia’s: “Morocco”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dce56e2deab0d39b461ca9ed66204e038a74b44edf2623ffe006ea4901f7345b",
+   "note": "\"In Morocco, D […]\" places the bird, a subspecies of it, in Morocco and breeding there. That carries \"Lives\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Algeria” and “Tunisia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Algeria and Tunisia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0c781e63511b1cb01e0adaf809eee66c29aeab8acb69324ea6ee89adae8efecc",
+   "note": "\"D. m. numidus […]\" places a subspecies of the bird in both lands, with no hedge.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f588bb2e32ad0f16c71a8b6f5fab660495c266cd61333a841b51dc774f46f998",
+   "note": "The sentence says \"classed as a […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ec2f80b5636511fe7c38bc0b339eff00fb00d561169c16ce29c83be382b6cb76",
+   "note": "The sentence says \"evaluated as a […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9c6b906bb05726c25b8d88d653cb33a5a28684d9c29fd06d26d04969f4e8917a",
+   "note": "The sentence speaks of extirpation in Ireland and recolonisation by 2007. It states no Red List status at all, so no other status and no newer year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The drummer",
+   "key_sha256": "cd11de7aff4dced9c9459bfb3264aa76569134350c071b34ca29c4b8f1ca9b39",
+   "note": "Every line under the title speaks of drumming: \"Drumming on dead […]\", \"Both sexes drum\", and the 1899 book's \"hammering with his bill\". The title claims nothing more.",
+   "rests_on": [
+    "wp:Voice/p1/s3",
+    "wp:Voice/p2/s2",
+    "wp:Voice/p2/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7c9a3f0a79d6b7a5d0be278c54802444edb08051296eb327545cc212ccbbb786",
+   "note": "\"20–24 cm […]\" is the length, and the row name \"Its length\" says just that.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "57d4c2cbe93acbd88259e1430693ff898f83c9fff96891dd701404e00102c91c",
+   "note": "The row stands over 34–39 cm, which the sentence calls the bird's \"34–39 cm […]\", so \"Its wings, spread\" names it rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0c6d42bad6be8bd416f1df8cc533c32c49c41c5c37e84925a7707db1bd42d649",
+   "note": "The title stands over length, wingspan, weight and plumage (\"pied black and […]\"). Size and look covers them and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The typical clutch.",
+   "key_sha256": "6187434bd481b97bbd0ad5fa25d674752648b9f96ac452521863cb4d2b760adc",
+   "note": "The sentence reads \"The typical clutch […]\", matching 4–6 eggs.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "855e4181f510316efea94c70e5a98c19b1ba737ed3322be7bc562a8c1908afa1",
+   "note": "The source is \"Howard Saunders, An Illustrated Manual of British Birds, 1899\", a book of 1899, and it says \"The 6–7 eggs\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "966023496fa5fdc0306fdc6b094625a901a6c7a436907e378e1aaacf7035a9da",
+   "note": "The figure comes from \"Wikidata's item of the bird (Q26209) says: egg incubation period: 15 day\".",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length",
+   "key_sha256": "f24f6a040045f6929ab1fa2afa8f8703cb638cb56ec4e849f65f0a3a24d10cd8",
+   "note": "The sentence reads \"An adult great […]\", so the row names the length rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5b27e739bf5e959f4d37d9b5a1afa798854b99c2c8451cc2c33915611d24fd52",
+   "note": "The title stands over climbing and its adaptations, territoriality, roosting, and the call (\"a sharp kik ... wooden rattling\"). Behaviour and voice covers these.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2",
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p2/s4",
+    "wp:Breeding/p1/s1",
+    "wp:Behaviour/p3/s1",
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The average life span is not known.",
+   "key_sha256": "fe03d1af675fc03496f73e8a4071e25a242df1bc16603da470b3860a61dccacd",
+   "note": "The sentence says \"The survival rates […]\".",
+   "rests_on": [
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "59f1527515c5031db798ca51152d24e418460ba39a622aa836a1ec3d4eb60836",
+   "note": "The title stands over the IUCN status \"least concern\", the population estimate, the trends and threats, and \"the maximum known […]\". Conservation and life span covers these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status/p1/s1",
+    "wp:Status/p2/s2",
+    "wp:Status/p2/s3",
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch, typically: 4–6 eggs",
+   "key_sha256": "ff1069f123d2ffe61b925797d779d5c2b14f0d31aa1d0b68366963daa0d6c04f",
+   "note": "\"The typical clutch […]\" carries \"typically: 4–6 eggs\", with the hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "England, Wales and Scotland are each filled whole, though the book has the bird in the wooded parts of England, scarce in Wales and, in Scotland, only lately found breeding in the south-east. Heligoland and the Shetlands and Orkneys, where the book also has it in autumn, are the names of no area of the map and are not drawn.",
+   "key_sha256": "2021383f9e4ebf6ea44834e4796bf1b52f89bccdc12b005054a276f5eb4e70ea",
+   "note": "The book's words do back the England, Wales and Scotland parts (\"wooded portions of England\", \"scarce in Wales\", \"only recently been found breeding in the south-east\") and the autumn records (\"occurs in autumn from the Shetlands and Orkneys\", \"visits Heligoland in autumn\"). But the grounds do not give the map's set of names, so \"the names of no area of the map\" cannot be checked. Also, the Shetlands and Orkneys lie within Scotland, which is filled whole, so saying they \"are not drawn\" can mislead.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "habitat3",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “nowhere in the British Islands can it be considered abundant”, and the map does not draw it: “the British Islands” is no one area of the map’s set, for the name holds several lands together.",
+   "key_sha256": "dcde5ccadc90726d3b488a10758337b4bf489521f532ef24a2336b2c64dbe10c",
+   "note": "The book says \"nowhere in the British Islands can it be considered abundant\", and the map lists that phrase as named but not drawn. \"The British Islands\" covers several lands of the map at once, so it is no single area.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "c9a275a910c1cc0150a5e4762773f31ca3ee5f7cab68d06b8e21096b630fb165",
+   "note": "The quoted words come from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 276, which is a book of 1899.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "England, Wales and Scotland are each filled whole, though the book has the bird in the wooded parts of England, scarce in Wales and, in Scotland, only lately found breeding in the south-east.",
+   "key_sha256": "3bc215872a74face7545bb9125a609577c8ecf7c9cf91400228d5fc6ee0be80f",
+   "note": "The book gives \"fairly distributed throughout the wooded portions of England\", \"scarce in Wales\" and in Scotland \"has only recently been found breeding in the south-east\". The map lists England, Wales and Scotland as filled under Lives, so the line matches its grounds.",
+   "rests_on": [
+    "habitat2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “regularly visits Heligoland in autumn”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "866fa1eef1d27cdaf9b6e33b7856dab6d7e34ae4b3622d4f97fc2fa22a00000d",
+   "note": "The grounds confirm that Heligoland is \"Named in the book, not drawn\". The fixed set of map areas is not among the grounds, so the reason given (\"no area of the map's set has that name\") cannot be checked.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the five lands marked “Wikipedia”. The first line below says far more than the map: only lands that a source names one by one are filled, not the rest of Europe, nor Asia as far as Japan.",
+   "key_sha256": "515d1db8876ab12f2b14f993970a7e523ff28186c3b2d700ebd7ab5c81fe0ee1",
+   "note": "Ireland, Northern Ireland, Morocco, Algeria and Tunisia are the five lands cited to Wikipedia, and the rest come from the 1899 book. The range line (\"right across Europe and Asia, with Ireland at one end and Japan at the other\") does claim more than the map's list of lands named one by one.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "range2",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "882f469e89b62da3b279c38cec34f83ad4d3108aa14c548b8f42854918ba3cae",
+   "note": "The section covers climbing and its adaptations, the shock of hammering, roosting in old nest holes, and the call (\"sharp kik\", \"wooden rattling\"). These are behaviour and voice, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2",
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p2/s4",
+    "wp:Behaviour/p3/s1",
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “regularly visits Heligoland in autumn”, and the map does not draw it: the book has the bird there as a regular visitor in autumn, doubtless on its migration: a place it passes through, not one where it stays.",
+   "key_sha256": "3cec338269643b401e98acb6eedea59e87265c8d183f79380b0fffb56214a4b4",
+   "note": "The book says the bird \"regularly visits Heligoland in autumn; doubtless on its migration from Scandinavia\". That carries a regular autumn visitor on migration, and \"a place it passes through, not one where it stays\" is a fair plain reading of \"visits ... on its migration\". The book is Saunders, 1899, and the line names no year.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "which",
+   "kind": "say",
+   "round": "616",
+   "verdict": "true",
+   "line": "England, Wales and Scotland are each filled whole, though the book has the bird in the wooded parts of England, scarce in Wales and, in Scotland, only lately found breeding in the south-east. For the book’s “Scandinavia” Norway and Sweden are filled, each whole, though the book has the bird breed there only up to 70° N.",
+   "key_sha256": "7b555949d718f36aeabecf80824a8392feded9c9e3735a9a8eb46b48ddda29ed",
+   "note": "The line matches the book's words: \"fairly distributed throughout the wooded portions of England\", \"scarce in Wales\", Scotland \"only recently been found breeding in the south-east\", and \"Scandinavia, where it breeds up to 70° N. lat.\" It also states the whole-area fills the legend gives.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "616",
+   "verdict": "true",
+   "line": "The book names “nowhere in the British Islands can it be considered abundant”, and the map does not draw it: the book says here only that the bird is abundant nowhere in these islands; where in them it lives it tells land by land, and those lands are filled.",
+   "key_sha256": "a6ab4dc88509281acb6126bb9212bd0ee952553505866ce84d5695e37993bf1f",
+   "note": "The book says \"nowhere in the British Islands can it be considered abundant\", which is a statement of abundance, not of place. The note reads it so, and says correctly that England, Wales and Scotland are filled separately.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "616",
+   "verdict": "true",
+   "line": "The book names “up to 70° N. lat.”, and the map does not draw it: a limit (“up to”): how far north in Scandinavia the book has the bird breed.",
+   "key_sha256": "28287d063055c8ab00a8c3a982b3f932efe33d55497c906880d4c18aa8e2381a",
+   "note": "\"Scandinavia, where it breeds up to 70° N. lat.\" is a northern limit on breeding in Scandinavia, as the note says.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "616",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the five lands marked “Wikipedia”. The first line below says far more than the map: only lands that a source names are filled, not the rest of Europe, nor Asia as far as Japan.",
+   "key_sha256": "9f6be87c3558f118782787dfe1a57e17e264392420e04bc4349110fa22f39020",
+   "note": "The legend marks exactly five lands as Wikipedia's (Ireland, Northern Ireland, Morocco, Algeria, Tunisia) and the rest from the 1899 book. The range sentence \"across Eurasia from […]\" does say far more than the filled lands.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "range2",
+    "habitat4",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "616",
+   "verdict": "true",
+   "line": "On the map the area “Norway” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Scandinavia, where it breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ccf5060e601d0fa9ac7d47d62cae2aad8d164632f3709b09bf8f80acb34a6984",
+   "note": "The book says \"Scandinavia, where it breeds up to 70° N. lat.\". Scandinavia is a wider name that takes in all of Norway, and the book says the bird breeds there. The book's own limit of 70° N leaves out the far north of Norway, which the rule allows.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "616",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Scandinavia, where it breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d6b600d2d39f8e1b7b4eb0f2da28009536ec00e0ed5072f0212796821066631c",
+   "note": "The book says \"Scandinavia, where it breeds up to 70° N. lat.\", and Sweden lies wholly within Scandinavia. The legend's word Breeds matches the book's \"breeds\".",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "which",
+   "kind": "say",
+   "round": "618",
+   "verdict": "true",
+   "line": "England, Wales and Scotland are each filled whole, though the book has the bird in the wooded parts of England, scarce in Wales and, in Scotland, only lately found breeding in the south-east. For the book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole, though the book has the bird breed there only up to 70° N.",
+   "key_sha256": "1df654aeee8635971404e1dd670fee959dd38e8b7b5e7e232f704d973258b17b",
+   "note": "The line matches the book: \"fairly distributed throughout the wooded portions of England\", \"scarce in Wales\", Scotland \"only recently been found breeding in the south-east\" and \"Scandinavia, where it breeds up to 70° N. lat.\" It also matches the legend: England, Wales and Scotland under Lives, Norway (main part) and Sweden under Breeds.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "618",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the five lands marked “Wikipedia”. The first line below says far more than the map: only lands that a source names are filled, not the rest of Europe, nor Asia as far as Japan.",
+   "key_sha256": "247c0ada2514e1a5aa1d87edda361effca6bcc4e4972f0ee69cf10807d41075a",
+   "note": "The legend marks exactly five lands as Wikipedia's (Ireland, Northern Ireland, Morocco, Algeria, Tunisia) and the rest come from Saunders 1899. The first line's \"right across Europe and Asia, with Ireland at one end and Japan at the other\" covers far more than the filled lands.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "range2",
+    "habitat4",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "618",
+   "verdict": "doubt",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Scandinavia, where it breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "414a135ee3b8b2c275ade2bdc8502cce78a07a2cb0d6f1d41995a2af521f613e",
+   "note": "The book says \"Scandinavia, where it breeds up to 70° N. lat.\", which supports Breeds. But \"Scandinavia\" is a region spanning several lands, not a name or an older or shorter name of Norway itself, so it is unclear that the words name this area; that the book means only the part up to 70° N is no fault under the rule.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map5w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "the book says “where it breeds”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "key_sha256": "0f1f5e32bc2190ee109aa04cedb617be67f6209006a949ecb28bb7a384f4066e",
+   "note": "The book's words are \"from Scandinavia, where it breeds up to 70° N. lat.\", so it does say \"where it breeds\". The ruling of 7 Dec 2026 is not among the grounds and is taken as the item gives it.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Scandinavia, where it breeds”. The legend’s word rests on: the book says “where it breeds”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "310e66033e8e47fba45c287bd3b5969328c59c7e3b58e2e07d58da66af80da7b",
+   "note": "\"Scandinavia, where it breeds up to 70° N. lat.\" says the bird nests in Scandinavia, and by the ruling a book's \"Scandinavia\" fills the main part of Norway. The \"up to 70° N\" limit means the book may cover only part of Norway, which is no fault under the rule.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Scandinavia, where it breeds”. The legend’s word rests on: the book says “where it breeds”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fe6cd75e6b65172138dd596d19dd62d856c810e6cc247f9e33e917e2b74c4282",
+   "note": "\"Scandinavia, where it breeds\" says the bird nests there, and by the ruling a book's \"Scandinavia\" fills Sweden whole. Breeds matches the legend's word.",
+   "rests_on": [
+    "habitat4"
+   ]
+  }
+ ]
+}

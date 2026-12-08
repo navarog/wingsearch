@@ -1,0 +1,689 @@
+{
+ "bird": "Baeolophus bicolor",
+ "slug": "tufted-titmouse",
+ "name": "Tufted Titmouse",
+ "sources": {
+  "wikipedia": "Tufted_titmouse",
+  "wikidata": "Q738534"
+ },
+ "why": [
+  "The lead is the bird at the feeder: Wikipedia’s article comes back to feeders in five sentences (it is a regular guest, it carries off a single seed, it hides seeds, feeders helped it spread). A child can watch that from a window.",
+  "The article is short (35 sentences), so the page is small, and it has no picture: the packet names no figure of the 1903 book. The figures are few and plain (eggs, days, years); the days and the years are drawn on rulers. Habitat was one sentence and stands with Range under “Where it lives”; the life span stands under Conservation, which is titled for it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "One seed at a time",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small songbird is a regular guest at bird feeders. Each time it comes, it takes one seed.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Behavior_and_ecology/p1/s3",
+       "wp:Diet/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its usual way: from a hiding place it looks the feeder over, flies in for a seed, and goes back under cover to eat it.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Caching, which is hiding food away for later, is also very common.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In fall and winter it hoards food. The seeds from a feeder are stored no farther than 130 feet from it.",
+      "on": [
+       "wp:Diet/p1/s4",
+       "wp:Diet/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a small bird, gray above and white in front, with rust-coloured flanks. Its head carries a tufted gray crest, and its forehead is black.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book: the sides of the head and all the under parts are dull whitish, with a wash of chestnut-brown on the sides; a black frontlet sits at the base of the crest.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird has far less black on its forehead, so that it may be mistaken for an oak titmouse. But the two kinds do not live in the same regions.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Females tend to be smaller than males.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "A 1903 book gives two measures of the bird, its length and its extent, and names no unit beside them.",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "size1q",
+      "quote": "size2"
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behavior_and_ecology/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Behavior_and_ecology/p1/s1",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Counted over a whole year, insects make up nearly two-thirds of what it eats.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In summer, caterpillars are a large share of its food, and an essential one.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It picks its food off the ground and off the branches of trees. It often eats small fruits, seeds, nuts and berries of many kinds, as well as insects and other invertebrates.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Of nuts and seeds, it likes sunflower seeds above all. It eats peanuts and suet too.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, on average",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–7",
+        "unit": "eggs",
+        "as": "five to seven eggs",
+        "on": [
+         "wp:Breeding_and_nesting/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 6 or 8",
+         "to": "eggs 6 or 8"
+        }
+       }
+      },
+      {
+       "kicker": "Weight at birth",
+       "stat": {
+        "id": "hatch-w",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "12–14",
+         "unit": "days",
+         "as": "12–14 days",
+         "on": [
+          "wp:Breeding_and_nesting/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Days as nestlings",
+        "other": true,
+        "stat": {
+         "id": "nestling",
+         "fig": "15–16",
+         "unit": "days",
+         "as": "15–16 days",
+         "on": [
+          "wp:Breeding_and_nesting/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest-wp",
+      "say": "Its nest is in a tree hole: a natural hollow, a nest box made by people, or sometimes an old nest of a woodpecker’s.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white or cream in colour, spotted brownish or purplish, and less than 2.5 centimetres long.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Voice and company",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "Its song is a whistle that people usually put into words as “peter-peter-peter”. There are about 20 notable ways in which the song can change.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "song-book",
+      "say": "A 1903 book calls it a hardy, sprightly bird, fond of repeating its loud, ringing “peto, peto”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It uses its voice a great deal, and it reacts when it hears other birds sounding agitated.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flock1",
+      "say": "It readily gathers in small flocks. When they look for food, these flocks often keep company with other passerine birds, chickadees among them.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fam1",
+      "say": "The young often remain with father and mother in winter, and even after their first year of life. Many birds do not.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "fam1b",
+      "say": "Sometimes one of last year’s young helps its parents to bring up the young of the year after.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habitat1",
+       "from": "resident",
+       "to": "resident"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "scarcely N. to New England",
+       "to": "scarcely N. to New England"
+      },
+      "why": "a limit (“N. to”): the book says how far north it goes, and that it hardly goes so far; and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "rather southerly",
+       "to": "rather southerly"
+      },
+      "why": "a direction, not a land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii. “All year” is drawn because the book calls the bird resident. New England, which the book names as a northern limit that the bird scarcely reaches, is not drawn as a place of its own.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-ON",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Ontario"
+     }
+    },
+    {
+     "area": "CA-QC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Quebec"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States, without Alaska and Hawaii, are filled from a 1903 book, whole though the book says “Eastern”. Ontario and Quebec are filled, each whole, for a sentence of Wikipedia’s. That is more land than the first line below names: the east of North America.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to the east of North America, and it does not migrate.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its first home was the basins of the Ohio and Mississippi rivers. Bird feeders, among other causes, have made it spread: it now holds more ground in the United States and reaches into Canada, in Ontario and Quebec.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Its range has been growing northward, in the 20th century’s second half and on into the 21st.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its habitat: woods, deciduous or mixed, and also shrubland, parks and gardens.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A 1903 book calls it abundant in woodland and shrubbery.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Assessed for the Red List since 1988, it has every time been put in Least Concern, or in the rank equal to it.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "From 1966 until 2015 its numbers all through the north-east of the United States went up by over 1.5% a year.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An estimate puts the breeding birds of today at around 8 million.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its life span",
+        "stat": {
+         "id": "life",
+         "fig": "2.1",
+         "unit": "years",
+         "as": "roughly 2.1 years",
+         "q": "about",
+         "on": [
+          "wp:Breeding_and_nesting/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "It can live",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "10",
+         "unit": "years",
+         "as": "more than 10 years",
+         "q": "over",
+         "on": [
+          "wp:Breeding_and_nesting/p2/s1"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "To line its nest with something soft, it sometimes plucks hair from a living mammal.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The habit has a name of its own: kleptotrichy.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "If it finds the cast-off skin of a snake, it may work pieces of it into its nest.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A small flock of tufted titmice has names of its own: a troupe, or a banditry.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Tits and chickadees are its family, the Paridae.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "From the middle and south of Texas southward lives the black-crested titmouse. It was first counted as a subspecies of this bird; now it is held to be a species apart, Baeolophus atricristatus.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Tufted and black-crested titmice now and then breed with each other, but only in a very narrow zone, owing to differences in their genes.",
+      "on": [
+       "wp:Breeding_and_nesting/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book’s heading names the bird “Tufted Titmouse. Peto.” and explains bicolor from Latin: bis, twice; color, color.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book: the Eastern United States, rather southerly, scarcely north to New England; a resident.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page passed 60 statements; the map’s legend and the line under it already give these words of the book"
+  },
+  {
+   "say": "A 1903 book says of the nest only that it is in holes.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page passed 60 statements; the article’s line and the card say as much, and the book’s eggs stand under the clutch"
+  },
+  {
+   "say": "The card prints a wingspan of 25 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "a page shows the card’s nest type alone, named as the card’s"
+  },
+  {
+   "say": "A 1903 book points to a picture of the bird, its Fig. 128.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the packet sets no figure for this bird, so the page has no picture and does not speak of one"
+  },
+  {
+   "say": "A 1903 book gives the name as L. bicolor, with a genus that the page’s sources do not spell out.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the letter L. is not explained in the heading; the page tells only what the heading says of the word bicolor"
+  },
+  {
+   "say": "Wikidata has a range map image for the bird.",
+   "on": [
+    "wd:P181"
+   ],
+   "why": "no source of its own, and a page reads nothing from a map of someone else’s"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the bird’s weight as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Tufted titmouse”, the revision of 18 November 2026: a list under the heading “Description” has a line for the weight; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q738534, as it stood on 15 November 2026: its one mass is marked as a birth weight, and is shown as that under Nesting. Coues, 1903, vol. 1, p. 268: none.",
+   "stands": true
+  },
+  {
+   "id": "nf-wingspan",
+   "what": "wingspan",
+   "none": "its wingspan as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Tufted titmouse”, the revision of 18 November 2026: a list under the heading “Description” has a line for the wingspan; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q738534, as it stood on 15 November 2026: no wingspan. Coues, 1903, vol. 1, p. 268: an “extent” without a unit, shown under Size and look in the book’s own words.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The size: the article gives the bird’s length, weight and wingspan only as three lines of a list under Description, after a one-word sentence that heads them. A page cites sentences alone, so none of the three is a figure here; two notes in the sources say so for the weight and the wingspan. The length has no kind of note and is told here: it stands in that list too.",
+  "The 1903 book’s measures (a length and an extent) stand in a passage that names no unit, so they are shown in the book’s own words and are no figures and no rows of a ruler. The page says that the passage names no unit; it does not guess one.",
+  "The clutch: the article gives an average of five to seven, the 1903 book 6 or 8. Both are shown. The name over the figure carries the article’s “average”, which is no hedge the generator knows.",
+  "Wikidata’s only mass is 1.9 gram, marked as a birth weight (its source is a paper on body sizes of birds). It is shown under Nesting as the weight at birth and named as Wikidata’s; it is not the weight of a grown bird.",
+  "The life span: the article gives roughly 2.1 years and does not say whether that is a mean. The ruler names the row plainly and adds nothing.",
+  "How far from the feeder the seeds are stored (130 feet at most): the sentence gives feet alone, so the figure stands in a line, in feet, and not as a figure (a request is written). The page does not turn it into metres.",
+  "The egg’s length: the sentence gives an inch and, in brackets, centimetres, with its hedge before the inch; that is too long for a figure’s own words, so the length stands in a line.",
+  "The voice: the article writes the song as a three-fold “peter”, the 1903 book hears a loud ringing “peto, peto” and does not say whether that is song or call. Both are shown, each as its source’s.",
+  "The place wp:Breeding_and_nesting/p1/s1 holds two sentences of the article that the pinned text runs together without a space (the tree hole, and the lining with hair). The nest line and the first fun fact both rest on that one place.",
+  "The map, the book: “Eastern U. S.” fills the main part of the United States whole, as “All year” for the book’s “resident”. New England is a limit the book says the bird scarcely reaches; it is not drawn, and it lies inside the filled land.",
+  "The map, the article: Ontario and Quebec are filled as “Lives” (clause “named”) for the sentence that has the bird’s territory stretch into them; they join the filled United States. The basins of the Ohio and the Mississippi are rivers’ country, not the two states of those names, and are not filled by themselves. Texas is named in a sentence about another bird, the black-crested titmouse, and is no place of this one. The north-east of the United States, named in the sentence on the bird’s numbers, lies inside the book’s fill.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s one sentence on the status gives the same rank and a year, 1988, since when the bird has been assessed; it is shown beside the status.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "The page uses nearly every sentence of this short article, each in the site’s own words; no candidates were cut for length."
+ ],
+ "status_read": []
+}

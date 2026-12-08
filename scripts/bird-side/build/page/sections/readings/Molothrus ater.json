@@ -1,0 +1,914 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Molothrus ater",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird builds no nest. Its eggs are laid in nests made by other small perching birds, particularly by those whose nests are shaped like a cup.",
+   "key_sha256": "21c70cb5ca8c5ec2a1106d5d8f51daa9a2d954f7c33289f39153c4791e8288f7",
+   "note": "Coues says \"it builds no nest\". Wikipedia says it \"lays its […]\".",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds that own the nest feed the young cowbird, at the cost of their own young.",
+   "key_sha256": "0bf2c9f1f92c4285dc723022bd464dc558ca6c30c38c8bcd1a06ececd78ed38f",
+   "note": "The ground says \"fed by the […]\".",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s4"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "hosts",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "At least this many kinds of bird have had its eggs in their nests: 220 species",
+   "key_sha256": "d8fdbc3254872b3cff0e5aa5095eb2b0e0d4a1119883b93d310e3435712985f2",
+   "note": "The ground says \"documented in nests […]\", and the line keeps \"at least\".",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "raised",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kinds of bird known to have brought up young cowbirds: over 140 species",
+   "key_sha256": "5c967c54f467c671cc39836aceb1e704c7ae2ea3f51ff72268eb21a7a106c2e8",
+   "note": "The ground says \"More than 140 […]\", and \"over 140\" matches.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book likens it to the European Cuckoo: it lays its eggs “by stealth” in the nests of various other birds, especially warblers, vireos and sparrows.",
+   "key_sha256": "d6534becee29e9663877ff5e13a2ce678abcd11c82fa2ff8d59ecf57951c6c87",
+   "note": "The grounds show Coues, Key to North American Birds, 1903, which reads \"Like the European Cuckoo... laying its eggs by stealth in nests of various other birds, especially Warblers, Vireos, and Sparrows\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By then, the book says, the list of birds whose nests had held a cowbird’s egg stood at about 100: “there seems to be really little choice”.",
+   "key_sha256": "aa48190f1ba142c08b4aae857794f938b72ddf3cf353fce8347fe38d32d6d5d8",
+   "note": "The book says the list \"is now about 100\", which the line renders as \"by then\", and the line quotes \"there seems to be really little choice\" correctly.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 16–22 cm",
+   "key_sha256": "9596eb9b578c767517bc00ff3bd9c886dff298b88554fe430d2c196aecfb5e8e",
+   "note": "The ground says \"Their total length […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, on average: 36 cm",
+   "key_sha256": "fdd8cace360f0a7c32a3ad26098c162083281bf6454b6f527bb19dd1d89d0d51",
+   "note": "The ground says \"the average wingspan […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 30–60 g",
+   "key_sha256": "e705096f918c26e8038819093ec760135c8c6729e158900eade6fbea6056e541",
+   "note": "The ground says \"Body mass can […]\", and the line gives the same span.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 38.8 g",
+   "key_sha256": "87e645dce03f48e5c2dbbf4f2a7b76ef8c44bb9a8d3492ce812bc62a67c66621",
+   "note": "The ground says \"females averaging 38.8 g\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 49 g",
+   "key_sha256": "8e37004f8d382d910c068e618795f5f468e6496e168a22a13c2abc1b70e0d03b",
+   "note": "The ground gives \"the males' average […]\". The number, the unit and the name all match.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male is black with an iridescent shine, and his head is brown.",
+   "key_sha256": "16f83ba8d958f16fca5b3aa46c3ec3544d27092481825d781b4abb1929bc885d",
+   "note": "The ground says \"The adult male […].\" The line says no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the grown male a lustrous green-black, iridescent with steel-blue, purple and violet.",
+   "key_sha256": "75b05c0c74aad779aff48235ac7dc6e202263fa8dc3e01701c8dd56e1bc169fb",
+   "note": "Coues, Key to North American Birds, 1903, says \"Adult ♂: Lustrous green-black, with steel-blue, purple, and violet iridescence.\" The source kind and the year are right.",
+   "rests_on": [
+    "male"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown female is a little smaller, and dull grey. Her throat is pale, and her underparts have very fine streaks.",
+   "key_sha256": "5724ca81dbd45644b5b915b4a611819cc42150560550fd5604a26664b119a24a",
+   "note": "The ground says \"slightly smaller and […].\" The line keeps all of this.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cowbird is an icterid, and typical of one in its general shape. A head and beak like a finch’s, and its smaller size, set it apart.",
+   "key_sha256": "f220042ce0ceaa43152e4583d6fa9a5f8bed06a653771d0dc2b1c7d3c6c0bbcd",
+   "note": "The ground says \"typical for an […].\" The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in open country, or in country that is half open.",
+   "key_sha256": "1f61996f94441647c62d75257c69f14064945acf4dd5a2a00ec125c226544091",
+   "note": "The ground says \"lives in open […]\". \"Half open\" is a plain word for semiopen.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People commonly see it at bird feeders in the suburbs.",
+   "key_sha256": "71c5a119ff83cdfa44d8c904d62129a918ec8d4b2f4ef4195c1279b6b389ac40",
+   "note": "The ground says \"They are commonly […].\" The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As people cleared forested land, cowbirds grew in number and their range grew too.",
+   "key_sha256": "6050fbdfe50228b4abc46d51ec0071ea3caab00d0a09b79396d7133715d3bcaf",
+   "note": "The ground says \"The population and range ... expanded with the […].\" The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds and insects are its main food. Berries it eats rarely.",
+   "key_sha256": "6192ed4e7aa225bf8f1431543811131e93eb6cc857aef57af1ee2fbe332e60a0",
+   "note": "The ground says \"They mainly eat […].\" Both hedges, \"mainly\" and \"rarely\", are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food on the ground. Often it follows grazing animals, horses and cattle for example, and catches the insects that the big animals stir up.",
+   "key_sha256": "3b118e518b4b068a4865f54bf361ca78695035f739d7798235262860a6c294c7",
+   "note": "The ground says \"forage on the […].\" The hedge \"often\" and the examples are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before settlers came from Europe, it was herds of bison that cowbirds followed across the prairies.",
+   "key_sha256": "c77b6df9316e75c89cad736c2533914319a9fd6a1f8d4080b6e615fedb9a621b",
+   "note": "Grounds: \"Before European settlement […].\" The line restates this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The number of bison fell dramatically, but the cowbird was able to adapt: it gained from the new grazing animals that settlers brought in across North America.",
+   "key_sha256": "97558d934fd662e0ff77fd44b485fbd479f4c4b0515a979c8c27b62d1def6579",
+   "note": "Grounds: \"population of bison […].\" The line leaves out \"in the 20th century\", which is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "season",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs from one female in one season: up to 40 eggs",
+   "key_sha256": "2f3ac89cd394ea3ae6d8251139edf56ba26171b8a4b071f08efa104c5770daa3",
+   "note": "Grounds: \"females can lay […].\" The figure and its \"up to\" are kept, and the name fits.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "catbird",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How often grey catbirds reject its eggs, in experiments: over 95%",
+   "key_sha256": "bb1723f34b1d9e7d02ef1d8ec27653f4a67b9b226ec34f788b9097750559a7d6",
+   "note": "Grounds: \"Experiments with grey catbirds... rejects cowbird eggs […].\" \"Over 95%\" matches.",
+   "rests_on": [
+    "wp:Host_response/p2/s6"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: most often one cowbird egg lies in a nest, but sometimes 2, 3 and even 4 are found.",
+   "key_sha256": "4c854e625575daadbd816f3aa8f67e661f266f1151b747e5bcc37035f96f5506",
+   "note": "Grounds: \"Egg usually single; sometimes 2, 3, and even 4 are found in a nest\", from Coues, 1903, a book. The hedges are kept and the source is rightly named.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs, in the 1903 book: white or whitish, fully speckled and dashed with browns and neutral tints, in patterns that vary a great deal.",
+   "key_sha256": "c2bd8a28122adc4b95252ea55b1975dedcc7172a95e127b4f198858d51ff5f9c",
+   "note": "Grounds: \"white or whitish, fully speckled and dashed with browns and neutral tints, in very variable details of pattern\" (Coues 1903). The line matches.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book: the egg hatches sooner than the eggs of most birds, and that is plainly a further advantage.",
+   "key_sha256": "95657efd721564c3b9432cee2aac71167922f8c82c6356e558d109a7d2b898b8",
+   "note": "Grounds: \"hatches in 10 or 11 days, and thus sooner than that of most birds; this obviously confers additional advantage\" (same 1903 book). The line drops the day count, which is no fault.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "host1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes the birds whose nest it is notice the cowbird’s egg. What they do then differs from one kind to the next.",
+   "key_sha256": "234caad8f0500ea493af002d66c94b39493961d3352c6d52a1c17c967ab914d9",
+   "note": "Grounds: \"Host species sometimes […].\" The \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Host_response/p2/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "host1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue-grey gnatcatcher abandons its nest, and so loses its own eggs too. The American yellow warbler buries the egg beneath material of the nest, and there it perishes. The brown thrasher throws the egg out of the nest.",
+   "key_sha256": "7227104cd17731d12d78ede5b08c8ec4a83f24603c429e9fe0ea21448d7cb79c",
+   "note": "Grounds: the gnatcatcher \"abandon their […]\"; the yellow warbler \"bury […]\"; the thrasher \"physically ejects […]\". Each is matched.",
+   "rests_on": [
+    "wp:Host_response/p2/s3",
+    "wp:Host_response/p2/s4",
+    "wp:Host_response/p2/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cowbirds seem to come back from time to time to check on the eggs and young they have left.",
+   "key_sha256": "14ae698e4b90e8f5a1fdfa742e9dd084777d386da2a2e25591d441e15455bf1c",
+   "note": "Grounds: \"seem to periodically […].\" The hedge \"seem\" is kept, and \"from time to time\" renders \"periodically\".",
+   "rests_on": [
+    "wp:Parasite_response/p2/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If their egg has been taken out, they may strike back: this has been named “mafia behavior”.",
+   "key_sha256": "f2cc509a245b9b628bbe5282b308890164c74016900ce958e76e49272e37e322",
+   "note": "The line's \"may strike back\" and \"named 'mafia behavior'\" match \"may trigger a […]'\", and the hedge is kept.",
+   "rests_on": [
+    "wp:Parasite_response/p2/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cowbirds also destroyed nests, which forced the owners to build new ones: a kind of “farming behavior”.",
+   "key_sha256": "31a6bae27d20abb8742365c0d32a0fed5ce412895fd24bbd57c4368221eee250",
+   "note": "The line follows \"destroyed nests in […]\".",
+   "rests_on": [
+    "wp:Parasite_response/p2/s4"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "mafia",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "After its egg was taken out, it came back and ransacked the nest (one study): 56%",
+   "key_sha256": "30a5fd898ab5916e0d19e6a0504102b279167e9fe1318d246ec40948539f1a3b",
+   "note": "\"returned to ransack […] figure, the study hedge and what it measures agree; the range of host species is only left out.",
+   "rests_on": [
+    "wp:Parasite_response/p2/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "farm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How often it then laid in the newly built nests: 85%",
+   "key_sha256": "a2b1048d388d1ff76b9b540250da9dffde980be6dbac2100d20033afdede54af",
+   "note": "\"laid their eggs […]\" matches the name and the figure.",
+   "rests_on": [
+    "wp:Parasite_response/p2/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often travels in flocks. Some flocks are mixed: red-winged blackbirds join in (in spring particularly), or bobolinks (in fall particularly), and also European starlings or common grackles.",
+   "key_sha256": "9915332978220f5da86df801781b3aabebe64b9e0a17febc0acd348c2f897ccf",
+   "note": "\"often travels in […]\". \"Some flocks are mixed\" keeps the hedge, and the seasons are given correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book says “Temperate N. Am.”: the temperate part of North America. For those words the map fills the continent whole, from Greenland to Panama and the islands of the Caribbean, which is far more land than the book means. Mexico is filled whole as a winter land.",
+   "key_sha256": "0fcf995e1a9e3e17015f232aba1a3130ebe2d3e8997aeaf6399ad160bd7d4692",
+   "note": "The grounds give only \"Lives: North America\" and a picture box of 177° W to 2° W, 86° N to 1° N. They do not name Greenland, Panama or the Caribbean islands, so it is unclear whether those lands are filled. Mexico as the winter fill is carried by \"Winters: ... Mexico\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is native to North America, in its temperate and its subtropical parts.",
+   "key_sha256": "f07856fc27a8533f894263e7142bf02f071b71b79671fa84b987ea3837f71d35",
+   "note": "The line matches \"native to temperate […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the south of its range it stays all year. Northern birds spend the winter in Mexico and the south of the United States, and go back to their summer homes around March or April.",
+   "key_sha256": "826b4d67eaf86da2e38280ebab0d9d0519d68d6b92421d11f2ed214a4651dc10",
+   "note": "The line matches \"permanent resident in […] ... around March or April\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its range as temperate North America, going south in winter through Mexico, and calls it migratory and abundant.",
+   "key_sha256": "8bb2bdba6d893f2ddc2d470dc1d43da1af9b4462e40bf65fe33e43b7e74e804b",
+   "note": "Coues, Key to North American Birds, 1903, is a book of 1903. The line matches \"Temperate N. Am., S. in winter through Mexico; migratory, abundant\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because its range has spread and because of its parasitic ways, the cowbird is often looked on as a pest.",
+   "key_sha256": "58a76557967e516dff97fa2933d19e5214309f895530708a9fe8cf0521505405",
+   "note": "The line matches \"With the expansion […]\", and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes people run programmes to control cowbirds. Their aim is to protect the species that the cowbird’s way of breeding harms.",
+   "key_sha256": "b361737f4f1b8865ff5d25c15f2ea3dfbf56595b47abcb39fb108994f9b1e2be",
+   "note": "The line keeps 'sometimes' from 'People sometimes engage […]', and the stated aim matches 'protecting species negatively […]'.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cowbirds have a kind of password. A cowbird’s brain is wired to answer the calls of other cowbirds, and this lets the young find cowbird flocks and join them.",
+   "key_sha256": "4df76fb6183bf146bd8586b8b26cec88b73723ab47e92e8805f1786cbc87af6b",
+   "note": "'A kind of password' rests on 'serve as a […]'. The rest matches 'brains are wired […]'.",
+   "rests_on": [
+    "wp:Parasite_response/p3/s3",
+    "wp:Parasite_response/p3/s4"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The calls are the same in all cowbird populations. A young cowbird that has not heard them by a certain age will imprint, mistakenly, on the species that raised it.",
+   "key_sha256": "3699be99b7939f370c05be1f4264354127355b74e9a5772e20a90d3bbf249345",
+   "note": "This matches 'consistent across all […]'.",
+   "rests_on": [
+    "wp:Parasite_response/p3/s4",
+    "wp:Parasite_response/p3/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young song sparrows that share a nest with a cowbird change their calls, in pitch and in loudness, so that they sound like the cowbird chick. They tend to be fed just as often as nestlings in nests without one.",
+   "key_sha256": "601149eac765cfefd897c6cc5ca9ffa9576c413d49c5a1e9bcec1f0c30c92568",
+   "note": "This matches 'alter their vocalizations […]'. The hedge 'tend to be […]' is kept.",
+   "rests_on": [
+    "wp:Parasite_response/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The house finch is one host that gives its young a plant diet. For young cowbirds that is unsuitable, and few of them live to fledge.",
+   "key_sha256": "afa47f834b9f73766274c5b03011ea4c1c15ce380f04ab0f1cb91ebba3713c32",
+   "note": "This matches 'Some host species […]' and 'unsuitable ... meaning few survive […]'.",
+   "rests_on": [
+    "wp:Host_response/p1/s1",
+    "wp:Host_response/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Cowbird” is first recorded as its English name in 1839. The name points to how often this bird is seen near cattle.",
+   "key_sha256": "03d40b6e911140c4a6617770c7e2ab6831b72df9296b3d37d86a1d2891f6a381",
+   "note": "This matches 'first recorded in […]'. 'How often' still carries the source's 'often'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists many more names for it: Cow Blackbird, Cow-bunting, Cowpen-bird, Buffalo-bird, Lazy-bird, Clodhopper and Shiny-eye among them.",
+   "key_sha256": "c4aba41f8a76a869100377e00da06eedd751cb699f050c08b12d35d7fe7095a8",
+   "note": "The ground is Coues, Key to North American Birds, 1903, p. 466, which lists Cow Blackbird, Cow-bunting, Cowpen-bird, Buffalo-bird, Lazy-bird, Clodhopper and Shiny-eye. 'Among them' allows the omitted names.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its scientific name, ater is a Latin word that means “dull black”.",
+   "key_sha256": "ecf73249bb241729e192db9d77e6980422a5b32a59c465643624f38014dccd1f",
+   "note": "This matches 'The specific name […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Frenchman Buffon described the bird in 1775; his specimen had been collected in the Carolinas.",
+   "key_sha256": "df1500ef501eb8b53ae9a0f9d0861b79bd19064a60474ff980ff4d2e8213162b",
+   "note": "This matches 'described by the […] ... Buffon in 1775 ... from a specimen […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He gave it no scientific name. In 1783 a Dutch naturalist, Pieter Boddaert, gave it one: Oriolus ater.",
+   "key_sha256": "6dd99528bdd115050410d42d8e022d2e1eef4956f0100e16a97483ac6fa796b0",
+   "note": "'Neither the plate […]' carries 'He gave it no scientific name'. The rest matches 'in 1783, Dutch […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the eggs of one clutch. Wikipedia counts this bird’s eggs twice, and neither count is a clutch: the eggs a female can lay in a season, a figure this page shows under Nesting, and a single cowbird egg named under a photograph. Read for it: Wikipedia, “Brown-headed cowbird”, the revision of 3 November 2026: the section Brood parasitism has one sentence with a count of eggs, for a female’s whole season, and a caption there names a nest of an eastern phoebe that holds a single cowbird egg; no sentence, list, table, caption or box gives a clutch. Coues, 1903, vol. 1, p. 467: how many cowbird eggs are found in a nest, which the page gives in a line; no clutch, for the bird builds no nest. Wikidata, item Q901568, as it stood on 20 September 2026: no clutch.",
+   "key_sha256": "6bb636b7289c80bb8eb00039f218bf7b3178f974d39435ae133db2f297383561",
+   "note": "The article gives eggs only as \"females can lay […]\" and in the caption \"Eastern phoebe nest with one brown-headed cowbird egg\". No list, table or box gives a clutch. Coues gives eggs found in a nest (\"usually single; sometimes 2, 3, and even 4\"), and Wikidata has no P7725."
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hummingbirds and raptors (birds of prey) are among the 220.",
+   "key_sha256": "f904b268f605a08b2d15f10a58ddb8ff85c3e11b4fc8dbb8125a45ae8e588c46",
+   "note": "The grounds say \"at least 220 […]\", which carries the line.",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s2",
+    "wp:Brood_parasitism/p1/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "ed7aefda5c80a967961c51b44078d2a1e1f4172ca343f197cd191c3040229ef2",
+   "note": "Both \"seeds\" and \"insects\" are in \"They mainly eat […].\" The beetle picture is marked a stand-in for \"insects\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. It names the temperate part of North America, and the continent is filled whole; the first line below adds the subtropical part. The south of the United States, a winter land in the second line, is not marked as one.",
+   "key_sha256": "30c9abe39b04a6fced35ef5bf1185c36f1180b433451b2c6bef4997620c1c55f",
+   "note": "The map rule gives \"Lives: North America. Winters: Mexico\", from Coues 1903, \"Temperate N. Am., S. in winter through Mexico\". The article's \"temperate and subtropical\" and \"southern United States […]\" match the lines described, and the south of the US is not filled as a winter land.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7fc6e9b8b2eb28bd82032529066a0aaac0c68af33aa20999b1afd7b49ddf5c72",
+   "note": "\"Temperate N. Am.\" names North America by a shorter name and says the bird is found there. The book means only the temperate part, which the rule allows.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “S. in winter through Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "89161f1f29cd74f97afab5e442b8c5c020e7824bb693565d12a98653e6efe617",
+   "note": "\"S. in winter through Mexico\" says the bird spends the winter in Mexico, which fits \"Winters\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "No nest of its own",
+   "key_sha256": "f40071890b374f44d1b47cfe5c12646e6b941d6336ab45e51329d8ff956f4eba",
+   "note": "The grounds say \"it builds no nest, laying its eggs by stealth in nests of various other birds\" and \"lays its eggs […]\".",
+   "rests_on": [
+    "wp:Brood_parasitism/p1/s1",
+    "nest1",
+    "wp:Brood_parasitism/p1/s4",
+    "wp:Brood_parasitism/p1/s2",
+    "wp:Brood_parasitism/p1/s3",
+    "nest1",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "169be9ac233caafdd683d6e3ce4a322f26be2f600062fa3b35c3c4b8182c74d2",
+   "note": "The label stands over \"Body mass can […]\"; it is a plain name for the weight figure and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4f7f96e91c35aeb09c7d0ff932240aae73b0d4782c4a5d06553d8b77feb1cf6d",
+   "note": "The grounds give length, wingspan and body mass, and the plumage and shape of male and female; the label claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s2",
+    "male",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until its egg hatches",
+   "key_sha256": "3181ccaad6e8a41c5ec69f2dbad1e48475d024f10008c113a54c0b584894b935",
+   "note": "The grounds say \"The Cowbird's egg hatches in 10 or 11 days\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words.",
+   "key_sha256": "c4bdc7abaeffa71669816d39e197b138635e344a55335d6209e6b92409d04f5d",
+   "note": "The ground is Coues, Key to North American Birds, vol. 1, 1903, which says the egg \"hatches in 10 or 11 days\", and the page shows \"10 or 11\". So \"A 1903 book's words\" names the right kind of source and year.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints \"nest: none\" and the page shows \"none\" under this line. The label claims only what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book says “Temperate N. Am.”: the temperate part of North America. For those words the map fills the continent whole, which is far more land than the book means. Mexico is filled whole as a winter land.",
+   "key_sha256": "98ba04d5efe0e0012d6b73a3a56bd287a7e21a69f43aed9f42e4e03c828e5ff3",
+   "note": "The book's words are \"Temperate N. Am., S. in winter through Mexico\". The legend and map show Lives: North America and Winters: Mexico, so the line's account of the map filling the whole continent and the whole of Mexico, and its admission that this is more than the book means, matches its grounds.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "a6a7f412e88534e262da10e35c63ab5502f1b5d100dad55ec10a60a7d22145d0",
+   "note": "The line only restates the owner's ruling. The book's words it names, \"Temperate N. Am.\", stand in Coues 1903, p. 467, as quoted.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book says “Temperate N. Am.”: the temperate part of North America. For those words the map fills Canada and the main part of the United States, each whole, which is more land than the book means. Mexico is filled whole as a winter land.",
+   "key_sha256": "e28901985bf0482e2be84ad21faee5e5c0b6b792c78834f9c8cbcfcb65494ea6",
+   "note": "\"Temperate N. Am.\" means the temperate part of North America. Canada and the US filled whole is more than that, as the line says. \"S. in winter through Mexico\" matches the legend's Winters: Mexico.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. It names the temperate part of North America, and Canada and the main part of the United States are filled whole; the first line below adds the subtropical part. The south of the United States, a winter land in the second line, is not marked as one.",
+   "key_sha256": "3526f0807bae87a7cac4e45127fe602aab5ad9609142227a4994e94c9afd16c7",
+   "note": "The book is of 1903 and names \"Temperate N. Am.\". The page line adds \"temperate and subtropical\". The map's Winters lists only Mexico, though the page line names \"the south of the United States\" as a winter land, so the note's last sentence holds.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0709de13787fe3a0116d1d6d61624c1a0874c85c63f15fde1e307ab3c92becd2",
+   "note": "Judged by the ruling, which has Canada filled whole for \"Temperate N. Am.\". The book says the bird is found there, so Lives fits. The book means only Canada's temperate part, which the rule allows.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Molothrus ater",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a3273817e2334a9de9c733e918ac60a93c5298dd36fdafabf2a674297e819acb",
+   "note": "Judged by the ruling, which has the main part of the United States filled whole for \"Temperate N. Am.\". The bird is found there, so Lives fits. The book may mean only part of the area, which the rule allows.",
+   "rests_on": [
+    "habits1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,957 @@
+{
+ "bird": "Haliaeetus leucogaster",
+ "slug": "white-bellied-sea-eagle",
+ "name": "White-Bellied Sea-Eagle",
+ "sources": {
+  "wikipedia": "White-bellied_sea_eagle",
+  "wikidata": "Q45974"
+ },
+ "why": [
+  "Both sources begin with the water: the article has the bird breed and hunt beside coasts and big waterways, and the 1865 book calls the sea-shore its own ground. So the lead is the grey and white eagle of the coasts, with the two sexes on one ruler; the packet names no figure of the book, so the page has no picture.",
+  "Where the article gives numbers they are drawn (the sexes’ lengths and weights, the years of a life, how far the young wander). The 1865 book stands beside the article where its writer saw the bird himself, and where the two differ (how it fishes) both are told. The map joins the book’s three lands with eight that one sentence of the article names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The grey and white eagle of the coasts",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This large eagle keeps close to water. It breeds and hunts beside coasts and major waterways, and fish make up around half of its food.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length of a male",
+        "stat": {
+         "id": "len-m",
+         "fig": "66–80",
+         "unit": "cm",
+         "as": "66–80 cm",
+         "on": [
+          "wp:Description/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "A female, slightly larger",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "80–90",
+         "unit": "cm",
+         "as": "80–90 cm",
+         "on": [
+          "wp:Description/p1/s9"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is distinctive: white on the head, breast and tail, grey above. From below, its black flight feathers stand out against the white under the wings.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead-book",
+      "say": "An 1865 book calls the sea-shore its province: it especially delights in the borders of small bays and inlets, and of rivers as far up as the tide reaches.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size, look and age",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a male",
+        "stat": {
+         "id": "w-m",
+         "fig": "1.8–3",
+         "unit": "kg",
+         "as": "1.8–3 kg",
+         "on": [
+          "wp:Description/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "Weight of a female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "2.5–4.5",
+         "unit": "kg",
+         "as": "2.5–4.5 kg",
+         "on": [
+          "wp:Description/p1/s9"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Wings, tip to tip",
+       "stat": {
+        "id": "span",
+        "fig": "1.78–2.2",
+        "unit": "m",
+        "as": "1.78 to 2.2 m",
+        "on": [
+         "wp:Description/p1/s10"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In its first year a young bird is mostly brown, streaked pale cream on the head, neck and rump. More and more white comes in, and by its fourth or fifth year it wears the full adult plumage.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Age from which it breeds",
+        "stat": {
+         "id": "age-breed",
+         "fig": "6",
+         "unit": "years",
+         "as": "around six years",
+         "on": [
+          "wp:Description/p3/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "How long it is thought to live",
+        "other": true,
+        "stat": {
+         "id": "age-life",
+         "fig": "30",
+         "unit": "years",
+         "as": "around 30 years",
+         "on": [
+          "wp:Description/p3/s4"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "On coasts it is a common sight, but it may turn up far inland too.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab-book",
+      "say": "An 1865 book says it is met more rarely beside lakes and inland streams, and never in the forests or barren plains of the interior.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A reported sighting in central India: distance to the sea",
+       "stat": {
+        "id": "inland",
+        "fig": "1,000",
+        "unit": "km",
+        "as": "nearly 1,000 km",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s1"
+        ],
+        "q": "nearly"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "To catch a fish it often skims low above the water and snatches the fish up in its claws, generally with just one foot.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "From a perch it may also plunge at a slant of 45 degrees and dip under briefly, to take a fish near the top of the water.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/duck",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p4/s1",
+        "from": "waterfowl"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p7/s3",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A snake stands for “reptiles”."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Catfish and barramundi are usually the fish it hunts most. Turtles are especially important to it as prey, and it takes sea snakes and, frequently, waterfowl and seabirds as well.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p3/s1",
+       "wp:Feeding/p3/s2",
+       "wp:Feeding/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Animals found dead are food too, such as sheep, birds and fish at the waterline.",
+      "on": [
+       "wp:Feeding/p4/s5"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "The writer of an 1865 book affirmed that it never plunges beneath the water, and lives almost entirely on dead Cetacea (whales and their kin) and fish that the sea throws up.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p2/s13"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size2",
+         "from": "almost invariably two in number",
+         "to": "almost invariably two in number"
+        }
+       }
+      },
+      {
+       "kicker": "Age of nestlings recorded leaving the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "70–80",
+        "unit": "days",
+        "as": "70 to 80 days",
+        "on": [
+         "wp:Breeding/p2/s16"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It usually nests in a tall tree or on a man-made pylon: a big, deep bowl of branches and sticks, lined with the likes of seaweed or grass. Mended yearly, it slowly grows.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "On islands without a single tree, an 1865 book found the nest set on the flat top of a large stone.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The normal clutch is two oval eggs of a dull white, brooded over six weeks before they hatch. Even so, raising both young until they leave the nest is unusual.",
+      "on": [
+       "wp:Breeding/p2/s9",
+       "wp:Breeding/p2/s10",
+       "wp:Breeding/p2/s13"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair stays together until one of the two dies; the bird left behind soon looks for a new mate.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1865 book says it is almost always seen in pairs and so appears to be mated for good, each pair with a bay or inlet of its own.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a loud honk like a goose’s, familiar above all at breeding time. A pair often honks together and, once perched, often keeps it up for some time.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pirate",
+      "say": "It harries smaller birds of prey, among them kites, harriers and ospreys, until they drop whatever food they hold.",
+      "on": [
+       "wp:Feeding/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "the bays and inlets of the southern coast of Australia",
+       "to": "the bays and inlets of the southern coast of Australia"
+      }
+     },
+     {
+      "area": "AU-TAS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "In Tasmania it is especially abundant",
+       "to": "the Derwent and the Tamar"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat2",
+       "from": "the peninsula of India generally",
+       "to": "the sea-shores of the latter country"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "from Moreton Bay on the east to Swan River on the west",
+       "to": "from Moreton Bay on the east to Swan River on the west"
+      },
+      "why": "the two ends of a stretch of coast (“from … to …”), a bay and a river; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "all the small islands in Bass’s Straits",
+       "to": "all the small islands in Bass’s Straits"
+      },
+      "why": "islands named only by the strait they lie in; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "the north coast",
+       "to": "the islands of the eastern archipelago"
+      },
+      "why": "a coast told only by its direction, and islands of which the book gives only a guess; no area of the map’s set has either name, and nothing is filled for these words"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Australia’s mainland and India are filled whole, though the 1865 book speaks of the southern coast of the one and the sea-shores of the other. “About this map” lists what it names that is not drawn.",
+    "on": [
+     "range3",
+     "range2",
+     "habitat2",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "BGD",
+      "LKA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bangladesh",
+      "to": "Sri Lanka"
+     }
+    },
+    {
+     "area": [
+      "MMR",
+      "THA",
+      "MYS",
+      "IDN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Burma",
+      "to": "Indonesia"
+     }
+    },
+    {
+     "area": "PHL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "the Philippines"
+     }
+    },
+    {
+     "area": "su-PNX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Guinea and the Bismarck Archipelago"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1865: Australia’s mainland, Tasmania and India. The other eight lands are filled for one sentence of Wikipedia’s. Of the first line below, the south of China is not drawn, and of Southeast Asia’s coasts only the lands in the legend.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its regular range starts at Mumbai in India and runs east: Sri Lanka and Bangladesh, the whole coast of Southeast Asia with the Philippines, the south of China, New Guinea, Australia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Many young birds move away",
+        "stat": {
+         "id": "far-many",
+         "fig": "50",
+         "unit": "km",
+         "as": "over 50 km",
+         "on": [
+          "wp:Behaviour/p1/s4"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "A young bird from South Australia, reported in Queensland",
+        "other": true,
+        "stat": {
+         "id": "far-one",
+         "fig": "3,000",
+         "unit": "km",
+         "as": "3,000 km",
+         "on": [
+          "wp:Behaviour/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In Australia a national law of 1999 lists it as a marine and a migratory bird, and that gives it protection.",
+      "on": [
+       "wp:Australia/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The main threat is people disturbing its habitat: activity close to nests, which affects breeding success, and the felling of trees fit for nesting.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Between ten thousand and a hundred thousand birds are estimated to be alive, but the numbers seem to be going down.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In South Australia and in Tasmania its rank is Vulnerable; in Victoria, Threatened.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "An 1865 book foretold a time when the bays of Australia’s southern coast would be without it.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When the sun shines, a bird hunting above water often flies straight at the sun, or square to it: seemingly so that no shadow falls on the water to warn the prey.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "One display on record: the pair flies high, then one bird flips onto its back and tries to lock claws with the other. If it works, both tumble down in cartwheels and part as the ground nears.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1865 book likens it to a large butterfly, as it floats in circles above its hunting-ground on motionless wings with the tips turned up.",
+      "on": [
+       "butterfly"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, described it formally in 1788 as Falco leucogaster. His account went back to a specimen obtained in February 1780 on Princes Island, off Java’s westernmost cape, on the last voyage of Captain Cook.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its species name, leucogaster, comes from Ancient Greek words for “white” and “belly”.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1865 book heads its account “White-bellied Sea-eagle”; its scientific name there is Polioaëtus leucogaster.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Wikipedia’s article now files it in a different genus from the game card’s: Icthyophaga, where it is one of six eagles. So the article writes Icthyophaga leucogaster, not Haliaeetus leucogaster.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A local name for it, burung hamba siput, means “slave of the shellfish”: in Malay folk tales the eagle screams a warning to the shellfish when the tide turns.",
+      "on": [
+       "wp:Cultural_significance/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:lead/p2/s4",
+   "why": "ranks given in three Australian states, not on the Red List, and no year; a line of Conservation tells them as theirs"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Australia/p1/s5",
+   "why": "a listing under an Act of the state of Victoria, not a Red List status; the year is the Act’s"
+  },
+  {
+   "on": "wp:Australia/p1/s6",
+   "why": "an advisory list of the state of Victoria, of 2007: not the Red List"
+  },
+  {
+   "on": "wp:Australia/p2/s1",
+   "why": "a listing under an Act of the state of Tasmania, not a Red List status; the year is the Act’s"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Other names on record: white-breasted sea eagle; grey-backed sea eagle; white-eagle; white-bellied fish-hawk.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a list of names says little to a child; cut for length"
+  },
+  {
+   "say": "It may even rob others of its own kind, its mate included.",
+   "on": [
+    "wp:Feeding/p5/s4"
+   ],
+   "why": "cut for length; the line on robbing smaller birds of prey stands"
+  },
+  {
+   "say": "In inland Australia the birds shift about as waters fill and dry up; Lake Albacutya, in Victoria’s north-west, had lain empty for 30 years when a pair arrived to breed there.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "cut for length; Habitat keeps the common sight on coasts, the far inland sighting and the book’s word against it"
+  },
+  {
+   "say": "The writer of an 1865 book saw a nest near the top of a stringy-bark at Recherche Bay; the trunk measured forty-one feet round, and he took the tree to be upwards of 200 feet high.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book’s measures are no figures of the data and would stand as one long line; the page is at its length"
+  },
+  {
+   "say": "Loke Wan Tho, a magnate, had a tower 40 metres high built only to watch one nest of this eagle in a palace garden in Johor Bahru; the photographs of 1949 were printed in a London paper in 1954.",
+   "on": [
+    "wp:Cultural_significance/p3/s3",
+    "wp:Cultural_significance/p3/s4"
+   ],
+   "why": "about people more than about the bird; the three fun facts are things the bird does or looks like"
+  },
+  {
+   "say": "Singapore put it on a banknote of 10,000 dollars in 1980; Selangor, a state of Malaysia, has it for an emblem, and so has a rugby league club at Manly.",
+   "on": [
+    "wp:Cultural_significance/p3/s1",
+    "wp:Cultural_significance/p3/s2",
+    "wp:Cultural_significance/p3/s5"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "Wikidata has a grown male at 2.4 kg and a grown female at 3.33 kg.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "both lie inside Wikipedia’s spans, which stand on the ruler; the item does not say whether they are means"
+  },
+  {
+   "say": "Wikidata has a weight of 117 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "no other source in hand gives a weight at hatching to set beside it"
+  },
+  {
+   "say": "Wikidata gives a litter size of 2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it agrees with the article and the book; the place under the figure is taken by the book’s own words"
+  },
+  {
+   "say": "An egg measures 73 by 55 mm in the article; the 1865 book has two inches and nine lines by two inches and three lines.",
+   "on": [
+    "wp:Breeding/p2/s10",
+    "size2"
+   ],
+   "why": "two numbers in one measure cannot stand as a figure or on a ruler, and Nesting has its four tiles"
+  },
+  {
+   "say": "Before the eggs are laid a pair takes three to six weeks to build or mend the nest, the male doing more of it.",
+   "on": [
+    "wp:Breeding/p2/s8"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "It is now rare in Thailand, and in other parts of south-east Asia too; in Hong Kong a count rose from 39 birds to 57 between 2002 and 2009.",
+   "on": [
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "cut for length; the two numbers of Hong Kong stand in one stretch of the sentence and cannot be drawn as two rows"
+  },
+  {
+   "say": "A review found the egg shells of Australian birds of prey 6% thinner on average in the years of DDT; this eagle was among the kinds hit harder.",
+   "on": [
+    "wp:Conservation_status/p2/s2",
+    "wp:Conservation_status/p2/s4"
+   ],
+   "why": "the 6% is said of Australian raptors as a group, and DDT needs explaining; not for a child of ten in one line"
+  },
+  {
+   "say": "On Netrani Island, off India, nearly 100 nests were noted in 2004.",
+   "on": [
+    "wp:Conservation_status/p1/s11"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Tasmania has fewer than 1000 grown birds; Victoria may have under 100 pairs left that breed.",
+   "on": [
+    "wp:Australia/p2/s1",
+    "wp:Australia/p1/s5"
+   ],
+   "why": "cut for length; the line on the three states’ ranks stands for them"
+  },
+  {
+   "say": "Its nearest relative, Sanford’s sea eagle, lives in the Solomon Islands; the two may have parted as lately as 150,000 years ago.",
+   "on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s10"
+   ],
+   "why": "needs species and genes explained; not for a child of ten"
+  },
+  {
+   "say": "The Mak Mak people, south-west of Darwin, have it as their totem; Mak Mak is their word for the bird and for themselves.",
+   "on": [
+    "wp:Cultural_significance/p1/s5",
+    "wp:Cultural_significance/p1/s6",
+    "wp:Cultural_significance/p1/s7"
+   ],
+   "why": "Its names kept the Malay name with its tale; cut for length"
+  },
+  {
+   "say": "David Fleay, a naturalist, counted its call among the loudest of any Australian bird, and among those heard from furthest off.",
+   "on": [
+    "wp:Description/p4/s3"
+   ],
+   "why": "cut for length; the line on the call says it is loud"
+  },
+  {
+   "say": "Before mating a pair flies displays: dives, glides and chases, with loud calling.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the cartwheel among the fun facts is the most striking of the displays"
+  },
+  {
+   "say": "An 1865 book says that, unless harassed, it does not shun where people live and grows fearless and familiar.",
+   "on": [
+    "habits3"
+   ],
+   "why": "the article has it easily disturbed by people; the difference is told in the doubts, and the threat from people stands under Conservation"
+  },
+  {
+   "say": "On the islets of Bass’s Straits, says an 1865 book, the pairs lived in great measure on petrels and penguins, which are easily caught there.",
+   "on": [
+    "range2"
+   ],
+   "why": "cut for length; the article too names little penguins and shearwaters among its prey"
+  },
+  {
+   "say": "Tasmania and Bass Strait’s islands are in its range, and the bird is believed able to cross to and from the mainland.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the map shows Tasmania for the book’s words; Range keeps one line and the ruler"
+  },
+  {
+   "say": "An 1865 book describes the grown bird much as the article does: head, neck, under surface and the end third of the tail white, the rest grey, the wing quills blackish brown.",
+   "on": [
+    "size3"
+   ],
+   "why": "agrees with the article’s line in the lead; said once"
+  },
+  {
+   "say": "Inland, its numbers may have grown where reservoirs, dams and weirs were made and carp spread.",
+   "on": [
+    "wp:Australia/p1/s3"
+   ],
+   "why": "cut for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero; it opens with its lead and a ruler of the two sexes’ lengths.",
+  "The scientific name: the card and this page have Haliaeetus leucogaster; the article writes Icthyophaga leucogaster and says the bird is now set in that genus; the 1865 book heads its account Polioaëtus leucogaster. The page tells the book’s name as the book’s; a line under Its names (added after the second reading) says that the article files the bird in Icthyophaga and writes the name otherwise than the card. The page does not say which genus is right.",
+  "The length of a female: the sentence gives her span right after the male’s length and does not repeat the word for length, so her row is named for what the sentence says (a female, slightly larger). The article’s opening has her at up to 90 cm long, which agrees.",
+  "How much larger the female is: slightly, says the article; considerably, says the 1865 book. The article’s word stands in the name of the ruler’s row; the book’s is not shown.",
+  "The age of the adult plumage: the article’s opening lets the brown give way to white up to five or six years of age; its Description says year four or five. The page follows the Description, which is the fuller account.",
+  "The wingspan: the article’s 1.78 to 2.2 m stands. Wikidata’s 198 cm cites a work this site links and never copies and is not shown; the card prints 200 cm.",
+  "Weights: the article’s spans stand on a ruler. Wikidata’s 2.4 kg (male) and 3.33 kg (female) lie inside them and are among the candidates.",
+  "The clutch: the article has two (normally), the 1865 book almost invariably two, Wikidata 2. The figure rests on the article’s sentence that says two eggs without a hedge; the hedge of the other sentence stands in the line on the eggs (the normal clutch), and the book’s words stand under the figure.",
+  "Days on the eggs: the article’s words can be read as six weeks long or as more than six weeks; the line keeps the article’s own preposition and is no figure, because the generator reads that word as “more than”. Wikidata’s 38 days cites a work this site links and never copies and is not shown.",
+  "How it fishes: the writer of the 1865 book affirms that it never goes under the water and lives almost entirely on what the sea throws up dead; the article has it snatch live fish and, at times, dip under. Both are shown in Food, each as its source’s.",
+  "Inland: the 1865 book says never in the forests or sterile plains of the interior; the article has it seen far inland and in inland Australia. Both are shown in Habitat. The page says barren for the book’s sterile.",
+  "People: the 1865 book calls it fearless and familiar near people unless harassed; the article says it is easily disturbed and may desert a nest site. Only the article’s threat stands on the page; the book’s line is among the candidates.",
+  "The map, the book’s fills: the mainland of Australia (the area Australia, main part, because the book names Tasmania apart) for the passage that speaks of the bays and inlets of Australia’s southern coast as still having the bird; the passage with the coast’s two ends does not name Australia. Tasmania for the passage that calls it especially abundant there; the channel and the two rivers stand inside the legend’s words. India whole for the book’s report of Jerdon, who has it on that country’s sea-shores; the Andamans come with the whole land.",
+  "The map, not drawn from the book: the bay and the river that end the stretch of coast, the islands of Bass’s Straits, the north coast and the eastern archipelago (a guess of the book’s). Not listed there: Sydney, of which the book only supposes that the bird has been driven away, and Recherche Bay, where one nest stood; both lie inside filled land.",
+  "The map, places from the article: eight lands from one sentence (Bangladesh, Sri Lanka, Myanmar for the sentence’s Burma, Thailand, Malaysia, Indonesia, the Philippines, and the main part of Papua New Guinea for the sentence’s New Guinea with the Bismarck Archipelago; a first wording that named the archipelago alone was doubted by a second reader, who could not tell that it lies in that area). That is more than the six or so the guide speaks of: the range is a chain of countries between the book’s India and Australia, and a gap in it would read as “not here”. Indonesia’s fill holds the western half of New Guinea, Papua New Guinea’s the eastern.",
+  "The map, not filled from the article: Indochina (a name over three lands of the set, one without a coast); China (only its south is meant, and filling the whole land for that would mislead; Hong Kong and Hainan, which the set has, were left out to keep the legend short, and the line under the map says the south of China is not drawn); Gujarat (only sometimes) and Lakshadweep (in the past); the Solomon Islands (one island only); New Zealand and Lord Howe Island (records not confirmed); Singapore, Brunei and East Timor (not named).",
+  "S3: the status tile’s second line tells Australia’s national listing (marine and migratory, which protects the bird): a country’s own listing that stands today, though no category of threat. The ranks of three states stand in a line of Conservation as theirs. Six sentences are named in status_read.",
+  "Food pictures: the build has no picture of a fish, the main food, so fish are told in the lines. The duck under the article’s word for water birds and the snake as a stand-in for reptiles were both read before for other pages.",
+  "The 3,000 km: the sentence tells of one young bird, reported that far off; the row’s name says no more than that.",
+  "Length: 60 statements and 1,262 words on the face, above the guide’s aim; the map’s legend of seven places and five rulers take a good part. Twenty-four further facts stand among the candidates."
+ ]
+}

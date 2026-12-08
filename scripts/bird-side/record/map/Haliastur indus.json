@@ -1,0 +1,87 @@
+{
+ "bird": "Haliastur indus",
+ "fills": [
+  {
+   "area": "su-INX",
+   "kind": "lives",
+   "words": "Throughout India, Ceylon, and Burma",
+   "fact": "map1"
+  },
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "Throughout India, Ceylon, and Burma",
+   "fact": "map1"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Throughout India, Ceylon, and Burma",
+   "fact": "map1"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "eastward it is found in China, Cochin-China, Siam",
+   "fact": "map2"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "eastward it is found in China, Cochin-China, Siam",
+   "fact": "map2"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Nepal",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Bangladesh",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-south-eastern-asia",
+   "kind": "lives",
+   "words": "southeast Asia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Cochin-China",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Malay Peninsula",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "throughout the Malay Archipelago and Northern Australia",
+   "why": "the book names these lands for closely allied forms or subspecies, which it tells apart from this bird, so nothing is filled for these words",
+   "fact": "nd3"
+  }
+ ]
+}

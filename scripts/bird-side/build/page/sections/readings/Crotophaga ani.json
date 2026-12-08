@@ -1,0 +1,940 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Crotophaga ani",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several pairs of smooth-billed anis build one nest together. A number of females then lay their eggs in it.",
+   "key_sha256": "29b232237e791a84bd73b4e60689239350cbd116b80630589c718852f25454d5",
+   "note": "Grounds: \"built communally by […]\" and \"A number of […]\". The line leaves out detail but adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ani belongs to the cuckoo family.",
+   "key_sha256": "0cd78c191ea6ba29487f4458708452cbad5d2b0fa591efcd4592113f8447ced7",
+   "note": "Grounds: \"is a bird […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After the laying the females share the work: the sitting on the eggs, and the feeding.",
+   "key_sha256": "a7575c94d8c5ad6bc8649b86ca13b51d085b40e53d676da1af2def762c8f9924",
+   "note": "Grounds: \"then share incubation […]\". The line puts incubation in plainer words as the sitting on the eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book tells it of this ani at least: several birds unite, “a sort of colony of Communists”, to build a large nest that they use in common.",
+   "key_sha256": "4e4f1543b59ff034a211d3855e33efdfc53338157071d68176a579ec589de7f8",
+   "note": "The 1903 book (Coues) says \"in the case of C. ani at least; several birds forming a sort of colony of Communists uniting to build a large nest to be used in common\". The quote, the year, the kind of source and the hedge \"at least\" all match.",
+   "rests_on": [
+    "g_nest"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 35 cm",
+   "key_sha256": "50f881adf8b3d864ab0681c12232656470cbbde1719fdf694a99a089594397f2",
+   "note": "Grounds: \"approximately 35 cm […]\". \"About\" keeps the hedge \"approximately\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "wm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a male: about 115 g",
+   "key_sha256": "cb5c41f5c63bd9897de281e683b19e3dd2de2023ec637d0ecaf0316ba92e66dd",
+   "note": "Grounds: \"Males weigh around […]\". The hedge, the figure and the sex all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "wf",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a female: about 95 g",
+   "key_sha256": "a025ac1805ab253c657cd800a947c7198093664df9f0a9c12d5e3982a5dc6d10",
+   "note": "Grounds: \"females are lighter […]\". The hedge, the figure and the sex all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "cmp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Middle-sized among its relatives: the greater ani is bigger, and the groove-billed ani, on average, smaller.",
+   "key_sha256": "f683c04e4f4d2464694da63ecbe9d5e70827c9f240909c14096fefc74d9c8507",
+   "note": "Grounds: \"a mid-sized […]\". The line keeps \"on average\" with the groove-billed ani, as the sentence has it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book measures the tail at 8.00 and the whole bird at 13.00–15.00: more than half of it is tail.",
+   "key_sha256": "48febc245fc0c185a6cf4b391b1ef49b8652101e8fe6ff225abf9fdf98886134",
+   "note": "The 1903 book gives \"Length 13.00–15.00; ... tail 8.00\". Tail 8.00 is more than half of both 13.00 and 15.00, so the inference holds across the whole span. Neither the book nor the line gives a unit.",
+   "rests_on": [
+    "size"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is mostly glossy black. Its tail is long, its black bill is deep and ridged, and the iris of its eye is brown.",
+   "key_sha256": "583985cfae813633a248825017cff8024f9b9fb77171f619302d46a2444f1746",
+   "note": "Grounds: \"mainly glossy black […]\". \"Mostly\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book sees violet and steel-blue reflections in the black, and describes the bill as smooth or with a few wrinkles across it.",
+   "key_sha256": "4d0d32cd8a99fc07e02e55b756856f2ec33912a0c12045265dbba2c25762a11f",
+   "note": "Coues 1903 says \"Black, with violet and steel-blue reflections\" and \"Bill smooth or with a few transverse wrinkles\"; the line matches the source and its year.",
+   "rests_on": [
+    "look",
+    "bill"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in open country, in half-open country and on farmed land.",
+   "key_sha256": "51dbcc55427d7e3d6e82e9d03ff93fb831f3b801fd1cf3e13dfa4d7f5340119d",
+   "note": "The source says \"found in open […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common bird and easy to see, and the clearing of forests has helped it greatly.",
+   "key_sha256": "550f7b3fd1b28ad76da1295a9dfe2d89551c5f3162bec0a33e9281533b9d1462",
+   "note": "The source says \"common and conspicuous […]\", and the line carries the same meaning.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Termites, big insects and other invertebrates are its food. It even eats frogs and lizards, fruit, and other birds’ eggs and hatchlings.",
+   "key_sha256": "2768866dd0980ed30be175b781861efac4881b74d6500d64675d5e4b686a02fb",
+   "note": "The line lists the same foods: termites, large insects […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it is on the ground when it feeds.",
+   "key_sha256": "8b4d963e54fed465a4c472f3c4f1b77b580d719bffb645e91175649a542f5452",
+   "note": "The source's \"usually feeds on […]\" is kept, with its hedge.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: up to 7 eggs",
+   "key_sha256": "d7f750874d86e75f688f406439936e6aa6213dfd2cd3fcdff5ef137d05a8d97c",
+   "note": "The source says \"Each female is […]\", while communal nests hold \"up to 29 eggs\". The name \"Eggs in a clutch\" can be read as the eggs in a nest, and does not make clear that the figure is one female's laying.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 13–15 days",
+   "key_sha256": "cd568bd545a1c009f65992835583b0a61a1ce66081057878666a3e521751774c",
+   "note": "The source says \"Incubation is 13 […]\", and the line gives the same span and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "nest29",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs found in one nest: up to 29 eggs",
+   "key_sha256": "d40c113c4afa173a5ba729b5fcb8ffdea6e52ff1340802dfa9a1265a99de1299",
+   "note": "The source says \"nests have been […]\", and the line keeps the \"up to\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Up in a tree, usually 2 to 6 metres high, sits the nest: a deep cup of twigs with leaves for a lining.",
+   "key_sha256": "37cb1e76102713c1f393cb495e662c6a9a5558510606eb883541ad0fa36bc49b",
+   "note": "The source says \"deep cup made […] ... high in a tree\", and the line keeps the hedge and the figures.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "fledge1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the eggs have hatched, the young need another 10 days until they fledge.",
+   "key_sha256": "4e864b76ceea84e0d125a4035b1384d5b79c4017bc6fc4fdc4e989ba8727b8cd",
+   "note": "The source says \"Incubation is 13 […]\"; the 10 days follow hatching, as the line says.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are blue and chalky.",
+   "key_sha256": "98c50646b2fca73325a0d7ad47d9a31f8c2c37ef5aad91592ae386ed4b8aac25",
+   "note": "The ground says \"chalky blue eggs\", and the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds this ani’s eggs very variable in size and shape. Of the anis as a group it says the eggs are greenish-blue under a white chalky layer, which rubs off easily while they are fresh.",
+   "key_sha256": "f2c0dc5025757dba38aaeef6d4693c2798b325f0b6401da299ccbaf4e1b31440",
+   "note": "The book's 1903 words say \"very variable in size and shape\" of this bird. Its words on the genus say \"greenish-blue, overlaid with a white chalky substance, easily rubbed off when fresh\", and the line rightly gives these of the anis as a group.",
+   "rests_on": [
+    "eggs",
+    "g_eggs"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies weakly and wobbles in the air, but it is a good runner.",
+   "key_sha256": "7efe4f5a47fa354866d7a07a3c9ed596b5b24a6dc5f8faaf744da2d022d99464",
+   "note": "The ground says \"flight is weak […] \"good runner\" is a plain rewording of \"runs well\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the anis terrestrial: birds of the ground.",
+   "key_sha256": "5da692e5331828033907635f0fe4c84d3b5f03e6bf859dea24b5298a28129894",
+   "note": "The book says \"Terrestrial\" of the genus Crotophaga (the Anis). The line rightly says it of the anis, and \"birds of the ground\" only glosses the word.",
+   "rests_on": [
+    "g_ground"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "greg1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A very gregarious bird: it works side by side with others of its kind.",
+   "key_sha256": "1aa12e876e0efe9ef933060fc409ffe919c5c6f161279dd2ecba328dc7a0a71d",
+   "note": "The ground says \"very gregarious type […]\", which the line follows closely.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its calls is a whine, written “ooo-leeek”.",
+   "key_sha256": "4e8e6fb0fc376428568a0c7376b3267a6211e30b87d09730e8668be9877b481d",
+   "note": "The ground says \"The calls include […]\", so \"one of its calls\" keeps the sense of \"include\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Florida and Louisiana are filled whole. For the book’s “West Indies” the map fills the islands of the Caribbean. The book’s “Tropical America” is not drawn, and neither is Philadelphia, where the book calls the bird accidental.",
+   "key_sha256": "c567cfc44fb4ae52db7c5225aedcc70f100a95f222c68a56f3cd40e7e35a4f3f",
+   "note": "The map's legend fills Florida and Louisiana for \"Florida and Louisiana\" and the Caribbean for \"West Indies\". \"Tropical America\" and \"accidental near Philadelphia\" are listed as named but not drawn, as the line says.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a resident: it stays all year and breeds. Southwards its range reaches western Ecuador, Brazil, the north of Argentina and the south of Chile; in the north it takes in parts of Central America, the Caribbean and the south of Florida.",
+   "key_sha256": "7f94512b25a5e01a23a7d8d42e2a87c2372cdbcc537baf4bfe15a0a7bb463c88",
+   "note": "The ground says \"resident breeding species […]\". The line keeps every place and keeps \"parts of\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its home as tropical America, the West Indies, Florida and Louisiana.",
+   "key_sha256": "345046e3d3efa9f19cc3b0db2bd4e2d2a0829f4eedd85ff50954a45ae826ddf1",
+   "note": "The book's 1903 words are \"Tropical America; West Indies; Florida and Louisiana\". Leaving out the accidental record near Philadelphia is no fault.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around the 1960s it was introduced to the Galápagos. Across those islands it may be affecting the native species, also the ones that live nowhere else.",
+   "key_sha256": "487e0f83843960acb855bc668e1556b58f16d7378512d08225886e8540658a74",
+   "note": "The ground says \"around the 1960 […]\". The line keeps the hedges as \"around\" and \"may be\", and \"endemic\" becomes \"live nowhere else\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In South Florida the birds were recorded to be getting fewer while the state put off its decision on protecting them.",
+   "key_sha256": "6e81297477d82926652490346b8a18d1483db69631112f878c2169946d079ef8",
+   "note": "The line restates \"Declines in the […]\" with nothing added.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A season may see as many as three broods, and the young from the earlier ones help feed the chicks that come after.",
+   "key_sha256": "a6a93d7556a9bdbc1b5e68dd9cef99517b1a8ef2b604b6d4f2c08806def60f30",
+   "note": "\"Up to three […]\" keeps both hedges as \"may\" and \"as many as\". The young of […] feeding more recent chicks is the same in both.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it picks ticks and other parasites off grazing animals.",
+   "key_sha256": "0a966c62a9930ea749a69084b4d215e96336c1e77c0a51601997cdb527134129",
+   "note": "\"Now and then\" keeps the hedge of \"will occasionally remove […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1756 Patrick Browne wrote that these anis live chiefly on small vermin such as ticks, and may often be seen hopping about the oxen and cows in the fields.",
+   "key_sha256": "491ea222ec3eb570d8115455f824d1ce2de3f96c57a69cc48372345f92d11fa8",
+   "note": "This matches Browne in 1756: \"live chiefly upon […]\". \"Chiefly\" and \"may often\" keep the source's hedges.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book notes the bird as “accidental near Philadelphia”: a stray there.",
+   "key_sha256": "020e150236f13c6979b488f01a2f2e94cbce8045531eb1c46042f490a8b28733",
+   "note": "Coues 1903, p. 604 has \"accidental near Philadelphia\". \"A stray there\" is a plain gloss of \"accidental\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Georg Marcgrave, a naturalist from Germany, described and drew the bird in 1648. “Ani” was his name for it; where the word came from he did not say.",
+   "key_sha256": "66349beaf3d250921de60ea78cd3e6fd4a314b6f0cfc64132c62c53062f8bae0",
+   "note": "The grounds say he was a German naturalist who described and illustrated the bird in 1648. They also say he used \"Ani\" but \"did […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word is probably Tupi: Anim, “social bird”.",
+   "key_sha256": "2748fc9c9bff0354225f84867ed1a61ef50b287da2b9270c0947a6a72bbe8766",
+   "note": "The line keeps the hedge of \"It probably comes […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1756 Patrick Browne, a physician from Ireland, called the bird Crotophaga. He made the name of two Ancient Greek parts: krotōn, “tick”, and -phagos, “-eating”.",
+   "key_sha256": "7f56200123ec701fab6bbb1078c1ce8a62cd399e63e95bb37486aa06cf214c7e",
+   "note": "The grounds give \"Irish physician Patrick […]\" in 1756. They also give the name as krotōn, \"tick\", joined with -phagos, \"-eating\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives kroton as “a bug”.",
+   "key_sha256": "c69537ddf6a3d1c69ea8e837d50e8a00dc4097c65f309b3642b696f69c90a4a4",
+   "note": "Coues 1903 gives \"kroton, a bug\" under the genus Crotophaga. The line claims only the gloss, so the fact that it is a genus note does no harm.",
+   "rests_on": [
+    "H:g"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus took the bird into the tenth edition of his Systema Naturae, in 1758, and coined its two-part name, Crotophaga ani.",
+   "key_sha256": "161efe89381e7e369f00f676c18a5b6b124b2fdef9ad10703511aecc1fb0393a",
+   "note": "The grounds say Linnaeus included the bird in the tenth edition of 1758 and \"coined the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book also has the names Black Witch, Tick-bird and Savanna Blackbird, and calls Ani “the Brazilian name”.",
+   "key_sha256": "7ba4e9797ed825ed25be971de06dd9f825e10d0820a95a9fdb07757535c3076c",
+   "note": "The book prints \"C. a'ni. (The Brazilian name. Fig. 415.) Ani. Black Witch. Tick-bird. Savanna Blackbird.\" The line gives these names and that gloss faithfully.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Folklore in Venezuela knows it as “el pijul”.",
+   "key_sha256": "714b399fee6db33559e0d176796524c471275655a563db76279ad757c87f1dbc",
+   "note": "The article says \"This species is […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Smooth-billed ani”, the revision of 25 November 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q256046, revision 2569074809: no wingspan. Coues, 1903, p. 604, in the passages held for this page: the only measure of a wing is “wing 6.00”; no spread of the wings is given.",
+   "key_sha256": "a689f453e1b604afbf15ff0dcb1d74532f509a467602cba66f776e918389a861",
+   "note": "No sentence, caption or box row of the article gives a wingspan. The Wikidata statements have no P2050. The book's [size] passage gives only \"wing 6.00\"."
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “large insects”. The words are Wikipedia’s.",
+   "key_sha256": "bd9e4315778b10633a85d9d392c78f32e22d789151e99ce526a90f9cbb403995",
+   "note": "The words \"large insects\" are the article's (\"feeds on termites […], ...\"). The picture is held as a stand-in beetle, as the line says.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seldom do more than ten of a nest’s eggs hatch.",
+   "key_sha256": "aaf14d1b39b61c9daf589d13c1bbe7079d04e4d7bc9430210ca1703d9bcf6bc7",
+   "note": "The article says \"nests have been […]\". \"Seldom\" keeps the hedge of \"rare\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Tropical America”, and the map does not draw it: a part of the Americas told by its climate, not by the name of a land; no area of the map’s set has that name.",
+   "key_sha256": "4a3cceaefede172d950c0e687331d3c2eeb302c7bbb68ea56e65579e344e9e04",
+   "note": "The book's range begins \"Tropical America\". This is no name of a land in the map's set, and the map lists it as not drawn.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “accidental near Philadelphia”, and the map does not draw it: the book has the bird there only by accident, as a straggler; and Philadelphia is a city, which no area of the map’s set is named for.",
+   "key_sha256": "485838d0d29936c5166b145a192134f38f24ae8ffd30a9ea9607c468d75404cc",
+   "note": "The book says \"accidental near Philadelphia\". \"Accidental\" marks a straggler, and Philadelphia is a city, not an area of the map's set.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Florida, Louisiana and the islands of the Caribbean are filled from a book of 1903. Sentences of Wikipedia’s add Central America, filled whole from Belize to Panama though the sentence says “parts of” it, and the Galápagos Islands. South America is left plain: the first line below names Ecuador, Brazil, Argentina and Chile only as the southern ends of the range, and the book’s “Tropical America” is the name of no area of the map.",
+   "key_sha256": "640410725b32656302fd9646f419a500cb85ed292849047f582e21bd987baa69",
+   "note": "The map lists Florida, Louisiana, the Caribbean, Belize to Panama and the Galapagos Islands, and no South American land. The line says honestly that Central America is filled whole against \"parts of Central America\". It reads \"south to western […]\" as limits.",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Florida and Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7283c53294ec13f1f00a4b618bbbca80b8001752e85112c496d1d4af1b1cd521",
+   "note": "The book's range \"Tropical America; West Indies; Florida and Louisiana\" names Florida as a place where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Florida and Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5aa6c5fed6eb025b584d5d3dd5b0c81f3299def2aee9d09b4fae6e8206389d48",
+   "note": "The book's range \"Florida and Louisiana\" names Louisiana as a place where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “West Indies”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "59a9485df7b4df93e4a051e07dc72f35e20a82184d57a030f81a74479866dd6b",
+   "note": "The book lists “West Indies” as a place of the bird's range, among “Tropical America; West Indies; Florida and Louisiana”. West Indies is another name for the Caribbean, so the fill under “Lives” stands; the strays are set apart by “accidental near Philadelphia”.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "242e922446fe0c5ef041929c7d681c5c275daa64636a4c2c164db4a1085b42f8",
+   "note": "The sentence says “parts of Central America”, which does not say which of the seven lands the bird lives in. The ruling lets a named part fill the land it lies in, but here the words do not show that every one of the seven lands holds such a part.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Galapagos Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Galápagos”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "768b7d82bc9c480ef2217c3c4677e9f982b6acfe1d074eef461d855bcfae8223",
+   "note": "“It was introduced […]” says the bird is established there. The hedge “potentially” is about its impact, not about its presence.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e433f558203fe760d9c3375e86638c95152e0d50d38480eb340c5bee374677b9",
+   "note": "The sentence gives only “Least Concern according […]”, with no other status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shared nest",
+   "key_sha256": "85879857470acfde10ec835433d9d95f7f7779499af16dfcf437b506c475fa97",
+   "note": "The grounds say the nest is “built communally by […]” and that “a number of […]”, which carries the title “The shared nest”.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s2",
+    "g_nest"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male",
+   "key_sha256": "5ef0444fb32d870227202fecf2876cbb8b6360706650532f2eecbd382e0d4ed0",
+   "note": "“Males weigh around […]”: the row is named for the male and the page keeps the hedge as “about 115 g”.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female",
+   "key_sha256": "edfe272d1052c70fd5035d40005cc5e44994c8c9b3220cca351e9890adc40c24",
+   "note": "“females are lighter […]”: the row is named for the female and the page keeps the hedge as “about 95 g”.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, by Wikidata",
+   "key_sha256": "97b693ed9993944818f11b0326c7fc0f4fd319a59931593491127de6fad9f0a4",
+   "note": "Wikidata gives “mass: 13.2 gram” with the role “birth weight”, which matches “At birth, by Wikidata”.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d35b7ba8c72989717662d9fc37dd63ee748fdf6a32892aeb79483d967807a559",
+   "note": "Everything under the title is about length, weight, relative size, plumage, bill and iris, which is what “Size and look” claims.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wd:P2067:1",
+    "wp:Description/p1/s1",
+    "size",
+    "wp:Description/p1/s4",
+    "look",
+    "bill"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "What each female can lay.",
+   "key_sha256": "2fa476bcaba777717ef19fd649a92eca6633ceeddcabd2cc7860a3d9fdff7ed6",
+   "note": "“Each female is […]” matches “What each female can lay.” over “up to 7 eggs”.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs of one female",
+   "key_sha256": "cc9bbf937a7a921d77a8b391e53932657226435b5012afb83e62c7d65241ef85",
+   "note": "The source says \"Each female is […]\", so the row name \"Eggs of one female\" fits \"up to 7 eggs\". The 29-egg figure is for whole nests and is not claimed here.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "70432bfd2c7fc9865a6c8632faf7a28965a6c9400d171ebb9cb4093aa98b9f43",
+   "note": "Flight, running, ground life and gregariousness are behaviour, and \"The calls include […]\" is voice. The title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "g_ground",
+    "wp:Behaviour/p1/s1",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch, laid by one female: up to 7 eggs",
+   "key_sha256": "d52b3865f9984b9080b54d4f8bab5a5bb7c22a6aec3b78fe13a5005a8c51d5c7",
+   "note": "The source says \"Each female is […]\". The line keeps \"up to\" and the per-female reading, and calling it a clutch adds no number or claim.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Florida and Louisiana are filled whole. For the book’s “West Indies” the map fills the islands of the Caribbean. The book’s “Tropical America” is not drawn, and neither is Philadelphia, where the book calls the bird accidental.",
+   "key_sha256": "6f6e2cccfa8b1174cf91d46a225689373fda39d14c6046fd8e6740c0975a561a",
+   "note": "The book's \"Florida and Louisiana\" and \"West Indies\" are filled as Lives; filling a whole area for part of it is allowed under the rule. \"Tropical America\" and \"accidental near Philadelphia\" are listed as not drawn. The line drops \"near\" before Philadelphia, but that only says where the book calls the bird accidental.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Seldom do more than ten of a nest’s eggs hatch.",
+   "key_sha256": "0ced59a533377d31b8ef5433d9772c851a136d2c219d4a135159ef964042da18",
+   "note": "\"it is rare […]\" is rightly given as \"Seldom do more than ten of a nest's eggs hatch.\"",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Florida, Louisiana and the islands of the Caribbean are filled from a book of 1903; the Galápagos Islands are added for a sentence of Wikipedia’s. Central America is not filled: the first line below names only parts of it. South America is left plain as well: that line names Ecuador, Brazil, Argentina and Chile only as the southern ends of the range, and the book’s “Tropical America” is the name of no area of the map.",
+   "key_sha256": "3a3ca00e4961d51f6e5a65a7926c53a840cf5cd4d82c84e4cc0a4e140f1c004e",
+   "note": "The map lists Florida, Louisiana and Caribbean from Coues 1903, and Galapagos Islands from \"It was introduced […]\". \"parts of Central America\" and \"south to western […]\" are a partial naming and a limit, so leaving those areas unfilled is right. \"Tropical America\" is named as not drawn.",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "By a 1903 book’s measures, the tail makes up more than half of the bird’s whole length.",
+   "key_sha256": "6a32e76c210e40d30d307ee7e8d83d6211d41761fe38002dc3ee5d16cc27dc25",
+   "note": "The 1903 book gives \"Length 13.00–15.00\" and \"tail 8.00\". Eight is more than half of both 13 and 15, so the line holds across the whole span.",
+   "rests_on": [
+    "size"
+   ]
+  },
+  {
+   "bird": "Crotophaga ani",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "641",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "014c610d94590d7b895520ece1482a7e48424407b6c3011363824a7eb19b2286",
+   "note": "The part holds the length, the weights (adult and birth weight), the size against its relatives, the tail measure and the plumage, bill and iris descriptions. \"Size and look\" covers all of these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wd:P2067:1",
+    "wp:Description/p1/s1",
+    "size",
+    "wp:Description/p1/s4",
+    "look",
+    "bill"
+   ]
+  }
+ ]
+}

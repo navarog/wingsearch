@@ -1209,6 +1209,123 @@
     "wp:Distribution_and_habitat/p2/s2",
     "range1"
    ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "Russia, Poland and Germany are each filled whole, though the book speaks of their conifer woods and, in Germany, of the north and the centre. For the book’s Scandinavia the main part of Norway and Sweden are filled, each whole, though the book takes the bird only up to lat. 70°.",
+   "key_sha256": "9a5f7da556869a7234ad7ba0219144c36c761ce6d006bf6c2ca66f238638e82a",
+   "note": "The book says \"still abundant among the conifers of Russia\", \"decreasing in those of Poland, Northern and Central Germany\" and \"inhabits the pine-forests of Scandinavia up to lat. 70°\". The legend fills Russia, Poland, Germany, Norway (main part) and Sweden, so the line describes the fill and its limits correctly.",
+   "rests_on": [
+    "range2",
+    "habitat2",
+    "range1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The book names “up to lat. 70°”, and the map does not draw it: a limit (“up to”): how far north in Scandinavia the book has the bird.",
+   "key_sha256": "8de7b1319cdafab886ad97653d0f59e66624c9b4732612523fed4553f185005d",
+   "note": "The book says \"inhabits the pine-forests of Scandinavia up to lat. 70°\", and \"up to lat. 70°\" is listed among the things named in the book but not drawn. Calling it a northern limit in Scandinavia is right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "Russia, Poland, Germany and, for its “Scandinavia”, the main part of Norway and Sweden are filled from a book of 1899, the lands marked “Wikipedia” from sentences of the article. Each is filled whole; France is drawn as its main part, in Europe. The Alps of Austria and Italy, named below, are not drawn. Neither is Scotland, where the bird died out and was brought back.",
+   "key_sha256": "1330d47e31f78caceb354b74a06b8d4d0ebcf2e3ae40c3e6a59e7ec2d5d8d846",
+   "note": "The map's Lives list matches the 1899 book's Russia, Poland, Germany and Scandinavia lines and the Wikipedia sentences for Finland, Romania, Switzerland and France (main part). Austria and Italy (\"present in the […]\") and Scotland (\"became extinct, but […]\") are not among the filled lands.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Behaviour_and_ecology/p4/s2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "951",
+   "verdict": "doubt",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits the pine-forests of Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "04360b31ad51c11958d7f4a6cb8d392177c53f79e97c2752be2c241888f895e8",
+   "note": "The book's words are \"inhabits the pine-forests of Scandinavia up to lat. 70°\". \"Scandinavia\" is a wider region, not Norway's name or an older or shorter name for the same land, so it is unclear the rule carries the fill. The book also means only part of Norway: the pine-forests, and only up to lat. 70°.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "951",
+   "verdict": "doubt",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits the pine-forests of Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fee96b03e3939909f4909b6bfb73f01e30a7492534656d5fd5cdfc758e28e618",
+   "note": "The book's words are \"inhabits the pine-forests of Scandinavia\". \"Scandinavia\" covers Sweden but is not Sweden's own name or a shorter name for the same land, so it is unclear the rule carries the fill. The book also means only the pine-forests.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the areas “Finland” and “Romania” are filled and listed under “Lives”, for these words of Wikipedia’s: “Finland, Russia and Romania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "42d3b77a25506e9d3bfff0c44afab3e6b8ef4bafa02df48baed684f31b174442",
+   "note": "The sentence reads \"In Norway, Sweden […]\", which names both lands as places of the bird without hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s9"
+   ]
+  },
+  {
+   "bird": "Tetrao urogallus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "952",
+   "verdict": "true",
+   "line": "Russia, Poland and Germany are filled from a book of 1899, the lands marked “Wikipedia” from sentences of the article. Each is filled whole, but France and Norway are drawn as their main parts, in Europe. The Alps of Austria and Italy, named below, are not drawn. Neither is Scotland, where the bird died out and was brought back.",
+   "key_sha256": "e115a2eebe0c03c8680a2596accb27d530e6e40ef982af0ee3de311b838489bf",
+   "note": "The map lists Russia, Poland, Germany, Norway (main part), Sweden, Finland, Romania, Switzerland and France (main part) under Lives, and does not draw Austria, Italy or Scotland. The book's 'still abundant among the conifers of Russia' and 'decreasing in those of Poland, Northern and Central Germany' carry those three (Germany only in part, which the rule allows), and 'The Scottish population […]' carries the Scotland clause.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Behaviour_and_ecology/p4/s2",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1"
+   ]
   }
  ]
 }

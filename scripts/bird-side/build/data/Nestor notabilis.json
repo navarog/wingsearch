@@ -1,0 +1,1084 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Nestor notabilis",
+ "common": "Kea",
+ "card": {
+  "id": 298,
+  "common": "Kea",
+  "set": "oceania",
+  "points": 5.0,
+  "wingspan_cm": 90,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These endangered parrots have been observed making and using tools.",
+  "power": "Draw 1 bonus card. You may discard any number of [wild] to draw that many additional bonus cards. Keep 1 of the cards you drew and discard the rest.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 84,
+   "page": "52",
+   "lines": [
+    [
+     84,
+     2
+    ],
+    [
+     84,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "52",
+     "text_layer": "(KEA PARROT.) Nestor notabilis, Gould, P. Z.S. 1856, p. 94. Native names.",
+     "text": "(KEA PARROT.) Nestor notabilis, Gould, P. Z. S. 1856, p. 94. Native names.",
+     "differences": [
+      {
+       "text_layer": "P. Z.S.",
+       "scan": "P. Z. S."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Kea Parrot”, Nestor notabilis, Gould: the card's bird",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n83/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 84,
+   "page": "52",
+   "lines": [
+    [
+     84,
+     5
+    ],
+    [
+     84,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "52",
+     "text_layer": "“Kea” of the Maoris; ‘ Mountain-Parrot” of the colonists.",
+     "text": "“Kea” of the Maoris; “Mountain-Parrot” of the colonists.",
+     "differences": [
+      {
+       "text_layer": "‘ Mountain-Parrot”",
+       "scan": "“Mountain-Parrot”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 85,
+   "page": "53",
+   "lines": [
+    [
+     85,
+     16
+    ],
+    [
+     85,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "53",
+     "text_layer": "It inhabits the slopes of the Southern Alps, and is driven down to the plains only during severe winters; but those who have visited its alpine haunts report it to be comparatively common.",
+     "text": "It inhabits the slopes of the Southern Alps, and is driven down to the plains only during severe winters; but those who have visited its alpine haunts report it to be comparatively common.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 85,
+   "page": "53",
+   "lines": [
+    [
+     85,
+     18
+    ],
+    [
+     85,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "53",
+     "text_layer": "At the heads of all the principal rivers in the Canterbury Province it may generally be seen, soaring aloft among the rocks, or foraging amongst the close stunted alpine vegetation.",
+     "text": "At the heads of all the principal rivers in the Canterbury Province it may generally be seen, soaring aloft among the rocks, or foraging amongst the close stunted alpine vegetation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 85,
+   "page": "53",
+   "lines": [
+    [
+     85,
+     39
+    ],
+    [
+     86,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "53",
+     "text_layer": "Amongst holes and fissures in almost inaccessible rocks, in a region often shrouded with dense mists or driving sleet, where the north-west wind rages at times with terrific violence, here the Green Parrot may be observed,",
+     "text": "Amongst holes and fissures in almost inaccessible rocks, in a region often shrouded with dense mists or driving sleet, where the north-west wind rages at times with terrific violence, here the Green Parrot may be observed,",
+     "differences": []
+    },
+    {
+     "leaf": 86,
+     "page": "54",
+     "text_layer": "entering or leaving crevices in the rocks, or soaring with motionless wings from peak to peak, far above the screaming Kaka or the chattering Parrakeet.",
+     "text": "entering or leaving crevices in the rocks, or soaring with motionless wings from peak to peak, far above the screaming Kaka or the chattering Parrakeet.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n84/mode/1up",
+    "https://archive.org/details/historyofbirdsof00bull/page/n85/mode/1up"
+   ],
+   "by": "T. H. Potts, as Buller transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 86,
+   "page": "54",
+   "lines": [
+    [
+     86,
+     3
+    ],
+    [
+     86,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "54",
+     "text_layer": "At early dawn its peculiar note is heard, very like the mewing of a cat.",
+     "text": "At early dawn its peculiar note is heard, very like the mewing of a cat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n85/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n85/mode/1up"
+   ],
+   "by": "T. H. Potts, as Buller transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 86,
+   "page": "54",
+   "lines": [
+    [
+     86,
+     4
+    ],
+    [
+     86,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "54",
+     "text_layer": "Though in some of the more secluded gullies it may be noticed throughout the day, it really appears to wake up into activity at dusk, being, to a certain extent, nocturnal in its habits.",
+     "text": "Though in some of the more secluded gullies it may be noticed throughout the day, it really appears to wake up into activity at dusk, being, to a certain extent, nocturnal in its habits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n85/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n85/mode/1up"
+   ],
+   "by": "T. H. Potts, as Buller transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 86,
+   "page": "54",
+   "lines": [
+    [
+     86,
+     6
+    ],
+    [
+     86,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "54",
+     "text_layer": "In the moonlight nights of winter, numbers have been observed on the ground feeding.",
+     "text": "In the moonlight nights of winter, numbers have been observed on the ground feeding.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n85/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n85/mode/1up"
+   ],
+   "by": "T. H. Potts, as Buller transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 86,
+   "page": "54",
+   "lines": [
+    [
+     86,
+     19
+    ],
+    [
+     86,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 86,
+     "page": "54",
+     "text_layer": "Under the effects of such a change, that cuts off the supply of food, the Kea gradually descends the gullies, where a certain amount of shelter has encouraged the growth of the kowhai that yields its supply of hard bitter seeds, the beautiful Pittosporums with their small hard seeds packed in clusters, and the black-berried Aristotelia; these and numerous other shrubs or trees, such as the pitchpine and totara, furnish the means of life to the Parrot.",
+     "text": "Under the effects of such a change, that cuts off the supply of food, the Kea gradually descends the gullies, where a certain amount of shelter has encouraged the growth of the kowhai that yields its supply of hard bitter seeds, the beautiful Pittosporums with their small hard seeds packed in clusters, and the black-berried Aristotelia; these and numerous other shrubs or trees, such as the pitch-pine and totara, furnish the means of life to the Parrot.",
+     "differences": [
+      {
+       "text_layer": "pitchpine",
+       "scan": "pitch-pine"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n85/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n85/mode/1up"
+   ],
+   "by": "T. H. Potts, as Buller transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food11",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 88,
+   "page": "56",
+   "lines": [
+    [
+     88,
+     26
+    ],
+    [
+     88,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 88,
+     "page": "56",
+     "text_layer": "The difference in the case of the Kea is that, in its wild and natural state, it readily feeds on raw meat, and seems to prefer that to its proper vegetable diet.",
+     "text": "The difference in the case of the Kea is that, in its wild and natural state, it readily feeds on raw meat, and seems to prefer that to its proper vegetable diet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n87/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n87/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat12",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 89,
+   "page": "57",
+   "lines": [
+    [
+     89,
+     1
+    ],
+    [
+     89,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "57",
+     "text_layer": "Dr. Hector found these birds rather plentiful in the snow-mountains of the Otago Province, and so tame that it was easy to knock them over with a stone or other missile.",
+     "text": "Dr. Hector found these birds rather plentiful in the snow-mountains of the Otago Province, and so tame that it was easy to knock them over with a stone or other missile.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n88/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice6",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 89,
+   "page": "57",
+   "lines": [
+    [
+     89,
+     4
+    ],
+    [
+     89,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "57",
+     "text_layer": "In addition to the mewing cry noticed by Mr. Potts, the Kea utters a short whistle, a chuckle, and a suppressed scream, scarcely distinguishable from the notes of the Kaka (Nestor meridionalis).",
+     "text": "In addition to the mewing cry noticed by Mr. Potts, the Kea utters a short whistle, a chuckle, and a suppressed scream, scarcely distinguishable from the notes of the Kaka (Nestor meridionalis).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n88/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat13",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 89,
+   "page": "57",
+   "lines": [
+    [
+     89,
+     7
+    ],
+    [
+     89,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "57",
+     "text_layer": "My brother, Mr. John Buller, during his residence in the back Mackenzie country, obtained, at various times, no less than eight live specimens for me; but in every instance they managed to escape, either by eating their way out of the wooden cage, or in some other, unaccountable manner, before reaching their destination.",
+     "text": "My brother, Mr. John Buller, during his residence in the back Mackenzie country, obtained, at various times, no less than eight live specimens for me; but in every instance they managed to escape, either by eating their way out of the wooden cage, or in some other, unaccountable manner, before reaching their destination.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n88/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 89,
+   "page": "57",
+   "lines": [
+    [
+     89,
+     14
+    ],
+    [
+     89,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 89,
+     "page": "57",
+     "text_layer": "Nothing is known of the breeding-habits of this species, although, judging from its general economy, it may be safely inferred that it nests in the crevices and crannies of the rocks in its wild alpine haunts.",
+     "text": "Nothing is known of the breeding-habits of this species, although, judging from its general economy, it may be safely inferred that it nests in the crevices and crannies of the rocks in its wild alpine haunts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n88/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n88/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat2",
+     "habitat3",
+     "nest1",
+     "voice1",
+     "habits3",
+     "food1",
+     "food5",
+     "food11",
+     "habitat12",
+     "voice6",
+     "habitat13",
+     "nest3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 84,
+   "parts": [
+    [
+     "Bill greyish brown;",
+     "paler soles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 84,
+   "parts": [
+    [
+     "Total length 19:5;",
+     "and claw 2."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 85,
+   "parts": [
+    [
+     "TuE first recorded",
+     "of Australia.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 85,
+   "parts": [
+    [
+     "In the winter",
+     "the premises."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 85,
+   "parts": [
+    [
+     "Thus graphically writes",
+     "be found."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 85,
+   "parts": [
+    [
+     "Where we have",
+     "large river."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 85,
+   "parts": [
+    [
+     "The leafy rugged",
+     "valley below."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 85,
+   "parts": [
+    [
+     "The river is",
+     "dark-leaved Fagus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 86,
+   "parts": [
+    [
+     "It is scarcely",
+     "WV. meridionalis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 86,
+   "parts": [
+    [
+     "“The rigour of",
+     "hardy bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 86,
+   "parts": [
+    [
+     "It is then driven",
+     "its reach."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 86,
+   "parts": [
+    [
+     "The honey-bearing flowers",
+     "of winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 86,
+   "parts": [
+    [
+     "Nor has this",
+     "well-pressed stone."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 86,
+   "parts": [
+    [
+     "It is during",
+     "with it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 86,
+   "parts": [
+    [
+     "It has found",
+     "of food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 86,
+   "parts": [
+    [
+     "These visits may",
+     "kind before."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 86,
+   "parts": [
+    [
+     "The runholder gave",
+     "out.’ ......."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 86,
+   "parts": [
+    [
+     "The birds come",
+     "from the"
+    ],
+    {
+     "leaf": 87,
+     "p": [
+      "gatherings, as it",
+      "one time."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 87,
+   "parts": [
+    [
+     "This bird appears",
+     "Canterbury Plains.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 87,
+   "parts": [
+    [
+     "The penchant for",
+     "very remarkable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits8",
+   "leaf": 87,
+   "parts": [
+    [
+     "An eye-witness has",
+     "of Parrots."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits9",
+   "leaf": 87,
+   "parts": [
+    [
+     "In connexion with",
+     "and instincts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 87,
+   "parts": [
+    [
+     "I had the following",
+     "to Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 87,
+   "parts": [
+    [
+     "For nearly two",
+     "the sunlight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 87,
+   "parts": [
+    [
+     "One species alone",
+     "the sheep."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 87,
+   "parts": [
+    [
+     "If, in that state,",
+     "instances dies......."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 87,
+   "parts": [
+    [
+     "Where the birds",
+     "winter time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits10",
+   "leaf": 88,
+   "parts": [
+    [
+     "The maimed bird",
+     "of manner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 88,
+   "parts": [
+    [
+     "The Grass-Parrot, still",
+     "defunct Rosella."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 88,
+   "parts": [
+    [
+     "On the following",
+     "surviving Rosella."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 88,
+   "parts": [
+    [
+     "I at once removed",
+     "his body."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 88,
+   "parts": [
+    [
+     "Then I witnessed",
+     "broken heart."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 88,
+   "parts": [
+    [
+     "Finally, the bereaved",
+     "killing her."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 88,
+   "parts": [
+    [
+     "I found this",
+     "excited manner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 88,
+   "parts": [
+    [
+     "And thus, within",
+     "Rosella remained!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 88,
+   "parts": [
+    [
+     "On one occasion",
+     "lofty mountain-crag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 88,
+   "parts": [
+    [
+     "On a closer survey,",
+     "and chattels."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 89,
+   "parts": [
+    [
+     "It is to be hoped,",
+     "bird deserves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat2",
+  "habitat3",
+  "nest1",
+  "voice1",
+  "habits3",
+  "food1",
+  "food5",
+  "food11",
+  "habitat12",
+  "voice6",
+  "habitat13",
+  "nest3"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "bird": "Icterus galbula",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "U. S.",
+   "fact": "map1",
+   "why": "“breeds nearly throughout its N. Am. range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "S. in winter through Mexico and Central Am. to Panama",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "S. in winter through Mexico and Central Am. to Panama",
+   "fact": "map2"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "lives",
+   "words": "southern Ontario",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-QC",
+   "kind": "lives",
+   "words": "southern Quebec",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-NB",
+   "kind": "lives",
+   "words": "New Brunswick",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "adjoining British Provinces",
+   "why": "a group of provinces told only by where they lie (“adjoining”); the book names none of them here, and no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "in the interior N. to Saskatchewan and Keewatin, about lat. 55°; W. in the U. S. nearly or quite to the Rocky Mts. of Montana, Wyoming, and Colorado, and in Brit. Am. to Assiniboia",
+   "why": "limits (“N. to”, “W. … to”): the book says how far north and west the bird goes, not that it fills those lands; the three states it names lie inside the United States, which is filled",
+   "fact": "nd2"
+  },
+  {
+   "words": "accidental in Cuba and the Shetland Islands",
+   "why": "the book calls the bird accidental there: a straggler, not a bird of the place",
+   "fact": "nd3"
+  },
+  {
+   "words": "the Gulf coast region probably only excepted",
+   "why": "a stretch of coast for which the map’s set has no area; the book says the bird probably does not breed there",
+   "fact": "nd4"
+  }
+ ]
+}

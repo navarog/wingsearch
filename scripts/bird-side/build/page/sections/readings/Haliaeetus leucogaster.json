@@ -1,0 +1,980 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This large eagle keeps close to water. It breeds and hunts beside coasts and major waterways, and fish make up around half of its food.",
+   "key_sha256": "96a8239c5ecbc4a7aa95b4065e228278565ba0fe69b4acb57c67dedbee9ffedb",
+   "note": "The grounds say it is a 'large […]', is resident 'on coasts and […] that 'fish form around […]'. The line keeps the hedge 'around half'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a male: 66–80 cm",
+   "key_sha256": "1330f69105cff6597b17b31bb8162c6eca2b85b000704515f3d2231681a6710e",
+   "note": "'Males are 66 […]': the number, unit and span match, and the figure is said of the male.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, slightly larger: 80–90 cm",
+   "key_sha256": "2c41939b7046408b4613077d35190598ff08f77ffb5069de16cc5f93c3ad81d0",
+   "note": "'Females are slightly […]': the figure and the words 'slightly larger' match the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is distinctive: white on the head, breast and tail, grey above. From below, its black flight feathers stand out against the white under the wings.",
+   "key_sha256": "cb111785f5c6a2c32439f401f79dcb003cf62a9422461f84a2cf4ee15164850e",
+   "note": "The grounds give 'white head, breast […]'. 'White under the wings' is a plainer word for the under-wing coverts.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "lead-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the sea-shore its province: it especially delights in the borders of small bays and inlets, and of rivers as far up as the tide reaches.",
+   "key_sha256": "9f15c869e30fd999a38bcb2cfc9c3a1f62492d4d1045981f5193c2c6638ff7d7",
+   "note": "The citation shows Gould's Handbook to the Birds of Australia, 1865. The book says 'its peculiar province is consequently the sea-shore' and 'it especially delights to take up its abode on the borders of small bays and inlets of the sea, and rivers as high as they are influenced by the tide'; the line paraphrases this faithfully.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a male: 1.8–3 kg",
+   "key_sha256": "01a5cb0ccbe53f433f5e41003953faaad5305b0b4f2297c2a6fc7fbfd6d253d8",
+   "note": "'Males … weigh 1.8–3 kg': the figure, unit and span match and are said of the male.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a female: 2.5–4.5 kg",
+   "key_sha256": "b0d195b8586f7eb7717260216e3c3bcad4d79db3593522d88375c46764d0bd4f",
+   "note": "'Females … 2.5–4.5 kg': the figure, unit and span match and are said of the female.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, tip to tip: 1.78–2.2 m",
+   "key_sha256": "05b6b4562f3c36ea233183076476975f825c92eabe074868778722b6ab5d6a89",
+   "note": "'The wingspan ranges […]': 'tip to tip' means the wingspan, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its first year a young bird is mostly brown, streaked pale cream on the head, neck and rump. More and more white comes in, and by its fourth or fifth year it wears the full adult plumage.",
+   "key_sha256": "b8409a7c16d66785799d1758a29b2fe62acf94fabf757b27e3eeeafeea80b48a",
+   "note": "The grounds say the first-year bird is 'predominantly brown […]' and has 'complete adult plumage […]'. The line leaves out the nape, which is allowed.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "age-breed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age from which it breeds: about 6 years",
+   "key_sha256": "ca7ecd3e29f12a7892dd905e46f9d88d76d6eeca2ca15a8df2da5b482450a141",
+   "note": "'breeds from around […]': the line keeps the hedge as 'about'.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "age-life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it is thought to live: about 30 years",
+   "key_sha256": "0a8f8db47316b8cac5911bf4bee05879c427b1b9db6a6312cfdd28bbe3e9b145",
+   "note": "\"The lifespan is […]\". The line keeps both the \"thought\" and the \"around\" (\"about\").",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On coasts it is a common sight, but it may turn up far inland too.",
+   "key_sha256": "92b9a9b40878fa61dc83b939a3b70e1d5a4145afdfa11e28ea2e22a0f06772de",
+   "note": "\"a common sight […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "hab-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it is met more rarely beside lakes and inland streams, and never in the forests or barren plains of the interior.",
+   "key_sha256": "33aa19f0bd0b5002d57308667a6eb1223fbba6c8785afa02d57a34cd12a34b8a",
+   "note": "Gould's Handbook, 1865: \"to be met with, though more rarely, on the borders of lakes and inland streams, but never in the forests or sterile plains of the interior\". The source kind and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "inland",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A reported sighting in central India: distance to the sea: nearly 1,000 km",
+   "key_sha256": "8aea574ed5afb3a82f2029bc66f7fd9c5d63a5b238bfa84866e3244d96a9706f",
+   "note": "\"reportedly seen at […] line keeps \"reported\" and \"nearly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To catch a fish it often skims low above the water and snatches the fish up in its claws, generally with just one foot.",
+   "key_sha256": "97766955e076710153e17fa55f3eee69f2d23ed6ba3a41eb507c8134f838fdb8",
+   "note": "\"often catches a […]\" and \"Generally only one […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a perch it may also plunge at a slant of 45 degrees and dip under briefly, to take a fish near the top of the water.",
+   "key_sha256": "50390fdd5f346102aed31f7578378c6442d622308e114c00286942bb5b7d95ef",
+   "note": "\"may also dive […]\". The line matches this, including the \"may\".",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Catfish and barramundi are usually the fish it hunts most. Turtles are especially important to it as prey, and it takes sea snakes and, frequently, waterfowl and seabirds as well.",
+   "key_sha256": "16e54b001c6ef0fd461d0f36bd32ec2ae3b55f69395f257ec9f333d86ad29879",
+   "note": "\"Main fish prey […]\", \"Turtles are especially important\", \"various sea snakes\" and \"frequently take waterfowl […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s2",
+    "wp:Feeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Animals found dead are food too, such as sheep, birds and fish at the waterline.",
+   "key_sha256": "502d2078264811ef3d56da2e616e97946c00d870f6903c74a295d2b28d96ef32",
+   "note": "\"carrion such as […]\". The line follows the source's own wording and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p4/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book affirmed that it never plunges beneath the water, and lives almost entirely on dead Cetacea (whales and their kin) and fish that the sea throws up.",
+   "key_sha256": "0ea738d8919dadc19718e87c002ca43a72e6c1dc824692f01265436f3742b5e2",
+   "note": "Gould 1865: \"I can affirm ... it never plunges beneath the surface of the water, but depends almost entirely for its subsistence upon the dead Cetacea, fish, etc., that may be thrown up by the sea\". The book and year match, and the gloss \"whales and their kin\" adds no claim.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "216fb58c9410e8f57d53b388099a3f579f9141dbf65b71320ee449646d353560",
+   "note": "\"Although two eggs […]\". The figure is 2 eggs, and the source gives it with no hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s13"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age of nestlings recorded leaving the nest: 70–80 days",
+   "key_sha256": "aad921f4eb5ba6dd40bb6c1676877a43c93d27dba33f8e6a3938c3de7200b904",
+   "note": "The grounds say \"have been recorded […]\". The name keeps \"recorded\", and the span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p2/s16"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually nests in a tall tree or on a man-made pylon: a big, deep bowl of branches and sticks, lined with the likes of seaweed or grass. Mended yearly, it slowly grows.",
+   "key_sha256": "84270d00c414b5ebf2672f45dbcb6aef9a6c088a0576c3d545b3958b71109ea5",
+   "note": "The line keeps \"usually chooses tall […]\" with its hedge. It also follows \"large deep bowl […]\" and \"Yearly renovations result […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On islands without a single tree, an 1865 book found the nest set on the flat top of a large stone.",
+   "key_sha256": "163505f0db3c969ae3a7d33529efbe19de984c69c986b42d28419744ad94fea4",
+   "note": "Gould's 1865 Handbook says \"on the islands, where not a tree is to be found, it is placed on the flat surface of a large stone\". The kind of source and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The normal clutch is two oval eggs of a dull white, brooded over six weeks before they hatch. Even so, raising both young until they leave the nest is unusual.",
+   "key_sha256": "e1ff9880f847a4e0ed1e492411b71dfb77fdf1639e24846f1b39e4b554cb02b8",
+   "note": "The line follows \"Normally a clutch […]\" and \"it is unusual […]\". \"Brooded\" is a plain word for incubated.",
+   "rests_on": [
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s10",
+    "wp:Breeding/p2/s13"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair stays together until one of the two dies; the bird left behind soon looks for a new mate.",
+   "key_sha256": "8c2a8b509d39573da594d5bfacf4bc93f2bd2c15ab346ff50d7ac80499bab5a6",
+   "note": "The grounds say \"pairs remaining together […]\". The line says the same.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it is almost always seen in pairs and so appears to be mated for good, each pair with a bay or inlet of its own.",
+   "key_sha256": "632d5b309fd8db4d712bdf91402614e7105a8933207af95c8ed53d05aea33894",
+   "note": "Gould 1865 says \"almost invariably seen in pairs, it would appear to be permanently mated; each pair inhabiting a particular bay or inlet, to the exclusion of others\". The line keeps both hedges, \"almost\" and \"appears\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a loud honk like a goose’s, familiar above all at breeding time. A pair often honks together and, once perched, often keeps it up for some time.",
+   "key_sha256": "2652ec49f5741cb69f3050a286bdfd6069947616db855a7a5f51c0340a5939fa",
+   "note": "The line follows \"loud goose-like […]\" and keeps both uses of \"often\".",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "pirate",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It harries smaller birds of prey, among them kites, harriers and ospreys, until they drop whatever food they hold.",
+   "key_sha256": "f291a90cf1b33cf805f91d9abbc0055ec72890565cbe9c709b858a20a1e63140",
+   "note": "The grounds say \"harass smaller raptors […]\". The plural \"kites\" is carried by the two kinds of kite named.",
+   "rests_on": [
+    "wp:Feeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia’s mainland and India are filled whole, though the 1865 book speaks of the southern coast of the one and the sea-shores of the other. “About this map” lists what it names that is not drawn.",
+   "key_sha256": "505114562d890809e3cc2c69824be38a6ae11911a214fd29a0fe5d212917bbc3",
+   "note": "The map fills \"Australia (main part)\" and \"India\" under Lives, from the book's \"southern coast of Australia\" and \"sea-shores of the latter country\". The map's words list \"Named in the book, not drawn\", which matches what the line says; the grounds do not show the heading \"About this map\" itself.",
+   "rests_on": [
+    "range3",
+    "range2",
+    "habitat2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its regular range starts at Mumbai in India and runs east: Sri Lanka and Bangladesh, the whole coast of Southeast Asia with the Philippines, the south of China, New Guinea, Australia.",
+   "key_sha256": "a493d7d7b1eb8e1a249f9cd79516497757a2408116aeff412365e2e87976e246",
+   "note": "The grounds say \"found regularly from Mumbai ... eastwards in India […] ... New Guinea ... and Australia\". The line keeps \"regular\", and the Gujarat and Lakshadweep exceptions it leaves out are sporadic or past records.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "far-many",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many young birds move away: over 50 km",
+   "key_sha256": "6c2e85d7d84f05335ec43f92e26779021e59ae5255ad2affa4637f4939a9b756",
+   "note": "The grounds say 'many moving over […]'. The line keeps 'many' and the figure.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "far-one",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird from South Australia, reported in Queensland: 3,000 km",
+   "key_sha256": "93fb030aba0abe70556b3d411668fb1bd68beafb874879be00f94df5a9a6b077",
+   "note": "The grounds say 'One juvenile raised […]'. The places, the number and the unit match.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia a national law of 1999 lists it as a marine and a migratory bird, and that gives it protection.",
+   "key_sha256": "5bae4d535aaa310c2505eaf76c5fdbd9d261d4cadcc6a0c87b4e2dbb424cbc08",
+   "note": "The grounds say 'listed under the […]'. 'A national law of 1999' fairly renders this.",
+   "rests_on": [
+    "wp:Australia/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main threat is people disturbing its habitat: activity close to nests, which affects breeding success, and the felling of trees fit for nesting.",
+   "key_sha256": "678078690ccae21facca5db1752d079f85f084106312e661a7acf6f7d6370d01",
+   "note": "The grounds say 'Human disturbance to […]'. The line matches.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between ten thousand and a hundred thousand birds are estimated to be alive, but the numbers seem to be going down.",
+   "key_sha256": "7e8cdf76e1004e50b3b356f4f1b5b82f5d1acc445e13ff9f9ec7d968476fb619",
+   "note": "The grounds say 'an estimated 10 […]'. Both hedges, 'estimated' and 'seems', are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In South Australia and in Tasmania its rank is Vulnerable; in Victoria, Threatened.",
+   "key_sha256": "a0bcc52c61fed8344670a8187f57f283fb70f5296193bd043280d50a276cb04e",
+   "note": "The grounds say 'Threatened in Victoria […]'. The line matches.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book foretold a time when the bays of Australia’s southern coast would be without it.",
+   "key_sha256": "43db29058a453c5d8a7a038feb2ee6b26293b9e438e60cbab28bc2d20c92121e",
+   "note": "Gould's Handbook, 1865, says 'a period will doubtless arrive when the bays and inlets of the southern coast of Australia will no longer be adorned by the presence of this elegant species'. The kind of source and the year are right.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the sun shines, a bird hunting above water often flies straight at the sun, or square to it: seemingly so that no shadow falls on the water to warn the prey.",
+   "key_sha256": "492e26f5449f5fe847de0a074fc309e4c9233b12a8c14442ee57bd9293a4064b",
+   "note": "The grounds say 'often flies directly […] ... alerting potential prey'. The line keeps 'often' and 'seemingly'.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One display on record: the pair flies high, then one bird flips onto its back and tries to lock claws with the other. If it works, both tumble down in cartwheels and part as the ground nears.",
+   "key_sha256": "aade48e9b2ebd29bf16bbc3df268938f067bf8f1f3e2dfe5ffcd629810dbdf6b",
+   "note": "The grounds say 'A talon-grappling […]'. The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book likens it to a large butterfly, as it floats in circles above its hunting-ground on motionless wings with the tips turned up.",
+   "key_sha256": "3122b041faaf4e3ac966506f7eab7c79160a867bc1114b4fa326e582f652f44b",
+   "note": "Gould, 1865, says it is seen 'floating ... in circles, with the tips of its motionless wings turned upwards', and that this gives 'no unapt resemblance to a large butterfly'. The book credits the likeness to the broad wings and short neck and tail, but 'as' can be read as 'while it floats', so the line holds.",
+   "rests_on": [
+    "butterfly"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, described it formally in 1788 as Falco leucogaster. His account went back to a specimen obtained in February 1780 on Princes Island, off Java’s westernmost cape, on the last voyage of Captain Cook.",
+   "key_sha256": "4e6a5af9123e62df412c8ddf981cbe57312cd2a56acebf699eb6299631276f5f",
+   "note": "The grounds give Gmelin, German naturalist, 1788 and Falco leucogaster. The account rests on a specimen obtained in February […] Cook's last voyage. Leaving out Latham's go-between description is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its species name, leucogaster, comes from Ancient Greek words for “white” and “belly”.",
+   "key_sha256": "c34df04e431239b005c691d103e1efbb7e0bef80bdc03a33b7c60878808dbc32",
+   "note": "The grounds say: \"derived from the […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “White-bellied Sea-eagle”; its scientific name there is Polioaëtus leucogaster.",
+   "key_sha256": "55d242f4d7ef79d82cb182827490e0bd184096e772f5e874692360bc2c8c0b12",
+   "note": "The grounds read \"POLIOAËTUS LEUCOGASTER. White-bellied Sea […] cite Gould, Handbook, 1865, so the kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A local name for it, burung hamba siput, means “slave of the shellfish”: in Malay folk tales the eagle screams a warning to the shellfish when the tide turns.",
+   "key_sha256": "a7709b985f557362bc29d60ac16af92f9be8a536167db978f2119ddc6da6021f",
+   "note": "The grounds say Malay folk tales […] that burung hamba siput […]\".",
+   "rests_on": [
+    "wp:Cultural_significance/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A snake stands for “reptiles”.",
+   "key_sha256": "d741970cf940dce3646f0eb7541c3a8b5babc1e43dc4779684fb74bad48e3985",
+   "note": "The picture under \"reptiles\" is lorc/snake, which the reader judged a \"stand-in\". The line says just that: a snake stands for reptiles.",
+   "rests_on": [
+    "wp:Feeding/p4/s1",
+    "wp:Feeding/p7/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Moreton Bay on the east to Swan River on the west”, and the map does not draw it: the two ends of a stretch of coast (“from … to …”), a bay and a river; no area of the map’s set has either name.",
+   "key_sha256": "831ff41a55bc3375ebc957f9cedf688578dfb7fef43dd87528c22e173f457dc8",
+   "note": "In \"from Moreton Bay on the east to Swan River on the west\" the two places are the ends of a stretch, one a bay and one a river. Neither is an area of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “all the small islands in Bass’s Straits”, and the map does not draw it: islands named only by the strait they lie in; no area of the map’s set has that name.",
+   "key_sha256": "5168b958a9b60de1638cb419d0d2ff463359ec3d57cda79c95fbc43645354c5e",
+   "note": "\"all the small islands in Bass's Straits\" names the islands only by their strait. The map's set has no area of that name.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the north coast; and I have no doubt that its range extends over the islands of the eastern archipelago”, and the map does not draw it: a coast told only by its direction, and islands of which the book gives only a guess; no area of the map’s set has either name, and nothing is filled for these words.",
+   "key_sha256": "d500982a5028c1f3bbc67f640425d12e529a6183d218906b8aac82eba9c4a8ba",
+   "note": "\"an example from the north coast\" gives the coast only by its direction. \"I have no doubt that its range extends over the islands of the eastern archipelago\" is a guess, as the line says.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1865: Australia’s mainland, Tasmania and India. The other eight lands are filled for one sentence of Wikipedia’s. Of the first line below, the south of China is not drawn, and of Southeast Asia’s coasts only the lands in the legend.",
+   "key_sha256": "008703fcc7816b866615cffe459c81e01c00150925b847ca14e7de1224d0ce14",
+   "note": "The map lists eleven lands under Lives. Australia, Tasmania and India rest on the 1865 book (\"southern coast of Australia\", \"In Tasmania it is especially abundant\", \"peninsula of India… sea-shores\"); the other eight rest on the one Wikipedia sentence. China and the Indochina lands are not filled, as the line says.",
+   "rests_on": [
+    "range3",
+    "range2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the bays and inlets of the southern coast of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f0171a1e7c4d992fb2909ada6e339a9e55372db54b898476e5883baafad8ea10",
+   "note": "\"Will no longer be adorned by the presence of this elegant species\" implies the bird is now on \"the bays and inlets of the southern coast of Australia\", and \"Australia\" names the area. The book means only the southern coast, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Tasmania it is especially abundant in D’Entrecasteaux Channel, and along the banks of the Derwent and the Tamar”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2ba6d86d1d293dc9403587a54860563f4078dfbe4214b15d5fac5ecf122fc7db",
+   "note": "The book says \"In Tasmania it is especially abundant\" in the D'Entrecasteaux Channel and along the Derwent and Tamar, so the bird is found there. The book means only parts of Tasmania, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the peninsula of India generally; indeed Mr. Jerdon states that it inhabits the sea-shores of the latter country”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fef7b4a255b574551d9820cd047e256c0627d03bb34baf3c77a0c74cfbf7ad68",
+   "note": "\"Mr. Jerdon states that it inhabits the sea-shores of the latter country\", the latter country being India, so the book says the bird is found there. It means only India's coasts, a part, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Bangladesh” and “Sri Lanka” are filled and listed under “Lives”, for these words of Wikipedia’s: “Bangladesh, and Sri Lanka”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "604bf9c5f7670f26596e2d56dac551ea2bf5ac0a1e49d243f3a3a2760c6fd73c",
+   "note": "\"found regularly ... in India, Bangladesh […]\" names both lands as places of the bird, with no hedge on them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Myanmar”, “Thailand”, “Malaysia” and “Indonesia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Burma, Thailand, Malaysia, Indonesia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "386e8311adcc73c9db29e5482e3d3439bc866a4bf6dc2b5800c2b40c859f0647",
+   "note": "\"coastal Southeast Asia […]\" is said under \"found regularly\". Burma is the older name of Myanmar.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Philippines”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b06402b675de33939f9373988a3475788f664cb229f43d6d237ac7ddc35dc80d",
+   "note": "\"the main and […]\" are named as a place where the bird is found regularly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Papua New Guinea (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Bismarck Archipelago”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c1cd626d01712ee179e5b3069654b7b7f619268a5e6be3412fa163db46506bbe",
+   "note": "The sentence does say the bird is found through \"the Bismarck Archipelago\", a part of Papua New Guinea. The grounds do not show whether that island group lies within the map area named \"main part\"; the sentence's \"New Guinea\" would carry the fill more plainly than the words cited.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "95fbce7e08353032d003320fb0332b056c0649b215c52615fd4fa6db2be8d1df",
+   "note": "\"rated as Least […]\" is the same Red List status, with no year. The declines it names are not a status.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "029a95b42218c8eaa3b3e1e43869827d695414086345cd34d5eac83bf11cb8dd",
+   "note": "\"Threatened in Victoria […]\" are listings of states, not Red List statuses.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ec8df0bd06adedb752e2455747582a00e15b189a76cdc849927e92dcf1534b95",
+   "note": "\"listed as being […]\" is the same status, with no newer year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "93379291d122ea19d78a64780a7668dbba8e94d9a44f98729aee3be4bd42ad19",
+   "note": "\"Threatened under Victoria's […])\" is a listing under a state's law, not a Red List status, and 1988 is not a newer year.",
+   "rests_on": [
+    "wp:Australia/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8daea766ebd89a9dbed8d005fc94937c3f4905fe5575b2b58b0f02648c04bbe9",
+   "note": "The sentence gives a 'vulnerable' listing on the 2007 Victorian advisory list. That is a state list, not an IUCN Red List status, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Australia/p1/s6"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "status-read-6",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "85d1fe73d0c8be347ce310d9e43e4bd350a8370514410e969d1c10c1f771fc8b",
+   "note": "'Vulnerable under Schedule […]' is a listing under a state law, not a Red List status.",
+   "rests_on": [
+    "wp:Australia/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grey and white eagle of the coasts",
+   "key_sha256": "c803177a6c9600cc05be5b735ba26976908956fc033cc181706a9c099cc86cd5",
+   "note": "The grounds say 'white head, breast […]' and 'upper parts are […] give 'coasts and major waterways' and 'its peculiar province is consequently the sea-shore'. The title does not say 'only' coasts, so it claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size, look and age",
+   "key_sha256": "9753e97f5459bb00a22dce0563ba906b22d3e98814fdb153177147b7f2e7ad50",
+   "note": "Under the title stand weights and wingspan (size), adult and juvenile plumage (look), and breeding age and a lifespan 'thought to be […]' (age). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "70f1476d43e66a76b69f9f833c47c0e94ce4558531b15d9f6d05e756c576686a",
+   "note": "The quotation is from John Gould, Handbook to the Birds of Australia, vol. 1, 1865, which is a book of 1865 as the line says.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', and the page shows 'platform' under this line.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8b3516ecf46e80c1973501759c87c5fe250c7c9ce12d06975f6894d13b908396",
+   "note": "Under the title stand pairing and monogamy, Gould's 'seen in pairs', and the harassing of smaller raptors (behaviour), and the 'goose-like honking call' (voice).",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "habits2",
+    "wp:Description/p4/s1",
+    "wp:Feeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Australia’s mainland and India are filled whole, though the 1865 book speaks of the southern coast of the one and the sea-shores of the other. “About this map” lists what it names that is not drawn.",
+   "key_sha256": "27f6fe9970dcf4653b2ffa399414f0fd1e679e5b5a66973fe4d6d6f4b24c4539",
+   "note": "The legend fills Australia (main part) for “the bays and inlets of the southern coast of Australia” and India for “the sea-shores of the latter country”, both from Gould’s Handbook of 1865. The map’s list “Named in the book, not drawn” carries the claim that “About this map” lists what is not drawn.",
+   "rests_on": [
+    "range3",
+    "range2",
+    "habitat2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1865: Australia’s mainland, Tasmania and India. The other eight lands are filled for one sentence of Wikipedia’s. Of the first line below, the south of China is not drawn, and of Southeast Asia’s coasts only the lands in the legend.",
+   "key_sha256": "a828406c0323bdcf631a37ecb425b9187582b338ac2f53e737d636d9bb88a351",
+   "note": "Australia (main part), Tasmania and India rest on the 1865 book. The other eight lands (Bangladesh, Sri Lanka, Myanmar, Thailand, Malaysia, Indonesia, Philippines, Papua New Guinea) all rest on the one Wikipedia sentence. The map’s Lives list has no China, and of “all of coastal […]” it fills only the lands in the legend (Indochina is left out).",
+   "rests_on": [
+    "range3",
+    "range2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Papua New Guinea (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Guinea and the Bismarck Archipelago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8eca3519d7651f3c3591b1cd0d66d1d3ca1805f704c914fc7e1654c5c09458af",
+   "note": "The sentence says the bird “is found regularly … eastwards through New […]”, with no hedge. Papua New Guinea’s main part lies on New Guinea, so the fill under Lives is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliaeetus leucogaster",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Wikipedia’s article now files it in a different genus from the game card’s: Icthyophaga, where it is one of six eagles. So the article writes Icthyophaga leucogaster, not Haliaeetus leucogaster.",
+   "key_sha256": "1ac2945336b0476e7325b3be2b476205ed820e44cfd1a9d5e37040edaa1fb5fc",
+   "note": "The grounds say \"It is now […]\" and name it \"(Icthyophaga leucogaster)\". The game card's Haliaeetus leucogaster is not among the grounds; it rests only on the bird's name as given above the items.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

@@ -399,7 +399,7 @@
    "map": {
     "fills": [
      {
-      "area": "NLD",
+      "area": "su-NLD",
       "kind": "breeds",
       "word": {
        "id": "map1",
@@ -409,7 +409,7 @@
       }
      },
      {
-      "area": "FRA",
+      "area": "su-FXX",
       "kind": "breeds",
       "word": {
        "id": "map2",
@@ -446,6 +446,23 @@
       }
      },
      {
+      "area": "su-ESC",
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "range2",
+       "from": "It is found in Madeira, the Canaries (rarely)",
+       "to": "It is found in Madeira, the Canaries (rarely)"
+      },
+      "why": {
+       "id": "map6w",
+       "say": "a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler",
+       "on": [
+        "range2"
+       ]
+      }
+     },
+     {
       "area": "ETH",
       "kind": "lives",
       "word": {
@@ -477,15 +494,6 @@
      },
      {
       "word": {
-       "id": "nd3",
-       "word": "range2",
-       "from": "the Canaries (rarely)",
-       "to": "the Canaries (rarely)"
-      },
-      "why": "the book says “rarely”: a straggler’s land is not filled"
-     },
-     {
-      "word": {
        "id": "nd4",
        "word": "range2",
        "from": "down to Cape Colony and Madagascar",
@@ -497,7 +505,7 @@
    },
    "which": {
     "id": "which",
-    "say": "France is filled whole, though the book names the marshes of the Loire and parts of the south and east. Holland is drawn as the Netherlands, the Spanish Peninsula as the main parts of Spain and Portugal, Abyssinia as Ethiopia. “About this map” lists what the book names that is not drawn.",
+    "say": "The main part of France is filled whole, though the book names the marshes of the Loire and parts of the south and east. Holland is drawn as the main part of the Netherlands, the Spanish Peninsula as the main parts of Spain and Portugal, Abyssinia as Ethiopia. “About this map” lists what the book names that is not drawn.",
     "on": [
      "habitat2",
      "nest1",
@@ -527,18 +535,18 @@
     }
    ],
    "map_note": {
-    "text": "The fills are from a book of 1899, except Senegal and Madagascar, which a sentence of Wikipedia’s adds. The lines below reach much farther than the map: in Europe only the Netherlands, France, Spain and Portugal are filled, and in Asia nothing. France and the Netherlands are filled as whole countries, not as their main parts alone: any land overseas that the map counts to them is coloured with them, though the book names only Holland and parts of France. A fun fact below has French Guiana only among stray records.",
+    "text": "The fills are from a book of 1899, except Senegal and Madagascar, which a sentence of Wikipedia’s adds. The lines below reach much farther than the map: in Europe only the Netherlands, France, Spain and Portugal are filled, and in Asia nothing. France and the Netherlands are drawn as their main parts, in Europe, though the book names only Holland and parts of France.",
     "of": [
      "map1",
      "map2",
      "map3",
      "map4",
+     "map6",
      "map5",
      "mapw1",
      "mapw2",
      "rng1",
-     "rng2",
-     "ff3b"
+     "rng2"
     ]
    },
    "tiles": [
@@ -920,8 +928,8 @@
   "When it is active: the article says dawn and dusk, with roosting at night; the 1899 book says twilight “or even nocturnal”. Both are shown, the book’s as the book’s.",
   "The young: the article’s opening has them fledge six weeks after hatching, its body at about six weeks; the figure is the body’s.",
   "Who stays and who migrates: the article’s opening calls the birds of Africa and of tropical Asia mainly sedentary, with now and then a move elsewhere; its body says that Africa’s birds are resident and the eastern birds largely so. The page follows the body.",
-  "The map, the book’s fills: Holland is drawn as the Netherlands, France whole, the Spanish Peninsula as the main parts of Spain and Portugal (the book names Madeira and the Canaries by themselves), then Madeira, Cape Verde, Northern Africa (the map’s subregion of that name: seven lands) and Abyssinia as Ethiopia. France is filled whole by the rule, since the book names none of its far parts by themselves; so its lands overseas are painted as “Breeds” too, French Guiana among them, where the article has the bird only as recorded. A first wording of the line under the legend said so; a second reader doubted it, since the legend does not show those lands, and the words were taken out. In the second pass (7 Dec 2026) the second reading asked that the page say it: the line under the map now says that France and the Netherlands are filled as whole countries and that any land overseas the map counts to them is coloured with them, and it names the fun fact that has French Guiana only among stray records. Two wordings that said outright that those lands are coloured as breeding lands went before it: one failed the checker (it spoke of what no source says, which the build keeps for the sources’ part), the next was doubted by its reader, since the grounds do not show which lands the fills hold. The set has the main parts (su-FXX, su-NLD); the guide’s clause gives the land whole here, and a ruling on that clause would mend the map.",
-  "The map, not drawn from the book: Belgium (mainly a visitor on passage), Germany and Russia (the two ends of a “from … to”), the Canaries (“rarely”), Cape Colony and Madagascar (after “down to”). The book’s countries on the north side of the Mediterranean, which the bird leaves in the cold season, name no area and are not listed.",
+  "The map, the book’s fills: Holland is drawn as the main part of the Netherlands, France as its main part, the Spanish Peninsula as the main parts of Spain and Portugal (the book names Madeira and the Canaries by themselves), then Madeira, Cape Verde, Northern Africa (the map’s subregion of that name: seven lands) and Abyssinia as Ethiopia. Until 7 Dec 2026 France and the Netherlands were filled as whole countries, by the rule as it then stood, and their lands overseas were painted as “Breeds” too; the line under the map said so. The owner ruled that day that a land of Europe is drawn as its main part where the source speaks of the bird in Europe; the two are drawn so, and the line under the map says it.",
+  "The map, not drawn from the book: Belgium (mainly a visitor on passage), Germany and Russia (the two ends of a “from … to”), Cape Colony and Madagascar (after “down to”). The book’s countries on the north side of the Mediterranean, which the bird leaves in the cold season, name no area and are not listed. On 7 Dec 2026 the owner ruled that a land the book calls rare for the bird is filled (rare is not a straggler). The Canaries were filled for that ruling in two wordings (with Madeira and Cape Verde; by themselves); both times the second reader doubted the fill for the book’s “rarely”, the reader being told the rule of names and not the ruling, and the fill was taken out. In the second pass of that day the Canaries are filled once more, in a fill of their own, and the fill names the ruling as its ground, as the generator lets a fill do; that ground is handed to the second reader.",
   "The map, from Wikipedia: Senegal and Madagascar are added as “Breeds” for the sentence that names both as breeding places in Africa (clause “named”). Not added: Portugal (the book’s peninsula fills it already), Kazakhstan, China and the Philippines (ends of a range that would stand apart from the other fills), Korea, Thailand and Malaysia (only some birds fly there), Britain (vagrants), French Guiana, Barbados, Brazil, Trinidad and Tobago (records), and the three continents that one sentence names whole: other sentences name their parts, and the parts are what the map draws. So Asia and the middle and east of Europe stay empty, and the line under the map says so.",
   "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. Both status sentences of the article state the same; the year 2019 in one of them belongs to the count of birds. No “also” is shown.",
   "The count of birds: the article gives its two figures as an estimate, as of 2019; the word “estimate” and the year stand in the name over the figure, since the generator knows no hedge of that kind.",

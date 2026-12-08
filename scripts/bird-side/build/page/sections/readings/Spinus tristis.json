@@ -1,0 +1,904 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Spinus tristis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer the male American goldfinch is bright yellow; for the winter he turns an olive colour.",
+   "key_sha256": "aa0dbcea1fa8fe8d19e286203b19311c0d5be509407936505d9698b1f3eeddd2",
+   "note": "The grounds say 'the male is […]'. The line says only this.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The yellow is made by pigments called carotenoids, which come from plants in its food.",
+   "key_sha256": "d73701c1e78450d4c9d75aa0bc91d0384a175e48055b07a4ab2e260c19b2fa95",
+   "note": "The grounds say 'a color produced […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It moults in spring and again in autumn. No other cardueline finch changes its feathers twice in a year.",
+   "key_sha256": "13a9232ebc4d3dd6d8dccdeca4a6d46c1611fbf6e03b8a70719136fe1a445841",
+   "note": "The grounds say 'undergoes a molt […]' and 'the only cardueline […]'. The line matches both.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the summer male: rich yellow, a black patch on the crown, black wings and a black tail.",
+   "key_sha256": "523300fedefb7af8eb4e789f7478bc263d689f91d892b5b2b6a6e986312aafa3",
+   "note": "Coues, Key to North American Birds, 1903, describes the summer male: 'Rich yellow', 'a black patch on crown', 'wings black, more or less edged with white', 'tail black'. Leaving out the white edging and spots is an omission, not a fault.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the black cap disappears in September; the plumage in general turns a pale flaxen-brown above, and stays so until the following April or May.",
+   "key_sha256": "7ff17bc62f288f52320927723eac3800f398491dab03010a08009f673c866690",
+   "note": "Coues 1903 says 'In September, the black cap disappears; the general plumage changes to a pale flaxen-brown above … this continues until the following April or May'. The line matches.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11–14 cm",
+   "key_sha256": "5baf65c3fea151b331e3242a627b09bafab8b6a4dc3e51bf0fc20f0ec3bc8dd7",
+   "note": "The sentence gives '11–14 cm […]', which is the same number, unit and span as the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 19–22 cm",
+   "key_sha256": "5311dbcdf0ecd7545dfe68c0a961e8188d2a544feea75648361f350d0449dc20",
+   "note": "The sentence gives 'a wingspan of […]'. The page's name 'Wings spread' means the wingspan, so the figure is said of the right thing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 11–20 g",
+   "key_sha256": "6735b138963e88807bb0c53fe7b7987acba218acaed7fcbc535f67d055e5bb9e",
+   "note": "The sentence says 'It weighs between […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After the spring moult the male’s body is brilliant lemon yellow, with a jet-black cap and a white rump that shows in flight. The female is brown for the most part, paler underneath, with a yellow bib.",
+   "key_sha256": "07d604c6b71cbe2131ce9c784b5bd0ce34ca3bd910b8b2f6a19cb91e272fb6c3",
+   "note": "The grounds say 'brilliant lemon yellow … jet black cap […]' and 'The female is […]'. 'For the most part' keeps the hedge 'mostly'.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the year the small, cone-shaped bill is pink. With the spring moult it turns bright orange, in male and female alike.",
+   "key_sha256": "cdb324a23cb421e431defb965fa6389644f535d51613803922d173b3839b579c",
+   "note": "The grounds say 'small, conical, and […]'. The line keeps the hedge 'most of the year'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After the autumn moult the two sexes look almost alike: olive-brown on top, buff underneath, the face and bib pale yellow. The male then shows yellow patches at the shoulder.",
+   "key_sha256": "5ce256f2b9abcf2044135a98022f22b18b79398ff1574decf87abe064291d0f1",
+   "note": "The grounds give 'buff below and […]' and 'the male has […]'. The line keeps 'almost'.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers open country with plenty of weeds: meadows, fields and flood plains, and also gardens, orchards and roadsides.",
+   "key_sha256": "1e92fe297fc7268860a1385b42e878e7f85badc21a64d92b04693646334d147d",
+   "note": "The grounds say 'prefers open country […]'. The line lists the same places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open deciduous woods, woods along rivers and areas of second growth are other places where it may be found.",
+   "key_sha256": "d1e847d258e6f3ca120806dbc2e4037a153ecac34f8181d9f4223fd91054cc37",
+   "note": "The grounds say 'may also be […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bird feeders draw it to places where people live, and it is often found there. The feeders raise its rate of survival in those places.",
+   "key_sha256": "ccff223b554e560a8908df07f7f715ff0296ad1cc30f91fdae5244dbd7a1aec9",
+   "note": "The grounds say 'often found in […]'. 'Often' is kept, and the reason and effect are the grounds' own.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds are its main food. Occasionally it eats insects, and it feeds insects to its young as well, for the protein.",
+   "key_sha256": "121b95f3717f2bbb454e48b72b253ac75af6adc317e77eb69098ec570a094910",
+   "note": "The grounds say 'mainly granivorous, but […]'. The line keeps 'main' and 'occasionally'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its seeds come from many kinds of plants, often trees, grasses and weeds. Sunflower, dandelion, thistle, teasel, ragweed and alder are among them.",
+   "key_sha256": "a1ac6663b6c9f7f2aa8ccc35ff15ec2f5302dc95e4282e3ea505e7026f3a5d54",
+   "note": "The grounds say 'a wide variety […]'. The six plants the line names all stand in the grounds' list, and 'among them' marks them as only part of it.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it feeds especially on the seeds of thistle and button-wood.",
+   "key_sha256": "f0b3dcf0843eb2e4276f48727b6b98bbb333bd3a1be7664f9547afaa970be198",
+   "note": "The grounds are Coues, Key to North American Birds, 1903: 'feeds especially on seeds of thistle and button-wood'. The kind of source and the year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It uses its feet a great deal when it feeds, and often hangs from a seed head to get at the seeds more easily.",
+   "key_sha256": "5a8526b85784e4d6f6909dbda5b5cba1516235450c02601b13d6640a6adac3ba",
+   "note": "'Uses its feet […]' is carried by 'a great deal', and 'frequently hangs from seedheads... to reach the […]' by 'often hangs'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "afa0d1e33fee15f5c45b07fbf73bec0cd9cd77f6aba2869f8e229127272dce66",
+   "note": "The grounds say 'The clutch is […] matches 4–6 eggs.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–14 days",
+   "key_sha256": "bf681dc3d80b905bf6bb3bf95f26c662389ef46da2d397802edefc2c1d9406c6",
+   "note": "The grounds say 'The chicks hatch […]'. That is the span the eggs are incubated, so the figure matches.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "plumage",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks finish growing their juvenile plumage: 11–15 days",
+   "key_sha256": "8ce5bee40ceadc08701dee834a158591fb2943240a921ce51bd5dfdae46151d3",
+   "note": "The ground says \"completing the growth […]\". The figure, its span and its name match.",
+   "rests_on": [
+    "wp:Breeding/p6/s4"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In late summer the female builds the nest in a deciduous tree or shrub, among the branches, as high as 10 m up.",
+   "key_sha256": "2b52542c82b87ac76c61cfe6722c2302d1d441c24b8cffed4f082cb37d48264e",
+   "note": "The ground says \"built in late […]\". \"As high as 10 m\" keeps the \"up to\".",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book places the nest in a crotch of a low tree, a bush or a tall weed.",
+   "key_sha256": "d18e53c0058de40ec4d68ae0e86aa94fddbeffb7697d3b00dc98606841f95fe1",
+   "note": "Coues's Key, 1903, p. 393, says \"placed in a crotch of a low tree, bush, or tall weed\". The kind of source and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each egg is oval and bluish-white, roughly as big as a peanut: about 16 mm by 12 mm.",
+   "key_sha256": "381bf11540c8116c002e1f7926ccf8916382af146911dc52514a5e32e80b2e44",
+   "note": "The ground says \"bluish-white eggs […]\". The line keeps the hedges \"about\" and \"roughly\".",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs; her mate carries food to her. Most pairs raise just one brood in a year.",
+   "key_sha256": "1d40a2fbd2c0486e055849b9d28f1e4d0ed415a75b39093a27328d7e505c18a7",
+   "note": "The ground says \"incubated by the […]\". The line matches, with \"most\" kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight makes a wave. Normally a run of wing beats lifts the bird, then it folds its wings and glides in an arc, and the pattern starts again.",
+   "key_sha256": "c66848ed7d9d1efdd74a55096523bdecff29ea2ea14c33946f214f1947a5327d",
+   "note": "The grounds say \"undulating pattern, creating […]\" and \"normally consists of […] line matches, with \"normally\" kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not breeding it is a sociable bird, often found in big flocks, and usually other finches are with it.",
+   "key_sha256": "ca0e801e35153865acbccfedb3c5aca1e40dbec68d0a24129cfad2a6df1cd169",
+   "note": "The ground says \"gregarious during the […]\". The hedges \"often\" and \"usually\" are kept.",
+   "rests_on": [
+    "wp:Sociality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a string of twitters and musical warbles, often including a long note. It has several different calls, and a listener hears one of them as “po-ta-to-chip”.",
+   "key_sha256": "d5d4c7c9600013f8d8a0dda8756cb0270fcfde865b92b89a5c5dfdff86a19694",
+   "note": "The grounds say \"a series of […]\" and \"several distinct vocalizations […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p5/s1",
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During nest-building the male drives off other males that come into his territory, and the female does the same with other females. Once the eggs are laid, this fierceness fades.",
+   "key_sha256": "ff8deca839e76970615813539d4a5d7a13ce4e38592402d89270187a915a39a2",
+   "note": "The grounds say \"While the nest […]\" and \"This aggressiveness subsides […]\". The line matches.",
+   "rests_on": [
+    "wp:Sociality/p1/s4",
+    "wp:Sociality/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “N. Am.”; the map fills North America whole. The book’s “especially Eastern U. S.” and its winter limit, New England, are not drawn by themselves.",
+   "key_sha256": "d41f043b9138456b50eff0f37738fad753b690fcb442dcf5d3089e13c9e46c0d",
+   "note": "The book has \"N. Am., especially Eastern U. S.\" and \"winters as far north as New England\". The legend shows Lives: North America, and \"Named in the book, not drawn\" lists both phrases, so the line describes the map correctly.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it breeds across North America, coast to coast: north to Saskatchewan, south to northern California in the west and North Carolina in the east.",
+   "key_sha256": "d4161f842ceee87768a8c6f9cf451e4416af6ad4771e44bce28a516e82ae6a5b",
+   "note": "The grounds say \"coast to coast\" and \"bounded on the […]\". They give North Carolina on […].",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also said to range from the middle of Alberta to North Carolina in the breeding season.",
+   "key_sha256": "8ae454ede8a777438416592d4676e3ab356d6f4d2910d5b5b38737266d4f16ac",
+   "note": "The grounds say \"ranging from mid […]\". \"It is also said\" adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is found from southern Canada southward across the United States, as far as parts of Mexico.",
+   "key_sha256": "29e6da6a6a76d7d1118ec8d405a1df2502f6670b37c9f1da11aae7bc3b8c1ef1",
+   "note": "The grounds say \"winter range includes […]\". The hedge \"parts of\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates a short distance, moving south when the weather turns colder and food gets scarcer.",
+   "key_sha256": "4e29b9d3082bc5bf90b8d9b66cda0b60d81987b4c6b2e866582359d56218e65b",
+   "note": "The grounds say \"short-distance migrant […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Red List of 2025 puts it in the category of least concern.",
+   "key_sha256": "e1886a892685558121e11e521f6acff08a1a6864af0557dc969ba581ce1686b6",
+   "note": "The grounds say \"evaluated as least […]\". The year and status match.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is large. It has 42 to 47 million mature birds, but that number is expected to be going down.",
+   "key_sha256": "3779f58c7e0c3a96a9c2b2b46165259ad4639eeee5697e507da903c9f3731202",
+   "note": "The grounds say \"has a large range\" and \"population (42–47 […]\". The figures match, and the hedge \"expected\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What people do has generally helped this bird and is no threat to it. It is widespread all through its range.",
+   "key_sha256": "3739bfb7d0fa7e11ee0ed49af9051ab9e75c4eb84dc819245b349cacba835cd8",
+   "note": "The grounds say \"Human activity has […]\" and \"not threatened by […]\".",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blue jays, squirrels, weasels and snakes may destroy its eggs or kill its young. Cats and hawks are a danger to young and grown birds alike.",
+   "key_sha256": "8f6e7cfbe407cde39f1c5be65744c6b3b6c5e1aed342c3b0c4fe264839763615",
+   "note": "The grounds say \"snakes, weasels, squirrels […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other finch starts breeding so late in the year, and no other native bird of North America, except occasionally the sedge wren.",
+   "key_sha256": "26fb6a5982d2e0254c82f9f905111de176b043c86f57aad36abc6da1a773bdd3",
+   "note": "The grounds say \"later in the […]\". The hedge \"occasionally\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This may be because late summer is rich in seeds, most of its food.",
+   "key_sha256": "bc6d553cbaf3b9cf95e901309408f156d1416750a9aa3db63f1e9edc4f7513ac",
+   "note": "The grounds say \"This may be […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is woven tightly enough to hold water. After a rainstorm chicks can drown unless the parents cover it.",
+   "key_sha256": "047d1146c763479d706152c81117074bc4b42d59573fae9cba90a64ba7446a71",
+   "note": "The source says the nest \"can hold water\" and that it is \"possible […]\". The line's \"can drown unless the parents cover it\" keeps that hedge.",
+   "rests_on": [
+    "wp:Breeding/p4/s7"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one study 9% of its nests held eggs of the brown-headed cowbird. Studies show that few such eggs hatch, and no cowbird chick grows up to leave the nest.",
+   "key_sha256": "8a48b0e4d7a8d7dd58e0a67a9bf5c68e47370be196143701640525d1d10612e1",
+   "note": "The source gives \"One study found […]\" and \"low hatching rates […]\". \"Few hatch\" and \"no chick leaves the nest\" say the same.",
+   "rests_on": [
+    "wp:Breeding/p7/s2",
+    "wp:Breeding/p7/s4"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The seed-rich food of goldfinch chicks is thought not to nourish a cowbird chick enough.",
+   "key_sha256": "e24e4cbfd1e9d8a033fc6132589e233907f606444b85f5d73aad458234aec9b5",
+   "note": "The source says \"It is thought […]\". The line keeps the hedge \"is thought\".",
+   "rests_on": [
+    "wp:Breeding/p7/s6"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three states have it as their state bird. In New Jersey and Iowa its name is the eastern goldfinch; Washington calls it the willow goldfinch.",
+   "key_sha256": "981edc3c2ee7d7dbe94d45f88d9c3a62fce703346baa541599192e2b309ad9a2",
+   "note": "The source names Iowa and New Jersey (\"eastern goldfinch\") and Washington (\"willow goldfinch\"), which is three states with those names.",
+   "rests_on": [
+    "wp:State_bird/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Washington it was schoolchildren who chose it, in 1951.",
+   "key_sha256": "f31ff59da6bc9d7095d67c3ab5f11055a846f6a2b8b06271be5a1ca1c21799ab",
+   "note": "The source says \"chosen by schoolchildren […]\".",
+   "rests_on": [
+    "wp:State_bird/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tristis, its species name, means “sorrowful” in Latin.",
+   "key_sha256": "652df9e520a280acecb4aa8a9f7b378c8f6561be775e83ffefef11c608ed947c",
+   "note": "The source says \"the species name […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives “sad” for tristis and says the name comes from the bird’s note.",
+   "key_sha256": "8f7e6224cb42fc2a2156402ee165c3dc28c5d721e6134e0a89026703eb44de60",
+   "note": "Coues's Key, 1903, gives \"Lat. tristis, sad; from its note\". The kind of source (a book) and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book also names it Yellowbird, Thistle-bird and “Wild Canary”.",
+   "key_sha256": "9402c1144d2884584e9e0dd41d7747f8a6109bfcde965cb9cfef9176313d8148",
+   "note": "Coues 1903 lists \"Yellowbird. Thistle-bird. 'Wild Canary.'\" as names of the bird.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "With that plumage grown, the chicks begin to practise short flights near the nest.",
+   "key_sha256": "cb0bc31e8d8b3453a1bedfc42132e2454ae0f70f4ee27ec1a323ac9656324404",
+   "note": "The source says the chicks complete \"olive-brown juvenile […]\".",
+   "rests_on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s4"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “especially Eastern U. S.”, and the map does not draw it: a part of the United States, told by a direction; the United States lie inside North America, which is already filled, as “Lives”.",
+   "key_sha256": "48415af2c160562353c300c82df56ee9c085796cd4c366df6404a1158ca75a32",
+   "note": "The book gives \"N. Am., especially Eastern U. S.\": the bird is found in North America, which the page fills as Lives, and \"Eastern U. S.\" is a part set apart by a direction. The note describes this rightly.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “winters as far north as New England”, and the map does not draw it: a limit (“as far north as”): the book says how far north it winters; and no area of the map’s set has the name New England.",
+   "key_sha256": "4e96ecd465f5ad81d2af4f5c894a24b04ad2cbb3cea2806593492d6f1d476c56",
+   "note": "The book says \"irregularly migratory, but winters as far north as New England\". That is a northern limit of the winter range, not a statement that New England is a wintering area, and the map's legend does not list New England.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled whole for a 1903 book’s “N. Am.”. Wikipedia’s sentences mark Alberta and North Carolina, the two ends one of them gives for the breeding season, as “Breeds”, and Mexico as “Winters”. The lines below take the bird no farther north than Alberta and Saskatchewan and no farther south than Mexico; the map fills more.",
+   "key_sha256": "e617d66904fcfa0234304379b6eef35061fab40af1bc856d0f200df545a61245",
+   "note": "The map fills North America (Lives) for the book's \"N. Am.\", and Alberta and North Carolina (Breeds) for \"ranging from mid […]\". It fills Mexico (Winters) for \"to parts of Mexico\". The other lines reach no farther north than Saskatchewan or mid-Alberta and no farther south than Mexico, so the map does fill more.",
+   "rests_on": [
+    "food1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3c1ae009b3bc9ff52beee1717073baee5b013d9b396009968250a4e79b7462d3",
+   "note": "The book opens its range with \"N. Am., especially Eastern U. S.\", which is the short name of the area and says the bird is found there. The book likely means only part of the area (it names no Caribbean islands or Greenland), which the rule allows.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alberta” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alberta”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "30482149710142852e76233a48b98e31c49df715508c78385387556faba95084",
+   "note": "\"ranging from mid-Alberta ... during the breeding season\" puts the breeding range inside Alberta, from its middle southward. That is only part of Alberta, which the rule allows.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “North Carolina” is filled and listed under “Breeds”, for these words of Wikipedia’s: “North Carolina”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "f5e6867aaf851695b9b7a9d3a2edf8e382b7baaabdd1b1d96702bcc9a7acf67c",
+   "note": "\"ranging ... to North Carolina […]\" gives North Carolina as an end point of the range. It is unclear whether the bird breeds within North Carolina or the range only reaches it; another sentence says the range stretches \"south ... to North Carolina\", which is also only a limit.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “parts of Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e1d01f3101cd20d32e653ee778a3db3b1ee36315ac65de6b35308437d4dd2056",
+   "note": "\"Its winter range ... stretches south through […]\" says the bird winters in parts of Mexico. The rule fills the whole land for a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A new coat twice a year",
+   "key_sha256": "2242fb371dae5fd9d1de5b10435174d12183ce722ea3d74a6797ba3a632646ff",
+   "note": "The grounds say \"undergoes a molt […]\" and \"molting twice a year\", which carry the title \"A new coat twice a year\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "look1",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "d58f2af0c0776928d85a0e4fb746e389e4db6f70f88935ca11b285426cc53aa1",
+   "note": "\"11–14 cm […]\" is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "737dbbf531e7d1ac9d51720e652f537c06cdd0317a9c1fd9d3617dec46cf7577",
+   "note": "\"with a wingspan […]\" is the spread of the wings, not the length of one wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "07ffe16ee4dd001e0556b604fd216b767c0a3cda41ab92b37e70537c2812af25",
+   "note": "The lines under the title give length, wingspan and weight (11–20 g) and describe the plumage and bill, so \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "39b9a29904dc20e1de4f1a0dbb3ca0ed561cbef1e4dc68bc109001e0a9d50f3d",
+   "note": "The quotation is from Coues, Key to North American Birds, vol. 1, 1903, which is a book of 1903, and it gives 'eggs 3–6, usually 4 or 5'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs",
+   "key_sha256": "607a67c1ad8d1df8d1b3773c7e99ca517b2706688f3b36c2e87f9b0f7b2b32a5",
+   "note": "'The chicks hatch […]' gives the length of incubation, which is the sitting on the eggs, so the row name fits the 12–14 days.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', which is exactly what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a14bddfa7ac7765d4dc82095596d1fe84818c0aba6fb7daf88ede6ff77cd87d4",
+   "note": "Everything under the title is behaviour or voice: the undulating flight, the gregarious flocks, the song and calls ('po-ta-to-chip') and the territorial aggression during nest-building. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2",
+    "wp:Sociality/p1/s1",
+    "wp:Description/p5/s1",
+    "wp:Behavior/p1/s5",
+    "wp:Sociality/p1/s4",
+    "wp:Sociality/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book says “N. Am.”; the map fills North America whole. The book’s “especially Eastern U. S.” and its winter limit, New England, are not drawn by themselves.",
+   "key_sha256": "0b2e5f3b23b6dda87ec6943b8956f19993be0d07ba827817776f3c41763c2947",
+   "note": "The book's words are \"N. Am., especially Eastern U. S.\" and \"winters as far north as New England\". The map's rule shows North America filled under Lives, with \"especially Eastern U. S\" and the New England winter limit listed as named in the book but not drawn.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spinus tristis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "North America is filled whole for a 1903 book’s “N. Am.”. Mexico is marked “Winters” for a sentence of Wikipedia’s on the winter range. The lines below take the bird no farther north than Alberta and Saskatchewan and no farther south than Mexico; the map fills more.",
+   "key_sha256": "aab8482e3870c6bc702671a8cfe23841863bbfd1aed0a2b68ddb0cb005855038",
+   "note": "The book is Coues 1903 (\"N. Am.\"), and Mexico is filled for \"stretches south through […]\". The lines below name Saskatchewan and mid-Alberta as the northern bounds and Mexico as the southern one, so a map filling all of North America does fill more.",
+   "rests_on": [
+    "food1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  }
+ ]
+}

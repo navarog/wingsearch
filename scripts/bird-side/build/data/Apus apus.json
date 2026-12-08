@@ -1,0 +1,738 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Apus apus",
+ "common": "Common Swift",
+ "card": {
+  "id": 93,
+  "common": "Common Swift",
+  "set": "european",
+  "points": 5.0,
+  "wingspan_cm": 46,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Swifts stay in the air for months between breeding; the name Apus means (incorrectly) “no feet.”",
+  "power": "Discard up to 5 [invertebrate] from your supply. For each, tuck 1 [card] from the deck behind this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 455,
+   "page": "261",
+   "lines": [
+    [
+     455,
+     2
+    ],
+    [
+     455,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 455,
+     "page": "261",
+     "text_layer": "THE SWIFT. Cypselus apus (Linnaeus).",
+     "text": "THE SWIFT. Cýpselus ápus (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Cypselus apus (Linnaeus)",
+       "scan": "Cýpselus ápus (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Swift”, Cypselus apus (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n454/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 455,
+   "page": "261",
+   "lines": [
+    [
+     455,
+     14
+    ],
+    [
+     455,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 455,
+     "page": "261",
+     "text_layer": "The Swift, often called \" Screecher \" and \" Deviling,\" is an abundant migrant to the British Islands.",
+     "text": "The Swift, often called “Screecher” and “Deviling,” is an abundant migrant to the British Islands.",
+     "differences": [
+      {
+       "text_layer": "\" Screecher \" and \" Deviling,\"",
+       "scan": "“Screecher” and “Deviling,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n454/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n454/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 456,
+   "page": "262",
+   "lines": [
+    [
+     456,
+     5
+    ],
+    [
+     456,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "262",
+     "text_layer": "To Ireland it is a regular visitor, and, though uncommon in some parts of the west, it is plentiful in Mayo and Sligo.",
+     "text": "To Ireland it is a regular visitor, and, though uncommon in some parts of the west, it is plentiful in Mayo and Sligo.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 456,
+   "page": "262",
+   "lines": [
+    [
+     456,
+     7
+    ],
+    [
+     456,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "262",
+     "text_layer": "To the Faeroes the Swift is an occasional visitor, but it is found in Scandinavia up to 70^ N. lat, and in Russia as far as Archangel.",
+     "text": "To the Færoes the Swift is an occasional visitor, but it is found in Scandinavia up to 70° N. lat., and in Russia as far as Archangel.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      },
+      {
+       "text_layer": "70^ N. lat,",
+       "scan": "70° N. lat.,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 456,
+   "page": "262",
+   "lines": [
+    [
+     456,
+     9
+    ],
+    [
+     456,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "262",
+     "text_layer": "In Asia it breeds to the north of the Western Himalayas; while on migration it visits the Punjab and has occurred in the Andaman Islands.",
+     "text": "In Asia it breeds to the north of the Western Himalayas; while on migration it visits the Punjab and has occurred in the Andaman Islands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 456,
+   "page": "262",
+   "lines": [
+    [
+     456,
+     16
+    ],
+    [
+     456,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "262",
+     "text_layer": "Throughout Europe our Swift is abundant in summer, often arriving in the sunny south early in March, though not until June in Lapland; while on migration it visits Madagascar and the extreme south of Africa, and is said to breed in Natal.",
+     "text": "Throughout Europe our Swift is abundant in summer, often arriving in the sunny south early in March, though not until June in Lapland; while on migration it visits Madagascar and the extreme south of Africa, and is said to breed in Natal.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 456,
+   "page": "262",
+   "lines": [
+    [
+     456,
+     21
+    ],
+    [
+     456,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "262",
+     "text_layer": "Holes under the eaves of cottages and other buildings, church towers, crevices in sea-cliffs, quarries, chalk-pits, as well as hollow trees, are the sites selected by the Swift for breeding; and to these it returns year after year.",
+     "text": "Holes under the eaves of cottages and other buildings, church towers, crevices in sea-cliffs, quarries, chalk-pits, as well as hollow trees, are the sites selected by the Swift for breeding; and to these it returns year after year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 456,
+   "page": "262",
+   "lines": [
+    [
+     456,
+     24
+    ],
+    [
+     456,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "262",
+     "text_layer": "A few bits of straw and grass, with some feathers, collected on the wing and glued together by the viscous secretion of the bird, form its usual nest, but it sometimes robs of their dwellings Martins, House-Sparrows, and even Starlings.",
+     "text": "A few bits of straw and grass, with some feathers, collected on the wing and glued together by the viscous secretion of the bird, form its usual nest, but it sometimes robs of their dwellings Martins, House-Sparrows, and even Starlings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 456,
+   "page": "262",
+   "lines": [
+    [
+     456,
+     28
+    ],
+    [
+     456,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "262",
+     "text_layer": "The eggs, laid late in May or early in June, are 2 in number, and when more are found in the same nest, they may be the produce of two females; they are oval, rough in texture, and dead-white: measurements i in. by -65 in.",
+     "text": "The eggs, laid late in May or early in June, are 2 in number, and when more are found in the same nest, they may be the produce of two females; they are oval, rough in texture, and dead-white: measurements 1 in. by ·65 in.",
+     "differences": [
+      {
+       "text_layer": "i in. by -65 in",
+       "scan": "1 in. by ·65 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 456,
+   "page": "262",
+   "lines": [
+    [
+     456,
+     31
+    ],
+    [
+     456,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "262",
+     "text_layer": "Incubation lasts eighteen days, and as a rule only one brood is produced in the season; backward young being abandoned by their parents when the time arrives for emigration.",
+     "text": "Incubation lasts eighteen days, and as a rule only one brood is produced in the season; backward young being abandoned by their parents when the time arrives for emigration.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 456,
+   "page": "262",
+   "lines": [
+    [
+     456,
+     34
+    ],
+    [
+     456,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "262",
+     "text_layer": "Insects taken on the wing form the food, and the indigestible portions are rejected in the shape of pellets.",
+     "text": "Insects taken on the wing form the food, and the indigestible portions are rejected in the shape of pellets.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 456,
+   "page": "262",
+   "lines": [
+    [
+     456,
+     35
+    ],
+    [
+     456,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "262",
+     "text_layer": "The wild, screeching note is sometimes startling when uttered by birds sweeping by at lightning speed, and often in the worst of weather, for the Swift seems to revel in the storm.",
+     "text": "The wild, screeching note is sometimes startling when uttered by birds sweeping by at lightning speed, and often in the worst of weather, for the Swift seems to revel in the storm.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 456,
+   "page": "262",
+   "lines": [
+    [
+     456,
+     41
+    ],
+    [
+     456,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "262",
+     "text_layer": "wing 6-8 in.",
+     "text": "wing 6·8 in.",
+     "differences": [
+      {
+       "text_layer": "6-8",
+       "scan": "6·8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "6·8",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 456,
+   "page": "262",
+   "lines": [
+    [
+     456,
+     41
+    ],
+    [
+     456,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "262",
+     "text_layer": "Length (to the tip of the tail) 6-75 in.",
+     "text": "Length (to the tip of the tail) 6·75 in.",
+     "differences": [
+      {
+       "text_layer": "6-75",
+       "scan": "6·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n455/mode/1up"
+   ],
+   "label": "Length (to the tip of the tail)",
+   "value": "6·75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice2",
+     "range3",
+     "range4",
+     "range5",
+     "range7",
+     "nest1",
+     "nest2",
+     "nest3",
+     "nest4",
+     "food1",
+     "voice3",
+     "number1",
+     "len"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 455,
+   "parts": [
+    [
+     "The Swifts, with",
+     "Passerine family."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 455,
+   "parts": [
+    [
+     "They have no",
+     "harsh scream."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 455,
+   "parts": [
+    [
+     "It usually makes",
+     "but Prof."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 456,
+   "parts": [
+    [
+     "To the extreme",
+     "Outer group."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 456,
+   "parts": [
+    [
+     "A pale race inhabits",
+     "C. iinicolor."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 456,
+   "parts": [
+    "Length (to the tip of the tail) 6-75 in.; wing 6-8 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice2",
+  "range3",
+  "range4",
+  "range5",
+  "range7",
+  "nest1",
+  "nest2",
+  "nest3",
+  "nest4",
+  "food1",
+  "voice3",
+  "number1",
+  "len"
+ ]
+}

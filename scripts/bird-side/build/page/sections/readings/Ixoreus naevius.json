@@ -1,0 +1,886 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In general, the feathers of a varied thrush are a strong orange and black.",
+   "key_sha256": "3232b20d0b51dc7a75d3c8a7c69126080801d6c9bfe14705af7148a733278a21",
+   "note": "\"In general, varied […]\" is carried by \"In general … a strong orange and black.\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult male is a medium orange. At breast and throat he has a curved pattern of grey; his crown, his scruff and the end of his tail are greyish blue.",
+   "key_sha256": "9ceb97b9d16327ea307adacc2d2e079534ff56b5c7f382c74f1b5862106f8497",
+   "note": "The ground gives medium orange, a curved gray […] breast and throat, and grayish-blue tail […]. The line says the same and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s markings are less clearly drawn. Her colours are olive-browns and greys, with brown hind feathers and, near the breast, a grey-brown that can hardly be made out.",
+   "key_sha256": "464b9a68b025b081c0380fe0b9db5304676a035768b6baafefca3a112cebe9bb",
+   "note": "\"Not as well-defined\", olive-browns and […]\" are all rendered faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is generally brown, with white feathers on its belly. At first it has two orange stripes at its covert feathers.",
+   "key_sha256": "3d4ab44d9fe7ed706067bf4332a0a32c2478f317481f5422b0569975aad84711",
+   "note": "\"Generally brown\", white stomach feathers and \"initially harbor […]\" match the line, and the hedges are kept.",
+   "rests_on": [
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes a broad black collar across the breast, which rises along the side of neck and head.",
+   "key_sha256": "50737de6f6af3f9630f7d1bef82dbcc225d0e3d398060ee71126a9b8d99bce99",
+   "note": "Coues's Key to North American Birds (1903) is a book of 1903. \"Broad black collar across breast, mounting on side of neck and head\" matches the line.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 20–26 cm",
+   "key_sha256": "591b0620e7698ad02da16d8067d8b2de6c5522251c0feced9122a0cb6041d0cb",
+   "note": "The sentence gives \"20 to 26 cm … in length\". The figure, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 34–42 cm",
+   "key_sha256": "797481a7c9e0b21365287b45fd1b8de8e6c33b86a8017cdfea4edd6a28718569",
+   "note": "The sentence says \"span 34 to […] … across the wings\". This is the wingspan, as the page's name says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 65–100 g",
+   "key_sha256": "c55c4f7548cbd7c64be98bca470fb9e5b07a66f0f0e0b6b1871153876c9de182",
+   "note": "\"Body mass can […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a thrush it is fairly large: about the size of the American robin, a widespread bird. On average the varied thrush is the shorter of the two, and more heavily and sturdily built.",
+   "key_sha256": "5e71e00d5ee497cb6367b69aad6bc96756b42ce95a46316ef9fa4beb953df721",
+   "note": "\"Fairly large thrush species\", \"similar in size […]\" and \"on average shorter […]\" are all kept, including the hedge \"on average\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers conifer forest that is moist.",
+   "key_sha256": "30912572e2a1cc1bd722e9fd36236a14ecc751b0bf0a5277416b02bff7a64e55",
+   "note": "\"Prefers moist conifer forest\" says the same as the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is most common high up, where the conifer forest is dense and older.",
+   "key_sha256": "5587338f794a4a1f1f6b5ff1ab665e06d0be7a47f792f79103d69f7b4cec09f5",
+   "note": "The grounds say \"Most common in […]\". The line keeps \"most common\" and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, on lower ground, people often see it in thickets, orchards and towns.",
+   "key_sha256": "07e801cbf769ad72837119dbdf6bdab99afc8d014ff21d98fff9c7ab84b1e8e8",
+   "note": "The grounds say \"Moves to lower […]\". The hedge \"often\" is kept, and leaving out the California migration is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mostly on insects, though its food changes as the year goes round.",
+   "key_sha256": "2cea6a88ba0ccf2e5562e1601869e83fdd92fd6ec023e1c7cadaad6d6a366b2e",
+   "note": "The grounds say \"predominantly insectivorous, though […]\", which \"mostly on insects\" renders faithfully.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer the bulk of what it eats is arthropods that live on the ground.",
+   "key_sha256": "c936a7c202a2cc1d017eb4a32f3d3896b7016aaadf5347e240d53e16b327a8f4",
+   "note": "The grounds say \"During the summer […]\", which the line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration and in winter it turns mainly to acorns, seeds and fruits, and still takes some arthropods.",
+   "key_sha256": "d04794c53e1cb32f75ffdf50cc33a00d3f39b69ae72893e35b1f4f792b025c7f",
+   "note": "The grounds say \"the focus of […]\". \"Mainly\" and \"some\" fairly render this.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All year it eats many kinds of berries, among them salmonberry, thimbleberry, snowberry, red huckleberry, madrone and California honeysuckle.",
+   "key_sha256": "db0227699c7eaddc6585b7cfd19220ac581958d400922642e73c03fe05621a27",
+   "note": "The grounds say \"consume a wide […]\". The line names the same six, in another order.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "5be736cc21abb8adaced0354fe5b077104e528dcc40f22f277bd72810576f071",
+   "note": "The grounds say \"two to five […]\", so 2–5 eggs matches the sentence.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks on the eggs, probably: about 2 weeks",
+   "key_sha256": "3f728605fda6f1d81aa8b40c3dd9965d32325aa0e0355b81402bc737e69344ac",
+   "note": "The grounds say \"Incubation is by […]\". Both hedges, \"probably\" and \"about\", are kept, and \"Weeks on the eggs\" names incubation.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Generally a nest has 3 or 4 eggs; sometimes the count is anywhere from 2 to 5.",
+   "key_sha256": "c660e35331e84af8cec5a77fc60ea6fdcf51a60e84897e86d63b5c9c9b6327b1",
+   "note": "The grounds say \"Eggs are generally […]\", and the line keeps \"generally\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their colour is pale blue, with light dots of brown.",
+   "key_sha256": "47757206e56e30350c00f5946c4278b2f3939bb024cadd9628ea032d3fe655f6",
+   "note": "The grounds say \"Pale blue, lightly […]\", which the line restates in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in dense coniferous forest and lays its eggs in a nest in a tree.",
+   "key_sha256": "46e7eab1ac35b5a42143592745abe685d71854bd12c6ee2de7d4216d67fbc490",
+   "note": "The ground says \"breeding habitat is […].\" The line leaves out the egg count but adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the nest in bushes, made of twigs, grasses, mosses and lichens, and the eggs light greenish-blue, speckled with dark brown.",
+   "key_sha256": "e875ef1bf2943831671ea7d8e59426e88dbdd0803c891d6e36780e80a30f378b",
+   "note": "Coues, Key to North American Birds, 1903, says \"Nest in bushes, of twigs, grasses, mosses, and lichens; eggs … light greenish-blue, speckled with dark brown.\" The source kind and year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs, and both parents feed the nestlings. There are probably two broods a year.",
+   "key_sha256": "8cb9e997b3e3490ac3205bfa72c2c752a1e720b3622e01a97fb9721a24758146",
+   "note": "The grounds say \"Incubation is by female\", \"Both parents feed nestlings\" and \"Probably 2 broods […]\". The line keeps the hedge \"probably\".",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How the young grow, and how old they are when they leave the nest, is not well known.",
+   "key_sha256": "6fb4c69234181dc2dc8173c3b2d89957750435e45e82157c221cd88b79e05425",
+   "note": "The line restates \"Development of young […].\"",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food mainly on the ground, but not when it is after fruits and berries.",
+   "key_sha256": "71605d1b52a9ed991cd1f2c8d1e7341fc906435986f5831dbaf7cbdad7ea69ce",
+   "note": "The ground says \"forage primarily on […]\". \"Mainly\" keeps \"primarily\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in a winter flock: up to 20 birds",
+   "key_sha256": "0be66dd15f5a9fb5b9d88d65dd0f53c0afa5e80dbb9a9307bcdd131e14d247b5",
+   "note": "The ground says \"Seen in flocks […]\". The number and the \"up to\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant: birds that breed in the north move south, staying within the breeding range or going somewhat beyond it.",
+   "key_sha256": "dabad61d5ca42322ee41033a64cccbcd254ed037a5ef94abbe58c9ee415ef883",
+   "note": "The ground says \"migratory, with northern […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other populations may move only up and down in altitude.",
+   "key_sha256": "b833d14694c66dfe48e7bd9d83fd5d73ff72e947bda070b93ecd2545a90db766",
+   "note": "The ground says \"Other populations may […]\". The line keeps \"may\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oregon, Washington, British Columbia and Alberta are each filled whole, though the sentence speaks only of mountains in them. No place is filled for the words of a 1903 book; “About this map” lists what that book names.",
+   "key_sha256": "75c66464cf9bcd0aa4272ff118fd71d5ab9e8a7879968d5ecde458f3edfed7c3",
+   "note": "The legend fills Alberta, British Columbia […] under Breeds, while the sentence says \"mountains in Alberta […]\". The book's places stand under \"Named in the book, not drawn\", so none of them is filled; the grounds do not show that this list is headed \"About this map\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range lies in the west of North America and runs from Alaska down to northern California.",
+   "key_sha256": "d16e1b82ef594edcd19f3b6e25ed79c5ec2484c384f6b1a735d2d0a9c844aa2d",
+   "note": "The ground says \"breeds in western […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book places it in the Pacific coast region, from Alaska to Mexico, and has it breed south to Humboldt County in California.",
+   "key_sha256": "d865987f358a6deba6b457b9e0067393541e97d6e35ffbdceaf6df6375316fea",
+   "note": "The 1903 Coues grounds say 'Pacific coast region, Alaska to Mexico' and 'Breeds S. to Humboldt Co., Cal.', and the line matches both.",
+   "rests_on": [
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it moves to lower ground, or it migrates to California.",
+   "key_sha256": "32f9f1e6945a21042ea112260e84e72e3297b00ce200a2bab8e948e680094460",
+   "note": "The ground says 'Moves to lower […] ... or migrates to California'. Leaving out the towns and orchards is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the bird abundant in the Pacific coast region.",
+   "key_sha256": "eaa26dfe816dc5d9cec1b44dc9643332f24eb2b6e4dc2496dc9b5f491221d629",
+   "note": "Coues 1903 says 'Pacific coast region, Alaska to Mexico, abundant'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an extremely rare form of this bird, white takes the place of all the orange in its feathers.",
+   "key_sha256": "0db3c2da3dd1dfb4c89f55310dc46148ae90c81d49e915106f9135a7c02c6a64",
+   "note": "The ground says 'extremely rare variant ... all the orange […]', and the line keeps that sense.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since 1921 there are only five sightings on record.",
+   "key_sha256": "31cf359c7c85b81158a1293719fa50d6f1632d8d6ec3956d52333ec3f2337da3",
+   "note": "The ground says 'only five recorded […]', and the line matches it.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlikely as it sounds, this thrush has strayed across the Atlantic. Great Britain has two accepted records: one of 1982, and one of October 2021 from Papa Westray, which lies in the Orkney Islands.",
+   "key_sha256": "b90c59feb2e6540b0e291649b9e7feba50121c87e2f2fc6b0660582e3b57e1fc",
+   "note": "The ground says 'improbable transatlantic vagrant ... two accepted western […]'. Since both records are British, saying Great Britain has two is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird seen in Britain in 1982 was of the white kind. That led to a guess: that whatever mutation changes the colour also affects how this thrush finds its way.",
+   "key_sha256": "79f97b888138161c01417ba73e27d91b5354b0dba55482f04f5827359a561694",
+   "note": "The ground says 'A very rare […]'. 'Guess' keeps the hedge of 'speculation'.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Single birds are well known for flying east in winter. They turn up in nearly any state, and then go back to the west coast to breed.",
+   "key_sha256": "f8f46265132202202aa2e969b9a6964a5ecdf40a37be5744e1aab2c5f694a4b8",
+   "note": "The ground says 'well known for […]'. 'Nearly any state' keeps the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists it as accidental in Massachusetts, New Jersey and Long Island.",
+   "key_sha256": "5f32f45971bd5bdeba6da6c702c59cee61ae022125e7fec99c2905ab31d6679f",
+   "note": "Coues 1903 says 'accidental in Mass., N. J., and Long Island'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the thrush family, the Turdidae, and is the only species of its genus, Ixoreus.",
+   "key_sha256": "3de0391b63170646b82555032701ba6215f5ff48af6f806f3d94af2919dbb9bd",
+   "note": "The grounds say 'a member of […]' and 'the only species […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its formal description dates from 1789. Johann Friedrich Gmelin, a naturalist from Germany, gave it the name Turdus naevius.",
+   "key_sha256": "d00732442aadda2dd2e6769d839d6d81fda387737cce586a4674bf690555ea5e",
+   "note": "The ground says Gmelin, a German naturalist, formally described it in 1789 as Turdus naevius. The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Charles Lucien Bonaparte brought in the genus name Ixoreus in 1854. It comes from ixos, Ancient Greek for “mistletoe”.",
+   "key_sha256": "1d2d5bcf31b4270db85cac13c5a783e243d25aa370d482eb74bc37b3eabc8791",
+   "note": "The grounds say the genus Ixoreus \"was introduced by […]\" and that it comes \"from the […]'\". The line adds nothing.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word was a synonym of an earlier name for Mimus, the mockingbirds’ genus. A book by William Swainson showed this thrush and a mockingbird on one plate, and Bonaparte wrongly assumed that the two were related.",
+   "key_sha256": "bf5b0bd994f04268c28f983e0c75ffc174cae93621f537eec735c1a3115b4c0a",
+   "note": "The ground gives the synonym of a […] Mimus, Swainson's plate showing \"a mockingbird and […]\", and Bonaparte's wrong assumption that they were related. The line keeps all of it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species name naevius is Latin and means “spotted”; naevus is a spot.",
+   "key_sha256": "c03c4565a82a72e02b417d756cb2e2b8e2076713706434464d5a639d40dd6e8e",
+   "note": "The ground reads \"Latin for 'spotted […]'\". The line matches it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account “Varied Thrush. Oregon Robin.” and gives the Latin as spotted or varied, from nævus, a birth-mark.",
+   "key_sha256": "8949a7112b5cf50096c22f7174722bbe133c5d5b7dfd2fbbcf21dfcf8e3c9551",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which gives \"Lat. nævia, spotted, varied; nævus, a birth-mark\" followed by \"Varied Thrush. Oregon Robin.\" The kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Varied thrush”, the revision of 26 August 2026: no sentence speaks of either. Wikidata, item Q26656, as it stood on 14 November 2026: the status alone. Coues, 1903, vol. 1, p. 251: the book calls the bird abundant, and says nothing of a threat or of numbers rising or falling.",
+   "key_sha256": "e53f66134f3acfbe787fd56598545c1ce71ce05fff9bae4130e877633b14f343",
+   "note": "I found no sentence, list or table in the article on threats or population trends; the box gives only \"Least Concern (IUCN 3.1)\", which is a status. Wikidata has only P141, and Coues says only \"abundant, migratory\"."
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”. The four words are Wikipedia’s.",
+   "key_sha256": "11d5767fe27617910cd6f38a04d622a5697718411c94ae75ef93b7d16d5006a8",
+   "note": "\"fruits\", \"seeds\" and \"acorns\" stand in Feeding/p1/s3, and \"berries\" in Feeding/p1/s4. The cherry is judged a stand-in for \"fruits\", which the line states honestly.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Pacific coast region”, and the map does not draw it: a region along a coast, not a land; no area of the map’s set has that name.",
+   "key_sha256": "8a47e7c8a557581deb3a6e752cf48e842c3d8201c9f5479355b185cb2237969f",
+   "note": "The book says \"Pacific coast region\", which is a coastal region and not a named land of the map's set.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Alaska to Mexico”, and the map does not draw it: the two ends of its range along that coast (“… to …”): limits, which say how far it goes, not that it lives all through those lands.",
+   "key_sha256": "f4c15a770dd1a44db0880cd023658e19e5f2e978dc9601f49880234aefcf6d3a",
+   "note": "\"Alaska to Mexico\" gives the two ends of the coastal range. It is a limit, not a statement that the bird is found throughout those lands.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “accidental in Mass., N. J., and Long Island”, and the map does not draw it: the book calls the bird accidental there: a straggler, not a bird of those places.",
+   "key_sha256": "2ad3f03bb01651f0e83ebfd45787509b9dea5017cf966c49a9952a21718571b7",
+   "note": "The book says \"accidental in Mass., N. J., and Long Island\", so in those places the bird is only a straggler.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Breeds S. to Humboldt Co., Cal.”, and the map does not draw it: a limit (“S. to”): the book says how far south it breeds; and the county it names is no area of the map’s set.",
+   "key_sha256": "59a19de5bfb32c222d29f3102cf4c27ce31616766ad04ffcc32af123c435af10",
+   "note": "The book's words are \"Breeds S. to Humboldt Co., Cal.\". That is a southern limit of breeding, and a county is not an area of the map's set, so the note's reason for not drawing it holds.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone, each land whole: six lands where the bird nests, and California for the winter. California is not marked “Breeds”, though the first line below has the bird breed in its north. Mexico, which a 1903 book names as the far end of the range, is not drawn.",
+   "key_sha256": "c4ef1f466f57ff33322621a1ddb01379af9cf489ce2f71d80e03a7d75f08162c",
+   "note": "Six lands are filled for nesting: Alaska, Yukon, Alberta, British Columbia […]. California is filled for winter from \"or migrates to California\". \"breeds ... to northern California\" and the book's \"Alaska to Mexico\" match the map's \"not drawn\" list.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Alaska” and “Yukon” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska, Yukon Territory”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "249e6d7325fbbd44e7805d6c7b3acd3d6cb95b72b8d2af10ab105f692fd935a0",
+   "note": "\"Nests in Alaska […]\" names both lands plainly as nesting places, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Alberta”, “British Columbia”, “Washington” and “Oregon” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Alberta, British Columbia, Washington, and Oregon”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6f0195745b74d694c466c5204021159fe6a134cd0954436d6f06ef30fb1c4018",
+   "note": "\"mountains in Alberta […]\" names a part of each land as a nesting place. The stated rule lets a part fill the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Winters”, for these words of Wikipedia’s: “California”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f3a550b7f6fb0facc1d04ae2373a6f9a21ca690ea6bcddc1ec16cc63b901b70b",
+   "note": "\"during the winter ... or migrates to California\" names California as where the bird goes in winter, with no hedge on that clause. The hedge \"often\" applies only to the towns and orchards.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Orange and black",
+   "key_sha256": "ca55b359168184a86297cbbc2243c16edfec0146c6a20b41e9000ae617634a3e",
+   "note": "\"varied thrushes feature […]\" carries the title \"Orange and black\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "51c5b39de934496a3f9b935e35a5b2eacc1dc30420245471bbc0055c3a1bd71f",
+   "note": "\"range from 20 […] ... in length\" matches the row name \"Its length\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "42f6d4489a901306b30d4362d7f38f3db4d7bff02ba181618250bc92ac706e53",
+   "note": "\"span 34 to […] ... across the wings\" is the wingspan, which the row name \"Its wings, spread\" fairly names.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which matches the label and the value shown.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Feeding, flocks and travel",
+   "key_sha256": "a31aae1317d326ba173cf94153acd54a420d11ea287b961dae7cfd0a2215e9ec",
+   "note": "The grounds cover foraging (\"forage primarily on […]\"), flocks (\"flocks during winter […]\") and movement (\"It is migratory\"). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Oregon, Washington, British Columbia and Alberta are each filled whole, though the sentence speaks only of mountains in them.",
+   "key_sha256": "14a3d980c781446a53b9db61c6058ccd606272e01f49ae5bbd24201d99397aae",
+   "note": "The sentence says \"mountains in Alberta […]\", and the map's rule lists all four whole under Breeds. The line says exactly this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The map is filled from sentences of Wikipedia’s alone, each land whole: six lands where the bird nests, and California for the winter. California is not marked “Breeds”, though the first line below has the bird breed in its north. Mexico, which a 1903 book names as the far end of the range, is not drawn.",
+   "key_sha256": "457c82f971b82495b30da64b5d8364dc36edac39aa35ebd6e90c9210598b9e61",
+   "note": "Six breeding lands (Alaska, Yukon, Alberta, British Columbia, Washington, Oregon) and California under Winters (\"migrates to California\") match the map, as do \"to northern California\" and the 1903 book's \"Alaska to Mexico\". But the picture runs to 15° N, so Mexico lies inside it unfilled; \"is not drawn\" can be read as saying it is not on the map at all.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone, each land whole: six lands where the bird nests, and California for the winter. California is not marked “Breeds”, though the first line below has the bird breed in its north. Mexico, which a 1903 book names as the far end of the range, is left unfilled.",
+   "key_sha256": "ac7ba3579503f9920baa5d9c04feb0672329e266d673cd14a7db0f08931f937b",
+   "note": "The map gives Breeds for Alaska, Yukon, Alberta, British Columbia […], which are the six lands of \"Nests in Alaska […]…\", and Winters for California, from \"or migrates to California\". The page line says \"down to northern California\", the 1903 book says \"Alaska to Mexico\", and the map lists no Mexico, so the note's \"each land whole\" honestly owns the fill beyond \"mountains\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A 1903 book says that the adult male in summer has a broad black collar across the breast, which rises along the side of neck and head.",
+   "key_sha256": "0a782dad34c78c363131250e4707891c987604ae4b960a4b6f4be06fb7d8c77c",
+   "note": "Coues, Key to North American Birds, 1903, says of the 'Adult ♂, in summer': 'A broad black collar across breast, mounting on side of neck and head'. The line gives this faithfully and names the right kind of source and year.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ixoreus naevius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Orange and black",
+   "key_sha256": "e3ed5722fe3ec2b2ee7128b18a338e7ef5aef66c129dc49f8f9a122b0df01d03",
+   "note": "The title rests on 'In general, varied […]', which also stands first under it. The female and young parts below are not orange and black, but the title only names what the bird is generally known for and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s11",
+    "look1",
+    "wp:Description/p1/s12"
+   ]
+  }
+ ]
+}

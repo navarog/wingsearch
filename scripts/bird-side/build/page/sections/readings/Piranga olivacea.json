@@ -1,0 +1,965 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Piranga olivacea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male in the breeding season is bright red, and his wings and tail are black.",
+   "key_sha256": "e82b19a5bf784b659dc450e24f18b311ae4c9c8b379a3a7cf6126301c0690775",
+   "note": "Grounds: \"Breeding males have […].\" The line says no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the summer male crimson or scarlet, his wings and tail black.",
+   "key_sha256": "7db16c9c7c64fba5faedc3016761be0aa53466c333243d051c846cafd529605b",
+   "note": "Coues, Key to North American Birds, 1903, gives \"Adult ♂ in summer: Crimson or scarlet; wings and tail black.\" The kind of source and the year match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is yellow-olive: olive on top and yellowish underneath.",
+   "key_sha256": "ac7c6cdd29aa5a19b819eb281752b45deec891a9c1818370a2b728e087951cbd",
+   "note": "Grounds: \"females are yellow-olive\" and \"yellowish on the […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season the male looks much like a female, though his wings and tail stay darker.",
+   "key_sha256": "f373ee6e74eb0d84aed415cc3aae0ef25dfcfb8876caea3517c0f2c658e9788d",
+   "note": "Grounds: \"Outside the breeding […].\"",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His red is intense and deep. The males of two relatives that occasionally live alongside it, the summer tanager as well as the northern cardinal, are red in a similar way but less deep in shade, and both lack the black wings.",
+   "key_sha256": "0944fb59789a6cfddef7b464fe1aef3a21323a894346307994e52770876639ae",
+   "note": "Grounds: \"intense and deeply […].\" Calling the relatives less deep says the same thing, and the hedge \"occasionally\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 16–19 cm",
+   "key_sha256": "51fac3d047f2ec2a08091f456076d8f1b7c17bf6233aee82fcfaf514fb39257d",
+   "note": "Grounds: \"range in length […].\" The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 25–30 cm",
+   "key_sha256": "804c5bd9c572a04d3354152a254e0c9fa624895708bd7ed98ce1115d5c20bbde",
+   "note": "Grounds: \"from 25 to […] ... in wingspan.\" The figure is the wingspan, as the label says.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 23.5–38 g",
+   "key_sha256": "37ee7062011caf26aff037713c7d31e3075ec6a793458d91d842823df05582c6",
+   "note": "Grounds: \"can weigh from […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "w-breed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average while breeding: 25 g",
+   "key_sha256": "35397e00fd5bc3718af79a96aa1edcfe8b21658d3d13a832e573eed9618aa856",
+   "note": "Grounds: \"an average of […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "w-migr",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average as migration starts: 35 g",
+   "key_sha256": "235813d689cac482ec2b978e2fc8b75e756ca5175f318496d9d2b941e0dd6d5b",
+   "note": "Grounds: \"an average of […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a short while a young male wears a more complicated, patchy plumage, in between that of grown males and that of females.",
+   "key_sha256": "7b2b4f8522953c937a59ea533138ef8128f68f74b93c680d18116d9786711066",
+   "note": "The source says 'Young males briefly […].' The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding home is deciduous forest in large stretches, above all where there are oaks.",
+   "key_sha256": "8328f4a8d7f9ac4dbb9f93cbd4121f9fcdb77120e7fc0719f2cf2913dcb54a89",
+   "note": "The source says 'large stretches of […]'. The line keeps that and only leaves out 'across eastern North America'.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "ha",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forest a breeding population needs to keep going, at least: 10–12 ha",
+   "key_sha256": "93804f05598fe3370358af66c68bb89068ad37b3e58fd7d5cb95502e4408fcf0",
+   "note": "The source says 'For a viable […].' The figure, the unit and 'at least' all match.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "s22",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In scattered wood patches: 22%",
+   "key_sha256": "84ed9a7f5263807a9387edc23d5c016351d463502bfa0cbb52915ea19df38822",
+   "note": "The 22% is 'fledgling success' from a study 'In western New York'. The page's name gives neither, so it can read as a general figure for the bird; the figure itself is right.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "s64",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In wide, undisturbed forest: up to 64%",
+   "key_sha256": "a126230c6de7bd8ea8d169ef29370cf3fc4d014f15b4301e570c02bcdda573f5",
+   "note": "'as high as 64%' fairly becomes 'up to 64%', but the figure is fledgling success in western New York, in 'extensive, undisturbed […]'. The name drops that place and what is measured, so it can read as general.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly insects. Fruit is taken too, when there is plenty of it, and mainly at times when insects are scarce.",
+   "key_sha256": "631e1957c85d73bcda1e7f13b3f2bfc3d94a6336742ff051e36b3f2ee3f61f6d",
+   "note": "The sources say 'feed mainly on insects', 'opportunistically consume fruit […]' and fruits 'eaten mainly when […]'. The line carries all three, hedges included.",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:Behavior/p2/s3",
+    "wp:Behavior/p2/s7"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food high in the trees, often out of sight. Sometimes it flies out, catches insects in the air and returns to roughly the same perch; this style of hunting is known as sallying.",
+   "key_sha256": "c073041e322870b8428a380b41d17ee0f3603f17958693ab3293177844a37fd7",
+   "note": "The source says 'often out of […]... \"sallying\"'. The line keeps 'often', 'sometimes' and 'same general perch'.",
+   "rests_on": [
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flying insects of any kind are readily taken when they are common: cicadas, beetles, flies, dragonflies, grasshoppers, moths and butterflies, and bees, wasps and hornets are some of them. It also takes spiders, earthworms and snails.",
+   "key_sha256": "4bab856f34018b8461b0325fc69bc38c868d1242061763ce42f6bd366a45f142",
+   "note": "Every insect group named stands in the source's list for 'Any flying variety […]', and 'some of them' marks the list as partial. The source also says 'Scarlet tanagers also […].'",
+   "rests_on": [
+    "wp:Behavior/p2/s4",
+    "wp:Behavior/p2/s5"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4 eggs",
+   "key_sha256": "9099811686438c81fc16e6e02ad21504db19c73224541d3fd3e84488325e4c93",
+   "note": "The source says 'The clutch is […]'. The line keeps 'usually'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 11–14 days",
+   "key_sha256": "1aadcf2a66f4ac6654fc0048ed503969e405f6cb5f5445429f7cd226922c02e0",
+   "note": "The source says 'Incubation lasts for […].' 'Days the eggs are sat on' names the same thing.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young have left the nest by […]",
+   "key_sha256": "4fdd32d6d73edc7ce71fc09cd7b9c7d69820f57366436ab69a6e7f2ea90a0f50",
+   "note": "The source says \"The young leave […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "nst1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest typically sits on a horizontal branch of a tree.",
+   "key_sha256": "66fec07740e185851970c41aee4d07f0967fd6af7abf61a29b8b2ab16774b9e7",
+   "note": "The source says \"typically built on […]\", and the line keeps \"typically\".",
+   "rests_on": [
+    "wp:Threats_and_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "nst1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds it nesting in woods, groves and orchards, and calls the nest a rather loose and shallow build of twigs, fibres and rootlets.",
+   "key_sha256": "2ecc127d16eb54dcda316ae18aa4c11cfb325e8da46d1603b7af89939032d6b9",
+   "note": "Coues's Key, 1903, says \"nests in woods, groves, and orchards ... a rather loose and shallow fabric of twigs, fibres, rootlets\". The kind of source and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "egg1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are light blue. Often they have a slight touch of green or of white.",
+   "key_sha256": "3d93ee68d3a5ec9b1c9397815c4e95b4fc964e6d50399a530989b1d6c8b05995",
+   "note": "The source says \"light blue color […]\", and the line keeps \"often\" and \"slight\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "egg1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes them as dull greenish-blue, fully spotted with brown and lilac.",
+   "key_sha256": "4434873ed8916a1a82864278167315017f1122c0c144285d4c41572eeff0a5b7",
+   "note": "The 1903 Coues book says \"dull greenish-blue, fully spotted with brown and lilac\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "w-hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Newly hatched, on average: 3.97 g",
+   "key_sha256": "add53782bf628bc1e44ab8876a43961473eef6d01f7816fe3be6bc0ed8329336",
+   "note": "The source says \"The average weight […]\". The average and the unit are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "w-10d",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "By 10 days: 20–22 g",
+   "key_sha256": "04bf7973ce03cf77240cf5bff2923f81c6c77361d09ba613687dcf090a3f31c4",
+   "note": "The source says the nestlings increase \"their weight to […] ... by 10 days\". The span, the unit and the time match.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a little like the American robin’s, only hoarser. It is only slightly different from what the western tanager and the summer tanager sing.",
+   "key_sha256": "1f27deaba147157f47bcabe24a445cd864fb0342b5e8d8b5a3c0dd70b199017e",
+   "note": "The source says \"somewhat like a […]\".",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "arrive",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males reach the breeding grounds between mid-May and early June. Females generally follow, by several days or as much as a week.",
+   "key_sha256": "fbd9e1c239fcce595d3687be41df075572c708b742172da48183e8269484ae5c",
+   "note": "The sources say males arrive \"from mid-May […]\" and females \"generally arrive […]\". The line keeps \"generally\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "brood",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It apparently cannot start a second brood when a first try at nesting has been disturbed.",
+   "key_sha256": "75d56fc5668f0b062d75a2d00ca4bb7de9c0684cd4b1737568b7fc43ecec7964",
+   "note": "The source says \"If the nesting […]\". The line keeps \"apparently\".",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii, and draws it as “Breeds”, because the book has the bird breed nearly through its U. S. range. For “W. Indies, E. Mexico, Cent. Am.” the Caribbean, Mexico and Central America are filled whole as “Winters”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "5e411b952e262b1954b0e8dfc0e02848b5c30b269064ac25a69950a5e1ba503e",
+   "note": "The book gives \"Eastern U. S.\" with \"breeds nearly through U. S. range\", and \"winters in W. Indies, E. Mexico, Cent. Am.\". The line says openly that the areas are filled whole and keeps \"nearly\". The book means only part of the United States and of Mexico, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds mainly in eastern North America. For the winter it flies through Central America to the north-west of South America, to mountain forest in the foothills of the Andes.",
+   "key_sha256": "c1ac36a6ec6ef3bd3629852df587831e64804e0e1a223e753e6923a44a071494",
+   "note": "The grounds say \"breeds mainly … in eastern North America\", \"migrates through Central America\" and \"montane forest of […]\"; the line keeps \"mainly\" and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around April it is on its way through Central America, and around October once more.",
+   "key_sha256": "07f954b2e9d8af47a4ac444c07583c221456a66c510e70ac62b662350ed68190",
+   "note": "The grounds say \"passing through Central […]\"; the line keeps \"around\" both times.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By about May they start to arrive in numbers where they breed. In midsummer the move back south already begins, and by early October every bird is on its way.",
+   "key_sha256": "0e3d4806153789001d704ceff365703503a7af86ebda07e2f5c449265e8b2db2",
+   "note": "The line follows \"begin arriving … in numbers by […]\" and \"by early October […]\", hedge kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "as things stood in 2025, the IUCN classed it as least concern, the same status.",
+   "key_sha256": "e39018fa2e8af891cc9a08222f2c20e1180542cf0f212180f6532891b2d12f2a",
+   "note": "In the sentence, \"As of 2025\" stands with the population estimate. It is unclear whether it also dates \"the IUCN classifies … least concern\", so tying the status to 2025 may say more than the grounds.",
+   "rests_on": [
+    "wp:Threats_and_status/p2/s5"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate as of 2025 puts the world’s grown scarlet tanagers at 2.6 million. That number is expected to be falling, and in some areas populations are in decline.",
+   "key_sha256": "444a1ada219cfdd4340775600d7e8fb6f66c850457230b857b8d0c9caf826ca3",
+   "note": "The grounds say \"As of 2025 … estimated to be […]\", \"expected to be declining\" and \"populations are […]\"; the hedges are kept.",
+   "rests_on": [
+    "wp:Threats_and_status/p2/s5",
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often they are killed when they crash into things people have built, such as buildings, cars, and towers for TV and radio.",
+   "key_sha256": "9dbf79522ee505a99654a49de0de8eda3bfd47411eaa42cf5323630f91b74c34",
+   "note": "The grounds say \"often die from […]\"; \"often\" is kept.",
+   "rests_on": [
+    "wp:Threats_and_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does best deep inside a forest: there it is less open to predators, and the brown-headed cowbird, a brood parasite, troubles it less.",
+   "key_sha256": "feffcbb288e05da6a2882183987d63012d42f0ca51b10695f43a7bf69df9a644",
+   "note": "The grounds say \"do best in […]\".",
+   "rests_on": [
+    "wp:Threats_and_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In small plots of broken-up forest it meets predation and brood parasitism at high rates, and from plots below a minimum size it is often missing altogether. Such breaking-up of forest is quite widespread.",
+   "key_sha256": "9f83ba09925c6fe8a549d91d11bc1ed8406596cf6eecc02d4210dbd40a10f155",
+   "note": "The grounds say \"which is quite widespread\", \"high rates of […]\"; the hedges are kept.",
+   "rests_on": [
+    "wp:Threats_and_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "pred",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests robbed by predators, in one study […]%",
+   "key_sha256": "d57b87245f59ab9558e883b0a3c4f718b5d8208d7dd11b798b13049357545146",
+   "note": "The grounds say \"In one study […]\"; the figure, the span and the name all match.",
+   "rests_on": [
+    "wp:Threats_and_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it has caught a bee, a wasp or a hornet, it rakes the insect against a branch before eating it. That takes the stinger off.",
+   "key_sha256": "c80052c6a6a99528906f918bcfe4275b06d66e10d61662442d0700b98daa3c36",
+   "note": "The grounds say scarlet tanagers, \"when capturing bees […].\" The line adds nothing to this.",
+   "rests_on": [
+    "wp:Behavior/p2/s6"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is called a tanager, yet since 2009 it has been counted in the cardinal family. Before that it stood in the tanager family; several genetic studies then indicated that the Piranga tanagers are nearer kin of the cardinals and their allies.",
+   "key_sha256": "3a80d4b699d17d73e2759b534340204cb973619987af8885c658fbf29935622c",
+   "note": "The grounds say it was \"placed […]\" and was \"moved to […].\" The line follows this.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says grown males often show odd colouring: a body of yellow, orange or flame colour, or red patches on the wing-coverts.",
+   "key_sha256": "a87bf394da15ccd6ca31b1c2c975d472b0337b646691924b9226699415c54056",
+   "note": "The source is Coues, Key to North American Birds, 1903, a book. It says \"Adult males often show abnormal coloring, the body being yellow, orange, or flame-color; or red patches appearing on wing-coverts\", and the line keeps the \"often\".",
+   "rests_on": [
+    "odd"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first half of its scientific name, Piranga, goes back to Tijepiranga, a Tupi name for some unknown small bird. The second half, olivacea, is from a Neo-Latin word that means olive-green; it describes the plumage of the females and the young.",
+   "key_sha256": "5962619b1ccfb1327b4ad43a69515b936487709b0605f9795f4f179189f55056",
+   "note": "The grounds say \"Piranga is from […]'\". They also say it \"describes the plumage […]\", which the line gives as females and the young.",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some scientists of the 19th century called the species erythromelas instead, from Greek words for red and black, going by male specimens.",
+   "key_sha256": "67137e8a2b8e3c75181a2ce41dc80c6af07c99f9204b061e9cd03f313c964a7d",
+   "note": "The grounds say \"Some 19th […].\" The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fledgling success in western New York, in two kinds of woodland.",
+   "key_sha256": "8c8b43b0164b5aa66cd2d74c2e67601520c1d10332f5da2a4827227a35300b7c",
+   "note": "The grounds say \"In western New […].\" Those are the two kinds of woodland the note names.",
+   "rests_on": [
+    "wp:Breeding/p1/s12",
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three words are Wikipedia’s.",
+   "key_sha256": "90b74329b9b10737a381d37209a1096867c167d70bbbbe5705879c474d7baf7e",
+   "note": "\"insects\", \"ants\" and \"raspberries\" all stand in the Wikipedia sentences given. The beetle picture is held as a stand-in for \"insects\", as the note says.",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:Behavior/p2/s4",
+    "wp:Behavior/p2/s7"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "What a nestling weighs.",
+   "key_sha256": "5dfe1224ed871aa39245ed96dde89dba787c8e8b84ed3e05b555b0e2b5107b72",
+   "note": "Both figures are of nestlings: \"The average weight […]\" and \"nestlings increasing their […] ... by 10 days.\"",
+   "rests_on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “adjoining British Provinces”, and the map does not draw it: provinces told only by where they lie (“adjoining”): the book names none of them, and no area of the map’s set has that name.",
+   "key_sha256": "57d54e01bc9c77552988bc89bb7c9e577518064c1feb367bb299d477a315a3dd",
+   "note": "The book's words are \"adjoining British Provinces\". They name no province, so no area of the map's set is named and leaving it undrawn is right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. to Kansas, Indian Ter., and Texas; not common N. of Massachusetts”, and the map does not draw it: a limit and a direction (“W. to”, “N. of”): the book says how far west the bird goes and north of where it is not common, not that it fills those lands; the four lands it names lie inside the United States, which is filled.",
+   "key_sha256": "e6515d640956cc7f9a2ae2a69cb6289f83134e8df89b1b90cdd0c02bbb573c31",
+   "note": "\"W. to Kansas, Indian Ter., and Texas\" is a limit and \"not common N. of Massachusetts\" is a direction, not a statement that the bird fills those lands. All four places lie within the United States.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “northern S. Am.”, and the map does not draw it: a part of a continent, told by a direction (“northern”); no area of the map’s set has that name.",
+   "key_sha256": "c5b1d7ceab83e12b067d5afc2b98d7472d986ebeb2bf841a924dbde0af060c85",
+   "note": "The book says \"winters in ... northern S. Am.\". That is part of a continent marked by a direction, and the map leaves it undrawn, as the note says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903: the United States (without Alaska and Hawaii) as “Breeds”, and the Caribbean, Mexico and Central America as “Winters”, each whole. The north-west of South America, where the first line below has the bird spend the winter, is not drawn. In that line Central America is a land it flies through; the map, after the book, marks it as a winter land.",
+   "key_sha256": "acc1c71f76684be3a3f4d73c8ec1bc9c40a4b39438de47f7db914f968fa435f8",
+   "note": "The map summary has Breeds: United States (main part) and Winters: Caribbean, Mexico, Central America, after Coues 1903 (\"breeds nearly through U. S. range; winters in W. Indies, E. Mexico, Cent. Am.\"). Wikipedia's line has the bird pass through Central America to winter in north-western South America, which matches what the note says of it.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Behavior/p1/s4",
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S.”. The legend’s word rests on: “breeds nearly through U. S. range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b66d93294b7e11225cd4ee71d1324ee06f951775b90f1ad47b9fb3a8f553db43",
+   "note": "The book's \"Eastern U. S.\" and \"breeds nearly through U. S. range\" name the United States as a breeding land. That the book means only the eastern part is allowed by the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Winters”, for these words of the book: “winters in W. Indies, E. Mexico, Cent. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b2911015d26dc70ebe01646bba6b56bdb475d1ccce3a93157ca30a033c39f24d",
+   "note": "\"W. Indies\" is an older name for the Caribbean islands, and the book says \"winters\" there. The book does not say whether every listed island is meant (for example Aruba or Curaçao), but the rule allows a part.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters in W. Indies, E. Mexico, Cent. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "830d1a9c5d90a0f6eb201488940bbe7c25b341587c4fb3ced4a03187481d2fd3",
+   "note": "\"winters in ... E. Mexico\" names Mexico as a winter land. The book means only the eastern part, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Winters”, for these words of the book: “winters in W. Indies, E. Mexico, Cent. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "49db031213afa86e0f51470dde98d2d45bcbec6d9ea602c4bd0845b8b2ae043a",
+   "note": "\"winters in ... Cent. Am.\" names Central America as a winter land. The area also holds Mexico, which the book covers too with \"E. Mexico\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ccfe7b4d19fb0ec14b993f8cab1abe81ed98f7549d87b7c204c6b8ad551e6272",
+   "note": "The sentence says only \"classified as Least […]\", with no other status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s9"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scarlet, with black wings",
+   "key_sha256": "deb82fd2aba1705489e40aae61f2077624f1ebeb4d3f54f836dda06f5558fce1",
+   "note": "The grounds call the summer male \"Crimson or scarlet; wings and tail black\" and say \"bright red plumage […]\". The title fits what stands under it, though it holds only for the breeding male.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s5",
+    "size1",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "e0db4bef68d80dc317ef722627d311f506065fcd7a266b22c51d303e5eac6bbf",
+   "note": "The sentence gives \"range in length […]\", so the row name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "ddae296b593ee25a429b589bca667126138b9c1b294a84473c5d37e29f6fe492",
+   "note": "The sentence gives \"from 25 to […] ... in wingspan\", so \"Its wings, spread\" fits the wingspan figure.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c00f457934c9e64c479f8fdb16413ec5079b5b091af4415ff566b30e4a89e9ce",
+   "note": "Everything under the title is size or look: length 16–19 cm, wingspan 25–30 cm, weight 23.5–38 g with averages of 25 g and 35 g, and the young male's intermediate plumage.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "a92686e97040e253be00e9594547ad522429dfcdfc9e74fbb14b3261d07e9314",
+   "note": "The quotation is cited as Elliott Coues, Key to North American Birds, vol. 1, 1903, so 'A 1903 book' is the right kind of source and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and that is what stands under the line.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, in Wikipedia’s words",
+   "key_sha256": "cf35bfc2719843eab403b1a53ad67674edbecea62e59c951341cc9cf5d013309",
+   "note": "The block 'an immediately distinctive […]' is quoted from the Wikipedia sentence 'The call of […]…', so it is the call in Wikipedia's words.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4afbce04a25a79eae11b0c95a9e1595527e87fe7b1bb08471299d79344c682d6",
+   "note": "The title stands over the call, the song, the spring arrival of males and females, and the inability to start a second brood. All are behaviour or voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Range and migration",
+   "key_sha256": "0689f3b93d2df3863e85ab2a41b71ceea5674fa3fca2f3cd38dc4c18fee7a3be",
+   "note": "Under the title stand Coues's range words, the map, and Wikipedia's sentences on breeding, wintering and the passage through Central America in April and October. All are range or migration. Only the title is judged here, not the map's fills.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Behavior/p1/s4",
+    "wp:Behavior/p1/s4",
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "s22",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Fledgling success, western New York: scattered wood patches: 22%",
+   "key_sha256": "e8db0e14fcc00eba7348056016b195adb81943e52bbed235fd964fb4bc87190c",
+   "note": "The sentence gives \"22% in scattered […]\" in western New York for fledgling success; the line matches the number, unit and setting.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "s64",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Fledgling success, western New York: wide, undisturbed forest: up to 64%",
+   "key_sha256": "a5b3748144301ff304d59e267b32ef423d781b2307430c304b94df58a739a1fd",
+   "note": "\"as high as […]\": \"up to\" keeps the hedge, and dropping \"hardwood\" only leaves something out.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the same status, least concern, in a sentence that opens with an estimate of the bird’s numbers as of 2025.",
+   "key_sha256": "1d1dcc6273c59738736556fb7cee5daa2ffc1f69e3d686c0d817028e68f219f2",
+   "note": "The sentence opens \"As of 2025 […]\" and says \"the IUCN classifies […]\". \"The same status\" depends on the status stated earlier on the page, which these grounds do not show.",
+   "rests_on": [
+    "wp:Threats_and_status/p2/s5"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three words are Wikipedia’s.",
+   "key_sha256": "b038c89f77f2ebf8efca531586c2fd50feb08f7752430805dc398cd5e068f314",
+   "note": "The picture under \"insects\" is a beetle judged a stand-in, and beetles are among the insects the article lists. \"insects\" (\"feed mainly on insects\"), \"ants\" (\"bees, wasps, hornets […] \"raspberries\" (\"raspberries (R. ideaus)\") all stand in Wikipedia's sentences.",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:Behavior/p2/s4",
+    "wp:Behavior/p2/s7"
+   ]
+  }
+ ]
+}

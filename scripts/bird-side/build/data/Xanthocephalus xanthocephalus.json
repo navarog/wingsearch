@@ -1,0 +1,670 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Xanthocephalus xanthocephalus",
+ "common": "Yellow-Headed Blackbird",
+ "card": {
+  "id": 260,
+  "common": "Yellow-Headed Blackbird",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 38,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These blackbirds form huge flocks, especially in winter.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 526,
+   "page": "470",
+   "lines": [
+    [
+     526,
+     34
+    ],
+    [
+     526,
+     34
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 526,
+     "page": "470",
+     "text_layer": "X. xanthoce'phalus. (Fig. 317.) Yellow-headed Blackbird.",
+     "text": "X. xanthoce'phalus. (Fig. 317.) Yellow-headed Blackbird.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "X. xanthocephalus, “Yellow-headed Blackbird”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 526,
+   "page": "470",
+   "lines": [
+    [
+     526,
+     46
+    ],
+    [
+     526,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 526,
+     "page": "470",
+     "text_layer": "Western U. S. and British Provinces, N. to lat. 58®; E. regularly to Illinois, Iowa, Wisconsin, etc., casually to Ontario, Quebec, Pennsylvania, New York, New England, District of Columbia, S. Carolina, and Florida, accidentally to Cuba and Greenland; S. into Mexico; migratory, very abundant.",
+     "text": "Western U. S. and British Provinces, N. to lat. 58°; E. regularly to Illinois, Iowa, Wisconsin, etc., casually to Ontario, Quebec, Pennsylvania, New York, New England, District of Columbia, S. Carolina, and Florida, accidentally to Cuba and Greenland; S. into Mexico; migratory, very abundant.",
+     "differences": [
+      {
+       "text_layer": "58®",
+       "scan": "58°"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 526,
+   "page": "470",
+   "lines": [
+    [
+     526,
+     50
+    ],
+    [
+     527,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 526,
+     "page": "470",
+     "text_layer": "Its distribution is general on the prairies, but irregular; it flocks about ranches and settlements,",
+     "text": "Its distribution is general on the prairies, but irregular; it flocks about ranches and settlements,",
+     "differences": []
+    },
+    {
+     "leaf": 527,
+     "page": "471",
+     "text_layer": "aud collects iu colonies to breed iu marshy spots, sloughs, and coulees, anywhere in its general range; I have myself found it breeding from New Mexico to Manitoba.",
+     "text": "and collects in colonies to breed in marshy spots, sloughs, and coulées, anywhere in its general range; I have myself found it breeding from New Mexico to Manitoba.",
+     "differences": [
+      {
+       "text_layer": "aud collects iu colonies",
+       "scan": "and collects in colonies"
+      },
+      {
+       "text_layer": "breed iu marshy",
+       "scan": "breed in marshy"
+      },
+      {
+       "text_layer": "coulees",
+       "scan": "coulées"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n524/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 527,
+   "page": "471",
+   "lines": [
+    [
+     527,
+     3
+    ],
+    [
+     527,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 527,
+     "page": "471",
+     "text_layer": "Nest a light but large thick-brimmed fabric of dried reeds and grasses, slung to growing ones, at no considerable elevation above the water; it is usually built late in May and in June; 5-6 inches iu outside diameter, and about as deep; eggs 2-6, usually 3-4, 0.95 to 1.12 long'by 0.G9 to 0.78 broad, averaging 1.00 X 0.70; ])ale grayish-green, spotted as in Scolecophagus with reddish and other browns, aud neutral tints, but seldom scrawled as in Agelceus.",
+     "text": "Nest a light but large thick-brimmed fabric of dried reeds and grasses, slung to growing ones, at no considerable elevation above the water; it is usually built late in May and in June; 5–6 inches in outside diameter, and about as deep; eggs 2–6, usually 3–4, 0.95 to 1.12 long by 0.69 to 0.78 broad, averaging 1.00 × 0.70; pale grayish-green, spotted as in Scolecophagus with reddish and other browns, and neutral tints, but seldom scrawled as in Agelæus.",
+     "differences": [
+      {
+       "text_layer": "inches iu outside",
+       "scan": "inches in outside"
+      },
+      {
+       "text_layer": "long'by 0.G9",
+       "scan": "long by 0.69"
+      },
+      {
+       "text_layer": "1.00 X 0.70",
+       "scan": "1.00 × 0.70"
+      },
+      {
+       "text_layer": "])ale",
+       "scan": "pale"
+      },
+      {
+       "text_layer": "aud neutral",
+       "scan": "and neutral"
+      },
+      {
+       "text_layer": "Agelceus",
+       "scan": "Agelæus"
+      },
+      {
+       "text_layer": "5-6",
+       "scan": "5–6"
+      },
+      {
+       "text_layer": "2-6",
+       "scan": "2–6"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n524/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n524/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 9 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "male",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 526,
+   "page": "470",
+   "lines": [
+    [
+     526,
+     34
+    ],
+    [
+     526,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 526,
+     "page": "470",
+     "text_layer": "^•. Black, including lores and small space around eye and bill; whole head otherwise, neck, and breast, rich yellow, orange in high feather, the color extending interruptedly to or toward belly; some feathers around vent, and the tibias, usually yellow also.",
+     "text": "♂: Black, including lores and small space around eye and bill; whole head otherwise, neck, and breast, rich yellow, orange in high feather, the color extending interruptedly to or toward belly; some feathers around vent, and the tibiæ, usually yellow also.",
+     "differences": [
+      {
+       "text_layer": "^•.",
+       "scan": "♂:"
+      },
+      {
+       "text_layer": "tibias",
+       "scan": "tibiæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 526,
+   "page": "470",
+   "lines": [
+    [
+     526,
+     39
+    ],
+    [
+     526,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 526,
+     "page": "470",
+     "text_layer": "Length 10.00-11.00",
+     "text": "Length 10.00–11.00",
+     "differences": [
+      {
+       "text_layer": "10.00-11.00",
+       "scan": "10.00–11.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "10.00–11.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4–27.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 526,
+   "page": "470",
+   "lines": [
+    [
+     526,
+     39
+    ],
+    [
+     526,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 526,
+     "page": "470",
+     "text_layer": "extent 16.50-17.50",
+     "text": "extent 16.50–17.50",
+     "differences": [
+      {
+       "text_layer": "16.50-17.50",
+       "scan": "16.50–17.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "16.50–17.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "41.9–44.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenf",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 526,
+   "page": "470",
+   "lines": [
+    [
+     526,
+     44
+    ],
+    [
+     526,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 526,
+     "page": "470",
+     "text_layer": "Length 8.00-9.50",
+     "text": "Length 8.00–9.50",
+     "differences": [
+      {
+       "text_layer": "8.00-9.50",
+       "scan": "8.00–9.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "8.00–9.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3–24.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "known",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 527,
+   "page": "471",
+   "lines": [
+    [
+     527,
+     15
+    ],
+    [
+     527,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 527,
+     "page": "471",
+     "text_layer": "A line large species, conspicuous by its yellow head among the several Blackbirds that troop together in the West.",
+     "text": "A fine large species, conspicuous by its yellow head among the several Blackbirds that troop together in the West.",
+     "differences": [
+      {
+       "text_layer": "A line large",
+       "scan": "A fine large"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n524/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n524/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tautonym",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 527,
+   "page": "471",
+   "lines": [
+    [
+     527,
+     25
+    ],
+    [
+     527,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 527,
+     "page": "471",
+     "text_layer": "and with all these names to select from, it is sad to think that the A. 0. U. rules require us to perpetuate the tautonym above adopted.",
+     "text": "and with all these names to select from, it is sad to think that the A. O. U. rules require us to perpetuate the tautonym above adopted.",
+     "differences": [
+      {
+       "text_layer": "A. 0. U.",
+       "scan": "A. O. U."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n524/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n524/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "nest1",
+     "size5",
+     "male",
+     "len",
+     "ext",
+     "lenf",
+     "known",
+     "tautonym"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 527,
+   "parts": [
+    [
+     "Yellow-headed Bli( kbird,",
+     "Meadow Starlings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 527,
+   "parts": [
+    [
+     "If Marsh Blackbirds,",
+     "better definition."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 527,
+   "parts": [
+    [
+     "Feet very large",
+     "terrestrial locomotion."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 528,
+   "parts": [
+    "Larger; black less predominant; wing 4.50 or more magna."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 528,
+   "parts": [
+    [
+     "Smaller; black more",
+     "bars ■neglecla"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 526,
+   "parts": [
+    "Bill dark brownish horn-color; feet blackish."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 526,
+   "parts": [
+    [
+     "Nestlings are sniiff'y-brown;",
+     "feet flesh-color."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 526,
+   "parts": [
+    [
+     "Length 10.00-11.00; extent",
+     "tarsus 1.25."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 526,
+   "parts": [
+    [
+     "Much smaller: Length",
+     "under 4.00."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "nest1",
+  "size5",
+  "male",
+  "len",
+  "ext",
+  "lenf",
+  "known",
+  "tautonym"
+ ]
+}

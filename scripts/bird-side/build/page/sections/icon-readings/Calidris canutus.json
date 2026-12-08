@@ -1,0 +1,23 @@
+{
+ "bird": "Calidris canutus",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "small crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a wide domed shell on top, two dot eyes, two big claws held in front; no walking legs drawn (could also be: a lobster or crayfish seen head-on (less likely); the domed shell alone could be read as a cap or a rock)",
+   "verdict": "fits",
+   "note": "The picture shows a crab, and an icon cannot show size, so it is a plain example of what the words name.",
+   "round": "icons-702"
+  },
+  {
+   "icon": "lorc/maggot",
+   "word": "larvae",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a fat grub (insect larva) curled into a C, seen from the side: bumpy ringed back on the outside, a few short legs on the inside of the curl, an oval head at the right with pincer jaws under it (could also be: a curled shrimp or a caterpillar; at a first glance the bumpy outline could even be taken for curly hair or a head of broccoli; the grub is likelier)",
+   "verdict": "fits",
+   "note": "On a closer look the picture shows a curled grub with ringed body, short legs and a head with jaws, a plain example of larvae, though it is only fairly clear and at a glance could be taken for a curled shrimp.",
+   "round": "icons-702"
+  }
+ ]
+}

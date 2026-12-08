@@ -1,0 +1,950 @@
+{
+ "bird": "Picus viridis",
+ "slug": "eurasian-green-woodpecker",
+ "name": "Eurasian Green Woodpecker",
+ "sources": {
+  "wikipedia": "Eurasian_green_woodpecker",
+  "wikidata": "Q166171"
+ },
+ "why": [
+  "The lead is the ants: Wikipedia has this woodpecker feeding on the ground far more than drumming on trees, and gives the numbers that make it plain. The tongue stands on one ruler with the bird, and one bird’s dig to an ants’ nest on another.",
+  "The laughing call behind its folk names stands under Behaviour and voice and under Its names. The map is filled from the 1899 book land by land, because the book sets several lands of Europe apart; six more lands come from one sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf473",
+  "alt": "An old black-and-white engraving of two birds with long, straight, pointed bills. The nearer one clings to a rough, gnarled branch and is seen from the side, with a dark patch round its pale eye, a dark stripe below it and dark-and-light bars along the edge of its wing; the one behind is finely streaked and holds its head high.",
+  "credit": "From Saunders, 1899, p. 273, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The woodpecker that eats ants",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Ants are this woodpecker’s main food. Much of the time it is down on the ground looking for them, and, unlike other woodpeckers, it does not drum on trees often.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Length of its tongue",
+       "stat": {
+        "id": "tongue",
+        "fig": "10",
+        "unit": "cm",
+        "as": "10 cm",
+        "on": [
+         "wp:Food_and_feeding/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The tongue is long, and has to lie curled round the skull. It has no barbs; fluid from enlarged salivary glands makes it sticky.",
+      "on": [
+       "wp:Food_and_feeding/p3/s2",
+       "wp:Food_and_feeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "At an ants’ nest it probes the soil and licks up larvae and grown ants alike.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "30–36",
+        "unit": "cm",
+        "as": "30–36 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "45–51",
+        "unit": "cm",
+        "as": "45–51 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "span-wd",
+         "wd": "P2050"
+        }
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure, for an adult."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "of": "tongue",
+        "label": "Its tongue",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a large woodpecker, green above and a pale yellowish green below. The rump is yellow; the crown and the nape (the back of the neck) are red.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Both sexes have a black “moustache” stripe. In the male its centre is red; in the female it is black right through.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It must have two things: old deciduous trees to nest in and, nearby, ground with plenty of ants to feed on.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It usually finds these in half-open country with small woods and hedges, old trees standing here and there, the edges of forests, and forests on floodplains.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Places that suit it for finding food include lawns and orchards, plantations, heaths and grassland.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "beetles",
+        "to": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”, an 1899 book’s word; “ants” is Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "The ants it mainly eats belong to two groups (genera), Lasius and Formica. Occasionally it takes small reptiles and other insects as well.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "How far one bird dug",
+        "other": true,
+        "stat": {
+         "id": "dig",
+         "fig": "85",
+         "unit": "cm",
+         "as": "85 cm",
+         "on": [
+          "wp:Food_and_feeding/p3/s5"
+         ]
+        }
+       }
+      ],
+      "note": "Ants’ nests can be found under snow; one bird was seen to dig this far to get to one."
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book has it climb trunks and branches after timber beetles, spiders and other insects, and feed to a great extent on ants in summer.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "four to six white eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "5–7",
+         "to": "eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "19–20",
+        "unit": "days",
+        "as": "19–20 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the chicks fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "21–24",
+        "unit": "days",
+        "as": "21–24 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a hole dug in a tree; the wood may be sound or rotten. The male does most of the digging, which takes 15 to 30 days.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Some of its tree holes serve as nests for over 10 years, though the pair using one is not necessarily the same.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "An 1899 book: the chips of wood are rarely taken away from below, and often show where the nest is.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. An egg measures 31 mm by 23 mm and weighs 8.9 g.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is shy and wary, and people hear it more often than they see it. It usually gives itself away by its loud calls, which are known as yaffling.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p3/s2",
+      "from": "often gives a noisy",
+      "to": "while flying"
+     },
+     "lead_in": "Its call in flight, as Wikipedia writes it"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is 10 to 18 loud “klü” sounds in a row. Near the end the sounds come a little faster and sink a little in pitch.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "Its flight goes up and down: three or four wingbeats, then a short glide with the wings held against the body.",
+      "on": [
+       "wp:Description/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ENG",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "occurs in most of the wooded districts of England",
+       "to": "Lancashire and Yorkshire"
+      }
+     },
+     {
+      "area": "su-WLS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "In Wales it is abundant in Pembrokeshire",
+       "to": "In Wales it is abundant in Pembrokeshire"
+      }
+     },
+     {
+      "area": "su-NOR",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat3",
+       "from": "In Norway the Green Woodpecker breeds",
+       "to": "63° N. lat."
+      }
+     },
+     {
+      "area": "su-RUE",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "habitat3",
+       "from": "in Russia",
+       "to": "in Russia"
+      }
+     },
+     {
+      "area": "su-DNK",
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "range2",
+       "from": "In Denmark it is scarce",
+       "to": "it has only once been taken"
+      }
+     },
+     {
+      "area": [
+       "TUR",
+       "IRN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map7",
+       "word": "range2",
+       "from": "Asia Minor and North Persia",
+       "to": "Asia Minor and North Persia"
+      }
+     },
+     {
+      "area": [
+       "GRC",
+       "su-ITY",
+       "su-ITX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map8",
+       "word": "range2",
+       "from": "very local in Greece",
+       "to": "common on the mainland of Italy"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "In Ireland",
+       "to": "only twice been obtained up to 1898"
+      },
+      "why": "the book knew of only two birds ever got there, which the page takes for a straggler"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat3",
+       "from": "in Sweden",
+       "to": "it does not range so far north"
+      },
+      "why": "a limit: the book says only that the bird does not range so far north there as in Norway"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "generally distributed throughout most of Europe down to Turkey",
+       "to": "generally distributed throughout most of Europe down to Turkey"
+      },
+      "why": "a part of a continent, told with a limit (“down to”); the book sets several lands of Europe apart, so the lands it names one by one are drawn and not the continent"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "in the Caucasus",
+       "to": "in the Caucasus"
+      },
+      "why": "a range of mountains and the country about it; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book, each area the legend names is filled whole, though the book’s words beside it often say less; of Norway, of Denmark and of Italy that area is the main part. Russia is drawn in Europe only, as the book has the bird reach the Urals. “Asia Minor” is drawn as Turkey and “North Persia” as Iran; Sardinia and Corsica are left plain.",
+    "on": [
+     "nest1",
+     "range1",
+     "habitat3",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-FXX",
+      "DEU",
+      "SWE",
+      "HRV",
+      "ROU",
+      "BGR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "France",
+      "to": "Bulgaria"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899, but for six lands named in a sentence of Wikipedia’s. The lines below say more than the map: only lands that a source names one by one are filled, not the rest of Europe. Of the United Kingdom, England and Wales are filled; of Russia, the part in Europe.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map5",
+     "map6",
+     "map7",
+     "map8",
+     "mapw1",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Over much of Europe it stays all year, and it is found in western Asia too. More than 75% of its range lies in Europe.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is highly sedentary. From one breeding season to the next a bird rarely moves farther than about 500 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Europe it is missing from Ireland, Greenland, the Macaronesian Islands and some parts of the north and east. In Spain and Portugal a similar bird, the Iberian green woodpecker, takes its place.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Over half of the green woodpeckers of Europe are thought to live in France and Germany. Bulgaria, Romania, Croatia, Russia, Sweden and the United Kingdom also have substantial numbers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "There are roughly 920,000 to 2.9 million of these birds, and their numbers appear to be stable.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Deep snow that lies for a long time makes it hard for the bird to feed and can kill many. After that the numbers may need ten years to recover.",
+      "on": [
+       "wp:Food_and_feeding/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In one nest studied in Romania, the seven chicks ate an estimated 1.5 million pupae and ants before they left.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1",
+       "wp:Food_and_feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its droppings are long, shaped like tubes, and often made up wholly of what is left of ants.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its beak is relatively weak. The bird pecks with it only where the wood is soft.",
+      "on": [
+       "wp:Food_and_feeding/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People also call it the yaffle, one of many English folk names that tell of its laughing call. Jack Eikle, yappingale, yaffingale and laughing Betsey are others.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Other names, such as wet bird, weather cock and rain-bird, point to its supposed power to bring on rain.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book writes its commonest note as a loud laughing “pleu, pleu, pleu”, popularly supposed to foretell rain; hence “Rainbird”, a common name in some parts, like “Yaffle” and “Woodwale”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its scientific name is Latin: picus means “woodpecker” and viridis “green”. Carl Linnaeus, a Swedish naturalist, described the bird under that name in 1758.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Mother and father take turns on the eggs; a turn lasts from 1.5 to 2.5 hours.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the page ran long; Nesting keeps the three figures and the egg’s size"
+  },
+  {
+   "say": "For the nest it likes aspens best in the north; in central and western Europe, willows, beeches, oaks and fruit trees.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "a list of trees; Nesting has four tiles already"
+  },
+  {
+   "say": "The hole may be only a few feet up or high in a tall tree’s crown. Its way in is 60 mm by 75 mm; inside it can be 150 mm across and as deep as 40 cm.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "measures in millimetres say little to a child; the line on the nest keeps who digs and for how long"
+  },
+  {
+   "say": "An 1899 book: usually a new round hole is cut, level as far as the heart of the tree and then downward a short way, where it widens for the eggs.",
+   "on": [
+    "nest2"
+   ],
+   "why": "Nesting is full; the book’s line on the chips of wood was chosen"
+  },
+  {
+   "say": "An 1899 book gives the egg as 1·3 by ·88 inches and slightly pear-shaped.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article’s measure of the egg, in millimetres, stands on the face"
+  },
+  {
+   "say": "The chicks hatch naked and helpless.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "true of many birds; the days to fledging are shown"
+  },
+  {
+   "say": "There is one brood a year, and 7% of an egg’s weight is shell.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "details too fine for the page"
+  },
+  {
+   "say": "The chicks of the nest in Romania were fed ants of 10 species.",
+   "on": [
+    "wp:Food_and_feeding/p2/s1"
+   ],
+   "why": "the page ran long; the fun fact keeps the number of ants"
+  },
+  {
+   "say": "Each chick of that nest got 15 g on average in its first 10 days, 39.5 g between day 10 and day 20, and 49.3 g after day 20.",
+   "on": [
+    "wp:Food_and_feeding/p2/s2"
+   ],
+   "why": "the sentence does not say for what stretch of time each amount is; a ruler of them would claim more than it says"
+  },
+  {
+   "say": "An 1899 book says the bird has been said to eat nuts and acorns.",
+   "on": [
+    "food1"
+   ],
+   "why": "hearsay in the book itself; the article names no plant food"
+  },
+  {
+   "say": "An 1899 book: it climbs slantwise in short jerks, helped by the stiff pointed feathers of its tail, and passes to another tree with a dipping flight; other ground insects are its food for the great part of the year.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; the article’s line on the flight is shown"
+  },
+  {
+   "say": "Young birds are streaked and spotted all over; a young male can show some red in the moustache from early June, more usually from July or August.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "Size and look has four tiles already"
+  },
+  {
+   "say": "The skin round the white eye is black in male and female alike.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the sentence turns on an Iberian form that the article elsewhere counts as another species"
+  },
+  {
+   "say": "Moult runs from June to November.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "The grey-headed woodpecker looks similar but is smaller and grey underneath, not yellowish; a female golden oriole may be mistaken for it too.",
+   "on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ],
+   "why": "about telling birds apart; the page keeps to this one"
+  },
+  {
+   "say": "The female’s call is thinner; Wikipedia writes it out as a row of seven “pü”.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "a page shows one block of Wikipedia’s own words at most; the call in flight was chosen"
+  },
+  {
+   "say": "It rarely drums; its drumming is a fast and soft roll.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "the lead already says that it does not drum often"
+  },
+  {
+   "say": "There are three subspecies. The Iberian green woodpecker and Levaillant’s woodpecker of north-west Africa were once counted with it; since two studies of 2011 they are species of their own.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p2/s1",
+    "wp:Subspecies/p2/s2",
+    "wp:Description/p4/s3"
+   ],
+   "why": "needs “subspecies” and “species” explained; the line on Spain and Portugal says what a child needs"
+  },
+  {
+   "say": "Its range is reckoned at one to ten million km².",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "a very wide span that says little; the count of birds is shown"
+  },
+  {
+   "say": "The wooden bookend called Professor Yaffle, in the children’s series Bagpuss (1974), was loosely based on this bird.",
+   "on": [
+    "wp:In_culture/p1/s1"
+   ],
+   "why": "about a television series more than about the bird; the name “yaffle” stands under Its names"
+  },
+  {
+   "say": "Several countries have put it on postage stamps, and Woodpecker Cider uses its picture.",
+   "on": [
+    "wp:In_culture/p1/s3",
+    "wp:In_culture/p1/s4"
+   ],
+   "why": "about people’s uses of the bird, not the bird"
+  },
+  {
+   "say": "The Picentes, a tribe of old Italy, had a woodpecker for their totem; one stands on the flag and the arms of the Marches too.",
+   "on": [
+    "wp:In_culture/p1/s5"
+   ],
+   "why": "the sentence says “the woodpecker” and does not name this species"
+  },
+  {
+   "say": "It is sometimes called a nickle.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "one more name without a story; Its names has three tiles"
+  },
+  {
+   "say": "An 1899 book heads its account “The Green Woodpecker” and gives the scientific name as Gécinus víridis.",
+   "on": [
+    "H:s"
+   ],
+   "why": "an old genus name needs explaining, and the page ran long"
+  },
+  {
+   "say": "An 1899 book gives the folded wing as 6·4 inches (16.3 cm).",
+   "on": [
+    "number2"
+   ],
+   "why": "the folded wing, not the wingspan; the spread wings are shown from two sources"
+  },
+  {
+   "say": "An 1899 book knew of only two birds got in Ireland up to 1898.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "it stands in the box “About this map”; a line under the map says the bird is missing from Ireland"
+  },
+  {
+   "say": "Linnaeus’s bird came from Sweden; its order is Piciformes, its family Picidae.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "names of ranks, not for a child of ten"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 30–36 cm; the 1899 book’s 12·5 inches are 31.8 cm, inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia gives 45–51 cm, Wikidata 41 cm (its source is a page of the British Trust for Ornithology’s BirdFacts), which lies below Wikipedia’s span. Both are shown, Wikidata’s in a small line under the figure. The card prints 48.",
+  "The weight: the article gives no weight of a grown bird (only an egg’s, and the food of chicks, in grams). Wikidata’s 193 gram, marked “adult weight”, is shown and named as Wikidata’s. Wikidata’s other mass, 8.9 gram marked “birth weight”, is not shown; the article gives 8.9 g as the weight of one egg.",
+  "The clutch: Wikipedia has four to six eggs, the 1899 book 5–7. Both are shown. Wikidata’s “litter size” is 6.3, no whole number, and is not shown.",
+  "Days on the eggs: Wikipedia’s 19–20 stands; Wikidata’s 19 days (source: the British Trust for Ornithology) agrees with it and is not shown.",
+  "The days of digging (15 to 30) stand in a line and not as a figure: in the article’s sentence the word before the figure means “during”, and the generator takes it for the hedge “over”. A request is written.",
+  "The count of birds stands in a line and not as a figure: the sentence writes its upper end in millions, which a figure is not read from, and a ruler ends at one million. A request is written.",
+  "The beak and the nest: one sentence of the article has the beak used on soft wood only, another has the nest hole dug in sound wood or rotten. The page says each as the article does and does not settle it.",
+  "The song: the page writes the sound “klü” as the article does, inside a line of its own. The call in flight is the one block of Wikipedia’s own words.",
+  "The map, Europe: the 1899 book has the bird in most of Europe down to Turkey, and in the same lines sets lands of Europe apart (Ireland, where two birds had been got; Sardinia and Corsica, where it was unknown; the north of Norway and of Sweden). So the continent is not filled: the lands that the book names one by one are. Much of Europe where both sources have the bird stays plain, and the line under the map says so.",
+  "The map, the lands filled whole: England (rare beyond Lancashire and Yorkshire in 1899), Wales, Norway without Svalbard and Jan Mayen (the book has it breeding up to about 63° N, and those islands were not Norway’s in 1899), Denmark (scarce), Greece (very local), Sicily (rare), the mainland of Italy, Turkey for “Asia Minor” and Iran for “North Persia”. All stand under “Lives”, Norway too, where the book says “breeds”: the bird stays all year, and one kind keeps the legend plain.",
+  "The map, Russia: the book has the bird in Russia as far as the Urals, so the area “Russia (in Europe)” is filled and not the whole land. The article’s sentence names Russia without a part; it is not used for the map.",
+  "The map, the frame: Iran is filled whole for “North Persia”, by the rule of names. That widens the picture to the frame of Africa and Europe, in which the filled lands are small. Without Iran the frame would be Europe’s. The writer kept to the rule and wrote a request.",
+  "The map, Wikipedia’s places: France (its main part: without Corsica, where the book says the bird is unknown, and without the lands overseas), Germany, Sweden, Croatia, Romania and Bulgaria, all from the one sentence on where Europe’s birds are; clause “named”. The legend shows that sentence’s row of lands whole, so it also names the United Kingdom and Russia, which are not filled for it: England and Wales are the book’s (Scotland and Northern Ireland stay plain), and so is Russia in Europe. Sweden was first filled for the book, whose words say only that the bird does not range so far north there; a second reader took those words for a limit, so Sweden rests on Wikipedia’s sentence and the book’s words stand among the places not drawn. Ireland, Spain and Portugal, from which the article has the bird missing, are filled by nothing, so no “not here” is needed. “Western Asia” is the name of an area of the set, but that area holds twenty lands as far as Yemen and Oman; it is not filled for the article’s few words on western Asia.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The lead: ants and the ground are taken as what the bird is known for. The laughing call (“yaffle”), as well known, stands under Behaviour and voice and under Its names.",
+  "The article’s place “In culture”, paragraph 1, sentence 1 holds two sentences as the reader of the article cut it: one on a figure of a television series, one on folk names. The line on the folk names rests on the second.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and the two “main food source” statements, the ant genera Lasius and Formica, which name no source; the article names the same two.",
+  "The picture shows two birds; the page says only what can be seen and not which is the male, the female or a young bird.",
+  "Length: 59 statements and about 1,240 words on the face. The map’s legend in the book’s own words, the two lines under it and the three lines of Range take about 360 of them.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. Denmark is drawn as its main part (map ruling 1): the book names Denmark and not Bornholm."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p2/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

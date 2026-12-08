@@ -1,0 +1,70 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line THE KNOT. in full capitals, as in the words. The second line is in capitals and small capitals (TRINGA CANÚTUS, only the T a full capital), taken as type style; the acute on the u and the æ of Linnæus are in the print.",
+   "words": "THE KNOT. Tringa canútus, Linnæus."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Camden (1607) connected with King Canute the trivial name of this species, and Drayton (1622) gave further currency to the fond idea; but the origin is probably to be sought in the call, knut, knut."
+  },
+  "name1-1": {
+   "same": true,
+   "words": "The Knot has long been known as a regular visitor to the British coasts, and down to the end of the 17th century it was captured in nets and systematically fattened for the table."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'nuptial-dress' is divided 'nuptial-' / 'dress' at a line end, so this picture alone cannot show whether the hyphen belongs to the word ('breeding-dress' is printed with a hyphen inside a line in cut-out nest7-1).",
+   "words": "Flocks, mainly of young, make their appearance in mid-August, but the bulk of the adults arrive somewhat later, and large numbers remain with us until the following May; they are then joined by migrants which have developed in a higher degree the rich red tints of the nuptial-dress under the influence of a warmer climate, and eventually all, except the non-breeding birds, depart for the far north-west."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Nowhere in Great Britain is the Knot more abundant than on the extensive sand-banks and mud-flats of the estuaries on the east, especially on the Humber; but in the Hebrides and down the west side of Scotland it is comparatively rare until the Solway is reached, whence it becomes plentiful in suitable situations down to Cornwall."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "To Iceland and the south of Greenland the Knot is a visitor on the way to its breeding-grounds, which appear to be chiefly in North Greenland and Arctic America."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Single curly quotation marks round Alert, and Discovery, (comma inside), degree signs and minute marks as in the words; 'beau-/tiful' is divided at a line end.",
+   "words": "On July 30th 1876 Col. Feilden, naturalist to H.M.S. ‘Alert,’ obtained a male and three nestlings near a small lake on Grinnell Land in lat. 82° 33′ N., while Mr. Chichester Hart, naturalist to H.M.S. ‘Discovery,’ had captured a brood of four in lat. 81° 44′ on the 11th, and three more were taken next day: a beautiful group of the old and young being in the British Museum."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "'repre-/sentative' is divided at a line end.",
+   "words": "In Arctic Siberia the representative is T. crassirostris, which has a black breast in summer, and visits India in winter; though our bird occurs sparingly in China and Japan on migration, when it reaches Australia and New Zealand."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "On passage it swarms on the coasts of Western Europe, and passes down the west side of Africa to Damara-land; while in America it is well-known on the Atlantic sea-board, as well as on the Great Lakes and in the Mississippi Valley, and exceptionally visits Jamaica and Brazil."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The birds observed by Col. Feilden on and after July 5th were feeding eagerly on the buds of Saxifraga oppositifolia, while the stomach of one killed at Discovery Bay contained two caterpillars, a bee, and pieces of an Alga; in this country small bivalves are freely eaten."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The Knot is remarkably gregarious, and the young are very unsuspicious on their arrival."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "The adult in breeding-dress (in the foreground) has the head and hind-neck reddish-brown with darker streaks; feathers of the mantle blackish, spotted with chestnut and margined with white; tail-coverts white barred with black; cheeks, throat and breast chestnut; flanks and under tail-coverts whitish, mottled with black."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The decimal points are raised points in the print (1·5, 6·5), as in the words.",
+   "words": "Length 10 in. (bill 1·5), wing 6·5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 10 in."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In winter the upper parts are ash-grey, and the under-parts are white with grey flecks."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Galerida cristata",
+ "files": {
+  "sections/wikipedia/Crested_lark.html": {
+   "url": "https://en.wikipedia.org/wiki/Crested_lark",
+   "fetched": "2026-12-06T16:52:18Z",
+   "bytes": 261082,
+   "sha256": "219f165e8ad420499d2525c7872159aca8b3952e67b6a75901ecf3b22a00c638",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26982.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26982.json",
+   "fetched": "2026-12-05T05:23:42Z",
+   "bytes": 180887,
+   "sha256": "a5e5f48f9c50b9161d3cc71a00f238c64af5e7527da381c2a1f508cb3e126b76",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26982.html": {
+   "url": "https://www.wikidata.org/wiki/Q26982",
+   "fetched": "2026-12-06T16:52:23Z",
+   "bytes": 635524,
+   "sha256": "66156f85958780b47e79cb7415f4749c3e2f9584c45c660e4da340702c05ebd9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "sub-1": {
+   "same": true,
+   "note": "RHYNCHOPINÆ in capitals with the Æ ligature, as in the words.",
+   "words": "Subfamily RHYNCHOPINÆ: Skimmers."
+  },
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "ni'gra",
+     "picture_has": "ni′gra",
+     "class": "quotes"
+    }
+   ],
+   "note": "Everything else agrees (names in capitals and small capitals as type style; CUT-WATER and SCISSOR-BILL have a small capital after the hyphen). The only difference is the form of the stress mark after 'ni': print has a short slanting stroke like a prime (′), words have a straight apostrophe (').",
+   "words": "R. ni'gra. (Lat. nigra, black. Fig. 701.) Black Skimmer. Cut-water. Scissor-bill.",
+   "then": "kept: the mark after “ni” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)"
+  },
+  "bill-1": {
+   "same": true,
+   "note": "'to-gether' is divided at a line end.",
+   "words": "The under mandible is much longer than the upper, compressed like a knife-blade; its end is obtuse; its sides come abruptly together and are completely soldered; the upper edge is as sharp as the under, and fits a groove in the upper mandible; the jaw-bone, viewed apart, looks like a short-handled pitchfork."
+  },
+  "flight-1": {
+   "same": true,
+   "words": "The wings are exceedingly long, and the flight more measured and sweeping than that of Terns; the birds fly in close flocks moving simultaneously, rather than in straggling companies."
+  },
+  "skim-1": {
+   "same": true,
+   "note": "The mark after 'surface' reads as a colon, as in the words.",
+   "words": "They seem to feed as they skim low over the water, with the fore parts inclined downward, the under mandible probably grazing or cutting the surface: but they are also said to use their odd bill to pry open weak bivalve"
+  },
+  "skim-2": {
+   "same": true,
+   "words": "mollusks."
+  },
+  "voice-1": {
+   "same": true,
+   "words": "The voice is very hoarse and raucous, rather than strident. They are somewhat nocturnal or at least crepuscular"
+  },
+  "look-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in summer: Bill with basal half carmine (drying yellowish), rest black. Iris hazel. Feet carmine (drying yellowish) with black claws."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "tibiæ has the ligature in print. Decimal points read as points at the foot of the line; the point in '4.00–6.00' stands a little apart from the 4.",
+   "words": "Length 16.00–20.00; extent 42.00–50.00; wing 13.00–16.50; tail 4.00–6.00, forked about 1.50; tibiæ bare 1.00; tarsus 1.45; middle toe and claw 1.30."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 16.00–20.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 42.00–50.00"
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Decimal points read as points at the foot of the line; the point in 'about 3.00' stands a little apart from the 3.",
+   "words": "Length of under mandible 3.50–4.50, of upper about 3.00; height opposite nostrils 0.65; width 0.45; gape 4.50 or more; fused tomia or gonys of under mandible 4.00 or less; greatest depth of under mandible 0.60. ♀ smaller than ♂."
+  },
+  "under-1": {
+   "same": true,
+   "words": "Length of under mandible 3.50–4.50"
+  },
+  "upper-1": {
+   "same": true,
+   "note": "The point in 'about 3.00' stands a little apart from the 3 but reads as a point at the foot of the line.",
+   "words": "Length of under mandible 3.50–4.50, of upper about 3.00"
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'abun-dant' is divided at a line end.",
+   "words": "Atlantic and Gulf States, strictly maritime, abundant; N. regularly to New Jersey, casually to New England and Nova Scotia; S. in winter to South America; also on the Pacific coast of Mexico."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'commu-nities' is divided at a line end.",
+   "words": "Nesting like that of Terns, in communities; eggs dropped on the sand, about 4 in number, about 1.75 × 1.30, pure white to pale buff, spotted and splashed with dark browns and blackish, and pale neutral-tint."
+  }
+ }
+}

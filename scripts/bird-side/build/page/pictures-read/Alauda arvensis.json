@@ -1,0 +1,25 @@
+{
+ "bird": "Alauda arvensis",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf441",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird standing upright on the ground, seen from the side and facing right; its back and breast are marked with dark streaks, its belly is pale and its bill is short and pointed. Behind it grow grasses and a plant with wide open flowers, and far off there are fields and a few farm buildings.",
+   "agrees": true,
+   "remark": "The figure is a black-line wood engraving of one bird standing erect on bare ground, body side-on and head in profile to the right, with dark-streaked and mottled back, a breast of dark streaks and spots, a white belly and a short pointed bill. To the left and behind it stand ears and blades of grass and a trailing plant with open funnel-shaped flowers (bindweed-like), and in the right distance a field and about three roofed buildings among trees. Nothing in the line is absent from the picture. It leaves out the slightly raised crown feathers, the pale stripe over the eye, the very long hind claw, the long tail, and the sheaves of cut corn and the fence posts and gate in the far field.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "611"
+  },
+  {
+   "figure": "saunders1899-leaf441",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 249, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head ALAUDIDAE (with the AE ligature) and the printed number 249, and the figure fills the upper half of the page above the heading THE SKY-LARK, so the page number and the place are right. I searched all four quarters and found no readable name, initials or monogram; the only doubtful marks are tangled strokes in the foreground tufts at the lower edge and in the dark clump at lower right, which read as grass and leaves, not letters. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "611"
+  }
+ ]
+}

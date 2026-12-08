@@ -1,0 +1,26 @@
+{
+ "bird": "Ammodramus savannarum",
+ "files": {
+  "sections/wikipedia/Grasshopper_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/Grasshopper_sparrow",
+   "fetched": "2026-12-06T15:50:09Z",
+   "bytes": 375414,
+   "sha256": "872829190f384030ba42efc3007b5e7982035f52ef05ccceb1319836ec8dcc77",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1588210.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1588210.json",
+   "fetched": "2026-12-05T02:41:38Z",
+   "bytes": 147124,
+   "sha256": "3b5412553700aef1805f3cfd2b123d0a0728cf7ccd3b37e150c249003be57f69",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1588210.html": {
+   "url": "https://www.wikidata.org/wiki/Q1588210",
+   "fetched": "2026-12-06T15:50:20Z",
+   "bytes": 537986,
+   "sha256": "05a47d641643a496694fdff0d6ab28d038adee92ad53f4cc0b5e7a3808913f2f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

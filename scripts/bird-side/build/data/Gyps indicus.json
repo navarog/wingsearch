@@ -1,0 +1,491 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gyps indicus",
+ "common": "Indian Vulture",
+ "card": {
+  "id": 404,
+  "common": "Indian Vulture",
+  "set": "asia",
+  "points": 0.0,
+  "wingspan_cm": 227,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "India banned use of diclofenac in cattle in 2008 after it caused the death of millions of vultures.",
+  "power": "Copy one bonus card of the player on your right, as if it were your own (score it based on your own birds).",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 333,
+   "page": "322",
+   "lines": [
+    [
+     333,
+     2
+    ],
+    [
+     333,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "322",
+     "text_layer": "1194. Gyps indicus. The Indian Long-failed Vulture",
+     "text": "1194. Gyps indicus. The Indian Long-billed Vulture",
+     "differences": [
+      {
+       "text_layer": "Long-failed",
+       "scan": "Long-billed"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Gyps indicus, “The Indian Long-billed Vulture”: the card's bird",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "names",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 333,
+   "page": "322",
+   "lines": [
+    [
+     333,
+     18
+    ],
+    [
+     333,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "322",
+     "text_layer": "Gidh, H.; Gidad, Maha-dho, Makr.",
+     "text": "Gidh, H.; Gidad, Maha-dho, Mahr.",
+     "differences": [
+      {
+       "text_layer": "Makr.",
+       "scan": "Mahr."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 333,
+   "page": "322",
+   "lines": [
+    [
+     333,
+     19
+    ],
+    [
+     333,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "322",
+     "text_layer": "Coloration. Adult . Short brownish-white hair-like feathers thinly sprinkled all round the head and on the nape; upper half of baek and sides of neck, and all the front, with small tufts of white down scattered over them; ruff disintegrated, soft and white",
+     "text": "Coloration. Adult. Short brownish-white hair-like feathers thinly sprinkled all round the head and on the nape; upper half of back and sides of neck, and all the front, with small tufts of white down scattered over them; ruff disintegrated, soft and white",
+     "differences": [
+      {
+       "text_layer": "Adult .",
+       "scan": "Adult."
+      },
+      {
+       "text_layer": "baek",
+       "scan": "back"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "soft",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 333,
+   "page": "322",
+   "lines": [
+    [
+     333,
+     38
+    ],
+    [
+     333,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "322",
+     "text_layer": "Bill and cere pale greenish, yellowish horny on culmen; irides brown; hare skin of head and face dusky ashy leaden; legs and feet the same; claws creamy horny {Hume).",
+     "text": "Bill and cere pale greenish, yellowish horny on culmen; irides brown; bare skin of head and face dusky ashy leaden; legs and feet the same; claws creamy horny (Hume).",
+     "differences": [
+      {
+       "text_layer": "hare skin",
+       "scan": "bare skin"
+      },
+      {
+       "text_layer": "{Hume)",
+       "scan": "(Hume)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 333,
+   "page": "322",
+   "lines": [
+    [
+     333,
+     41
+    ],
+    [
+     333,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "322",
+     "text_layer": "Length about 38; tail 11; wing 23; tarsus 3*75; mid-toe with¬ out claw 3*9; bill from gape 2*8.",
+     "text": "Length about 38; tail 11; wing 23; tarsus 3·75; mid-toe without claw 3·9; bill from gape 2·8.",
+     "differences": [
+      {
+       "text_layer": "3*75",
+       "scan": "3·75"
+      },
+      {
+       "text_layer": "3*9",
+       "scan": "3·9"
+      },
+      {
+       "text_layer": "2*8",
+       "scan": "2·8"
+      },
+      {
+       "text_layer": "with¬ out",
+       "scan": "without"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 333,
+   "page": "322",
+   "lines": [
+    [
+     333,
+     43
+    ],
+    [
+     333,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "322",
+     "text_layer": "Throughout the greater part of the Peninsula of India, south of the indo-Gangetic plain—not in Sind nor in Ceylon.",
+     "text": "Throughout the greater part of the Peninsula of India, south of the Indo-Gangetic plain—not in Sind nor in Ceylon.",
+     "differences": [
+      {
+       "text_layer": "indo-Gangetic",
+       "scan": "Indo-Gangetic"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 333,
+   "page": "322",
+   "lines": [
+    [
+     333,
+     46
+    ],
+    [
+     333,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "322",
+     "text_layer": "The Long-billed Vulture breeds from December to ^February in colonies on precipitous cliffs, laying a single egg, greenish white, generally unspotted, sometimes spotted or blotched with reddish brown, and measuring about 3*61 by 2*72.",
+     "text": "The Long-billed Vulture breeds from December to February in colonies on precipitous cliffs, laying a single egg, greenish white, generally unspotted, sometimes spotted or blotched with reddish brown, and measuring about 3·61 by 2·72.",
+     "differences": [
+      {
+       "text_layer": "^February",
+       "scan": "February"
+      },
+      {
+       "text_layer": "3*61",
+       "scan": "3·61"
+      },
+      {
+       "text_layer": "2*72",
+       "scan": "2·72"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "names",
+     "look",
+     "soft",
+     "size2",
+     "habitat1",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 333,
+   "parts": [
+    "Insub. ii, p. 85 (1786), Syles, P. Z S. 1832, p. 77 ."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 333,
+   "parts": [
+    [
+     "Gyps indicus, Blyth,",
+     "pt.; id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 333,
+   "parts": [
+    "Ibis, 1871, p. 235; Hume, Bough Botes, p. 21, id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 333,
+   "parts": [
+    "Cat. no 4, Adam, S. F. i, p. 367; Sharpe."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 333,
+   "parts": [
+    [
+     "S. F. vii, p.",
+     "x, p. 332."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 333,
+   "parts": [
+    [
+     "Gyps pallescens, Hume,",
+     "325; id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 333,
+   "parts": [
+    [
+     "B. M. i, p. 11;",
+     "p. 5; id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 333,
+   "parts": [
+    [
+     "N. H. Soc. in,",
+     "iii, p. 203."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 333,
+   "parts": [
+    [
+     "Bill and cere",
+     "horny {Hume)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "names",
+  "look",
+  "soft",
+  "size2",
+  "habitat1",
+  "size3"
+ ]
+}
