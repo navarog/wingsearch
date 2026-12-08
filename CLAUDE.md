@@ -4697,7 +4697,11 @@ The Fan Art Pack's switch is one more, between the promo packs and Reset, while 
   so a press is told:
   the form has a line with `role="status"` (`.three-state-told`),
   which says the button's name as it is now and the line of its new state.
-  What it says is made anew at every press, so that two presses that lead to the same words are two announcements, and is taken away by any other change of the form (`onQueryChange()`).
+  **A habitat's count in state 2 is named without its number.**
+  The list has no bird of that habitat then, so the number is 0, and "0 forest birds excluded" says that no forest bird is left out.
+  The number is still drawn, and the button's name is what the line told: "forest birds excluded".
+  What the line says is made anew at every press, so that two presses that lead to the same words are two announcements, and is taken away by any other change of the form (`onQueryChange()`).
+  Back and Forward take it away as well (`onMoved()`): they put another view into the form, and the line would go on saying a press that was just undone.
   The line is outside the panel, which a habitat's count is pressed without opening, and after the row of chips, which follows the panel directly.
   The counts' own three lines are in `StatsComponent`, with ids of their own for each place the counts are drawn in.
 - **The three lines are English in every language, and say so** (`appEnglish`).
@@ -4768,13 +4772,13 @@ Google Analytics is not in `index.html`.
 until `consent=granted` it requests nothing from Google and pushes nothing to `dataLayer`,
 and on accept it loads the GA4 id `G-G2MRDF5R18` with the standard gtag snippet.
 The things worth knowing before touching it:
+  That list reads the flag of the Fan Art Pack filter and has the switch while the build draws it,
+  and no test of the file names how many controls there are,
+  so a build with the flag set is held to its own panel by the same tests.
 
 - **`consent=1` is not a yes.**
   It is what the old one-button "I understand" banner stored, which offered no way to decline, so those visitors are asked once more; it still counts as an answer for saving preferences.
   The choice is written on the base path (`/wingsearch/`),
-  That list reads the flag of the Fan Art Pack filter and has the switch while the build draws it,
-  and no test of the file names how many controls there are,
-  so a build with the flag set is held to its own panel by the same tests.
   not the page's directory — the old cookie,
   written without a path,
   could land on `/wingsearch/card`,

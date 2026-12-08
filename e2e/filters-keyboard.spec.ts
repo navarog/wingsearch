@@ -249,6 +249,19 @@ for (const { name, answered } of VISITS) {
       await tabTo(page, button(page, 'bowl nest'))
       await page.keyboard.press('Space')
       await expect(told(page)).toHaveText('')
+
+      // And until Back or Forward puts another view into the form: the line would go on saying a
+      // press that was just undone.
+      const food = FOODS[0]
+      await tabTo(page, button(page, food), 'Shift+Tab')
+      await page.keyboard.press('Space')
+      await expect(told(page)).toHaveText(`${food}. ${THREE_STATES[1]}`)
+      await page.goBack()
+      await expect(button(page, food), 'Back undid the press').toHaveAttribute('aria-pressed', 'false')
+      await expect(told(page), 'after Back').toHaveText('')
+      await page.goForward()
+      await expect(button(page, food), 'Forward made it again').toHaveAttribute('aria-pressed', 'true')
+      await expect(told(page), 'after Forward').toHaveText('')
     })
 
     // In these rows the first press keeps what was pressed and the second, on the same button, shows everything again.

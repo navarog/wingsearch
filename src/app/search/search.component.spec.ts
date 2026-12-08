@@ -1727,6 +1727,37 @@ describe('SearchComponent template', () => {
       expect(told()).toBe('')
     })
 
+    // Back and Forward change the form without a press: what the last press told is of the view
+    // that was left, and the button says another state now.
+    it('tells nothing any more once Back or Forward has put another view into the form', () => {
+      const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+      press('fish')
+      expect(told()).toBe(`fish. ${THREE_STATES[1]}`)
+
+      bar.back()
+      fixture.detectChanges()
+      expect(food('fish').getAttribute('aria-pressed')).toBe('false')
+      expect(told()).toBe('')
+
+      bar.forward()
+      fixture.detectChanges()
+      expect(food('fish').getAttribute('aria-pressed')).toBe('true')
+      expect(told()).toBe('')
+    })
+
+    it('tells nothing of a habitat\'s count any more after Back', () => {
+      const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+      const stats = component().query.stats
+      component().onStatsChange({ ...stats, habitat: { ...stats.habitat, forest: 1 } })
+      fixture.detectChanges()
+      expect(told()).toBe(`forest birds. ${THREE_STATES[1]}`)
+
+      bar.back()
+      fixture.detectChanges()
+      expect(component().query.stats.habitat.forest).toBe(0)
+      expect(told()).toBe('')
+    })
+
     it('tells a press on a habitat\'s count the same way', () => {
       const stats = component().query.stats
 

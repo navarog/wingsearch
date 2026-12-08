@@ -339,6 +339,9 @@ export class SearchComponent implements OnInit {
   /** Back or Forward reached an entry with another view: show it, without adding an entry. */
   private onMoved(view: AddressView) {
     const language = this.language
+    // What the last press on a button of three states was told is of the view that Back or Forward
+    // has just left: the button says another state now.
+    this.told.set([])
     this.take(view)
     this.store.dispatch(search(this.query))
     this.onBonusChange()
