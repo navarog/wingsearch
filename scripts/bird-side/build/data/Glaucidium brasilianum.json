@@ -1,0 +1,626 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Glaucidium brasilianum",
+ "common": "Ferruginous Pygmy-Owl",
+ "card": {
+  "id": 625,
+  "common": "Ferruginous Pygmy-Owl",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 39,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Bird guides often mimic this owl’s call to agitate songbirds into revealing themselves.",
+  "power": "Tuck 1 bird with a wingspan less than 75 cm from your hand behind this bird. If you do, cache 1 [invertebrate] or [rodent] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 124,
+   "page": "644",
+   "lines": [
+    [
+     124,
+     11
+    ],
+    [
+     124,
+     13
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 124,
+     "page": "644",
+     "text_layer": "G. phalccnoi'des.",
+     "text": "G. phalænoi'des.",
+     "differences": [
+      {
+       "text_layer": "phalccnoi'des",
+       "scan": "phalænoi'des"
+      }
+     ]
+    },
+    {
+     "leaf": 124,
+     "page": "644",
+     "text_layer": "Ferruginous Pygmy Owl.",
+     "text": "Ferruginous Pygmy Owl.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "G. phalænoides, “Ferruginous Pygmy Owl”: the card's bird under Coues's name",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n123/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "tail",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 124,
+   "page": "644",
+   "lines": [
+    [
+     124,
+     13
+    ],
+    [
+     124,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 124,
+     "page": "644",
+     "text_layer": "Adult ^ 9, normal plumage: Tail entirely ferruginous, or light chestnut-red, crossed with 7 to 9 bars of blackish-brown, of same width as the rufous interspaces, both sets of markings quite regular. (These tail-marks distinguish the species in any plumage from G. gnoma.)",
+     "text": "Adult ♂ ♀, normal plumage: Tail entirely ferruginous, or light chestnut-red, crossed with 7 to 9 bars of blackish-brown, of same width as the rufous interspaces, both sets of markings quite regular. (These tail-marks distinguish the species in any plumage from G. gnoma.)",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9,",
+       "scan": "Adult ♂ ♀,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n123/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n123/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 125,
+   "page": "645",
+   "lines": [
+    [
+     125,
+     7
+    ],
+    [
+     125,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "645",
+     "text_layer": "Length of ^ about (i. .50; extent 14.50; wing 3.50; tail 2. .50; tarsus 0.75: middle toe without claw about the same, its claw 0.40. 9 larger: length 7.00 or more; wing 4.00; tail nearly 3.00.",
+     "text": "Length of ♂ about 6.50; extent 14.50; wing 3.50; tail 2.50; tarsus 0.75; middle toe without claw about the same, its claw 0.40. ♀ larger: length 7.00 or more; wing 4.00; tail nearly 3.00.",
+     "differences": [
+      {
+       "text_layer": "^ about (i. .50",
+       "scan": "♂ about 6.50"
+      },
+      {
+       "text_layer": "2. .50",
+       "scan": "2.50"
+      },
+      {
+       "text_layer": "0.75:",
+       "scan": "0.75;"
+      },
+      {
+       "text_layer": "9 larger",
+       "scan": "♀ larger"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenm",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 125,
+   "page": "645",
+   "lines": [
+    [
+     125,
+     7
+    ],
+    [
+     125,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "645",
+     "text_layer": "Length of ^ about (i. .50",
+     "text": "Length of ♂ about 6.50",
+     "differences": [
+      {
+       "text_layer": "^ about (i. .50",
+       "scan": "♂ about 6.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "6.50",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "16.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 125,
+   "page": "645",
+   "lines": [
+    [
+     125,
+     7
+    ],
+    [
+     125,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "645",
+     "text_layer": "Length of ^ about (i. .50; extent 14.50",
+     "text": "Length of ♂ about 6.50; extent 14.50",
+     "differences": [
+      {
+       "text_layer": "^ about (i. .50",
+       "scan": "♂ about 6.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "14.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "36.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenf",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 125,
+   "page": "645",
+   "lines": [
+    [
+     125,
+     9
+    ],
+    [
+     125,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "645",
+     "text_layer": "9 larger: length 7.00 or more",
+     "text": "♀ larger: length 7.00 or more",
+     "differences": [
+      {
+       "text_layer": "9 larger",
+       "scan": "♀ larger"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "7.00",
+   "unit": "inches",
+   "qualifier": "or more",
+   "qualifier_place": "after",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "red",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 125,
+   "page": "645",
+   "lines": [
+    [
+     125,
+     9
+    ],
+    [
+     125,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "645",
+     "text_layer": "Red phase: Entire upper parts deep rufous-red, with lighter markings of head, etc., obsolete or obliterated; tail the same, with dark bars scarcely traceable.",
+     "text": "Red phase: Entire upper parts deep rufous-red, with lighter markings of head, etc., obsolete or obliterated; tail the same, with dark bars scarcely traceable.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "stages",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 125,
+   "page": "645",
+   "lines": [
+    [
+     125,
+     14
+    ],
+    [
+     125,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "645",
+     "text_layer": "Various intermediate stages have been observed, and the species is to be found in every degree of transition, from the slightest departure from the normal state to completely erythritic condition. These color-conditions are common to both sexes.",
+     "text": "Various intermediate stages have been observed, and the species is to be found in every degree of transition, from the slightest departure from the normal state to completely erythritic condition. These color-conditions are common to both sexes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 125,
+   "page": "645",
+   "lines": [
+    [
+     125,
+     18
+    ],
+    [
+     125,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "645",
+     "text_layer": "Texas to Arizona and Southern California, and soutliward.",
+     "text": "Texas to Arizona and Southern California, and southward.",
+     "differences": [
+      {
+       "text_layer": "soutliward",
+       "scan": "southward"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 125,
+   "page": "645",
+   "lines": [
+    [
+     125,
+     19
+    ],
+    [
+     125,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "645",
+     "text_layer": "Habits like those of the Gnome Owl; eggs of the same size and shape, granulated, 3-4 in number, laid in holes in trees, April, May.",
+     "text": "Habits like those of the Gnome Owl; eggs of the same size and shape, granulated, 3–4 in number, laid in holes in trees, April, May.",
+     "differences": [
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 125,
+   "page": "645",
+   "lines": [
+    [
+     125,
+     20
+    ],
+    [
+     125,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 125,
+     "page": "645",
+     "text_layer": "G. ferrugineum of all previous editions of the Key, 1872-1890, as I hesitated to make any change of nomenclature in a case the synonymy of which was so extensive and intricate; but the species is now identified with the old Strix plialcEnoides of Daudin's Traite, ii, 1800, p. lOG",
+     "text": "G. ferrugineum of all previous editions of the Key, 1872–1890, as I hesitated to make any change of nomenclature in a case the synonymy of which was so extensive and intricate; but the species is now identified with the old Strix phalænoides of Daudin’s Traité, ii, 1800, p. 106",
+     "differences": [
+      {
+       "text_layer": "plialcEnoides",
+       "scan": "phalænoides"
+      },
+      {
+       "text_layer": "Traite",
+       "scan": "Traité"
+      },
+      {
+       "text_layer": "p. lOG",
+       "scan": "p. 106"
+      },
+      {
+       "text_layer": "Daudin's",
+       "scan": "Daudin’s"
+      },
+      {
+       "text_layer": "1872-1890",
+       "scan": "1872–1890"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n124/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "tail",
+     "size1",
+     "lenm",
+     "ext",
+     "lenf",
+     "red",
+     "stages",
+     "range2",
+     "nest1",
+     "name1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 124,
+   "parts": [
+    [
+     "Back like head,",
+     "both webs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 125,
+   "parts": [
+    [
+     "Various intermediate stages",
+     "erythritic condition."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "tail",
+  "size1",
+  "lenm",
+  "ext",
+  "lenf",
+  "red",
+  "stages",
+  "range2",
+  "nest1",
+  "name1"
+ ]
+}

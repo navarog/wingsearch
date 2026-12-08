@@ -1,0 +1,324 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Baeolophus bicolor",
+ "common": "Tufted Titmouse",
+ "card": {
+  "id": 236,
+  "common": "Tufted Titmouse",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 25,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Titmice are key in the formation of mixed-species flocks.",
+  "power": "Play an additional bird in your [forest]. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 324,
+   "page": "268",
+   "lines": [
+    [
+     324,
+     28
+    ],
+    [
+     324,
+     28
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 324,
+     "page": "268",
+     "text_layer": "L. bi'color. (Lat. fcis, twice; coZor, color. Fig. 128.) Tufted Titmouse. Peto.",
+     "text": "L. bi'color. (Lat. bis, twice; color, color. Fig. 128.) Tufted Titmouse. Peto.",
+     "differences": [
+      {
+       "text_layer": "fcis",
+       "scan": "bis"
+      },
+      {
+       "text_layer": "coZor",
+       "scan": "color"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "L. bicolor, “Tufted Titmouse”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n321/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 324,
+   "page": "268",
+   "lines": [
+    [
+     324,
+     34
+    ],
+    [
+     324,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 324,
+     "page": "268",
+     "text_layer": "Length 6.00-6.50; extent 9.75-10.75",
+     "text": "Length 6.00–6.50; extent 9.75–10.75",
+     "differences": [
+      {
+       "text_layer": "6.00-6.50",
+       "scan": "6.00–6.50"
+      },
+      {
+       "text_layer": "9.75-10.75",
+       "scan": "9.75–10.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n321/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n321/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 324,
+   "page": "268",
+   "lines": [
+    [
+     324,
+     38
+    ],
+    [
+     324,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 324,
+     "page": "268",
+     "text_layer": "Eastern U. S., rather southerly; scarcely N. to New England; resident, abundant in woodland and shrubbery.",
+     "text": "Eastern U. S., rather southerly; scarcely N. to New England; resident, abundant in woodland and shrubbery.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n321/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n321/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 324,
+   "page": "268",
+   "lines": [
+    [
+     324,
+     41
+    ],
+    [
+     324,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 324,
+     "page": "268",
+     "text_layer": "Nest in holes; eggs 6 or 8,",
+     "text": "Nest in holes; eggs 6 or 8,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n321/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n321/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 324,
+   "page": "268",
+   "lines": [
+    [
+     324,
+     32
+    ],
+    [
+     324,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 324,
+     "page": "268",
+     "text_layer": "Sides of head and entire under parts dull whitish, washed with chestnut-brown on sides. A black frontlet at base of crest.",
+     "text": "Sides of head and entire under parts dull whitish, washed with chestnut-brown on sides. A black frontlet at base of crest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n321/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n321/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 324,
+   "page": "268",
+   "lines": [
+    [
+     324,
+     40
+    ],
+    [
+     324,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 324,
+     "page": "268",
+     "text_layer": "It is a hardy, sprightly bird, fond of reiterating its loud ringing \" peto, peto.\"",
+     "text": "It is a hardy, sprightly bird, fond of reiterating its loud ringing “peto, peto.”",
+     "differences": [
+      {
+       "text_layer": "\" peto, peto.\"",
+       "scan": "“peto, peto.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n321/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n321/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "habitat1",
+     "nest1",
+     "look1",
+     "voice1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 324,
+   "parts": [
+    "Bill plumbeous-blackish; feet plumbeous."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "habitat1",
+  "nest1",
+  "look1",
+  "voice1"
+ ]
+}

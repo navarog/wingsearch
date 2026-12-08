@@ -1,0 +1,128 @@
+{
+ "bird": "Spatula clypeata",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "breeds",
+   "words": "rarer in Wales, and on the west side of England",
+   "fact": "map1",
+   "why": "“It nests regularly”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "rarer in Wales",
+   "fact": "map1b"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "In Scotland it nests",
+   "fact": "map2"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "Across Asia south of 68° it is found",
+   "fact": "map3"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather",
+   "fact": "map4"
+  },
+  {
+   "area": "CHN",
+   "kind": "winters",
+   "words": "visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather",
+   "fact": "map4"
+  },
+  {
+   "area": "JPN",
+   "kind": "winters",
+   "words": "visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather",
+   "fact": "map4"
+  },
+  {
+   "area": "AUS",
+   "kind": "winters",
+   "words": "visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather",
+   "fact": "map4"
+  },
+  {
+   "area": "EGY",
+   "kind": "winters",
+   "words": "In the cold season the Shoveler is abundant in Egypt",
+   "fact": "map5"
+  },
+  {
+   "area": "IRL",
+   "kind": "breeds",
+   "words": "Ireland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "the United States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-europe",
+   "kind": "winters",
+   "words": "southern Europe",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "Central America, the Caribbean",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "Central America, the Caribbean",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Denmark, the Baltic, and even Archangel",
+   "why": "by the page’s rule a limit is not filled, and these names are limits: the northern edge of the nesting range",
+   "fact": "nd1"
+  },
+  {
+   "words": "it nests down to the African side of the Mediterranean",
+   "why": "by the page’s rule a limit is not filled: these words give the southern end of the nesting range (“down to”), and the side of a sea is no area of the map’s set",
+   "fact": "nd5"
+  },
+  {
+   "words": "Nubia; it is even said to be resident in the elevated regions of Abyssinia; and its migrations extend to Cape Colony",
+   "why": "Nubia is no area of the map’s set; of Abyssinia the book only passes on what is said (“it is even said”); and Cape Colony is a limit (“its migrations extend to”)",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Malay Archipelago",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "and even the Gilbert Islands",
+   "why": "a ruling of the map’s owner (7 Dec 2026): a far land that only an old book names is not filled, and the book’s words stay as a line under the map. The book names these islands with “and even”, at the end of the lands the bird visits in cold weather",
+   "fact": "nd6"
+  },
+  {
+   "words": "in America this widely-distributed species breeds from Alaska to Texas, wintering as far south as Panamá",
+   "why": "“America” is no one area of the map’s set; Alaska and Texas are the two ends of a stretch (“from … to”), and Panamá is a limit (“as far south as”)",
+   "fact": "nd4"
+  }
+ ]
+}

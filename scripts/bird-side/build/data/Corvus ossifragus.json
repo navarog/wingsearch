@@ -1,0 +1,446 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Corvus ossifragus",
+ "common": "Fish Crow",
+ "card": {
+  "id": 125,
+  "common": "Fish Crow",
+  "set": "core",
+  "points": 6.0,
+  "wingspan_cm": 91,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "These birds may eat more fish than other crows, but they're actually omnivores.",
+  "power": "Discard 1 [egg] from any of your other birds to gain 1 [wild] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 546,
+   "page": "490",
+   "lines": [
+    [
+     546,
+     4
+    ],
+    [
+     546,
+     6
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 546,
+     "page": "490",
+     "text_layer": "C. ossi'fragus. (Lat. ossifragus, as adj. ossifragous, bone-breaking; as noun also ossifraga, the ossifrage, osprey, or sea-eagle, i. e., the Fish Hawk now called Pandion haUaetus; os, gen. ossis, a bone; fmngere, to break.) Southeastern Fish Crow.",
+     "text": "C. ossi'fragus. (Lat. ossifragus, as adj. ossifragous, bone-breaking; as noun also ossifraga, the ossifrage, osprey, or sea-eagle, i. e., the Fish Hawk now called Pandion haliaëtus; os, gen. ossis, a bone; frangere, to break.) Southeastern Fish Crow.",
+     "differences": [
+      {
+       "text_layer": "haUaetus",
+       "scan": "haliaëtus"
+      },
+      {
+       "text_layer": "fmngere",
+       "scan": "frangere"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. ossifragus, “Fish Crow”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "ossi'fragus (straight upright apostrophe as stress mark)",
+        "picture_has": "ossi′fragus (slanting stress mark, a prime-like stroke after the syllable)",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark stands at the same place as in the words; only its form differs (print: slanting stroke like a prime; words: straight apostrophe). Everything else agrees, including 'i. e.,' and the diaeresis in 'haliaëtus'. The English name is set in capitals and small capitals (large S, F, C), which agrees with the capitals of the words.",
+      "words": "C. ossi'fragus. (Lat. ossifragus, as adj. ossifragous, bone-breaking; as noun also ossifraga, the ossifrage, osprey, or sea-eagle, i. e., the Fish Hawk now called Pandion haliaëtus; os, gen. ossis, a bone; frangere, to break.) Southeastern Fish Crow.",
+      "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 546,
+   "page": "490",
+   "lines": [
+    [
+     546,
+     8
+    ],
+    [
+     546,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 546,
+     "page": "490",
+     "text_layer": "South Atlantic and Gulf States, Louisiana to southern New England, rare or casual beyond Long Island, in summer only in the lower Hudson and Connecticut valleys, resident from New Jersey southward.",
+     "text": "South Atlantic and Gulf States, Louisiana to southern New England, rare or casual beyond Long Island, in summer only in the lower Hudson and Connecticut valleys, resident from New Jersey southward.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 546,
+   "page": "490",
+   "lines": [
+    [
+     546,
+     12
+    ],
+    [
+     546,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 546,
+     "page": "490",
+     "text_layer": "It is decidedly smaller, with maxima not reaching minima of the common species; the voice is different, and the habits are not the same.",
+     "text": "It is decidedly smaller, with maxima not reaching minima of the common species; the voice is different, and the habits are not the same.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 546,
+   "page": "490",
+   "lines": [
+    [
+     546,
+     14
+    ],
+    [
+     546,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 546,
+     "page": "490",
+     "text_layer": "Nest and eggs not to be distinguished with certainty from those of the common Crow, though averaging smaller.",
+     "text": "Nest and eggs not to be distinguished with certainty from those of the common Crow, though averaging smaller.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 546,
+   "page": "490",
+   "lines": [
+    [
+     546,
+     15
+    ],
+    [
+     546,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 546,
+     "page": "490",
+     "text_layer": "Eggs usually 4 or 5, averaging 1.45 X 1-05, laid from Feb. through May.",
+     "text": "Eggs usually 4 or 5, averaging 1.45 × 1.05, laid from Feb. through May.",
+     "differences": [
+      {
+       "text_layer": "1.45 X 1-05",
+       "scan": "1.45 × 1.05"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the cut-out given to the second reading missed the first letters of its second line (“aging” of “aver-aging”, divided at the line end: the text layer places the line too far to the right); the page's picture has them, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "averaging 1.45 × 1.05",
+        "picture_has": "aver- [line end] 1.45 × 1.05 (the second line of the cut-out begins at '1.45'; the letters 'aging' are not shown)",
+        "class": "missing from the picture"
+       }
+      ],
+      "note": "The cut-out is trimmed at its left edge: its first line begins at 'from those' and its second line begins at '1.45', so the second half of the word 'aver-aging' (divided at the line end) is cut off and could not be compared. All that is shown agrees: 'Eggs usually 4 or 5, aver-' and '1.45 × 1.05, laid from Feb. through May.'",
+      "words": "Eggs usually 4 or 5, averaging 1.45 × 1.05, laid from Feb. through May.",
+      "then": "the cut-out given to the second reading missed the first letters of its second line (“aging” of “aver-aging”, divided at the line end: the text layer places the line too far to the right); the page's picture has them, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 546,
+   "page": "490",
+   "lines": [
+    [
+     546,
+     6
+    ],
+    [
+     546,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 546,
+     "page": "490",
+     "text_layer": "Length 14.00-16.00",
+     "text": "Length 14.00–16.00",
+     "differences": [
+      {
+       "text_layer": "14.00-16.00",
+       "scan": "14.00–16.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up"
+   ],
+   "label": "Length",
+   "value": "14.00–16.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "35.6–40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "maritime",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 546,
+   "page": "490",
+   "lines": [
+    [
+     546,
+     11
+    ],
+    [
+     546,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 546,
+     "page": "490",
+     "text_layer": "Common; maritime, piscivorous.",
+     "text": "Common; maritime, piscivorous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "voice1",
+     "nest1",
+     "nest2",
+     "len",
+     "maritime"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 546,
+   "parts": [
+    [
+     "the ossifrage, osprey,",
+     "to break.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 546,
+   "parts": [
+    [
+     "(Compounded of piciis,",
+     "corvus, a crow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 546,
+   "parts": [
+    [
+     "Wings long and",
+     "long as 5th."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 546,
+   "parts": [
+    [
+     "Habits much the",
+     "and pinivorous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 546,
+   "parts": [
+    [
+     "Length 14.00-16.00; wing",
+     "claw 1.75."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "voice1",
+  "nest1",
+  "nest2",
+  "len",
+  "maritime"
+ ]
+}

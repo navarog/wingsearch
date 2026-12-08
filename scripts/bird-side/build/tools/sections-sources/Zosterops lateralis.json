@@ -1,0 +1,26 @@
+{
+ "bird": "Zosterops lateralis",
+ "files": {
+  "sections/wikipedia/Silvereye.html": {
+   "url": "https://en.wikipedia.org/wiki/Silvereye",
+   "fetched": "2026-12-06T15:52:09Z",
+   "bytes": 202909,
+   "sha256": "38a7d6aff7e62edcd001498c4023f2552f8f825fa72eb1a7e49e8cdfc0dae07b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q313394.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q313394.json",
+   "fetched": "2026-12-05T03:06:14Z",
+   "bytes": 126554,
+   "sha256": "cf4cef48ff58eb7ecb47a6f922ed85893cecdd32f252f5bf352512341b2996a9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q313394.html": {
+   "url": "https://www.wikidata.org/wiki/Q313394",
+   "fetched": "2026-12-06T15:52:20Z",
+   "bytes": 452177,
+   "sha256": "e5c47929a0e356e1b290892f0da6cc88a34b520461ccbd7f85c8471466851412",
+   "licence": "CC0 1.0"
+  }
+ }
+}

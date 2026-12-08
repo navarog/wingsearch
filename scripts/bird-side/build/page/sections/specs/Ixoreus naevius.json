@@ -1,0 +1,697 @@
+{
+ "bird": "Ixoreus naevius",
+ "slug": "varied-thrush",
+ "name": "Varied Thrush",
+ "sources": {
+  "wikipedia": "Varied_thrush",
+  "wikidata": "Q26656"
+ },
+ "why": [
+  "The lead is the bird’s colours: the article’s description turns on orange and black, and the one thing the 1903 book picks out of its look is the black collar. The names a child meets (“varied”, the Latin for spotted, the book’s “Oregon Robin”) all point at the look too.",
+  "Where the article gives numbers they are drawn: the length against the spread wings, the eggs, the weeks on them, the winter flock. The book names no land that its rule can fill, so the map is filled from sentences of the article alone, and what the book says of the range stands in lines of the Range, of Conservation and of the fun facts. Winter travel has a part of its own, since the article tells more of it than of any other habit."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Orange and black",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In general, the feathers of a varied thrush are a strong orange and black.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An adult male is a medium orange. At breast and throat he has a curved pattern of grey; his crown, his scruff and the end of his tail are greyish blue.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A female’s markings are less clearly drawn. Her colours are olive-browns and greys, with brown hind feathers and, near the breast, a grey-brown that can hardly be made out.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A 1903 book says that the adult male in summer has a broad black collar across the breast, which rises along the side of neck and head.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A young bird is generally brown, with white feathers on its belly. At first it has two orange stripes at its covert feathers.",
+      "on": [
+       "wp:Description/p1/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20–26",
+        "unit": "cm",
+        "as": "20 to 26 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "34–42",
+        "unit": "cm",
+        "as": "34 to 42 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "65–100",
+        "unit": "g",
+        "as": "65 to 100 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "For a thrush it is fairly large: about the size of the American robin, a widespread bird. On average the varied thrush is the shorter of the two, and more heavily and sturdily built.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers conifer forest that is moist.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It is most common high up, where the conifer forest is dense and older.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter, on lower ground, people often see it in thickets, orchards and towns.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”. The four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It lives mostly on insects, though its food changes as the year goes round.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In summer the bulk of what it eats is arthropods that live on the ground.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "On migration and in winter it turns mainly to acorns, seeds and fruits, and still takes some arthropods.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "All year it eats many kinds of berries, among them salmonberry, thimbleberry, snowberry, red huckleberry, madrone and California honeysuckle.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "two to five eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks on the eggs, probably",
+       "stat": {
+        "id": "incub",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "probably about 2 weeks",
+        "q": "about",
+        "on": [
+         "wp:Description/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Generally a nest has 3 or 4 eggs; sometimes the count is anywhere from 2 to 5.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Their colour is pale blue, with light dots of brown.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It breeds in dense coniferous forest and lays its eggs in a nest in a tree.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has the nest in bushes, made of twigs, grasses, mosses and lichens, and the eggs light greenish-blue, speckled with dark brown.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The female sits on the eggs, and both parents feed the nestlings. There are probably two broods a year.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "How the young grow, and how old they are when they leave the nest, is not well known.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Feeding, flocks and travel",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It looks for food mainly on the ground, but not when it is after fruits and berries.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds in a winter flock",
+       "stat": {
+        "id": "flock",
+        "fig": "20",
+        "unit": "birds",
+        "as": "up to 20 birds",
+        "q": "up to",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is a migrant: birds that breed in the north move south, staying within the breeding range or going somewhat beyond it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Other populations may move only up and down in altitude.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-AK",
+      "CA-YT"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Alaska",
+      "to": "Yukon Territory"
+     }
+    },
+    {
+     "area": [
+      "CA-AB",
+      "CA-BC",
+      "US-WA",
+      "US-OR"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Alberta",
+      "to": "Oregon"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "California"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Oregon, Washington, British Columbia and Alberta are each filled whole, though the sentence speaks only of mountains in them.",
+    "on": [
+     "wp:Distribution_and_habitat/p2/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from sentences of Wikipedia’s alone, each land whole: six lands where the bird nests, and California for the winter. California is not marked “Breeds”, though the first line below has the bird breed in its north. Mexico, which a 1903 book names as the far end of the range, is left unfilled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range lies in the west of North America and runs from Alaska down to northern California.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book places it in the Pacific coast region, from Alaska to Mexico, and has it breed south to Humboldt County in California.",
+      "on": [
+       "range2",
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "For the winter it moves to lower ground, or it migrates to California.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A 1903 book calls the bird abundant in the Pacific coast region.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In an extremely rare form of this bird, white takes the place of all the orange in its feathers.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Since 1921 there are only five sightings on record.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Unlikely as it sounds, this thrush has strayed across the Atlantic. Great Britain has two accepted records: one of 1982, and one of October 2021 from Papa Westray, which lies in the Orkney Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The bird seen in Britain in 1982 was of the white kind. That led to a guess: that whatever mutation changes the colour also affects how this thrush finds its way.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Single birds are well known for flying east in winter. They turn up in nearly any state, and then go back to the west coast to breed.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A 1903 book lists it as accidental in Massachusetts, New Jersey and Long Island.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It belongs to the thrush family, the Turdidae, and is the only species of its genus, Ixoreus.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its formal description dates from 1789. Johann Friedrich Gmelin, a naturalist from Germany, gave it the name Turdus naevius.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Charles Lucien Bonaparte brought in the genus name Ixoreus in 1854. It comes from ixos, Ancient Greek for “mistletoe”.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The word was a synonym of an earlier name for Mimus, the mockingbirds’ genus. A book by William Swainson showed this thrush and a mockingbird on one plate, and Bonaparte wrongly assumed that the two were related.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The species name naevius is Latin and means “spotted”; naevus is a spot.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "A 1903 book heads its account “Varied Thrush. Oregon Robin.” and gives the Latin as spotted or varied, from nævus, a birth-mark.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book gives the bird’s length as 9.50–10.00 and its extent as about 16.00, and names no unit.",
+   "on": [
+    "size2"
+   ],
+   "why": "a measure without a unit says little to a child; the article’s length and wingspan, which have units, stand as figures"
+  },
+  {
+   "say": "A 1903 book measures the eggs 1.12 by 0.80, again without a unit.",
+   "on": [
+    "nest1"
+   ],
+   "why": "no unit; the book’s colour of the eggs is shown"
+  },
+  {
+   "say": "Its bill measures 1.8 to 2.3 cm; the article also gives the wing chord and the tarsus.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "measures for people who handle birds; the page may show 38 of Wikipedia’s own words, and they are spent on six figures that tell a child more"
+  },
+  {
+   "say": "It has a tufted stripe above the lores, and dark streaks on the flight feathers.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "hard words (the article says supraloral), and the lead has four tiles already"
+  },
+  {
+   "say": "The bill has no colour of its own but for some tan low on the lower jaw; the legs, often, are dark brown or tawny.",
+   "on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ],
+   "why": "small details of the look; the article’s word for the bill (achromatic) is hard to put plainly without guessing"
+  },
+  {
+   "say": "Four subspecies of it are recognised.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs “subspecies” explained, and the article’s list of them is not cited"
+  },
+  {
+   "say": "Gmelin worked from Latham’s “Spotted thrush” of 1783; the specimens were Joseph Banks’s and came from near Nootka Sound, on Canada’s Pacific coast.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page passed 60 statements; a history of who described what, with three more names, is the first thing a child can do without"
+  },
+  {
+   "say": "Its nesting lands are Alaska and Yukon, and mountains in Oregon, Washington, British Columbia and Alberta.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the map’s legend lists these lands, and the line under it says that the sentence means their mountains"
+  },
+  {
+   "say": "Broods in a year: probably 2, as a figure of its own.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "said in a line under Nesting; a third figure there would take the page over its measure of Wikipedia’s own words"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Varied thrush”, the revision of 26 August 2026: no sentence speaks of either. Wikidata, item Q26656, as it stood on 14 November 2026: the status alone. Coues, 1903, vol. 1, p. 251: the book calls the bird abundant, and says nothing of a threat or of numbers rising or falling."
+  }
+ ],
+ "doubts": [
+  "The clutch: two sentences of the article speak of it. One has 3–4 as the general count and 2–5 as what sometimes happens; the other has two to five. The figure shows the span 2–5, read in the sentence that names the unit; the line under it gives the usual 3 or 4.",
+  "The eggs’ colour: the article says pale blue with a light dotting of brown, the 1903 book light greenish-blue with dark brown speckles. Both are shown, each as its source’s.",
+  "The nest’s place: the article has a nest in a tree, the 1903 book a nest in bushes. Both are shown, each as its source’s.",
+  "The 1903 book’s measures (length, extent, the eggs) name no unit in the passages in hand, so none is shown as a figure or said in metric; they are among the candidates. The article’s figures stand on the face.",
+  "The length, the wingspan and the weight: the article words each as what the bird “can” reach (a span that can range or vary). The figures are shown as plain spans; the generator knows no hedge in those words.",
+  "The card prints a wingspan of 36 cm, which lies inside the article’s 34–42 cm. Only the nest is shown from the card.",
+  "How far south: the article has the bird breed down to the north of California and migrate to California; the 1903 book has its range reach Mexico and its breeding reach Humboldt County. Each stands as its source’s; Mexico is not drawn.",
+  "The map, the book: nothing is filled from the 1903 book. By the rule of names its “Alaska to Mexico” are the two ends of a stretch, its “Pacific coast region” is no area’s name, its three eastern places are a straggler’s, and Humboldt County is a limit. A first form of the spec listed the four as named and not drawn (each reason was read true); the checker holds that the box of a map which no book fills says nothing of a book, so the map now has the shape of a map without a book, and the book’s words on the range stand in lines: the small line under the first range line, the line of Conservation, and the small line under the third fun fact.",
+  "The map, the article: Alaska and Yukon are filled as “Breeds” (clause “named”); Oregon, Washington, British Columbia and Alberta as “Breeds” (clause “part”: the sentence means mountains in them, and each is filled whole); California as “Winters” (clause “named”, for the sentence on winter). The north of California is breeding land too, by the first sentence on the range, which names it as the southern end; a land has one kind on the map, and the line under the map says which was left out.",
+  "The map, what is not filled: Great Britain and Orkney (two stray birds); Canada, Vancouver Island and Nootka Island (named where the first specimens came from, in a sentence on the naming); the states to the east (single wandering birds, and no state is named). The lands where the bird only comes down to lower ground for the winter keep their “Breeds”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; the article’s box of the species names the same status without a year, and the page does not cite the box.",
+  "The five sightings since 1921: the article’s sentence does not say of what. It stands right after the two sentences on the white form, so the page sets it under that form and keeps the sentence’s own openness.",
+  "The guess about the white bird of 1982 is told as a guess, as the article tells it.",
+  "The male’s “scruff”: the article’s own word, kept; the page does not say which part of the bird it is.",
+  "The lead: the colours are taken as what the bird is known for. The winter wanderers, which the article calls well known, stand among the fun facts.",
+  "The collar: the 1903 book’s words on it stand under its head “Adult ♂, in summer”, so the line gives the collar as the adult male’s in summer and not as every bird’s; it stands right after the tile of the male and the female. Where the book has a black collar, the article has a curved pattern of grey at the male’s breast and throat; each stands as its source’s.",
+  "Food: the article’s main food, insects and other arthropods, has no picture in the build that a reader has held against those words; it is said in lines. The four pictures shown were each held against its word before.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 55 statements and 1004 words on the face. The page shows 38 of Wikipedia’s own words, which is the most this short article allows (5% of 774)."
+ ],
+ "status_read": []
+}

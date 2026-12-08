@@ -1,0 +1,117 @@
+{
+ "bird": "Buteo buteo",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "districts in England—especially in the west—as well as Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "districts in England—especially in the west—as well as Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "favourite resorts in Wales, the Lake country and Scotland",
+   "fact": "map2"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "even from Northern Germany",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "lives",
+   "words": "Canaries and Madeira",
+   "fact": "map4"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "lives",
+   "words": "Canaries and Madeira",
+   "fact": "map4"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "Ireland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-PAZ",
+   "kind": "lives",
+   "words": "Azores",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "France, Switzerland, Czech Republic, Poland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHE",
+   "kind": "lives",
+   "words": "France, Switzerland, Czech Republic, Poland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CZE",
+   "kind": "lives",
+   "words": "France, Switzerland, Czech Republic, Poland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "POL",
+   "kind": "lives",
+   "words": "France, Switzerland, Czech Republic, Poland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "UGA",
+   "kind": "winters",
+   "words": "Uganda",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Azores owe their name to its abundance when the Portuguese discovered that group",
+   "why": "the book tells of the bird’s abundance at the time the Portuguese discovered the islands, not of its own day",
+   "fact": "nd1"
+  },
+  {
+   "words": "it used to breed in Norfolk and other eastern counties",
+   "why": "the book says the bird used to breed there sixty years before, not that it still did",
+   "fact": "nd2"
+  },
+  {
+   "words": "reach its northern breeding-limit at about lat. 66° in Sweden; while in Russia it is seldom found to the east of the Baltic Provinces or of the Vistula",
+   "why": "limits: the book says how far north the bird breeds, and east of what it is seldom found",
+   "fact": "nd3"
+  },
+  {
+   "words": "From Poland westward, however, the Common Buzzard is generally distributed throughout Europe",
+   "why": "a limit and a direction (“from Poland westward”); the book names Europe only for what lies that way",
+   "fact": "nd4"
+  },
+  {
+   "words": "the Lake country",
+   "why": "the book names a district here, in a list with Wales and Scotland, and not the land it lies in",
+   "fact": "nd5"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "bird": "Larus argentatus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf1013",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a gull standing on flat ground, seen from the side and facing left, with dark rocks and water behind it. Its head, neck and underside are white, its back and wing grey, its wingtip dark with white spots, and its feet webbed.",
+   "agrees": true,
+   "remark": "The figure is an unbordered black-line engraved vignette of one gull in side view facing left, standing with both webbed feet planted on a flat foreshore, a dark mass of rock behind its legs and ruled water and sky beyond; head, neck and underside are left white, the back and folded wing are hatched grey, and the black wingtip carries white spots at the feather ends. Everything the line says can be seen and it says nothing that is not there. It leaves out the stout bill with a hooked tip and a shaded patch near the tip of the lower mandible, the round dark eye with a pale ring, the fairly long pale legs, the white tail showing under the wingtip, a faint cloud in the sky and a few pebbles in the foreground.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf1013",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 673, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head LARIDÆ. and the printed number 673, and the figure fills the upper half of the page, directly under the running head and above the headings THE HERRING-GULL. and the text, so the page number and the place are right. I searched all four quarters and read no maker's name: the only letter-like marks are ripple and zigzag ground strokes in the two lower quarters and, at the bottom centre of the figure (lower left corner of quarter 4), a tiny isolated group of three short strokes over a short line, which I could not resolve into letters or a monogram. The author Saunders and the year 1899 cannot be seen on these pictures, which show no title page or imprint, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

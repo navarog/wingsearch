@@ -1,0 +1,499 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pyrocephalus rubinus",
+ "common": "Vermilion Flycatcher",
+ "card": {
+  "id": 701,
+  "common": "Vermilion Flycatcher",
+  "set": "americas",
+  "points": 1.0,
+  "wingspan_cm": 24,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "In Zapotec folklore, it is auspicious to see the brilliant red chest of a male vermillion flycatcher.",
+  "power": "Attract or return 1 [bee] or [brilliant] hummingbird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 589,
+   "page": "533",
+   "lines": [
+    [
+     589,
+     18
+    ],
+    [
+     589,
+     18
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "533",
+     "text_layer": "P. rubi'neus mexica'nus. (Lat. ruhineus, ruby-red.) Vermilion Flycatcher.",
+     "text": "P. rubi'neus mexica'nus. (Lat. rubineus, ruby-red.) Vermilion Flycatcher.",
+     "differences": [
+      {
+       "text_layer": "ruhineus",
+       "scan": "rubineus"
+      }
+     ]
+    }
+   ],
+   "level": "form",
+   "speaks_of": "the form P. rubineus mexicanus, “Vermilion Flycatcher”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up",
+   "of": "of the form mexicanus",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: looked at on the cut-out; the two marks are each the book's stress mark, a slanted stroke after the stressed syllable; each is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "rubi'neus",
+        "picture_has": "rubi′neus",
+        "class": "accent"
+       },
+       {
+        "words_have": "mexica'nus",
+        "picture_has": "mexica′nus",
+        "class": "accent"
+       }
+      ],
+      "note": "Only the form of the two stress marks differs: the print has a slanting stress stroke (like a prime) in each word, the words give a straight upright apostrophe. All letters and points agree; VERMILION FLYCATCHER is in capitals and small capitals.",
+      "words": "P. rubi'neus mexica'nus. (Lat. rubineus, ruby-red.) Vermilion Flycatcher.",
+      "then": "kept: looked at on the cut-out; the two marks are each the book's stress mark, a slanted stroke after the stressed syllable; each is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 589,
+   "page": "533",
+   "lines": [
+    [
+     589,
+     30
+    ],
+    [
+     589,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "533",
+     "text_layer": "Length about 6.00",
+     "text": "Length about 6.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up"
+   ],
+   "of": "of the form mexicanus",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 589,
+   "page": "533",
+   "lines": [
+    [
+     589,
+     32
+    ],
+    [
+     589,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "533",
+     "text_layer": "Valleys of the Rio Grande and Colorado, and N. to the bor-",
+     "text": "Valleys of the Rio Grande and Colorado, and N. to the bor",
+     "differences": [
+      {
+       "text_layer": "bor-",
+       "scan": "bor"
+      }
+     ]
+    },
+    {
+     "leaf": 589,
+     "page": "533",
+     "text_layer": "ders of Utah, S. in Lower California and Mexico to Guatemala; common in Arizona on the Gila; a very showy little bird, of the usual flycatcher habits.",
+     "text": "ders of Utah, S. in Lower California and Mexico to Guatemala; common in Arizona on the Gila; a very showy little bird, of the usual flycatcher habits.",
+     "differences": [],
+     "joins": "runs on in the middle of a word; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up"
+   ],
+   "of": "of the form mexicanus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 589,
+   "page": "533",
+   "lines": [
+    [
+     589,
+     34
+    ],
+    [
+     589,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "533",
+     "text_layer": "Some individuals winter over our border, but most enter there in March and depart in October.",
+     "text": "Some individuals winter over our border, but most enter there in March and depart in October.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up"
+   ],
+   "of": "of the form mexicanus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 589,
+   "page": "533",
+   "lines": [
+    [
+     589,
+     35
+    ],
+    [
+     589,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "533",
+     "text_layer": "Breeds from late April to early July, and may raise two broods.",
+     "text": "Breeds from late April to early July, and may raise two broods.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up"
+   ],
+   "of": "of the form mexicanus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 589,
+   "page": "533",
+   "lines": [
+    [
+     589,
+     36
+    ],
+    [
+     589,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "533",
+     "text_layer": "Nest in trees or bushes at very variable height, set in a horizontal fork, flat, frail, flimsy, of twigs, plant fibres and down, cobwebs, feathers, fur, hair, etc.",
+     "text": "Nest in trees or bushes at very variable height, set in a horizontal fork, flat, frail, flimsy, of twigs, plant fibres and down, cobwebs, feathers, fur, hair, etc.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up"
+   ],
+   "of": "of the form mexicanus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 589,
+   "page": "533",
+   "lines": [
+    [
+     589,
+     38
+    ],
+    [
+     589,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "533",
+     "text_layer": "Eggs 3, sometimes only 2, 0.70 X 0.52, pale buff or creamy, boldly sjiotted and blotched with various dark brown and neutral tints, the markings tending to aggregate at or wreathe around the large end.",
+     "text": "Eggs 3, sometimes only 2, 0.70 × 0.52, pale buff or creamy, boldly spotted and blotched with various dark brown and neutral tints, the markings tending to aggregate at or wreathe around the large end.",
+     "differences": [
+      {
+       "text_layer": "0.70 X 0.52",
+       "scan": "0.70 × 0.52"
+      },
+      {
+       "text_layer": "sjiotted",
+       "scan": "spotted"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up"
+   ],
+   "of": "of the form mexicanus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "male",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 589,
+   "page": "533",
+   "lines": [
+    [
+     589,
+     18
+    ],
+    [
+     589,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "533",
+     "text_layer": "Adult $: Pure dark brown, including stripe along side of head; wings and tail blackish with slight pale edgings; full globular crest, and all under parts scarlet or vermilion; bill and feet black.",
+     "text": "Adult ♂: Pure dark brown, including stripe along side of head; wings and tail blackish with slight pale edgings; full globular crest, and all under parts scarlet or vermilion; bill and feet black.",
+     "differences": [
+      {
+       "text_layer": "Adult $:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up"
+   ],
+   "of": "of the form mexicanus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 589,
+   "page": "533",
+   "lines": [
+    [
+     589,
+     20
+    ],
+    [
+     589,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "533",
+     "text_layer": "9 • Dull brown, including the little-crested crown; below, white, tinged with red, reddish or orange in some places; breast and sides with slight dusky streaks.",
+     "text": "♀: Dull brown, including the little-crested crown; below, white, tinged with red, reddish or orange in some places; breast and sides with slight dusky streaks.",
+     "differences": [
+      {
+       "text_layer": "9 •",
+       "scan": "♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n586/mode/1up"
+   ],
+   "of": "of the form mexicanus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "habits1",
+     "range1",
+     "nest1",
+     "nest2",
+     "nest3",
+     "male",
+     "female"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "cap353",
+   "leaf": 589,
+   "parts": [
+    "fio. 353.— Head of Ver-",
+    {
+     "p": "miiion Flycatcher,",
+     "joins": "runs on-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "habits1",
+  "range1",
+  "nest1",
+  "nest2",
+  "nest3",
+  "male",
+  "female"
+ ]
+}

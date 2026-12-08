@@ -1,0 +1,967 @@
+{
+ "bird": "Nestor notabilis",
+ "slug": "kea",
+ "name": "Kea",
+ "sources": {
+  "wikipedia": "Kea",
+  "wikidata": "Q193337"
+ },
+ "why": [
+  "The lead is the kea’s wits and its curiosity: the article says it is known for both, and tells of puzzles solved, tools used and people’s things looked into and carried off. Its nickname stands in the page’s one block of Wikipedia’s own words, since a name cannot be said in other words.",
+  "Numbers are drawn where the article gives them: male against female on one ruler of weights, and three estimates of how many kea there are on another. The 1873 book stands beside the article where its writers watched the bird themselves: raw meat, the voice, the night, a guess about the nest, eight birds that got out of their cages. The map is that book’s alone, two provinces; the page has no picture, because the packet names no figure of the book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Clever and curious",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The kea is known for being clever and curious. It needs both to stay alive in the harsh mountains where it lives.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It can solve logic puzzles, for example by pulling and pushing things in a set order to reach food. Kea will also work as a team to reach a goal.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Kea have been filmed getting tools ready and then using them.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "clown",
+      "wpq": "wp:Relationship_with_humans/p2/s1",
+      "from": "the clown of the mountains",
+      "to": "the clown of the mountains"
+     },
+     "lead_in": "What it is called, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Cars, snowboards, skis, boots and backpacks: a kea will look into them all. Often it does damage, or flies away with the smaller things.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "46–50",
+        "unit": "cm",
+        "as": "46 to 50 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "wt",
+        "fig": "750–1,000",
+        "unit": "g",
+        "as": "between 750 and 1,000 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males, on average",
+        "stat": {
+         "id": "wt-m",
+         "fig": "956",
+         "unit": "g",
+         "as": "956 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Females, on average",
+        "other": true,
+        "stat": {
+         "id": "wt-f",
+         "fig": "779",
+         "unit": "g",
+         "as": "779 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Olive-green is its main colour. Under the wings the feathers are orange, and on the back and rump they are orange-red.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Its beak is grey, and the upper beak is long, narrow and curved. A male’s upper beak is longer than a female’s by 12–14%.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "All through its range the kea is closely tied to forests of southern beech on high mountain ridges.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "It breeds this high above the sea, and higher",
+       "stat": {
+        "id": "high",
+        "fig": "1,600",
+        "unit": "m",
+        "as": "1,600 metres",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Few kinds of parrot in the world regularly spend time higher than the tree line. The kea does.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s3",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "word": "food5",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Berries” and “insects” are Wikipedia’s words; “seeds” is an 1873 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both plants and animals: mainly insects, nectar, berries, leaves and roots, but carrion too, the flesh of dead animals.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It feeds on over 40 kinds of plant. It also eats land snails, grasshoppers and beetle grubs, other birds, and mammals: mice, rabbits and sheep among them.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "At least some kea attack healthy sheep and feed on them. A video from 1992 showed it at night: with beak and claws a kea rips through the wool and eats the fat on the sheep’s back.",
+      "on": [
+       "wp:Sheep/p2/s3",
+       "wp:Sheep/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "An 1873 book already said that a wild kea readily feeds on raw meat, and seems to like it better than its plant food.",
+      "on": [
+       "food11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "title": "Nesting and life span",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "Two to five white eggs",
+        "on": [
+         "wp:Breeding/p3/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "21",
+        "unit": "days",
+        "as": "around 21 days",
+        "on": [
+         "wp:Breeding/p3/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is usually on the ground: under a big beech tree, in a crack in the rock, or in a burrow dug among roots. A tunnel 1 to 6 metres long leads back to the nest chamber.",
+      "on": [
+       "wp:Breeding/p3/s4",
+       "wp:Breeding/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "nestbook",
+      "say": "An 1873 book says nothing was then known of how the kea breeds. Its writer inferred that it nests in crevices and crannies of the rocks, high in the mountains.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. Kea lay from July on, right into January.",
+      "on": [
+       "wp:Breeding/p3/s7",
+       "wp:Breeding/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Many young kea die: fewer than 40% live through their first year.",
+      "on": [
+       "wp:Breeding/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "oldest",
+      "say": "The oldest kea known in captivity had reached the age of 50 in 2008.",
+      "on": [
+       "wp:Breeding/p4/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Birds in one group",
+       "stat": {
+        "id": "group",
+        "fig": "13",
+        "unit": "birds",
+        "as": "up to 13 birds",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "wait",
+      "say": "A kea can hold back for as long as 160 seconds to get a reward it likes better.",
+      "on": [
+       "wp:Cognitive_abilities/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bruce",
+      "say": "A kea named Bruce, whose upper beak is broken, wedged pebbles between tongue and lower beak and used them to help him preen.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s2",
+       "wp:Diet_and_feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice",
+      "say": "An 1873 book says its note at early dawn sounds very like a cat mewing. The kea also gives a short whistle, a chuckle and a held-back scream.",
+      "on": [
+       "voice1",
+       "voice6"
+      ]
+     },
+     "more": {
+      "id": "night",
+      "say": "The same book calls it to some extent a bird of the night that seems to wake up at dusk. On moonlit winter nights numbers were seen feeding on the ground.",
+      "on": [
+       "habits3",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZ-CAN",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat3",
+       "from": "in the Canterbury Province",
+       "to": "in the Canterbury Province"
+      }
+     },
+     {
+      "area": "NZ-OTA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat12",
+       "from": "in the snow-mountains of the Otago Province",
+       "to": "in the snow-mountains of the Otago Province"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "the slopes of the Southern Alps",
+       "to": "the slopes of the Southern Alps"
+      },
+      "why": "a range of mountains; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Canterbury and Otago are each filled whole, though the book speaks of the heads of rivers in the one and of snow-mountains in the other. The Southern Alps, a range of mountains that it also names, are not drawn.",
+    "on": [
+     "habitat3",
+     "habitat12",
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873 and shows two provinces. The first line below names the west coast of the South Island and its high mountains; the island outside the two provinces is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The kea is found only in New Zealand. On the South Island its range runs from the west coast, with its lowland river valleys and forests by the sea, up to the high mountains, such as Arthur’s Pass.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Today no kea live on the North Island, apart from a stray now and then.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Old kea bones found there show that, until Polynesian settlers came about 750 years ago, kea lived in lowland forest across much of that island.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Predators that are mammals, people among them, have driven kea out of the lowland forests and up into the mountains. That shaped where kea live today.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In New Zealand’s own Threat Classification System the kea is classed as Nationally Endangered.",
+      "on": [
+       "wp:Conservation/p2/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Estimated in 1986",
+        "stat": {
+         "id": "pop86",
+         "fig": "1,000–5,000",
+         "unit": "birds",
+         "as": "between 1,000 and 5,000 individuals",
+         "on": [
+          "wp:Conservation/p7/s1"
+         ]
+        }
+       },
+       {
+        "label": "Another estimate, 1992",
+        "other": true,
+        "stat": {
+         "id": "pop92",
+         "fig": "15,000",
+         "unit": "birds",
+         "as": "15,000 birds",
+         "on": [
+          "wp:Conservation/p7/s1"
+         ]
+        }
+       },
+       {
+        "label": "Estimates published in 2017",
+        "stat": {
+         "id": "pop17",
+         "fig": "3,000–7,000",
+         "unit": "birds",
+         "as": "between 3,000 and 7,000 individuals",
+         "on": [
+          "wp:Conservation/p7/s3"
+         ]
+        }
+       }
+      ],
+      "note": "The estimates of 1986 and of 1992 do not agree."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Kea bills once earned a bounty, since the bird preyed on farm animals, sheep above all. The bounty ended in 1970; over the hundred years before, more than 150,000 kea were killed.",
+      "on": [
+       "wp:Threats/p1/s1",
+       "wp:Threats/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In 1986 a law, the Wildlife Act, gave the kea full protection.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Kea numbers at Nelson Lakes National Park fell a great deal between 1999 and 2009, mainly because predators took eggs and chicks.",
+      "on": [
+       "wp:Threats/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Lead poisoning is another important cause of early deaths among kea. The lead comes mostly from roofs and other building materials.",
+      "on": [
+       "wp:Threats/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "One kea, a report says, even made off with a tourist’s passport. The tourist was on a visit to Fiordland National Park.",
+      "on": [
+       "wp:Relationship_with_humans/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Kea have a gym of their own. It went up in 2017 near the entrance of the Homer Tunnel, in the hope of luring the birds off the road.",
+      "on": [
+       "wp:Conservation/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The brother of an 1873 book’s writer got hold of eight live kea for him, at various times. Every one escaped on the way, some by eating through the wooden cage.",
+      "on": [
+       "habitat13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name kea comes from Māori. It probably copies the call the bird gives in flight: “keee aaa”.",
+      "on": [
+       "wp:Taxonomy_and_naming/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "John Gould, an ornithologist, described the kea in 1856 from two birds that Walter Mantell had shown him.",
+      "on": [
+       "wp:Taxonomy_and_naming/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1873 book heads its account “Kea Parrot”. It gives “Kea” as the Māori name and “Mountain-Parrot” as the name the colonists used.",
+      "on": [
+       "H:s",
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A group of kea is called a circus, or a conspiracy.",
+      "on": [
+       "wp:Taxonomy_and_naming/p2/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s4",
+   "why": "a listing under the treaty on trade in wild animals and plants (CITES), which rules trade across borders: not a Red List status, and no year"
+  },
+  {
+   "on": "wp:Conservation/p3/s2",
+   "why": "the words “at risk” are said of road traffic at a tunnel, not of a status"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1873 book has it living on the slopes of the Southern Alps, and driven down to the plains only in severe winters.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "left out for length; the same passage’s mountains are named under the map, and Habitat keeps the beech forest and the tree line"
+  },
+  {
+   "say": "Some kea possibly grow to 55 cm.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "a guess on top of a span; the span of 46 to 50 cm stands as the figure"
+  },
+  {
+   "say": "Males are longer than females by about 5%.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "left out for length; the ruler of weights shows the male as the heavier, and the line on the beak gives the 12–14%"
+  },
+  {
+   "say": "Its short, wide tail is bluish-green and ends in black; some outer feathers of the wing are a dull blue.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "Size and look has its tiles; the orange under the wings is the colour to remember"
+  },
+  {
+   "say": "A young kea looks much like a grown one, but its legs are grey-yellow and it has yellow round the eyes and at the base of the beak.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It has been seen breaking shearwater nests open to eat the chicks, after it heard them inside.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ],
+   "why": "Food has its tiles; the sheep are the case the article tells at length"
+  },
+  {
+   "say": "It likes the meat and the marrow of carcasses, and makes use of people’s rubbish and of food handed to it.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s3",
+    "wp:Diet_and_feeding/p1/s4"
+   ],
+   "why": "left out for length; the first line of Food names carrion"
+  },
+  {
+   "say": "The kea does not itself kill the sheep; a sheep may die of an infection, or of an accident as it tries to get away.",
+   "on": [
+    "wp:Sheep/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A specialist concluded in 1962 that the kea is no significant predator of sheep, though it may attack sick or hurt ones.",
+   "on": [
+    "wp:Sheep/p2/s2"
+   ],
+   "why": "the article sets the video of 1992 against it; the page tells what the video showed and says “at least some kea”, as the article does"
+  },
+  {
+   "say": "Stories suggest that only certain birds have learned to attack sheep, and that taking those birds away is enough.",
+   "on": [
+    "wp:Sheep/p3/s3"
+   ],
+   "why": "the article gives it as anecdote"
+  },
+  {
+   "say": "One study found one nest site to every 4.4 square kilometres.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "a dry figure, and its unit as the sentence writes it is none a figure of the page can take"
+  },
+  {
+   "say": "One observer reported one male attached to several females.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "one observer’s report, and hard for a child of ten"
+  },
+  {
+   "say": "The chamber at the tunnel’s end is fitted out with rotting wood, ferns, moss and lichens.",
+   "on": [
+    "wp:Breeding/p3/s5"
+   ],
+   "why": "left out for length; the tunnel stands in the line on the nest"
+  },
+  {
+   "say": "The article puts the brooding period at 94 days.",
+   "on": [
+    "wp:Breeding/p3/s7"
+   ],
+   "why": "the article does not say what it counts as that period, and the page cannot explain it from its sources"
+  },
+  {
+   "say": "For a wild kea not yet adult, the median life is put at five years; about a tenth of the kea at Arthur’s Pass were expected to be past twenty.",
+   "on": [
+    "wp:Breeding/p4/s2",
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "a median of subadults is hard to say plainly to a child; the share that lives through the first year and the oldest captive bird are shown"
+  },
+  {
+   "say": "A kea kept alone does poorly in captivity, but responds well to the sight of itself in a mirror.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "a fourth fun fact; the three shown are things kea did"
+  },
+  {
+   "say": "Recent studies credit kea with a sense of self-control and of planning ahead; they learn by trial and error and by watching, and the article likens this to primates.",
+   "on": [
+    "wp:Cognitive_abilities/p1/s2",
+    "wp:Cognitive_abilities/p1/s4",
+    "wp:Cognitive_abilities/p1/s5"
+   ],
+   "why": "the lead and the 160 seconds say it with things a child can picture"
+  },
+  {
+   "say": "People often meet wild kea at the South Island’s ski areas, where the hope of scraps draws them; they carry off clothing left unguarded and pry rubber parts off cars.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s1",
+    "wp:Relationship_with_humans/p3/s2"
+   ],
+   "why": "the last line of the lead says as much"
+  },
+  {
+   "say": "In 2017 it was voted New Zealand’s Bird of the Year.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "From 1967 to 1992 it was on the back of New Zealand’s ten-dollar note.",
+   "on": [
+    "wp:Cultural_references/p1/s1"
+   ],
+   "why": "about people more than about the bird; three fun facts stand already"
+  },
+  {
+   "say": "The youngest section of New Zealand’s Scouts bears its name.",
+   "on": [
+    "wp:Cultural_references/p3/s1"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "Māori ate kea, and the Waitaha tribe held them to be guardians.",
+   "on": [
+    "wp:Relationship_with_humans/p6/s1",
+    "wp:Relationship_with_humans/p6/s2"
+   ],
+   "why": "two bare sentences in the article; the page could say no more than they do"
+  },
+  {
+   "say": "After poison was dropped from the air against possums at Fox Glacier in 2008, seven dead kea were found, and seven more in 2011 after such a drop over another forest.",
+   "on": [
+    "wp:Threats/p4/s1",
+    "wp:Threats/p4/s2"
+   ],
+   "why": "left out for length; predators and lead are the two threats shown"
+  },
+  {
+   "say": "A census in the 1970s counted only 5,000 kea, and partial protection followed.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "the ruler has three later estimates; a fourth row made it long"
+  },
+  {
+   "say": "At Aoraki / Mount Cook 38 living kea had their blood tested: every one had lead in it, 26 of them at a level held to be dangerously high.",
+   "on": [
+    "wp:Threats/p3/s2"
+   ],
+   "why": "left out for length; the small line on lead says where the lead comes from"
+  },
+  {
+   "say": "Kea are still shot on purpose, though the law protects them.",
+   "on": [
+    "wp:Conservation/p2/s1"
+   ],
+   "why": "left out for length; grim cases follow in the article"
+  },
+  {
+   "say": "Kea are thinly spread over wide country that is hard to reach, which keeps anyone from counting them exactly.",
+   "on": [
+    "wp:Conservation/p7/s2"
+   ],
+   "why": "Conservation has its four tiles; the ruler shows how far the estimates lie apart"
+  },
+  {
+   "say": "The genus Nestor has four species, two of them extinct; the nearest relative of them all is the flightless kākāpō.",
+   "on": [
+    "wp:Taxonomy_and_naming/p3/s1",
+    "wp:Taxonomy_and_naming/p3/s3"
+   ],
+   "why": "left out for length; Its names keeps the names of this bird"
+  },
+  {
+   "say": "The second word of its scientific name, notabilis, means “noteworthy”; in New Zealand English “kea” is the word for one bird and for many.",
+   "on": [
+    "wp:Taxonomy_and_naming/p2/s1",
+    "wp:Taxonomy_and_naming/p2/s3"
+   ],
+   "why": "left out for length, when the page stood above 60 statements"
+  },
+  {
+   "say": "An 1873 book: a traveller found the birds so tame in the snow-mountains of Otago that one was easily knocked over with a stone.",
+   "on": [
+    "habitat12"
+   ],
+   "why": "the passage’s words fill Otago on the map; told as a line it made the page longer, and the escape from the cages is the better story of the book’s"
+  },
+  {
+   "say": "An 1873 book: in winter it goes down the gullies to shrubs and trees that feed it, among them the kowhai with its hard bitter seeds.",
+   "on": [
+    "food5"
+   ],
+   "why": "the book’s word “seeds” stands under a food picture"
+  },
+  {
+   "say": "An 1873 book has it going in and out of crevices in almost inaccessible rocks, and soaring from peak to peak with wings held still.",
+   "on": [
+    "nest1"
+   ],
+   "why": "left out for length; the book’s inference about the nest is shown"
+  },
+  {
+   "say": "Wikidata says the kea is endemic to New Zealand.",
+   "on": [
+    "wd:P183"
+   ],
+   "why": "the first line of Range says from the article that it is found nowhere else, and names the island"
+  },
+  {
+   "say": "Wikidata gives a grown male 956 gram and a grown female 779 gram.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "the same two figures as the article’s averages, which stand on the ruler"
+  },
+  {
+   "say": "Wikidata gives its daily rhythm as cathemeral.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a hard word that the page cannot explain from its sources, and the source is named only by an item number; the 1873 book’s words on dusk and moonlit nights stand instead"
+  },
+  {
+   "say": "An 1873 book has it soaring among the rocks, or foraging in the low, stunted plants of the high mountains, at the heads of Canterbury’s main rivers.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "left out for length; the passage’s words fill Canterbury on the map"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Kea”, the revision of 18 November 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q193337, as it stood on 20 November 2026: no wingspan among its statements. Buller, 1873, pp. 52–57: none in the passages held for this page."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The map is the book’s alone (Buller, 1873): the Canterbury Province fills Canterbury and the Otago Province fills Otago, each whole, by the rule of names. The provinces of 1873 need not have had the bounds of today’s regions of the same names; the page fills by the name, as the rule says. The Southern Alps are a range of mountains and are not drawn.",
+  "The Mackenzie country (habitat13) is not listed among the places not drawn: the passage tells where the writer’s brother lived when he got the birds, and the page uses it for the escape from the cages only.",
+  "The first line of Range rests on two sentences of the article’s section on distribution (one of nine parrots found only in New Zealand; the range from the west coast’s valleys and forests up to the high mountains). The article’s first sentence, which says outright that the bird is found only in the forests and high mountains of the South Island, is cited nowhere on the page: it holds the pronunciation in brackets, the build’s checker does not find it as plain words in the pinned bytes, and a batch may not change the checker. So the page no longer says in so many words that the kea lives on the South Island alone; the second line of Range says that none live on the North Island today, but for a stray.",
+  "The map and the sentences: a fill of the South Island for a sentence of the article (clause “part”) was tried, and the generator refused it: it would paint over the whole of the book’s fills, and a sentence may not say a book’s fill again. That holds for any sentence that names the island. So the map shows the two provinces of the book, and the line under it says that the island outside them is not filled. Nothing is taken away for the North Island either: no book fills it.",
+  "Weights: the article gives 750 to 1,000 g for adults, averages of 956 g (male) and 779 g (female), and in the next sentence a mean adult weight of 922 g, which sits oddly with the two averages; the mean is not shown. Wikidata’s two adult masses are the same as the article’s averages; its 26 gram is marked a birth weight and is not shown.",
+  "The clutch: the article’s two to five stands as the figure. Wikidata’s “litter size” is 2.5, a number with a fraction, which a page may not show as a count.",
+  "The wingspan: the game card prints 90 cm; neither the article, the item nor the passages held give one, and the sources say so in a note.",
+  "The nest: the article’s opening has burrows or crevices among tree roots; its section on breeding has the ground under large beeches, rock crevices or burrows between roots; the 1873 book could only infer rock crevices; the card prints “ground”. The page gives the fuller sentence, the book’s inference as an inference, and the card’s word as the card’s.",
+  "Sheep: the article calls the question a long controversy and gives both sides (a specialist’s doubt of 1962, a video of 1992). The page says “at least some kea”, as the sentence on the video does, and gives the bounty’s reason as the article gives it.",
+  "How many kea: the article has a census of the 1970s (5,000), an estimate of 1986 (1,000 to 5,000), another of 1992 (15,000) and estimates published in 2017 (3,000 to 7,000). The last three stand on one ruler, each named for its year; the note says that the two older ones do not agree.",
+  "The status: Wikidata’s Endangered is of the Red List’s edition 2021.3. The article names the same status and no year; its box says the same. New Zealand’s own listing (Nationally Endangered) stands beside it as the article’s. Two more sentences that the generator finds by its words are named in status_read: the trade treaty’s listing, and “at risk” said of road traffic.",
+  "Protection: the article’s opening dates full protection to 1986 under the Wildlife Act; its section on conservation names the Act with the year 1953 in its title. The page says 1986 and names the Act without a year.",
+  "Day or night: the 1873 book has it waking up at dusk and to some extent nocturnal; the article speaks of attacks on sheep by night; Wikidata says cathemeral. The page gives the book’s words as the book’s and does not rule.",
+  "Bruce: the sentence says “a bird named Bruce”; that he is a kea rests on the sentence before it, which says tool use was seen in this species. Both are cited.",
+  "The block of Wikipedia’s own words holds the nickname alone (five words). A line of the page’s own that named it would hold a run of five words of the article.",
+  "The 160 seconds stand in a line: the build has no unit word for seconds, so they cannot be a figure. A request is written.",
+  "The names: the book writes “of the Maoris”; the page says “the Māori name”, with the article’s spelling.",
+  "The eight escaped birds: the book says they got away by eating their way out of the wooden cage or in some other, unaccountable manner; the page says “some by eating through the wooden cage”.",
+  "Food pictures: all three pairs were read before (raspberry and “berries”, beetle and “insects” as a stand-in, grain and “seeds”); no new pair. The book’s seeds are those of the kowhai and of Pittosporum, winter food.",
+  "Length: the page was cut to 59 statements and its lines were shortened; it still has more words on its face than the guide aims at. What was cut for length stands among the candidates."
+ ]
+}

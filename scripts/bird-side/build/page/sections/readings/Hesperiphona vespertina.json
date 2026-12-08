@@ -1,0 +1,987 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Evening is in its English name, and in both words of its scientific name, Hesperiphona vespertina.",
+   "key_sha256": "df926d4cd86b38a222569adc766acedf65ce4ba69344589ccb02d3c3b3bd1e1b",
+   "note": "The grounds give the English name 'evening grosbeak', Greek 'hesperos meaning \"evening\"' for the genus and Latin 'vespertinus meaning […]\"' for the epithet, so evening is in all three.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hesperiphona is built from two Ancient Greek words: hesperos, “evening”, and one that means “sound” or “cry”. Vespertina, the species part of the name, comes from the Latin vespertinus: “of evening” or “of twilight”.",
+   "key_sha256": "7c5cd0b908820dc904f2a380e072f766a9e1bdf6cd2dd80ba29851fe1379639b",
+   "note": "This matches 'from Ancient Greek […]\"' and 'Latin vespertinus meaning […]\"'. Leaving out 'crepuscular' is an allowed omission.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "William Cooper, an American naturalist, formally described the species in 1825. The specimen sent to him had been collected near Sault Ste. Marie, in Michigan, in the evening.",
+   "key_sha256": "113c4c083cdd33c2f6d9503f3665d48a0d5e288a07518fc687bf0d557b11f8f4",
+   "note": "The grounds say 'formally described in […] 'a specimen ... collected in the […]. Marie, Michigan'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sender was Henry Schoolcraft, an ethnologist.",
+   "key_sha256": "23eb9ea2ae929335cc8860ef4eb71d2db181b761e850b7316704c06e20b82ceb",
+   "note": "The grounds say 'sent a specimen […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it a bird of distinguished appearance when in full plumage, and goes on:",
+   "key_sha256": "a44d6add157167d81362d411a6681781288ab2370ae016ddf713fb82695fdbdb",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says 'In full plumage this is a bird of distinguished appearance'. It is a book and the year 1903 matches.",
+   "rests_on": [
+    "sun"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 16–22 cm",
+   "key_sha256": "4c1c48ecb5de079aea753f4fd714d5bcc6fca6dfc33601dfbd941a7f5910bd3c",
+   "note": "The sentence says 'ranges in length […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 30–36 cm",
+   "key_sha256": "a2ef935c8209316b31fa7caddaec809e8c9bac69e867bd9265d690ad8cbf478b",
+   "note": "The sentence says 'spans 30 to […] ... across the wings', which is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 1.6–2 cm",
+   "key_sha256": "5663cb7f409a0f7f9bbb114d7cda80a73e7b8b612ee989f16d278b06c6a7bbbf",
+   "note": "The sentence says 'the bill is […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, weighed in winter: 38.7–86.1 g",
+   "key_sha256": "a35dcd293a7a9879901a412ba0cb29fe644e1f9eaf337fb778f30a6c01485c4c",
+   "note": "The sentence says 'during winter, males […]'. Leaving out that the sample was in Pennsylvania is an omission, not an addition.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, weighed in winter: 43.2–73.5 g",
+   "key_sha256": "49e39bedd0432d1943e69bef48aac961456940b2ee969639238ad70148b39acb",
+   "note": "The sentence says 'during winter ... females weighed from […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This finch is bulky, and its tail is short. Its large bill is pale in grown birds, whose wings and tail are black.",
+   "key_sha256": "8e2d01cf899fe3d89fc1ef238f0995641404aee82437f46905ddef2ec38381cb",
+   "note": "The grounds give \"bulky, with a […]\" and say the adult has […]\"; the finch family is named in the first sentence.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the grown male the forehead and the body are bright yellow and the head is brown; his wing shows a large white patch. The grown female is olive-brown in the main, greyer on her underparts, and she has white patches in her wings.",
+   "key_sha256": "5ec42697816c5cee2da9e4d0bc863f406e91f2c95b0adc73065a8f48ec6188c7",
+   "note": "The line follows \"bright yellow forehead […]\" and \"mainly olive-brown […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mainly eats insects, berries and seeds. It looks for food in bushes and trees, and sometimes on the ground.",
+   "key_sha256": "b4d274249807f375d287123a1080455c6e0770256339b4d96c4543001b85c41c",
+   "note": "\"They mainly eat […]\" and \"forage in trees […]\": the order differs, but the hedges \"mainly\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Breeding_and_ecology/p3/s1",
+    "wp:Breeding_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in a tree. The nest rests in a fork, or else on a branch that grows horizontal.",
+   "key_sha256": "fee567cf5854a613c55f1826db45cf3db28ae74db927e5d1893945cb7b63daca",
+   "note": "\"The nest is […]\" carries both the tree and the two places for the nest.",
+   "rests_on": [
+    "wp:Breeding_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes one nest: in a pine tree, “at a height of 35 feet”, in the fork of a limb, strongly built on a foundation of twigs, with fine rootlets laid neatly on top.",
+   "key_sha256": "e397e0dab5e73e40dbd73f72a55370d73c7b1ddab1dfc444d861ecd4522bd447",
+   "note": "Coues 1903 says \"This nest was in a pine tree at a height of 35 feet, in the fork of a limb, substantially built with a foundation of twigs upon which was a neat superstructure of fine rootlets\"; the line paraphrases this faithfully, and the kind of source and the year match.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour, in the 1903 book: light bluish-green, with dark brown and black spots and blotches set irregularly.",
+   "key_sha256": "f23681b901242556e21cc06760b11f99539b8a8f91bd861acbfb150e8dc8af46",
+   "note": "The 1903 book gives \"light bluish-green, spotted and blotched irregularly with dark brown and black\".",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not nesting, it often feeds in flocks.",
+   "key_sha256": "1a21dbd883e6f73f8a0fc15e0405a5f01a599a7993f3298f092f9fe877c529df",
+   "note": "\"Outside of the […]\" is kept with its \"often\".",
+   "rests_on": [
+    "wp:Breeding_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that during its migrations it may appear unexpectedly in large roving flocks.",
+   "key_sha256": "7b562fd28e917705d0f658d96b9ff9eb86c6fe8b83e9f2828b81250d6331b505",
+   "note": "Coues 1903 says \"especially during its migrations, when it may appear unexpectedly in large roving flocks\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is loud and distinctive: a “chew”, rather like a glorified house sparrow.",
+   "key_sha256": "97a13534660ed640c8fa9808ae484bafd467797d0ca99aee3555000724c93981",
+   "note": "\"a loud distinctive […]\" is matched by the line.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada, Mexico and the United States (without Alaska and Hawaii) are each filled whole. The sentence says less: forests across Canada, and of the United States only the mountainous areas of the west.",
+   "key_sha256": "3ea660ff763076cf6e9f72d412f344770e50fe86a16e471639fcfb210c0ab3d4",
+   "note": "The legend fills Canada, \"United States (main part)\" and Mexico, while the sentence says \"coniferous and mixed […]\"; the line states this gap correctly. \"Without Alaska and Hawaii\" is a fair reading of \"main part\", and the line claims nothing about Mexico.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding forests are coniferous or mixed. They lie across Canada, in the mountainous areas of the western United States, and also in Mexico.",
+   "key_sha256": "4ccb8a05f4651666717c05c89ba195e340a6231c5d25853b0404f1a3aa222194",
+   "note": "The ground says it 'breeds in coniferous […]'. The line restates this without adding anything.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its migration is variable. There are winters in which its wanderings may take it as far as the south of the United States.",
+   "key_sha256": "510990e5c3157128d7bff301363e965a5d6c704a33765c2c0dfbf9713f671909",
+   "note": "The ground has 'migration... is variable; in […].'. The line keeps both 'some winters' ('there are winters in which') and 'may'.",
+   "rests_on": [
+    "wp:Breeding_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The British Isles have just two records of it so far: it is a vagrant there, and an extremely rare one.",
+   "key_sha256": "a9724256693bba3453c8fe596e87981e6b438178b0d58969722ff3a42df04c74",
+   "note": "The ground has 'extremely rare vagrant […]'. The line matches it.",
+   "rests_on": [
+    "wp:Breeding_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book places it in the western United States, northerly, and the adjoining British Provinces: north to the region of the Saskatchewan, east regularly to Lake Superior, and irregularly to Kansas, Kentucky, Ohio, Ontario, Quebec, New York, Pennsylvania and New England.",
+   "key_sha256": "72345e3eb5be9e830fbc0ac88d9d9a3c13b1e9de1fc2ecf7c0688668fa66048f",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which is a book of that year. The places and the 'regularly'/'irregularly' limits match it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In historical times its range has grown far to the east. Two things possibly lie behind this: bird feeders in winter, and the Manitoba maples, other maples and shrubs planted around farms.",
+   "key_sha256": "fc771748ecdabfa34ebded4927400e6ef5b84f7d6f1ba1b42e7f85ffee3c5b3e",
+   "note": "The ground has 'expanded far […]'. The hedge 'possibly' is kept.",
+   "rests_on": [
+    "wp:Breeding_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book called it common in its ordinary range, but somewhat irregularly spread.",
+   "key_sha256": "0893f3336096fcfec0ba2fc5c84c73925b7edc6484d531ebb7b7d15c049c6bab",
+   "note": "The 1903 Coues book says 'common in its ordinary range, but somewhat irregularly distributed'. The line leaves out 'especially during its migrations', which is allowed.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest and eggs remained unknown, a 1903 book says, until May 10, 1886, when those of its western variety were discovered in Yolo County, California.",
+   "key_sha256": "a5aced47b4de294e872f4afd5145d1c0aed34fbf594e985a4dd5216881a911d3",
+   "note": "The 1903 Coues book says 'nest and eggs remained unknown till those of its western variety were discovered in Yolo Co., Cala., May 10, 1886'. The line matches it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another nest with eggs was taken on June 18, 1896, in El Dorado County, California.",
+   "key_sha256": "63628b0a4bf482f878dd6bebe36abd78024b56f3022267e7b3503933f30f7c63",
+   "note": "The ground has 'Another nest with eggs, taken June 18, 1896, in El Dorado Co., Cala.'. The date and place match.",
+   "rests_on": [
+    "nest1896"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some places it is known as the “sugar-bird”, a 1903 book says, for its fondness for the maple.",
+   "key_sha256": "5ad0defff9fd964a7d51354d7474545b46cebc028c1644cf480b9d9825a63dec",
+   "note": "The 1903 Coues book says 'In some places it is known as \"sugar-bird,\" from its fondness for the maple (Acer saccharinum)'. The line keeps 'in some places'.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes these birds swallow fine gravel.",
+   "key_sha256": "a231e42e4ae4d0b268f93d87129c530cad474b695339dc9aeb20ed9e4ef54dea",
+   "note": "The ground has 'Sometimes, they will […].' The line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Breeding_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Ojibwe language the bird was called “Paushkundamo”: that is how William Cooper recorded the name.",
+   "key_sha256": "df3ddec201786799988044d1d79c5227abbc0f286ea660bd319d8da0a6e035d6",
+   "note": "Grounds: \"Cooper recorded the […]'\". The line gives the same name and credits it to Cooper.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cooper’s own scientific name for it, in 1825, was Fringilla vespertina.",
+   "key_sha256": "6f047636f02b10e210310092aa201323e22f42ac2655b6ea40e4ed6b0c1f75c1",
+   "note": "Grounds: \"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1850 Charles Lucien Bonaparte brought in a new genus, Hesperiphona.",
+   "key_sha256": "f1ecbdc08a4baa2cba70c2a978347122c2280f554f976cfa37152b433c0895c0",
+   "note": "Grounds: \"The genus Hesperiphona […]\". \"Brought in\" is a plainer word for \"introduced\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Checklists do not agree on its genus. The IOC checklist places it in Hesperiphona, together with its close relative the hooded grosbeak; the Clements and AOS checklists place the two in Coccothraustes, with the hawfinch.",
+   "key_sha256": "d81e9051a5656dec5221bfa94dc363d75ce2b1b717470190559fe80ec0b6d536",
+   "note": "Grounds: IOC (and HBW) place both grosbeaks in Hesperiphona, and \"the Clements Checklist […]\". Leaving out HBW is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Evening grosbeak”, the revision of 4 October 2026: no sentence names a threat or says whether its numbers rise or fall; two say that its range has spread to the east, which the page shows. Wikidata, item Q25167830, as it stood on 30 September 2026: the status, a clutch figure and two weights, nothing on either. Coues, 1903, vol. 1, pp. 376–377: how common it was in 1903, nothing on a threat or a change in numbers.",
+   "key_sha256": "002cf854ed58b0360c8c4a97842601e56c129d9890cd747173ff7586f41cf351",
+   "note": "No sentence, list, caption or box row names a threat or a trend in numbers; the box's \"Vulnerable (IUCN 3.1)\" is a status, not a threat. The two eastward-range sentences (lead/p3/s4, Breeding_and_ecology/p4/s1) are described correctly, and Wikidata and Coues (\"common in its ordinary range\") say nothing on either."
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first two rows are Wikipedia’s: a large sample of birds weighed in winter in Pennsylvania, where males averaged 60 g and females 58.7 g. The last row is Wikidata’s “adult weight”.",
+   "key_sha256": "d3784afa21d2b661e765fb173bbe236d430b176e94dd7caaf8df31e94287b3f6",
+   "note": "Grounds: \"In a large […] ... average of 60 g ... average of 58.7 g\". The last row is Wikidata's 59 g marked \"adult weight\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s.",
+   "key_sha256": "4e1c215700040c21a89ec1c963d91709f3bcf54d74fb7699e488bb9ec296e733",
+   "note": "Grounds: \"They mainly eat […].\" The insects picture is a scarab beetle, judged a \"stand-in\", which the note says.",
+   "rests_on": [
+    "wp:Breeding_and_ecology/p3/s2",
+    "wp:Breeding_and_ecology/p3/s2",
+    "wp:Breeding_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Western U. S., northerly, and adjoining British Provinces”, and the map does not draw it: the book means the northerly part of the western United States and the British lands beside it; either land filled whole would take in the eastern states and provinces, which the book has the bird reach only irregularly.",
+   "key_sha256": "14daf7b8334307b01a001e352c057431ce69d7c614548e8c7818db0e120de7df",
+   "note": "Grounds: \"Western U. S., northerly, and adjoining British Provinces ... irregularly to Kansas, Kentucky, Ohio, Ontario, Quebec, New York, Pa., and New England\". The note's reading is carried by these words: filling either land whole would take in the eastern lands the book gives only as irregular.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to the region of the Saskatchewan”, and the map does not draw it: a limit (“N. to”): the book says how far north the bird goes, not that it fills a land of that name.",
+   "key_sha256": "e91e287bbfcb2b6db15c9d5e518755ce097f9067b732d26a313f1f6927bbd243",
+   "note": "Grounds: \"N. to the region of the Saskatchewan\" is a northern limit, not a land the bird fills, as the note says.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “E. regularly to Lake Superior”, and the map does not draw it: a direction and a limit (“E. … to”), and the limit is a lake.",
+   "key_sha256": "8cf8a9abcd904850587427c2d4f59e59d64c3d5129851fbc3245aee11638cedc",
+   "note": "Grounds: \"E. regularly to Lake Superior\" is a direction and a limit, and Lake Superior is a lake.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “irregularly to Kansas, Kentucky, Ohio, Ontario, Quebec, New York, Pa., and New England”, and the map does not draw it: a limit (“to”): the book says how far the bird comes irregularly, not that it lives in these lands.",
+   "key_sha256": "1fabb82125ce2c4bfeb5b420b77fdfa82c5699d04743d4efeb495c238bb732b7",
+   "note": "The book has \"irregularly to Kansas, Kentucky, Ohio, Ontario, Quebec, New York, Pa., and New England\". That is a limit of irregular reach, not a statement that the bird lives there, so leaving it undrawn is rightly explained.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Yolo Co., Cala.”, and the map does not draw it: one county of a state, named for the nest found there; a land named for one district is not filled.",
+   "key_sha256": "aad76ef5d350ed1d1f1572b75ce0a167f097308f7e3fca99d404410066932130",
+   "note": "The book names Yolo Co., Cala. only as the place where \"the nest and eggs … were discovered\". It is one county named for one nest, as the line says.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “El Dorado Co., Cala.”, and the map does not draw it: one county of a state, named for one nest taken there; a land named for one district is not filled.",
+   "key_sha256": "84b7f5625fe40f02dc8fe516184dfa86a452c2403fcefc2d9b55e65c6ab0fab0",
+   "note": "The book names El Dorado Co., Cala. only for \"Another nest with eggs, taken June 18, 1896\". It is one county named for one nest, as the line says.",
+   "rests_on": [
+    "nest1896"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada, the United States (without Alaska and Hawaii) and Mexico are filled, each whole, for one sentence of Wikipedia’s; the first line below says how much less of the United States is meant. The winter wandering of the second line and the 1903 book’s range in the last line are not drawn.",
+   "key_sha256": "db6fb5f489049c044bae4c235a41db01e1ea8d4650ff84a3da3ca65f05a569b8",
+   "note": "Canada, the United States […] are filled for the one sentence \"breeds … across Canada, the […]\", and the first line gives the western limit for the US. The winter wandering (\"in some winters […]\") and Coues's 1903 range are listed as not drawn, as the map summary shows.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:Breeding_and_ecology/p2/s1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "699030378948e1d88d5a62c10935fe001d02530e47547a0c87db06e13021cb3b",
+   "note": "The sentence \"breeds in coniferous […]\" names Canada as a breeding place without a hedge.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8262292233fe16e7942d624692a13f04677a868a559960ac8f8c00fc5320c05f",
+   "note": "\"breeds … the western mountainous […]\" says the bird breeds in a part of the US. The page's stated rule fills the land whole for a part, and the page's note discloses the part.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f872b1c9a68939cc0f4a6067cc634fa500b1f9675fc763f4ff549eb89cfb09e7",
+   "note": "The sentence \"breeds … and Mexico\" names Mexico as a breeding place without a hedge.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The evening in its name",
+   "key_sha256": "0d1f3cbf6d11253b870e05c37aca39efb5956951e99f968deb38cf3d9485f19f",
+   "note": "What stands under the title is about \"evening\" in the name: hesperos \"evening\", vespertinus \"of evening\", the specimen \"collected in the evening\", and Coues on how \"whose very name suggests\" the fading day. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s2",
+    "sun",
+    "sun"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "e8b073625c2eb5cbbbafb80dc0b82074649f130bc188cd16a7aab31d67d61f6e",
+   "note": "\"ranges in length […]\" matches the row's 16–22 cm, and the row is named for the length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "7b8510bbbcee7a24e36626d42308bc881e09bcd04efbc0d338a0c030c1406f0d",
+   "note": "\"spans 30 to […] … across the wings\" is the wingspan, which \"Its wings, spread\" names correctly.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird, on Wikidata",
+   "key_sha256": "85d4bbae8c490c220e0a2082d4f1340e27e390ef42743a0d20f8e9adafdadc2e",
+   "note": "Wikidata gives mass 59 gram with the role 'adult weight', so 'A grown bird, on Wikidata' fits what stands under it.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e24b8dcbe6a00dde0150caa84ede7862eeda727b0ad659aa6761204cbf3a3354",
+   "note": "Under the title stand length, wingspan, bill, weights and plumage ('bulky, with a […]', the colours of the male and female), all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wd:P2067:2",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch",
+   "key_sha256": "c3b5983d12b2b7d40ed05216909f55f07559c9447a783c2eaa9053699ae7301d",
+   "note": "The book says only that 'it contained 4 eggs' of one nest in Yolo Co. 'Eggs in a clutch' over '4 eggs' can be read as the species' usual clutch size, which the grounds do not give; the small line 'of one nest' only partly limits it.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words, of one nest.",
+   "key_sha256": "24ac04f02a84baa1a428f48fe5dd1717174a15d38ee122320615eef57dea2900",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which describes 'This nest... contained 4 eggs'. That is a 1903 book speaking of a single nest.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the label only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f97b523af6ef8e3e29c53d557a41405c188e7593709e06323bce879d1d915b9f",
+   "note": "Under the title stand flock feeding ('often feed in flocks', 'large roving flocks') and the loud 'chew' call, which are behaviour and voice.",
+   "rests_on": [
+    "wp:Breeding_and_ecology/p3/s3",
+    "habitat2",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "c9efecbe099e757a0de8bc819ab48b5f01d55f8977fb484209775c02a712fbe3",
+   "note": "Under the title stand where it breeds ('across Canada, the […]'), its winter wanderings, its vagrant records and the 1903 range. The title names the subject of the part and claims no more than these.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "nest1896",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:Breeding_and_ecology/p2/s1",
+    "wp:Breeding_and_ecology/p1/s2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch, in one nest",
+   "key_sha256": "274863448a97ed8c171f7892475e8b98a59faf7cef6ad8aa2015848b7c59a997",
+   "note": "The book says of a single nest that \"it contained 4 eggs\". The title, limited by \"in one nest\", claims no general clutch size.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book’s words.",
+   "key_sha256": "af403c5e783f4fbbc7686423520eefea471b7763bc5e8f5daffba53ae94d0d4d",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says \"it contained 4 eggs\". So \"A 1903 book's words\" names the right kind of source and year.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "which",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "Canada, Mexico and the United States (without Alaska and Hawaii) are each filled whole. The sentence says less: forests across Canada, and of the United States only the mountainous areas of the west.",
+   "key_sha256": "40216d2a264b0c9b3b9f9cd1b0f3cf5f69016b181363cc7d13bb45d75a7d5aa2",
+   "note": "The sentence says \"across Canada, the […]\", and the legend fills Canada, the main part of the United […]. The line rightly says the sentence means only part of the United […] it adds nothing of its own.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "Canada, the United States (without Alaska and Hawaii) and Mexico are filled, each whole, for one sentence of Wikipedia’s; the first line below says how much less of the United States is meant. The winter wandering of the second line and the 1903 book’s range in the last line are not drawn.",
+   "key_sha256": "783fc1df59c1f3e6a6fe15fd19dab9f26c4e43ad7672efcded6520d7ce45648e",
+   "note": "The map rule gives \"Breeds: Canada, United States (main part), Mexico\", all for the one breeding sentence. The first page line names \"the mountainous areas of the western United States\". Nothing is filled for the winter wandering (\"may wander as […].\") or for the 1903 Coues range, so the note is right that they are not drawn.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:Breeding_and_ecology/p2/s1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "612",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "a29a16866acb6c69cd4d4a95b6132dc42d52d56379495bb137827b1caa121bfe",
+   "note": "The title stands over the breeding range, the winter wandering, the British Isles vagrant records and the 1903 book's range. As a general heading for where the bird is found, it claims no fact that the lines beneath it do not carry.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:Breeding_and_ecology/p2/s1",
+    "wp:Breeding_and_ecology/p1/s2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "For the book’s “Western U. S.” the main part of the United States is filled whole, though the book means the west of it, northerly. The book’s “adjoining British Provinces” are not drawn. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "c0221250b906a7b253eb2ecc488a97f37f0df63fb6245f0100e140ed0cc2f913",
+   "note": "The book's \"Western U. S., northerly\" carries the whole fill with the stated limit to the west and north. The legend and the map's words show \"adjoining British Provinces\" as named in the book and not drawn.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book names “adjoining British Provinces”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "41df0aa93326f90246fef92d5dbc4fd32497b4d59c4cc4c5bdd57aa83622df7d",
+   "note": "The map lists \"adjoining British Provinces\" as named in the book, not drawn. It is a general phrase, not the name of an area. The map's set is not among these grounds, so that part rests on the phrase itself.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book names “N. to the region of the Saskatchewan, E. regularly to Lake Superior”, and the map does not draw it: directions and limits (“N. to”, “E. … to”): a river’s country and a lake, which are no areas of the map’s set.",
+   "key_sha256": "e07f39375d7fd898588321a5541b4e7c6832341dd6990d30eea054a224c53512",
+   "note": "\"N. to the region of the Saskatchewan, E. regularly to Lake Superior\" are limits and directions, so under the rule they are not filled. \"the Saskatchewan\" with the article reads as the river's country.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book names “irregularly to Kansas, Kentucky, Ohio, Ontario, Quebec, New York, Pa., and New England”, and the map does not draw it: the book has the bird reach these lands only irregularly, at the far end of a limit (“E. … to”).",
+   "key_sha256": "2e1665d6567c1a0fa0fb6e45f4f49f77825b6a6cd785a16cf6007cf44827e077",
+   "note": "The book's words are \"E. regularly to Lake Superior, irregularly to Kansas, Kentucky, … New England\". These lands are the irregular far end of the eastward limit, which the line says fairly.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The main part of the United States is filled from a book of 1903, as “Lives”; Canada and Mexico are filled, each whole, as “Breeds” for one sentence of Wikipedia’s. The first line below says how much less of the United States is meant. The winter wandering of the second line is not drawn.",
+   "key_sha256": "11730ffc8e5dd2a2c4b0bc21972c652c9905c2ad120e94a6081eed48701ed6c5",
+   "note": "The map lists \"Lives: United States (main part)\" from Coues 1903 and \"Breeds: Canada, Mexico\" from the Wikipedia sentence \"breeds … across Canada, … and Mexico\". No winter area is drawn, matching \"in some winters […].\"",
+   "rests_on": [
+    "habitat2",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:Breeding_and_ecology/p2/s1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "058cda82d570ac20d5cc0c4e595f8b6881007cff38a50167dc571f6310c12c2b",
+   "note": "The book's \"Western U. S., northerly\" names the United States and says the bird is found there, which is what \"Lives\" means. The book means only the west and north of it, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hesperiphona vespertina",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "620",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "a3ab7ff780a28c57d8ade794b00f9999b66b555a89714fab1ebac6450739dfc0",
+   "note": "\"Where it lives\" is a general title over the range text, the map and the vagrancy line. It claims nothing beyond the book's range and Wikipedia's breeding and wandering sentences.",
+   "rests_on": [
+    "habitat2",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "wp:lead/p3/s1",
+    "wp:Breeding_and_ecology/p2/s1",
+    "wp:Breeding_and_ecology/p1/s2",
+    "habitat2"
+   ]
+  }
+ ]
+}

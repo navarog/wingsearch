@@ -1,0 +1,75 @@
+{
+ "bird": "Certhia familiaris",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "distributed throughout Europe in suitable localities",
+   "fact": "map1"
+  },
+  {
+   "area": "RUS",
+   "kind": "lives",
+   "words": "Russia, and across Siberia, as far north as trees flourish, to the Pacific",
+   "fact": "map2"
+  },
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "Japan, Northern China",
+   "fact": "map3"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "Japan, Northern China",
+   "fact": "map3"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Persia, Asia Minor, Tunisia, Algeria",
+   "fact": "map4"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Persia, Asia Minor, Tunisia, Algeria",
+   "fact": "map4"
+  },
+  {
+   "area": "TUN",
+   "kind": "lives",
+   "words": "Persia, Asia Minor, Tunisia, Algeria",
+   "fact": "map4"
+  },
+  {
+   "area": "DZA",
+   "kind": "lives",
+   "words": "Persia, Asia Minor, Tunisia, Algeria",
+   "fact": "map4"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Cornwall to Caithness, occasionally wandering to the Orkneys and Shetlands, and residing in Skye, though not found in the Outer Hebrides",
+   "why": "counties and islands of Great Britain, for which the map’s set has no areas; the book has the bird only as a wanderer in the Orkneys and Shetlands, and missing from the Outer Hebrides",
+   "fact": "nd1"
+  },
+  {
+   "words": "up to Trondhjems-fjord",
+   "why": "a limit (“up to”): how far north in Norway the book has the bird abundant; a fjord is no area of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "Asia down to the Himalayas",
+   "why": "a part of a continent, told by a limit (“down to”); the book says other species replace it in those mountains and south of them",
+   "fact": "nd3"
+  },
+  {
+   "words": "the basin of the Mediterranean generally as far as the Spanish Peninsula",
+   "why": "the lands round a sea, told with a limit (“as far as”); no area of the map’s set has either name",
+   "fact": "nd4"
+  }
+ ]
+}

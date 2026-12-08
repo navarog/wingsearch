@@ -1,0 +1,512 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Chrysococcyx xanthorhynchus",
+ "common": "Violet Cuckoo",
+ "card": {
+  "id": 440,
+  "common": "Violet Cuckoo",
+  "set": "asia",
+  "points": 5.0,
+  "wingspan_cm": 27,
+  "egg_limit": 0.0,
+  "nest": "none",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This cuckoo often lays its eggs in the nest of small sunbirds and spiderhunters.",
+  "power": "When another player takes the “lay eggs” action, lay 1 [egg] on another bird with wingspan less than 30 cm. You may go 2 over its egg limit while using this power.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 232,
+   "page": "221",
+   "lines": [
+    [
+     232,
+     16
+    ],
+    [
+     232,
+     16
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 232,
+     "page": "221",
+     "text_layer": "1115. Chrysococcyx xanthorhynchus. The Violet Cuckoo,",
+     "text": "1115. Chrysococcyx xanthorhynchus. The Violet Cuckoo.",
+     "differences": [
+      {
+       "text_layer": "Cuckoo,",
+       "scan": "Cuckoo."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Chrysococcyx xanthorhynchus, “The Violet Cuckoo”: the card's bird",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "male",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 232,
+   "page": "221",
+   "lines": [
+    [
+     232,
+     35
+    ],
+    [
+     232,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 232,
+     "page": "221",
+     "text_layer": "Coloration. Male. Head and neck all round and upper breast with all the upper parts glossy violet; quills blackish brown; outer tail-feathers tipped white and the outermost pair with about three interrupted white bars; lower breast, abdomen, wmg-lining, and under tail-coverts marked with alternating broad cross-bars of white and violet or green.",
+     "text": "Coloration. Male. Head and neck all round and upper breast with all the upper parts glossy violet; quills blackish brown; outer tail-feathers tipped white and the outermost pair with about three interrupted white bars; lower breast, abdomen, wing-lining, and under tail-coverts marked with alternating broad cross-bars of white and violet or green.",
+     "differences": [
+      {
+       "text_layer": "wmg-lining",
+       "scan": "wing-lining"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 232,
+   "page": "221",
+   "lines": [
+    [
+     232,
+     41
+    ],
+    [
+     232,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 232,
+     "page": "221",
+     "text_layer": "Female. Above greenish bronze with a coppery tinge, a little white on the forehead",
+     "text": "Female. Above greenish bronze with a coppery tinge, a little white on the forehead",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bill",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 233,
+   "page": "222",
+   "lines": [
+    [
+     233,
+     10
+    ],
+    [
+     233,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "222",
+     "text_layer": "In males the bill is orange-yellow’; ins red; eyelids green, the edges red; mouth orange; legs brownish green; claws black. In females and young birds only the base of the bill is orange, terminal portion dark brown {Oates).",
+     "text": "In males the bill is orange-yellow; iris red; eyelids green, the edges red; mouth orange; legs brownish green; claws black. In females and young birds only the base of the bill is orange, terminal portion dark brown (Oates).",
+     "differences": [
+      {
+       "text_layer": "orange-yellow’;",
+       "scan": "orange-yellow;"
+      },
+      {
+       "text_layer": "ins red",
+       "scan": "iris red"
+      },
+      {
+       "text_layer": "{Oates)",
+       "scan": "(Oates)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 233,
+   "page": "222",
+   "lines": [
+    [
+     233,
+     14
+    ],
+    [
+     233,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "222",
+     "text_layer": "Length about 6*5; tail 2*8; wing 4; tarsus *6; bill from gape *75.",
+     "text": "Length about 6·5; tail 2·8; wing 4; tarsus ·6; bill from gape ·75.",
+     "differences": [
+      {
+       "text_layer": "6*5",
+       "scan": "6·5"
+      },
+      {
+       "text_layer": "2*8",
+       "scan": "2·8"
+      },
+      {
+       "text_layer": "*6;",
+       "scan": "·6;"
+      },
+      {
+       "text_layer": "*75",
+       "scan": "·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "dist",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 233,
+   "page": "222",
+   "lines": [
+    [
+     233,
+     19
+    ],
+    [
+     233,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "222",
+     "text_layer": "From Dibrugarh in Assam, Cachar and Tipperah, throughout Burma and the Malay Peninsula to Sumatra, Borneo, and Java, but nowhere common. Pound also in the Andaman and Mcobar Islands.",
+     "text": "From Dibrugarh in Assam, Cachar and Tipperah, throughout Burma and the Malay Peninsula to Sumatra, Borneo, and Java, but nowhere common. Found also in the Andaman and Nicobar Islands.",
+     "differences": [
+      {
+       "text_layer": "Pound",
+       "scan": "Found"
+      },
+      {
+       "text_layer": "Mcobar",
+       "scan": "Nicobar"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 233,
+   "page": "222",
+   "lines": [
+    [
+     233,
+     23
+    ],
+    [
+     233,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "222",
+     "text_layer": "According to Oates this Cuckoo is found in dense groves, and lives mainly on caterpillars; it is a silent bird and quiet m its movements.",
+     "text": "According to Oates this Cuckoo is found in dense groves, and lives mainly on caterpillars; it is a silent bird and quiet in its movements.",
+     "differences": [
+      {
+       "text_layer": "quiet m its",
+       "scan": "quiet in its"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "egg",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 233,
+   "page": "222",
+   "lines": [
+    [
+     233,
+     25
+    ],
+    [
+     233,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "222",
+     "text_layer": "Its egg is unknown.",
+     "text": "Its egg is unknown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "male",
+     "female",
+     "bill",
+     "size1",
+     "dist",
+     "range1",
+     "egg"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 232,
+   "parts": [
+    [
+     "Soc. xiii, p.",
+     "A . /S'."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 232,
+   "parts": [
+    [
+     "Cat . p 73; Horsf.",
+     "Godw - Aust."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 232,
+   "parts": [
+    [
+     "J. A. S, B. xlin,",
+     "80; Wardl."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 232,
+   "parts": [
+    "Bamsau, Ibis, 1877, p. 458; Hume, Cat. no 211 bis, id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 232,
+   "parts": [
+    [
+     "S. F. ix, p.",
+     "Salvadori, Ann."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 232,
+   "parts": [
+    [
+     "Hein, iv, p 15;",
+     "fy I)av."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 232,
+   "parts": [
+    [
+     "S. F. vii, p.",
+     "ii, p 116."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "male",
+  "female",
+  "bill",
+  "size1",
+  "dist",
+  "range1",
+  "egg"
+ ]
+}

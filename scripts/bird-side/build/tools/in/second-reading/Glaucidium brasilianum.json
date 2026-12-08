@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after 'phalænoi' is printed as a short straight tick, given in the words as a straight apostrophe. æ is a ligature in both.",
+   "words": "G. phalænoi'des."
+  },
+  "s-2": {
+   "same": true,
+   "note": "Printed in capitals and small capitals (large F, P, O; the rest small capitals), compared as type style.",
+   "words": "Ferruginous Pygmy Owl."
+  },
+  "tail-1": {
+   "same": true,
+   "note": "'ferruginous', 'interspaces' and 'distinguish' are divided at line ends in the print.",
+   "words": "Adult ♂ ♀, normal plumage: Tail entirely ferruginous, or light chestnut-red, crossed with 7 to 9 bars of blackish-brown, of same width as the rufous interspaces, both sets of markings quite regular. (These tail-marks distinguish the species in any plumage from G. gnoma.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Decimal points are on the line (full stops) in the print, as in the words.",
+   "words": "Length of ♂ about 6.50; extent 14.50; wing 3.50; tail 2.50; tarsus 0.75; middle toe without claw about the same, its claw 0.40. ♀ larger: length 7.00 or more; wing 4.00; tail nearly 3.00."
+  },
+  "lenm-1": {
+   "same": true,
+   "words": "Length of ♂ about 6.50"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "Length of ♂ about 6.50; extent 14.50"
+  },
+  "lenf-1": {
+   "same": true,
+   "words": "♀ larger: length 7.00 or more"
+  },
+  "red-1": {
+   "same": true,
+   "words": "Red phase: Entire upper parts deep rufous-red, with lighter markings of head, etc., obsolete or obliterated; tail the same, with dark bars scarcely traceable."
+  },
+  "stages-1": {
+   "same": true,
+   "words": "Various intermediate stages have been observed, and the species is to be found in every degree of transition, from the slightest departure from the normal state to completely erythritic condition. These color-conditions are common to both sexes."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Texas to Arizona and Southern California, and southward."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The mark between 3 and 4 is a short dash (en rule), as in the words.",
+   "words": "Habits like those of the Gnome Owl; eggs of the same size and shape, granulated, 3–4 in number, laid in holes in trees, April, May."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "'previous' is divided at a line end. 'Daudin’s' is printed in capitals and small capitals with a curly apostrophe; 'Traité' has its accent in the print.",
+   "words": "G. ferrugineum of all previous editions of the Key, 1872–1890, as I hesitated to make any change of nomenclature in a case the synonymy of which was so extensive and intricate; but the species is now identified with the old Strix phalænoides of Daudin’s Traité, ii, 1800, p. 106"
+  }
+ }
+}

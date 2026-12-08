@@ -1,0 +1,882 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Rynchops niger",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually feeds in large flocks. The birds fly low over the water, each with the lower half of its bill skimming the surface.",
+   "key_sha256": "4064d1856c8836bc94923a25cec751868788075b482bd3876845d6860524d6c4",
+   "note": "Grounds: \"They usually feed […]\". \"Lower half of its bill\" is a plain word for the lower mandible, and \"usually\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The prey is caught by touch, at night especially, and by day too.",
+   "key_sha256": "3c3b4eb2ccf980599e9c682101b745506df5c35f72214feb2041dd3d74ca7c62",
+   "note": "Grounds: \"caught by touch […]\". The line keeps both times and the emphasis on night.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of skimmers that the bill’s under half is much longer than the upper and pressed flat like a knife-blade, with an upper edge as sharp as the under one.",
+   "key_sha256": "8f64702b922b962757ddaee9e0ab44dbb28e55a5328f6f42c51c506ceed4265d",
+   "note": "Coues 1903 says \"The under mandible is much longer than the upper, compressed like a knife-blade … the upper edge is as sharp as the under\". The line keeps that he speaks of skimmers as a group.",
+   "rests_on": [
+    "bill"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It adds that a skimmer’s jaw-bone, seen by itself, looks like a pitchfork with a short handle.",
+   "key_sha256": "61a759b425985ac9dd1e9d998dffd30ddf6634cdadc97dd9ba696af2b102de7a",
+   "note": "Coues 1903: \"the jaw-bone, viewed apart, looks like a short-handled pitchfork\". This is said of skimmers, as the line says.",
+   "rests_on": [
+    "bill"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book says skimmers seem to feed as they skim low over the water, the bill’s under half probably grazing or cutting the surface.",
+   "key_sha256": "cdbb94252adec99d5f653fc855ec07b438b6b6f22c2aefc613fe1f51ed09d6f4",
+   "note": "Coues 1903: \"They seem to feed as they skim low over the water … the under mandible probably grazing or cutting the surface\". Both hedges, \"seem\" and \"probably\", are kept.",
+   "rests_on": [
+    "skim"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 40–50 cm",
+   "key_sha256": "b3de500c11675c18716a17f32cf55dd8e0ccaa341232e6dd0cbbe2c822b7f3d6",
+   "note": "Grounds: \"It measures 40 […]\". The figure, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 107–127 cm",
+   "key_sha256": "9b0e3d4b687a04fee20411b332a668610fd41a7c7ca8d71891899a29abe52609",
+   "note": "Grounds: \"with a 107 […]\". The figure is the wingspan, as the label says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 212–447 g",
+   "key_sha256": "6bf6e8ba26d92c082ef63c1877ffcc84b409fa40483e998f9249893a52fc8b2b",
+   "note": "Grounds: \"This species ranges […]\". The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "male",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, on average: about 349 g",
+   "key_sha256": "c13e9a8190c9a443ff6f8a545888de03dbc34c36a9dcc4bc1ce04a9da2fd6dbd",
+   "note": "Grounds: \"males averaging about […]\". The figure and the hedge \"about\" are kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "female",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, on average: 254 g",
+   "key_sha256": "3dc934bfd1684203d85f0f3ac46b3b1df228fd705ccacfbb2cb4914f8cb317b7",
+   "note": "Grounds: \"the smaller females […]\", given as an average in contrast to the males. The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding adult is black on the crown, the nape and the upper body, and white on the forehead and below.",
+   "key_sha256": "5c83f378395f40fd068b3e02db8e7d801df5366067125d43892749fd8b70b000",
+   "note": "The grounds say breeding adults have 'a black […]' and that 'The forehead and […]'; the line matches.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Half the bill, from the base, is red; the rest of it is mainly black. Its legs are red too.",
+   "key_sha256": "cf3c9fc9b731828ea21d26a44ce9bbb59a1aab63c7eea034cc5528b34783581b",
+   "note": "The grounds say 'The basal half […] legs are red'; the line keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rivers, lagoons and coasts are the places it often visits. There it spends much of its time loafing on sandbars, many birds together.",
+   "key_sha256": "1735bb3dc57132a9e639a88547361b41289fb9e94a1440c9b827bbd2b710d096",
+   "note": "The grounds say 'loafing gregariously on […]'; 'often visits' renders 'frequent' and 'many birds together' renders 'gregariously'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book calls it strictly maritime in the Atlantic and Gulf States: strictly a bird of the sea.",
+   "key_sha256": "d54cd0ab58f7a7ff273c3a31a35bcaa0058059030a8b87bb1310454b92adcab4",
+   "note": "Coues 1903 says 'Atlantic and Gulf States, strictly maritime'. 'Maritime' can mean coastal, so glossing it as 'strictly a bird of the sea' may say more than the book does.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small fish come first in its food. Insects come next, then crustaceans, then molluscs.",
+   "key_sha256": "68a1de595f9283f8c460f5a782cce8786802f8bbaef14df985f9b3f4564eea8f",
+   "note": "The grounds list '(in order of […]'; the line keeps that order.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds mostly at night, when the light is low. It has also been seen looking for food in the daytime, as a way of getting ready for the night’s feeding.",
+   "key_sha256": "c791d9a7007ddffebed59cd53fbfe9de279ec7c7db6420c29282ff1ed12c2e9f",
+   "note": "The grounds say 'primarily feed during […]'; the line matches and keeps 'mostly'.",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says skimmers are somewhat nocturnal, or at least birds of the twilight.",
+   "key_sha256": "929a99ab6a712b0cbcc03db0dc4898855f2827ce42734aa2ff382544f12d5d4b",
+   "note": "Coues 1903 says 'They are somewhat nocturnal or at least crepuscular', said of the skimmers as a subfamily; the line speaks of 'skimmers' and keeps 'somewhat'.",
+   "rests_on": [
+    "voice"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book passes on a report: skimmers are also said to pry open weak bivalve molluscs, shellfish with two shells, with their odd bill.",
+   "key_sha256": "d3680cd4dfe548d2600f30c6bbd5ca1bada02cdad6566c064c7fdfab735a124c",
+   "note": "Coues 1903 says 'they are also said to use their odd bill to pry open weak bivalve mollusks', said of skimmers in general; the line keeps the hearsay with 'passes on a report' and 'said to'.",
+   "rests_on": [
+    "skim"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sandbanks and beaches of sand are its breeding places; it breeds there in loose groups. The nest is a hollow, called a scrape.",
+   "key_sha256": "859c4f961613033e682b5b02f10cc7a7411a32c12bfa0a817ac1ff8b2838b4f2",
+   "note": "The grounds say it 'breeds in loose […]' and speak of 'the nest depression […]\"'; the line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, which are buff or bluish with heavy dark blotches.",
+   "key_sha256": "beb852d0d71c03b895ec150e5fadd4b145cfe432d537795d40611be4d8f43ab0",
+   "note": "The grounds speak of 'heavily dark-blotched […]'; the line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the eggs pure white to pale buff, spotted and splashed with dark browns and blackish, and dropped on the sand.",
+   "key_sha256": "75c91cfe4b22a776fdbd9310b4a1e19946236c68e17164d11ce941e765c931ca",
+   "note": "Coues 1903 says \"pure white to pale buff, spotted and splashed with dark browns and blackish\" and \"eggs dropped on the sand\". Leaving out \"pale neutral-tint\" is only an omission.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once hatched, the chicks lie hard to see in the scrape, and their parents shade them from great heat.",
+   "key_sha256": "9eb871de6d9dced6300cb8cc3a05eead45657831d326ceb00d04b3794f4bb8eb",
+   "note": "The ground says the chicks \"lie inconspicuously in […]\". \"Great heat\" is a plain rewording of \"high temperatures\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Skimmers fly lightly and gracefully, beating their long wings steadily.",
+   "key_sha256": "b84a234bf0763c99bc8ab6ac3f3086ef50a6dc7284d36efbe8a8ac8795a809cb",
+   "note": "This matches \"a light graceful […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of skimmers that they fly in close flocks, all moving at the same moment, and not in straggling companies.",
+   "key_sha256": "2b72cbebca6c93e4de0e5931eba2c5f4f6f253a7dfa26ff49d1c5d2b9230d92b",
+   "note": "Coues 1903 says \"fly in close flocks moving simultaneously, rather than in straggling companies\". He says it of the Skimmers subfamily, and the line rightly says \"skimmers\".",
+   "rests_on": [
+    "flight"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Kak-kak-kak”: its call is like a bark.",
+   "key_sha256": "dc477c06511a9b087ebcd57383de14416cced7102517a3cd15550b43e8064143",
+   "note": "This matches \"The call is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the voice of skimmers very hoarse and raucous.",
+   "key_sha256": "e32b2b451a5e50aa5a729cf7fed2db7fc304f499af3832b740c19b5c3fd96e56",
+   "note": "Coues 1903 says \"The voice is very hoarse and raucous\". He says it of the subfamily, and the line says \"skimmers\".",
+   "rests_on": [
+    "voice"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Parents feed their young almost only by day. At night there is almost no feeding, because sometimes all the adults leave the colony to look for food.",
+   "key_sha256": "4de5d59288492468ace5eebcfbccd3b74460728ac4bcaba629f4cb984ff705e7",
+   "note": "The line keeps \"almost exclusively during […]\" and the reason with its hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though the 1903 book names only its Pacific coast. South America is filled as a breeding land and the Caribbean as a winter land, each for words of Wikipedia’s. The Atlantic and Gulf States of the book are not drawn: “About this map” says why.",
+   "key_sha256": "d4bca8dd8b92700140d82698ccd3f29ede6dd97cd30460673f0feda0de1e7529",
+   "note": "The legend and map grounds show what the line says: Lives Mexico for \"also on the Pacific coast of Mexico\", Breeds South America for \"breeds in North […]\", Winters Caribbean for \"winter in the […] Atlantic and Gulf States listed as \"Named in the book, not drawn\". The text of \"About this map\" is not among the grounds, so its reason cannot be checked.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book places it in the Atlantic and Gulf States, north regularly as far as New Jersey, and also on the Pacific coast of Mexico. In winter, the book says, it goes south as far as South America.",
+   "key_sha256": "4b0e4bca19ff0df532f06982cc4545b3e23046adc86a8f9ae3230675622e6c4b",
+   "note": "Coues 1903: \"Atlantic and Gulf States ... N. regularly to New Jersey ... S. in winter to South America; also on the Pacific coast of Mexico\". Leaving out the casual records to New England and Nova Scotia is only an omission.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article says it breeds in South America as well as in North America. For the winter the northern birds go to warmer waters: those of the Caribbean, and of the tropical and subtropical coasts of the Atlantic and the Pacific.",
+   "key_sha256": "634306faf18b65f3a57f6282b7f8cb78ce833e68f2d5fa6a8cced39d44e23f3b",
+   "note": "This matches \"It breeds in […]\" and \"Northern populations winter […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of South America make only shorter moves, in answer to the yearly floods that widen their feeding places in the shallows of rivers.",
+   "key_sha256": "9417af4b85c2e13987fd12ce860481ee30ef2d002faaf89e74d023de7e4d11a4",
+   "note": "Matches \"South American populations […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book called it abundant in the Atlantic and Gulf States.",
+   "key_sha256": "97c7ef606288318699f71472420ca98e01ba7469a8b5e8c5ce4cbf5b63cd79ec",
+   "note": "The book (Coues, Key to North American Birds, 1903) has \"Atlantic and Gulf States, strictly maritime, abundant\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whether its chicks live depends very much on how much prey of the right size there is close to the nest, and on how good it is.",
+   "key_sha256": "f9dceba4192a43879acf9ac1c56481a02e2438827cc4cabb0a34e4859059b0b9",
+   "note": "Restates \"highly dependent on […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its pupil stands upright like a cat’s. That is unique for a bird.",
+   "key_sha256": "c609e4216a9bc6def7738b40f6175f4dce1add36e0af9ae590aaa313a6a9ef88",
+   "note": "\"catlike vertical pupil […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick hatches with both halves of its bill the same length. While it is fledging, the two quickly become unequal.",
+   "key_sha256": "36bf503c36226ebfb1b5bf23e55c13bcecc83990f3c84b97430f9aab21514591",
+   "note": "\"mandibles are of […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A very young chick, not yet six days old, is given food up to twelve times a day. One older than twelve days gets some at least once a day.",
+   "key_sha256": "196f51340cd565006ba72825997b2edd91181990a089b4fdd6a9f24d12809c29",
+   "note": "\"under six days old\" and \"as often as […]\" match \"not yet six days old\" and \"up to twelve times a day\". \"over twelve days old\" and \"at least once […]\" match the second sentence.",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rynchops joins two words of Ancient Greek: one means “bill”, the other “to cut off”.",
+   "key_sha256": "fef6efe700e660543411970390599f86705d2226b1e25b98d2e2c1da7a8d0aad",
+   "note": "\"from the Ancient Greek rhunkhos meaning \"bill […]\"\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "And niger means “black” in Latin.",
+   "key_sha256": "70b3b3a1f918206808e56b09b583e6e8ff048b85aaa6756fc52fcd4fda08156f",
+   "note": "\"The specific niger […]\"\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists three English names for it: Black Skimmer, Cut-water and Scissor-bill.",
+   "key_sha256": "530a86dd26ff7e06b88b9f6b36c52e50332ee48b81e397fe10945c5792a94f10",
+   "note": "The 1903 Coues book lists \"Black Skimmer. Cut-water. Scissor-bill.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book writes the second word of the scientific name nigra, where Wikipedia’s article has niger; the book too explains it as Latin for black.",
+   "key_sha256": "54050daa98f90d2069ade4db7e53dc7936489b938bf7653f2dc1656dbe08c332",
+   "note": "The book has \"R. ni'gra. (Lat. nigra, black.\" and Wikipedia gives the binomial \"Rynchops niger\".",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a seabird that looks like a tern and belongs to the gull family. Three kinds of skimmer exist, all much alike; this is the largest.",
+   "key_sha256": "80ca7d5eb7d3d0968a5494ba810397243acad4e5709b9cd90f938ed960cad24f",
+   "note": "The grounds call it \"a tern-like seabird\" and \"one of three […]\". They also say it is \"the largest […]\", so the line adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Black skimmer”, the revision of 18 November 2026: no sentence speaks of either; one says what the chicks need to live, and the page shows it. Wikidata, item Q516662, as it stood on 14 November 2026: the status alone. Coues, 1903, vol. 2, pp. 1019–1020: the bird is called abundant; nothing on a threat, or on numbers that rise or fall.",
+   "key_sha256": "7b2209a098a7806a3c47b81def137cd2e23dbbc9e2d968f41bf19b3f93a9f36f",
+   "note": "I checked the article's sentences, box, table and captions and found no threat and no population trend. The box gives only \"Least Concern\", and Feeding/p2/s2 says what chick survival depends on. Wikidata's P141 is a status only, and Coues says only \"abundant\" on pp. 1019–1020."
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Measured in a book of 1903, which calls the two halves the under and the upper mandible.",
+   "key_sha256": "fc86e36f6a31665fa22401cb0f5288250a41b4d1c671e1ccd5026dac1a51a756",
+   "note": "Coues 1903, p. 1020 has \"Length of under mandible 3.50–4.50, of upper about 3.00\", so the book of 1903 does use \"under\" and \"upper\" mandible. 3.50–4.50 converts to 8.9–11.4 cm and 3.00 to about 7.6 cm.",
+   "rests_on": [
+    "under",
+    "upper"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "With its wings spread the bird is more than twice as wide as it is long.",
+   "key_sha256": "c4981b5a96b507d2c903a0c90f0fc5319ff6f72eca0ace3db30a043dc0610ff1",
+   "note": "The sentence gives \"40–50 cm […]\". Even the smallest wingspan (107) is more than twice the greatest length (50), so the note holds across both ranges.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females are the smaller of the two.",
+   "key_sha256": "77e94946e00769b3d784d4f957f545acf4a0a516f8a48c23238c39a4039c9d52",
+   "note": "The sentence says \"males averaging about […]\", which carries the note.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Atlantic and Gulf States”, and the map does not draw it: two groups of states, told by the seas they lie on and not by the name of any one state or land.",
+   "key_sha256": "31729dede8cc301645b3e5d3a4609a6e16a663a9d4296e223e785e7525957afc",
+   "note": "The book's \"Atlantic and Gulf States, strictly maritime\" names groups of states by the waters they lie on, not one state or land, so leaving it undrawn is rightly explained.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. regularly to New Jersey”, and the map does not draw it: a limit (“N. … to”): the book says how far north the bird regularly goes.",
+   "key_sha256": "13e0cdc261cbf72e6030c647d8a9cd68c0ae67462498cf30a1ae3e146fdf9d59",
+   "note": "\"N. regularly to New Jersey\" is a northward limit of regular occurrence, as the note says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casually to New England and Nova Scotia”, and the map does not draw it: the book says the bird comes that far only casually: a limit, and one reached only now and then.",
+   "key_sha256": "eb3d8dfe643d5b7236c0478ce9a7ee09981b6a27165dd71ff516c54fa13982a8",
+   "note": "\"casually to New England and Nova Scotia\" is a limit reached only casually, which the note renders faithfully.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. in winter to South America”, and the map does not draw it: a limit (“S. … to”): the book says how far south the bird goes in winter, not that it winters all through that continent.",
+   "key_sha256": "a3704b6cb6704245c312a146e5935a46236216f5cfa7f9764ee3cc186006478a",
+   "note": "\"S. in winter to South America\" gives how far south the bird goes in winter. It does not say the bird winters throughout the continent.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico is filled from a book of 1903; South America, as a breeding land, and the Caribbean, as a winter land, for sentences of Wikipedia’s. North America, which the second line below also names as a breeding land, is not filled as a whole. The Atlantic and Gulf States and New Jersey of the first line are not drawn, nor are the winter coasts of the second.",
+   "key_sha256": "496b21b8f4330eb30a3b7c0c19007755869764cd67d5ad49da50878fe31a2744",
+   "note": "Mexico rests on the book's \"also on the Pacific coast of Mexico\" (only part of the area, allowed by the rule). South America rests on \"It breeds in […]\" and the Caribbean on \"Northern populations winter […]\". The map description confirms that North America, the Atlantic and Gulf States, New Jersey and the winter coasts are not drawn.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “also on the Pacific coast of Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4182b10fc2ef3a3e8873ce6191351e0414462ceaadee8852aa020948f22c01a1",
+   "note": "Coues 1903 says the bird is \"also on the Pacific coast of Mexico\", so it is found in Mexico. The book means only the Pacific coast, which the rule allows for a whole-area fill under Lives.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Breeds”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6960ad1549e672843b4adcd08ee5c262f6377590c1370f611c732cc61a7dbba3",
+   "note": "\"It breeds in […]\" states breeding in South America without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "28e10449eee98bf018eac7d276849fe877488816b6a22134c335745f353aa447",
+   "note": "\"Northern populations winter […]\" says the bird winters there. Wintering is said of the migrating northern birds, which is the ordinary sense of a winter range rather than a cut-off population.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lower half of its bill",
+   "key_sha256": "ec1ba5097a71ca1c0e9149694f709454705e6ae31a0f7e6ad24e3183f1ac2e4b",
+   "note": "\"Length of under mandible 3.50–4.50\" inches is 8.9–11.4 cm. \"Lower half of its bill\" is a plainer word for the under mandible.",
+   "rests_on": [
+    "under"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The upper half",
+   "key_sha256": "a620f2ff68155765b1b741972fd00e7117374354070f5d9af65577919eb3edcc",
+   "note": "\"of upper about 3.00\" inches is about 7.6 cm. The row is the upper mandible and the hedge \"about\" is kept.",
+   "rests_on": [
+    "upper"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill that skims",
+   "key_sha256": "5b561b6d1312b5ddd676bb3838a36f16edc9f0042361cee635da7d036676e7bf",
+   "note": "\"with the lower […]\" and Coues's account of the under mandible carry the title. The page attributes the Coues lines to skimmers generally, as the grounds do.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2",
+    "under",
+    "upper",
+    "bill",
+    "bill",
+    "skim"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length",
+   "key_sha256": "9780bc725226b0a56e821743ac295f618cdcb8f11462283f447d018d57995de8",
+   "note": "\"It measures 40 […]\" is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingtip to wingtip",
+   "key_sha256": "e2db92b3ff45e48e20d420b7a0d5d79c283caaa72f93fba10283162d67810cd2",
+   "note": "\"a 107–127 […]\" is wingtip to wingtip.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lightest to heaviest",
+   "key_sha256": "0bc69f9ac876daedc77d8e93e26777bbe0e35dbd446a70b9c3aef32dea09a6ce",
+   "note": "\"ranges from 212 […]\" is the span from lightest to heaviest.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a85d73e05f2afbd6f2da98d9e5ff1ca01b75ad31fa7d2afc3c09b8abd34cafe0",
+   "note": "The part holds measurements and plumage and bill colours. These match \"black crown, nape […] \"legs are red\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "1145f1116b01fadba2d687ea0fd9767b3b8d81d916971629f4ecf5479dd583af",
+   "note": "The sentence says \"the three to seven ... eggs\", which is a clutch count, so the title fits what stands under it.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "3d48b101c79700f815344024dfa12815e3b85d41242d0a02c448d91940830cad",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which is a book of 1903, and it says \"about 4 in number\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the page shows \"ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8fee21240a55c761acd8f3694dff6226bb495d3bc3d740e921d4c2b501d41684",
+   "note": "Under the title stand lines on flight (\"light graceful flight\", Coues on close flocks), on voice (\"barking kak-kak-kak\", \"very hoarse and raucous\") and on parents feeding the young by day. All of these are behaviour or voice, and the 1903 lines are rightly said of skimmers as a group.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "flight",
+    "wp:Description/p1/s7",
+    "voice",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book calls it strictly maritime in the Atlantic and Gulf States: strictly a bird of the sea or its shores.",
+   "key_sha256": "87b8196afa9014ea20216f7042431df6b01823a15b04cf3d2165118f40d0d67b",
+   "note": "Coues's 1903 Key to North American Birds says \"Atlantic and Gulf States, strictly maritime\". The line keeps the place and the word \"strictly\". Glossing \"maritime\" as \"a bird of the sea or its shores\" is a plainer wording, not an addition.",
+   "rests_on": [
+    "range2"
+   ]
+  }
+ ]
+}

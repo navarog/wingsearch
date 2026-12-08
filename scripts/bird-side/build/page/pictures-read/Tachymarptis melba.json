@@ -1,0 +1,25 @@
+{
+ "bird": "Tachymarptis melba",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf461",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird perched on a rock, seen from the side and facing left. It has a dark head, a white throat, fine scale-like marks on its breast and side, and long pointed wings that reach far back beyond its body.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving on cream paper of one bird gripping the top of a rock with clawed feet, seen in side view with head and bill pointing left. The head is dark with a large round eye, the throat is plain white, the breast band and flank carry small crescent, scale-like marks, and the long narrow pointed wings cross and run far past the end of the body to the right. Nothing in the line is absent from the picture. It leaves out the short hooked bill, the pale belly below the scaled breast band, and the background of a line-shaded cloudy sky with low distant rocks or hills.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf461",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 263, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The page number printed at the top right of the page is 263, beside the running head CYPSELIDAE, and the figure sits in the upper part of the page, directly under that head and above the title THE ALPINE SWIFT. I searched all four enlarged quarters, including the rock, the ground lines and the edges of the sky, and found no name, initials or monogram; the only marks are hatching and a few stray dots. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

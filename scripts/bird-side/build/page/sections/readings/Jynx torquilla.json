@@ -1,0 +1,1017 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Jynx torquilla",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird can turn its head through almost half a circle. That gave it its English name.",
+   "key_sha256": "c2aafa10ffff36dcba756b6a114fab8218d84c4bd7d61a98487b3138ef18d95a",
+   "note": "The grounds say \"turn their heads […]\" and that this gives the English name. \"Almost half a circle\" is the same thing in plainer words.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "turn",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far its head can turn: nearly 180°",
+   "key_sha256": "604818db7f033d8705131fa164438876beb8de5cdca5c17e53c744bd5b6ec6f3",
+   "note": "\"almost 180 degrees\" matches \"nearly 180°\": same figure, same hedge, and it is said of the head turning.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Disturbed at the nest, it twists its head like a snake and hisses. That is its threat display.",
+   "key_sha256": "15c6158faebeb35b4cda50871831a2c55814df25613a82cf19cde94dcf45f8df",
+   "note": "\"When disturbed at […]\" carries the whole line.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is held in the hand, or disturbed on its nest, the neck writhes and twists every way.",
+   "key_sha256": "717cf26982d0c83eecf933d74ebd39c483e71afa183f53b377eca4868bc1f2a8",
+   "note": "\"When disturbed on […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 16–18 cm",
+   "key_sha256": "c703560e12c76b6c94c6b1c9f0d15b56823930ad92672348346a1999e53e5ee8",
+   "note": "\"16–18 cm […]\" matches the figure, unit, span and name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy (nominate subspecies): 23–52 g",
+   "key_sha256": "f719d236eb0ebca3870980ffdd3063253e47bd41a2967aee553d83bd95e869b2",
+   "note": "\"The nominate subspecies […]\" matches the figure and is correctly limited to the nominate subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body is shaped like a thrush’s rather than a woodpecker’s: slim, and long-looking.",
+   "key_sha256": "f11bf8ba0187a61d8a4ab9ceea79ad3f5b7c63f8976b1be296bc39ed7f551fb1",
+   "note": "\"a slim, elongated […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is pale brown in several shades, mottled and barred, with blackish and rufous bars and black streaks that are wider. Below it is creamy white with brown marks shaped like arrow-heads; on the belly and lower breast these shrink to spots.",
+   "key_sha256": "3cc31e05a6dddddd242f298601874afe2d11f49f9e530bd7e0e48a2099878c40",
+   "note": "Both sentences are restated: \"barred and mottled […]\" and \"arrow-heads which […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open country, woods and orchards are its home. In summer it is found in gardens, parkland, hedgerows and heaths too, above all where some old trees stand.",
+   "key_sha256": "109c7dfba15091e544195dc648eeb8b9a7f809197fd8ce6c45df5f8c8dcfb860",
+   "note": "\"a bird of […]\" and \"During the summer ... parkland, gardens, orchards […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It prefers the drier places and avoids ground that is wet.",
+   "key_sha256": "07831d1a9bc89e8cf7a7ce7fd60a3f37d3587dcb68c62df3058326f5439a0a2d",
+   "note": "In the source, \"it prefers drier […]\" sits inside the sentence that begins \"During the summer\". The line drops that time frame, so it can be read as true all year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Swiss farmland it has been found to pick old pear orchards rich in ants’ nests ahead of other habitats.",
+   "key_sha256": "a95fb735c7fd5fd744b603a32176bb3fc2b7b9cf4ec56ee10f11a4e4a2eec66c",
+   "note": "The line matches \"on farmland in Switzerland… old pear orchards […]\" and keeps the hedge \"has been found\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says it is generally seen in high grass, or on bushes or low trees.",
+   "key_sha256": "af71d6a954ede79bfecae9b757246784a044c3a4cb8330784b74c16b78f8546b",
+   "note": "Blanford's 1895 Fauna of British India says \"generally seen on low trees or bushes or in high grass\". The line keeps \"generally\" and names the right kind of source and year.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives chiefly on ants. It also takes spiders, woodlice, moths, and beetles with their larvae.",
+   "key_sha256": "439db6a3acf4333a2d081d12e015aea1faab05f834495403aac8fac41bc79bea",
+   "note": "The line follows \"diet consists chiefly […]\" and keeps \"chiefly\".",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not use its beak to make holes in bark. Its tongue shoots out and back very quickly to pick prey up; sometimes it catches insects on the wing.",
+   "key_sha256": "184a04269057ab244751ace557fb4e3afa4f020aa8ce62d7c1aef5613b4fe379",
+   "note": "The line follows \"does not make […]\" and keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Behaviour/p3/s4"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Though it spends much time high in the branches of trees, it feeds mostly on the ground, where it moves in short hops, tail raised.",
+   "key_sha256": "85f307f453e0088255cddef9d06c7f37ffc928aa3e7a01c5e96284489f4e0017",
+   "note": "The line follows \"much time is […]\". Leaving out the low bushes is no fault.",
+   "rests_on": [
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 7–10 eggs",
+   "key_sha256": "7a42fb47df0718d53ad2417de80173d7e245cae9ae7e4f5d3a75b26d8e617ded",
+   "note": "The ground says \"a clutch of […]\", and this sentence carries no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12 days",
+   "key_sha256": "58beef7b0936e2d002ed22782e4165b4696933b4cb90e66fc4cfd86881e09933",
+   "note": "The ground says \"incubation, which takes […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest site varies. It may be a hole already there in the trunk of a tree, a hole in some bank, a crack in a wall, the burrow of a sand martin, or a nest box.",
+   "key_sha256": "2bcc8a8fb858be3516345f04f1e56000c3b86d995c2950ab691b6cba70dc1306",
+   "note": "The line follows \"nesting site is […]\" and keeps \"may\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It brings in no material for the nest. An 1895 book says likewise that the hole is not lined.",
+   "key_sha256": "f21ad7bc36861423a79133ac46c033843ca6b184158a162899117bd8c178c666",
+   "note": "Wikipedia says \"It uses no […]\". Blanford's 1895 book says \"The hole is not lined\", so the source and year are named correctly.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "lined"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are dull white. A clutch normally has seven to ten; now and then there are five or six, or eleven or twelve.",
+   "key_sha256": "19f312caaa54ca704b0f1e1d5482e9ae2caec3f56480359b2cfe9a202768aebf",
+   "note": "The line follows \"a dull white […])\", and keeps both hedges.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both sit on the eggs, but the female does more of it. For about twenty days the chicks are fed by both parents; then they fledge.",
+   "key_sha256": "9920c414ecd3cb3c20bcd02ab5188872e4cde6774f3602b1e4f71679cd9e9138",
+   "note": "The grounds say \"Both sexes are […]\" and \"Both parents feed […].\" The line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wrynecks have a display for two, seen whatever the time of year: the birds perch face to face, beaks opened wide and heads thrown far back, and bob up and down.",
+   "key_sha256": "b9551bd33d235cb9e5ead6eec1c6936c99ce55ba0a8a2af9bd42729d0524ee18",
+   "note": "The grounds say \"A mutual display […].\" The line matches this.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a string of harsh, shrill notes, written “quee-quee-quee-quee”, that goes on for several seconds. To the ear it is like a small falcon, the hobby for one, or like the lesser spotted woodpecker.",
+   "key_sha256": "6b15f099dcfbecd6f254bd16b3b46b85679eddb08218d64af56409c4d183b63a",
+   "note": "The grounds say \"repeated harsh, shrill […] \"reminiscent of ... the lesser […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In alarm it calls “tuck” several times in a short, staccato series. An 1895 book calls its call peculiar and plaintive.",
+   "key_sha256": "59d5c1cb8b055f0faba8bae61335ab8d226a5e3fdfbe85e9e14267b3310823fa",
+   "note": "The grounds say \"Its alarm call […].\" The 1895 Blanford Fauna of British India says \"It has a peculiar plaintive call\", so the source's kind and year are right.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can cling to a tree trunk, often moving at a slant, sometimes propped on its tail. An 1895 book says it but rarely climbs trees like a woodpecker.",
+   "key_sha256": "abc66ddd8e7ba3096d573658d93f3202c0e15302cf1d74a62ff0cab2beb6fa8e",
+   "note": "The grounds say \"cling to tree […].\" Blanford (1895) says \"It but rarely climbs trees like a Woodpecker.\" The line keeps the hedges \"often\", \"sometimes\" and \"rarely\".",
+   "rests_on": [
+    "wp:Behaviour/p3/s3",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two of its toes point forwards and two backwards, which is good for clinging to upright surfaces.",
+   "key_sha256": "b4749489d1a3ba33af0f116fdfcde6900d87ea5febf3d20e1248209e519fa7a2",
+   "note": "The grounds say \"The first and […].\" Two forwards and two backwards matches.",
+   "rests_on": [
+    "wp:Description/p1/s14"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe, Africa, India and Myanmar (the book’s Burma) are filled whole, though the 1895 book has the bird in only a part of each. Kashmir is drawn as the state of Jammu and Kashmir. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "90b9faaa1d1449c154e5ea9dbe34934ead2ef50df252e580651a77f52e7fcce2",
+   "note": "The legend fills Europe, Africa, India and Myanmar from the book's words, and the book covers only part of each: \"greater part of Europe\", \"parts of Africa\", \"plains of India and Burma\", with Malabar and Tenasserim excluded. Kashmir is drawn as Jammu and Kashmir, and the \"Named in the book, not drawn\" list exists.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "range1",
+    "nest1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds mainly in the temperate parts of Europe and Asia. Most populations migrate, and spend the winter in tropical Africa, or in the south of Asia, from Iran as far as the Indian subcontinent; some in north-western Africa stay all year.",
+   "key_sha256": "60fc1f6a10a5d46d2f8ef0ab73b1503390bec8d71e0c1bd97e4999bea1b395f4",
+   "note": "The grounds say \"mainly breeds in […]\" and \"Most populations are […].\" The hedges \"mainly\", \"most\" and \"some\" are kept.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nominate subspecies breeds over all of Europe as far as the Urals, but not in Ireland or Iceland. Great Britain lost it as a breeding bird late in the 20th century; small numbers still pass through regularly on migration.",
+   "key_sha256": "62c1b543d401f2f0102fabbe957b8ccbcfab7e61c9214ff22c34ece07f855851",
+   "note": "The grounds say \"includes all of […].\" The line treats Britain separately and accurately.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is Europe’s only woodpecker that migrates over long distances. European birds winter in a wide belt of Africa below the Sahara, from Ethiopia in the east to Sierra Leone, Gambia and Senegal in the west.",
+   "key_sha256": "1b57216d7dccc5c51a9ef0f11eabc78e2d9408af68314cf1a5066417bb030b42",
+   "note": "The grounds say \"the only European […]\" and \"south of the […].\" The line matches both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole world is thought to hold up to fifteen million of these birds, and they are spread over a very wide range.",
+   "key_sha256": "537588e939a2cf6fb55920e30c4ec59ffe4f0e2da0b18a8647df5d70d365e1d8",
+   "note": "The source says 'a world population […]'. The line's 'thought to hold up to' keeps both the estimate and the 'up to'.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their numbers may be falling somewhat, but not fast enough to move the bird into a more threatened category.",
+   "key_sha256": "1c75e1f26861352837d4702a4b7d7091a420e6191a5edd50f7a0d6c054583a73",
+   "note": "The source says 'may be decreasing […]'. The line keeps both the 'may' and 'to a certain extent'.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Modern farming is bad for such birds: hedges, single trees and patches of forest are taken away, and more pesticide and fertiliser is used.",
+   "key_sha256": "8e1237720941a21cbf7b093638aaf3661ab5a86dd4241f6af79e2ed6e575b702",
+   "note": "The source names 'removal of hedges […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Behaviour/p2/s9"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Switzerland, where its numbers have fallen too, the bird has responded well to help such as nest boxes put up in suitable habitats.",
+   "key_sha256": "51fb8994662e94c8ec1f9eed4078e2b8b54dcb0b63331a907b68ae20710270ef",
+   "note": "The source says 'In Switzerland, the […]'. The line matches.",
+   "rests_on": [
+    "wp:Status/p1/s8"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People once used this bird as a charm to win back a lover who had strayed: it was tied to a string and whirled round.",
+   "key_sha256": "a69fbc7c90127aea6c7ade58a1db7c1e133d45588a4ea8dc6cf08d3eb9a04d32",
+   "note": "The source says 'used as a […]'. The line's 'once' matches the past tense.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looking for a safe hole that predators cannot reach, a wryneck sometimes throws out whoever lives there already, eggs and nestlings too.",
+   "key_sha256": "a4115f2203aa806a5cd017085190ab698bed535e1e65e9c52748db0de41cf038",
+   "note": "The source says 'In its search […]'. The line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes a wryneck plays dead: it hangs limp, with its eyes shut.",
+   "key_sha256": "4560ed12a205e5f3ef79ab596ff7884132d1e8abe323ac8586a7b6d644f1a5a7",
+   "note": "The source says 'sometimes feigns death […]'. The line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s7"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first record of the English word “wryneck” is from 1585; it speaks of that same twisting.",
+   "key_sha256": "ff61189bc8a3d679ecd8ec051343f1c292a25ec7a075f77ad3edd3c256111ebe",
+   "note": "The source says 'The English \"wryneck […]'. The line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book, headed “The Common Wryneck”, also takes the name from the bird’s habit of twisting its head round.",
+   "key_sha256": "dcef5c7af47c187c62d70e188c1cbcfb6da81dcf97f93701893026c170da8c2c",
+   "note": "The book is Blanford's Fauna of British India, 1895, headed 'The Common Wryneck', and says 'The name is derived from a habit it has of twisting its head round'. The kind of source and the year are right.",
+   "rests_on": [
+    "H:s",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jynx, the genus name, is taken from iunx, which was this bird’s name in Ancient Greek. Torquilla is Medieval Latin, made from torquere, “to twist”, for the odd, snake-like way the head moves.",
+   "key_sha256": "2ac1f8e6a62f458a959224ec92dc8df85e6b841e0376f2b905a1ddf417060078",
+   "note": "The source says 'Jynx is from […]' and 'torquilla is Medieval […]'. The line matches both.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s1",
+    "wp:Taxonomy_and_etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the woodpecker family and is also called the northern wryneck. The one other wryneck species, the red-throated wryneck, lives all year in Africa south of the Sahara.",
+   "key_sha256": "aa44938c661239a23364c85399a765d8352fb8d9a969ae140211cf7193bca97c",
+   "note": "The grounds say \"Eurasian wryneck or […]\" and that the red-throated wryneck is \"resident in sub […]\". The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_etymology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle with its wings spread stands for “beetles”. “Ants” is an 1895 book’s word; “beetles” is Wikipedia’s.",
+   "key_sha256": "7a359bf9ba039e1de9573b49e80705644116c0cfcabce7ac4a635f12eecf99f9",
+   "note": "The beetle picture is described as a beetle \"with wings spread out\" that \"looks like an Egyptian scarab\". \"Chiefly ants\" is the 1895 book's word, and \"beetles\" stands in Wikipedia's diet sentence.",
+   "rests_on": [
+    "food1",
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “extending south to Madras (Jerdon) and Belgaum (Butler), and in Burma to Pegu (Oates) and Karennee”, and the map does not draw it: limits (“south to”, “to”): the book says how far south the bird goes in India and in Burma.",
+   "key_sha256": "41d104c2b8a8b8126eae4d340fffa110d6193e3d772f5f8bde5647e5c19077aa",
+   "note": "The words \"extending south to Madras … and in Burma to Pegu … and Karennee\" are limits of the winter range in India and Burma, so leaving them undrawn is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Not recorded from the Malabar coast, Ceylon, nor Tenasserim”, and the map does not draw it: the book says the bird was not recorded there; the Malabar coast and Tenasserim lie inside the filled India and Myanmar, and no area of the map’s set has either name.",
+   "key_sha256": "0fc041d8caee3cf76621f55d4a258033824beec4e2e1eda8a51390f763fa5d94",
+   "note": "The book says \"Not recorded from the Malabar coast, Ceylon, nor Tenasserim\", so nothing is filled. The note's remarks on the Malabar coast and Tenasserim lying within India and Myanmar do not go beyond what the map shows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Gilgit”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "f40e1a3a99968b71fcc0e238e1b66549ff6dc2bbe73895639f07fa844b00ad3c",
+   "note": "\"Found in summer in Kashmir and Gilgit\": Gilgit is named, but by the note no area of the set bears that name. The set's list is not among these grounds, so I take that claim as given.",
+   "rests_on": [
+    "summer"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Northern Asia”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "c5c5cdb385d03e32f9bb3fd2fb331fba0866381cb90738cd43daca8a859ffc94",
+   "note": "\"Northern Asia\" is a part of a continent told by a direction, and it is not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1895; Algeria, Morocco and Japan are added, and Ireland and Iceland left plain, for sentences of Wikipedia’s. Africa is filled whole, though the lines below speak only of tropical Africa, a belt below the Sahara, and the north-west. Great Britain stays filled, though the second line below says it was lost there as a breeding bird. Iran, named below, is not drawn.",
+   "key_sha256": "ec0ef9f4cb12807cf11a527c55808e56c7c3f25f273d0c5163d96415586a5122",
+   "note": "The map lists Algeria and Morocco (resident), Japan (\"inhabit\") and \"Not here: Ireland, Iceland\", all from Wikipedia. Africa is filled under Winters while the lines speak of tropical Africa, the belt south of the Sahara and the north-west. The United Kingdom lies inside the filled Europe, and Iran is not drawn, as the note says.",
+   "rests_on": [
+    "nest2",
+    "range2",
+    "nest1",
+    "habitat1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “The eggs are laid in Europe about May”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3bc6bc4054d6ed850d60ff13ee332325f33a34df332d4ab111a7f4dab1afa069",
+   "note": "\"The eggs are laid in Europe about May\" says the bird nests in Europe, so Breeds is right. Filling Europe whole is no fault under the rule, though the book means only part of it.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” (a subregion of the map’s set; it holds: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan) is filled whole and listed under “Lives”, for these words of the book: “Central and Northern Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8ad8f06f1185d310fab18d1f4df3182f2d5c4140ee2a04e96a23c36198ff79e2",
+   "note": "\"found in summer throughout … Central and Northern Asia\" says the bird is found there, so Lives is right. The book's Central Asia is likely wider than the five states the map holds, but the area holds no land that the book's words leave out.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jammu and Kashmir” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “found it nesting in Kashmir”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0cd02b1eb8f59b6f2f6bac4af990732ed828763ba69966d205d2f429b85a41e4",
+   "note": "\"have found it nesting in Kashmir\": Kashmir is a shorter name for the area, and nesting carries Breeds. The book means only part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “A winter vistor to the plains of India and Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ab8b9484de7a342d57d18300670cc4f5a9fb069d3d1175e4fc69b507c7aadbe6",
+   "note": "\"A winter vistor to the plains of India\" names India as a wintering place. It means only the plains, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “A winter vistor to the plains of India and Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "675401538094032a393df8db2ef6bac2df92a66e5f0ca5dae35ed3b3043369fd",
+   "note": "\"A winter vistor to the plains of India and Burma\": Burma is the older name of Myanmar, and the book says the bird winters there. It means only the plains, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Winters”, for these words of the book: “in winter in parts of Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0862b6a6112eb33b0c4137dd4949b195cd52c22e9dd1370b3ec476aad0badb30",
+   "note": "\"in winter in parts of Africa\" names Africa as a wintering place. The book means only parts of it, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Algeria” and “Morocco” are filled and listed under “All year”, for these words of Wikipedia’s: “Algeria and Morocco”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "87040c97194f4afef924f529286143ae1f16f7ab6f4fb3b9d6ab98acdbf37a86",
+   "note": "\"J. t. mauretanica ... is resident in […]\": resident means it stays all year. The hedge \"possibly\" belongs only to the Balearic Islands […] Sicily.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "13cbc1ab5c79545c056e30156fe52c03f065d9d7018ef30da5b57d4f7532bae5",
+   "note": "\"Eurasian wrynecks also inhabit ... Japan\" carries Lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Ireland” and “Iceland” are left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Ireland, and Iceland”.",
+   "key_sha256": "3d430e220c0bb5fd6e3c509f7ed437c96f7425672aa0f96ab30e1e847335bfb9",
+   "note": "The sentence leaves Ireland and Iceland out of \"the breeding range […]\" only. It does not say the bird is missing there altogether, so \"Not here\" may claim more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "912b587712ff3b5852e7a4b61c8009bd479cb49d579e4314321a297a2a2b3c73",
+   "note": "The sentence gives \"least concern\" with no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "104b7138c1cee22bf40d3053a3220e75b90a96770b827329508fdfefa55f54df",
+   "note": "\"may be decreasing ... not at such […]\" names no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c040fbdd077cc8908737981088d1e248c89b3e6b5f62de83ef6070c07b7a491f",
+   "note": "Schedule 1 of […] are not Red List statuses.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The head that twists round",
+   "key_sha256": "e33740ec69d4b83286720a108f129ddc5859e8cd54f57c8794964958884a5a9b",
+   "note": "The grounds say the bird can \"turn their heads […]\" and that the neck \"twists in all directions\". The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2",
+    "wp:Behaviour/p1/s6",
+    "cap21"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "e9bdc8b514d1786bac328a92cb972b1bf13d014aad9815efe4a2245fadef69fa",
+   "note": "Wikidata gives \"wingspan: 26 centimetre\", and \"Wings spread\" names a wingspan correctly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "bc6dfc486dc0dd67a4ec211c14024eb335f0810e44ebc2b4940271ba3f0e050e",
+   "note": "The 26 cm figure comes from Wikidata's item Q25678 (\"wingspan: 26 centimetre\"), so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the subspecies tschusii: 26–50 g.",
+   "key_sha256": "b8bc6a19c188ecb40565a1ab59a9dad1ca4602cdcc0a7ee49c97f0c4e7f15291",
+   "note": "The sentence says \"subspecies Jynx torquilla […]\", the same figure and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "b3d27efcbf7a038d8102737989a33373f62d7a1f9c5c2b57c3c7a15f294fc868",
+   "note": "The sentence says \"16–18 cm […]\", so \"Its length\" fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "fd17b02ca58788fba3fba3bd4588c323b1371172186f29aa137adaebf4889c3a",
+   "note": "Wikidata's \"wingspan: 26 centimetre\" is what \"Its wings, spread\" names.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2fcd9d1af3b3dbb1042af57624666550fdf7290f4f50452d63ae5d40f9668b9b",
+   "note": "Under the title stand length, wingspan, weight, body shape and plumage (\"upperparts are barred […]…\", \"underparts are creamy white…\"). All are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "89b68cec59abb69f363c79770322f7242c53f8afceb9e13b6aab512f3ea0e283",
+   "note": "Wikidata's item says \"egg incubation period: 13 day\", so the 13 days is indeed what Wikidata has.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "3b59fc3fcca350c4c8121dee0a390324a49a137a4a9947afc63d20bd5ce3acfe",
+   "note": "Under the title stand the mutual display, the calls (\"quee-quee…\", alarm \"tuck\"s, \"peculiar plaintive call\") and clinging to trunks. The toe arrangement is given as \"a good arrangement […]\", so it ties to behaviour, and the title claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "voice1",
+    "wp:Behaviour/p3/s3",
+    "habitat3",
+    "wp:Description/p1/s14"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In summer it also prefers the drier places, and it avoids ground that is wet.",
+   "key_sha256": "f1117a41892cd0dd4421c84b07aa7be7f00eadbfe389719213ea5c8b8980db1b",
+   "note": "The ground says \"During the summer ... it prefers drier […]\", and the line says no more than that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe, Africa, India and Myanmar (the book’s Burma) are filled whole, though the 1895 book has the bird in only a part of each. Kashmir is drawn as the state of Jammu and Kashmir. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "aace598514c5839311de684f2d64055c1044faccc9ef1964287a68db7552c1d3",
+   "note": "The book has the bird in only part of each area (\"greater part of Europe\", \"parts of Africa\", \"plains of India and Burma\"), and the breeding is in \"Kashmir\". The map's \"Named in the book, not drawn\" list carries the undrawn places (Madras, Belgaum, Pegu, Karennee, Malabar, Ceylon, Tenasserim, Gilgit, Northern Asia); Gilgit is not in the given grounds, but this does not touch the line.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "range1",
+    "nest1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1895; Algeria, Morocco, Pakistan and Japan are added for sentences of Wikipedia’s. Africa is filled whole, though the lines below speak only of tropical Africa, a belt below the Sahara, and the north-west. Great Britain, Ireland and Iceland stay filled with Europe, though the second line below has the bird breed in none of them now. Iran, named below, is not drawn.",
+   "key_sha256": "e79b6d7c9e35521bef5e9040505fdb233271225961081af7eb3724ad171c518a",
+   "note": "The Wikipedia lines speak only of \"tropical Africa\", a belt \"south of the Sahara\" and \"northwestern Africa\", and say the nominate breeds in all of Europe \"except Great Britain […]...), Ireland, and Iceland\". Iran is named in the wintering sentence and does not appear among the map's areas.",
+   "rests_on": [
+    "nest2",
+    "range2",
+    "nest1",
+    "habitat1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "aeb4118ad9faf27a442bbe251d865eaf247ad098f68b9916d57364969f6d5e0e",
+   "note": "The sentence says \"J. t. himalayana […]\" with no hedge. A subspecies of the bird breeding there is still the bird breeding there, so it carries the Breeds fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  }
+ ]
+}

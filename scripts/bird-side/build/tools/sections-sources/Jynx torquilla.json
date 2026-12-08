@@ -1,0 +1,26 @@
+{
+ "bird": "Jynx torquilla",
+ "files": {
+  "sections/wikipedia/Eurasian_wryneck.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_wryneck",
+   "fetched": "2026-12-06T15:53:53Z",
+   "bytes": 232349,
+   "sha256": "cd112dccfff5ae906e2ecdcd8f65448cf3a704c92ae1c0cc5014db6577a5311f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25678.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25678.json",
+   "fetched": "2026-12-05T05:45:35Z",
+   "bytes": 202045,
+   "sha256": "03f3a3286296fb0b925e8cc8944e87d77e4962fc64b989b9734fb1dd19b1ab82",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25678.html": {
+   "url": "https://www.wikidata.org/wiki/Q25678",
+   "fetched": "2026-12-06T15:54:04Z",
+   "bytes": 716306,
+   "sha256": "8ecaf426caa21dbe0841eb3c30564a904b4202d8a0df337581c0c5b0beee6d76",
+   "licence": "CC0 1.0"
+  }
+ }
+}

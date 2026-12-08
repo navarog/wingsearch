@@ -1027,6 +1027,69 @@
    "rests_on": [
     "wp:Distribution_and_habitat/p3/s2"
    ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The fills are a book’s of 1899; a sentence of Wikipedia’s adds Spain, as its main part, and, as one area, eastern Asia. The main part of Spain and Scotland are each filled whole, where the first line below names northern Spain and the south-east of Scotland, and eastern Asia whole, where that line takes the bird only from the Altai Mountains to northern Japan and the north and west of China. Western Russia, named there, is not drawn.",
+   "key_sha256": "71580768cb9dc412a0a710f18273472da2820b5005119f719b15d7bd24bcf4be",
+   "note": "The map's list (England, Wales, Scotland, Western Europe, Italy, Greece from the 1899 book; Spain (main part) and Eastern Asia added) fits the note, whose Spain and Eastern Asia additions rest on Wikipedia's \"from northern Spain […]\". The note itself says the fills are wider than those words, and western Russia is indeed not among the fills.",
+   "rests_on": [
+    "nest1",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book says less: suitable parts of Wales, Southern Italy. Italy is drawn as its main part. Spain is not filled for the book, which has the bird there only at three towns, and Central Europe, which the book names too, is not drawn by itself.",
+   "key_sha256": "2f0276eb7e4b28d7082946da852d3635ae153d6721b60ffcbea942523c73c4e9",
+   "note": "The book says \"suitable parts of Wales\" and \"rare in Southern Italy\", and both are filled whole. It has Spain only at \"Granáda and Córdova … Santander\", and the Spain fill comes from Wikipedia's \"northern Spain\". \"Central … Europe\" stands in the book but no Central Europe area is drawn, so the line holds.",
+   "rests_on": [
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The fills are a book’s of 1899; a sentence of Wikipedia’s adds Spain, as its main part, and, as one area, eastern Asia. The main part of Spain and Scotland are each filled whole, where the first line below names northern Spain and the south-east of Scotland, and eastern Asia whole, where that line takes the bird only from the Altai Mountains to northern Japan and the north and west of China. Western Russia, named there, is not drawn.",
+   "key_sha256": "3e6beb27cafe13d8d253e532947a6602e8883ab68be029ba2d25918eada27ea4",
+   "note": "The fills are from Saunders 1899. Wikipedia's sentence adds \"northern Spain\" and \"eastern Asia from […]\" and names \"south-eastern Scotland\" and \"western Russia\". The map draws Spain (main part), Scotland and Eastern Asia whole and leaves western Russia undrawn.",
+   "rests_on": [
+    "nest1",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Poecile palustris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is rare in Southern Italy and Greece”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "82090b29f40ee5f6e3b8528659e5df4348c22ec534d9b01cc23e19adfbb21ecb",
+   "note": "The book's \"it is rare in Southern Italy\" says the bird is found there, rare but not a straggler, and \"Italy\" names the area, so Lives is carried. The book means only the southern part, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
   }
  ]
 }

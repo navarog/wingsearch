@@ -1,0 +1,26 @@
+{
+ "bird": "Xanthocephalus xanthocephalus",
+ "files": {
+  "sections/wikipedia/Yellow-headed_blackbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Yellow-headed_blackbird",
+   "fetched": "2026-12-06T15:47:44Z",
+   "bytes": 263134,
+   "sha256": "3eaf90b80b776374dab2835dd95c6658fe6f3b35dd134684057e7b480b256e4b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q527750.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q527750.json",
+   "fetched": "2026-12-05T02:49:23Z",
+   "bytes": 151834,
+   "sha256": "01265a7d3d1543aee4c9cc923894e9d43a926c737d22cbf7f50813dc6ecebcc0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q527750.html": {
+   "url": "https://www.wikidata.org/wiki/Q527750",
+   "fetched": "2026-12-06T15:47:54Z",
+   "bytes": 557077,
+   "sha256": "f587b6fbe06b784de9de60629736bb58e3c9b2c9f5e3fae9a6af6b150ddf4686",
+   "licence": "CC0 1.0"
+  }
+ }
+}

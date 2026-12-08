@@ -1,0 +1,35 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "carolinen'sis (straight upright apostrophe as stress mark)",
+     "picture_has": "carolinen′sis (slanting stress mark, a prime-like stroke after the syllable)",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark stands at the same place as in the words; only its form differs (print: slanting stroke like a prime; words: straight apostrophe). Everything else agrees. The English name is set in capitals and small capitals (large C, C), which agrees with the capitals of the words.",
+   "words": "P. carolinen'sis. (Lat. of Carolina.) Carolina Chickadee.",
+   "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nesting like P. atricapillus; eggs similar, rather smaller."
+  },
+  "smaller-1": {
+   "same": true,
+   "note": "In 'smaller' the m is broken or worn and looks like 'ın' (a stroke and an n); it reads as m.",
+   "words": "Averaging smaller than P. atricapillus, with relatively as well as absolutely shorter tail, which is rather shorter than wings; wings and tail very little edged with whitish."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length about 4.50"
+  },
+  "range-1": {
+   "same": true,
+   "words": "S. Atlantic and Gulf States; N. to New Jersey, Illinois, and Missouri."
+  }
+ }
+}

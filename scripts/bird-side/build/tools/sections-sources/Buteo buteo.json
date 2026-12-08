@@ -1,0 +1,26 @@
+{
+ "bird": "Buteo buteo",
+ "files": {
+  "sections/wikipedia/Common_buzzard.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_buzzard",
+   "fetched": "2026-12-06T16:57:45Z",
+   "bytes": 867396,
+   "sha256": "d2567ad12125dbb60ec896a3fd37b2c195943d3ba61a70ab7116e73e562fba69",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25385.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25385.json",
+   "fetched": "2026-12-05T02:50:35Z",
+   "bytes": 215228,
+   "sha256": "d5c46cb210a45408742840d297a40f301c8414cb40bdb9ba6569496f8ffbe6f9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25385.html": {
+   "url": "https://www.wikidata.org/wiki/Q25385",
+   "fetched": "2026-12-06T16:58:11Z",
+   "bytes": 758003,
+   "sha256": "3aaf32498adb347e625f6d72b2e118d84c3eb89366b423ea0856c92459d4a910",
+   "licence": "CC0 1.0"
+  }
+ }
+}

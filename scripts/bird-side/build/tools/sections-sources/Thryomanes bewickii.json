@@ -1,0 +1,26 @@
+{
+ "bird": "Thryomanes bewickii",
+ "files": {
+  "sections/wikipedia/Bewick%27s_wren.html": {
+   "url": "https://en.wikipedia.org/wiki/Bewick%27s_wren",
+   "fetched": "2026-12-06T15:52:56Z",
+   "bytes": 286927,
+   "sha256": "f6be4062e682aa22b507f6a20a7a67cbcc9f8dacb13b07e171c55e6cef45ed89",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q997457.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q997457.json",
+   "fetched": "2026-12-05T02:37:05Z",
+   "bytes": 123156,
+   "sha256": "20df690a9eaed6fb5a076d4315c4739bb1fa85687b5b9b66a865cf57f1743169",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q997457.html": {
+   "url": "https://www.wikidata.org/wiki/Q997457",
+   "fetched": "2026-12-06T15:53:06Z",
+   "bytes": 454814,
+   "sha256": "c0b6f6df26a3051008268512a7e8d25da13d35e5362494a5f007118a9ba9116a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

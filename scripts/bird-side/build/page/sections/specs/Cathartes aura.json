@@ -1,0 +1,902 @@
+{
+ "bird": "Cathartes aura",
+ "slug": "turkey-vulture",
+ "name": "Turkey Vulture",
+ "sources": {
+  "wikipedia": "Turkey_vulture",
+  "wikidata": "Q245181"
+ },
+ "why": [
+  "The lead is the nose: Wikipedia has the bird find carrion by smell, which few birds can do, and has other vultures follow it to a carcass. A child remembers a bird that smells its dinner from the air.",
+  "Where the sources give numbers they are drawn: the length beside the spread wings of the 1903 book on one ruler, the clutch with the book’s words under it, and the two oldest birds on record on a ruler of years. Food has no pictures, since the build holds none of carrion. The map is the 1903 book’s, with the southern United States marked “All year” from Wikipedia; Mexico and Central America are left plain, since no source names a land there that a second reader would take."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Food found by smell",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This vulture is a scavenger. Nearly all it eats is carrion: dead animals, which it finds with sharp eyes and by smell.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p3/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Few birds can find food by smell. This one often flies low over the ground and picks up the scent of a gas that dead animals give off when they begin to decay.",
+      "on": [
+       "wp:Feeding/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The part of its brain that handles smells is especially large, compared with other animals’.",
+      "on": [
+       "wp:Feeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its sharp sense of smell lets it search for carrion even under the leafy roof of a forest.",
+      "on": [
+       "wp:Feeding/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Condors, king vultures and black vultures cannot smell carrion from far away. They follow the turkey vulture to a carcass.",
+      "on": [
+       "wp:Feeding/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "62–81",
+        "unit": "cm",
+        "as": "62–81 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "1.5–2",
+        "unit": "m",
+        "as": "1.5–2 m",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "0.8–2.41",
+        "unit": "kg",
+        "as": "0.8 to 2.41 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its wings spread, in a 1903 book",
+        "stat": {
+         "id": "span-book",
+         "number": "extent"
+        },
+        "kind": "span"
+       }
+      ],
+      "note": "The book’s measure is “about 6 feet”; this page turns it into centimetres."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird’s head is small for its body, red, and has few feathers or none. The beak is rather short, hooked and ivory-coloured; most body feathers are brownish-black.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book gives the head as red, “from livid crimson to pale carmine”, the bill as dead white and the feet as flesh-coloured.",
+      "on": [
+       "look"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The head of a young bird is gray, and the tip of its beak black. As it grows up, these turn to the adult’s colours.",
+      "on": [
+       "wp:Description/p2/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Most often it lives in fairly open land with woodland beside it. The woods matter for nesting and for roosting.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In North America it generally keeps away from closed forest, where taking off may be hard. Often it tends to favour hills and low mountains, where getting into the air takes less effort.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main food is carrion of many kinds, from shrews and mice up to big grazing animals. It prefers animals that died recently and avoids rotten carcasses.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is often seen by roadsides, eating animals killed on the road, and near water, eating fish that washed up.",
+      "on": [
+       "wp:Feeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It rarely, if ever, kills an animal itself. It may, rarely, eat plants too, such as pumpkin, grapes, juniper and coconut, and live frogs or insects.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "Alone, it is unable to tear the tough hide of a large animal. At a carcass the king vulture and the condors drive it off and cut the skin open first; that lets the weaker-billed turkey vulture get at the food.",
+      "on": [
+       "wp:Feeding/p5/s2",
+       "wp:Feeding/p5/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "generally lay two eggs",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "commonly 2, sometimes 1, rarely 3",
+         "to": "commonly 2, sometimes 1, rarely 3"
+        }
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "30–40",
+        "unit": "days",
+        "as": "30 to 40 days",
+        "on": [
+         "wp:Breeding/p2/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks of parents’ care",
+       "stat": {
+        "id": "care",
+        "fig": "10–11",
+        "unit": "weeks",
+        "as": "10 to 11 weeks",
+        "on": [
+         "wp:Breeding/p2/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds little or no nest: the eggs lie on a bare surface, generally in a sheltered spot such as a cave, a cliff, a crack in the rock, a burrow, a hollow tree or a thicket.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book finds the nests ordinarily on or near the ground, in hollow stumps or logs, generally in communities; sometimes high up in hollows of dead tree-tops, or on rocky ledges.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are the colour of cream, spotted with lavender or brown round the larger end. An egg is 6.5–7.5 cm long and 4.4–5.3 cm wide.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chicks1",
+      "say": "The chicks hatch helpless. Both parents feed them with food they have swallowed and bring up again. Fledging comes at about 9 to 10 weeks, and family groups stay together until fall.",
+      "on": [
+       "wp:Breeding/p2/s7",
+       "wp:Breeding/p2/s8",
+       "wp:Breeding/p2/s11",
+       "wp:Breeding/p2/s12"
+      ]
+     },
+     "more": {
+      "id": "chicks1b",
+      "say": "A 1903 book says the nestlings are covered with whitish down.",
+      "on": [
+       "nestlings"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Turkey vultures roost in big groups; several hundred may roost together, sometimes with black vultures among them. By day they split up, and each looks for food on its own.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s1",
+       "wp:Ecology_and_behavior/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "At night it lets its body temperature drop by about 6 °C, to 34 °C.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is often seen standing with its wings spread wide, more often after a damp or rainy night. This is thought to dry the wings, warm the body and bake off bacteria.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s1",
+       "wp:Ecology_and_behavior/p2/s2",
+       "wp:Ecology_and_behavior/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It beats its wings very seldom and uses rising thermals to stay in the air. When it soars, its wings form a shallow V, and it often tips from one side to the other.",
+      "on": [
+       "wp:Ecology_and_behavior/p4/s3",
+       "wp:Ecology_and_behavior/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It has no syrinx, the voice organ of birds. So the only sounds it can make are hisses and grunts.",
+      "on": [
+       "wp:Description/p6/s2",
+       "wp:lead/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "U. S.",
+       "to": "U. S."
+      }
+     },
+     {
+      "area": "CAN",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "British provinces",
+       "to": "British provinces"
+      }
+     },
+     {
+      "area": "con-south-america",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range",
+       "from": "S. through Central and S. Am.",
+       "to": "S. through Central and S. Am."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range",
+       "from": "S. through Central",
+       "to": "S. through Central"
+      },
+      "why": "the book means Central America, named as a whole; it names no land of that region one by one"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "N. in Saskatchewan to about 55°",
+       "to": "N. in Saskatchewan to about 55°"
+      },
+      "why": "a limit (“N. … to about 55°”): how far north the book has the bird; Saskatchewan lies inside Canada, which is filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "resident N. to about 40° on the Atlantic side",
+       "to": "a few degrees farther on Pacific coast"
+      },
+      "why": "limits told by a latitude and by two coasts; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "casual in New England",
+       "to": "casual in New England"
+      },
+      "why": "the book has it there only casually, as a straggler; no area of the map’s set has that name, and the land lies inside the filled United States"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States without Alaska and Hawaii, and Canada, are filled whole for the book’s “U. S.” and “British provinces”, though the book has the bird north only to about 55° in Saskatchewan. Central America, which the book names only as a whole, is not filled, nor is Mexico, which it does not name.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-region-south",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "southern United States"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1903; the southern United States is marked “All year” for a sentence of Wikipedia’s. The first line below runs the range from the south of Canada to Cape Horn; the map fills Canada whole, and leaves plain both Mexico, which the book does not name, and Central America, which it names only as a whole.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "No other New World vulture is so widespread. It lives from the south of Canada all the way to Cape Horn, at the southern tip of South America.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The southern United States has it all year round. Birds of the north may migrate, even as far as South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book has it resident north to about 40° on the Atlantic side and a few degrees farther on the Pacific coast; beyond that it migrates, “being starved out in winter”.",
+      "on": [
+       "range"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds in the world, an estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "18,000,000",
+        "unit": "birds",
+        "as": "18,000,000 individuals",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers appear to be holding steady. One danger is lead: a vulture that eats meat of an animal shot by hunters can swallow lead pellets with it, and the lead poisons the bird.",
+      "on": [
+       "wp:Relationship_with_humans/p3/s4",
+       "wp:Relationship_with_humans/p2/s2",
+       "wp:Relationship_with_humans/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Laws protect it in the United States, Canada and Mexico. In the United States nobody may take, kill or keep one, or its eggs or feathers, without a permit.",
+      "on": [
+       "wp:Relationship_with_humans/p3/s1",
+       "wp:Relationship_with_humans/p3/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Oldest wild bird on record, at least",
+        "stat": {
+         "id": "old-wild",
+         "fig": "23",
+         "unit": "years",
+         "as": "at least 23 years",
+         "on": [
+          "wp:Description/p4/s1"
+         ]
+        }
+       },
+       {
+        "label": "Lord Richard, a captive male, in 2025",
+        "other": true,
+        "stat": {
+         "id": "old-captive",
+         "fig": "51",
+         "unit": "years",
+         "as": "51 years",
+         "on": [
+          "wp:Description/p3/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The wild bird got its band in 1997 and was sighted once more in 2019, both times in California: at least 23 years and 4 months old."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "To cool off, it often lets its droppings run onto its own legs: as the water in them dries away, the legs cool. White streaks stay behind.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s5",
+       "wp:Ecology_and_behavior/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its main defence is to throw up half-digested meat. The stuff smells foul, and that puts off most animals that come to rob a vulture’s nest.",
+      "on": [
+       "wp:Ecology_and_behavior/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book tells of a curious habit of “playing possum”: wounded and caught, this vulture shams death, very well and often for a long time.",
+      "on": [
+       "possum"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A threatened adult at a nest may also pretend to be dead; or it may flee, or throw up on whoever disturbs it.",
+      "on": [
+       "wp:Breeding/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its English name comes from a likeness: the grown bird’s dark feathers and red, bald head recall a male wild turkey.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Some North Americans call it “turkey buzzard” or just “buzzard”. In the Old World the name belongs instead to the genus Buteo and its members.",
+      "on": [
+       "wp:Names/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "“John crow” and “carrion crow” are names for it in some Caribbean areas.",
+      "on": [
+       "wp:Names/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Carl Linnaeus was the first to describe it formally, in 1758. He named it Vultur aura.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "A 1903 book explains its genus name, Cathartes, as “kathartes, a purifier”.",
+      "on": [
+       "H:g"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Male and female look the same in feathers and colour, and are of similar size.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long; the look has three lines already"
+  },
+  {
+   "say": "Where the range ends in the north the birds are bigger on average than in the tropical Americas. In Florida, 124 birds averaged 2 kg; in Venezuela, groups of 65 and of 130 birds averaged 1.22 kg and 1.45 kg.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page ran long; a ruler of these weights would end at 10 kg and show slivers, so they would have stood in a line"
+  },
+  {
+   "say": "The evidence points to farmland as a key habitat, mainly pasture and other lightly worked land, where it finds food and roosts.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ],
+   "why": "the page ran long; Habitat keeps the open land beside woods and the hills"
+  },
+  {
+   "say": "Towns see it regularly overhead, mostly outside the breeding season.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s7"
+   ],
+   "why": "the page ran long; Habitat keeps two lines"
+  },
+  {
+   "say": "It can also get used to tropical and subtropical forest, shrubland, desert, wetland and foothills.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "a list of habitats; the lines of Habitat say what it prefers"
+  },
+  {
+   "say": "On the Pacific coast it also scavenges dead sea animals.",
+   "on": [
+    "wp:Feeding/p3/s3"
+   ],
+   "why": "the page ran long; the line on roadsides and washed-up fish stands"
+  },
+  {
+   "say": "In Peru turkey vultures were seen to win 56 in 100 of their contests with black vultures.",
+   "on": [
+    "wp:Feeding/p5/s6"
+   ],
+   "why": "one count from one country, with a guess at the reason; the paragraph on who gives way to whom is long, and Food keeps the king vulture and the condors"
+  },
+  {
+   "say": "Breeding starts in March in the south of the United States, and later farther north, where it runs into August.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "A 1903 book has the eggs laid from the middle of February in the far south to June in the highest latitudes the bird visits.",
+   "on": [
+    "eggs"
+   ],
+   "why": "a month earlier than the article’s March; neither date is on the face, the difference is told in the doubts"
+  },
+  {
+   "say": "A 1903 book says the young are fed “with filth”, by regurgitation.",
+   "on": [
+    "young"
+   ],
+   "why": "the line on the chicks says the same from the article in plainer words"
+  },
+  {
+   "say": "In courtship several birds gather in a circle and hop round its edge with wings partly spread.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "a fourth fun fact; Fun facts has three, and Behaviour four tiles"
+  },
+  {
+   "say": "On the ground it is awkward: it walks with clumsy hops and needs a great effort to take off.",
+   "on": [
+    "wp:Ecology_and_behavior/p4/s1",
+    "wp:Ecology_and_behavior/p4/s2"
+   ],
+   "why": "the page ran long; the line on its flight stands"
+  },
+  {
+   "say": "A 1903 book says of the turkey buzzards that they are noted for extraordinary powers of sailing flight.",
+   "on": [
+    "sailing"
+   ],
+   "why": "said of the genus, not of this bird alone; the article’s line on soaring stands"
+  },
+  {
+   "say": "It often roosts on dead, leafless trees, and also on towers that people have built.",
+   "on": [
+    "wp:Ecology_and_behavior/p1/s3"
+   ],
+   "why": "the page ran long; the roost has a line and a figure of the night under it"
+  },
+  {
+   "say": "The vomit also stings an attacker that gets it in the face or eyes.",
+   "on": [
+    "wp:Ecology_and_behavior/p3/s5"
+   ],
+   "why": "the page ran long; the fun fact on its defence stands without it"
+  },
+  {
+   "say": "It has few natural enemies. Great horned owls and eagles may take birds; raccoons and opossums may take eggs and nestlings.",
+   "on": [
+    "wp:Ecology_and_behavior/p3/s1",
+    "wp:Ecology_and_behavior/p3/s2"
+   ],
+   "why": "a list of animals; Behaviour has four tiles"
+  },
+  {
+   "say": "Its nostrils have no wall between them: looked at sideways, the beak can be seen through.",
+   "on": [
+    "wp:Description/p2/s7"
+   ],
+   "why": "a good detail, but Size and look has four tiles and Fun facts three"
+  },
+  {
+   "say": "Its feet are flat and rather weak, with blunt claws: poor at grasping.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In the wild its life is expected to run upward of 16 years; in captivity over 45 years is possible.",
+   "on": [
+    "wp:Ecology_and_behavior/p3/s7"
+   ],
+   "why": "the ruler shows the two oldest birds on record, which say more than a round figure"
+  },
+  {
+   "say": "Another captive bird, Nero, hatched in 1974 and lived to 47.",
+   "on": [
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s5"
+   ],
+   "why": "its sentence gives the age without the word “years”, so it cannot stand as a figure; Lord Richard’s age is on the ruler"
+  },
+  {
+   "say": "A 1903 book lists it under two names: Common Turkey Vulture and Turkey Buzzard.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the page ran long; the article’s line on “buzzard” stands"
+  },
+  {
+   "say": "The word “vulture” goes back to a Latin word for “tearer”.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "Its names has four tiles; and Food says that this vulture cannot tear a tough hide"
+  },
+  {
+   "say": "A ravine in Uruguay is named, in Spanish, for this crow-like bird: the Crows Ravine.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "a place name in one country; Its names is full"
+  },
+  {
+   "say": "Ranchers sometimes blame it for carrying hog cholera; yet the virus of that disease is destroyed on its way through the vulture’s gut.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s1",
+    "wp:Relationship_with_humans/p1/s2"
+   ],
+   "why": "needs a livestock disease explained; not for a child of ten"
+  },
+  {
+   "say": "Its droppings, like those of other vultures, can damage trees and even kill them.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s6"
+   ],
+   "why": "the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: Wikipedia’s 1.5–2 m stands on the face. The 1903 book’s “extent about 6 feet” (182.9 cm) lies inside it and stands on the ruler beside the length. Wikidata’s 1.981 m (its source is a magazine article) lies inside it too and is not shown; the card prints 170 cm, which is not shown either.",
+  "The ruler under the figures sets Wikipedia’s length beside the book’s wingspan: the article gives the wingspan in metres and the length in centimetres, a ruler has one unit, and the book’s measure is held in centimetres.",
+  "The length and the weight: Wikipedia’s 62–81 cm and 0.8 to 2.41 kg stand alone. The 1903 book’s “2¼–2½ feet” and “4–5 pounds” are no figures of the data (they stand inside quotations); both would lie inside Wikipedia’s spans, and they are not shown.",
+  "The clutch: the article and the 1903 book agree (two; sometimes one, rarely three). The figure is Wikipedia’s, the book’s words stand under it.",
+  "The egg’s size: Wikipedia’s centimetres are said in a line. The 1903 book’s “2.75 × 1.85 to 3.15 × 1.95” has no unit in the passage and is not shown.",
+  "When the eggs are laid: the 1903 book says from the middle of February on its country’s southern border to June in the highest latitudes; the article has the season begin in March in the south of the United States and run into August farther north. Neither is on the face (cut for length); both are among the candidates.",
+  "The nest: the article has no built nest, the eggs on a bare surface in a cave, a cliff, a hollow tree and the like; the 1903 book has nests on or near the ground in hollow stumps or logs, generally in communities, sometimes high in dead tree-tops or on ledges. Both are told, the book’s as the book’s. The card prints “cavity”.",
+  "Killing: one sentence of the article says it rarely, if ever, kills prey; another, under the heading on people, says flatly that it kills no living animal. The page keeps the hedged one.",
+  "Food pictures: none. Its main food is carrion, for which the build has no picture, and a picture of a side food (a frog, a beetle) would mislead.",
+  "The size of the range: the article’s sentence gives it with “km” where an area is meant; by its look a slip of the article’s, and not shown.",
+  "The map, the United States: the book’s “U. S.” fills the main part of the country, the United States without Alaska and Hawaii, as on every landed page that rests on this book; the book names Alaska by itself where it means it. A first build filled the whole country, by the guide’s rule for a land the set has twice, and the builder corrected it. The line under the legend says what is filled, and how far north the book has the bird (to about 55° in Saskatchewan).",
+  "The map, Canada: “British provinces” is read as an older name for Canada and fills it whole. The book’s limit in Saskatchewan (to about 55°) is not drawn; the province lies inside the fill.",
+  "The map, Central America and Mexico: both left plain, so that the map has a gap between the United States and South America which neither source has. Three ways were tried. The area of the map’s set named Central America, which holds Mexico, was filled for the book’s words on the range running south through Central and South America; the second reader doubted it (round 601: the book does not name Mexico). Then Mexico was filled for the article’s sentence on the coastal birds of Baja California; the second reader doubted it (round 602: the land is named in passing, in a sentence on food). Then the seven lands from Belize to Panama were filled one by one, as the guide says of a name that holds several areas; the second reader doubted all seven (round 603: the book names the region, not the lands). No sentence of the article names Central America, and its sentence on the whole range names the Americas, a fill of which the generator refuses over the book’s. The two lines at the map say what is left plain; a request for a ruling is written.",
+  "The map, “Lives”: the book says the bird breeds in most of its range and does not say in which part, so no land is marked “Breeds”. New England, where the book has it only casually, lies inside the filled main part of the United States and cannot be left plain: the set has no area of that name.",
+  "The map, the southern United States: marked “All year” for the article’s sentence that the bird is a permanent resident there (clause “named”: the map’s set has the group of states called the South, and the sentence’s words are read as that land). The book agrees in its own way: resident north to about 40° on the Atlantic side. Not added: the Caribbean (named only for what the bird is called there); Uruguay, Peru, Venezuela, Florida and California (all inside lands the book fills as “Lives”).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same and names no year; a second sentence says the bird has not met the bar for a threatened listing. Both are named in status_read, and the line on its numbers rests on the second.",
+  "Playing dead: the 1903 book tells it of a bird wounded and captured, the article of adults threatened at the nest. Both are told, the book’s as the book’s.",
+  "The oldest birds: the article gives the wild bird as at least 23 years and 4 months; the figure on the ruler is “at least 23 years”, as those words stand in the sentence, and the note under the ruler adds the months. Lord Richard’s 51 years is said as of 2025, and the row’s name keeps the year.",
+  "The lead: finding food by smell is taken as what the bird is known for. Its soaring flight and its red head, which gave it its name, stand under Behaviour, under Size and look and under Its names.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s), the wingspan (inside Wikipedia’s span) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Length: 60 statements; the cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Relationship_with_humans/p3/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Relationship_with_humans/p3/s4",
+   "why": "says the bird has not met the bar for a threatened listing and that its numbers seem stable: no other status, no year"
+  }
+ ]
+}

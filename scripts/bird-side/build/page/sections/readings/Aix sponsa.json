@@ -1,0 +1,878 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aix sponsa",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few kinds of duck perch in trees and nest in them. The wood duck is one of them, and that is where its name comes from.",
+   "key_sha256": "f988e03d05edc877ccda6fe4988f2013d8a87366dc6c6715481a689a7f5fc0d0",
+   "note": "'one of the […]' and 'get their name […]' carry 'Few kinds of duck perch in trees and nest in them' and the origin of the name.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its claws are sharp, for perching in trees. Most other ducks have no such claws.",
+   "key_sha256": "06bbb1b2a00b6818b2ec702b025b97887bec51a4a3ed2c248d6ccc539420c5fc",
+   "note": "'Unlike most other […]' carries both sentences.",
+   "rests_on": [
+    "wp:Reproduction/p1/s9"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ducklings leave the tree by jumping. One day after hatching they climb up to the nest hole and leap to the ground.",
+   "key_sha256": "9ef484e2cbe41450cdea976f42cb9f27cbb61dfc609dd94ddece8e9b9e74a49e",
+   "note": "'The day after […]' matches.",
+   "rests_on": [
+    "wp:Reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They can leap from heights of up to 50 feet. The chicks survive by coming down in water, or on something soft such as fallen leaves.",
+   "key_sha256": "aaba79ea8c08c3d6699fb96730957f68f4cc3b21dc7f526d9d39c9c06e0f21b9",
+   "note": "'as high as […]' is rightly 'up to 50 feet', and 'landing either in […]' matches.",
+   "rests_on": [
+    "wp:Reproduction/p4/s4"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book tells it this way: the young scramble out of the hollow tree and drop, or a parent carries them in its bill.",
+   "key_sha256": "07b6c326cf16b6d4ec720ba35fd088d22a7d8cdcb6c8482c6154b7a04dd86db6",
+   "note": "The year and kind of source (Coues, 1903 book) are right. But the book says the bird nests 'usually in hollows of trees', and 'the hollow tree' drops the hedge 'usually'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, typical adult: 47–54 cm",
+   "key_sha256": "ed066290194819054c5365637e99a4ff98c4c1293d6780c708307d395d52d474",
+   "note": "'A typical adult […] ... in length' matches the figure, the unit and the name.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, typical adult: 66–73 cm",
+   "key_sha256": "cc9ba1f998218024717f7a21b1f0e558f3a24684b06a31dab0053802e2ec0c47",
+   "note": "'wingspan of between […]' is said of a typical adult, so the figure and the name match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 454–862 g",
+   "key_sha256": "af07c26a5bab49a9c14dd24e013cae825fd7c6e3d8acdf49ebc12be965aacf5f",
+   "note": "'weight ranges from […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a middle-sized duck, about three-quarters as long as a grown mallard.",
+   "key_sha256": "162bc6621b5ed66c52172151798d8c9d7ae293ed23ace6860f6558c30e427f0a",
+   "note": "'medium-sized perching duck' and 'about three-quarters […]' carry the line, hedge kept.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male ranks among the most colourful waterfowl of North America. His feathers shine in many colours, his eyes are red, and a white flare runs down his neck.",
+   "key_sha256": "cbe0c669323852afdbb8cedabe5608ff903a196c86991105b52b731deab211a0",
+   "note": "'one of the […]' and 'multicolored iridescent plumage […]' carry the line, said of the adult male.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is less colourful. Round her eye is a white ring, and her throat is whitish. Both grown birds have a crest on the head.",
+   "key_sha256": "a84af55d4bb0bf941ed3f7c09bb23ffbe7601963c7d5c4b1d75564cfec60cf56",
+   "note": "Matches 'The female, less […]' and 'Both adults have […].'",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding places are creeks, ponds, marshes, shallow lakes and wooded swamps.",
+   "key_sha256": "2f268f6c043b078de3274dc9a810a6db279b6bb91150eb38d7935abbca0a20e0",
+   "note": "The habitat list matches 'wooded swamps, shallow […]'. Leaving out the regions is an omission, not a fault.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest above water is what wood ducks like best: there the young come down softly.",
+   "key_sha256": "90edc2cf75b9413d129991a6076ab52f2c77cff778aa961d9a63f556994255b0",
+   "note": "'Prefer nesting over […]' carries both 'like best' and 'the young come down softly'.",
+   "rests_on": [
+    "wp:Reproduction/p4/s7"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds by dabbling: it takes food at the surface and does not dive under. It also grazes on land.",
+   "key_sha256": "e1a8143b67909bf0d9d9b27e7b13e79a958ba08668301de412cb1a35193d964d",
+   "note": "Matches 'feed by dabbling […]'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can crush acorns after it has swallowed them, inside its gizzard.",
+   "key_sha256": "21e887db4876f99baeb7d73fff638a5f983a87726a6cd4ecb33689c72704df90",
+   "note": "Matches 'able to crush […]'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 28–37 days",
+   "key_sha256": "ccf17a55b601058765e3d05a793e404684f4713fdc668f155e97d13324d2b271",
+   "note": "'Incubation takes 28 […]' gives the same span and unit, and the label names incubation correctly.",
+   "rests_on": [
+    "wp:Reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is usually a hole in a tree close to water. Where nest boxes are put up in wetlands, wood ducks will use them.",
+   "key_sha256": "3884135dd50bed67f55155fb1d2f46896abea507caf9f5327fad6f8a67debfd1",
+   "note": "Keeps the hedge 'usually nest in […]' and matches 'will take advantage […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female lines the nest with soft things, feathers among them. Its height gives some protection against animals that hunt, such as hawks, owls and raccoons.",
+   "key_sha256": "af60b6f34d98f62d46e1995e3dad69cc61bceff3622bf64311d1f38b53b3d2b3",
+   "note": "Matches 'line their nests […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first eggs are typically laid between February and April. They are sat on for thirty days on average.",
+   "key_sha256": "86b2250c4d6da94051336099cf8802682edf14e2d62356c9c87104eddaabe3ae",
+   "note": "Keeps 'typically lay their […]' and 'incubated for an […]'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1",
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs as pale buff or creamy, smooth and elliptical.",
+   "key_sha256": "c260c82ed297b4988c967cd192c898e0bb720a103ed19a32117a05e6cc420dc5",
+   "note": "The ground is Coues, Key to North American Birds, 1903, a book, and it says 'pale buff or creamy color and the usual smooth shell and elliptical shape'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The morning after the eggs hatch, the hen goes off to feed and to see that all is safe for the chicks. When she decides that it is, she calls them out.",
+   "key_sha256": "c07756be3c6aef9c78a9a99b1d559d3c2a1319438f61245968f9ba443098106a",
+   "note": "Matches \"The morning after […]\" and \"When she decides […].\"",
+   "rests_on": [
+    "wp:Reproduction/p4/s2",
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mother calls the ducklings to her side and leads them to water. By that time they can swim and find food for themselves.",
+   "key_sha256": "645579cd3da1c4e63c8dbbd76ee637b10940873ea606b0df7ddbcda45bacffad",
+   "note": "Matches \"The mother calls […]\" and \"The ducklings can […].\"",
+   "rests_on": [
+    "wp:Reproduction/p4/s5",
+    "wp:Reproduction/p4/s6"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Animals that commonly eat wood ducks: raccoons, American mink, black rat snakes, American alligators, great horned owls, and both red and gray foxes.",
+   "key_sha256": "a45e50d59a5b4cbcc75ff6de2fa2884c5c3edbcdc87c817cea6df229b7baf0a1",
+   "note": "The same seven predators as \"commonly eaten by […],\" with the hedge \"commonly\" kept.",
+   "rests_on": [
+    "wp:Predation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled whole for the book’s “U. S.”, and marked “Breeds” because the book has the bird breeding nearly throughout its range. Three things the book names are not drawn: “Temperate North America”, the wintering “in the South”, and Europe, where it has the bird only casually.",
+   "key_sha256": "f614fb6e4e56961ba1d01ed89c3238ff44a486ecd825a940663a371776a72637",
+   "note": "The legend fills the United States as Breeds for \"especially U. S., breeding nearly throughout its range.\" The map lists exactly these three as \"Named in the book, not drawn\": Temperate North America, wintering chiefly in the South, and casually in Europe.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the east of the United States and along that country’s west coast, on Mexico’s west coast too, and in some nearby parts of southern Canada.",
+   "key_sha256": "0cf17ee0bec250dd61fd2a8556733c9f2fd7b7a14dec3baf1cf1a083f9aac84d",
+   "note": "Matches \"eastern United States […],\" with \"some\" kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In parts of the south of its range it stays the whole year. Birds of the north fly south for the winter, and spend it near the Atlantic coast, in the south of the United States.",
+   "key_sha256": "9b5a14a190a904bffe8070ca4957afd1c5ba8f081a377d4e5fa0ed6b879c5286",
+   "note": "Matches \"year-round residents […]\" and \"overwinter in the […].\"",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Pacific Flyway, 75% of them do not migrate.",
+   "key_sha256": "8bd97c5701875cdcfdb41003ed9b029e5567fdaf54fe251d42a1e3022115463a",
+   "note": "Matches \"75% of the […].\"",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the late 1800s wood ducks fell badly in number. They had lost much of their habitat, and they were hunted for the market: for meat, and for feathers that went on ladies’ hats in Europe.",
+   "key_sha256": "d80d95df88112bf27ec59f917cbb2b1292db300918072ae6be7f7f3cb9d929b2",
+   "note": "Matches \"serious decline in […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 blames shooting in spring on the breeding grounds: it had made the bird rare in many places where it was once common.",
+   "key_sha256": "707f38fe75103613b5a77d3fc22c85daad3ad6b6508d026f125052988667e61a",
+   "note": "The ground cites Coues, Key to North American Birds, 1903, and says \"The pernicious spring shooting of the bird on its breeding grounds has made it rare in many places where it was once common.\"",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After the Migratory Bird Treaty of 1916 and a United States law of 1918, wood ducks at last began to come back. Hunting rules were enforced, woods and marshes were protected, and from the 1920s the numbers began to rise again.",
+   "key_sha256": "810bab895bda04a3999ec163fd5d1530db5f6812bcb80209068acaee9231adef",
+   "note": "Matches \"In response to […]\" and \"By enforcing existing […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the 1930s people put up nest boxes, which helped further.",
+   "key_sha256": "c33635b90465e7ce815338f2a6631342d54b188f2ac54af0e56669ef01eff92c",
+   "note": "Grounds: \"The erection of […].\" The line keeps the date and the sense of further help.",
+   "rests_on": [
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beavers have helped too. As beaver numbers grow all through the wood duck’s range, the wooded wetlands that beavers make give it an ideal home.",
+   "key_sha256": "d85aad0f1916a231d1b5bc17ef3c3a82d35536f2f5b7c57e1f61d9d0f6e0f03c",
+   "note": "Grounds: \"Expanding ... beaver populations throughout the […].\" The line matches; \"ideal home\" is a plain word for habitat.",
+   "rests_on": [
+    "wp:Conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where nest boxes hang too near each other, a female may lay her eggs in a neighbour’s nest. This is known as “nest dumping”.",
+   "key_sha256": "7dbf4407aa9b5682dd387fa4d46c078f375d433d00341c3d381ae383cc968643",
+   "note": "Grounds: \"if nesting boxes […] ... known as 'nest dumping'.\" The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest may then hold thirty eggs or more. Such eggs may fail to hatch.",
+   "key_sha256": "78fb21cf20204d8eb04acee3ed041b9467cfbf51edfc211f579178b06f8db465",
+   "note": "Grounds: \"which may lead […].\" The line keeps \"may\" for both the thirty eggs and the failed hatching.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In southern regions a wood duck can have two broods in one season. No other duck of North America can.",
+   "key_sha256": "8365006f518953a7caae069a01c85fd64ea8c402dec88cc792b3627023e1ec9e",
+   "note": "Grounds: \"can, in southern […].\" The line says the same.",
+   "rests_on": [
+    "wp:Reproduction/p1/s9"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since a bill signed by Michigan’s governor on 26 March 2026, that state has an official duck: the wood duck.",
+   "key_sha256": "aa54600e30d2091f863a29468a5f36bc0b07502b7a7e01298c57ed3c1315784e",
+   "note": "Grounds: \"Governor Gretchen Whitmer […].\" The grounds tie the designation to that signing.",
+   "rests_on": [
+    "wp:Conservation/p5/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the Carolina duck.",
+   "key_sha256": "2ffb3a879b1b81b3d2c133a37f27b74caa9e456034e45bff7bd52e6fb1fdd997",
+   "note": "Grounds: \"The wood duck […]).\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described it formally in 1758 and named it Anas sponsa. He worked from the “summer duck” of Carolina, which Mark Catesby, an English naturalist, had described and drawn.",
+   "key_sha256": "1d5b132a9c71998bf912c555bb97a25117af3afae12aaf2259e96a286965d43d",
+   "note": "Grounds: \"formally described in […] ... Anas sponsa\" and \"based his account […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word sponsa in its scientific name means “bride” in Latin.",
+   "key_sha256": "0b024461aa0345c04489ce030322143e995a077b495dc8b1428048e9f2a3d35e",
+   "note": "Grounds: \"The specific epithet […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book translates it “betrothed”, as if the bird were in wedding dress. Beside Wood Duck it gives two more names: Summer Duck and “The Bride”.",
+   "key_sha256": "6954ce6f81391b7dacbbba85d976d73bc289c95281a0c15f925fe2de8833ff20",
+   "note": "Grounds: Coues, Key to North American Birds, vol. 2, 1903: \"sponsa, betrothed: i. e., as if in wedding dress ... Wood Duck. Summer Duck. 'The Bride.'\" The source is a book of 1903, as the line says.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The first three are what it mainly eats; insects it eats as well. The four words are Wikipedia’s.",
+   "key_sha256": "29a69ca5d5444c213f131fff46c3c6e22ec918f2011302b80cd433ae699d0fca",
+   "note": "The sentence says \"They mainly eat […]\". The four words are its own, and the beetle is a stand-in for insects.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2",
+    "wp:Diet_and_feeding/p1/s2",
+    "wp:Diet_and_feeding/p1/s2",
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Temperate North America”, and the map does not draw it: a part of a continent, told by its climate; no area of the map’s set has that name.",
+   "key_sha256": "0e9d3df6160f144953666da0a07a5b48686bc8374a976774bf6da57d2ddec86a",
+   "note": "The book's phrase is \"Temperate North America\", a climatic part of a continent. It is not the name of an area of the map's set.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “wintering chiefly in the South”, and the map does not draw it: a direction, the south of its range; the book names no land there.",
+   "key_sha256": "922e65a833d9c6f6132ea64a1476b2a3f0289695367c1ef5a0ff3a5db2be7195",
+   "note": "\"wintering chiefly in the South\" gives a direction within the range and names no land. Leaving it undrawn follows the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casually in Europe”, and the map does not draw it: the book has it there only casually, as a straggler.",
+   "key_sha256": "f82abaf42d284ac856c1d9e9f0bd56e96e0ff441683daa7860067c3e04da25f9",
+   "note": "The book says \"casually in Europe\", which marks the bird there as only occasional. The line keeps that hedge.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States and Cuba are filled from a book of 1903. Canada and Mexico are filled, each whole, for a sentence of Wikipedia’s that names only parts of them. Of the United States the first line below names the east and the west coast; the map fills the whole country.",
+   "key_sha256": "3c04f0b01c773c73477131f0c449f62e0f8093c6f08671ff5f194b29ee88b592",
+   "note": "The map's summary shows the United States and Cuba resting on Coues 1903. Canada and Mexico are filled whole for Wikipedia's \"some adjacent parts […]\", and the line below names the eastern US and the west coast.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “especially U. S.”. The legend’s word rests on: “breeding nearly throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a6567147e6545cca388dfdb45f057e89236e88766c55919ea683f6700633717a",
+   "note": "The book says \"especially U. S., breeding nearly throughout its range\", so it carries breeding in the US. The book means nearly the whole range, not every part, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Cuba”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ca4a0cb7dfe7d2ee8bddddb3280b350995929502f29aafbe4d935a48a3298d15",
+   "note": "The book lists \"Cuba\" as a place where the bird is found. \"Lives\" claims no more than that, even though the placement after the wintering clause might suggest winter presence only.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9ddaa405a5ceaae0dccf22e7c96d55a97016599c1ecc4f0a1346fe593024aa4c",
+   "note": "Wikipedia gives breeding habitat in \"some adjacent parts […]\". By the page's ruling a part fills the land whole; the sentence covers only part of Canada.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b3d121d2d6edfef5b0bfa01d9f60d96ea471771d06bd0ef1451d15a6c06e3825",
+   "note": "Wikipedia gives breeding habitat on \"the west coast […]\". By the ruling a part fills the whole; the sentence covers only Mexico's west coast.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The duck that nests in trees",
+   "key_sha256": "40822e6c25454689f86ece824928637440c4e969ba1767a0c56901614b76b9b7",
+   "note": "The grounds say \"one of the […]\". The title's \"The duck\" can be read as claiming it is the only such duck.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s9",
+    "wp:Reproduction/p4/s1",
+    "wp:Reproduction/p4/s4",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "4a4739062afb09b266976209c5bb977f9848c1e8a7daddf6e33b1b2e01c2ce2b",
+   "note": "The row name 'Its length' matches 'from 47 to […] ... in length'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "349897a788451b9c2afb09f3fd0c428e6258ac30df3d34cb21d2b8c94659bb9f",
+   "note": "'Its wings, spread' names the wingspan, and the grounds say 'a wingspan of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d4504a9f36971138d43b8fe725af9ece09831318947f3c846ff2427a17e7c501",
+   "note": "'Size and look' covers what stands under it: length, wingspan, weight, 'medium-sized', and the plumage of male and female.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "d2fd478a31a53ee8b61491e4d47dd687e178996f3e4035264f1d88a44a1c88a6",
+   "note": "'Eggs in a clutch' names the figure 'Females typically lay […]'. The hedge 'typically' stays in the figure shown.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "3d8cda8decdbf6cb5bdfe15621190ba236d839efed5138df3430ad03776afdd3",
+   "note": "The quotation comes from Elliott Coues, Key to North American Birds, vol. 2, 1903, so it is a book and the year is 1903.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s call, then the females’ calls",
+   "key_sha256": "29f363186229cb6d764e9cb4a85720d71417e2367c757377d3f06b22be8466d6",
+   "note": "The block gives 'The male's call […]' first, then 'the females utter' a squeal and an alarm call. The order and the plural match.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ca9248e3620c040988bdee85666023c735e5ebad891fe3387a24762541e90701",
+   "note": "The section holds the calls, the hen's maternal call, the ducklings being led to water, and the predators. Predation is more ecology than behaviour, but the title states no fact beyond what stands under it.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Reproduction/p4/s2",
+    "wp:Reproduction/p4/s3",
+    "wp:Reproduction/p4/s5",
+    "wp:Reproduction/p4/s6",
+    "wp:Predation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book tells it this way: the nest is usually in the hollow of a tree, and from there the young scramble and drop out, or a parent carries them in its bill.",
+   "key_sha256": "6059f23fc5464351fe6b7d16c44336c4ccdd4c726475cb05d4fc6ea753c09da5",
+   "note": "Coues 1903 says \"it nests usually in hollows of trees, whence the young scramble and drop out, or are transported in the bill of the parent\". The line keeps the hedge \"usually\" and names the right kind of source and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A duck that nests in trees",
+   "key_sha256": "aeecaa97292b77b26fd6bc201e73c3776093f2e0c9bb62af80ecc7f480824efd",
+   "note": "The grounds say \"one of the […]\" and \"it nests usually in hollows of trees\". The title \"A duck that nests in trees\" claims no more than that.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s9",
+    "wp:Reproduction/p4/s1",
+    "wp:Reproduction/p4/s4",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "603",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ef9d11fcec522cd0a1e078688104cbd027d8dea06030e28d717390d93ab5cc30",
+   "note": "The sentence says only that the wood duck […]\". That describes its past numbers, not a Red List category, and it gives no newer year, so it does not contradict \"least concern\" (2021).",
+   "rests_on": [
+    "wp:Conservation/p5/s2"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The United States without Alaska and Hawaii is filled whole for the book’s “U. S.”, and marked “Breeds” because the book has the bird breeding nearly throughout its range. Three things the book names are not drawn: “Temperate North America”, the wintering “in the South”, and Europe, where it has the bird only casually.",
+   "key_sha256": "d6fd3815362e2e4befd01a0d4742ee496da6f178e1b2e6e927c0056552f9be5c",
+   "note": "The book says \"especially U. S., breeding nearly throughout its range\", which carries the Breeds fill, and \"wintering chiefly in the South\" and \"casually in Europe\" are rightly listed as not drawn. The line keeps the hedges \"nearly\" and \"casually\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The United States without Alaska and Hawaii is filled from a book of 1903, and so is Cuba. Canada and Mexico are filled, each whole, for a sentence of Wikipedia’s that names only parts of them. Of the United States the first line below names the east and the west coast; the map fills more than those.",
+   "key_sha256": "f6cd310f7516425765e6773f3274ca5e00849a8ddf8fc1ceb942c1e9a42ff08d",
+   "note": "The book is Coues, 1903, and it names \"U. S.\" and \"Cuba\". The Wikipedia sentence names only \"some adjacent parts […]\", yet the map fills both whole, and the page line names the US east and west coast while the map fills the whole main part.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aix sponsa",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “especially U. S.”. The legend’s word rests on: “breeding nearly throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5bb8fcbf3944dadb5c041237e083faed9165527bca8999243a6e5fc0c49853f3",
+   "note": "\"Especially U. S.\" names the area, and \"breeding nearly throughout its range\" says the bird nests there, so Breeds fits. Under the rule it is no fault that the book's U.S. may be wider than the main part, or that the breeding is only nearly throughout.",
+   "rests_on": [
+    "nest1"
+   ]
+  }
+ ]
+}

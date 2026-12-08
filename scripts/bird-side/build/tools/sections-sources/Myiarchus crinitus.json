@@ -1,0 +1,26 @@
+{
+ "bird": "Myiarchus crinitus",
+ "files": {
+  "sections/wikipedia/Great_crested_flycatcher.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_crested_flycatcher",
+   "fetched": "2026-12-06T17:06:25Z",
+   "bytes": 206737,
+   "sha256": "f5c6034e90aef9aa682600cf56a1ff88849916264c0c779f6d1ad779c91ef43d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1052057.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1052057.json",
+   "fetched": "2026-12-05T02:41:54Z",
+   "bytes": 133252,
+   "sha256": "a3e4a85ce7e2c6bb0959cd6f375c5abea51ef67f25184c5205c47c5e3d5cd9c5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1052057.html": {
+   "url": "https://www.wikidata.org/wiki/Q1052057",
+   "fetched": "2026-12-06T17:06:51Z",
+   "bytes": 489790,
+   "sha256": "b745150d944d59d6291240e347abbe3a9aa24d7c35329a344aefbad487b45b60",
+   "licence": "CC0 1.0"
+  }
+ }
+}

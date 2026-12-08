@@ -1,0 +1,81 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals 'THE DARTFORD WARBLER.'; second line in capital and small capitals 'SYLVIA UNDÁTA' with the acute on the A, then '(Boddaert).' in roman.",
+   "words": "THE DARTFORD WARBLER. Sylvia undáta (Boddaert)."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "This Warbler derives its trivial name from the fact that it was first obtained near Dartford in 1773, by Latham; but subsequent research has shown that, although local, it is more generally distributed in England than was for a long time supposed."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The hyphen in 'furze-covered' is printed very short and faint (almost a dot), but a mark stands between the two parts.",
+   "words": "Allowing for a little wandering, it may be described as a resident species in the south, chiefly frequenting furze-covered commons; and, apparently, extending its range both westward and northward of late years."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'Cornwall' is divided at the line end (Corn-/wall).",
+   "words": "It is known to breed in nearly all the southern counties from Cornwall to Kent inclusive, especially in Hampshire (and the Isle of Wight), Surrey and Sussex; sparingly in the valley of the Thames, and perhaps in some of the Midland counties; while it has been observed in Cambridgeshire and undoubtedly nests in Suffolk and Norfolk."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It is a skulking little bird, especially in dull rainy weather; and a patch of gorse holding two or three pairs may be easily passed over, even by a careful observer, as untenanted."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "It is found throughout France in suitable localities, especially from the foot of the Western Pyrenees eastward;"
+  },
+  "size1-2": {
+   "same": true,
+   "words": "in many parts of Portugal and Spain it is common, and I have watched it singing among the orange-gardens of Murcia, while it nests in the sierras of the south at elevations of from 1,000 to 3,000 feet."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In Morocco and Algeria it is also resident, and it has been recorded from Lower Egypt and Palestine; but in Europe its eastern range is hardly known to extend beyond Italy and Sicily, the bird seldom reaching Malta."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest in this country is placed among the branches of the thickest furze; but on the Continent, especially in the south, broom and heather are selected."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'compact' is divided at the line end (com-/pact).",
+   "words": "The materials are principally goose-grass and the softer shoots of furze, with a little wool and moss; the second nest of the season being generally more flimsy than the first, though on the whole the structure is tolerably compact."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Both decimal points are raised points ('·68 by ·5 in.'); short dash in '4–5', long dash after 'markings'; 'measurements' divided at the line end.",
+   "words": "The 4–5 eggs are greenish-white, with olive or reddish-brown markings—bolder than on those of the Whitethroat: measurements ·68 by ·5 in."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "The first nest is built about the middle of April; the second in June or July."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food of both old and young consists principally of moths and other insects; but in autumn wild fruits are added."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "'furze bush' is two words without a hyphen in the print; 'after-thought' has a hyphen.",
+   "words": "In its habits the Dartford Warbler is a restless bird, flitting from the top of one furze bush to another, with a quick and very undulating flight, and alighting in an abrupt manner as if the action were the result of an after-thought; the long meagre tail being spread for an instant, as if to aid the bird in an effort to retain its balance."
+  },
+  "voice4-1": {
+   "same": true,
+   "note": "'pit-it-chou', 'Pitchou' and 'cha-cha' are in italics.",
+   "words": "The usual note is a pit-it-chou, whence the French name Pitchou; but a scolding cha-cha is emitted when the bird is irritated."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In severe winters its numbers are liable to be greatly reduced."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in '5·1'; the print goes on ' ; wing to' after 'in.'.",
+   "words": "Length 5·1 in."
+  }
+ }
+}

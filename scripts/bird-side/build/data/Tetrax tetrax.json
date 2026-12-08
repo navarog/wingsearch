@@ -1,0 +1,707 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tetrax tetrax",
+ "common": "Little Bustard",
+ "card": {
+  "id": 162,
+  "common": "Little Bustard",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 110,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Males have extensive mating displays involving foot stamping and aerial leaps.",
+  "power": "Draw 1 new bonus card. Then gain 1 [card] or lay 1 [egg] on any bird.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 811,
+   "page": "525",
+   "lines": [
+    [
+     811,
+     5
+    ],
+    [
+     811,
+     6
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 811,
+     "page": "525",
+     "text_layer": "THE LITTLE BUSTARD. Otis tetrax, Linnaeus.",
+     "text": "THE LITTLE BUSTARD. Otis tétrax, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Otis tetrax, Linnaeus",
+       "scan": "Otis tétrax, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Little Bustard”, Otis tetrax, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n810/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 811,
+   "page": "525",
+   "lines": [
+    [
+     811,
+     19
+    ],
+    [
+     812,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 811,
+     "page": "525",
+     "text_layer": "It is, however,",
+     "text": "It is, however,",
+     "differences": []
+    },
+    {
+     "leaf": 812,
+     "page": "526",
+     "text_layer": "chiefly a winter-visitor to Germany: but it has greatly increased of late years on the undulating plains which stretch across France from Marne to La Vendee, arriving about the end of March or early in April, and leaving in September.",
+     "text": "chiefly a winter-visitor to Germany; but it has greatly increased of late years on the undulating plains which stretch across France from Marne to La Vendée, arriving about the end of March or early in April, and leaving in September.",
+     "differences": [
+      {
+       "text_layer": "Germany: but",
+       "scan": "Germany; but"
+      },
+      {
+       "text_layer": "Vendee",
+       "scan": "Vendée"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n810/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n810/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 812,
+   "page": "526",
+   "lines": [
+    [
+     812,
+     4
+    ],
+    [
+     812,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 812,
+     "page": "526",
+     "text_layer": "In the Spanish Peninsula it is very common on broken or rolling ground; but to the north of Italy it is only a visitor, though resident in the south as well as Sicily and Sardinia; while it is tolerably plentiful along the valley of the Danube, as well as in the Balkan Peninsula, Turkey, Greece, and Southern Russia.",
+     "text": "In the Spanish Peninsula it is very common on broken or rolling ground; but to the north of Italy it is only a visitor, though resident in the south as well as Sicily and Sardinia; while it is tolerably plentiful along the valley of the Danube, as well as in the Balkan Peninsula, Turkey, Greece, and Southern Russia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 812,
+   "page": "526",
+   "lines": [
+    [
+     812,
+     9
+    ],
+    [
+     812,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 812,
+     "page": "526",
+     "text_layer": "Eastward it extends to Turkestan, and on migration it is known to cross the lofty Pamir plateau on the way to its winterquarters in North-western India.",
+     "text": "Eastward it extends to Turkestan, and on migration it is known to cross the lofty Pamir plateau on the way to its winter-quarters in North-western India.",
+     "differences": [
+      {
+       "text_layer": "winterquarters",
+       "scan": "winter-quarters"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 812,
+   "page": "526",
+   "lines": [
+    [
+     812,
+     11
+    ],
+    [
+     812,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 812,
+     "page": "526",
+     "text_layer": "In Africa north of the Sahara it is abundant, being well known in Algeria and Tunisia by the name of \" Poule de Carthage \"; it is, however, rare in Egypt.",
+     "text": "In Africa north of the Sahara it is abundant, being well known in Algeria and Tunisia by the name of “Poule de Carthage”; it is, however, rare in Egypt.",
+     "differences": [
+      {
+       "text_layer": "\" Poule de Carthage \"",
+       "scan": "“Poule de Carthage”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 812,
+   "page": "526",
+   "lines": [
+    [
+     812,
+     14
+    ],
+    [
+     812,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 812,
+     "page": "526",
+     "text_layer": "The male assumes his breeding-plumage in April, at which time he selects a spot about three feet in diameter, on which he passes several hours each day, with head and neck thrown back, wings somewhat extended, and tail erect, pouring forth his peculiar cry of pnit, prut (whence the French name Canepetiere), jumping up at the conclusion of each call, and striking the ground in a peculiar manner on his descent.",
+     "text": "The male assumes his breeding-plumage in April, at which time he selects a spot about three feet in diameter, on which he passes several hours each day, with head and neck thrown back, wings somewhat extended, and tail erect, pouring forth his peculiar cry of prut, prut (whence the French name Canepetière), jumping up at the conclusion of each call, and striking the ground in a peculiar manner on his descent.",
+     "differences": [
+      {
+       "text_layer": "pnit, prut",
+       "scan": "prut, prut"
+      },
+      {
+       "text_layer": "Canepetiere",
+       "scan": "Canepetière"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 812,
+   "page": "526",
+   "lines": [
+    [
+     812,
+     21
+    ],
+    [
+     812,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 812,
+     "page": "526",
+     "text_layer": "Conflicts take place for the females, but instead of uniting in flocks whilst the latter are incubating, each male is to be found in the vicinity of a hen.",
+     "text": "Conflicts take place for the females, but instead of uniting in flocks whilst the latter are incubating, each male is to be found in the vicinity of a hen.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 812,
+   "page": "526",
+   "lines": [
+    [
+     812,
+     23
+    ],
+    [
+     812,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 812,
+     "page": "526",
+     "text_layer": "The nest, slightly made of dry grass, is placed on the ground, among herbage sufficiently high to conceal the bird; the eggs, 3-4 in number, are of a very glossy olive-brown or pale green, clouded with darker patches, and often beautifully zoned with rufous: measurements i\"95 by i\"5 in.",
+     "text": "The nest, slightly made of dry grass, is placed on the ground, among herbage sufficiently high to conceal the bird; the eggs, 3–4 in number, are of a very glossy olive-brown or pale green, clouded with darker patches, and often beautifully zoned with rufous: measurements 1·95 by 1·5 in.",
+     "differences": [
+      {
+       "text_layer": "i\"95 by i\"5 in",
+       "scan": "1·95 by 1·5 in"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 812,
+   "page": "526",
+   "lines": [
+    [
+     812,
+     28
+    ],
+    [
+     812,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 812,
+     "page": "526",
+     "text_layer": "The first clutch is laid about the end of May, a second being frequently produced in the latter part of July.",
+     "text": "The first clutch is laid about the end of May, a second being frequently produced in the latter part of July.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 812,
+   "page": "526",
+   "lines": [
+    [
+     812,
+     30
+    ],
+    [
+     812,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 812,
+     "page": "526",
+     "text_layer": "The food consists of herbs, grain, insects, slugs, small snails, frogs, field-mice &c.",
+     "text": "The food consists of herbs, grain, insects, slugs, small snails, frogs, field-mice &c.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 812,
+   "page": "526",
+   "lines": [
+    [
+     812,
+     38
+    ],
+    [
+     812,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 812,
+     "page": "526",
+     "text_layer": "Length 17 in.",
+     "text": "Length 17 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up"
+   ],
+   "label": "Length",
+   "value": "17",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wanderer",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 811,
+   "page": "525",
+   "lines": [
+    [
+     811,
+     7
+    ],
+    [
+     811,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 811,
+     "page": "525",
+     "text_layer": "Unlike the preceding species, the Little Bustard was never more than a wanderer to the British Islands, and, since its presence was first noticed in 1751, most of the tolerably numerous occurrences on record have been during the colder half of the year.",
+     "text": "Unlike the preceding species, the Little Bustard was never more than a wanderer to the British Islands, and, since its presence was first noticed in 1751, most of the tolerably numerous occurrences on record have been during the colder half of the year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n810/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n810/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 812,
+   "page": "526",
+   "lines": [
+    [
+     812,
+     38
+    ],
+    [
+     812,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 812,
+     "page": "526",
+     "text_layer": "wing 9'5 in.",
+     "text": "wing 9·5 in.",
+     "differences": [
+      {
+       "text_layer": "9'5",
+       "scan": "9·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n811/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "9·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "24.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range3",
+     "range4",
+     "name1",
+     "size1",
+     "habits1",
+     "nest2",
+     "nest3",
+     "food1",
+     "number1",
+     "wanderer",
+     "wing"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 811,
+   "parts": [
+    [
+     "The majority of",
+     "east side."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 811,
+   "parts": [
+    [
+     "In Ireland, six",
+     "the south."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 811,
+   "parts": [
+    [
+     "Exceptionally the Little",
+     "of Berlin)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 812,
+   "parts": [
+    "Length 17 in.; wing 9'5 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 812,
+   "parts": [
+    [
+     "In winter the",
+     "the female."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "range3",
+  "range4",
+  "name1",
+  "size1",
+  "habits1",
+  "nest2",
+  "nest3",
+  "food1",
+  "number1",
+  "wanderer",
+  "wing"
+ ]
+}

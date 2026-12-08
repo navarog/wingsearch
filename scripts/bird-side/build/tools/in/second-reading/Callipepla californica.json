@@ -1,0 +1,45 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "califor'nica (straight apostrophe after 'califor')",
+     "picture_has": "califor′nica (a slanting stress mark, shaped like a prime or short acute stroke, after 'califor')",
+     "class": "quotes"
+    }
+   ],
+   "note": "The stress mark is present in both and in the same place; only its form differs: the print has a slanting prime-like stroke, the words a straight typewriter apostrophe. It is a stress mark, not a quotation mark; classed as 'quotes' because it is the straight-against-slanted form of the same mark. All else agrees; CALIFORNIAN PARTRIDGE, VALLEY QUAIL and TOP-KNOT QUAIL are in capitals and small capitals within the running line, read as type style (Top-knot has a small-capital k).",
+   "words": "L. califor'nica. (Lat. Californian. Fig. 512.) Californian Partridge. Valley Quail or Top-knot Quail of the Californians.",
+   "then": "kept: the mark after “califor” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Decimal points are full stops on the line in the print, as given; 'Length' ends the line before.",
+   "words": "Length 10.00–11.00; wing 4.25; tail 3.75; tarsus 1.25; middle toe and claw rather more."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 10.00–11.00"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'Washing-/ton' and 'charac-/teristic' are divided at line ends; each one word.",
+   "words": "Lower portions of California, Oregon, Washington, and British Columbia; S. to Monterey, N., in part at least, due to introduction; characteristic of the Pacific coast region, where abundant."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "A fine species, entirely distinct from"
+  },
+  "habits1-2": {
+   "same": true,
+   "words": "gambeli, but habits and manners in all respects the same; replaces gambeli westward."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Print has the multiplication sign between 1.25 and 1.00 and decimal points on the line, as given.",
+   "words": "Nest normally on the ground, as usual in this order of birds, exceptionally in a bush or even a tree; eggs 10–20, creamy or buff, well marked all over with small rounded spots and larger blotches of rich golden brown, chestnut, and drab, about 1.25 × 1.00, ranging in length from 1.20 to 1.40 with less relative variation in breadth, shaped like those of Colinus."
+  }
+ }
+}

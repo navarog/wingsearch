@@ -1,0 +1,1212 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Setophaga coronata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every subspecies of this warbler has a yellow rump, and the bird is named for it.",
+   "key_sha256": "c7acc26531b0348f6bf3308291a77e5e22cb243555e9104b4de0b59204ed5ce1",
+   "note": "Grounds: \"All subspecies ... are characterized by […].\" The line says no more than that.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birdwatchers have a nickname for the species because of that rump: “butter butt”.",
+   "key_sha256": "a1dfb0bf1527c44d08b4804fd55dc38e03a44c7d9521e8bbe694edccb08e7401",
+   "note": "Grounds: the rump patch is \"giving rise to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book counts four yellow places on the bird: the rump, a patch in the middle of the crown, and the sides of the breast.",
+   "key_sha256": "b333af14a41722a26f1462d25d3b1b6c2bbc99800da72acd3e9c3e8a188d4a43",
+   "note": "Coues, Key to North American Birds, 1903: \"rump, central crown-patch, and sides of breast, sharply yellow, there being thus four definite yellow places\". The kind of source and the year match, and the count of four is the book's own.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer never saw a specimen without the yellow rump and at least a trace of the other yellow marks.",
+   "key_sha256": "4c2c1728ac16604c6f1e2bff18d477f5a2966b835f0dfaf4849758f97b74ee59",
+   "note": "The book says \"I never saw a specimen without the yellow rump, and at least a trace of the other yellow marks\". The line follows it closely.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Four forms that are close relatives make up the species: the myrtle warbler of the east, Audubon’s warbler of the west, the black-fronted warbler of north-west Mexico and Goldman’s warbler of Guatemala.",
+   "key_sha256": "33a009688ea20825ea851ebb6aaab7d7a297a70ae6baf8c3b698ae79f46e3c76",
+   "note": "Grounds: \"four closely related […]; ... Audubon's warbler; the northwest Mexican […]\". The line matches. \"Of the west\" fairly renders \"its western counterpart\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12–15 cm",
+   "key_sha256": "316e9b975c744dda627d936249ec65d56a0799cc0a56fbbbfac89632aa1719b5",
+   "note": "Grounds: \"total length of […]\". The number, unit and span match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 19–24 cm",
+   "key_sha256": "8e2a92ab9700e863839e2b91217262f8235e335014bf8f45003747c9265e092b",
+   "note": "Grounds: \"with a wingspan […]\". The figure is the wingspan, as the line's name says.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 9.9–17.7 g",
+   "key_sha256": "a65ded8d5666055e11fddd697fae462fac33d37ac23e2bd086d69b1829b0faf6",
+   "note": "Grounds: \"Body mass can […]\". The span is given as the full range, and the line omits the average, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 0.8–1.1 cm",
+   "key_sha256": "a65a62ce9052052a9248ad68042c75c806019a25080add8e66025d8a068b1cc6",
+   "note": "Grounds: \"the bill is […]\".",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer, males of both forms, Audubon’s and myrtle, have a slate-blue back streaked with black, white patches on the wings, streaks on the breast, and yellow patches that stand out on the rump, the flank and the crown.",
+   "key_sha256": "84e75fd5629b9f39e617e6d3d381049911741ddcbfad4048bfc09c3ead3593ab",
+   "note": "Grounds: \"in summers, males […] line restates this faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In both forms the female is duller, streaked brown in front and behind, yet her yellow rump is still easy to notice.",
+   "key_sha256": "334c38a35a6cbe832d4b62ffa705e37a91b1f22511e2bd15de60cb52981a97ab",
+   "note": "The source says \"Females of both […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The throat tells the two groups apart: Audubon’s warbler has a yellow patch there, while the myrtle warbler’s throat is white. The myrtle also has a stripe at the eye, and a black patch on the cheek that stands out.",
+   "key_sha256": "d35d7afc26aa1ad63f1ab4a9c8b2590ec9ae39640fc28479859cec28699898a8",
+   "note": "The source says \"Audubon's warbler sports […].\" The line matches this.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it generally lives where conifers grow: in areas of conifers alone, or in mixed habitats where conifer forest merges with trees such as aspen and willow.",
+   "key_sha256": "f37d36c6a2727eaa2cdf847774e0bccae445eb3a8de2abc908915173b1ccb6aa",
+   "note": "The source says \"generally known to […] ... and willow.\" The hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:Habitat_in_breeding_range/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it often lives in open places where scattered trees or shrubs can offer it some food, bayberries or insects for example.",
+   "key_sha256": "4ae044a8bbfea5be60f3eb6072781971a895e92eeb6c29acfbec4281048b8ca0",
+   "note": "The source says \"it often inhabits […].\" The line keeps \"often\" and \"some\".",
+   "rests_on": [
+    "wp:Habitat_in_non-breeding_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book says it is seen everywhere, but is particularly numerous in shrubbery and along hedge-rows.",
+   "key_sha256": "28b7d4231ece981d5824d611265464c0d62c4c673d64af8eee651280c9995562",
+   "note": "The 1903 Coues book's \"seen everywhere, but is particularly numerous in shrubbery, along hedge-rows\" follows \"during the migrations and in winter the most abundant\". It may refer only to those seasons, so the line, which drops that context, can be read as saying more.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its main food. It also eats fruit, juniper berries for one, and most of all in winter.",
+   "key_sha256": "4c3602f0282203fb74b81f3a034a7ff440234b59130cefc0344f784a788d684a",
+   "note": "The source says \"primarily insectivorous, though […].\" The line matches this.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides gleaning from leaves, as other New World warblers do, it often darts out from a perch in a short loop, like a flycatcher, to catch insects on the wing.",
+   "key_sha256": "133465bed6fc70d930893e1ed77e170a4a9dd260c265e87d4d53105a25c63d50",
+   "note": "The source says \"Beyond gleaning from […].\" The line matches this.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been seen taking insects from seaweed washed up on a beach, out of spiders’ webs and off heaps of manure, and skimming them off rivers and the sea.",
+   "key_sha256": "a423305e7a390577356e35bc2cb3d834f817bdef2ad0ad3042e0893f2a8f6980",
+   "note": "The source names \"washed-up seaweed […]\". The line names the same places.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–5 eggs",
+   "key_sha256": "5ff776ffe468037bcfa7f0e3e8637470f3294db4434c6cec18fef3e171a1096e",
+   "note": "The source says \"lay 4–5 eggs\". The line gives the same span.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high nests are: 1.2–15 m",
+   "key_sha256": "5986502a1ec991ca87ff53d3bf0b0fbbe7f38ed79daae05e651c3f3eceb4280d",
+   "note": "The source says nests are \"anywhere from 1.2 […] ... high\". The line gives the same figure and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "build",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Building the nest: about 10 days",
+   "key_sha256": "a8e463ec8c2944e6a7f23094f2797662670ea562ae4dba27884186caff0da27f",
+   "note": "The ground says \"The nest takes […]\". The line keeps the hedge \"about\" and the same figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: 12–13 days",
+   "key_sha256": "cc197e04b4e3c17c315627bfebb4d8e13f262bb3aa79488b08386680dc40b675",
+   "note": "The ground says \"incubated for 12 […]\". The line gives the same span and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "brood",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brooding the young: 10–14 days",
+   "key_sha256": "a6423809f4b2af36c026369485ae1e10eec1787af4926ebf8cba5eae62d912c7",
+   "note": "The ground says \"The young are […]\". The figure and its name match the sentence.",
+   "rests_on": [
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the female that builds the nest, sometimes with material brought by the male. She makes a cup out of rootlets, grasses, twigs and pine needles, placed on a conifer’s horizontal branch.",
+   "key_sha256": "0e173ebaa4f885782b884bfb98a5e5327fac2375ddd3484266891aa99aaea253",
+   "note": "The grounds say \"Females build the […]\" and \"on the horizontal […]\". The line only leaves out the height.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cup’s lining is feathers and fine hair. Sometimes it is woven in so that it curls up, over the eggs.",
+   "key_sha256": "6b407fd638c9a4247f5ff9481b310ca988445375718cee90deffb783c7fdbe2e",
+   "note": "The ground says \"lines this cup […]\". The line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before it migrates, it gains weight and lays up extra fat. It does so by taking in more energy from its food, and by choosing first the foods that give more energy.",
+   "key_sha256": "60bedcbd59f84535878e3e85a58fb6a9eb2b449c4caaabdedfc41430adb1378e",
+   "note": "The ground says \"gains weight and […]\". The line restates this plainly.",
+   "rests_on": [
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males tend to feed at a greater height in a tree than the females.",
+   "key_sha256": "1d9b3f919b1422e57bec9f39550dbbfe1608cf931c0577d5b92dc07a37eb6d39",
+   "note": "The ground says \"tend to forage […]\". The line keeps the hedge \"tend\".",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book’s “N. Am., but chiefly eastern” the map fills North America whole. The United States without Alaska and Hawaii is drawn as “Winters”; Washington, California and Arizona, which the book names by themselves, stay “Lives”, like Alaska. New England, the book’s northern limit for the winter, is not drawn by itself.",
+   "key_sha256": "11250858f90a670232978dcfa9689c46c869d944a662a3dfc4421b8fb03d765e",
+   "note": "The legend and the map text show Lives for North America, Alaska, Washington, California and Arizona, and Winters for \"United States (main part)\". New England is not among the drawn areas. Reading \"main part\" as the United States without Alaska and Hawaii is the line's gloss, but it is consistent with what the map lists.",
+   "rests_on": [
+    "voice2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird can commonly be seen all across North America. In the breeding season the population is concentrated in the north of the continent; for the winter it migrates south, to southern North America and Central America.",
+   "key_sha256": "839be332713b81ba79f09eee6c7a47993c4e15d66b5b7cedd7d717f51ab6e2b1",
+   "note": "The grounds say \"can be commonly […]\" and \"population concentrated in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The myrtle warbler’s breeding area runs from Alaska to Newfoundland, right across Canada. Southward it reaches Massachusetts and the mountains of Virginia. Audubon’s warbler breeds all through the west of North America, between British Columbia and California, and eastward as far as the Dakotas.",
+   "key_sha256": "9c988e4bb03ffdcf9008cea8a46e59c266a4c188df5f3d0c6e3fbd5747ec66b7",
+   "note": "The grounds say \"ranges from Alaska […]\" and \"breeds throughout western […]\". The line omits the Great Lakes and the Rockies, which is allowed.",
+   "rests_on": [
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both of these forms migrate. They spend the winter in the Caribbean, Central America, Mexico and the southern United States.",
+   "key_sha256": "5218809bf798d0afb49a2adbdb21d26832acb0cd08fc56886b26af1a326034b4",
+   "note": "The ground says \"The myrtle and […]\". The line gives the same four areas.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two forms do not migrate: the black-fronted warbler, found only in Mexico, and Goldman’s warbler, found only in Guatemala’s highlands.",
+   "key_sha256": "2c873720d18b9741a3ed9789774284e61d6ff9be0aa8e1e8b04c49dc22dc1381",
+   "note": "The ground says \"Goldman's yellow-rumped […]\". \"Endemic\" carries \"found only\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The myrtle and Audubon’s warblers are counted among the most abundant neotropical migrants of North America.",
+   "key_sha256": "35d5d709fd5fe919c5550f335de4ea9f972ff65563918fdf71e870b20f912fc6",
+   "note": "The ground says \"Audubon's and myrtle […]\". The line keeps the \"among\".",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it, in the United States, the most abundant of all warblers during the migrations and in winter.",
+   "key_sha256": "0783c1a268067b24a5b945f7a0128db850b33f42e87b1bb36d3819780df75222",
+   "note": "The ground is Coues, Key to North American Birds, 1903, a book. It says of the U.S. \"during the migrations and in winter the most abundant of all Warblers\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Studies indicate that it generally adapts when the trees of its breeding habitat are thinned, usually by selective logging. It is believed to be able to keep its breeding density as long as some mature trees are left.",
+   "key_sha256": "add6353d99125f192d4800f84d44f5162098067cd70a5c6e09a499c697474a9c",
+   "note": "The ground says the bird is \"generally adaptive […])\". It adds that the bird is \"believed to […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Habitat_in_breeding_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When there are few insects about, the myrtle warbler eats fruit as well, wax-myrtle berries included. No other warbler is able to digest waxy material of this kind.",
+   "key_sha256": "5ad5da696f12d31ac1d94ac4e972c7a91ad801fc147958fdc69c49fb05750c17",
+   "note": "The grounds say \"When bugs are […]\" and \"the only warbler […]\". The line says the same.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s1",
+    "wp:Diet_and_foraging/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Being able to use these fruits lets it pass the winter farther to the north than other warblers do, at times as far up as Newfoundland.",
+   "key_sha256": "93ab9c9cae20662c52b4ab169c510d838f257bb45261abe1d5cbe03134048e81",
+   "note": "The ground says \"allows it to […]\". \"At times\" keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When they migrate, these birds tend to travel by night.",
+   "key_sha256": "f8aaaaecfa514b91a9f48845fe2ddd227a0ec1b42fcdfd2497c3c58abce2f1e4",
+   "note": "The ground says \"The birds tend […]\". The line keeps \"tend to\".",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring, while it migrates, the bird often finds its way and its bearings at dusk by the polarization of the light of the sky.",
+   "key_sha256": "8a852c8afdf060f0b977a1c742fe15c7d2c4ea19440ca0bb8446b2a5f6e49681",
+   "note": "The ground says \"during the yellow […]\". The line keeps \"often\".",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico, on their winter grounds, they have been seen sipping honeydew, the sweet liquid that aphids give off.",
+   "key_sha256": "5e0a2d2dd962e1b670a891e5b456a8a96f26ddb2416122d1e147280cb9b07b5e",
+   "note": "The ground says \"On their wintering […]\". The line says the same.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described the bird in 1766 under the name Motacilla coronata. Coronata is from the Latin coronatus, which means “crowned”.",
+   "key_sha256": "1d29fcc7361973fd60b942fd1f6dcd3804500f8e567e6dd905d4e5e2acf3d46c",
+   "note": "The grounds say 'formally described in […] … Motacilla coronata' and 'from Latin coronatus […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains coronata as Latin for crowned, and gives the bird three English names: Yellow-rumped Warbler, Yellow-crowned Warbler and Myrtle Bird.",
+   "key_sha256": "42de2afb78d4d9570d4b7d99951c1aaae3606b66f3e319be1d033782127ef282",
+   "note": "Coues 1903, p. 324 gives '(Lat. coronata, crowned …)' and lists 'Yellow-rumped Warbler. Yellow-crowned Warbler. Myrtle Bird.'",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Setophaga, a name that joins Ancient Greek words meaning “moth” and “-eating”.",
+   "key_sha256": "8ab876d0737d23dff67005f94387ad7a76d080e2032e32e0fc951d31141b1938",
+   "note": "The grounds say 'now placed in […]' and 'combines the Ancient Greek σης … \"moth\" with -φαγος … \"-eating\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Is it one species or several? By a choice of the American Ornithological Society, the forms have been one species since 1973. The World Bird List of the IOC has three species instead: Goldman’s, Audubon’s and the myrtle warbler. How to class the bird is still debated.",
+   "key_sha256": "5a46ca36a8586023c099ab96979632650e54978e7bacb3945ef3b6d7bdabc7ec",
+   "note": "The grounds say 'Since 1973, the […]' and the IOC 'classifies the myrtle […]'. They also say 'proper taxonomy remains […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s3",
+    "wp:Taxonomy/p3/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the brooding is over, the young can fledge.",
+   "key_sha256": "fa22cedec69a39370aeb0d1d42a9f3770b678eb21d435cf5b1450a7aa9f8ba53",
+   "note": "The grounds say 'The young are […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to the West Indies, Mexico, and Central America”, and the map does not draw it: a limit (“to”): the book says how far the winter range reaches, not that the bird winters all through those lands; no land is filled for these words.",
+   "key_sha256": "b1038d7150564f63f5abeb6b8cd4e2509deec8d121725497008e50a44c8de890",
+   "note": "The words are 'winters … thence through the U. S. to the West Indies, Mexico, and Central America'. The 'to' marks how far the winter range reaches, so leaving these words undrawn is right.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Breeds from our northern borders northward”, and the map does not draw it: a limit and a direction (“from … northward”): the book says from where northward it breeds, and names no land.",
+   "key_sha256": "9987ab66d541b1dca2a61e8061422f84fcc644d10319e4d246734bd60c213ccb",
+   "note": "'Breeds from our northern borders northward' is a limit and a direction and names no land.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a 1903 book; Canada (“Breeds”) and Mexico and Central America (“Winters”) are marked for sentences of Wikipedia’s. Each land is filled whole. The lines below say what the map does not show: breeding inside the United States, and forms that stay all year in Mexico and Guatemala. Jamaica’s “All year” is the book’s alone.",
+   "key_sha256": "dc95c1591f86d7ac821e26d4ab8a0d4d95eade0cdacd8d5534b4462a985f4d95",
+   "note": "The map legend matches the note: Canada breeds and Mexico and Central America winter, from Wikipedia; Jamaica 'resident' comes from the book only. Wikipedia names breeding in Massachusetts, Virginia and California, and non-migratory forms in Mexico and in Guatemala's highlands; the map does not show these.",
+   "rests_on": [
+    "voice2",
+    "voice2",
+    "voice2",
+    "voice2",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “N. Am., but chiefly eastern”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "decfc9ddc2d0b52730c4fba7b0fac6d3efb783fb3dd7558e141864a759460cc6",
+   "note": "The book says 'N. Am., but chiefly eastern', but it names 'the West Indies, Mexico, and Central America' apart from that, as winter ground. So it is unclear whether its 'N. Am.' covers all the map area, which holds Greenland, the Caribbean and Central America.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Alaska; Washington; California; Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ac8f1093a3129a7d3566b5c30b7488c0d6e3dedee4b22330f59a2160cdd38846",
+   "note": "The book's range list names 'Alaska' as a place where the bird is found, which carries 'Lives'.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Washington” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Alaska; Washington; California; Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4bbedf9b32c5a724b9ef6e162dccddd5a61741bfe273479c8fcd0a1f8c411afb",
+   "note": "The 1903 book lists \"Alaska; Washington; California; Arizona\" as places in the bird's range. That is a plain statement that it is found in Washington, which carries \"Lives\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Alaska; Washington; California; Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fbe9526cb3b7284995388bf5e3a83a2f97140e22897b842a70b96b0cf3a8dfd9",
+   "note": "The 1903 book names \"California\" in its list of range places. That says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Alaska; Washington; California; Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "980a8334f3f15151c0fe9005617a4eab22cf0580235d248cb682104b0489111f",
+   "note": "The 1903 book names \"Arizona\" in its list of range places. That says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters as far N. as New England, and thence through the U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3ecebfebac005ac20a42696b78aaccd39e49b8df1bb5d2e49fb4e96fa19b7359",
+   "note": "The book says the bird \"winters as far N. as New England, and thence through the U. S.\", so it names the U.S. as a wintering place. The rule allows that the book may mean only part of the area.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jamaica” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in Jamaica”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aceaae8a20f3f41b74ad68b9a66504ed0c66a3655049a8b4653f0ecef12dd017",
+   "note": "The book's words \"resident in Jamaica\" mean the bird stays there the whole year, which matches \"All year\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bfe0e2b98cdc9989dfc3cf149d8c417c60a86dbc4824b2d4ff8eb630c00e1c44",
+   "note": "The sentence says \"The breeding area […]\". That names Canada as a breeding place with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Mexico” and “Central America” are filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico, Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7ee96f4e44df913518541764e16c0a7acb892bec5143e8c2a68e8423e055bcd9",
+   "note": "The sentence says the forms are migratory […]\". It names both Mexico and Central America as wintering places with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The yellow rump",
+   "key_sha256": "a50a88cac2b1885b89c81a8742c1f9284a80ec18f5476a091aeb6b2fa0e316dc",
+   "note": "The grounds beneath the title cover the rump: all subspecies are \"characterized by […]\", the nickname \"butter butt\", and Coues's four yellow places. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "look1",
+    "look2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "b84eae353b951ad88831b6ac4cc588d32ea2f3beed2e63ed8a7ea3d99bb191e2",
+   "note": "The sentence gives \"The total length […]\". The row name \"Its length\" matches that figure.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "63564967d6f240f3f037a09704308e5d7cf14794665b178f4ae1d9d908a2f766",
+   "note": "The sentence gives \"a wingspan of […]\". The row name \"Its wings, spread\" is a plain wording of wingspan.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a89bb3c26382cb3f0c2d81c17a989554378e905a6c23d580a27b88f939dd657e",
+   "note": "The title stands over the length, wingspan, mass and bill figures and the plumage lines. The grounds give all of these (\"total length … 12 to 15 cm\", \"wingspan of 19 […]\", throat, crown and rump patches), so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "0a06622505e292b7c65746cc286a2711b174ee8ea206b28a59783f287df6c78a",
+   "note": "The grounds cite \"Elliott Coues, Key to North American Birds, vol. 1, 1903\", which is a book of 1903. The figure \"eggs 4\" is its very words.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "\"The game card: nest: bowl.\" The label matches what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice, as Wikipedia writes it",
+   "key_sha256": "3a3dcf26a9f4f331773b478dcc6feb65f02156c4b4ab25f0849aaa1f1b615602",
+   "note": "The block repeats word for word the Wikipedia sentence \"has a trill […]\", and it is about the voice.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "dafed3dfd12dc3ff1d197fef261dc7c41f24924445af413c3b3c2b4359f5205f",
+   "note": "Under the title stand the pre-migration fat gain and the males' higher foraging, both behaviour, and the song and call note, which are voice. The grounds carry each line (\"gains weight and […]\").",
+   "rests_on": [
+    "wp:Migration/p1/s5",
+    "wp:Description/p3/s1",
+    "wp:Diet_and_foraging/p2/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book, after it has told where the bird winters, says it is seen everywhere, but is particularly numerous in shrubbery and along hedge-rows.",
+   "key_sha256": "82c6b32450eed3109c46fa98620d19a6af0e836ba341b776c46b37fe2b838ade",
+   "note": "The book says \"seen everywhere, but is particularly numerous in shrubbery, along hedge-rows\" right after \"winters as far N. as New England… resident in Jamaica\". The grounds show the year 1903.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book’s “N. Am.” is not drawn as a whole: the book names the West Indies, Mexico and Central America apart from it. The United States without Alaska and Hawaii is drawn as “Winters”; Washington, California and Arizona, which the book names by themselves, are drawn as “Lives”, like Alaska. New England, the book’s northern limit for the winter, is not drawn by itself.",
+   "key_sha256": "d7b8f41b27c589851cb2500fee72a4648b215cd2468d59c6b95bc4d39d3c8b90",
+   "note": "The line matches the legend: Lives for \"Alaska; Washington; California; Arizona\", Winters for \"winters as far N. as New England, and thence through the U. S.\" as United States (main part). New England is not drawn by itself, and \"to the West Indies, Mexico, and Central America\" is listed as named but not drawn.",
+   "rests_on": [
+    "voice2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “N. Am., but chiefly eastern”, and the map does not draw it: not the whole continent of the map’s set: the book names the West Indies, Mexico and Central America apart from its “N. Am.”, and the set has no area for that smaller land; “chiefly eastern” is a direction.",
+   "key_sha256": "af1daa1ce220a4f29675a8d7e53d4c0738c07f695b451144179da9c477540a09",
+   "note": "That \"chiefly eastern\" is a direction and that the book names the West Indies, Mexico and Central America separately both rest on the book's words. But \"the set has no area for that smaller land\" cannot be checked, since the set of map names is not among the grounds.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United States and Jamaica are filled from a 1903 book; Canada (“Breeds”) and Mexico and Central America (“Winters”) are marked for sentences of Wikipedia’s. Each land is filled whole. The lines below say what the map does not show: breeding inside the United States, forms that stay all year in Mexico and Guatemala, and the Caribbean as a winter land. Jamaica’s “All year” is the book’s alone.",
+   "key_sha256": "a1c3ec417683139c6bab9f4cc4ea9737b8054e4035b5470f4c868cf66a1ec589",
+   "note": "The fills match the map line: book for the United States and Jamaica, Wikipedia for Canada and \"Mexico, Central America\". The lines below cover breeding to \"Massachusetts and mountains […]\", the \"non-migratory\" Mexican and Guatemalan forms, and \"the Caribbean\" as a winter land. No Wikipedia sentence names Jamaica.",
+   "rests_on": [
+    "voice2",
+    "voice2",
+    "voice2",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “N. Am., but chiefly eastern”, and the map does not draw it: a part of the continent, told by a direction (“chiefly eastern”); and the book names the West Indies, Mexico and Central America apart from its “N. Am.”, so the words do not stand for the whole continent.",
+   "key_sha256": "4a154d3047eb53b727ae062ae990a1a5d395e55a3905c563ae3030682f3bfbcc",
+   "note": "The book does say “N. Am., but chiefly eastern”, a part of the continent marked by a direction. It also names “the West Indies, Mexico, and Central America” separately, as winter range beyond the U. S., so the note's reading is borne out by the book's own words.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A 1903 book counts four yellow places on the adult male, in spring, of the bird it calls the Myrtle Bird: the rump, a patch in the middle of the crown, and the sides of the breast.",
+   "key_sha256": "4912b918700f73ab1ca89bd374df58b2bb76d51ecb3365036eec9a2587c0c07d",
+   "note": "The book has \"rump, central crown-patch, and sides of breast, sharply yellow, there being thus four definite yellow places\" for the adult male in spring, of its Myrtle Bird. The two breast sides make the count of four.",
+   "rests_on": [
+    "look1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its writer never saw a specimen without the yellow rump and at least a trace of the other yellow marks.",
+   "key_sha256": "d317f000c2fd3f0a054ff66753ac24d6448425f4843a9833b035662895a1e613",
+   "note": "The line restates \"I never saw a specimen without the yellow rump, and at least a trace of the other yellow marks\" faithfully.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A 1903 book, after it has told where the bird winters, says it is seen everywhere, but is particularly numerous in shrubbery and along hedge-rows.",
+   "key_sha256": "7f8ebd988f6c54732e1fa9061a3208d3bec33eadb65cdd3874a4bac313dc27ad",
+   "note": "\"seen everywhere, but is particularly numerous in shrubbery, along hedge-rows\" comes right after \"winters as far N. as New England … resident in Jamaica\". Leaving out \"in flocks\" is no fault.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book’s places are those of the bird it calls the Myrtle Bird; its “N. Am.” is not drawn as a whole: the book names the West Indies, Mexico and Central America apart from it. The United States without Alaska and Hawaii is drawn as “Winters”; Washington, California and Arizona, which the book names by themselves, are drawn as “Lives”, like Alaska. New England, the book’s northern limit for the winter, is not drawn by itself.",
+   "key_sha256": "f168069805890321e53f6024786045d4972f7fb5779a14fc935ed19073acf521",
+   "note": "The legend and the map's words match the line: Lives: Alaska, Washington, California, Arizona; Winters: United States (main part); New England is not drawn by itself. The book lists \"the West Indies, Mexico, and Central America\" after \"N. Am.\".",
+   "rests_on": [
+    "voice2",
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A 1903 book calls it, in the United States, the most abundant of all warblers during the migrations and in winter.",
+   "key_sha256": "566522e5d3005804c2baa492c36ad70442aab7f20d587ba406d986fb9747d993",
+   "note": "The book has \"U. S. rarely in summer … but during the migrations and in winter the most abundant of all Warblers\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A 1903 book explains coronata as Latin for crowned, and gives the bird three English names: Yellow-rumped Warbler, Yellow-crowned Warbler and Myrtle Bird. Its account is of that Myrtle Bird, whose throat is white, and not of Audubon’s Warbler, which the book treats apart.",
+   "key_sha256": "a732c77e9f72ee833c7fb01b13bc9f9fc01c941739a9f8b89828b62d1544f7e9",
+   "note": "The book has \"Lat. coronata, crowned … Yellow-rumped Warbler. Yellow-crowned Warbler. Myrtle Bird.\" and \"Throat white\". The ground also notes that Audubon's Warbler is treated apart.",
+   "rests_on": [
+    "H:s",
+    "audu"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “N. Am., but chiefly eastern”, and the map does not draw it: a part of the continent, told by a direction (“chiefly eastern”); and the book names the West Indies, Mexico and Central America apart from its “N. Am.”, so the words do not stand for the whole continent.",
+   "key_sha256": "c73453288c700dbbf0d3328d4a262872e8696c84b98cc4591c1c5bfd5362e584",
+   "note": "\"N. Am., but chiefly eastern\" is told by a direction. The West Indies, Mexico and Central America are named separately in the same passage.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “to the West Indies, Mexico, and Central America”, and the map does not draw it: a limit (“to”): the book says how far the winter range reaches, not that the bird winters all through those lands; no land is filled for these words.",
+   "key_sha256": "e99bcaea74bd4c34d21a94c6aa97e0436959879c5b2c557cf4f7e06137163c95",
+   "note": "\"thence through the U. S. to the West Indies, Mexico, and Central America\" gives the reach of the winter range. Mexico and Central America are filled only for Wikipedia's sentence, not for these words.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “Breeds from our northern borders northward”, and the map does not draw it: a limit and a direction (“from … northward”): the book says from where northward it breeds, and names no land.",
+   "key_sha256": "0459cc590321f8c2955306ddac4ec075348435cca1692f06e9892d6d9ef783a5",
+   "note": "\"Breeds from our northern borders northward\" is a limit and a direction and names no land.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The United States and Jamaica are filled from what a 1903 book says of the bird it calls the Myrtle Bird; Canada (“Breeds”) and Mexico and Central America (“Winters”) are marked for sentences of Wikipedia’s. Each land is filled whole. The lines below say what the map does not show: breeding inside the United States, forms that stay all year in Mexico and Guatemala, and the Caribbean as a winter land. Jamaica’s “All year” is the book’s alone.",
+   "key_sha256": "7214e72829fecb460eb36bb6cce027d3619f0ad24a04aed6b3190d9697f52686",
+   "note": "The map's words fit the book (\"through the U. S.\", \"resident in Jamaica\"). They also fit Wikipedia's \"across Canada\" and \"wintering in the […]\". The lines below do cover breeding in the US, the non-migratory Mexican and Guatemalan forms, and the Caribbean.",
+   "rests_on": [
+    "voice2",
+    "voice2",
+    "voice2",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Alaska; Washington; California; Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b039eff092f02e44027e30bd0ae6625edcb2eefd279a61e1cc9c0319fe482fc6",
+   "note": "The book's range line \"N. Am., but chiefly eastern; Alaska; Washington; California; Arizona\" names Alaska as a place where the bird is found. That fits \"Lives\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Washington” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Alaska; Washington; California; Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e855387bf13738084f883a56c4ea6cda7c8525ed2b8728fc1bdfa51c0bea4258",
+   "note": "Washington is named in the book's range list \"Alaska; Washington; California; Arizona\" as a place where the bird is found, so \"Lives\" holds. The book likely means only part of the state, which the rule allows.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Alaska; Washington; California; Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dab6ee94d1903dab90bc86474b9934deeffb4d9fc11c17faff2895053c7def80",
+   "note": "California is named in the book's range list \"Alaska; Washington; California; Arizona\" as a place where the bird is found, so \"Lives\" holds.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Alaska; Washington; California; Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e07bef29e9b4ce2d342d2157ee3f563299e3960fef127af2d9a1a44bdf07b963",
+   "note": "Arizona is named in the book's range list \"Alaska; Washington; California; Arizona\" as a place where the bird is found, so \"Lives\" holds.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters as far N. as New England, and thence through the U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d3694e0bbf5e8aadada96fc31a53ae5b207cd3f5feccb30902fe5f4a8e366863",
+   "note": "The book says the bird \"winters as far N. as New England, and thence through the U. S.\", which names the U.S. as a wintering place. The book may mean only part of it (the north lies at or beyond the limit), which the rule allows.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Jamaica” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in Jamaica”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4405718e217e03bfff525ec7945d5ce37b26f1498b79e00b7835a26d9917a407",
+   "note": "The book's \"resident in Jamaica\" says the bird stays there the whole year, which fits \"All year\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The yellow rump",
+   "key_sha256": "3a538ba581d56d43146f5465c6c276e60cc1f82861595335b6b6d4011d2f92e0",
+   "note": "Every line under the title is about the yellow rump: it is present in […], gives the nickname \"butter butt\", and is one of the book's yellow marks. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "look1",
+    "H:s",
+    "look2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga coronata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "81492f16115c6021bf6cfdec6cd959bdc36e79ce60a47a70fbc804b40e3aed00",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903, which says \"eggs 4\", so \"A 1903 book\" is the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  }
+ ]
+}

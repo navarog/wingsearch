@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals as given. Second line is in capitals and small capitals (DÁFILA ACÚTA), read as type style for 'Dáfila acúta'; both acute accents are in the print; 'Linnæus' has the ligature.",
+   "words": "THE PINTAIL. Dáfila acúta (Linnæus)."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Print has long dashes and curly double quotation marks round Sea Pheasant, as given.",
+   "words": "This slender and elegant Duck—locally known from the length of its tail as the “Sea Pheasant”—is a regular visitor to Great Britain, from September onwards."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "It breeds abundantly in the northern portions of Europe; in tolerable numbers in Holland; and, decreasingly, down"
+  },
+  "range4-2": {
+   "same": true,
+   "words": "to lat. 50°"
+  },
+  "range5-1": {
+   "same": true,
+   "words": "During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan; its summer-range northward in Asia extending up to lat. 72° on the Yenesei (Popham)."
+  },
+  "range6-1": {
+   "same": true,
+   "note": "'Panamá' has the acute accent in the print.",
+   "words": "In America also it has been met with up to 72° N. lat. in Alaska, and thence eastward to Labrador; its winter migrations reaching to the West Indies and Panamá."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'buffish-/green' is divided at a line end, so the print cannot show whether the hyphen of 'buffish-green' belongs to the word or only to the line break. The decimal points in 2·1 and 1·5 are raised in the print (shaped like a small turned comma). The mark between 7 and 10 is a short dash.",
+   "words": "The nest—generally placed among coarse herbage in a dry situation, and often at a little distance from water—is deep and well lined with down; the eggs, 7–10 in number, being pale buffish-green in colour and rather elongated in form: measurements 2·1 by 1·5 in."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'excel-/lent' is divided at a line end; one word. 'larvæ' has the ligature.",
+   "words": "In winter this species resorts to salt-water estuaries; or to large open sheets of fresh-water, in the shallow portions of which it finds succulent plants (and wild rice abroad), as well as insects and their larvæ, and small molluscs; its flesh is therefore excellent in flavour."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "It feeds with its head below the water, its long tail being then raised in the air, and it is notoriously partial to the company of Wigeon."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "By day it is rather a silent bird, but it utters a low-toned quack at night, and in the pairing-time a short double whistle."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The decimal point in 8·5 is raised in the print (shaped like a small turned comma).",
+   "words": "Whole length 26–29 in. (the central tail-feathers being sometimes 8·5 in.); wing 11 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Whole length 26–29 in."
+  }
+ }
+}

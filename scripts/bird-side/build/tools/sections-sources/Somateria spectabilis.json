@@ -1,0 +1,26 @@
+{
+ "bird": "Somateria spectabilis",
+ "files": {
+  "sections/wikipedia/King_eider.html": {
+   "url": "https://en.wikipedia.org/wiki/King_eider",
+   "fetched": "2026-12-06T15:51:06Z",
+   "bytes": 241953,
+   "sha256": "4739722bd343660d94f8a12c46f93e2b6c5ecca5616119814f6f0fe9e512d9df",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q207846.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q207846.json",
+   "fetched": "2026-12-05T05:47:39Z",
+   "bytes": 168368,
+   "sha256": "8bc2036e6f0a60691830fcc5e82e8c27dd13a9792e50321d0bed6e67c52f879b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q207846.html": {
+   "url": "https://www.wikidata.org/wiki/Q207846",
+   "fetched": "2026-12-06T15:51:17Z",
+   "bytes": 606897,
+   "sha256": "47f5da4cddb7d1e056d4f0328ad7209f3011bd0652892cef6fc73b01b23c3e61",
+   "licence": "CC0 1.0"
+  }
+ }
+}

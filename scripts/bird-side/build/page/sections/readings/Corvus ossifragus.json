@@ -1,0 +1,917 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By eye, a fish crow is extremely hard to tell from an American crow, and people often get it wrong. What sets it apart most is its voice.",
+   "key_sha256": "659453c692d8e518bcbbea52d6857c53edd0ff37397810ee6c3ec66f166a7eca",
+   "note": "Matches \"extremely difficult and […]\" and \"the most outwardly […]\" is the voice; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, setting it beside the common crow: decidedly smaller, the voice different, the habits not the same.",
+   "key_sha256": "b1d918ab910408b79e04ca90ac58564a692f75d1e28a595878448319ac94ea43",
+   "note": "Coues 1903 says \"decidedly smaller… the voice is different, and the habits are not the same\", and he compares it with the common Crow. The source kind and year are right.",
+   "rests_on": [
+    "voice1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Caw caw” is the call an American crow gives most often. A fish crow’s commonest call is “nyuh unh” instead, a nasal sound.",
+   "key_sha256": "bda74c6ea1b58d6ab611e4194eb538696b962617c3dbc3286abcad901fb6df83",
+   "note": "The grounds say \"the most common […]'\".",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have also written the fish crow’s call as “ark-ark-ark”, through the nose, or as a begging “waw-waw”.",
+   "key_sha256": "1d2cde2935bc475f35a1d1927c7e8ec0eb9f6672a5f203632b01a3d399e62bc5",
+   "note": "The grounds say \"has been described […]'\". \"Through the nose\" renders \"nasal\".",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the two crows share their range, birders often tell them apart with a memory trick: ask the bird whether it is an American crow.",
+   "key_sha256": "a0c5949e89b28e3c1a05b08ca0174d1bb351b5b1f9037b9049cf71315067aa93",
+   "note": "The grounds say \"Birders often distinguish […]'\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 36–40 cm",
+   "key_sha256": "9a7863ab94df4d3a3124374a2f08107c8c20e1547e8e67945922bd2be0b1aa72",
+   "note": "The grounds say \"the total body […]\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings spread, about: 90 cm",
+   "key_sha256": "e2c48c19c05d2fc9d92f3411309c5d6732f232c067ba088eca2db6303ef22f58",
+   "note": "The grounds say \"The wingspan is […])\". The hedge \"approximately\" is kept as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult males, on average: 280–320 g",
+   "key_sha256": "5fbda7ce7ab3379e3c2c5e6a38ab53328c8dfb530aed6cdbbe395f87c8487192",
+   "note": "The grounds say \"average adult weight […]… in males\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult females, on average: 247–293 g",
+   "key_sha256": "497fbd003bb9ed426a12ede9966cef6caccc0ed1be995b5c442b8af6ec8327af",
+   "note": "The grounds say \"247–293 grams… in females\", given as an average adult weight.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Next to an American crow it is the smaller bird, with smoother, silkier feathers and usually a somewhat slimmer bill.",
+   "key_sha256": "3b10c0a843753bf844072f9ad5d45749295b4a890e25d105b979b6080f2d7951",
+   "note": "The grounds say \"is smaller and […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill and feet tend to be more slender, and the upper bill may end in a small, sharp hook.",
+   "key_sha256": "e9aa93d7b96edf2932d55b673e76ad6213ef027dde9372518c79e1080bc7595f",
+   "note": "The line matches \"tend to have […]\" and \"There may also […]\". Both hedges, \"tend\" and \"may\", are kept.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, its black feathers shine blue or blue-green; below, the black is tinted more greenish. Its eyes are dark brown.",
+   "key_sha256": "0d02d57f12d083a03615b3155ca06ad7a8ddca8dcd19830179b09a5d0b68c8e0",
+   "note": "The line matches \"upperparts have a […]\" and \"The eyes are […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fish crow is linked with wetlands. It is a regular on beaches and marshes of the coast, at lakes and marshes inland, along rivers and their banks, and on the land right next to all of these.",
+   "key_sha256": "a87d5912454bfb301a0dd5f62e8e89852f4aed95d674edfc733e8c7b88592ef0",
+   "note": "The line matches \"associated with wetland habitats\" and the list \"Coastal marshes and […]\". Leaving out the region is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book sums the bird up in three words: common, maritime (of the sea) and piscivorous (fish-eating).",
+   "key_sha256": "bf77c0a930482063cb048ef380e40a4ae5368bac2c8460276d4128587dbd6f0b",
+   "note": "The ground is Coues, Key to North American Birds, 1903, p. 490: \"Common; maritime, piscivorous.\" The book, the year and the three words agree, and the glosses are plain meanings.",
+   "rests_on": [
+    "maritime"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an omnivore. Fish are on its list: stranded ones, and live ones if the moment favours catching them. So are small crustaceans and other invertebrates (animals without a backbone).",
+   "key_sha256": "49667c3170d6d07bcb27e1540a09ff5768a9d5e9fd932c04313a8cfc261fd550",
+   "note": "The line matches \"The fish crow […]\" and \"small crustaceans... other invertebrates, stranded […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peanuts, grains and fruits from many trees are eaten too, as are small reptiles, birds’ eggs and nestlings and, where there are any, people’s scraps.",
+   "key_sha256": "e8cb46c9aec892b71ee723d196b775b57aa8b3daee4286706f0676450daa673c",
+   "note": "The line matches \"eggs and nestlings […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ground and shallow water are where it mainly takes its food.",
+   "key_sha256": "2d1e05e75f2d3393f87989aa750c7b45aaea0df344fd9cf372e855a7f89fd53a",
+   "note": "The line matches \"Food is taken […]\", and the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "88a58c1406cab4a41f7e2f07ebc5c7236b05d74c3de2f36fd53ca333661a9d56",
+   "note": "The figure matches \"Usually, four or […]\": the span, the unit and the hedge \"usually\" are all kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually builds its nest high in a tree. Often other fish crows’ nests stand in trees nearby, making up small, loose colonies.",
+   "key_sha256": "983586d3eeafba528f5e2d6e66cb90001681f4c2409b468871ad178818639285",
+   "note": "The line matches \"usually built high […]\", with both \"usually\" and \"often\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds are not strictly colonial, yet nests can stand within 100 yards of one another, above all where trees to nest in are scarce, as in marshes.",
+   "key_sha256": "1f4e60df20d9fb880e4f04bc3d5c90a5f19ec4264c1bb8361b30832c9cc50da1",
+   "note": "The line matches \"not strictly colonial […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the nest goes depends on the trees there are: near the top of an evergreen, a deciduous tree, a palm or a mangrove.",
+   "key_sha256": "1b4583806b90c85ba00bb3e88633a1b9bfef2d714a106da5273263999f268cad",
+   "note": "Matches \"Depending on what […]\"; using \"or\" for the list adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every time they try to breed, fish crows build a fresh nest.",
+   "key_sha256": "fea91c3b60f6643bbb87d390121c8bde9336a764ca6ea8ec9321a320c5bd4884",
+   "note": "Restates \"Fish crows build […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale blue-green with olive-brown blotches.",
+   "key_sha256": "1faf31f00d2ae54458fb61d9096b3a67aba69e3a0acf3808c434cf25bae938be",
+   "note": "Matches \"Pale blue-green […]\"; leaving out the clutch size is no fault.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says nest and eggs cannot be told for certain from the common crow’s, though they average smaller, and that the eggs are laid from February through May.",
+   "key_sha256": "9ed5effc3027e666aba4f282ede8fb2090dd458f8b33f86b9bf2501c853064c9",
+   "note": "The source is Coues, Key to North American Birds, 1903, a book: \"not to be distinguished with certainty from those of the common Crow, though averaging smaller\" and \"laid from Feb. through May.\"",
+   "rests_on": [
+    "nest1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it calls, a fish crow tends to hunch up and fluff out the feathers of its throat.",
+   "key_sha256": "2f17127d457c16bd9fb790c838cabc2a7097a9aa5b196f0b08580b2533ee9191",
+   "note": "Keeps the hedge of \"when calling, fish […].\"",
+   "rests_on": [
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It differs from the American crow in more than size: fish crows, for one thing, look as if they had shorter legs when they walk.",
+   "key_sha256": "2502931e8e848285e149c4d14a55e3dbf51b3596a4fdf854666042d9581e3a7c",
+   "note": "Rests on \"differences apart from […]\" and \"Fish crows also […]\"; leaving out the difficulty of telling them apart is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the sentence has the bird only on the eastern seaboard and along the Gulf of Mexico. Canada is filled whole too; the sentence puts its breeding birds there along Lake Ontario. “About this map” lists what a 1903 book names that is not drawn.",
+   "key_sha256": "1f4eb655f0c89bccafdea06bd0f8b1dfbb69cd0f423d1fac3ac5a9018c96328a",
+   "note": "Accurately states that the main part of the United States and Canada are filled whole while the sentences name only \"the eastern seaboard\", the Gulf coast and breeding \"along Lake Ontario\". It also accurately says the 1903 book's places are listed as not drawn.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From Maine down to Key West it lives along the east coast of the United States, and then westward on the Gulf of Mexico’s northern shore.",
+   "key_sha256": "e022425f9995cbfdff2857de64c02a54b4c4023889aa702e4f13ab87c341f766",
+   "note": "Restates \"eastern seaboard of […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Bahamas have it on record as a vagrant, with populations on islands such as Abaco and Grand Bahama.",
+   "key_sha256": "e8c583969ffd133d1480952d1362cbc0f37a47e64e299942be3246e1cfe2a447",
+   "note": "Follows \"documented to be […]\"; \"such as\" keeps \"like\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found quite some way inland too, along many river systems. From the early 1900s on, it has widened its range by following rivers.",
+   "key_sha256": "19d8887f93a7ea4648b5b62cc8688470e1dac942d26e93f24a46579fe5bf0b2f",
+   "note": "Matches \"found along many […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada is new ground: fish crows have moved in quickly since 2012, and populations breed along Lake Ontario.",
+   "key_sha256": "affa81bdfcfbe52476e4c9db65692d253f4e8e2618a1ce07d55e744beb8e7375",
+   "note": "The grounds say \"Since 2012, fish […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gave its range as the South Atlantic and Gulf States, from Louisiana to southern New England, and called it rare or casual beyond Long Island.",
+   "key_sha256": "c0891fcfc2dc70cda1163ce6685c3a3a3a6e39c1b9e3a04ec0bec4426d150c95",
+   "note": "Coues, Key to North American Birds, 1903, gives \"South Atlantic and Gulf States, Louisiana to southern New England, rare or casual beyond Long Island\". The book and year match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the 1903 book it stayed all year from New Jersey southward, and was in the lower Hudson and Connecticut valleys in summer only.",
+   "key_sha256": "cb51b1d3b24cbf3a67ece2dcb526835059936fcc26f1a7cf043e48e8d1659ef0",
+   "note": "The grounds say \"resident from New Jersey southward\" and \"in summer only in the lower Hudson and Connecticut valleys\". \"Stayed all year\" fairly renders \"resident\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It appears to stand up to West Nile virus somewhat better than the American crow does.",
+   "key_sha256": "da07d4e4c3e762188a3eb34071558ade36e90306d9063de6797dab07e477914f",
+   "note": "The grounds say \"appears to be […]\". Both the hedge \"appears\" and \"somewhat\" are kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "surv",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Survival rate reported, fish crows: up to 45%",
+   "key_sha256": "837db123bdf318fd046c4edf27f9493474c9471d6042ddc4233d114ca5632069",
+   "note": "The grounds say \"Survival rates of […]\". The figure, the unit and the hedge \"up to\" match, and the name says \"reported\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fish crow pair has been reported bringing up a young blue jay over several weeks.",
+   "key_sha256": "0bc5b99645585850158cecb05fb03a4e5dd1c0b67f216d4787c3490078d7b962",
+   "note": "The grounds say \"A pair of […]\". \"Several weeks\" is a fair plain rendering.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish crows are known to rob herons’ nests, and to nest inside heron colonies as well.",
+   "key_sha256": "2dd737829364c7ea7d4901212d5b1c697672a49789b6e4274389157b44dbf43d",
+   "note": "The grounds say \"known to raid […]\". The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It plucks food out of shallow water with its feet, hovering as it does so.",
+   "key_sha256": "118f09bbe3ec98df6a3715f657e24e952b6f4474a718bf381a035c50135e9654",
+   "note": "The grounds say \"shallow water where […]\". The line claims no exclusivity, so it does not lose the \"mainly\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The scientific name is Latin. Corvus means “raven”; ossifragus means “bone-breaker”, from frangere, “to break”, and os or ossis, “bone”.",
+   "key_sha256": "3f0a9d06d026a1a16b532c15c0efce7beb0be5d42b511f3791399e9f57d7f5a8",
+   "note": "The grounds give \"Corvus means 'raven […] ... and frangere\". The line matches these words.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s2",
+    "wp:Taxonomy_and_etymology/p1/s3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book adds that as a noun the Latin word also meant the ossifrage, osprey or sea-eagle: the Fish Hawk.",
+   "key_sha256": "feaf27165c79a74984439abc8258f36b921d6bf669f00fa4f8147f6be286b9e9",
+   "note": "The 1903 Coues book says \"as noun also ossifraga, the ossifrage, osprey, or sea-eagle, i. e., the Fish Hawk\". The noun form is ossifraga, but it is fairly the same Latin word.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alexander Wilson, a Scottish ornithologist, gave the bird its scientific name in 1812, in volume five of his American Ornithology.",
+   "key_sha256": "0a03c24fba4b2748a30a4d1a7a052eb6ebaad57d8a25015c77a0c57473742792",
+   "note": "The grounds read \"given its binomial […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The English name is Wilson’s as well: he put it down to the crow’s diet from the water, which local fishermen had described to him.",
+   "key_sha256": "aae0017ae0e2e8fe004d16a35459e5198acadca845786b8c3e1d0609647623cf",
+   "note": "The grounds read \"common name fish […]\". \"Diet from the water\" is a plain rewording of \"aquatic diet\".",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists the bird as the Southeastern Fish Crow.",
+   "key_sha256": "f39742e8760045809666afa97f8177d7edc83297093af45db6b74bf227c3e463",
+   "note": "The grounds show \"Southeastern Fish Crow\" in Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 490, so the kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "DNA suggests its nearest relatives are the Jamaican crow and the Hispaniolan palm crow.",
+   "key_sha256": "29451d4b0edbb8f13420c187d4b19b46255c1cc7dbe25d6b9d31a3fa15e8912f",
+   "note": "The grounds read \"DNA sequencing indicates […] ... and the Jamaican crow\". \"Suggests\" keeps the hedge, and the order of the two names does not matter.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first two rows are Wikipedia’s figures; the third is Wikidata’s.",
+   "key_sha256": "740b5b9581facb8b756e9f563bd4e06e77df4e338c0363765123e7176138a8bd",
+   "note": "The two adult weight rows come from the Wikipedia sentence (\"average adult weight […] ... in females\"). The birth weight row is marked \"by Wikidata\" (14.1 gram).",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The three words are Wikipedia’s. Fish has no picture here; the first line below names it.",
+   "key_sha256": "10f87e6c90106b024c3903909987473837a23af3047efc975456e64b79c24e8a",
+   "note": "Crabs, shrimps and grains are words of the Wikipedia sentence, and fish appears there too (\"stranded fish, and […]\") without a picture. The grounds do not show the line below the pictures, so it cannot be checked that it names fish.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “South Atlantic and Gulf States”, and the map does not draw it: groups of states, not single lands; no area of the map’s set has that name.",
+   "key_sha256": "3a96a2510efdda27864bef1dd6bdf225ec59b4b9c27ce61cd914cbc1fb5892b4",
+   "note": "The book's words \"South Atlantic and Gulf States\" name a group of states, not one land, so leaving them off the map is fitting. The map's name list is not among the grounds, so that no area bears this name could not be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Louisiana to southern New England”, and the map does not draw it: the two ends of a stretch (“… to …”): limits, not places of their own; and no area of the map’s set is named New England.",
+   "key_sha256": "3855468083ac2096762d07d9191971d33eb59a98b6a6133c1c4ff9d73976f789",
+   "note": "\"Louisiana to southern New England\" is a stretch told by its two ends, which are limits. The map's name list is not among the grounds, so the claim that none of its areas is named New England could not be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “rare or casual beyond Long Island”, and the map does not draw it: the book calls the bird rare or casual there, and the place is told by a limit (“beyond”).",
+   "key_sha256": "15914e7e2692c99d6de72c55727261544edbcf1541f502b5d17daec3c8183486",
+   "note": "The book says \"rare or casual beyond Long Island\", which is both a rarity hedge and a place told by a limit (\"beyond\").",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the lower Hudson and Connecticut valleys”, and the map does not draw it: valleys, told by their rivers; no area of the map’s set has such a name.",
+   "key_sha256": "fdb4c730d1d25481d46965a99f48f017b4520c33f6da3b4d1448b79e07e23ba9",
+   "note": "\"In summer only in the lower Hudson and Connecticut valleys\" names valleys by their rivers, not single lands. The map's name list is not among the grounds, so that no area bears such a name could not be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “resident from New Jersey southward”, and the map does not draw it: a limit and a direction (“from … southward”): the book says where the birds that stay all year begin.",
+   "key_sha256": "4eacb5fb4ca246127b0e605cb9e4583189349b3cc26a569b7eb45b16edb2176a",
+   "note": "The book's \"resident from New Jersey southward\" gives a starting limit and a direction for where the bird stays all year. The note fairly calls it a limit and a direction that the map does not draw.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s, each land whole. The Bahamas, where a line below has the bird as a vagrant, are not drawn. Nothing is filled from the 1903 book named below.",
+   "key_sha256": "0eb810cf46901094f693a82699f115a49ebb7b5688e82cebc3e0233e3bf1fc01",
+   "note": "The map lists only the United States (main part) and Canada, each from one Wikipedia sentence, and puts the 1903 book's places under \"Named in the book, not drawn\". The Bahamas sentence says \"vagrant\" and the Bahamas are not on the map.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ab14905b056ec4a51997af7171ea5a5264829f5eff21470354bcb0fb392a0461",
+   "note": "\"occurs on the […]\" names only a part of the United States as a place where the bird lives. Under the stated clause that part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1ea9df594a89ce981cbb09b6bc3a69e00cd0c258306e545823f9d76f7fedafe6",
+   "note": "\"fish crows have […]\" names Canada as a place of the bird, with no hedge. The sentence means only the Lake Ontario part, and \"Lives\" claims no more than it says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The answer, as Wikipedia writes it",
+   "key_sha256": "8e01b9ec13a8b893acf4dfb6ea4910fb7f5993391c4dd42d87bd33bce89e33c0",
+   "note": "The words under the label are Wikipedia's own: \"If he says […]\". They answer the mnemonic \"Just ask him […].\"",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Told by its voice",
+   "key_sha256": "7e7080bca5e56e287f66bcbf5124891d8c0c9701e1dd57fc47abf3542ec59c2a",
+   "note": "\"Visual differentiation ... is extremely difficult\" and \"The voice is […]\" carry the title that the bird is told apart by its voice.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p4/s1",
+    "voice1",
+    "nest1",
+    "wp:Description/p4/s4",
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth, by Wikidata",
+   "key_sha256": "59f1ab0df962a017786ff7f59b55721646ba4b64519fcd283f4702838ba52c57",
+   "note": "Wikidata gives \"mass: 14.1 gram; ... has role: birth weight\", which the row name says.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3201d99062264b0c0de65c706b4a858a0a1cfbe9e3c70f938e35798795b181da",
+   "note": "What stands under the title is length, wingspan, weights, bill, plumage and eye colour, all of size or look. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:1",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "5598716360a884e82e92f832bed794ae8f5ef4ce5436e64b22a702e3d469036a",
+   "note": "The quotation \"Eggs usually 4 or 5\" comes from Coues, Key to North American Birds, 1903, which is a book of 1903.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "For American crows the rate reported is near zero.",
+   "key_sha256": "9426b79f9963c41cc60eeb09946b5b739e93c70593674b61ee4943bc8d1f54c4",
+   "note": "The sentence says \"compared with near […]\", and the line states just that, beside the fish crow figure \"up to 45%\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Names and relatives",
+   "key_sha256": "55aca3ffff04ab8bfe6a56ff541b162e9ed39f877190a48738c5320b978b8f4c",
+   "note": "The part holds the scientific and English names (Latin meaning, Wilson 1812, \"Southeastern Fish Crow\") and its nearest relatives by DNA (\"most closely related […] ... and the Jamaican crow\"), so \"Names and relatives\" claims nothing more.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s2",
+    "wp:Taxonomy_and_etymology/p1/s3",
+    "H:s",
+    "H:s",
+    "wp:Taxonomy_and_etymology/p1/s1",
+    "wp:Taxonomy_and_etymology/p1/s4",
+    "H:s",
+    "wp:Taxonomy_and_etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The three words are Wikipedia’s. Fish, which the same sentence names, has no picture here.",
+   "key_sha256": "ef7203b8923dfc2657083c795d43ad1bb071d9c482a129436fdec97513aed335",
+   "note": "“crabs”, “shrimps” and “grains” all stand in the sentence “It feeds on […], … peanuts, and grains”. The same sentence names “stranded fish, and […]”, and the page's pictures are only these three, so fish has none.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The three words are Wikipedia’s. Fish, which the same sentence names, has no picture here.",
+   "key_sha256": "57736edd3e44d056b4cdd7193f9736224550cc48ed9398715ba5fd8f854ce483",
+   "note": "The sentence 'It feeds on […] ... peanuts, and grains' contains all three words, and also names fish. Only crabs, shrimps and grains have pictures on the page.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "which",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the sentence has the bird only on the eastern seaboard and along the Gulf of Mexico. Canada is filled whole too; the sentence puts its breeding birds there along Lake Ontario.",
+   "key_sha256": "f036287f575b247782688a588983d4600fb74592b7121428d147d2181f7f5d97",
+   "note": "The legend fills 'United States (main part)' and 'Canada' whole. The sentences limit the bird to 'the eastern seaboard … from Maine south […]' and to 'breeding populations along […]', and the line says exactly that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s, each land whole. The Bahamas, where a line below has the bird as a vagrant, are not drawn. Nothing is filled from the 1903 book named below.",
+   "key_sha256": "f916c43c4a3645f2c36da07c1a81d55fe0d61de20e51148cc826f08eda9c09ee",
+   "note": "The map is filled only under 'United States (main part), Canada', each from one Wikipedia sentence, so nothing comes from the Coues 1903 book. 'The picture shows: Canada and United States (main part)' supports the claim that the Bahamas ('documented to be […]') are not drawn, though the frame's span would reach them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1"
+   ]
+  }
+ ]
+}

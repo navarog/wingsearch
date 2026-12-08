@@ -1,0 +1,26 @@
+{
+ "bird": "Motacilla alba",
+ "files": {
+  "sections/wikipedia/White_wagtail.html": {
+   "url": "https://en.wikipedia.org/wiki/White_wagtail",
+   "fetched": "2026-12-06T15:53:37Z",
+   "bytes": 319546,
+   "sha256": "89350ef907306abca5e90fc8b19c126000ba9a4fedb07fa7599cf37876048b1c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25399.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25399.json",
+   "fetched": "2026-12-06T15:53:58Z",
+   "bytes": 217978,
+   "sha256": "6191629e5cc3b5a2ccf2e9ca04bff99ce62de6c7dc5d1a6fcbdeb163469c424e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25399.html": {
+   "url": "https://www.wikidata.org/wiki/Q25399",
+   "fetched": "2026-12-06T15:53:48Z",
+   "bytes": 759815,
+   "sha256": "8a431ad4c0e583db8a653bb03e364df3f24b5cfca7bf886914b958711923164a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

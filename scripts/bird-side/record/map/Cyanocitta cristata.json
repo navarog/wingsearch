@@ -1,0 +1,45 @@
+{
+ "bird": "Cyanocitta cristata",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Eastern N. Am.",
+   "fact": "map1",
+   "why": "the book has the bird “breeding throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Eastern N. Am.",
+   "fact": "map1",
+   "why": "the book has the bird “breeding throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CA-NL",
+   "kind": "all-year",
+   "words": "Newfoundland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "especially U. S.",
+   "why": "the book names the United States here only as the part of “Eastern N. Am.” where the bird is most at home (“especially”), not as a range of its own",
+   "fact": "nd4"
+  },
+  {
+   "words": "N. to Hudson’s Bay",
+   "why": "a direction and a limit (“N. to”), and the limit is a bay",
+   "fact": "nd2"
+  },
+  {
+   "words": "W. to the central plains",
+   "why": "a direction and a limit (“W. to”); no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

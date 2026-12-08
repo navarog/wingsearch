@@ -1,0 +1,889 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Certhia familiaris",
+ "common": "Eurasian Treecreeper",
+ "card": {
+  "id": 386,
+  "common": "Eurasian Treecreeper",
+  "set": "asia",
+  "points": 0.0,
+  "wingspan_cm": 20,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Treecreepers forage by hopping up tree trunks, then fluttering down to the base of the next tree.",
+  "power": "For every 3 [egg] in your [forest], gain 1 [invertebrate] or [seed] from the supply. You may cache up to 2 of them on this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 261,
+   "page": "117",
+   "lines": [
+    [
+     261,
+     2
+    ],
+    [
+     261,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "117",
+     "text_layer": "THE TREE-CREEPER. Certhia familiaris, Linnceus.",
+     "text": "THE TREE-CREEPER. Cérthia familiáris, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Certhia familiaris, Linnceus",
+       "scan": "Cérthia familiáris, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Tree-Creeper”, Certhia familiaris, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n260/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 261,
+   "page": "117",
+   "lines": [
+    [
+     261,
+     4
+    ],
+    [
+     261,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "117",
+     "text_layer": "Although tolerably numerous, the Tree Creeper is not very frequently observed, owing to its small size, modest colours, and the quickness with which it shifts its position on the trunk or branch of the tree where it is seeking for spiders and other insects that lurk in the crevices of the bark.",
+     "text": "Although tolerably numerous, the Tree Creeper is not very frequently observed, owing to its small size, modest colours, and the quickness with which it shifts its position on the trunk or branch of the tree where it is seeking for spiders and other insects that lurk in the crevices of the bark.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 261,
+   "page": "117",
+   "lines": [
+    [
+     261,
+     8
+    ],
+    [
+     261,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "117",
+     "text_layer": "It is generally distributed throughout Great Britain from Cornwall to Caithness, occasionally wandering to the Orkneys and Shetlands, and residing in Skye, though not found in the Outer Hebrides.",
+     "text": "It is generally distributed throughout Great Britain from Cornwall to Caithness, occasionally wandering to the Orkneys and Shetlands, and residing in Skye, though not found in the Outer Hebrides.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 261,
+   "page": "117",
+   "lines": [
+    [
+     261,
+     11
+    ],
+    [
+     261,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "117",
+     "text_layer": "In Ireland it is common in every county where timber prevails.",
+     "text": "In Ireland it is common in every county where timber prevails.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 261,
+   "page": "117",
+   "lines": [
+    [
+     261,
+     13
+    ],
+    [
+     261,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "117",
+     "text_layer": "In Norway the Tree-Creeper is abundant in all the lower coniferwoods up to Trondhjems-fjord; while eastward it occurs in Sweden, Russia, and across Siberia, as far north as trees flourish, to the Pacific.",
+     "text": "In Norway the Tree-Creeper is abundant in all the lower conifer-woods up to Trondhjems-fjord; while eastward it occurs in Sweden, Russia, and across Siberia, as far north as trees flourish, to the Pacific.",
+     "differences": [
+      {
+       "text_layer": "coniferwoods",
+       "scan": "conifer-woods"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 261,
+   "page": "117",
+   "lines": [
+    [
+     261,
+     16
+    ],
+    [
+     261,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 261,
+     "page": "117",
+     "text_layer": "Southward, it is found in Japan, Northern China, and Asia down to the Himalayas, in and south of which several distinct species replace it; westward, it inhabits Persia, Asia Minor, Tunisia, Algeria, and the basin of the Mediterranean generally as far as the Spanish Peninsula; and central it is distributed throughout Europe in suitable localities.",
+     "text": "Southward, it is found in Japan, Northern China, and Asia down to the Himalayas, in and south of which several distinct species replace it; westward, it inhabits Persia, Asia Minor, Tunisia, Algeria, and the basin of the Mediterranean generally as far as the Spanish Peninsula; and central it is distributed throughout Europe in suitable localities.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n260/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n260/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 262,
+   "page": "118",
+   "lines": [
+    [
+     262,
+     4
+    ],
+    [
+     262,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "118",
+     "text_layer": "Towards the middle of April the Tree-Creeper makes its nest; usually selecting a crevice between the partially detached bark and the trunk of a tree, or a narrow cleft in the bole; but not unfrequently placing it behind loose plaster, or under the eaves of a shed or dwelling; sometimes in the foundations of the nests of Birds of prey and Rooks, and in piles of timber or bricks.",
+     "text": "Towards the middle of April the Tree-Creeper makes its nest; usually selecting a crevice between the partially detached bark and the trunk of a tree, or a narrow cleft in the bole; but not unfrequently placing it behind loose plaster, or under the eaves of a shed or dwelling; sometimes in the foundations of the nests of Birds of prey and Rooks, and in piles of timber or bricks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 262,
+   "page": "118",
+   "lines": [
+    [
+     262,
+     9
+    ],
+    [
+     262,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "118",
+     "text_layer": "Fine straw or twigs, roots, grass and moss are the materials employed, with a lining of wool, feathers, and strips of inside bark — often that of the birch-tree.",
+     "text": "Fine straw or twigs, roots, grass and moss are the materials employed, with a lining of wool, feathers, and strips of inside bark—often that of the birch-tree.",
+     "differences": [
+      {
+       "text_layer": "bark — often",
+       "scan": "bark—often"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 262,
+   "page": "118",
+   "lines": [
+    [
+     262,
+     12
+    ],
+    [
+     262,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "118",
+     "text_layer": "The 6-9 eggs are white, spotted, zoned and blotched with reddish-brown and dull purple, especially towards the larger end: measurements \"62 by '47 in.",
+     "text": "The 6–9 eggs are white, spotted, zoned and blotched with reddish-brown and dull purple, especially towards the larger end: measurements ·62 by ·47 in.",
+     "differences": [
+      {
+       "text_layer": "\"62 by '47 in",
+       "scan": "·62 by ·47 in"
+      },
+      {
+       "text_layer": "6-9",
+       "scan": "6–9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 262,
+   "page": "118",
+   "lines": [
+    [
+     262,
+     14
+    ],
+    [
+     262,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "118",
+     "text_layer": "Incubation is assiduously performed by the female, who is, however, rather shy, slipping off her nest if she sees an intruder; but sometimes when the young are fledged, even though still in, or close to their home, the parents show remarkable indifference.",
+     "text": "Incubation is assiduously performed by the female, who is, however, rather shy, slipping off her nest if she sees an intruder; but sometimes when the young are fledged, even though still in, or close to their home, the parents show remarkable indifference.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 262,
+   "page": "118",
+   "lines": [
+    [
+     262,
+     18
+    ],
+    [
+     262,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "118",
+     "text_layer": "Two broods are often reared in the season.",
+     "text": "Two broods are often reared in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 262,
+   "page": "118",
+   "lines": [
+    [
+     262,
+     19
+    ],
+    [
+     262,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "118",
+     "text_layer": "The food, as already observed, consists principally of insects, and occasionally of seeds of the Scotch fir.",
+     "text": "The food, as already observed, consists principally of insects, and occasionally of seeds of the Scotch fir.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 262,
+   "page": "118",
+   "lines": [
+    [
+     262,
+     20
+    ],
+    [
+     262,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "118",
+     "text_layer": "The song of this little bird is shrill, but rather pleasing; and I have noticed that in the bright climate of the south of Europe, in the gardens of the Alhambra at Granada, for instance, it is much more prolonged and joyous than in the north.",
+     "text": "The song of this little bird is shrill, but rather pleasing; and I have noticed that in the bright climate of the south of Europe, in the gardens of the Alhambra at Granáda, for instance, it is much more prolonged and joyous than in the north.",
+     "differences": [
+      {
+       "text_layer": "Granada",
+       "scan": "Granáda"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 262,
+   "page": "118",
+   "lines": [
+    [
+     262,
+     24
+    ],
+    [
+     262,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "118",
+     "text_layer": "The call-note is a feeble cheeps cheep.",
+     "text": "The call-note is a feeble cheep, cheep.",
+     "differences": [
+      {
+       "text_layer": "cheeps cheep",
+       "scan": "cheep, cheep"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 262,
+   "page": "118",
+   "lines": [
+    [
+     262,
+     25
+    ],
+    [
+     262,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "118",
+     "text_layer": "When climbing, the stiff-pointed feathers of the tail are depressed; the bird ascending by their assistance and by that of its long curved claws, with a short jerking movement, and generally in spiral curves.",
+     "text": "When climbing, the stiff-pointed feathers of the tail are depressed; the bird ascending by their assistance and by that of its long curved claws, with a short jerking movement, and generally in spiral curves.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 262,
+   "page": "118",
+   "lines": [
+    [
+     262,
+     28
+    ],
+    [
+     262,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "118",
+     "text_layer": "In winter the Tree-Creeper may often be observed in company with various species of Titmouse, or with Golden- and Fire-crested Wrens.",
+     "text": "In winter the Tree-Creeper may often be observed in company with various species of Titmouse, or with Golden- and Fire-crested Wrens.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 262,
+   "page": "118",
+   "lines": [
+    [
+     262,
+     38
+    ],
+    [
+     262,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "118",
+     "text_layer": "Length about 475 in.",
+     "text": "Length about 4·75 in.",
+     "differences": [
+      {
+       "text_layer": "475",
+       "scan": "4·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up"
+   ],
+   "label": "Length",
+   "value": "4·75",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 262,
+   "page": "118",
+   "lines": [
+    [
+     262,
+     38
+    ],
+    [
+     262,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "118",
+     "text_layer": "wing 2-5 in.",
+     "text": "wing 2·5 in.",
+     "differences": [
+      {
+       "text_layer": "2-5",
+       "scan": "2·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n261/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "2·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "6.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food1",
+     "range1",
+     "range2",
+     "range3",
+     "range4",
+     "food2",
+     "habitat1",
+     "nest1",
+     "nest2",
+     "nest3",
+     "food3",
+     "voice1",
+     "voice2",
+     "habits1",
+     "range6",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range5",
+   "leaf": 261,
+   "parts": [
+    "Mr. Hartert (' Novitates Zoological,'",
+    {
+     "leaf": 262,
+     "p": [
+      "iv. pp. 136-139)",
+      "and Guatemala."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 262,
+   "parts": [
+    [
+     "The adult has",
+     "light brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 262,
+   "parts": [
+    "Length about 475 in.; wing 2-5 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "food1",
+  "range1",
+  "range2",
+  "range3",
+  "range4",
+  "food2",
+  "habitat1",
+  "nest1",
+  "nest2",
+  "nest3",
+  "food3",
+  "voice1",
+  "voice2",
+  "habits1",
+  "range6",
+  "number1",
+  "number2"
+ ]
+}

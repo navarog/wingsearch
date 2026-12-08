@@ -1,0 +1,25 @@
+{
+ "bird": "Dendrocopos major",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf475",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one bird clinging upright to a rough tree trunk, seen from the side with its bill pointing left. It has a straight, pointed bill, a dark cap, a pale face and belly, a dark back with a large white patch at the shoulder, and rows of white spots across its dark wing.",
+   "agrees": true,
+   "remark": "The figure is a black-line engraving of a single woodpecker gripping the mossy side of a rough trunk, in side view with its straight, pointed bill to the left; the black crown, white face and underparts, black back with a big white shoulder patch and rows of white spots on the black wing are all there. 'Upright' holds in the sense of head up and tail down, though the body slants about halfway between upright and level, head at upper left and tail at lower right. It leaves out the black stripe running from the bill down the side of the neck, the paler shaded band at the back of the head, the stiff pointed tail pressed to the wood with white-barred outer feathers, the clawed feet, and the leafy sprays and broken twig around the trunk.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf475",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 275, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head 'PICINÆ.' and the printed number 275, and the figure stands in the upper part of the page, above the heading 'GREAT SPOTTED WOODPECKER.' and the text. I searched all four quarters and read no name, initials, monogram or title; the only doubtful marks are a tiny row of dark strokes at the very bottom edge near the middle (lower-left corner of quarter 4) and some zigzag strokes at the bottom of quarter 3, which look like ground and grass strokes and cannot be read as letters at this enlargement. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

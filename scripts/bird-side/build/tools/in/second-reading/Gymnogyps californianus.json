@@ -1,0 +1,68 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The full stop after california'nus is faint in the print but can be seen. The vernacular names are printed in capitals and small capitals (type style). The stress mark is printed as a straight tick, in the same place as in the words.",
+   "words": "P. california'nus. (Of California. Fig. 477.) Californian Condor. Queleli."
+  },
+  "look-1": {
+   "same": true,
+   "note": "The hyphen of wing-coverts falls at a line end in the print (wing- / coverts).",
+   "words": "Adult ♂ ♀: Blackish, the feathers with browner tips or edges, quite gray or even whitish on wing-coverts and inner quills; primaries and tail-feathers black; axillars and lining of wings white; bill yellowish, reddening on cere, and skin of head orange or reddish; iris said by some to be brown, by others carmine."
+  },
+  "size-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "size-2": {
+   "same": true,
+   "note": "Curly double quotation marks in the print and in the words, with the semicolon inside the closing mark in both.",
+   "words": "Length 4–4½ feet; extent about 9½ feet; said to be sometimes “nearly 11 feet;” wing 2½–3 feet; tail 1¼–1½ feet"
+  },
+  "extent-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "extent-2": {
+   "same": true,
+   "words": "extent about 9½ feet"
+  },
+  "weight-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "weight-2": {
+   "same": true,
+   "words": "weight 20–25 lbs."
+  },
+  "nestlings-1": {
+   "same": true,
+   "words": "Nestlings covered with whitish down."
+  },
+  "food-1": {
+   "same": true,
+   "words": "This great creature rivals the South American Condor in size, and like it is powerful enough to destroy young or otherwise helpless animals as large as itself, though its usual food is carrion."
+  },
+  "range-1": {
+   "same": true,
+   "words": "It formerly inhabited the whole of the Pacific coast region from British Columbia to Lower California, E. to Arizona, where I saw it at Fort Yuma (mouth of the Gila) in 1865, and probably to some little portion of Utah; now much decreased in numbers, only locally distributed in Oregon and California, and restricted in the breeding season to California W. of the Sierras Nevadas S. of lat. 37°, including some parts of Lower California; known to have occurred in Arizona (Auk, July, 1899, p. 272). Casual in Alberta (Auk, Jan. 1897, p. 189)."
+  },
+  "columbia-1": {
+   "same": true,
+   "words": "Early in this century it abounded on the Columbia river, as we learn from the accounts of Lewis and Clark, and others, who had difficulty in keeping large game they had killed from the attacks of these formidable birds of prey."
+  },
+  "shy-1": {
+   "same": true,
+   "words": "They are still common in certain localities, and not likely to be soon exterminated, by poison or otherwise, as they are shy and sensible enough to betake themselves to the roughest country to breed in inaccessible places."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "The nidification is like that of the Turkey Buzzard; but eggs whitish, unmarked, narrowly elliptical, about 4.50 × 2.50."
+  },
+  "habits-1": {
+   "same": true,
+   "words": "The general habits appear to be the same as those of the Turkey Buzzard; the flight is similar."
+  }
+ }
+}

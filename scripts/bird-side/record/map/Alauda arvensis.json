@@ -1,0 +1,116 @@
+{
+ "bird": "Alauda arvensis",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "During the summer it is found throughout Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "RUS",
+   "kind": "lives",
+   "words": "eastward it is found, in suitable localities, across Russia, Siberia",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "The Sky-Lark visits Northern Africa",
+   "fact": "map3"
+  },
+  {
+   "area": "CHN",
+   "kind": "winters",
+   "words": "In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt",
+   "fact": "map4"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt",
+   "fact": "map4"
+  },
+  {
+   "area": "AFG",
+   "kind": "winters",
+   "words": "In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt",
+   "fact": "map4"
+  },
+  {
+   "area": "IRN",
+   "kind": "winters",
+   "words": "In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt",
+   "fact": "map4"
+  },
+  {
+   "area": "TUR",
+   "kind": "winters",
+   "words": "In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt",
+   "fact": "map4"
+  },
+  {
+   "area": "EGY",
+   "kind": "winters",
+   "words": "In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt",
+   "fact": "map4"
+  },
+  {
+   "area": "NZ-region-north-island",
+   "kind": "lives",
+   "words": "North and South Islands",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZ-region-south-island",
+   "kind": "lives",
+   "words": "North and South Islands",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-VIC",
+   "kind": "lives",
+   "words": "Victoria and Tasmania",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "Victoria and Tasmania",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "New South Wales",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Asia generally north of the Himalayas, as far as the coast of the Pacific, the Kuril and other islands, and Japan",
+   "why": "a part of Asia, bounded by a range of mountains, and after “as far as” the far ends of the range; the map draws whole areas and no such line",
+   "fact": "nd1"
+  },
+  {
+   "words": "its migrations extending regularly to the Canaries and occasionally to Madeira",
+   "why": "limits (“extending … to”): the book says how far its migrations reach, and Madeira it reaches only occasionally",
+   "fact": "nd2"
+  },
+  {
+   "words": "An example was shot at Hamilton, Bermudas, on June 12th 1850; while the importation of this species to the United States, Australia and New Zealand is notorious",
+   "why": "one bird shot in Bermuda is a straggler; of the United States, Australia and New Zealand the book says that the bird was brought there, not that it lives there",
+   "fact": "nd3"
+  },
+  {
+   "words": "Palestine",
+   "why": "a land’s name as it was used in 1899; it does not match one of the map’s areas of today",
+   "fact": "nd4"
+  }
+ ]
+}

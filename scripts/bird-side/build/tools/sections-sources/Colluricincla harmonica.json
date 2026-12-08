@@ -1,0 +1,26 @@
+{
+ "bird": "Colluricincla harmonica",
+ "files": {
+  "sections/wikipedia/Grey_shrikethrush.html": {
+   "url": "https://en.wikipedia.org/wiki/Grey_shrikethrush",
+   "fetched": "2026-12-06T15:47:49Z",
+   "bytes": 120424,
+   "sha256": "286981d94dee481b1c17eb477a8ed0fe9cf375c26afb1d0906bd4e47bd57e4ab",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q605763.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q605763.json",
+   "fetched": "2026-12-05T03:02:22Z",
+   "bytes": 119545,
+   "sha256": "245dd2ae7fd77d27a1d76ff0cd20b058c6ae34547c52662f11d55ea8e396ef3d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q605763.html": {
+   "url": "https://www.wikidata.org/wiki/Q605763",
+   "fetched": "2026-12-06T15:48:00Z",
+   "bytes": 430665,
+   "sha256": "a3fbac19042d8ab5f9959a69ec2bcb8e5a2bd7ead56a98c5ae45f22b22276712",
+   "licence": "CC0 1.0"
+  }
+ }
+}

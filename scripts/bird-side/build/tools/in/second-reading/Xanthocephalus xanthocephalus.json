@@ -1,0 +1,56 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: X. xanthoce'phalus. (Fig. 317.) YELLOW-HEADED BLACKBIRD. Name in capitals and small capitals (type style), the h of 'headed' a small capital. The stress mark after 'xanthoce' is a slanted prime-like stroke in print, a straight apostrophe in the words.",
+   "words": "X. xanthoce'phalus. (Fig. 317.) Yellow-headed Blackbird."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Degree sign after 58 present; three semicolons; all names agree.",
+   "words": "Western U. S. and British Provinces, N. to lat. 58°; E. regularly to Illinois, Iowa, Wisconsin, etc., casually to Ontario, Quebec, Pennsylvania, New York, New England, District of Columbia, S. Carolina, and Florida, accidentally to Cuba and Greenland; S. into Mexico; migratory, very abundant."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Its distribution is general on the prairies, but irregular; it flocks about ranches and settlements,"
+  },
+  "nest1-2": {
+   "same": true,
+   "note": "'coulées' has the acute accent on the first e in print, as in the words. Uncertain: the n of 'in' in 'collects in colonies' is closed at the foot and looks like a u ('iu'); read as n but not vouched for.",
+   "words": "and collects in colonies to breed in marshy spots, sloughs, and coulées, anywhere in its general range; I have myself found it breeding from New Mexico to Manitoba."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "All figures, the multiplication sign, the dashes of 5-6, 2-6, 3-4 and the four semicolons agree. 'Agelæus' has the ligature æ in print, as in the words. 'Scolecophagus' is in italics and divided at a line end (Scolecopha-gus).",
+   "words": "Nest a light but large thick-brimmed fabric of dried reeds and grasses, slung to growing ones, at no considerable elevation above the water; it is usually built late in May and in June; 5–6 inches in outside diameter, and about as deep; eggs 2–6, usually 3–4, 0.95 to 1.12 long by 0.69 to 0.78 broad, averaging 1.00 × 0.70; pale grayish-green, spotted as in Scolecophagus with reddish and other browns, and neutral tints, but seldom scrawled as in Agelæus."
+  },
+  "male-1": {
+   "same": true,
+   "note": "'tibiæ' has the ligature æ in print, as in the words. Male sign before the colon; both semicolons present.",
+   "words": "♂: Black, including lores and small space around eye and bill; whole head otherwise, neck, and breast, rich yellow, orange in high feather, the color extending interruptedly to or toward belly; some feathers around vent, and the tibiæ, usually yellow also."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 10.00–11.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 16.50–17.50"
+  },
+  "lenf-1": {
+   "same": true,
+   "words": "Length 8.00–9.50"
+  },
+  "known-1": {
+   "same": true,
+   "note": "'conspicuous' is divided at a line end (con-spicuous).",
+   "words": "A fine large species, conspicuous by its yellow head among the several Blackbirds that troop together in the West."
+  },
+  "tautonym-1": {
+   "same": true,
+   "note": "A closing round bracket follows the full stop after 'adopted' in print; it stands after the last word given and is not compared.",
+   "words": "and with all these names to select from, it is sad to think that the A. O. U. rules require us to perpetuate the tautonym above adopted."
+  }
+ }
+}

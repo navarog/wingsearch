@@ -1,0 +1,26 @@
+{
+ "bird": "Cathartes aura",
+ "files": {
+  "sections/wikipedia/Turkey_vulture.html": {
+   "url": "https://en.wikipedia.org/wiki/Turkey_vulture",
+   "fetched": "2026-12-06T15:46:52Z",
+   "bytes": 550727,
+   "sha256": "98d68bbfffbdcde9d594422a8b653d5ea7e232bdde1dc2bf2ad2499187ae4132",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q245181.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q245181.json",
+   "fetched": "2026-12-05T02:47:55Z",
+   "bytes": 161546,
+   "sha256": "6c9b879a75077ade9e6ace8dec30ed45e9914967dc8ee54a1ac3300d34dece83",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q245181.html": {
+   "url": "https://www.wikidata.org/wiki/Q245181",
+   "fetched": "2026-12-06T15:46:57Z",
+   "bytes": 598422,
+   "sha256": "4b21cfbe0852c9f87e629a8909bc74b0df2724cc2277d10c44e787df3dae3afe",
+   "licence": "CC0 1.0"
+  }
+ }
+}

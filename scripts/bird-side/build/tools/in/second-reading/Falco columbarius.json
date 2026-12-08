@@ -1,0 +1,38 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Æ is a ligature in the print, as given. The heading is in bold lower-case with 'The Merlin.' in italic.",
+   "words": "1263. Æsalon regulus. The Merlin."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All decimal points (5·5, 8·75, 1·5, 1·3, ·8) are raised in the print, as given; a colon follows ·8. The scan is coarse black-and-white: the dots of several i's are lost ('mid-toe', the second 'wing') and the last figure, after the second 'wing', is a little broken but reads as 8.",
+   "words": "Length of females about 12; tail 5·5; wing 8·75; tarsus 1·5; mid-toe 1·3; bill from gape ·8: length of a male 11, wing 8."
+  },
+  "range0-1": {
+   "same": true,
+   "note": "The i's of 'Palæarctic' and 'region' have lost their dots in the scan; the letters still read as i. The æ ligature is in the print.",
+   "words": "The Palæarctic region."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Several i's have lost their dots in the scan ('Merlin', 'Sind', the second 'is'); they still read as i.",
+   "words": "The Merlin is found in the Western Himalayas, the Punjab and Sind, but only, so far as is known, in winter."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It also visits Gilgit at the same season, and probably breeds farther north."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "For courage and speed no Falcon ranks before the Merlin, and, despite its small size, it was formerly a great favourite with Falconers, both in Europe and in Asia."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The i's of 'lives' and 'laying' have lost their dots in the scan; they still read as i.",
+   "words": "It lives chiefly on small birds, and nests on the ground, laying 4 to 6 brick-red eggs of the usual falcon type."
+  }
+ }
+}

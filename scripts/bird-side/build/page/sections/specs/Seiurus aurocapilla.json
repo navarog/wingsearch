@@ -1,0 +1,830 @@
+{
+ "bird": "Seiurus aurocapilla",
+ "slug": "ovenbird",
+ "name": "Ovenbird",
+ "sources": {
+  "wikipedia": "Ovenbird",
+  "wikidata": "Q796672"
+ },
+ "why": [
+  "The lead is the nest: the article has the roofed nest on the ground called the “oven” and the bird named after it, and the 1903 book explains the name Oven-bird the same way. A child can picture it at once.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, and the days on the eggs against the age at first flight. The map is the 1903 book’s “N. Am.”, drawn as “Lives”, with six places from Wikipedia that tell the breeding lands from the winter lands."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The oven nest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is named after its nest, which people call the “oven”. The nest has a dome for a roof and a doorway in its side; it is woven out of plants and sits on the ground.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book says it is called Oven-bird from the way it roofs over its nest. The book calls it a pretty and engaging species.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "There is a family of birds called ovenbirds, and this bird, for all its name, is not one of them. It is a small songbird that belongs to the New World warblers.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11–16",
+        "unit": "cm",
+        "as": "11–16 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "19–26",
+        "unit": "cm",
+        "as": "19–26 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "14–28.8",
+        "unit": "g",
+        "as": "14–28.8 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "On average:",
+        "stat": {
+         "id": "wavg",
+         "fig": "19",
+         "unit": "g",
+         "as": "19 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female look the same: olive-brown above, and white below with heavy black streaks. A white ring goes round the eyes, and under the cheek runs a black stripe.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Orange feathers tipped with olive-green form a line on top of the head, with blackish-brown on both sides of it. The bird can raise the orange feathers into a small crest.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size2",
+      "say": "For a wood warbler it is large. Someone without training may sometimes take it for a thrush.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in mature forest, deciduous or mixed, above all in spots that have little undergrowth.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2",
+      "say": "When it looks for food it prefers woods where plenty of shrubs grow underneath. In short, the best place for it is a mixture of primary forest and secondary forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it may go in winter",
+       "stat": {
+        "id": "high",
+        "fig": "1,500",
+        "unit": "m",
+        "as": "up to 1,500 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In winter it lives mainly in lowlands. Costa Rica is named as one place where it may go higher.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "fruit"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s; the fruit is winter food. Its main foods, arthropods and snails, have no picture here."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main food is arthropods that live on land, and snails. In winter fruit is part of its diet too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It searches for food among dead leaves on the ground. Sometimes it hovers, or snaps up insects on the wing.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "usually lays 4–5 eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "eggs 4–6",
+         "to": "eggs 4–6"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "11–14",
+        "unit": "days",
+        "as": "11–14 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Age at first flight",
+       "stat": {
+        "id": "fledge",
+        "fig": "8–11",
+        "unit": "days",
+        "as": "8–11 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "of": "fledge",
+        "label": "Age at first flight",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A 1903 book describes the nest as on the ground, made of leaves, grasses and the like.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Both of the parents bring food to the young.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs have speckles of brown or gray. Only the female sits on them.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book calls the eggs white or slightly creamy, thickly speckled with reddish-brown and lilac.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "As it walks it often tips up its tail and bobs its head. A resting bird may flick the tail up and lower it slowly; an alarmed one flicks it often, starting half raised.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "walk1",
+      "say": "A 1903 book has it spend much of its time on the ground, going among fallen leaves with mincing steps.",
+      "on": [
+       "walk"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "Its main song is a row of two-syllable phrases, strident and rather low in pitch. They come about eight times with no pause between, growing louder.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "song2",
+      "say": "A 1903 book says the woods resound in May with its loud crescendo chant.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "songwords",
+      "wpq": "wp:Vocalizations/p1/s2",
+      "from": "chur-tee",
+      "to": "chur-TEE!"
+     },
+     "lead_in": "How it sounds, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Ovenbirds hold territories the whole year. Each lives alone, or as one of a mated pair when it is the season for breeding; for a short while the young stay with the pair.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "N. Am.",
+       "to": "N. Am."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "W. to Colorado, Montana and Alaska",
+       "to": "W. to Colorado, Montana and Alaska"
+      },
+      "why": "a limit (“W. to”): the book says how far west the bird goes, not that it fills those lands; all three lie inside North America, which is filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "winters from our S. border southward",
+       "to": "winters from our S. border southward"
+      },
+      "why": "a limit and a direction (“from … southward”); the words hold no name of an area of the map’s set"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “N. Am.”; the map fills North America whole. It is drawn as “Lives”: the book has the bird breed throughout its range there and winter from “our S. border” southward. The book’s western limit (Colorado, Montana and Alaska) is not drawn by itself. Where the legend lists a land under “Breeds” or “Winters”, that is for Wikipedia’s words.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern United States"
+     }
+    },
+    {
+     "area": "US-FL",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Florida"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s3",
+      "from": "many Caribbean islands"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p1/s3",
+      "from": "northern Venezuela"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America is filled whole for a 1903 book’s “N. Am.”. Sentences of Wikipedia’s mark Canada and the United States (without Alaska and Hawaii) as “Breeds”, and Florida, Central America, the Caribbean and Venezuela as “Winters”. Each land is filled whole, though the lines below name only the east of the United States, many of the Caribbean islands and the north of Venezuela. Of South America, whose north the second line’s small line names, only Venezuela is filled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a migrant that breeds in the east of North America: its breeding forests are found in the eastern United States and across Canada.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It spends the winter in Florida, in Central America, on many of the Caribbean islands and in northern Venezuela.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Migrating ovenbirds head for the south-east of the United States, for the Caribbean, and for a stretch that runs from Mexico to the north of South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The first set off in late August and are seen on the winter grounds from September, at the earliest; more come in waves until about late October. They start back from late March to early May, and they reach the breeding grounds all through April and May.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Brown-headed cowbirds are nest parasites, and ovenbird nests are open to them. In some areas these cowbirds are becoming more common.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "Even so, the number of ovenbirds seems to be holding steady.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Its nest sits on the ground. So predation by chipmunks, red squirrels and snakes is a greater worry than it is for birds that nest in trees.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Chipmunks are known to have dug straight into a nest and eaten the young.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "At twilight a male also sings while flying, the way a skylark does: a sweet, chattering song. Diving back to earth, he jumbles pieces of his main song together with sputtering notes and mimicry.",
+      "on": [
+       "wp:Vocalizations/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When an animal that might be a predator comes near the nest, the female can put on a show to distract it: she acts like a bird that is hurt.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Robert Frost wrote a poem about this bird and called it “The Oven Bird”. It appeared in 1916 in Mountain Interval, a collection of his poems.",
+      "on": [
+       "wp:In_literature/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1766 and named it Motacilla aurocapilla. The second word is put together from Latin: aurum, “gold”, and -capillus, “-crowned”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Seiurus, the name of its genus, comes from an Ancient Greek word that means “wag-tail”. No other species is placed in that genus.",
+      "on": [
+       "wp:Taxonomy/p1/s7",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book gives it four English names: Golden-crowned Wagtail Warbler, Golden-crowned Accentor, Golden-crowned Thrush and Oven-bird.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "In 1758 George Edwards, an English naturalist, described and drew “The golden-crowned thrush” in one of his books. Linnaeus worked from that account.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In winter the birds tend to weigh more, most of all when migration begins.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "a detail of the weight; Size and look has four tiles already"
+  },
+  {
+   "say": "A 1903 book gives the length as 5.75–6.50, usually 6.00–6.25, and names no unit there.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage names no unit, and the build holds no metric figure for it; Wikipedia’s length stands on the face"
+  },
+  {
+   "say": "The article also measures the wing chord, the tail, the bill and the tarsus.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "measures for a bird in the hand, not for a child of ten"
+  },
+  {
+   "say": "On a young bird the stripe of orange on the crown is nearly or wholly hidden under olive-green feather tips.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long; the look has two lines already"
+  },
+  {
+   "say": "The beak is thin and pointed, dark above and horn-coloured below, with pinkish legs and feet.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "the page ran long; the look has two lines already"
+  },
+  {
+   "say": "A 1903 book calls it abundant in woodland, and migratory.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a word on its numbers in 1903; Conservation keeps to what the article says of today"
+  },
+  {
+   "say": "In each phrase of the song the stress usually falls sharply on the second syllable.",
+   "on": [
+    "wp:Vocalizations/p1/s2"
+   ],
+   "why": "the block of Wikipedia’s words shows the stress as written; the same sentence is not told twice"
+  },
+  {
+   "say": "A male sings loudest when he broadcasts the song, and more quietly when he answers a rival close by.",
+   "on": [
+    "wp:Vocalizations/p1/s3"
+   ],
+   "why": "the page ran long; Behaviour and voice has four tiles"
+  },
+  {
+   "say": "Its call is a sharp “chik!” of varying pitch; an excited bird may give it several times.",
+   "on": [
+    "wp:Vocalizations/p1/s5",
+    "wp:Vocalizations/p1/s7"
+   ],
+   "why": "the page ran long; the song is what the bird is heard by, and the call’s sentence holds a leftover note of an archive in its text"
+  },
+  {
+   "say": "It strays to Europe now and then, and regularly to California.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "stray birds are no part of the range; Range has three lines under the map"
+  },
+  {
+   "say": "When migrating they tend to form bigger groups, which break up again at the journey’s end.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the page ran past 60 statements"
+  },
+  {
+   "say": "Migration dates seem to have changed little through the 20th century.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the page ran long; the dates themselves are shown"
+  },
+  {
+   "say": "A 1903 book takes its range west as far as Colorado, Montana and Alaska.",
+   "on": [
+    "range1"
+   ],
+   "why": "the book’s limit stands in the box “About this map” among the places not drawn; the page ran past 60 statements"
+  },
+  {
+   "say": "The article counts three subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "their names stand in a list, which a page does not cite; not for a child of ten"
+  },
+  {
+   "say": "The waterthrushes were once placed in the same genus; they are no close relatives and now have a genus of their own, Parkesia.",
+   "on": [
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "about other birds more than about this one; Its names has three tiles"
+  },
+  {
+   "say": "Robert Bly names the bird too, in a poem called “The Slim Fir Seeds”.",
+   "on": [
+    "wp:In_literature/p1/s2"
+   ],
+   "why": "one poem is enough for a fun fact; Frost’s is about the bird itself"
+  },
+  {
+   "say": "Edwards had his specimen from a ship that was off the coast of a Caribbean island.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the article spells the island’s name in an unusual way, and the page would have to print it or mend it"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 11–16 cm. The 1903 book gives 5.75–6.50, usually 6.00–6.25, and its passage names no unit (by the book’s habit inches, which would be about 14.6–16.5 cm, at and above the top of Wikipedia’s span). Wikipedia’s stands on the face; the book’s is among the candidates, since the build holds no metric figure for it.",
+  "The clutch: Wikipedia has usually 4–5 eggs, the 1903 book 4–6. Both are shown, the book’s in its own words under the figure.",
+  "The eggs’ colour: Wikipedia has speckles of brown or gray; the 1903 book has a white or slightly creamy ground with reddish-brown and lilac speckles. Both are shown, each as its source’s.",
+  "The Latin of the name: the article reads the second half of aurocapilla as “-crowned”; the heading of the 1903 book gives capillus as hair. The article’s reading stands on the face; the book’s is told here only. The book’s heading also spells the name auricapillus; the card and the article have aurocapilla.",
+  "The winter range: the article’s opening names Central America, many islands of the Caribbean, Florida and the north of Venezuela; its part on distribution names the Caribbean, the south-east of the United States, and a stretch that begins in Mexico and ends in the north of South America. Both are told, one under the other; the map follows the opening, which names lands of the map’s set.",
+  "The map, the book: “N. Am.” fills the continent as the map’s set has it, with Greenland, Alaska, Mexico, Central America and the islands of the Caribbean. It is drawn as “Lives” and not as “Breeds”: the book has the bird breed throughout its range in North America and winter from the southern border southward, and the set’s continent holds lands on both sides of that border. The book’s western limit (Colorado, Montana, Alaska) is not drawn by itself; the fill takes in the West beyond it, and Greenland, which no source names.",
+  "The map, the article: Canada (clause “named”) and the main part of the United States (the sentence names its east; clause “part”) are “Breeds”; Florida and Central America (“named”), the Caribbean (many of its islands; “part”) and Venezuela (its north; “part”) are “Winters”. In the map’s set Central America holds Mexico. Not filled by themselves: Mexico and South America (named as the two ends of a stretch the birds migrate to, not as winter lands); Costa Rica (inside Central America); Europe’s lands, the Azores and California (stray birds).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says only that the IUCN does not count the bird as threatened, and names no year.",
+  "The cowbird sentence uses the word “vulnerable” of nests and nest parasitism, not as a Red List category; the page says “open to them”.",
+  "Food: the article’s main foods are land arthropods and snails, for which the build has no picture; the two pictures stand under “insects” (caught now and then in flight) and “fruit” (winter), and the note under them says so. The word arthropods is not explained on the page: no source in hand explains it.",
+  "The young are called altricial in the article; the word is not explained there and the page leaves it out, keeping only that both parents feed them.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The card prints a wingspan of 23 cm, inside Wikipedia’s 19–26 cm; only the card’s nest type is shown.",
+  "The food pictures: the pair of the cherry and “fruit” is new and no reader of pictures has held it yet; the note under the pictures names only the beetle as a stand-in, which a reader has held. If the cherry is held as a stand-in too, the note may want to name it.",
+  "Length: 59 statements and nearly 1,270 words on the face, above the guide’s aim; the map with its legend of seven places, its two lines and the three range lines takes a good part of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Breeding/p3/s3",
+   "why": "says the IUCN does not count the bird as threatened: no other status than Wikidata’s Least Concern, and no year"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "crini'tus",
+     "picture_has": "crini′tus",
+     "class": "accent"
+    }
+   ],
+   "note": "Only the form of the stress mark differs: the print has a slanting stress stroke (like a prime) after the second i, the words give a straight upright apostrophe. All letters, points and the figure 348 agree; GREAT CRESTED FLYCATCHER is in capitals and small capitals and runs over a line end.",
+   "words": "M. crini'tus. (Lat. crinitus, haired, i. e. crested; crinis, hair. Fig. 348.) Great Crested Flycatcher.",
+   "then": "kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Large: length 8.00–9.00; extent about 13.00"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Arkan-/sas divided at a line end in the print.",
+   "words": "Eastern U. S. and adjoining portions of Canada, west to Manitoba, Minnesota, Iowa, Missouri, Kansas, Nebraska, Arkansas, and about half of Texas; S. to Mexico, Central Am., and U. S. of Colombia in winter."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "win-/ters divided at a line end in the print; dashes in April–May and Aug.–Sept. as given.",
+   "words": "Migratory, chiefly in April–May, and Aug.–Sept.; breeds throughout its N. Am. range; winters chiefly extralimital, but a few remain on our extreme southern border."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The print divides cast-/off at the line end, so the hyphen of 'cast-off' stands at a line end and cannot be told apart from a dividing hyphen; irregu-/larly also divided. All else agrees.",
+   "words": "An abundant bird, locally and irregularly distributed in woodland, of loud harsh voice and quarrelsome disposition, noted for its habitual use of cast-off snake-skins in the structure of its nest."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "hol-/lows, rang-/ing and usu-/ally divided at line ends; purplish-/chestnut also stands across a line end (the next compound, purplish-chocolate, has its hyphen within the line).",
+   "words": "Nest in hollows of trees and similar retreats, which are filled with trash of the most miscellaneous description, sometimes accumulated in astonishing bulk; eggs unique (outside this genus) in pattern: ground color buff or rich creamy, heavily overlaid with numberless markings of purplish-chestnut, or purplish-chocolate, and others paler, sharp and scratchy, mostly lengthwise, but especially at the butt tangled up; size about 0.87 × 0.67 on an average, ranging from 0.80 × 0.60 to 0.95 × 0.70; number 4–8, usually 5 or 6; laid in May and June."
+  }
+ }
+}

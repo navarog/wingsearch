@@ -1,0 +1,752 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Chalcophaps indica",
+ "common": "Asian Emerald Dove",
+ "card": {
+  "id": 358,
+  "common": "Asian Emerald Dove",
+  "set": "asia",
+  "points": 6.0,
+  "wingspan_cm": 44,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This is the state bird of the Indian state of Tamil Nadu.",
+  "power": "Lay 2 [egg] on each other bird in this column.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "mcgregor1909",
+   "leaf": 81,
+   "page": "59",
+   "lines": [
+    [
+     81,
+     1
+    ],
+    [
+     81,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "59",
+     "text_layer": "50. CHALCOPHAPS INDICA (Linnaeus). INDIAN BRONZE-WINGED DOVE.",
+     "text": "50. CHALCOPHAPS INDICA (Linnæus). INDIAN BRONZE-WINGED DOVE.",
+     "differences": [
+      {
+       "text_layer": "(Linnaeus)",
+       "scan": "(Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Chalcophaps indica (Linnæus), “Indian Bronze-winged Dove”: the card's bird, as found in the Philippines",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "p",
+   "volume": "mcgregor1909",
+   "leaf": 25,
+   "page": "3",
+   "lines": [
+    [
+     25,
+     0
+    ],
+    [
+     25,
+     0
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "3",
+     "text_layer": "PREFACE.",
+     "text": "PREFACE.",
+     "differences": []
+    }
+   ],
+   "level": "running head",
+   "speaks_of": "“Preface”, the running head of the page: the manual on how it was made, not an account of one species",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "names",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 81,
+   "page": "59",
+   "lines": [
+    [
+     81,
+     7
+    ],
+    [
+     81,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "59",
+     "text_layer": "Ba-to ha-to si-li, Manila; ma-nd-tad, Bohol; ac-bd-on, Ticao; ha-na-td, Cagayancillo; U-mu-kin, Calayan.",
+     "text": "Ba-to ba-tó si-li, Manila; ma-ná-tad, Bohol; ac-bá-on, Ticao; ba-na-tá, Cagayancillo; li-mú-kin, Calayan.",
+     "differences": [
+      {
+       "text_layer": "ha-to",
+       "scan": "ba-tó"
+      },
+      {
+       "text_layer": "ma-nd-tad",
+       "scan": "ma-ná-tad"
+      },
+      {
+       "text_layer": "ac-bd-on",
+       "scan": "ac-bá-on"
+      },
+      {
+       "text_layer": "ha-na-td",
+       "scan": "ba-na-tá"
+      },
+      {
+       "text_layer": "U-mu-kin",
+       "scan": "li-mú-kin"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 81,
+   "page": "59",
+   "lines": [
+    [
+     81,
+     23
+    ],
+    [
+     81,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "59",
+     "text_layer": "Indian and Malay Peninsulas, Indo-Chinese countries, Sunda Islands, Nicobars, Andamans, Moluccas, Ceylon, Celebes, Xew Guinea.",
+     "text": "Indian and Malay Peninsulas, Indo-Chinese countries, Sunda Islands, Nicobars, Andamans, Moluccas, Ceylon, Celebes, New Guinea.",
+     "differences": [
+      {
+       "text_layer": "Xew",
+       "scan": "New"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 81,
+   "page": "59",
+   "lines": [
+    [
+     81,
+     25
+    ],
+    [
+     81,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "59",
+     "text_layer": "Adult male. — Forehead and superciliary stripe white, shading into slate-blue on crown and nape; upper back and neck washed with slateblue; primaries, primary-coverts, and alula dull brown; small lesser coverts on shoulder tipped with white; rest of wings and back rich metallic green, changing to rich bronze when specimen is held away from the light;",
+     "text": "Adult male. — Forehead and superciliary stripe white, shading into slate-blue on crown and nape; upper back and neck washed with slate-blue; primaries, primary-coverts, and alula dull brown; small lesser coverts on shoulder tipped with white; rest of wings and back rich metallic green, changing to rich bronze when specimen is held away from the light;",
+     "differences": [
+      {
+       "text_layer": "slateblue",
+       "scan": "slate-blue"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 81,
+   "page": "59",
+   "lines": [
+    [
+     81,
+     37
+    ],
+    [
+     81,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "59",
+     "text_layer": "Iris brown; bill coral-red, dark at base; legs dark carmine; feet bluish; nails horn.",
+     "text": "Iris brown; bill coral-red, dark at base; legs dark carmine; feet bluish; nails horn.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 81,
+   "page": "59",
+   "lines": [
+    [
+     81,
+     38
+    ],
+    [
+     81,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "59",
+     "text_layer": "A specimen from Mindoro measures: Length, 255; wing, 152; tail, 92; culmen from base, 23; tarsus, 27; middle toe with claw, 30.",
+     "text": "A specimen from Mindoro measures: Length, 255; wing, 152; tail, 92; culmen from base, 23; tarsus, 27; middle toe with claw, 30.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "mcgregor1909",
+   "leaf": 81,
+   "page": "59",
+   "lines": [
+    [
+     81,
+     25
+    ],
+    [
+     81,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "59",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 81,
+     "page": "59",
+     "text_layer": "A specimen from Mindoro measures: Length, 255",
+     "text": "A specimen from Mindoro measures: Length, 255",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up"
+   ],
+   "label": "Length, a male from Mindoro",
+   "value": "255",
+   "unit": "mm",
+   "unit_from": "unit",
+   "conversion": {
+    "unit": "cm",
+    "factor": 0.1,
+    "decimals": 1,
+    "value": "25.5",
+    "how": "10 mm = 1 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "mcgregor1909",
+   "leaf": 81,
+   "page": "59",
+   "lines": [
+    [
+     81,
+     25
+    ],
+    [
+     81,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 81,
+     "page": "59",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 81,
+     "page": "59",
+     "text_layer": "A specimen from Mindoro measures: Length, 255; wing, 152",
+     "text": "A specimen from Mindoro measures: Length, 255; wing, 152",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n80/mode/1up"
+   ],
+   "label": "Wing, the same male",
+   "value": "152",
+   "unit": "mm",
+   "unit_from": "unit",
+   "conversion": {
+    "unit": "cm",
+    "factor": 0.1,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "10 mm = 1 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 82,
+   "page": "60",
+   "lines": [
+    [
+     82,
+     16
+    ],
+    [
+     82,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 82,
+     "page": "60",
+     "text_layer": "The bronze-winged dove, because of its wide distribution, is a species little valued by the collector but its solitary and unolitrusive habits usually lead the novice to mistake it for a rarity.",
+     "text": "The bronze-winged dove, because of its wide distribution, is a species little valued by the collector but its solitary and unobtrusive habits usually lead the novice to mistake it for a rarity.",
+     "differences": [
+      {
+       "text_layer": "unolitrusive",
+       "scan": "unobtrusive"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n81/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n81/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 82,
+   "page": "60",
+   "lines": [
+    [
+     82,
+     18
+    ],
+    [
+     82,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 82,
+     "page": "60",
+     "text_layer": "In no place abundant, the species may be found in nearly every island where forest, or even a small growth of trees, exists to atford protected feeding grounds.",
+     "text": "In no place abundant, the species may be found in nearly every island where forest, or even a small growth of trees, exists to afford protected feeding grounds.",
+     "differences": [
+      {
+       "text_layer": "atford",
+       "scan": "afford"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n81/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n81/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 82,
+   "page": "60",
+   "lines": [
+    [
+     82,
+     20
+    ],
+    [
+     82,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 82,
+     "page": "60",
+     "text_layer": "Gates records two eggs of this species which were collected in Mindoro l)y the Steere Expedition.",
+     "text": "Oates records two eggs of this species which were collected in Mindoro by the Steere Expedition.",
+     "differences": [
+      {
+       "text_layer": "Gates",
+       "scan": "Oates"
+      },
+      {
+       "text_layer": "l)y",
+       "scan": "by"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n81/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n81/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "unit",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 25,
+   "page": "3",
+   "lines": [
+    [
+     25,
+     4
+    ],
+    [
+     25,
+     7
+    ]
+   ],
+   "heading": "p",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "3",
+     "text_layer": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefull;y reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+     "text": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+     "differences": [
+      {
+       "text_layer": "carefull;y",
+       "scan": "carefully"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "names",
+     "range",
+     "habits1",
+     "size1",
+     "size2",
+     "len",
+     "wing",
+     "habits3",
+     "food1",
+     "nest2",
+     "unit"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 81,
+   "parts": [
+    [
+     "Birds' Eggs (1901),",
+     "(1906), 14."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 81,
+   "parts": [
+    [
+     "Adult female. —",
+     "pairs more or less"
+    ],
+    {
+     "leaf": 82,
+     "p": "rufous basally.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 82,
+   "parts": [
+    [
+     "A specimen from",
+     "ekiw, 28."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 82,
+   "parts": [
+    [
+     "Eyes dark brown;",
+     "light brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 82,
+   "parts": [
+    [
+     "Seven specimens average,",
+     "Worcester MS.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "common",
+   "leaf": 82,
+   "parts": [
+    "Exceedingly common througliout the group."
+   ],
+   "why": "the words of Bourns and Worcester in a manuscript that McGregor transcribes; the build's people name no such writer, so the passage cannot be shown"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 82,
+   "parts": [
+    "Invariably found on the ground and usually in deep woods."
+   ],
+   "why": "the words of Bourns and Worcester in a manuscript that McGregor transcribes; the build's people name no such writer, so the passage cannot be shown"
+  },
+  {
+   "item": "alights",
+   "leaf": 82,
+   "parts": [
+    "Usually alights on the ground again M-hen flushed."
+   ],
+   "why": "the words of Bourns and Worcester in a manuscript that McGregor transcribes; the build's people name no such writer, so the passage cannot be shown"
+  }
+ ],
+ "uses": [
+  "names",
+  "range",
+  "habits1",
+  "size1",
+  "size2",
+  "len",
+  "wing",
+  "habits3",
+  "food1",
+  "nest2",
+  "unit"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Riparia riparia",
+ "files": {
+  "sections/wikipedia/Sand_martin.html": {
+   "url": "https://en.wikipedia.org/wiki/Sand_martin",
+   "fetched": "2026-12-06T15:49:23Z",
+   "bytes": 240982,
+   "sha256": "1a33c4d2639be924441da7b41963eb301ecb24cbeb87e9069a6598161841a0a2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25909.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25909.json",
+   "fetched": "2026-12-05T05:51:11Z",
+   "bytes": 225900,
+   "sha256": "7642a942e2bbfc97c6850a7d4935436e39a5c4428f6a2e0d83bce5ad7e5397ec",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25909.html": {
+   "url": "https://www.wikidata.org/wiki/Q25909",
+   "fetched": "2026-12-06T15:49:33Z",
+   "bytes": 802834,
+   "sha256": "601e0f1db48c3b712f979a91fafb92908337ae97676bb6857de91836b7d742f4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

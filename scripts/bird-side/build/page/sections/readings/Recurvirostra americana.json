@@ -1,0 +1,972 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large wading bird, the American avocet has a long black bill that ends in a point and bends slightly upward toward the tip.",
+   "key_sha256": "f5f9b173401b65bdf818a219b9af959189bc12337843cebf9901c505b2bf3c08",
+   "note": "The ground says \"a large wader\" and \"The bill is […]\". It also says the bill \"is long\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Much of the time it is looking for food, in shallow water or out on mud flats. Often it swings its bill from one side to the other in the water, after crustaceans and insects.",
+   "key_sha256": "33ebbba52d45ab6b9b45068d010d43ccece318adb661f87db9aaccd7bcff8a0e",
+   "note": "The line keeps the hedges \"much of its time\" and \"often\". It matches \"sweeping its bill […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is more than twice as long as the bird’s small, round head.",
+   "key_sha256": "95dcaa93f6b535ddc6ab2cb07356a5ac16587951e9bf2e2693b48bef1fe4ceea",
+   "note": "The ground says \"surpassing twice the […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the bill varies in shape, from nearly straight to strongly bent back and hooked.",
+   "key_sha256": "13c3cad36d7ac26e9d041759d33d33e31d610d9802c323fa948829e43e015613",
+   "note": "The source is Coues, Key to North American Birds, vol. 2, 1903, a book from 1903. It says the bill is \"varying in shape from nearly straight to strongly recurved and hooked\"; \"bent back\" is a plain rendering of \"recurved\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 40–51 cm",
+   "key_sha256": "84c01fdd8d541503de123bcb719d24f88763b8277c96e632de8dc1065e9a64b5",
+   "note": "The ground says \"measures 40–51 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 68–76 cm",
+   "key_sha256": "bfadea490f35ece2f288c4d31739eea2f0de89c53c90d45e887266db02ed5fe9",
+   "note": "The ground says \"has a wingspan […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 275–420 g",
+   "key_sha256": "52e033fbb8092b0eb81b150ccbf20d002309e9e0ed3d6c50586b590abd5716d7",
+   "note": "The ground says \"weighs 275–420 g\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its back is black and white and its belly white. The legs are long, thin and a pale grey-blue; the feet are slightly webbed.",
+   "key_sha256": "07b3ec316e2a8ba89ad1e2b030fe31f6cca82a303130d74d51abd490e60ffccd",
+   "note": "The grounds say \"black and white […]\" and \"a pastel grey-blue\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the breeding season the head and neck turn a brassy orange, which runs some way down onto the breast. Afterwards white and grey feathers take the place of the bright ones.",
+   "key_sha256": "1e99ef83d039fef27f17d30d850abbfeb9850869a80d82a486855c8a173453bb",
+   "note": "The grounds say \"brassy orange on […]\" and \"swapped out for […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shallow lakes, prairie ponds, marshes and beaches are where it breeds.",
+   "key_sha256": "6d1b8aa5a3ea768dec6259bf86996f2143aa3199c73e3e431ac99e85d62e0e18",
+   "note": "The ground says \"The breeding habitat […]\". The line leaves out the region, which is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The water of the wetlands it breeds in may be anything from fresh to extremely salty.",
+   "key_sha256": "b2211654e3f823b7ab7cbc1ca8937574a3b949d65977256cf16e24612d49f193",
+   "note": "The grounds say \"breeds in anything […]\". The line keeps this and only leaves out the place (western and mid […]).",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it abounds in the West, above all in alkaline country, and loves shallow alkaline pools.",
+   "key_sha256": "6fc8b32a08f02a93b1944981267d34888f46d9a84d3b8a0a6d0004c013e4c25d",
+   "note": "Coues, Key to North American Birds, 1903, says \"Abounding in the West, especially in alkaline regions\" and \"the shallow alkaline pools it loves so well\". The book and its year match.",
+   "rests_on": [
+    "habitat2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it eats a great many brine shrimp. In the breeding season it goes on eating them, but its main food then is brine flies.",
+   "key_sha256": "f469e7a884b6f838f29421184d1b359201874a41ed9c8de6c51b964a10164f21",
+   "note": "\"In the winter […]\" and \"continue to eat […]\". \"A great many\" fairly renders \"extensively\", and \"main food\" keeps \"mainly\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds food by sight and by touch. By sight it mostly pecks at flies; it will also plunge its head and neck under water, or snatch an insect out of the air.",
+   "key_sha256": "0d13acb2f97cb7de0165ff579e9ce19047bb6ba1b83e10bce6b4df6b23bff9fb",
+   "note": "The grounds give \"both visual and […]\", and that it \"will also feed […] (head and neck ... submerged), snatching (catches a flying insect)\". The line matches this.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s7",
+    "wp:Food_and_feeding/p1/s8",
+    "wp:Food_and_feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 3–5 eggs",
+   "key_sha256": "f9aba5cb08ba0afe5f99ef40d8ce9ffc43700dd16281b3e4eaab55b05040fc80",
+   "note": "\"Around three to […]\": the number, the span and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 23–25 days",
+   "key_sha256": "e1218b9e6c83494ea38a0d72d1e1962a4a33e52f22e332141b188d4589738717",
+   "note": "\"They incubate them […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks from hatching until they should fly: 4–5 weeks",
+   "key_sha256": "8314b3a1c580d98b2f06a8745b3e17ed229eba0520a27da38195afbbbbe6eaee",
+   "note": "\"Expected to begin […]\". \"Should fly\" keeps the hedge \"expected\".",
+   "rests_on": [
+    "wp:Breeding/p1/s18"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a shallow dip in the ground, lined with pebbles, feathers, grass or other small things. Some avocets leave theirs with no lining at all.",
+   "key_sha256": "f397c8eda6a0dc98320f92a19ba2bca33f8efc2b0863dcb5cc23a41c2bd1dc3a",
+   "note": "\"Shallow indentations in […]\" and \"Some avocets do […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They nest near water, often beside black-necked stilts; the usual spot is a small island or a mucky shore.",
+   "key_sha256": "81bf9a348a292e03624873c23fcd85461e3657a4dd9506fb1f9a008d6f93178c",
+   "note": "\"Nesting takes place […].\" Both hedges, \"often\" and \"usually\", are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day the two parents take turns at sitting on the eggs. At night the female alone sits.",
+   "key_sha256": "9912e64b59f4e9ffe26c512286df8210310e672f88c7341487f8e803c93da3b1",
+   "note": "\"Both parents ... taking turns during […]).\"",
+   "rests_on": [
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Newly hatched chicks can walk and can feed themselves. Both parents look after them.",
+   "key_sha256": "dbb878e188a8d395dc7a6a43fecd54d91e21278d76c50e1c70970e8b7d492c02",
+   "note": "The grounds say the newborns are […]\" and that \"Both parents take […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s17",
+    "wp:Breeding/p1/s14"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each pair has a territory of its own and defends it against predators and against other avocets.",
+   "key_sha256": "e7681304d47e15af83c9c2818553d79f21aaf5d5c84b83f0d23cce5e19ad484e",
+   "note": "This restates \"Each pair defends […].\"",
+   "rests_on": [
+    "wp:Anti-predator_behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While sitting on eggs they mostly just tend the nest. But if the eggs are in danger right then, they may call loudly and fly at the threat.",
+   "key_sha256": "7ea8db266141d73fb18e43e56272522d6ff2667cd556f5066b33e64500e230cf",
+   "note": "The grounds say \"tend only to […]\". The line's \"mostly\" claims less than \"only\", so it adds nothing, and it keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Anti-predator_behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says its clamour is unceasing when its breeding places are invaded.",
+   "key_sha256": "cae738a5b1da093b2b258bfac3f32fe6c48a337e69eb545171a8e996288accd7",
+   "note": "The ground is Coues, Key to North American Birds, 1903: \"its clamor is incessant when breeding-places are invaded\". The line names the right kind of source and year, and \"unceasing\" means \"incessant\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It uses three different calls. Its common call, a loud “wheep”, is given again and again. The excited call sounds similar, but gets faster instead of keeping an even beat.",
+   "key_sha256": "035e395277a3d2f826814f69506939065c64dff19b45e7ec3e4eb02640a682ec",
+   "note": "The grounds say \"three distinct calls\", \"a loud repeated wheep\" and \"similar wheep sound […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The third is named the broken wing call. It is quite unlike the other two: a screech of distress, alarming and not tuneful.",
+   "key_sha256": "89f588e410450b1b545a0c3168264a941582b66571ffa83a888b5e8832613005",
+   "note": "The grounds say \"broken wing call\", \"noticeably different from […]\" and \"a distressed screech […]\". \"Quite unlike\" is a fair plain rendering of \"noticeably different\".",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in a migrating flock: 50–300 birds",
+   "key_sha256": "c7c73597f7295d174f8e937ce02c9c3a66902286c4d5430166f942b251e83f9a",
+   "note": "The ground says \"Flocks ranging from […]\". The number, the span and the name \"migrating flock\" match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled whole, though the 1903 book calls the bird rare in the east and only casual in New England. Alberta and Saskatchewan are filled whole, though Wikipedia’s sentence says parts of them; so is Mexico, where its sentence speaks of two coasts. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "42f7940f106680af3f9e5c74c08a7ee7096b66d4fd359d0487a7b9bdea46fa48",
+   "note": "The book says \"rare now in eastern U. S. and only casual in New England\", and Wikipedia says \"parts of Alberta, Saskatchewan\" and gives Mexico on both the Gulf and Pacific coasts. The map's \"Named in the book, not drawn\" list holds the book's other places, as the line says.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding grounds lie mostly near the Rocky Mountains, on their eastern side. They run north as far as southern Canada and take in parts of Saskatchewan and Alberta; southward they go down to parts of Texas, Oklahoma and New Mexico.",
+   "key_sha256": "3f1dbd98ca5e24cc56640efbf0e2da521b1dd647cd0d7bde734454f737fc804f",
+   "note": "The grounds say \"largely in areas […]\", \"parts of Alberta, Saskatchewan\" and \"down to parts […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It winters mainly on coasts: Florida, Georgia and the two Carolinas on the Atlantic; Texas, Florida and Mexico on the Gulf of Mexico; Mexico and California on the Pacific.",
+   "key_sha256": "3b69d412ce1bdf6d6a94ae2dc553bc61133232575a741c65a6d82234ca2a5e54",
+   "note": "The grounds say \"wintering grounds are […]\" and give the Atlantic states (North and South […], Florida). They give Florida, Texas and Mexico on the Gulf and California and Mexico on the Pacific; the line keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Avocets once lived over the greater part of the United States. Then they were wiped out on the East Coast.",
+   "key_sha256": "58e696a468c55b0d4763a0a7d3ebe29f9b736d334b5f03f112381363c201852f",
+   "note": "Matches \"previously found across […]\"; \"greater part\" renders \"most\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shooting and trapping made its numbers fall until the 1900s. In that time the bird was wiped out along the greater part of the United States’ eastern coast.",
+   "key_sha256": "358ecc291c5af27511dbd8103594813dbc3f53d0e162056ba7c1e75b56e20286",
+   "note": "Matches \"Shooting and trapping ... led to population […]\" and \"extirpated from most […]\"; the hedge \"most\" is kept as \"greater part\".",
+   "rests_on": [
+    "wp:Threats_and_conservation_status/p1/s1",
+    "wp:Threats_and_conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By 1918 avocets had become protected by a law named Migratory Bird Treaty Act, and they still are.",
+   "key_sha256": "01033da876fbaa425c95cb8af44c47f5806bab8b2a8e5a4372e58560014a57b2",
+   "note": "\"By 1918, Avocets […]\", and \"is protected under […]\" carries \"they still are\".",
+   "rests_on": [
+    "wp:Threats_and_conservation_status/p1/s3",
+    "wp:Threats_and_conservation_status/p1/s12"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New dangers have come since then. Poisons such as selenium, methylmercury and DDT have built up in its habitats in recent years, and natural wetlands are shrinking fast.",
+   "key_sha256": "7146c7a0c22b28a16d0e99a6411b32e2fbf8459f361e0426134874e729b55bfd",
+   "note": "Matches \"other threats have emerged\", \"Contaminants and toxins […] recent years\" and \"natural wetlands are […]\".",
+   "rests_on": [
+    "wp:Threats_and_conservation_status/p1/s4",
+    "wp:Threats_and_conservation_status/p1/s5",
+    "wp:Threats_and_conservation_status/p1/s8"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, the count of avocets has held steady. In the east of the United States it has even gone up steadily over the last few years, says the National Audubon Society.",
+   "key_sha256": "37483d59f97039d047d127d78a7dc2021c66079ad482a528a53890daa344061b",
+   "note": "Matches \"numbers have stayed […]\".",
+   "rests_on": [
+    "wp:Threats_and_conservation_status/p1/s11"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it lives: usually 9–15 years",
+   "key_sha256": "7c1fca80fe7b90f6bcd051addadc9a821bded386f339882467b855ad05d66d92",
+   "note": "\"typically live between […]\": the hedge is kept as \"usually\", and the span and unit are the same.",
+   "rests_on": [
+    "wp:Lifespan/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When an avocet dives at a predator, it makes its calls copy the Doppler effect: it sounds as if it were coming faster than it is, which is more frightening.",
+   "key_sha256": "58bad5c63c4aa9f85add9a2fde0016a0ad64c2ca55cb1e64e81edb6e1af0effd",
+   "note": "\"simulate the Doppler […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Anti-predator_behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An avocet may pretend to be sitting on eggs at a spot that has no nest at all, and then do the same at other spots close by.",
+   "key_sha256": "5b524c81f43fa546c0c23c4ce40eff0e0400dfc066f164268873f29587ef8058",
+   "note": "\"may pretend to […]\": the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Anti-predator_behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the bill is like whalebone and bends as easily as the bones of a corset, and that it gets its full curve only in old birds that have poked in the mud with it for years.",
+   "key_sha256": "8f2f73b91357a76421655c44af917842390c32c52c457862e4babd8da5931593",
+   "note": "The ground is Coues, Key to North American Birds, vol. 2, 1903, a book of 1903. The line follows \"resembles whalebone ... as flexible as the bones of a woman's corsets; ... full curvature only in old birds, who have poked in the mud with it for years\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it blue shanks, after its legs of pale grey-blue.",
+   "key_sha256": "3a7fd19429df1d3f2d2ad99cfda27ad56fd60f8ac1d704d96d177fb954b0e42f",
+   "note": "\"The legs are […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives two more names: “Irish Snipe” and Blue-stocking.",
+   "key_sha256": "6c6f65fa86939c2ac64f1d6a5f8a99ebf5c17ca2c5acf10087e161cc4dca8b0b",
+   "note": "The 1903 Coues Key lists \"Irish Snipe\" and Blue-stocking after \"American Avocet\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The genus name, Recurvirostra, joins two Latin words: recurvus, which means bent or curved backwards, and rostrum, which means bill.",
+   "key_sha256": "bd86877e7bca1b09ffa9c15bd60f81a4d033d68a66b5d00d89501f27193d2e60",
+   "note": "The ground says the genus name combines Latin recurvus, 'bent' or 'curved […], 'bill'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, formally described the bird in 1789 and coined its scientific name, Recurvirostra americana.",
+   "key_sha256": "aab0ef1fe425133b5224eef5d7393ab1d1288dd31a2921ee5c83e0264f35db51",
+   "note": "The ground says it was \"formally described […]\", who \"coined the binomial […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book’s span of the wings reaches much further than Wikipedia’s. That book calls the bird’s size extremely variable.",
+   "key_sha256": "92efeb18330083b3a910b016eba4fa1647c3d91e822dd78baa2b4f25b1ac932b",
+   "note": "The book's \"extent 28.00–38.00\" inches (71.1–96.5 cm) runs well past Wikipedia's 68–76 cm wingspan. The book does say \"Size extremely variable\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both words are Wikipedia’s.",
+   "key_sha256": "dbf277094c981e1d3cae6ef23e16999cc06534ecef68d1ba0921ce47128eebcf",
+   "note": "\"brine shrimp\" and \"flies\" both stand in Wikipedia sentences: \"feeds extensively on […]\" and \"pecking at flies\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “British Provinces”, and the map does not draw it: a name for several provinces together, not the name of one land.",
+   "key_sha256": "22d385a4170ac7025ce97ffa2b817fceda8a8398e287ebf4b4044b6d03e124e6",
+   "note": "\"British Provinces\" is a collective name for several provinces, not a single land the map can fill.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. in the interior to the Saskatchewan and Mackenzie River regions”, and the map does not draw it: a limit (“N. … to”): the book says how far north the bird goes, and tells it by the regions of two rivers.",
+   "key_sha256": "67476d7953bfa01159284fd528a58b6012525386bd101d5f2c9c85035497d290",
+   "note": "\"N. in the interior to the Saskatchewan and Mackenzie River regions\" is a northward limit given by two river regions.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. in winter from Louisiana, Texas, and southern California to Cuba, Jamaica, and Guatemala”, and the map does not draw it: a limit (“from … to”): the book says between which lands the bird is found in winter, not that it fills each of them.",
+   "key_sha256": "654847e1c52a0605daa58d402e94d37310d3df417c1800c785c398e38cfac41f",
+   "note": "\"S. in winter from … to Cuba, Jamaica, and Guatemala\" is a from-to span, not a statement that the bird fills each land.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “only casual in New England”, and the map does not draw it: the book says the bird comes there only casually.",
+   "key_sha256": "4306ebf52307dd7ba7fef3bf1efe49421e31395543399997d4ad785489e1052f",
+   "note": "The book says \"only casual in New England\", which the line renders faithfully.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled from a book of 1903; Alberta and Saskatchewan, as breeding lands, and Mexico, as a winter land, for sentences of Wikipedia’s. Inside the United States the map does not show where the bird breeds and where it winters: the lines below say that. Cuba, Jamaica and Guatemala, where the book ends the winter range, are not drawn.",
+   "key_sha256": "4dfb3123fa876337958aabffe516e45540f3f313369cdacb692e04dc1a821eb7",
+   "note": "This agrees with the map summary: Lives: United States (from the book's \"U. S.\"); Breeds: Alberta, Saskatchewan and Winters: Mexico (from Wikipedia sentences). It also agrees that Cuba, Jamaica and Guatemala, the end of the book's winter span, are not drawn.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "932657164041c1395e7cf0e4a52fcd5bdcc2bc9fc8c56ef48fa881d18cd56cb3",
+   "note": "Coues opens with \"U. S. and British Provinces\" as where the bird is found, which carries \"Lives\" for the United States. The book also says it is \"rare now in eastern U. S. and only casual in New England\", so it means mainly the West, but filling the whole area for a part is allowed by the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Alberta” and “Saskatchewan” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Alberta, Saskatchewan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "521d76aa29578f2fe10e58dd9de1346f8d8e605c33a5a792f1a2a51963b3ad4e",
+   "note": "\"These breeding grounds […]\" names both provinces as breeding places. \"Largely\" qualifies the breeding range as a whole, not these two lands, and the rule fills a land whole for a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d8be1c40b3289b35ee92e2f994e7fa97bab0eca6747291a870b947b79c06eb34",
+   "note": "\"There are also […]\" names the country Mexico as a wintering place, apart from the sea named \"Gulf of Mexico\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e6e3168fac7623b7b1caebdb9247ce0b72fc486bbf628bcd78920134a2f59aff",
+   "note": "The sentence says only that avocets were \"extirpated from the […]\". It states no Red List status and no year for one.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6047d42cce1caad8d37b9331a7e2b960a76f5fcf3f666d5fa478db29724b8f47",
+   "note": "\"The species was […]\" speaks of past range, not of any Red List status or year.",
+   "rests_on": [
+    "wp:Threats_and_conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The upturned bill",
+   "key_sha256": "222a461185729aca03f0ceb15ea1047c4065ee4c91a2d01e484364aa86f26524",
+   "note": "The part under the title describes the bill, which is \"curved slightly upwards […]\", so \"upturned\" fits. The 1903 book's \"nearly straight to strongly recurved\" is reported as variation and does not go against the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "4d18a45bd16decf0de4424ce4eaa1b9c94cb85911c6341d60ffc1f7612eb66cc",
+   "note": "The row stands beside 40–51 cm, which the sentence gives as the bird's \"length\" (\"measures 40–51 […]\").",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "2732519429272814afa537db72deac90cc7df2e3db23a8b1988016c72e05ca7c",
+   "note": "The row stands beside 68–76 cm, which the sentence gives as the \"wingspan\", and \"wings, spread\" is a plain word for wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, 1903 book",
+   "key_sha256": "68a5943d8d4ef55bf0df77b9df06d8797963d39e3c753d32a96fe4d763588a96",
+   "note": "Coues gives \"extent 28.00–38.00\", and extent is the old term for the spread of the wings. The figures are in inches, as \"length 16.00–20.00\" shows, and 28–38 in converts to 71.1–96.5 cm.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e23ae5b4f8894e67755a6869ab504b42b70da6a3c85a81fb3cb04ef63a27d58c",
+   "note": "What stands under the title is length, wingspan and weight figures together with plumage, legs and feet (\"black and white […]\", \"pastel grey-blue\" legs). \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "ext",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has:",
+   "key_sha256": "077618a80d98ba9661a2e9cd8ed0f50a9e19e2d2a7a0720d8e3f1a30cdc30155",
+   "note": "The quotation under it is cited as Elliott Coues, Key to North American Birds, vol. 2, 1903, so “A 1903 book” names the right kind of source and the right year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints “nest: ground”, which is exactly what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "77557dd76d06a84dba3023de08c84651868cb31fe64b41c623964203b6545c8a",
+   "note": "What stands under the title is territory defence, nest defence, clamour, the three calls and migrating flocks of 50–300. All of these are behaviour or voice, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Anti-predator_behavior/p1/s1",
+    "wp:Anti-predator_behavior/p1/s4",
+    "nest1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "0d796429d5bad6c3e2c1ec38ddf00220f1d7e835b691d6c6729dbf8d32ef13db",
+   "note": "Under it stand the IUCN status (least concern), the past decline, the 1918 Migratory Bird Treaty Act protection, present threats, numbers holding steady, and “typically live between […]”. These are conservation and life span, as the title says.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Threats_and_conservation_status/p1/s1",
+    "wp:Threats_and_conservation_status/p1/s2",
+    "wp:Threats_and_conservation_status/p1/s3",
+    "wp:Threats_and_conservation_status/p1/s12",
+    "wp:Threats_and_conservation_status/p1/s4",
+    "wp:Threats_and_conservation_status/p1/s5",
+    "wp:Threats_and_conservation_status/p1/s8",
+    "wp:Threats_and_conservation_status/p1/s11",
+    "wp:Lifespan/p1/s1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The upturned bill",
+   "key_sha256": "52ceed4274b0e0fb09734937380f5dc0406f8d07bcc7bb91ebebd0b8ec9ef177",
+   "note": "The title is carried by \"The bill is […].\" \"Upturned\" is a plainer word for that and claims no more than the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Wikidata has, for an adult:",
+   "key_sha256": "ff9c4032da14455d0ec50b928168175fb656e86a6de6b186c309ac6b5319b3d1",
+   "note": "Wikidata gives \"mass: 316 gram\" with the role \"adult weight\", so \"for an adult\" matches what the item marks.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "172b10f33fa3ea04dc7830556922b652c8556d4ccde3a2ff27114bc7a6e21e7d",
+   "note": "Everything under the title is size (length, extent, weight) or look (plumage, legs, feet, breeding colours). Every item is grounded, and 71.1–96.5 cm converts Coues's \"extent 28.00–38.00\" inches correctly.",
+   "rests_on": [
+    "ext",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Recurvirostra americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A shrimp stands for “brine shrimp”. Both words are Wikipedia’s.",
+   "key_sha256": "369fe272dd76196225d124ada7f6df1b763208130e913fa2cfdc2d5b6249bb97",
+   "note": "The words \"brine shrimp\" are Wikipedia's: \"it feeds extensively […]\". The picture is a generic shrimp, judged a stand-in, and the line says only that it \"stands for\" the word, so it claims no more than that.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s8"
+   ]
+  }
+ ]
+}

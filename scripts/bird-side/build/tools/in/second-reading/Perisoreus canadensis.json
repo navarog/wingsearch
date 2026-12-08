@@ -1,0 +1,47 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: P. canaden'sis. (Of Canada. Fig. 337.) CANADA JAY. WHISKEY JOHN. WHISKEY JACK. MOOSE-BIRD. GREASE BIRD. MEAT HAWK. CARRION BIRD. CAMP ROBBER. Names in capitals and small capitals (type style); the b of MOOSE-BIRD is a small capital, the B of GREASE BIRD and CARRION BIRD a full capital, as in the words. The stress mark after 'canaden' is a slanted prime-like stroke in print, a straight apostrophe in the words. Uncertain: the first n of 'Canada' in '(Of Canada.' has lost its arch and shows as two upright strokes; read as n.",
+   "words": "P. canaden'sis. (Of Canada. Fig. 337.) Canada Jay. Whiskey John. Whiskey Jack. Moose-bird. Grease Bird. Meat Hawk. Carrion Bird. Camp Robber."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Three pairs of double curly quotation marks, the curly apostrophe of hunter's, and the short dash after 'Feb.' (which stands at a line end, 'March.' beginning the next line) all agree. Uncertain: the n of 'in' in 'for nesting in late winter' is closed at the foot and looks like a u ('iu'); the same degraded shape of n recurs in these cut-outs, so it is read as n but not vouched for.",
+   "words": "The “Wisskachon” (whence “Whiskey John” and then “Whiskey Jack”) is noted for the familiarity and impudence with which it hangs about the hunter’s camp to steal provisions, for consorting with moose, and for nesting in late winter or early spring, Feb.–March."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Young birds may be found flying early in April in the U. S., though eggs may be taken in May in arctic regions."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All figures, both multiplication signs, the dash of 3-4 and the three semicolons agree; 'substantial' is divided at a line end. Uncertain: the n of 'in' in 'both in size' and in 'the range in length' is closed at the foot and looks like a u ('iu') in both places; read as n but not vouched for. The o of 'yellowish' is very faint (the word shows almost as 'yell wish').",
+   "words": "Nest usually on the bough of a spruce or other conifer, a large substantial structure, of twigs, grasses, mosses, plant down, and feathers, measuring 7 or 8 inches across outside by 4 deep, with a cavity about 3.00 × 2.50; eggs 3–4, rarely 5, 1.15 × 0.85, yellowish-gray to pale green, finely dotted and blotched with brown and slate, or lavender, especially about the larger end; others more uniformly and largely blotched; variation wide, as in other Jays, both in size and coloration, the range in length from 1.05 to 1.20."
+  },
+  "look-1": {
+   "same": true,
+   "note": "Both sex signs before the colon; both semicolons present; no comma after 'hind head', as in the words.",
+   "words": "Adult ♂ ♀: Gray, paler below than above, whitening on head, neck, and breast; a dark cap on crown, hind head and nape, separated by a gray cervical collar from the ashy-plumbeous back; wings and tail dark plumbeous, the feathers obscurely tipped with whitish."
+  },
+  "len-1": {
+   "same": true,
+   "note": "'Length' ends one line and the figures 11.00-12.00 begin the next.",
+   "words": "Length 11.00–12.00"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "The point of 16.00 is printed lightly and seems to sit a very little higher than the points of 11.00-12.00 on the same line; it reads as a full stop on the line, not as a raised point, but is not quite certain.",
+   "words": "extent about 16.00"
+  },
+  "range-1": {
+   "same": true,
+   "words": "Subarctic Am. to the limits of trees, S. into the N. States, N. W. to Alaska;"
+  },
+  "resident-1": {
+   "same": true,
+   "words": "breeds in Maine and northward; resident, and seldom seen south of its breeding range."
+  }
+ }
+}

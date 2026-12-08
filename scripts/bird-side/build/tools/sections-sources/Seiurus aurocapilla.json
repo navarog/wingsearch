@@ -1,0 +1,26 @@
+{
+ "bird": "Seiurus aurocapilla",
+ "files": {
+  "sections/wikipedia/Ovenbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Ovenbird",
+   "fetched": "2026-12-06T17:08:41Z",
+   "bytes": 322680,
+   "sha256": "257850cabd302b4094b642ec67511cedb02b39ed3f06b6c2457bbaad54da9742",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q796672.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q796672.json",
+   "fetched": "2026-12-05T05:49:38Z",
+   "bytes": 146280,
+   "sha256": "2685cda0ecb9380e33a28c06178050c3b12dbc52a70035a1f19176f97451c1ed",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q796672.html": {
+   "url": "https://www.wikidata.org/wiki/Q796672",
+   "fetched": "2026-12-06T17:08:46Z",
+   "bytes": 533615,
+   "sha256": "031ed8fc72a65ed1f9e34b14befaac21cf89b01c0e13088422ad0067fb302e99",
+   "licence": "CC0 1.0"
+  }
+ }
+}

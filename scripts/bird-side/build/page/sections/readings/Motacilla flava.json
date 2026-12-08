@@ -1,0 +1,1331 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Motacilla flava",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small, slender bird has a long tail and wags it all the time, as is typical of its genus.",
+   "key_sha256": "fd18da30844d9b93031f74e0c25e336e8185107851a1533ff22179a547b6368a",
+   "note": "Grounds: 'small passerine bird', 'slender', 'the characteristic long […]'. 'Wags it all the time' renders 'constantly wagging'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of Europe’s wagtails, it is the one with the shortest tail.",
+   "key_sha256": "444206585606a0f45bf113eedf4130c54a01a81aa59fa5d417fde07ef65a3ba5",
+   "note": "Grounds: 'It is the […].'",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Motacilla, its genus name, is what the wagtail was called in Latin. The word is really a diminutive of motare, which means “to move about”; but from medieval times on, its ending cilla was misunderstood as “tail”.",
+   "key_sha256": "259d5e7953ab461f053e292d76763ac2a65d81ff60428a2611d2a44a66e5fcf6",
+   "note": "Follows 'the Latin name […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "length",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 15–16 cm",
+   "key_sha256": "6c362afeaa3d3e867abbffc6f1188c4440bd892574d4aa13a3a00a7e78b17899",
+   "note": "Grounds: 'a slender 15 […]'. The number, unit and span match, and the figure is the bird's length.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding adult male is, in the main, yellow underneath and olive on top.",
+   "key_sha256": "c8df5956c1cfbaacaa4e33fcb12fe74e920e39c45c0a672746eeec34e8e885fd",
+   "note": "'In the main' keeps the hedge 'basically' of 'basically olive above […]', said of 'The breeding adult male'.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The yellow may be watered down to whitish in other plumages, above all in young birds.",
+   "key_sha256": "4dd11642b67e6b164e6875d2ae04d4097373cdb11df0a8dfcd41704f06530fb2",
+   "note": "Keeps 'may' and 'particularly in juveniles' from 'In other plumages […]'.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The head of a breeding male differs in colour and pattern from one subspecies to the next: there is a variety of them.",
+   "key_sha256": "cd4baf17ab8ea90a2a5488ab8c1f9b158a636ec8fb418885e78ae84776bfbcb6",
+   "note": "Grounds: 'heads of breeding […]'.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often hard, even impossible, to tell which subspecies a female belongs to.",
+   "key_sha256": "396bc0316d0a81384031bf0739a397fb5634b14ac6a9b816e62513f36c06669d",
+   "note": "Keeps 'often' from 'females are often […]'.",
+   "rests_on": [
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an insect-eater.",
+   "key_sha256": "d3698e2ec6a84b6641edac1af8a1ac4d34998ffa9307b130cfc042e35d98b24c",
+   "note": "'Insect-eater' is a plain rendering of 'This insectivorous bird'.",
+   "rests_on": [
+    "wp:lead/p2/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives its food as insects and their larvae, and says it is very fond of small flies.",
+   "key_sha256": "2cdf10b02abbcef1bcf24f0e404fed2b855b6337e428a2d1d5b24054b4a35bbd",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, is a book of 1899. It says 'insects and their larvæ' and 'very partial to small flies'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–8 eggs",
+   "key_sha256": "852d987ef9ea92a83665bbf1d39a4e0c18643f3309f28272cbda11676ce5699b",
+   "note": "The ground reads \"laying 4–8 […]\". The number, the span and the name \"eggs in a clutch\" match it.",
+   "rests_on": [
+    "wp:lead/p2/s8"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes its nest in a tussock.",
+   "key_sha256": "633106a05111d022a1d9711cac372f0f83cf6b430b97b4a559c35e50d0875346",
+   "note": "The ground reads \"It nests in tussocks\". Using the singular for one nest says no more than the source.",
+   "rests_on": [
+    "wp:lead/p2/s8"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book places the nest on the ground, among the plants of meadows and corn-fields, and has it built of fine roots, grass and moss, lined with horsehair and a few feathers.",
+   "key_sha256": "bbe6569814cc6b2129c473473f191c2bf0451c972aa96ec686f1361031ee9573",
+   "note": "The book says \"placed on the ground among herbage in meadows and corn-fields\" and \"composed of fine roots, grass and moss, lined with horsehair and a few feathers\". The 1899 book is named correctly.",
+   "rests_on": [
+    "nest2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are speckled.",
+   "key_sha256": "b247898b92a4c881bf5ad68b65df3128f33fd858f6f6e8c5e0c5db8f9eec90b6",
+   "note": "The ground reads \"laying 4–8 […]\".",
+   "rests_on": [
+    "wp:lead/p2/s8"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the eggs as yellowish-white, clouded with pale brown, and sometimes scrolled with black at the larger end.",
+   "key_sha256": "96dbe7ee1eaf6784c90d9eb27873ae42fb39e09ab35d315182bf98084c4c592d",
+   "note": "The book says \"yellowish-white, clouded with pale brown, and sometimes scrolled with black at the larger end\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has breeding begin in the second half of May.",
+   "key_sha256": "d85b95951236ee7826e7dc20c48df5b5a0e0f2e575669136393667ad2ab0f8b0",
+   "note": "The book says \"Breeding commences in the latter half of May\", which is the second half of May.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1899 book writes the call-note another way, as “chit-up”, and calls it shrill.",
+   "key_sha256": "311d61ff1bbc28fc4b6c5869251ede599efa97d8244eb694b71ccbd2a4a72bc6",
+   "note": "The book says \"The call-note is a shrill chit-up\", which carries \"shrill\" and \"chit-up\". But \"another way\" compares it to some other rendering of the call, and the grounds do not show one.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and Asia are each filled whole for the book’s words, and Alaska is filled whole though the book has the bird breeding there only up to 64° N. The Faroe Islands lie inside the filled Europe, though the book says only that the bird has wandered to them. The south of Africa, which the book names as the end of its winter journeys, is among the places that “About this map” lists as not drawn.",
+   "key_sha256": "2b213cb974eabbc1d20a534219c7acc744f29ab6e9a1579fb4ca8782009e0410",
+   "note": "The legend fills Europe, Asia and Alaska from the book's words \"throughout Europe\", \"across Asia\" and \"breeds up to 64° N. lat.\". The book says only \"wandered to the Færoes\", and the map lists \"pushing its migrations in winter to the south of Africa\" as named but not drawn. The grounds do not show the heading \"About this map\" itself.",
+   "rests_on": [
+    "nest1",
+    "range5",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across much of the temperate part of Europe and Asia. Its home is open country close to water, wet meadows for example.",
+   "key_sha256": "4849e224d035fb423d0e5b020557b4282c98774eb7de49e2464839ac275ff559",
+   "note": "The grounds read \"breeds in much […]\" and \"inhabits open country […]\". The line keeps \"much of\" and the example.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p2/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most populations migrate: they spend the winter farther south, in tropical Africa and in southern Asia.",
+   "key_sha256": "8c2ae281f39eb58f7c4e5ada7de911b8eba8502822b226d9aad7d4a6af3289b5",
+   "note": "The ground reads \"Most populations are […] line keeps \"Most\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has its winter journeys reach the south of Africa.",
+   "key_sha256": "168dd685dda728db6527317774e03763ea9a7b334af6e73441a376fcdfea3e4e",
+   "note": "The 1899 book says it pushes 'its migrations in winter to the south of Africa'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it right across Asia to the Pacific, and in Alaska too, where it breeds up to 64° N.",
+   "key_sha256": "61dfcd6739500082f7a9be5913d8bd3568fed960fb4ed6b7a812cee4cef05c7c",
+   "note": "The book says 'found across Asia to the Pacific; and also in Alaska, where it breeds up to 64° N. lat.'",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes, Wikipedia’s article says, the Beringian region’s populations are set apart under a name of their own: the eastern yellow wagtail.",
+   "key_sha256": "cbf135012bd4ec7e7c1649159600c20341d4e7463044c89fdc2366610984c651",
+   "note": "The article says the Beringian populations 'are sometimes separated […])', and the line keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The population that breeds in Egypt is small. Unlike most others it does not migrate: it stays there the whole year.",
+   "key_sha256": "152e4e0e51166109473de8f5b1bb3993b3d78de35c8e729faec191fd1c4d8f66",
+   "note": "The article says 'Most populations are migratory' and 'the small population […]'. The line's 'stays there the whole year' is a plain gloss of 'resident'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Egypt’s Old Kingdom the yellow wagtail was held to represent Atum himself: so the Pyramid Texts have it.",
+   "key_sha256": "5831c97ca45130c879025d03790b24ca2f99fe97cc8ebb1db0f8741a4210eb0a",
+   "note": "The article says 'In the Pyramid […]'.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wagtail may also have been what first inspired the Bennu bird, and the Bennu in its turn is supposed to have inspired the phoenix of Greek myth.",
+   "key_sha256": "88112a056253626c730176de55bc6e731f2282094ab1f212c30726062e181e17",
+   "note": "The article says it 'might have been […]'. The line keeps both hedges, 'may' and 'supposed'.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts small flies right in front of grazing horses and cattle: an 1899 book says it may be seen strutting and fluttering within a few inches of their muzzles.",
+   "key_sha256": "56e04899e76abb1f2fd02dac3451c5bb04e94eea5dc1da62fa1b7f6cb651d4a3",
+   "note": "The book says it is 'very partial to small flies, in pursuit of which it may be seen strutting and fluttering within a few inches of the muzzles of grazing horses or cattle'. The line's opening plainly restates this, and the line keeps the book's 'may be seen'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That, says the book, is where its German name “Kuh-stelze” comes from.",
+   "key_sha256": "f63f1567f09034c27c5f249347305c491130b49dc26d10fd53244fa6d06cddef",
+   "note": "The book says 'whence the German name ‘Kuh-stelze.’'",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758 as Motacilla flava, and that is still its scientific name. Conrad Gessner, a naturalist from Switzerland, had used the very same Latin name as early as 1555.",
+   "key_sha256": "b72f3a8955a301a308670f987cd5fbc0f8a5ed99f7177c8eb7d3b95f10992c8d",
+   "note": "The article says it was 'formally described […]'. It also says 'In 1555 the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flava means golden-yellow in Latin.",
+   "key_sha256": "e1dcf249d057fb04c4aab428f536e4172c87cc6e9bed9674f63393fefcc7b765",
+   "note": "The article says 'The specific flava […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“The Blue-headed Wagtail” is the name an 1899 book gives the bird: so its account is headed, with the scientific name Motacilla flava.",
+   "key_sha256": "524c651bbf1a81114de984282a2e7f8cb7279a26b14de07fe21320814e3e5fcb",
+   "note": "Saunders 1899, p. 127 heads the account “THE BLUE-HEADED WAGTAIL. Motacilla flava, Linnæus.”",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article uses blue-headed wagtail for one form of the bird and yellow wagtail for another. In northern France the two share a narrow zone of hybrids.",
+   "key_sha256": "3c05ac3bb33687c7f11732772ba2e4fa37b87fac15e612118990b33f7c3f7024",
+   "note": "“The nominate blue […].” The line restates this faithfully.",
+   "rests_on": [
+    "wp:Subspecies/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "ssp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recognised subspecies: 10 subspecies",
+   "key_sha256": "f8abf0818f3087842724147d8e37abfb6f2478106262dcf201d14a06a0fb6d0c",
+   "note": "“The ten recognised […].”",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Elsewhere the article says that subspecies have been described by the dozen over the years, and that some 15 to 20 count as valid at present, depending on the author.",
+   "key_sha256": "2eb501bf02528d8425161cc2853a2898723868e1b64d51b28e53bf4b3b34b40e",
+   "note": "“Dozens of subspecies […].” The hedge “some” and the dependence on the author are kept.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book already said that this wagtail runs to varieties, which some ornithologists thought entitled to rank as species.",
+   "key_sha256": "958ae026cff5cb69eff7d6bd74fb858500f31fc553beeb104cd9d06fa44832f1",
+   "note": "Saunders 1899: “This Wagtail runs to varieties which are, in the opinion of some ornithologists, entitled to take rank as species.”",
+   "rests_on": [
+    "vari1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Western yellow wagtail”, the revision of 18 November 2026: no sentence gives one. Wikidata, item Q25984, as it stood on 13 November 2026: no mass. Saunders, 1899, pp. 127–128: a length and one wing, no weight.",
+   "key_sha256": "13c517696a1b477e21062bffa4e832e2ffdb65619c1f64af21d9b519aec959c0",
+   "note": "No sentence, table row or box line of the article gives a weight. Wikidata has no P2067 statement, and the book passages give only “Length 6·3 in.” and “wing 3·2 in.”"
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Western yellow wagtail”, the revision of 18 November 2026: no sentence speaks of either. Wikidata, item Q25984, as it stood on 13 November 2026: the status alone. Saunders, 1899, pp. 127–128: neither.",
+   "key_sha256": "02eac03e1acbe76633d3aa4ee7ec7656bf58086c614daa5af83860a7c1bff379",
+   "note": "No sentence of the article speaks of a threat or a population trend. The box gives only “Least Concern (IUCN 3.1)”, and the cuckoo-egg caption speaks of neither. Wikidata gives only P141, and the book passages say nothing of either."
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Wikipedia gives two figures for the length; the 1899 book measured one length, and one wing.",
+   "key_sha256": "b90537996f84367a3ef3d0d15abb8556e5051834af70f71e51b2d92d2f866a0d",
+   "note": "Wikipedia gives one length figure, the span “15–16 cm”, so “two figures for the length” can be read as claiming two separate measurements. The book's “Length 6·3 in.” and “wing 3·2 in.” do match.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "len",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1899 book’s.",
+   "key_sha256": "91ac1233f4e482fa83e0afe9f61deb6079619a4acf1aca9bee6de074f840297c",
+   "note": "The book says “insects and their larvæ” and “small flies”, so both words are its own. The flying-beetle picture is judged a “stand-in” for “insects”.",
+   "rests_on": [
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeding in the west down to the shores of the Mediterranean”, and the map does not draw it: a direction and a limit (“in the west down to”), and the limit is the shore of a sea.",
+   "key_sha256": "1ae0855a360a7efa1d36a19db0a6a4cd72b6aed83dfaee791a5856e3ce27f815",
+   "note": "“breeding in the west down to the shores of the Mediterranean” gives a direction and a limit, and the limit is a sea's shore, so it names no area for the map to fill.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “pushing its migrations in winter to the south of Africa”, and the map does not draw it: a limit (“to”): the book says how far its winter journeys reach, and names a part of a continent by a direction.",
+   "key_sha256": "08d274eebd81021aad27ddaba19dbb7dd1667d37517b969dfe894f5ccda96769",
+   "note": "The book says “pushing its migrations in winter to the south of Africa”. That is a limit (“to”) on how far its winter journeys reach, naming part of a continent by direction, so leaving it undrawn fits the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to the Pacific”, and the map does not draw it: a limit (“to”), and an ocean: no land of the map’s set.",
+   "key_sha256": "db2b91eeddd0f217a94c0e1a079da53ba371916de09f8504dd7c3dae15846f34",
+   "note": "The book says “found across Asia to the Pacific”. “To the Pacific” is a limit and an ocean, not a land of the map's set.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe, Asia and Alaska are filled from a book of 1899. Egypt and southern Asia are marked for a sentence of Wikipedia’s: a small population stays in Egypt all year, and southern Asia is a winter land. Tropical Africa, the other winter land in the lines below, is not drawn.",
+   "key_sha256": "0c123f5ead86a64d32ef37a34e5465d919b3f5928d284bbb4165db0ab1582641",
+   "note": "Europe, Asia and Alaska rest on the 1899 book. Wikipedia says “the small population […]” and that birds move “south to tropical […] map words list no tropical Africa, so the note matches.",
+   "rests_on": [
+    "nest1",
+    "range5",
+    "range5",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p2/s7",
+    "wp:lead/p1/s3",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “it is found throughout Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "66dc855cb896ded521a104e1a2db7e16261172cbfc922cd7128d7ab1a69b8d99",
+   "note": "The book says “it is found throughout Europe”. It names the area and says the bird is found there, which carries “Lives”.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “it is found across Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0f74ce9ed9146d1f228c03d6dce725966ee512c15b0613056da12f12fe20ccac",
+   "note": "The book says “it is found across Asia to the Pacific”. Asia is named as a place where the bird is found, and “to the Pacific” only bounds it.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “also in Alaska, where it breeds up to 64° N. lat.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e6176bbefef1f9cf723c7be117ee512f5e39c143b6116764d626a0302fe0a02",
+   "note": "The book says “also in Alaska, where it breeds up to 64° N. lat.”. Alaska is named as a breeding place; that the book means only the part up to 64° N is allowed under the rule.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” is filled and listed under “All year”, for these words of Wikipedia’s: “Egypt”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f2dc5b186546730a576f28eddee49ce0887fc698acbfbe3dc51f988afb42d2e1",
+   "note": "Wikipedia says “the small population […]”. Resident means it stays the whole year, which carries “All year”. The small population meant is Egypt's own population, not a cut-off part of another land.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Asia” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8ae11b42b30f2176ef65ef0c4cfa5b78515f18daacf6b611e5ed1ec98b8e03e2",
+   "note": "Wikipedia says “Most populations are […]”. Southern Asia is named as a winter land.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wagging tail",
+   "key_sha256": "bb295134bc25515feb7877f178eb9d65ddd6d06b25c2a8aa38552d9781306352",
+   "note": "The Wikipedia sentence reads “with the characteristic […]”, which the title “The wagging tail” claims no more than.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "c48bdd526432f451e6e29fe0e2a6b0d7754f469d4f5421203a52b2d5d4458350",
+   "note": "Wikidata states “wingspan: 0.26 metre”, and “Wings spread” names that wingspan fairly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "4b4908889f5f5fd5d00f6d9b51a0df0ce1cf240c3559d201ade1ef0e8596a4c7",
+   "note": "The figure on the page, 0.26 m, is Wikidata's: \"wingspan: 0.26 metre\", with a source named.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "1d8eb0907418aa0497ab96ca39ca87856fe9fd0b39a5dc1a31c691322c880619",
+   "note": "Wikipedia says \"a slender 15 […]\", so the row name \"Its length\" fits the 15–16 cm shown.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, in an 1899 book",
+   "key_sha256": "99bf25082873ee9c43dc4ae46833ef4682d2a8654c2dbb3e9b8a1824a6e906dc",
+   "note": "Saunders 1899 gives \"Length 6·3 in.\", which is 16.0 cm. The book's year and kind match the row name.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One wing, in the same book",
+   "key_sha256": "81c84c9002f8937cbcd49b488cb96d38736ce343058d8952d2ee64c8ab112899",
+   "note": "The same 1899 book gives \"wing 3·2 in.\", which is about 8.1 cm, and it is the wing, not the wingspan.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9ad1697621e2606a0326bc7f742fc77434463dc6488f430e901439cfc66a11fc",
+   "note": "Everything under the title is a size (length, wingspan, wing) or a plumage description, so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wd:P2050",
+    "len",
+    "number1",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s5",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "69feb76429541425640a5106efc0cba2c3cafa3c297b75aa284ec206af5085d6",
+   "note": "The quotation is from Saunders, An Illustrated Manual of British Birds, 1899, which says \"the 4–6 eggs\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", which is what the page shows.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, in Wikipedia’s words",
+   "key_sha256": "ea9d799a733610888926aeba19c86a1bfea1c3c6e54a2c38f149129935f9b496",
+   "note": "Wikipedia's own words are \"The call is […]\", and the line is over those words.",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "69b4f811733f71bacc0199055222a7950287a60a539cc8fa5bdaaf8406064047",
+   "note": "Both lines under the title are about the call (\"high-pitched jeet\", \"shrill chit-up\"), so \"Its voice\" fits.",
+   "rests_on": [
+    "wp:lead/p2/s6",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "54fa2a96661b2b76d9ffec4250aa96f5b05fb03f5f9cbf95fda3e387a8fc3288",
+   "note": "Everything under the title is about range, breeding, wintering and habitat (Europe, Asia, Alaska, Egypt, tropical Africa, southern Asia, wet meadows). The general title claims nothing beyond these.",
+   "rests_on": [
+    "nest1",
+    "range5",
+    "range5",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "nest1",
+    "nest1",
+    "range5",
+    "nest1",
+    "range5",
+    "range4",
+    "wp:lead/p1/s2",
+    "wp:lead/p2/s7",
+    "wp:lead/p1/s3",
+    "nest1",
+    "range5",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names and forms",
+   "key_sha256": "17b186e8c81f3722092be9d6a929d3bd8266293411d2e673fae6bbdc16382ea0",
+   "note": "The title claims only names and forms. What stands under it gives names (Motacilla flava from Linnaeus 1758 and Gessner 1555, the meaning of flava, 'The Blue-headed Wagtail' from the 1899 book, blue-headed and yellow wagtail) and forms (the hybrid zone, ten recognised subspecies, some 15-20 valid, 'runs to varieties'), so it claims nothing more.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s5",
+    "H:s",
+    "wp:Subspecies/p2/s1",
+    "wp:Subspecies/p1/s1",
+    "wp:Taxonomy/p2/s2",
+    "vari1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book writes the call-note as “chit-up”, and calls it shrill.",
+   "key_sha256": "f2c3527cea76be4f292dcb9b37a1be5ffcc91799b0598697488740a5ebd8858b",
+   "note": "The 1899 book (Saunders) says \"The call-note is a shrill chit-up\". The line keeps both the spelling and the word shrill.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Wikipedia gives the length as a span, from 15 to 16 cm; the 1899 book gives one length, and one wing.",
+   "key_sha256": "b451077bea41d3bf1112b4c5ee32bb59bf5b00ec849c8d15b40dff7e8cc165e4",
+   "note": "Wikipedia says \"15–16 cm long\", which is a span. The book gives one figure each: \"Length 6·3 in.\" (16.0 cm) and \"wing 3·2 in.\" (8.1 cm).",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "len",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "fa61384b2db05b25e755bac3bfe00f9cd7f866e3f53bcf106d1f320c75d32d7b",
+   "note": "Both items under the title describe calls: \"The call is […]\" and \"The call-note is a shrill chit-up\". The title \"Its voice\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p2/s6",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book gives its food as insects and their larvae, and says it is very fond of small flies.",
+   "key_sha256": "4f95717428f9e0367304d09c5034e209ab5f191487b4463c5fd0e1a13e8b18e2",
+   "note": "The book has \"insects and their larvæ\" and \"very partial to small flies\"; \"very fond of\" is a plain rendering of \"very partial to\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book places the nest on the ground, among the plants of meadows and corn-fields, and has it built of fine roots, grass and moss, lined with horsehair and a few feathers.",
+   "key_sha256": "31c02cda67a8930c3c52104d1e80c7c9902e7bedad22153d4dee3b6670fcb04a",
+   "note": "The book has \"placed on the ground among herbage in meadows and corn-fields\" and \"composed of fine roots, grass and moss, lined with horsehair and a few feathers\"; the line matches.",
+   "rests_on": [
+    "nest2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book describes the eggs as yellowish-white, clouded with pale brown, and sometimes scrolled with black at the larger end.",
+   "key_sha256": "91004a36d0e82f1601e3edbe72ff9cfcf53caf1044dc31ff9ae07048175567e0",
+   "note": "The book has \"yellowish-white, clouded with pale brown, and sometimes scrolled with black at the larger end\"; the line keeps \"sometimes\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book has breeding begin in the second half of May.",
+   "key_sha256": "15dd7db4d8bb2a5e552a9ab2ff49b8d7cb78d7aef5add3f405284a87a4c50b22",
+   "note": "The book has \"Breeding commences in the latter half of May\"; \"second half\" says the same.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book writes the call-note as “chit-up”, and calls it shrill.",
+   "key_sha256": "b36e117efb117e5c36f778662591e771ab32f27e8a002a9267525b8113b22a6a",
+   "note": "The book has \"The call-note is a shrill chit-up.\"",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Europe and Asia are each filled whole for the book’s words, and Alaska is filled whole though the book has the bird breeding there only up to 64° N. The Faroe Islands lie inside the filled Europe, though the book says only that its Blue-headed Wagtail has wandered to them. The south of Africa, which the book names as the end of its winter journeys, is among the places that “About this map” lists as not drawn.",
+   "key_sha256": "bafcaeae4466d7ae087e0be2d58dcb5f43c8f456098838710704d797fc2700b1",
+   "note": "The legend fills Europe and Asia under Lives and Alaska under Breeds, and the book has \"breeds up to 64° N. lat.\" and \"has wandered to the Færoes\". The map's not-drawn list has \"pushing its migrations in winter to the south of Africa\". That the Faroes fall inside the filled Europe is taken from the name Europe; the grounds do not show the map's outline.",
+   "rests_on": [
+    "nest1",
+    "range5",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book has its winter journeys reach the south of Africa.",
+   "key_sha256": "a5a202c66fd5a12897830c95ae9ed88ee37b7f3471c9a4b41052f792a1e077c0",
+   "note": "The book has \"pushing its migrations in winter to the south of Africa\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book finds it right across Asia to the Pacific, and in Alaska too, where it breeds up to 64° N.",
+   "key_sha256": "7c64bc977843a7b556acbc6052990341272a5aa6df0c3e846e637b1d581f0f71",
+   "note": "The book has \"found across Asia to the Pacific; and also in Alaska, where it breeds up to 64° N. lat.\"",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It hunts small flies right in front of grazing horses and cattle: an 1899 book says it may be seen strutting and fluttering within a few inches of their muzzles.",
+   "key_sha256": "2539bcff5c8f3b7ac9c4cf214bb9e52540b362411de8b01628844d611d7b166d",
+   "note": "The book has \"very partial to small flies, in pursuit of which it may be seen strutting and fluttering within a few inches of the muzzles of grazing horses or cattle\". The second clause keeps \"may be seen\"; \"and\" for \"or\" is a small looseness.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "That, says the book, is where its German name “Kuh-stelze” comes from.",
+   "key_sha256": "8d809bf86f5ff664f98af34e57879d653f72bb9baa9639ce3b4241dd5270b50d",
+   "note": "The book has \"whence the German name ‘Kuh-stelze.’\", which follows the passage about the muzzles of grazing beasts.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "An 1899 book heads its account “The Blue-headed Wagtail”, with the scientific name Motacilla flava. It gives that name to one form only: the blue-headed bird of the Continent, which it holds distinct from the Yellow Wagtail that visits Britain.",
+   "key_sha256": "50347fcbb0ca360c255fd287b2f98ae6ae060b8cc4e8f19e937ba1839995f711",
+   "note": "The grounds carry the heading 'THE BLUE-HEADED WAGTAIL. Motacilla flava' and Gould's view that the Continental Blue-headed Wagtail is distinct from the Yellow Wagtail. They do not show that the book gives the name to 'one form only'. The book also says this wagtail 'runs to varieties', so 'one form only' may say more than the grounds.",
+   "rests_on": [
+    "H:s",
+    "gould"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book already said that this wagtail runs to varieties, which some ornithologists thought entitled to rank as species.",
+   "key_sha256": "6d9113a3e015a9999c8404a82a90420818ba8612f958eaf9dca4f2615de62d00",
+   "note": "'This Wagtail runs to varieties which are, in the opinion of some ornithologists, entitled to take rank as species' (1899). The line keeps the hedge 'some ornithologists'.",
+   "rests_on": [
+    "vari1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikipedia gives the length as a span, from 15 to 16 cm; the 1899 book gives one length, and one wing.",
+   "key_sha256": "8d5e9d3996232fa5e6e6d83cfc3e164ed3abbe645084f9c3b871365810091287",
+   "note": "Wikipedia says '15–16 cm long'. The book gives 'Length 6·3 in.' (16.0 cm) and 'wing 3·2 in.' (8.1 cm), one figure each.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "len",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1899 book’s.",
+   "key_sha256": "53799a2a0de3aa281734d4d3066948e7abef44d110cc33f23b5fd889ba1569a9",
+   "note": "The book says 'The food consists of insects ... very partial to small flies', so both words are the book's. The beetle picture is judged a stand-in for 'insects'.",
+   "rests_on": [
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “breeding in the west down to the shores of the Mediterranean”, and the map does not draw it: a direction and a limit (“in the west down to”), and the limit is the shore of a sea.",
+   "key_sha256": "2a683fe6cf54cebf251b4213a36e746c1038977584cf36d41011ca868c2fa7d0",
+   "note": "'breeding in the west down to the shores of the Mediterranean' is a direction and a limit, and the limit is a sea's shore, so it is rightly not drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “pushing its migrations in winter to the south of Africa”, and the map does not draw it: a limit (“to”): the book says how far its winter journeys reach, and names a part of a continent by a direction.",
+   "key_sha256": "0f621cc6111df912ab91b5677f1f64cdb7026acc694e0f92ec4cd846d35bee44",
+   "note": "'pushing its migrations in winter to the south of Africa' is a limit of how far the winter journeys reach. It names part of a continent by direction.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “to the Pacific”, and the map does not draw it: a limit (“to”), and an ocean: no land of the map’s set.",
+   "key_sha256": "d8f95c962a64b1bc8c2548eec71b290c92f9ecd00b374a846c65fe8fa5187f0d",
+   "note": "'across Asia to the Pacific': 'to the Pacific' is a limit and names an ocean, which is no land of the map's set.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "Europe, Asia and Alaska are filled from a book of 1899. Egypt and southern Asia are marked for a sentence of Wikipedia’s: a small population stays in Egypt all year, and southern Asia is a winter land. Tropical Africa, the other winter land in the lines below, is not drawn.",
+   "key_sha256": "aa650e0cd00c7705e1c92f64a0da411e1bc043233d8a85d507ee88c3cbf743f1",
+   "note": "The map lists Lives: Europe, Asia; Breeds: Alaska (all from the book); Winters: Southern Asia; All year: Egypt. These match Wikipedia's 'moving south to […] does not appear on the map.",
+   "rests_on": [
+    "nest1",
+    "range5",
+    "range5",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p2/s7",
+    "wp:lead/p1/s3",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “it is found throughout Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "56c96a57d7a01f51596d1e99026a9e2b30ce8ff5769ffaf897fe3225576f721e",
+   "note": "'it is found throughout Europe' names the area Europe and says the bird is found there, which matches 'Lives'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “it is found across Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e39ce0ea5ec31b897d31ea197bf4ed41ce19054cbc2013b024c8c1f1d3bc5912",
+   "note": "'it is found across Asia' names Asia and says the bird is found there, which matches 'Lives'. The book likely means only part of the area as the map's set gives it (e.g. Indonesia), which is no fault under the rule.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “also in Alaska, where it breeds up to 64° N. lat.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8b18fc2fb9ccbf4c27291485f3e45f2546bcea5cdef608dc1b3affbaa2bcc768",
+   "note": "The book says \"also in Alaska, where it breeds up to 64° N. lat.\", so it names Alaska and says the bird breeds there. That it breeds only up to 64° N, a part of the area, is no fault under the rule.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Length, in an 1899 book",
+   "key_sha256": "fccc64891cf930b1db45b32e10d79ac5cf217a50eb65033dfc89d85f06bc1537",
+   "note": "The book gives \"Length 6·3 in.\", which is 16.0 cm. The book is Saunders' manual of 1899, so the label's year is right.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "One wing, in the same book",
+   "key_sha256": "afe83a65bf3830b1de6243d278860caf2ce0ac12d8975ea8d011d19619b131d7",
+   "note": "The book gives \"wing 3·2 in.\", which is about 8.1 cm. The figure is of the wing, not the wingspan, as the label says, and it comes from the same 1899 book.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "55e874c7d4e9ad88bc16ca625ecc7f243c353113658d18fd8e999e018e94f84c",
+   "note": "Under the title stand the lengths (\"15–16 cm long\", \"Length 6·3 in.\"), the wing, the wingspan and the plumage descriptions. All are matters of size and look.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wd:P2050",
+    "len",
+    "number1",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s5",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "a688b22fa3370758ac325faf8221906e017b0c31ec94c78d5df6f368a29caf19",
+   "note": "The quotation is from Saunders, An Illustrated Manual of British Birds, 1899, which gives \"the 4–6 eggs\". The label names the right kind of source and year.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "8bffca092b74051b2111e21b4c4622e9a0efb12b6e54f28c7cbe1592c67e45c3",
+   "note": "Under the title stand \"The call is […]\" and the book's \"call-note is a shrill chit-up\". Both are about the bird's voice.",
+   "rests_on": [
+    "wp:lead/p2/s6",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "a125b9f8ce16eacf9e44e95688667aead8462456525fd5bf4d93cd2bb5a481aa",
+   "note": "Under the title stand the range, breeding, wintering and habitat statements (\"breeds in much […]\", the migration lines). The title claims nothing beyond them.",
+   "rests_on": [
+    "nest1",
+    "range5",
+    "range5",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "nest1",
+    "nest1",
+    "range5",
+    "nest1",
+    "range5",
+    "range4",
+    "wp:lead/p1/s2",
+    "wp:lead/p2/s7",
+    "wp:lead/p1/s3",
+    "nest1",
+    "range5",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its names and forms",
+   "key_sha256": "e5b83de9606b8505909d6555f2a13479e5bb602f0a2875a40506a4b8cae4a632",
+   "note": "Under the title stand the naming history (Linnaeus 1758, Gessner 1555), the meaning of \"flava\", the book's \"Blue-headed Wagtail\" heading and the subspecies counts. These are its names and forms.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s5",
+    "H:s",
+    "gould",
+    "wp:Subspecies/p2/s1",
+    "wp:Subspecies/p1/s1",
+    "wp:Taxonomy/p2/s2",
+    "vari1"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Blue-headed Wagtail”, with the scientific name Motacilla flava. It gives that name to the blue-headed bird of the Continent, which it holds distinct from the Yellow Wagtail that visits Britain.",
+   "key_sha256": "2c313a3d21fa102053881408556b18f712e03bb59c0de77f57a970378ca25f8a",
+   "note": "The heading 'THE BLUE-HEADED WAGTAIL. Motacilla flava, Linnæus.' and the words 'the Blue-headed Wagtail of the Continent was distinct from the Yellow Wagtail, which is a regular visitor to our islands' carry the line, as does the 1899 date of Saunders' Manual.",
+   "rests_on": [
+    "H:s",
+    "gould"
+   ]
+  },
+  {
+   "bird": "Motacilla flava",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "902",
+   "verdict": "true",
+   "line": "Its names and forms",
+   "key_sha256": "fe1a6896f799f89eabca09bda04c717f8adfb8abfcd82d571a0be2616be502a7",
+   "note": "The title fits what stands under it: the scientific name (Linnaeus 1758, Gessner 1555), the meaning of 'flava', the 1899 book's name and the blue-headed and yellow forms, and the subspecies and varieties. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s5",
+    "H:s",
+    "gould",
+    "wp:Subspecies/p2/s1",
+    "wp:Subspecies/p1/s1",
+    "wp:Taxonomy/p2/s2",
+    "vari1"
+   ]
+  }
+ ]
+}

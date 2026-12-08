@@ -1,0 +1,26 @@
+{
+ "bird": "Poecile carolinensis",
+ "files": {
+  "sections/wikipedia/Carolina_chickadee.html": {
+   "url": "https://en.wikipedia.org/wiki/Carolina_chickadee",
+   "fetched": "2026-12-06T15:51:54Z",
+   "bytes": 162772,
+   "sha256": "a7314a650b3f08384e965e39b3ae141c4d70276737d262f1ed2ec6ad0e778537",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1079441.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1079441.json",
+   "fetched": "2026-12-05T02:39:19Z",
+   "bytes": 130446,
+   "sha256": "3bc8ccd2cf440d233827bd899337c8a492bb523cf12e6e1cc60379bd89a34b89",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1079441.html": {
+   "url": "https://www.wikidata.org/wiki/Q1079441",
+   "fetched": "2026-12-06T15:52:04Z",
+   "bytes": 476537,
+   "sha256": "eaa8cbf474e508a81320c439f340ffa9c9f4aecc8e04009e95df49ac9a39b2a3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

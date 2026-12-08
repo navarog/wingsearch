@@ -1,0 +1,59 @@
+{
+ "bird": "Setophaga cerulea",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Eastern U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "in winter S. through Mexico, Central America, and much of S. America",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "in winter S. through Mexico, Central America, and much of S. America",
+   "fact": "map2"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "in winter S. through Mexico, Central America, and much of S. America",
+   "fact": "map2"
+  },
+  {
+   "area": "CUB",
+   "kind": "lives",
+   "words": "rare in Cuba",
+   "fact": "map3"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "breeds",
+   "words": "southern Ontario",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "to the bordering British Provinces, rarely N. to New England, and apparently not common anywhere E. of the Alleghanies",
+   "why": "limits to the north (“to”, “N. to”) and a direction from a range of mountains (“E. of”): the book says how far the bird goes and where it is not common, not that it fills those lands",
+   "fact": "nd1"
+  },
+  {
+   "words": "W. ordinarily to the Plains, sometimes to the Rocky Mts. in the latitude of Colorado",
+   "why": "limits (“W. … to”): the book says how far west the bird goes; the Plains and the Rocky Mts. are no areas of the map’s set, and Colorado is named only for its latitude",
+   "fact": "nd2"
+  },
+  {
+   "words": "Mississippi Valley at large",
+   "why": "the valley of a river, not the state that has the river’s name",
+   "fact": "nd3"
+  }
+ ]
+}

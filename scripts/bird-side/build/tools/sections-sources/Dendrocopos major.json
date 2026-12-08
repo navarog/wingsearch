@@ -1,0 +1,26 @@
+{
+ "bird": "Dendrocopos major",
+ "files": {
+  "sections/wikipedia/Great_spotted_woodpecker.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_spotted_woodpecker",
+   "fetched": "2026-12-06T15:54:51Z",
+   "bytes": 341241,
+   "sha256": "915c2c0fda33b0ec0f9af1897ffae2c2e6366e7937bcb4060b78587cbd5c3926",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26209.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26209.json",
+   "fetched": "2026-12-06T15:55:11Z",
+   "bytes": 204173,
+   "sha256": "7d1d6cf70962806618e4b6d4c17eec81f7f86bfbaa59a4c0b65e8b8b07a7df68",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26209.html": {
+   "url": "https://www.wikidata.org/wiki/Q26209",
+   "fetched": "2026-12-06T15:55:01Z",
+   "bytes": 721594,
+   "sha256": "ecce8660c616a239dea7102bab9a295f64d25837f773235a9aafbd482137ff32",
+   "licence": "CC0 1.0"
+  }
+ }
+}

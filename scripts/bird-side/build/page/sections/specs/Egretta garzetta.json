@@ -1,0 +1,976 @@
+{
+ "bird": "Egretta garzetta",
+ "slug": "little-egret",
+ "name": "Little Egret",
+ "sources": {
+  "wikipedia": "Little_egret",
+  "wikidata": "Q131709"
+ },
+ "why": [
+  "The lead is the plume hunt: Wikipedia has the bird hunted through the 19th century for the feathers that went on hats, brought dangerously low, and standing behind the founding of a British society for bird protection in 1889. The book’s account holds no figure, so the page has no picture and opens with the lead and a ruler of the two kinds of long feather.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, the days on the eggs against the days to fledging. The map is the 1899 book’s, which knew the bird as a rare visitor to Britain and gave the birds from Java to Australia to a near relative; six areas are added from Wikipedia, Africa among them, and the lines under the map tell of the return to north-western Europe and of the crossing to the New World."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Hunted for its plumes",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Hats were once decorated with this bird’s plumes. For them it was hunted far and wide during the 19th century, and it died out locally in the north-west of Europe and grew scarce in the south.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A breeding adult wears a crest: two long plumes that grow from its nape, very narrow and pointed.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The plumes",
+        "stat": {
+         "id": "plume",
+         "fig": "150",
+         "unit": "mm",
+         "as": "about 150 mm",
+         "on": [
+          "wp:Description/p1/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Shoulder feathers may be",
+        "other": true,
+        "stat": {
+         "id": "scap",
+         "fig": "200",
+         "unit": "mm",
+         "as": "may be 200 mm",
+         "on": [
+          "wp:Description/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Most of the plumes sold came from hunting, which brought the bird’s numbers dangerously low. In 1889 that moved people in Britain to found their Royal Society to protect birds.",
+      "on": [
+       "wp:Status_in_northwestern_Europe/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "55–65",
+        "unit": "cm",
+        "as": "55–65 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "88–106",
+        "unit": "cm",
+        "as": "88–106 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "350–550",
+        "unit": "g",
+        "as": "350–550 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its bill, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "This white bird has long black legs and a long, slender black bill. In the western race the feet are yellow.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its habitat varies widely: the shores of ponds, canals, rivers, lagoons and lakes, of marshes and of flooded land. It prefers open places to dense cover.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "By the sea it lives on reefs, sandy beaches and mudflats, and in swamps and mangrove areas.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A frog stands for “amphibians” and a beetle for “insects”; both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mainly it eats fish. It also eats amphibians, and small reptiles, mammals or birds, as well as worms, spiders, insects, molluscs and crustaceans.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "To disturb small fish in the shallows it often runs with wings raised, or shuffles its feet, as it stalks. Or it may keep still and wait in ambush.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five eggs",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "3–6 eggs",
+         "to": "3–6 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "21–25",
+        "unit": "days",
+        "as": "21 to 25 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "40–45",
+        "unit": "days",
+        "as": "40 to 45 days",
+        "on": [
+         "wp:Breeding/p1/s9"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "of": "fledge",
+        "label": "Until fledging",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is usually a platform of sticks, built in a shrub or a tree, in a bed of reeds or in a bamboo grove.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are oval and pale blue-green, with a shell that is not glossy. Both adults sit on them.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "They are sociable, and small flocks of them are often seen. Yet a single bird will not put up with others too near the spot it has picked to feed at, though that depends on how plentiful prey is.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "col1",
+      "say": "They nest in colonies, and other wading birds often nest with them.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "It is mostly silent. At its breeding colonies it makes croaking and bubbling calls of several kinds and, when it is disturbed, a harsh alarm call.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call2",
+      "say": "An 1899 book writes its note of alarm or defiance as the syllables ak, ark and ork.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ITX",
+       "su-ITY",
+       "su-ITD",
+       "CYP"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Italy, Sicily, Sardinia, Cyprus",
+       "to": "Italy, Sicily, Sardinia, Cyprus"
+      }
+     },
+     {
+      "area": [
+       "TUR",
+       "su-RUE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "it is common during the summer in Turkey and Southern Russia",
+       "to": "it is common during the summer in Turkey and Southern Russia"
+      }
+     },
+     {
+      "area": [
+       "IND",
+       "LKA"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "in India and Ceylon it is resident",
+       "to": "in India and Ceylon it is resident"
+      }
+     },
+     {
+      "area": "PHL",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range3",
+       "from": "it visits the Philippines and Malayasia",
+       "to": "it visits the Philippines and Malayasia"
+      }
+     },
+     {
+      "area": [
+       "su-PAZ",
+       "su-ESC",
+       "CPV"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "range4",
+       "from": "it occurs in the Azores and Canaries, and breeds in the Cape Verde Islands",
+       "to": "it occurs in the Azores and Canaries, and breeds in the Cape Verde Islands"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "its visits to the British Islands are very uncommon",
+       "to": "its visits to the British Islands are very uncommon"
+      },
+      "why": "the book says the bird comes there only on very uncommon visits"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "the Spanish Peninsula",
+       "to": "the Spanish Peninsula"
+      },
+      "why": "the book names a peninsula, a shape of the land, and not a country"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "generally throughout the Mediterranean region",
+       "to": "generally throughout the Mediterranean region"
+      },
+      "why": "the book names the region round a sea, and not a land"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest2",
+       "from": "The northern limit of its breeding-range",
+       "to": "on the Lower Danube"
+      },
+      "why": "the book gives the swamps of Slavonia as the northern limit of where the bird breeds, and the Lower Danube is a stretch of a river"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "as far east as China and Japan",
+       "to": "as far east as China and Japan"
+      },
+      "why": "a limit (“as far east as”): the book says how far east across Asia the bird is spread"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range3",
+       "from": "a near ally ranges from Java to Australia",
+       "to": "a near ally ranges from Java to Australia"
+      },
+      "why": "the book says this of a near relative (“a near ally”), and not of the bird itself"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "range4",
+       "from": "in Africa it is found as far as Cape Colony",
+       "to": "in Africa it is found as far as Cape Colony"
+      },
+      "why": "the book gives the continent with a limit, “as far as Cape Colony”"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Russia in Europe is filled whole, though the book says only “Southern Russia”, and of “the Philippines and Malayasia” the Philippines alone are drawn. The book names more places that are not drawn for its words: the Spanish Peninsula, China and Japan, and Africa, which it gives with a limit.",
+    "on": [
+     "nest2",
+     "range3",
+     "range2",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "GBR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s3",
+      "from": "United Kingdom"
+     }
+    },
+    {
+     "area": "su-ESX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Status_in_northwestern_Europe/p3/s4",
+      "from": "Spain"
+     }
+    },
+    {
+     "area": "IDN",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Indonesia"
+     }
+    },
+    {
+     "area": "AUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Australia"
+     }
+    },
+    {
+     "area": "BRB",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Barbados"
+     }
+    },
+    {
+     "area": "con-africa",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "much of Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for six that sentences of Wikipedia’s add: the United Kingdom, the main part of Spain, Indonesia, Australia, Barbados and Africa, which is filled whole though the sentence says “much of Africa”. Ireland, France, the Netherlands and the Bahamas, named in the lines below, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the warm temperate to tropical regions of Europe, Australia, Africa and Asia, along shorelines, waterways and wetlands.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Where it is warmer most birds stay all year. Northern populations, many European birds among them, migrate and spend the winter in southern Asia and Africa.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book calls its visits to the British Islands very uncommon. By the time the 21st century began, it was breeding again in Britain, Ireland, the Netherlands and France.",
+      "on": [
+       "habits1",
+       "wp:lead/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "It has started to settle the New World too. Its first record there, of April 1954, is from Barbados; breeding began on that island in 1994, and today it breeds in the Bahamas as well.",
+      "on": [
+       "wp:Colonisation_of_the_New_World/p1/s1",
+       "wp:Colonisation_of_the_New_World/p1/s2",
+       "wp:Colonisation_of_the_New_World/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Around 1950 southern Europe brought in laws to protect the bird, and its numbers began to grow.",
+      "on": [
+       "wp:lead/p3/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Breeding pairs thought to be in Europe",
+       "stat": {
+        "id": "pairs",
+        "fig": "22,700",
+        "unit": "pairs",
+        "as": "About 22,700 pairs",
+        "on": [
+         "wp:Status_in_northwestern_Europe/p3/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "England’s first breeding record of recent times came in 1996, from Brownsea Island in Dorset. The increase since then has been rapid: in 2008 over 750 pairs bred, in nearly 70 colonies.",
+      "on": [
+       "wp:Status_in_northwestern_Europe/p4/s3",
+       "wp:Status_in_northwestern_Europe/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 1465 a banquet at Cawood Castle, for George Neville’s enthronement as Archbishop of York, included 1,000 egrets among a great many other birds.",
+      "on": [
+       "wp:Status_in_northwestern_Europe/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It takes its chances: it makes use of fish that cormorants disturb, and of fish that people attract when they throw bread into the water.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It feeds among grazing livestock: on the creatures that the animals disturb, and on the ticks that sit on them.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1766 and named it Ardea garzetta. An 1899 book still has it under that name.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus name today, Egretta, is from Aigrette, “egret” in Provençal French. That word is the diminutive of Aigron, “heron”.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "London’s trade sold 750,000 skins of egrets in the opening three months of 1885, and one dealer there sold 2 million in 1887.",
+   "on": [
+    "wp:Status_in_northwestern_Europe/p2/s3"
+   ],
+   "why": "the page ran long, and the figures are of egrets of every kind, not of this bird alone"
+  },
+  {
+   "say": "There were farms where egrets could be plucked alive.",
+   "on": [
+    "wp:Status_in_northwestern_Europe/p2/s4"
+   ],
+   "why": "the lead keeps to the hunt, from which most plumes came"
+  },
+  {
+   "say": "An 1899 book measures the wing at 11·25 inches, which is 28.6 cm.",
+   "on": [
+    "wing"
+   ],
+   "why": "a folded wing’s measure, not the spread of both wings; the ruler keeps to length, spread and bill"
+  },
+  {
+   "say": "An 1899 book: the adult in spring and summer is pure white, with a black beak, lavender lores, long thread-like plumes on the back and yellowish spots on the toes.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s look stands on the face; where the two differ (the lores) is told in the doubts"
+  },
+  {
+   "say": "Dark forms exist too, largely bluish grey.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; the look keeps to the usual white bird"
+  },
+  {
+   "say": "When courtship is at its height its lores turn red, and so do the feet in the races whose feet are yellow.",
+   "on": [
+    "wp:Description/p1/s13"
+   ],
+   "why": "the page passed 60 statements; “lores” is a word the page cannot explain from its sources"
+  },
+  {
+   "say": "The young have duller yellow feet and legs of a greenish black; some of their feathers may be greyish or brownish.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Rice fields matter to it in Italy; in Africa, coasts and mangroves do.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; Habitat keeps two lines"
+  },
+  {
+   "say": "Cattle and other hoofed mammals often have it moving about among them.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "On dry ground it chases prey at a walk or a run, and it even scavenges.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "the page ran long; what it does among livestock, from the same sentence, is a fun fact"
+  },
+  {
+   "say": "An 1899 book lists small fishes, water insects, frogs and worms as its food.",
+   "on": [
+    "food1"
+   ],
+   "why": "agrees with the article’s list, which names more"
+  },
+  {
+   "say": "A pair defends a small territory, usually reaching about 3 to 4 m out from the nest.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the page ran long; Nesting has three figures already"
+  },
+  {
+   "say": "An 1899 book: nests usually in bushes and trees, among those of other swamp-loving birds, built of sticks and a few reeds.",
+   "on": [
+    "nest3"
+   ],
+   "why": "agrees with the article’s line on the nest"
+  },
+  {
+   "say": "An 1899 book: the eggs are pale bluish-green, somewhat pointed at both ends, and average 1·75 by 1·25 inches.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the colour agrees with the article’s; the egg’s measure is no figure of the proved data and would stand only in the book’s own units"
+  },
+  {
+   "say": "In some places, the Cape Verde Islands for one, it nests on cliffs.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In Europe the neighbours in a colony may be glossy ibises, black-crowned night herons, squacco herons and cattle egrets.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "a list of other birds’ names; the line on colonies says that other waders nest alongside"
+  },
+  {
+   "say": "People cannot tell its calls from a black-crowned night heron’s or a western cattle egret’s.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "says more of the other two birds than of this one"
+  },
+  {
+   "say": "The longest life on record for a wild little egret is around 22.3 years.",
+   "on": [
+    "wp:Lifespan/p1/s1"
+   ],
+   "why": "a record by itself; the page ran long"
+  },
+  {
+   "say": "In Australia its standing differs between states; a law of the state of Victoria lists it as threatened.",
+   "on": [
+    "wp:Status_in_Australia/p1/s1",
+    "wp:Status_in_Australia/p1/s2"
+   ],
+   "why": "a listing of one state, not the Red List’s; it is named in status_read and not shown"
+  },
+  {
+   "say": "Ireland’s first breeding was in 1997 in County Cork; Wales followed in 2002 and Scotland in 2020.",
+   "on": [
+    "wp:Status_in_northwestern_Europe/p4/s6",
+    "wp:Status_in_northwestern_Europe/p4/s3",
+    "wp:Status_in_northwestern_Europe/p4/s5"
+   ],
+   "why": "a list of years; Conservation keeps England’s first record and the count of 2008"
+  },
+  {
+   "say": "Once it lived in Great Britain and Ireland, probably in good numbers, and was lost there through over-hunting late in the Middle Ages and a colder climate.",
+   "on": [
+    "wp:Status_in_northwestern_Europe/p1/s1"
+   ],
+   "why": "the page ran long; the feast of 1465 among the fun facts tells of those days"
+  },
+  {
+   "say": "Since 1994 it has spread to other parts of the Caribbean and to the United States’ Atlantic coast, and has been seen as far north as Ontario, Quebec and Newfoundland.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Colonisation_of_the_New_World/p2/s1"
+   ],
+   "why": "sightings more than a settled range; Range keeps Barbados and the Bahamas, where it breeds"
+  },
+  {
+   "say": "The birds of the New World may have crossed from Western Africa; ringed birds from Spain give a clue.",
+   "on": [
+    "wp:Colonisation_of_the_New_World/p1/s4",
+    "wp:Colonisation_of_the_New_World/p1/s5"
+   ],
+   "why": "a guess of the article’s; the page ran long"
+  },
+  {
+   "say": "It is one of 13 species of the genus Egretta, which Johann Reinhold Forster introduced in 1817.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "Its names keeps where the two names come from"
+  },
+  {
+   "say": "The second part of its name, garzetta, is the bird’s name in Italian.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The trade called the plumes “Osprey plumes”.",
+   "on": [
+    "wp:Status_in_northwestern_Europe/p2/s4"
+   ],
+   "why": "the page cannot say from its sources why the name of another bird was used"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 55–65 cm, the 1899 book 21 inches to the end of the tail, which is 53.3 cm and lies below Wikipedia’s span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The clutch: Wikipedia has three to five eggs (twice), the 1899 book 3–6. Both are shown. Wikidata’s “litter size” is 3.5, a number with a fraction, and is not shown.",
+  "The wingspan and the weight: Wikipedia’s 88–106 cm and 350–550 g stand alone. Wikidata’s 92 cm (its source is an address of the British Trust for Ornithology’s BirdFacts) and its adult mass of 532 g (from a paper on avian body sizes) lie inside them and are not shown; Wikidata’s 28 g is marked “birth weight”. The card prints a wingspan of 95.",
+  "Days on the eggs: Wikipedia gives 21 to 25 days in one place and about three weeks in its opening; Wikidata’s 21 days (source: British Trust for Ornithology) is the lower end and is not shown beside it.",
+  "No statement of Wikidata’s in the packet has, as its only reference, an address of one of the sites that this page links and never copies; the range map image has no source and is a file of someone else’s, and is not shown.",
+  "The lores: the 1899 book calls them lavender in spring and summer, the article black (and red when courtship is at its height). The article’s stand on the face; the book’s look is among the candidates.",
+  "Which birds are this species: the 1899 book gives the birds from Java to Australia to “a near ally”; the article counts the birds of Indonesia, New Guinea, Australia and New Zealand as races of the little egret. The book’s words are listed as not drawn with that reason; Indonesia and Australia are filled for the article’s sentence and marked “Wikipedia”. Nothing is corrected silently: the legend shows whose words each fill is.",
+  "The races: the article’s opening speaks of two subspecies, or arguably more, its Taxonomy of two, its Distribution names three (garzetta, nigripes, immaculata). The page says “race” only where its sentence does (the yellow feet of the western race) and counts none.",
+  "The British Islands: the 1899 book calls the bird’s visits very uncommon; the article has it breeding again in Britain and Ireland by the time the 21st century began. Both are told in one line of Range; on the map the book’s words are not drawn and the United Kingdom is filled as “Lives” for the article’s sentence on the populations now present there.",
+  "The map, Turkey and Russia: the book’s Turkey of 1899 was a wider empire than the land of that name today; by the rule of names today’s Turkey is filled. “Southern Russia” fills Russia in Europe whole (a part fills the land; the book turns to Asia only in its next sentence), and the line under the legend says so.",
+  "The map, Africa: the book’s “in Africa it is found as far as Cape Colony” was first filled as the continent; a second reader doubted it (the words chiefly give a limit, and the map’s Africa holds Madeira, which the book does not name). It is now listed as not drawn, and Africa is filled as “Breeds” for the article’s sentence on where the western race breeds, by the clause “part”: the sentence says much of the continent, and the whole is filled. The map’s Africa also holds Madagascar and the coast of East Africa, whose egrets the article gives to another species today (the dimorphic egret).",
+  "The map, Italy: the book names Sicily and Sardinia by themselves, so “Italy” fills the main part of Italy and each island is an area of its own.",
+  "The map, Cape Verde: the book says the bird breeds there. The islands stand in one fill with the Azores and the Canaries, under “Lives” (it is found there), in the book’s own words, which keep “breeds”: the generator takes no fill of Wikipedia’s that covers the whole of a fill of the book’s, and Cape Verde alone lies wholly inside the map’s Africa.",
+  "The map, places not drawn: the Spanish Peninsula (a peninsula that Spain and Portugal share; no one land has that name), the Mediterranean region, Slavonia and the Lower Danube (a limit and a river), China and Japan (a limit), Africa with its limit at Cape Colony. Malayasia (in 1899 a name for the Malay islands as a whole) had an entry of its own with that reason; a second reader doubted the reason, which the book’s words do not carry, so the name now stands in the words of the Philippines’ fill, and the line under the legend says that the Philippines alone are drawn. Spain is filled, as its main part, from the article’s sentence on Europe’s pairs. By the table of words ruled on 7 Dec 2026 “the Spanish Peninsula” is drawn as the main parts of Spain and Portugal; a second reader, who is given the rule of names and not that table, did not read the two places true (round 911), so the words stay among those not drawn until the build’s list of ruled words holds them.",
+  "The map, Wikipedia’s six areas: the United Kingdom (lives), Spain, as its main part since the ruling of 7 Dec 2026 on a land of Europe (lives: the sentence speaks of populations there), Indonesia (all year: “resident”), Australia (lives: “inhabits”), Barbados (breeds), Africa (breeds, a part named). Not added, to keep to about six: Ireland, France, the Netherlands, Greece, New Zealand (where it does not breed), the Bahamas; New Guinea is an island that two lands share. Barbados is a new colony across an ocean; it is filled because the sentence names it outright as a place where a population that breeds was set up, and because the article says the bird has since spread on from there.",
+  "The Philippines: the book says the bird visits them; they are filled as “Lives” (it is found there). The article has some Asian populations migrating there.",
+  "The egret skins of the plume trade (750,000 in three months of 1885) are of egrets of every kind in the article, not of this bird alone; the figure is among the candidates and not on the page. The 1,000 egrets of the feast of 1465 are “egrets” in the article, which takes them for this bird; a writer of 1804 whom it quotes adds an “if”. The fun fact says “egrets”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same in two places and names no year. Two sentences speak of lists of the Australian state of Victoria (threatened under a state law; endangered on an advisory list of 2007): a state’s listings, named in status_read and not shown.",
+  "Food pictures: the build has no picture of a fish, the bird’s main food; it is said in the first line of Food, and no other picture stands for it. The frog and the beetle are stand-ins already read for “amphibians” and “insects”.",
+  "The article names the cattle egret with two scientific names in two places; the page does not name that bird."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s7",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "says only that the bird is on no list of threatened kinds worldwide: no other Red List status, and no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "the same status as Wikidata’s, with the reason the IUCN gives; no year"
+  },
+  {
+   "on": "wp:Status_in_Australia/p1/s2",
+   "why": "a listing under a law of the Australian state of Victoria, not a Red List status"
+  },
+  {
+   "on": "wp:Status_in_Australia/p1/s4",
+   "why": "an advisory list of the state of Victoria, of 2007, not the Red List"
+  }
+ ]
+}

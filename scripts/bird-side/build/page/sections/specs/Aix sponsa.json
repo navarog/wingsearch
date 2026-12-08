@@ -1,0 +1,838 @@
+{
+ "bird": "Aix sponsa",
+ "slug": "wood-duck",
+ "name": "Wood Duck",
+ "sources": {
+  "wikipedia": "Wood_duck",
+  "wikidata": "Q322159"
+ },
+ "why": [
+  "The lead is the tree: Wikipedia has the bird named for perching and nesting in trees, and the leap of the day-old ducklings from the nest hole belongs to it; the 1903 book tells the same leap in its own way. A child remembers a duck up a tree.",
+  "Where the sources give numbers they are shown: the length against the spread wings on one ruler, the clutch in Wikipedia’s words beside the book’s, the days on the eggs. Conservation tells the fall and the return in three lines, and the 1903 book stands there as a witness of the bad years. The map is the 1903 book’s, with Canada and Mexico from Wikipedia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A duck that nests in trees",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Few kinds of duck perch in trees and nest in them. The wood duck is one of them, and that is where its name comes from.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its claws are sharp, for perching in trees. Most other ducks have no such claws.",
+      "on": [
+       "wp:Reproduction/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The ducklings leave the tree by jumping. One day after hatching they climb up to the nest hole and leap to the ground.",
+      "on": [
+       "wp:Reproduction/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "They can leap from heights of up to 50 feet. The chicks survive by coming down in water, or on something soft such as fallen leaves.",
+      "on": [
+       "wp:Reproduction/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A 1903 book tells it this way: the nest is usually in the hollow of a tree, and from there the young scramble and drop out, or a parent carries them in its bill.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, typical adult",
+       "stat": {
+        "id": "len",
+        "fig": "47–54",
+        "unit": "cm",
+        "as": "47 to 54 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread, typical adult",
+       "stat": {
+        "id": "span",
+        "fig": "66–73",
+        "unit": "cm",
+        "as": "between 66 and 73 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "454–862",
+        "unit": "g",
+        "as": "454–862 grams",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is a middle-sized duck, about three-quarters as long as a grown mallard.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown male ranks among the most colourful waterfowl of North America. His feathers shine in many colours, his eyes are red, and a white flare runs down his neck.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The female is less colourful. Round her eye is a white ring, and her throat is whitish. Both grown birds have a crest on the head.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its breeding places are creeks, ponds, marshes, shallow lakes and wooded swamps.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A nest above water is what wood ducks like best: there the young come down softly.",
+      "on": [
+       "wp:Reproduction/p4/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The first three are what it mainly eats; insects it eats as well. The four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds by dabbling: it takes food at the surface and does not dive under. It also grazes on land.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It can crush acorns after it has swallowed them, inside its gizzard.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Reproduction/p2/s2",
+        "from": "typically lay seven to fifteen eggs"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "about 12, but very variable in number (8–15)",
+         "to": "about 12, but very variable in number (8–15)"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28–37",
+        "unit": "days",
+        "as": "28 to 37 days",
+        "on": [
+         "wp:Reproduction/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is usually a hole in a tree close to water. Where nest boxes are put up in wetlands, wood ducks will use them.",
+      "on": [
+       "wp:Reproduction/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A female lines the nest with soft things, feathers among them. Its height gives some protection against animals that hunt, such as hawks, owls and raccoons.",
+      "on": [
+       "wp:Reproduction/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The first eggs are typically laid between February and April. They are sat on for thirty days on average.",
+      "on": [
+       "wp:Reproduction/p2/s1",
+       "wp:Reproduction/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book describes the eggs as pale buff or creamy, smooth and elliptical.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "calls",
+      "wpq": "wp:Description/p3/s1",
+      "from": "a rising whistle",
+      "to": "for an alarm call"
+     },
+     "lead_in": "The male’s call, then the females’ calls"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The morning after the eggs hatch, the hen goes off to feed and to see that all is safe for the chicks. When she decides that it is, she calls them out.",
+      "on": [
+       "wp:Reproduction/p4/s2",
+       "wp:Reproduction/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "The mother calls the ducklings to her side and leads them to water. By that time they can swim and find food for themselves.",
+      "on": [
+       "wp:Reproduction/p4/s5",
+       "wp:Reproduction/p4/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Animals that commonly eat wood ducks: raccoons, American mink, black rat snakes, American alligators, great horned owls, and both red and gray foxes.",
+      "on": [
+       "wp:Predation/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "especially U. S.",
+       "to": "especially U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "nest1",
+       "from": "breeding nearly throughout its range",
+       "to": "breeding nearly throughout its range"
+      }
+     },
+     {
+      "area": "CUB",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "Cuba",
+       "to": "Cuba"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "Temperate North America",
+       "to": "Temperate North America"
+      },
+      "why": "a part of a continent, told by its climate; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "wintering chiefly in the South",
+       "to": "wintering chiefly in the South"
+      },
+      "why": "a direction, the south of its range; the book names no land there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "casually in Europe",
+       "to": "casually in Europe"
+      },
+      "why": "the book has it there only casually, as a straggler"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States without Alaska and Hawaii is filled whole for the book’s “U. S.”, and marked “Breeds” because the book has the bird breeding nearly throughout its range. Three things the book names are not drawn: “Temperate North America”, the wintering “in the South”, and Europe, where it has the bird only casually.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Reproduction/p1/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Reproduction/p1/s1",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States without Alaska and Hawaii is filled from a book of 1903, and so is Cuba. Canada and Mexico are filled, each whole, for a sentence of Wikipedia’s that names only parts of them. Of the United States the first line below names the east and the west coast; the map fills more than those.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the east of the United States and along that country’s west coast, on Mexico’s west coast too, and in some nearby parts of southern Canada.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In parts of the south of its range it stays the whole year. Birds of the north fly south for the winter, and spend it near the Atlantic coast, in the south of the United States.",
+      "on": [
+       "wp:Distribution/p1/s1",
+       "wp:Distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In the Pacific Flyway, 75% of them do not migrate.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the late 1800s wood ducks fell badly in number. They had lost much of their habitat, and they were hunted for the market: for meat, and for feathers that went on ladies’ hats in Europe.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A book of 1903 blames shooting in spring on the breeding grounds: it had made the bird rare in many places where it was once common.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "After the Migratory Bird Treaty of 1916 and a United States law of 1918, wood ducks at last began to come back. Hunting rules were enforced, woods and marshes were protected, and from the 1920s the numbers began to rise again.",
+      "on": [
+       "wp:Conservation/p1/s3",
+       "wp:Conservation/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "From the 1930s people put up nest boxes, which helped further.",
+      "on": [
+       "wp:Conservation/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Beavers have helped too. As beaver numbers grow all through the wood duck’s range, the wooded wetlands that beavers make give it an ideal home.",
+      "on": [
+       "wp:Conservation/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Where nest boxes hang too near each other, a female may lay her eggs in a neighbour’s nest. This is known as “nest dumping”.",
+      "on": [
+       "wp:Reproduction/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A nest may then hold thirty eggs or more. Such eggs may fail to hatch.",
+      "on": [
+       "wp:Reproduction/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In southern regions a wood duck can have two broods in one season. No other duck of North America can.",
+      "on": [
+       "wp:Reproduction/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Since a bill signed by Michigan’s governor on 26 March 2026, that state has an official duck: the wood duck.",
+      "on": [
+       "wp:Conservation/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the Carolina duck.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, described it formally in 1758 and named it Anas sponsa. He worked from the “summer duck” of Carolina, which Mark Catesby, an English naturalist, had described and drawn.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The word sponsa in its scientific name means “bride” in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book translates it “betrothed”, as if the bird were in wedding dress. Beside Wood Duck it gives two more names: Summer Duck and “The Bride”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book finds it commonly spread through the wooded parts of the country, near water.",
+   "on": [
+    "nest2"
+   ],
+   "why": "Habitat keeps to the article’s list of waters, and the lead already has the book on the hollow tree"
+  },
+  {
+   "say": "Michigan’s wood ducks are estimated at 100,000 today.",
+   "on": [
+    "wp:Conservation/p5/s3"
+   ],
+   "why": "a count for one state; the page ran long"
+  },
+  {
+   "say": "Today it has its place in the genus Aix, beside the mandarin duck of Asia.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "needs “genus” explained; the page ran long"
+  },
+  {
+   "say": "Its courtship calls are tuneful and whistling, and often go with bobbing of the head and flashing of the wings.",
+   "on": [
+    "wp:Vocalization/p2/s1",
+    "wp:Vocalization/p2/s2"
+   ],
+   "why": "the page ran long; the calls themselves stand in the marked block"
+  },
+  {
+   "say": "A patch on the wing shines green-blue; its rear edge is bordered with white.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "a detail of the wing that needs the word “speculum”; the look has two lines already"
+  },
+  {
+   "say": "Birds of prey and grey squirrels may compete for the tree holes, and a wood duck may then nest up to a mile from its water.",
+   "on": [
+    "wp:Reproduction/p1/s6",
+    "wp:Reproduction/p1/s7"
+   ],
+   "why": "the page ran long; Habitat keeps the wish for a nest above water"
+  },
+  {
+   "say": "The breeding range has lately grown towards the Great Plains; most breeding is now in the Mississippi’s alluvial valley.",
+   "on": [
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "a hard word (“alluvial”), and Range has two lines under the map"
+  },
+  {
+   "say": "Kept in collections for its plumage, it often turns up in Great Britain as an escaped bird; in England and Wales it counts as invasive and may not be set free.",
+   "on": [
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s2"
+   ],
+   "why": "about escaped birds, not the wild range; the page ran long"
+  },
+  {
+   "say": "Western Europe may get a wild stray now and then, but so many are kept in cages that proving where a bird came from would be very hard.",
+   "on": [
+    "wp:Distribution/p3/s1"
+   ],
+   "why": "a maybe about stray birds; the 1903 book’s “casually in Europe” is named under the map as not drawn"
+  },
+  {
+   "say": "Among the ducks of North America only the mallard is hunted more commonly.",
+   "on": [
+    "wp:Conservation/p4/s6"
+   ],
+   "why": "a fact about hunters; Conservation has its four tiles"
+  },
+  {
+   "say": "Hunters in the United States may take two or three wood ducks a day in three of the flyways, and seven along the Pacific one.",
+   "on": [
+    "wp:Conservation/p4/s3",
+    "wp:Conservation/p4/s4",
+    "wp:Conservation/p4/s5"
+   ],
+   "why": "rules for hunters, one of them of a past season; not for a child of ten"
+  },
+  {
+   "say": "A nest box works less well than a hollow dead tree, but boxes still help the population overall.",
+   "on": [
+    "wp:Conservation/p1/s6",
+    "wp:Conservation/p1/s7"
+   ],
+   "why": "a finding of studies; the small line on nest boxes says that they helped"
+  },
+  {
+   "say": "Fulda, a town in Minnesota, has taken the wood duck as its unofficial mascot.",
+   "on": [
+    "wp:Conservation/p2/s2"
+   ],
+   "why": "one town; the fact about Michigan is the stronger of its kind"
+  },
+  {
+   "say": "Two coins of the Royal Canadian Mint, of 2013, honour the wood duck.",
+   "on": [
+    "wp:In_popular_culture/p1/s1"
+   ],
+   "why": "about coins more than about the bird; three fun facts stand already"
+  },
+  {
+   "say": "A 1903 book: kept for its beauty, it hybridizes freely in confinement with various other species.",
+   "on": [
+    "hybrid"
+   ],
+   "why": "about birds in cages, and not for a child of ten"
+  },
+  {
+   "say": "The species has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "needs “subspecies” explained"
+  },
+  {
+   "say": "Aix comes from Ancient Greek: Aristotle’s name for a diving bird that nobody has identified.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page ran long; Its names keeps the bride"
+  },
+  {
+   "say": "An egg is 4.6–6.1 cm long.",
+   "on": [
+    "wp:Reproduction/p3/s1"
+   ],
+   "why": "the sentence gives two spans and calls each of them a length; told in the doubts"
+  },
+  {
+   "say": "By the start of the 1900s the bird was rare and had almost vanished from many areas.",
+   "on": [
+    "wp:Conservation/p1/s2"
+   ],
+   "why": "the 1903 book says as much in the small line under the fall, as a witness of the time"
+  },
+  {
+   "say": "Owners of land and managers of parks and refuges can help by building nest boxes beside ponds, streams and lakes.",
+   "on": [
+    "wp:Conservation/p2/s1"
+   ],
+   "why": "advice, not a fact about the bird"
+  },
+  {
+   "say": "Eating insects beside its plant food makes it an omnivore.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ],
+   "why": "a hard word; the food pictures say what it eats"
+  },
+  {
+   "say": "A 1903 book gives the eggs as about 2.00 × 1.50.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the passage names no unit there, and the measure is no number of the proved data"
+  },
+  {
+   "say": "Linnaeus gave North America as the place the species was described from; it has since been narrowed to Carolina, after Catesby.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "needs “type locality” explained"
+  },
+  {
+   "say": "The numbers have gone up a great deal of late, thanks to people who build boxes and look after the breeding habitat.",
+   "on": [
+    "wp:Conservation/p4/s1",
+    "wp:Conservation/p4/s2"
+   ],
+   "why": "says once more what the lines on the return and on nest boxes say"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 47 to 54 cm for a typical adult, the 1903 book 18.00–20.00 inches, which is 45.7–50.8 cm. The two spans overlap. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wingspan: Wikipedia’s 66 to 73 cm stands on the face. The 1903 book’s “extent about 28.00” inches (71.1 cm) lies inside it and is behind the “i”. Wikidata’s 71 cm names a handbook that this site only links, and is not shown; the card prints 76, which is not shown either.",
+  "“Typical adult”: the article’s sentence gives length and wingspan of a typical adult. The word stands far before the figures, so it is kept in the two names over them and not as a hedge of the figures.",
+  "The clutch: Wikipedia writes it in words, seven to fifteen, and the generator reads number words only up to twelve, so it cannot stand as a figure. It is shown as Wikipedia’s own words, with their “typically”. The 1903 book’s “about 12, but very variable in number (8–15)” stands under it.",
+  "Days on the eggs: two sentences of the article speak of it. One gives thirty days as the average, the other a span of 28 to 37. The span is the figure; the average is said in the line on the eggs.",
+  "The egg’s size: the article’s sentence gives two spans and writes “in length” after each; the second is by its look the breadth, but the sentence does not say so. Neither is shown. The 1903 book’s “about 2.00 × 1.50” has no unit in the passage and is not shown.",
+  "The jump: the article has the day-old young climb up to the hole and jump; the 1903 book has the young scramble and drop out, or be carried in the parent’s bill. Both are told, the book’s as the book’s. The height is given in feet alone (50), so it stands in a line and not as a metric figure.",
+  "The calls: the article writes them out twice, under Description and under Vocalization, in nearly the same words. The marked block is taken from the first; it leaves out the sentence’s first words on whose the whistle is, and the line over the block says it.",
+  "The map, the United States: the 1903 book’s “U. S.” is drawn as the United States without Alaska and Hawaii (the main part of the map’s set), as on every landed page that rests on this book. A first form of this page filled the whole country, Alaska and Hawaii with it, by the guide’s rule for a land the set has twice; the builder corrected it, saying that the book names Alaska by itself where it means it. This bird’s own passages name neither Alaska nor Hawaii. The book’s first words speak of temperate North America, so the fill still says more than the book means.",
+  "The map, “Breeds”: the book has the bird breeding nearly throughout its range, with the United States named as the heart of it; the legend’s word rests on that.",
+  "The map, “Temperate North America”: not drawn. No area of the set has that name, and no ruling fills it as one does for “interior North America”; by the bare rule of names the whole continent would be filled, from Greenland to Panama. A request for a ruling is written. Canada comes onto the map from Wikipedia instead.",
+  "The map, “the South”: read as a direction and not drawn. The set has a group of states named “South (United States of America)”, and the book may mean those states; it does not name them, and painted as “Winters” they would hide that the bird breeds there too.",
+  "The map, Cuba: the book lists it by itself, between the wintering and Europe. It is drawn as “Lives”, since the book does not say plainly whether the bird winters or stays there.",
+  "The map, Canada and Mexico: filled as “Breeds” for the article’s sentence on the breeding habitat, which names parts of both (clause “part”). Not added: Michigan (inside the filled United States), Great Britain, England, Wales and Surrey (escaped birds), Western Europe, Cornwall, Scotland, the Scilly isles (possible strays), Minnesota (named for a town’s mascot).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names the Red List, and the generator found none that speaks of a status. One sentence says the bird was close to dying out soon after 1900, in a word that is also a category’s name; it is named in status_read and given to a second reader. The page tells the fall from the sentences beside it and from the 1903 book, and states no status from them.",
+  "Conservation, the two laws: the page names the treaty of 1916 and calls the Act of 1918 a United States law, without its long name.",
+  "The lead: nesting and perching in trees is taken as what the bird is known for, since the article draws the name from it. The male’s colours, which the article’s opening names, stand under Size and look.",
+  "The sentence on tree-nesting calls the bird one of the only kinds of duck to do so; the page says “few kinds of duck … one of them”.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and the wingspan (its source is a work this site only links).",
+  "Length: 59 statements. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p5/s2",
+   "why": "speaks of the early 1900s in plain words: no Red List status, no listing and no year of one"
+  }
+ ]
+}

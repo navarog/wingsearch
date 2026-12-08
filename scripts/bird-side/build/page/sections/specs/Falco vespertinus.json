@@ -452,7 +452,7 @@
     },
     {
      "area": [
-      "UKR",
+      "su-UKR",
       "ROU"
      ],
      "kind": "breeds",
@@ -820,7 +820,8 @@
   "The map, from Wikipedia: six areas in all. Beside Russia in Europe and the two winter lands, Ukraine and Romania are added as “Breeds” (named outright as breeding lands). Not added: Vojvodina and Serbia (the map would pass six areas; the line under the map says that Serbia is not filled), the six lands with smaller populations, the Czech Republic, the Baltic States and Germany (irregular or occasional), Massachusetts (one stray bird), central Asia (a part of a continent, far wider than the steppe meant).",
   "“South Georgia” in the article’s sentence on the southernmost occurrences is read as the south of Georgia in the Caucasus; the map’s set has an island of that name in the Atlantic, which is of course not filled, and Georgia is not filled either, as the sentence names only an edge of the range.",
   "Food pictures: only pairs a reader has already held are used (a flying beetle for “beetles”, a frog for “amphibians”). A snake for “reptiles” was left out, since the reptiles named are lizards; grasshoppers and bush-crickets, the main food, are said in lines, as no held pair fits those words.",
-  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s)."
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Second pass of 7 Dec 2026 (the three rulings of that day): Ukraine, filled as “Breeds” for a sentence of the article, is drawn as its main part (a land of Europe is drawn as its main part where the source speaks of the bird in Europe); Crimea, which the set has apart, is no longer filled."
  ],
  "status_read": [
   {

@@ -1,0 +1,43 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The dot of the i in 'Violet' has dropped out in the scan (stem is there); read as i.",
+   "words": "1115. Chrysococcyx xanthorhynchus. The Violet Cuckoo."
+  },
+  "male-1": {
+   "same": true,
+   "note": "Dots of i missing in the scan in tail-feathers, white, wing-lining; stems are there.",
+   "words": "Coloration. Male. Head and neck all round and upper breast with all the upper parts glossy violet; quills blackish brown; outer tail-feathers tipped white and the outermost pair with about three interrupted white bars; lower breast, abdomen, wing-lining, and under tail-coverts marked with alternating broad cross-bars of white and violet or green."
+  },
+  "female-1": {
+   "same": true,
+   "words": "Female. Above greenish bronze with a coppery tinge, a little white on the forehead"
+  },
+  "bill-1": {
+   "same": true,
+   "note": "The f of 'females' at the start of the third line is worn and looks like a t. Dots of i missing in bill, is, iris, eyelids, birds, terminal; stems are there.",
+   "words": "In males the bill is orange-yellow; iris red; eyelids green, the edges red; mouth orange; legs brownish green; claws black. In females and young birds only the base of the bill is orange, terminal portion dark brown (Oates)."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised points in 6·5, 2·8, ·6, ·75. Dots of i missing in tail and wing.",
+   "words": "Length about 6·5; tail 2·8; wing 4; tarsus ·6; bill from gape ·75."
+  },
+  "dist-1": {
+   "same": true,
+   "note": "Dot of i missing in Tipperah; the italic side-heading 'Distribution.' stands before the words and was not compared.",
+   "words": "From Dibrugarh in Assam, Cachar and Tipperah, throughout Burma and the Malay Peninsula to Sumatra, Borneo, and Java, but nowhere common. Found also in the Andaman and Nicobar Islands."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Dots of i missing in 'it', 'silent', 'in'; stems are there.",
+   "words": "According to Oates this Cuckoo is found in dense groves, and lives mainly on caterpillars; it is a silent bird and quiet in its movements."
+  },
+  "egg-1": {
+   "same": true,
+   "words": "Its egg is unknown."
+  }
+ }
+}

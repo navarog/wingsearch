@@ -455,7 +455,7 @@
      },
      {
       "area": [
-       "ITA",
+       "su-ITX",
        "GRC"
       ],
       "kind": "lives",
@@ -499,7 +499,7 @@
    },
    "which": {
     "id": "which",
-    "say": "Each land is filled whole, though the book says less: suitable parts of Wales, Southern Italy. Spain is not filled for the book, which has the bird there only at three towns, and Central Europe, which the book names too, is not drawn by itself.",
+    "say": "Each land is filled whole, though the book says less: suitable parts of Wales, Southern Italy. Italy is drawn as its main part. Spain is not filled for the book, which has the bird there only at three towns, and Central Europe, which the book names too, is not drawn by itself.",
     "on": [
      "nest1",
      "range3"
@@ -517,7 +517,7 @@
      }
     },
     {
-     "area": "ESP",
+     "area": "su-ESX",
      "kind": "lives",
      "rule": "part",
      "word": {
@@ -528,7 +528,7 @@
     }
    ],
    "map_note": {
-    "text": "The fills are a book’s of 1899; a sentence of Wikipedia’s adds Spain and, as one area, eastern Asia. Spain and Scotland are filled whole, where the first line below names northern Spain and the south-east of Scotland, and eastern Asia whole, where that line takes the bird only from the Altai Mountains to northern Japan and the north and west of China. Western Russia, named there, is not drawn.",
+    "text": "The fills are a book’s of 1899; a sentence of Wikipedia’s adds Spain, as its main part, and, as one area, eastern Asia. The main part of Spain and Scotland are each filled whole, where the first line below names northern Spain and the south-east of Scotland, and eastern Asia whole, where that line takes the bird only from the Altai Mountains to northern Japan and the north and west of China. Western Russia, named there, is not drawn.",
     "of": [
      "map1",
      "map2",
@@ -907,7 +907,7 @@
   "The subspecies: the article’s opening says between 8 and 11 are recognised, its part on taxonomy says ten. Neither is shown.",
   "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same in two sentences and names no year (status_read). A third sentence puts the bird on the United Kingdom’s own Red List: a listing by a country’s body, shown beside Wikidata’s status as the article’s.",
   "The map, Britain: England, Wales and Scotland are each filled whole as “Lives” for one stretch of the book. The book calls the bird resident, but of Britain as a whole and in another sentence; the legend keeps to “Lives” for every land, so that Britain does not look different from the Continent, where the article has the bird sedentary too. Scotland is filled whole though the book calls the bird local there and the article has it only in the south-east. Northern Ireland and Ireland are not filled: the book does not name them.",
-  "The map, the Continent: the book’s “Western Europe” fills the map’s area of that name (Austria, Belgium, Switzerland, Germany, France, Liechtenstein, Luxembourg, Monaco, the Netherlands); “Central” Europe is no area of the set. Spain is not filled for the three towns where the book’s writers saw the bird (a land named for single places); Spain is filled whole for the article’s sentence, which names northern Spain (clause “part”). Italy and Greece are filled whole for the book’s words that it is rare in Southern Italy and Greece; the islands of Spain and Italy are filled with them. Portugal is not filled: the book says the bird had not been identified there.",
+  "The map, the Continent: the book’s “Western Europe” fills the map’s area of that name (Austria, Belgium, Switzerland, Germany, France, Liechtenstein, Luxembourg, Monaco, the Netherlands); “Central” Europe is no area of the set. Spain is not filled for the three towns where the book’s writers saw the bird (a land named for single places); its main part is filled for the article’s sentence, which names northern Spain (clause “part”; the main part by the ruling of 7 Dec 2026, so the Canary Islands are no longer filled, nor the Balearic Islands, which the set has apart). Italy (its main part, by the same ruling) and Greece are filled for the book’s words that it is rare in Southern Italy and Greece; Sardinia and Sicily, which the set has apart, are no longer filled. Portugal is not filled: the book says the bird had not been identified there.",
   "The map, eastern Asia: filled as “Lives” for the article’s sentence, by the clause “named”: the map’s set has an area of that name (China, Japan, Mongolia, the two Koreas, Taiwan and more), and the sentence says the bird is present there again beyond a gap. The sentence then names only the Altai Mountains, the north of Japan and the north and west of China; these are ends and parts, and were not filled one by one. The eastern birds are taken as one half of the range, not as a cut-off population; the second reader passed the fill. The line under the map first spoke of Japan and China as filled lands; a reader doubted that, and it now speaks of eastern Asia as one area.",
   "The map, not added from the article: western Russia (an end of the range that would stand apart from the fills); Poland, Norway and Sweden (each named only as the place of a study); northern Asia and temperate Europe (parts of continents, which would fill the continents whole). So the map shows less of Europe than the range line under it says.",
   "The lead: the likeness to the willow tit is taken as what the bird is known for; the seed store, which the article tells at greater length, stands under Food and among the fun facts.",

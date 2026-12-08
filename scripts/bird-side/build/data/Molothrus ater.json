@@ -1,0 +1,623 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Molothrus ater",
+ "common": "Brown-Headed Cowbird",
+ "card": {
+  "id": 54,
+  "common": "Brown-Headed Cowbird",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 30,
+  "egg_limit": 0.0,
+  "nest": "none",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Cowbirds do not make nests; they lay their eggs in other birds' nests.",
+  "power": "When another player takes the “lay eggs” action, lay 1 [egg] on a bird with a [bowl] nest.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 522,
+   "page": "466",
+   "lines": [
+    [
+     522,
+     38
+    ],
+    [
+     522,
+     43
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 522,
+     "page": "466",
+     "text_layer": "M. a'ter. (Lat ater, black. Fig. 315.) Brown - headed Blackbird. Cow Blackbird. Common Cowbird. Cowbunting. COW-TROOPIAL. COWPEN- ^. BIRD. Buffalo - BIRD. Lazy -bird. ^ Clodhopper. Cuckold. Shiny-eye.",
+     "text": "M. a'ter. (Lat. ater, black. Fig. 315.) Brown-headed Blackbird. Cow Blackbird. Common Cowbird. Cow-bunting. Cow-troopial. Cowpen-bird. Buffalo-bird. Lazy-bird. Clodhopper. Cuckold. Shiny-eye.",
+     "differences": [
+      {
+       "text_layer": "(Lat ater",
+       "scan": "(Lat. ater"
+      },
+      {
+       "text_layer": "Brown - headed",
+       "scan": "Brown-headed"
+      },
+      {
+       "text_layer": "Cowbunting",
+       "scan": "Cow-bunting"
+      },
+      {
+       "text_layer": "COW-TROOPIAL",
+       "scan": "Cow-troopial"
+      },
+      {
+       "text_layer": "COWPEN- ^. BIRD",
+       "scan": "Cowpen-bird"
+      },
+      {
+       "text_layer": "Buffalo - BIRD",
+       "scan": "Buffalo-bird"
+      },
+      {
+       "text_layer": "Lazy -bird. ^ Clodhopper",
+       "scan": "Lazy-bird. Clodhopper"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "M. ater, “Cowbird”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "a'ter (straight upright apostrophe as stress mark)",
+        "picture_has": "a′ter (slanting stress mark, a prime-like stroke after the syllable)",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark stands at the same place as in the words; only its form differs (print: slanting stroke like a prime; words: straight apostrophe). The point after 'Lat' is faint and sits a little high, but is a point. Everything else agrees, 'Fig. 315.' included. The English names are set in capitals and small capitals; the large capitals are the first letter of each name only (HEADED, BUNTING, TROOPIAL, BIRD, EYE begin with small capitals), which agrees with the words. 'COW-' / 'BUNTING' and 'COWPEN-' / 'BIRD' are divided at line ends, so the cut-out cannot show whether those two hyphens belong to the names; the other hyphens stand within a line.",
+      "words": "M. a'ter. (Lat. ater, black. Fig. 315.) Brown-headed Blackbird. Cow Blackbird. Common Cowbird. Cow-bunting. Cow-troopial. Cowpen-bird. Buffalo-bird. Lazy-bird. Clodhopper. Cuckold. Shiny-eye.",
+      "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 523,
+   "page": "467",
+   "lines": [
+    [
+     523,
+     8
+    ],
+    [
+     523,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 523,
+     "page": "467",
+     "text_layer": "Temperate N. Am., S. in winter through Mexico; migratory, abundant, gregarious, polygynous, polyandrous, parasitic.",
+     "text": "Temperate N. Am., S. in winter through Mexico; migratory, abundant, gregarious, polygynous, polyandrous, parasitic.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n520/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n520/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 523,
+   "page": "467",
+   "lines": [
+    [
+     523,
+     11
+    ],
+    [
+     523,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 523,
+     "page": "467",
+     "text_layer": "Like the European Cuckoo, it builds no nest, laying its eggs by stealth in nests of various other birds, especially Warblers, Vireos, and Sparrows; and it appears to constitute, furthermore, a remarkable exception to the rule of conjugal affection and fidelity among birds.",
+     "text": "Like the European Cuckoo, it builds no nest, laying its eggs by stealth in nests of various other birds, especially Warblers, Vireos, and Sparrows; and it appears to constitute, furthermore, a remarkable exception to the rule of conjugal affection and fidelity among birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n520/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n520/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 523,
+   "page": "467",
+   "lines": [
+    [
+     523,
+     19
+    ],
+    [
+     523,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 523,
+     "page": "467",
+     "text_layer": "The Cowbird's egg hatches in 10 or 11 days, and thus sooner than that of most birds; this obviously confers additional advantage.",
+     "text": "The Cowbird’s egg hatches in 10 or 11 days, and thus sooner than that of most birds; this obviously confers additional advantage.",
+     "differences": [
+      {
+       "text_layer": "Cowbird's",
+       "scan": "Cowbird’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n520/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n520/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 523,
+   "page": "467",
+   "lines": [
+    [
+     523,
+     21
+    ],
+    [
+     523,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 523,
+     "page": "467",
+     "text_layer": "The list of birds in whose nests Cowbirds' eggs have been found is now about 100, and includes a large number of Finches, Warblers, Chats, Greenlets, Wrens, Larks, Thrushes, Guatcatchers, Flycatchers, etc.; there seems to be really little choice.",
+     "text": "The list of birds in whose nests Cowbirds’ eggs have been found is now about 100, and includes a large number of Finches, Warblers, Chats, Greenlets, Wrens, Larks, Thrushes, Gnatcatchers, Flycatchers, etc.; there seems to be really little choice.",
+     "differences": [
+      {
+       "text_layer": "Cowbirds'",
+       "scan": "Cowbirds’"
+      },
+      {
+       "text_layer": "Guatcatchers",
+       "scan": "Gnatcatchers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n520/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n520/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 523,
+   "page": "467",
+   "lines": [
+    [
+     523,
+     28
+    ],
+    [
+     523,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 523,
+     "page": "467",
+     "text_layer": "Egg usually single; sometimes 2, 3, and even 4 are found in a nest; they range 0.75-1.00 X 0.60-0.70, averaging 0.85 X 0.65, and are white or whitish, fully speckled and dashed with browns and neutral tints, in very variable details of pattern.",
+     "text": "Egg usually single; sometimes 2, 3, and even 4 are found in a nest; they range 0.75–1.00 × 0.60–0.70, averaging 0.85 × 0.65, and are white or whitish, fully speckled and dashed with browns and neutral tints, in very variable details of pattern.",
+     "differences": [
+      {
+       "text_layer": "0.75-1.00 X 0.60-0.70",
+       "scan": "0.75-1.00 × 0.60-0.70"
+      },
+      {
+       "text_layer": "0.85 X 0.65",
+       "scan": "0.85 × 0.65"
+      },
+      {
+       "text_layer": "0.75-1.00",
+       "scan": "0.75–1.00"
+      },
+      {
+       "text_layer": "0.60-0.70",
+       "scan": "0.60–0.70"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n520/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n520/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "male",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 522,
+   "page": "466",
+   "lines": [
+    [
+     522,
+     44
+    ],
+    [
+     522,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 522,
+     "page": "466",
+     "text_layer": "Adult (J: Lustrous green-black, with steel- \"\" -^ -«s -r;jr »^ — =^ blue, purple, and violet iridescence.",
+     "text": "Adult ♂: Lustrous green-black, with steel-blue, purple, and violet iridescence.",
+     "differences": [
+      {
+       "text_layer": "(J:",
+       "scan": "♂:"
+      },
+      {
+       "text_layer": "steel- \"\" -^ -«s -r;jr »^ — =^ blue",
+       "scan": "steel-blue"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 522,
+   "page": "466",
+   "lines": [
+    [
+     522,
+     49
+    ],
+    [
+     522,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 522,
+     "page": "466",
+     "text_layer": "extent 13.50",
+     "text": "extent 13.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "13.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "34.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenf",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 523,
+   "page": "467",
+   "lines": [
+    [
+     523,
+     4
+    ],
+    [
+     523,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 523,
+     "page": "467",
+     "text_layer": "Length 7.00-7.50",
+     "text": "Length 7.00–7.50",
+     "differences": [
+      {
+       "text_layer": "7.00-7.50",
+       "scan": "7.00–7.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n520/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n520/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "7.00–7.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.8–19.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "nest1",
+     "nest3",
+     "nest4",
+     "nest7",
+     "male",
+     "ext",
+     "lenf"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 522,
+   "parts": [
+    [
+     "Head '\"'' - \"^-^",
+     "M.-ppard del."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 523,
+   "parts": [
+    "Bill blackish -brown, paler below; feet blackish-brown."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 523,
+   "parts": [
+    [
+     "The singular habits",
+     "in ornithology."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 523,
+   "parts": [
+    [
+     "In the West,",
+     "FringilUdce, etc."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 522,
+   "parts": [
+    [
+     "Length ols sc.)",
+     "tarsus 1.00-1.10."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 522,
+   "parts": [
+    [
+     "Adult?: An obscure-looking",
+     "most of the"
+    ],
+    {
+     "leaf": 523,
+     "p": [
+      "icterid.e — agel.eiNjE:",
+      "streaky appearance."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 523,
+   "parts": [
+    [
+     "Smaller than $:",
+     "tail 2.75."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 523,
+   "parts": [
+    [
+     "A wonderful provision",
+     "in consequence."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 523,
+   "parts": [
+    [
+     "While small species",
+     "Carolina Dove."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits1",
+  "nest1",
+  "nest3",
+  "nest4",
+  "nest7",
+  "male",
+  "ext",
+  "lenf"
+ ]
+}

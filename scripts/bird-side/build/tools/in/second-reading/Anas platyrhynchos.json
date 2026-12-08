@@ -1,0 +1,62 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "bos'cas",
+     "picture_has": "bos′cas",
+     "class": "quotes"
+    }
+   ],
+   "note": "Letters, capitals and full stops agree. The only difference is the form of the stress mark after 'bos': the print has a short slanting stroke like a prime (′), the words set it as a straight apostrophe ('). The mark is neither left out nor added.",
+   "words": "A. bos'cas.",
+   "then": "kept: the mark after “bos” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)"
+  },
+  "s-2": {
+   "same": true,
+   "note": "Names are in capitals and small capitals as type style and agree as given. The print divides DUCKIN- / MALLARD at a line end (second part begins with a small capital, not a large one), so it is taken as one word as the words have it; whether the hyphen belongs to the name cannot be told from this cut-out. Quotation marks in print are curly, as in the words.",
+   "words": "Mallard. Common Wild Duck and Drake. Domestic Duck and Drake. Duckinmallard (i. e., Duck ♀ and ♂, “mallard” being same word as male.) Stock Duck. “English” Duck. “French” Duck. Gray Duck (♀). Gray Mallard (♀). Green-head (♂)."
+  },
+  "male-1": {
+   "same": true,
+   "words": "Adult ♂: Bill greenish-yellow. Feet orange-red. Iris brown. Head and upper neck glossy-green, succeeded by a white ring. Breast purplish-chestnut."
+  },
+  "size-1": {
+   "same": true,
+   "note": "Decimal points read as points at the foot of the line. 'feath-ers' is divided at a line end.",
+   "words": "Length 22.00–24.00; extent 32.00–36.00; wing 10.00–11.00; tail 3.00–4.00; bill about 2.00; tarsus rather less; middle toe and claw more. In the drake, a tuft of curly feathers on tail; and in one of his moults a plumage like that of the duck. Weight 2 or 3 pounds."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 22.00–24.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 32.00–36.00"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Northern Hemisphere; nearly everywhere domesticated, being the well-known original of the barnyard Duck."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Wild in abundance nearly throughout North America, breeding in much of U. S. as well as farther north; uncommon in New England, and not known to breed, being replaced there and farther northeast by the Dusky Duck."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'feath-ers' is divided at a line end.",
+   "words": "Nest on ground, of trash and feathers; eggs usually 6–10, 2.35 × 1.65, smooth, yellowish-drab or some similar dingy color."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "OBS., GOSSE and BELL are in small capitals as type style.",
+   "words": "Obs. — An anomalous Duck, with the general aspect of a Mallard, but nearly as large as a Goose, is occasionally taken on the Atlantic coast; it is unquestionably part Mallard, the balance of its parentage believed to be Muscovy; Anas maxima Gosse; Fuligula viola Bell."
+  },
+  "cross-1": {
+   "same": true,
+   "words": "The Mallard is known to × with various other species, including the Dusky Duck, A. obscura; Pintail, Dafila acuta; Shoveller, Spatula clypeata; Gadwall, Chaulelasmus streperus; Green-winged Teal, Nettion crecca; and even with the Merganser!"
+  }
+ }
+}

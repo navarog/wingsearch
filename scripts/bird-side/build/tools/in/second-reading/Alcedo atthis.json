@@ -1,0 +1,76 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading reads '1035. Alcedo ispida. The Common Kingfisher.'; the full stop after 'ispida' is slightly smudged but is a full stop.",
+   "words": "1035. Alcedo ispida. The Common Kingfisher."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "All decimal points are raised points in the print (1·4, 2·75, 3·1, ·37, 1·9), as in the words. The dot of the i in 'tail' is worn away in the print.",
+   "words": "Length about 7; tail 1·4; wing 2·75 to 3·1; tarsus ·37; bill from gape 1·9."
+  },
+  "cap35-1": {
+   "same": true,
+   "note": "The print goes on after 'ispida' with a comma and a small fraction (looks like two-thirds) and a full stop; these stand after the last word given and were not compared. The dot of the first i of 'ispida' is faint.",
+   "words": "Fig. 35.—Head of A. ispida"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Throughout Europe and Asia, extending to the Malay Archipelago."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In the British Indian area, this bird is only wanting in the Himalayas, where it is rarely met with far above the base of the mountains, though it abounds in Kashmir."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The s of 'is' in 'It is' stands at the right edge of the line and is partly broken, but reads as s.",
+   "words": "It is of course most common in well-watered countries and comparatively rare in forest-tracts."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The final s of the first 'occurs' at the line end is broken (only part of the letter prints); the dot of the i in 'bengalensis' and in 'Baluchistan' is worn away. 'intermediate' is divided at the line end (inter-mediate), counted as one word.",
+   "words": "The smaller race A. bengalensis occurs throughout South-eastern Asia; the larger, typical A. ispida only occurs within Indian limits in Sind and Baluchistan, but intermediate forms are common."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The Common Kingfisher frequents streams of all sizes, marshes, tanks, irrigation-channels, road-side ditches, flooded paddy-fields, and even the sea-shore, anywhere, in fact, where small fish may be found, and perches on a tree or stump, and very often on a reed, or any post of vantage overlooking the water; from its perch it plunges after its prey."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "It lives mainly on fish, occasionally on tadpoles or water-insects, but it is rarely, if ever, seen away from water."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Very often these little Kingfishers are in pairs and they are exceedingly pugnacious, each pair driving away all others of the same species."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It has a peculiar whistling cry or call, frequently uttered."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "Its flight is very swift and straight, generally just above the surface of the water."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "It breeds in India from January to June, earlier in the South of India than in the North,"
+  },
+  "range4b-1": {
+   "same": true,
+   "words": "but in some parts it breeds at other seasons."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Worn type: the i of 'in' (after 'digs') and of 'which' has lost its dot, and the n of the second 'inches' (after '5') is broken so that it looks like 'iuches'; read as 'inches'. All figures (2, 2, 5, 3, 4, 5, 7) are clear.",
+   "words": "It digs in a bank immediately over water, usually a stream, a narrow hole, about 2 feet in depth and rarely more than 2 inches in diameter, terminating in a chamber about 5 inches in diameter and 3 or 4 high, in which 5 to 7 eggs are laid, very often on a few fish-bones."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Both decimal points are raised points (·8, ·68). The dot of the i in 'white' is worn away.",
+   "words": "The eggs are white and glossy and measure ·8 by ·68."
+  }
+ }
+}

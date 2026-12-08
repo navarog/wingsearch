@@ -1,0 +1,80 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "ludovicia'nus",
+     "picture_has": "ludovicia′nus",
+     "class": "accent"
+    }
+   ],
+   "note": "Only the form of the stress mark differs: the print has a slanting stress stroke (like a prime) after the a, the words give a straight upright apostrophe. All letters, points and the figure 235 agree; LOGGERHEAD SHRIKE is in capitals and small capitals.",
+   "words": "L. ludovicia'nus. (Lat. ludovicianus, of Louisiana. Fig. 235.) Loggerhead Shrike.",
+   "then": "kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "f-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "excubitori'des",
+     "picture_has": "excubitori′des",
+     "class": "accent"
+    }
+   ],
+   "note": "Only the form of the stress mark differs: slanting stress stroke in the print, straight upright apostrophe in the words. Letters and full stops agree.",
+   "words": "L. l. excubitori'des.",
+   "then": "kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "f-2": {
+   "same": true,
+   "note": "Set in capitals and small capitals: large W, S, C, A, S; the r of rumped is a small capital.",
+   "words": "White-rumped Shrike. Common American Shrike."
+  },
+  "sub-1": {
+   "same": true,
+   "words": "Subfamily LANIINÆ: True Shrikes."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Smaller: length 8.00–8.50; wing and tail each 4.00 or little more"
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "resi-/dent divided at a line end in the print.",
+   "words": "Eastern and Southern U. S., resident, common; in its typical manifestation it is characteristic of the S. Atlantic States, and is known to occur in the Bahamas; but specimens more like ludovicianus than excubitorides occur N. to New England and W. to the Great Plains."
+  },
+  "frange-1": {
+   "same": true,
+   "words": "Middle and Western N. Am. and Mexico; N. to the"
+  },
+  "frange-2": {
+   "same": true,
+   "words": "Saskatchewan, E. to Ohio, New York, Canada, and even New England."
+  },
+  "cap235-1": {
+   "same": true,
+   "note": "FIG. is set in capitals and small capitals (large F); long dash after 235. as given.",
+   "words": "Fig. 235. — Loggerhead Shrike."
+  },
+  "bold-1": {
+   "same": true,
+   "note": "quar-/relsome divided at a line end in the print.",
+   "words": "Shrikes are bold, spirited birds, quarrelsome among themselves, and tyrannical toward weaker species; in fact, their nature seems as highly rapacious as that of the true birds of prey."
+  },
+  "prey-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after overpower; that lies after the last word given.",
+   "words": "They are carnivorous, feeding on insects and such small birds and quadrupeds as they can capture and overpower"
+  },
+  "impale-1": {
+   "same": true,
+   "words": "But the most remarkable fact in the natural history of Shrikes is their habit of impaling their prey on thorns or sharp twigs."
+  },
+  "nestf-1": {
+   "same": true,
+   "words": "They build a rather rude and bulky nest of twigs, and lay 4–6 speckled eggs."
+  }
+ }
+}

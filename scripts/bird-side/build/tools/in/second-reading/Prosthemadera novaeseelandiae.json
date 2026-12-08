@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Both lines in capitals; NOVÆ and ZEALANDIÆ have the Æ ligature; the second line stands in brackets with the full stop inside.",
+   "words": "PROSTHEMADERA NOVÆ ZEALANDIÆ. (TUI OR PARSON BIRD.)"
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The first word is set THIS in capitals and small capitals (large T) as the opening of the article; type style only.",
+   "words": "This bird is one of our most common species, and on that account generally receives less attention in its own country than its singular beauty merits."
+  },
+  "name5-1": {
+   "same": true,
+   "note": "Double curly quotes round Parson-bird, with the comma inside, as given.",
+   "words": "The early colonists named it the “Parson-bird,” in allusion to the peculiar tufts of white feathers that adorn its throat, and their fancied resemblance to the clerical bands."
+  },
+  "voice7-1": {
+   "same": true,
+   "note": "Double curly quotes from a cough to sneeze, with the comma inside, as given.",
+   "words": "Besides their chime of five notes (always preceded by a key-note of preparation), they indulge in a peculiar outburst which has been facetiously described as “a cough, a laugh, and a sneeze,” and a variety of other notes, fully entitling it to be ranked as a songster."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Its flight is rapid, graceful, and slightly undulating, the rustling of the wings as they are alternately opened and closed being distinctly audible."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The food of the Tui consists of ripe berries of various kinds, flies and other insects, and the honey of certain wild flowers."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "ter-/mination divided at a line end in the print.",
+   "words": "To enable it to collect the latter, the tongue is furnished at its termination with a brush of exquisite fineness, a characteristic common to all the true honey-eaters."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The nest of this species is usually placed in the fork of a bushy shrub, only a few feet from the ground; but I have also found it at a considerable elevation, hidden among the leafy top of a forest tree."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "It is a rather large structure, composed chiefly of sprays or dry twigs, intermixed with coarse green moss, the cavity being lined with fibrous grasses, very carefully bent and adjusted."
+  },
+  "native-1": {
+   "same": true,
+   "words": "Tui and Koko; the young bird distinguished as Pi-tui or Pikari."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Raised point in 12·75; the type is small in this cut-out but the point stands clear of the line.",
+   "words": "Total length 12·75 inches"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "Raised points in 12·75 and 18·5; the type is small in this cut-out. The print goes on with a semicolon after 18·5; that lies after the last word given.",
+   "words": "Total length 12·75 inches; extent of wings 18·5"
+  },
+  "cage-1": {
+   "same": true,
+   "words": "Owing to its excellent powers of mimicry, and the facility of rearing it in confinement, it is a favourite cage-bird, both with the natives and the colonists."
+  },
+  "talk-1": {
+   "same": true,
+   "words": "It will learn to articulate sentences of several words with clearness, and to imitate the barking of a dog to perfection."
+  },
+  "eggs-1": {
+   "same": true,
+   "note": "The print goes on with a colon after colour; that lies after the last word given.",
+   "words": "The eggs are generally from three to four in number and present some variety both in form and colour"
+  }
+ }
+}

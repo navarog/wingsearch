@@ -1,0 +1,818 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Acrocephalus palustris",
+ "common": "Marsh Warbler",
+ "card": {
+  "id": 560,
+  "common": "Marsh Warbler",
+  "set": "promoUK",
+  "points": 4.0,
+  "wingspan_cm": 20,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Africa"
+  ],
+  "fact_line": "Male marsh warblers incorporate imitations of a wide range of other birds into their songs.",
+  "power": "Copy a “Game End” (yellow) power of another one of your birds or a neighbor’s bird.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 215,
+   "page": "81",
+   "lines": [
+    [
+     215,
+     2
+    ],
+    [
+     215,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 215,
+     "page": "81",
+     "text_layer": "THE MARSH-WARBLER. AcROCEPHALUS PALUSTRis (Bcchstein).",
+     "text": "THE MARSH-WARBLER. Acrocephalus palústris (Bechstein).",
+     "differences": [
+      {
+       "text_layer": "AcROCEPHALUS PALUSTRis (Bcchstein)",
+       "scan": "Acrocephalus palústris (Bechstein)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Marsh-Warbler”, Acrocephalus palustris (Bechstein)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n214/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 215,
+   "page": "81",
+   "lines": [
+    [
+     215,
+     20
+    ],
+    [
+     216,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 215,
+     "page": "81",
+     "text_layer": "The Marsh-Warbler was first noticed in England as a springvisitor in small numbers to Somersetshire, particularly to the neighbourhood of Taunton; several nests have since been found near Bath, as well as in Gloucestershire, while in Oxfordshire the",
+     "text": "The Marsh-Warbler was first noticed in England as a spring-visitor in small numbers to Somersetshire, particularly to the neighbourhood of Taunton; several nests have since been found near Bath, as well as in Gloucestershire, while in Oxfordshire the",
+     "differences": [
+      {
+       "text_layer": "springvisitor",
+       "scan": "spring-visitor"
+      }
+     ]
+    },
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "bird has been watched year after year by Mr. W. Warde Fowler and others.",
+     "text": "bird has been watched year after year by Mr. W. Warde Fowler and others.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n214/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n214/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 216,
+   "page": "82",
+   "lines": [
+    [
+     216,
+     6
+    ],
+    [
+     216,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "Denmark, and Revel in Esthonia, appear to be the northern limits of the breeding-range of the Marsh- Warbler; while eastward it extends across Russia to South-western Siberia, Turkestan and Persia; the bird wintering in many parts of Africa, as far south as Natal.",
+     "text": "Denmark, and Revel in Esthonia, appear to be the northern limits of the breeding-range of the Marsh-Warbler; while eastward it extends across Russia to South-western Siberia, Turkestan and Persia; the bird wintering in many parts of Africa, as far south as Natal.",
+     "differences": [
+      {
+       "text_layer": "Marsh- Warbler",
+       "scan": "Marsh-Warbler"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 216,
+   "page": "82",
+   "lines": [
+    [
+     216,
+     10
+    ],
+    [
+     216,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "South of the Baltic it is generally distributed in suitable localities throughout Europe, except in the extreme west, respecting which further information is desirable.",
+     "text": "South of the Baltic it is generally distributed in suitable localities throughout Europe, except in the extreme west, respecting which further information is desirable.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 216,
+   "page": "82",
+   "lines": [
+    [
+     216,
+     12
+    ],
+    [
+     216,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "The ' Verderolle,' as it is appropriately named in French, undoubtedly breeds in Picardy, and as far west as Normandy; but as yet no specimens are forthcoming from the Spanish Peninsula, where the Reed- Warbler breeds freely.",
+     "text": "The ‘Verderolle,’ as it is appropriately named in French, undoubtedly breeds in Picardy, and as far west as Normandy; but as yet no specimens are forthcoming from the Spanish Peninsula, where the Reed-Warbler breeds freely.",
+     "differences": [
+      {
+       "text_layer": "' Verderolle,'",
+       "scan": "‘Verderolle,’"
+      },
+      {
+       "text_layer": "Reed- Warbler",
+       "scan": "Reed-Warbler"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 216,
+   "page": "82",
+   "lines": [
+    [
+     216,
+     20
+    ],
+    [
+     216,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "The Marsh- Warbler does not frequent reeds, but often breeds in cornfields, far away from any water except a small brook, though usually in some swampy thicket or osier-bed.",
+     "text": "The Marsh-Warbler does not frequent reeds, but often breeds in cornfields, far away from any water except a small brook, though usually in some swampy thicket or osier-bed.",
+     "differences": [
+      {
+       "text_layer": "Marsh- Warbler",
+       "scan": "Marsh-Warbler"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 216,
+   "page": "82",
+   "lines": [
+    [
+     216,
+     22
+    ],
+    [
+     216,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "The nests never overhang the water, although often close to it, in low bushes, or among rank meadow-sweet, cow-parsnip and nettles; those which I have examined were composed of fine round grass-stalks and lined with horsehair.",
+     "text": "The nests never overhang the water, although often close to it, in low bushes, or among rank meadow-sweet, cow-parsnip and nettles; those which I have examined were composed of fine round grass-stalks and lined with horsehair.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 216,
+   "page": "82",
+   "lines": [
+    [
+     216,
+     26
+    ],
+    [
+     216,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "The 5-7 eggs are much whiter in their ground-colour than those of the Reed- Warbler, with spots and blotches of olivebrown and violet-grey: measurements 73 by '55 in.",
+     "text": "The 5–7 eggs are much whiter in their ground-colour than those of the Reed-Warbler, with spots and blotches of olive-brown and violet-grey: measurements ·73 by ·55 in.",
+     "differences": [
+      {
+       "text_layer": "Reed- Warbler",
+       "scan": "Reed-Warbler"
+      },
+      {
+       "text_layer": "olivebrown",
+       "scan": "olive-brown"
+      },
+      {
+       "text_layer": "73 by '55",
+       "scan": "·73 by ·55"
+      },
+      {
+       "text_layer": "5-7",
+       "scan": "5–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 216,
+   "page": "82",
+   "lines": [
+    [
+     216,
+     28
+    ],
+    [
+     216,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "Only one brood is reared in the season, but if the nest be taken, another is soon built, and fresh eggs have been found in the beginning of July.",
+     "text": "Only one brood is reared in the season, but if the nest be taken, another is soon built, and fresh eggs have been found in the beginning of July.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 216,
+   "page": "82",
+   "lines": [
+    [
+     216,
+     31
+    ],
+    [
+     216,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "The male bird is often conspicuous at some distance from the nest; not skulking like the Reed- Warbler, but boldly pouring out a song far more melodious and imitative than that of its congeners.",
+     "text": "The male bird is often conspicuous at some distance from the nest; not skulking like the Reed-Warbler, but boldly pouring out a song far more melodious and imitative than that of its congeners.",
+     "differences": [
+      {
+       "text_layer": "Reed- Warbler",
+       "scan": "Reed-Warbler"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 216,
+   "page": "82",
+   "lines": [
+    [
+     216,
+     34
+    ],
+    [
+     216,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "The food is similar to that of the Reed-Warbler.",
+     "text": "The food is similar to that of the Reed-Warbler.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 216,
+   "page": "82",
+   "lines": [
+    [
+     216,
+     39
+    ],
+    [
+     216,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "Length 5-25 in.; wing to the end of the 3rd and longest primary 27 in.: longer than in the Reed-Warbler.",
+     "text": "Length 5·25 in.; wing to the end of the 3rd and longest primary 2·7 in.: longer than in the Reed-Warbler.",
+     "differences": [
+      {
+       "text_layer": "5-25",
+       "scan": "5·25"
+      },
+      {
+       "text_layer": "27 in.",
+       "scan": "2·7 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 216,
+   "page": "82",
+   "lines": [
+    [
+     216,
+     39
+    ],
+    [
+     216,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "Length 5-25 in.",
+     "text": "Length 5·25 in.",
+     "differences": [
+      {
+       "text_layer": "5-25",
+       "scan": "5·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "13.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 216,
+   "page": "82",
+   "lines": [
+    [
+     216,
+     39
+    ],
+    [
+     216,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 216,
+     "page": "82",
+     "text_layer": "wing to the end of the 3rd and longest primary 27 in.",
+     "text": "wing to the end of the 3rd and longest primary 2·7 in.",
+     "differences": [
+      {
+       "text_layer": "27 in.",
+       "scan": "2·7 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n215/mode/1up"
+   ],
+   "label": "Wing, to the end of the 3rd and longest primary",
+   "value": "2·7",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "6.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "nest3",
+     "range1",
+     "voice5",
+     "voice7",
+     "nest4",
+     "nest5",
+     "nest6",
+     "nest7",
+     "food1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 215,
+   "parts": [
+    [
+     "It is difficult",
+     "the Marsh-W^arbler."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 215,
+   "parts": [
+    [
+     "Gould's coloured plate",
+     "the letterpress."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 215,
+   "parts": [
+    [
+     "The legs of the",
+     "pale buff."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 215,
+   "parts": [
+    [
+     "The under parts",
+     "Reed- Warbler."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 216,
+   "parts": [
+    [
+     "The late Mr.",
+     "Reed-\\\\\\arblers (Coll."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 216,
+   "parts": [
+    [
+     "In the low ground",
+     "in Holland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 216,
+   "parts": [
+    "The food is similar to that of the Reed-Warbler."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 216,
+   "parts": [
+    [
+     "The adult is",
+     "brownish flesh-colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 216,
+   "parts": [
+    [
+     "In fresh and",
+     "Reed- Warbler."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "nest3",
+  "range1",
+  "voice5",
+  "voice7",
+  "nest4",
+  "nest5",
+  "nest6",
+  "nest7",
+  "food1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "bird": "Motacilla alba",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "wide distribution in Europe, Africa, and Asia",
+   "fact": "map1"
+  },
+  {
+   "area": "con-africa",
+   "kind": "lives",
+   "words": "wide distribution in Europe, Africa, and Asia",
+   "fact": "map1"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "wide distribution in Europe, Africa, and Asia",
+   "fact": "map1"
+  },
+  {
+   "area": "MAR",
+   "kind": "breeds",
+   "words": "Morocco",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AK",
+   "kind": "breeds",
+   "words": "Alaska",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-INX",
+   "kind": "winters",
+   "words": "India, and Southeast Asia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-south-eastern-asia",
+   "kind": "winters",
+   "words": "India, and Southeast Asia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "occasional in Greenland",
+   "why": "the book calls the bird only occasional there: a straggler, not a bird of that land",
+   "fact": "nd1"
+  }
+ ]
+}

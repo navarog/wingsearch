@@ -1,0 +1,26 @@
+{
+ "bird": "Urodynamis taitensis",
+ "files": {
+  "sections/wikipedia/Long-tailed_koel.html": {
+   "url": "https://en.wikipedia.org/wiki/Long-tailed_koel",
+   "fetched": "2026-12-06T16:55:40Z",
+   "bytes": 244812,
+   "sha256": "8e6c54e224656c7e4d547a201fa17a564642ce73533c3581db8ad6e1f1bbfd95",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1269217.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1269217.json",
+   "fetched": "2026-12-05T05:48:00Z",
+   "bytes": 125022,
+   "sha256": "41e2bcbea82e6eecec17ef1681a400d74ad161c1fb0ec6baeea488cfa57cfb7b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1269217.html": {
+   "url": "https://www.wikidata.org/wiki/Q1269217",
+   "fetched": "2026-12-06T16:55:56Z",
+   "bytes": 448235,
+   "sha256": "740e0ff81e33713da60489a165cee19045a476db31fab58e4f629805fba1cd91",
+   "licence": "CC0 1.0"
+  }
+ }
+}

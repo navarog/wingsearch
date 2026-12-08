@@ -1,0 +1,1164 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Strix aluco",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male and the female call in turn: she makes a “kew-wick” sound, and he answers with a hoot. Together they give the double call that Shakespeare wrote as “Tu-whit; Tu-who”.",
+   "key_sha256": "8800f6a3eddef690eb29699660fb557ecd245083f7d9d6af4ca181a8d01222c5",
+   "note": "The grounds say the call is \"a duet, with […]\", and that Shakespeare wrote it as \"Tu-whit; Tu-who\".",
+   "rests_on": [
+    "wp:Description/p7/s2",
+    "wp:lead/p4/s3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many people find its call haunting, and the bird is active at night. For those two reasons people have by tradition linked this owl with death and with bad omens.",
+   "key_sha256": "1f6c4328c3481a3bb336bdeb9cafd85fe8db8b6ec0cb88dafaea341816965ead",
+   "note": "The grounds say \"because it is […]\".",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 37–46 cm",
+   "key_sha256": "766df49a83a88d52c7f943226d5b60b36513c9223149dce0ab4163e7ae227831",
+   "note": "The sentence gives \"37–46 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 81–105 cm",
+   "key_sha256": "49cefabf52e372059028670774b29d621a26fa0cd1871fadf47753d557176e31",
+   "note": "The sentence gives \"an 81–105 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 385–800 g",
+   "key_sha256": "e7fe94854c38f4537bf5b4819e43bf9b6f4e964333bd128713b3c5dee4b720be",
+   "note": "The sentence says \"Weight can range […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its large, round head has no ear tufts, and its eyes are dark brown. Above, it may be brown or grey; underneath it is pale with dark streaks.",
+   "key_sha256": "c6db5bb8f016d8ec0a0b4859aaf255ce207690e1e579d215c9e222e081599c14",
+   "note": "The grounds say \"large rounded head […]\", \"dark brown eyes\", \"underparts are pale […]\" and \"upper body may […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are the smaller sex: a female is 5% longer and weighs over 25% more.",
+   "key_sha256": "c7e1937532b9247a127bc3f1884ab7ae6410df428c5756c921a1b065d17b329e",
+   "note": "The grounds say \"the female is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is forest, deciduous or mixed, and sometimes a mature plantation of conifers. It prefers places where it can get to water.",
+   "key_sha256": "1df7571eaacaf0b353398756db3ad09abcf88d192d46bf54daf5a05856ab91b1",
+   "note": "The grounds say \"deciduous and mixed […]\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Parks, gardens and cemeteries have let it spread into towns and cities, central London among them.",
+   "key_sha256": "71cc69b0e816e1629767fc351f1b0cb250380127f762660f0853d8f858ffe434",
+   "note": "The grounds say \"Cemeteries, gardens and […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "alt-sco",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scotland: breeds to: 550 m",
+   "key_sha256": "e35142968919f8fbee69d916d02ff6d831024aa4890b153cf870e5f05142c017",
+   "note": "The sentence says it \"breeds to 550 […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "alt-alps",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Alps: breeds to: 1,600 m",
+   "key_sha256": "9fc6c8b07b2382eb1dd531c141aca52df550f47babe223c9c4882e98eab2b647",
+   "note": "The ground says 'breeds to … 1,600 m (5,200 […]'. The figure, the unit and 'breeds to' all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "alt-tur",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Turkey: breeds to: 2,350 m",
+   "key_sha256": "76dc39a34e90bc2ec78c84bd9ff17d1a561ee60db5dd08162409b26727062e59",
+   "note": "The ground says '2,350 m (7,710 […]' under 'breeds to'. The 'up to' hedge in the sentence belongs to Myanmar, not Turkey.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "prey1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Woodland rodents are its main prey. It also takes other mammals, as big as a young rabbit at most, and birds, beetles and earthworms.",
+   "key_sha256": "0e98a785133c9e83fc47273b0f8e0b8f4357c440e42f9e60412259ccef39101f",
+   "note": "The ground says 'mainly woodland rodents […]'. 'As big as a young rabbit at most' renders 'up to the […]' faithfully.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "prey1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book lists voles, rats, mice, shrews, squirrels and moles as its chief food, with small birds, insects and surface-swimming fishes now and then.",
+   "key_sha256": "01cb76f6a4a0f4a6d9aa6e88ba43f42b1f0eb0456b3f5b5e28c587090164cf2f",
+   "note": "The ground is Saunders' 1899 Manual: 'chiefly of voles, rats, mice, shrews, squirrels, moles, and occasionally of small birds, insects, and surface-swimming fishes'. The kind of source and the year are right, and 'now and then' keeps 'occasionally'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts almost entirely by night. It watches from a perch, then drops or glides down in silence and seizes its prey.",
+   "key_sha256": "eac545fe6975a63b1f78acc488e49d6ba552c079f97378e27ab950ac27375624",
+   "note": "The ground says 'hunts almost entirely […]' and 'seizing its prey'. Leaving out the rare daylight hunting is an omission, not an addition.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "pel1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it swallows prey whole. What it cannot digest it brings up again as pellets: grey, of medium size, mostly the fur of rodents, with bones often sticking out.",
+   "key_sha256": "5f314413114204cf1656c56c9001066b9581b6f07d61f9f113e0ac317c5866e9",
+   "note": "The grounds say 'typically swallowed whole', with pellets 'medium-sized and […]'. 'As a rule', 'mostly' and 'often' keep the hedges.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–3 eggs",
+   "key_sha256": "b37e4b625f13dca384b22d245e3fa7bc40c3dbbcd3eb42401ea8f5dea195b9a8",
+   "note": "The ground says 'The typical clutch […]'. 'Usually 2–3' keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 30 days",
+   "key_sha256": "d7026cdc1f70ba0024798006c4cd3ace740c39b95e9bf614c49f87d4c46020fd",
+   "note": "The ground says 'incubated for 30 […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days more until the chicks fledge: 35–39 days",
+   "key_sha256": "bc7006439838ee9a6fc5a329c67eb879a6b23f053fa5eb2e92d45b325621c2a3",
+   "note": "The ground says 'fledge in a […]'. The name 'days more' matches 'further'.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically it nests in a tree hole. It will also use an old nest of the European magpie, a squirrel’s drey or a hole in a building, and it readily takes to a nest box.",
+   "key_sha256": "1032a32981190345ea3071c02b24d4b46066e85a685067effd3964de0b97c302",
+   "note": "The ground says it 'typically nests in […]'. The line matches this, with singulars standing for the kinds.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white and glossy. Each measures 48 mm by 39 mm and weighs 39.0 g.",
+   "key_sha256": "ecacf3e3c58d15ac880021623f9dd1febf95258f604f7f1b3dd2f9c1ab054b8c",
+   "note": "The source says \"glossy white eggs […] ... and weigh 39.0 g\". The line gives the same figures.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As many as ten days before they fledge, the young have usually left the nest to hide on branches nearby.",
+   "key_sha256": "f30164f40e391620ef39bb723192ea62437cf0485927030d5dc6d74fafc78883",
+   "note": "The source says \"usually leave the […]\". \"As many as ten days\" keeps the \"up to\", and the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "hear1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hears ten times as well as a person, and on an overcast night it can hunt in a dark wood by that sense alone.",
+   "key_sha256": "55923e2e6882e07b0b100dcff76677683a9ec2724054f3925dce5a10d2e1847a",
+   "note": "The source says \"ten times better […]\". The line matches this.",
+   "rests_on": [
+    "wp:Description/p6/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like most owls it flies in silence. Its feathers are soft and furry on their upper side, and the outer primaries have a fringe along their front edge.",
+   "key_sha256": "86bfed9fe9785f139765c99615e12372b43fe640017a1444d8db5811248994f3",
+   "note": "The source says \"As with most […]\". The line matches this.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tawny owls pair up from one year old and stay together for life, usually with one mate only. The pair defends its territory all year.",
+   "key_sha256": "1e9f056e451788945cc3b732f59bd8490ab7a3b2fe178e07ae2ccc605909bfb9",
+   "note": "The source says \"pair off from […]\" and \"An established pair's […]\". The line keeps \"usually\"; dropping \"established\" is a small simplification.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "terr1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between August and November the young owls scatter, looking for territories to make their own. Any that find none vacant usually starve.",
+   "key_sha256": "95becdb1af0db7a9a925c560652f3c63a1c58d2f4ca3a8f7e035d8e30ef2c618",
+   "note": "The source says \"from August to […]\" and \"If they fail […]\". The line matches both.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book often means a part: Norway mostly up to one fjord, Russia below 60°–61° north, the higher wooded districts of Spain, Portugal and Italy. Turkey stands for the book’s “Asia Minor”. North Africa, where the book also has the bird breed in small numbers, is not drawn; “About this map” lists every such place.",
+   "key_sha256": "87a85c76b239c00b29e96549768a5a2bb27f3161f038bdfd29b613376935e1e5",
+   "note": "The book gives \"numerous up to the Trondhjemsfjord\", \"Below 60°–61° N. lat. in Russia\", \"higher wooded districts in the Spanish Peninsula and Italy\", \"Asia Minor it is known to breed\" and \"In North Africa ... breed in small numbers\". The map's list shows \"In North Africa\" under \"not drawn\", so the line agrees with both.",
+   "rests_on": [
+    "voice1",
+    "range1",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate. It lives, with gaps, right across temperate Europe, from the Iberian Peninsula and Great Britain in the west as far east as western Siberia.",
+   "key_sha256": "5270fb696eec839584659942cb9b796578fa06cb65876f3c3f431dc561512296",
+   "note": "The source says \"non-migratory ... stretching discontinuously across […]\". The line matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ireland has none, probably because the long-eared owl competes with it there. On the Canary and Balearic Islands it is only a rare vagrant.",
+   "key_sha256": "d59cc4a53c3fc0a806a52e4badbc079f37752c0e8da5ddb1339377b965c88ab1",
+   "note": "The source says \"absent from Ireland […]\". The line keeps \"probably\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The RSPB’s Amber List of Concern, in the United Kingdom, includes it.",
+   "key_sha256": "309f85368f414869a2c1f0fb0c2343e0379aef9317fd2c8f04c76bb61fac6f4b",
+   "note": "The source says \"In the UK […]\". The line matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe alone holds an estimated 970,000 to 2,000,000 tawny owls. How their numbers change has not been measured, but there are signs of an overall rise.",
+   "key_sha256": "317746a8ca83065bcb30ad19fc02809b53f8f4c5c7973546e1344e193879884a",
+   "note": "Grounds say \"an estimated 970,000 […]\" and \"trends have not […]\". The hedge is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "mal1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More and more tawny owls get avian malaria: over the past 70 years its rate has tripled, while the world has grown warmer. Among British tawny owls the rate was 2–3% in 1996 and 60% in 2010.",
+   "key_sha256": "9e98097a3b785f979f84dbcfdbf21421cabb3c790c8e3e978c649c0093301ebc",
+   "note": "\"increasingly affected by […]\" and \"In 2010 … 60%, compared to […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A typical tawny owl lives five years. One wild owl is on record at over 18 years.",
+   "key_sha256": "4ece5ab388fb8b7f46510512ee6594729e29f236bd2c97ce1105960344eeaf44",
+   "note": "\"The typical lifespan […]\". The line leaves out the captive bird, which is no fault.",
+   "rests_on": [
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This owl defends its nest and young without fear, striking with sharp talons at an intruder’s head. In 1937 Eric Hosking, a photographer of birds, tried to photograph one close to its nest; it struck him, and he lost his left eye.",
+   "key_sha256": "2b02466b53d36d05442f536cb09a0c7fca6f6d24a957071bdcb4ec7ba87ab8cc",
+   "note": "\"fearless in defence […]\" and Hosking \"lost his left […]\". The \"Perhaps the best […]\" framing is only left out, not overstated.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call is easy to copy: blow into your cupped hands through thumbs held slightly apart. A study in Cambridgeshire tried it: in 94% of its trials the owl answered within 30 minutes.",
+   "key_sha256": "97400cba22f293d76fdd9ab69c206594a4e88ade000902c853df6d26de2b73dd",
+   "note": "\"easily imitated by […]\".",
+   "rests_on": [
+    "wp:Description/p7/s3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its retina is not any more sensitive than a person’s. Hearing matters more to its hunting: its ears are set unevenly on its head, so it can pinpoint more exactly where a sound comes from.",
+   "key_sha256": "4949dfac5df9318e77a760b0758d9c7b9bbe8bc76349f368286f9d1a5a72b934",
+   "note": "\"Its retina is […]\" and \"directional hearing skill […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name, Strix aluco, dates from 1758: Carl Linnaeus gave it in his Systema Naturae, tenth edition. Strix is the Greek for “owl”; aluco comes from allocco, the Italian for “tawny owl”.",
+   "key_sha256": "247610a44c66cd061b941554cc045a2d85258a7f5cad2f3e40f9665dcb1cbb5b",
+   "note": "\"Strix aluco by […]\" and \"Greek strix 'owl […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the brown owl. An 1899 book calls it the Tawny, Brown or Wood-Owl, and says it is familiarly called “the Hooter”.",
+   "key_sha256": "3dadbb16921e41374cefe090b31ade18ae0e7d786232df99a746e6075fdb39bc",
+   "note": "Wikipedia says \"also called the […]\". Saunders' 1899 Illustrated Manual of British Birds says \"The Tawny, Brown, or Wood-Owl familiarly called 'the Hooter'\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each bar shows how high up it breeds there. Where its range is colder, though, it is mainly a bird of the lowlands.",
+   "key_sha256": "f01ac7323c80fb59818ac3b8850822f3ef72dca9f0798536551c2fdb7d627985",
+   "note": "The bars show \"breeds to\" figures for Scotland (550 m), the Alps (1,600 m) and Turkey (2,350 m), as in the sentence. The sentence also says \"mainly a lowland […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”, and a scarab beetle with its wings spread for “beetles”. Both words are Wikipedia’s.",
+   "key_sha256": "571c1223f90e8b2f80b30faf0ff4b1f51b6a3f16ae0e9a95609bfe9ed51fef22",
+   "note": "Both \"rodents\" and \"beetles\" stand in the cited sentences. The readers took the pictures for a small rodent (mouse or rat) and for a winged beetle like an Egyptian scarab, and both are held as stand-ins.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Moray basin, and has extended its range on the mainland to Caithness and Sutherland; in the west, it occurs in Skye and several of the Inner Hebrides”, and the map does not draw it: places in Scotland that the map’s set does not have as areas of their own; Scotland is filled whole.",
+   "key_sha256": "42f1e81fc6c71fa5d003f9806eef5e1923dc828c2c97958d7b8ae3d287d09b21",
+   "note": "The Moray basin, Caithness, Sutherland, Skye and the Inner Hebrides are all places within Scotland. The map lists Scotland whole under Lives, on the strength of \"In the south of Scotland it is well-known\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Ireland its presence has not yet been authenticated”, and the map does not draw it: the book says it had not yet been proved that the bird is found there.",
+   "key_sha256": "f837bd860c7ef4d1a2d366c3b4c3d9b582b348e9ab5c5b20c104cfba2917eab0",
+   "note": "\"In Ireland its presence has not yet been authenticated\" is fairly rendered as 'not yet been proved that the bird is found there'.",
+   "rests_on": [
+    "ireland"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far as the western slopes of the Ural Mountains, but on the east side it is scarce, and is as yet unknown in Siberia”, and the map does not draw it: a limit (“as far as”) told by a range of mountains; beyond it the book has the bird scarce, and in Siberia not yet known.",
+   "key_sha256": "a275210dbea640e4d77e4216c6e38ae0688301d93d50389c061968f6f69f7a87",
+   "note": "\"as far as the western slopes of the Ural Mountains\" is a limit set by a mountain range. \"on the east side it is scarce, and is as yet unknown in Siberia\" matches 'scarce' and 'not yet known'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Throughout temperate Europe”, and the map does not draw it: a part of a continent, told by its climate; no area of the map’s set has that name.",
+   "key_sha256": "f994fccfb5b84c415946fd59f974056664e26a0706c1c9b653cec9e10ed72ec4",
+   "note": "\"Throughout temperate Europe\" names part of a continent by its climate, not a single area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it has not yet been obtained in Corsica or Sardinia”, and the map does not draw it: the book says the bird had not yet been found on either island.",
+   "key_sha256": "82d980d4b7f60dec29c94bdbc0788695ae54d0493a30a2787b3e52e4f4adc1d4",
+   "note": "\"it has not yet been obtained in Corsica or Sardinia\" is rendered as 'not yet been found on either island'. That is a fair plainer word for 'obtained'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “In North Africa”, and the map does not draw it: a part of a continent, told by a direction. The map’s set has a “Northern Africa”, which reaches to Egypt and Sudan; the book’s “North Africa” is not matched to it.",
+   "key_sha256": "a2279534205e75c5ef35cd884669755bd674f5a7dbd9ee4ba37dce3ff203ed93",
+   "note": "\"In North Africa\" is a part of a continent named by direction, so leaving it undrawn is sound. But the grounds do not give the map's set, so the claim that its \"Northern Africa\" reaches to Egypt and Sudan cannot be checked.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “among the cedars of Lebanon”, and the map does not draw it: one district, its cedar woods, where one traveller met the bird; a land named for one district is not filled.",
+   "key_sha256": "913d9af23230c9c686bb2cc71bfa78088248a8b8c23db8b15b26ad36ff637c75",
+   "note": "\"Canon Tristram met with it among the cedars of Lebanon\" supports 'one district, its cedar woods, where one traveller met the bird'.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; six lands are added for two sentences of Wikipedia’s. The book and the first line below both have the bird right across temperate Europe, but only lands that a source names one by one are filled. Western Siberia is not drawn. Ireland is plain: the bird is missing there.",
+   "key_sha256": "34080538a17dd22b3dfd9f90305ea53cd4b60ba9fedc67cec7707e5f2b15ad5e",
+   "note": "The Wikipedia sentences name Belgium, Netherlands, Norway, Ukraine, Finland, Estonia, Italy […]. Norway and Italy already come from the book, so six lands are added. Wikipedia's \"absent from Ireland\" carries 'missing there', and the map lists only Russia (in Europe), so western Siberia is indeed not drawn.",
+   "rests_on": [
+    "voice1",
+    "range1",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “tolerably abundant in England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "73e02471923a94acecd87940b09858820aa6e2815b946b45302ad4979b14810b",
+   "note": "\"tolerably abundant in England and Wales\" names England and says the bird is found there, which fits Lives.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “tolerably abundant in England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "96bc63180453d61423ae078242c38e28f4205f7f1cc17ad904bbde665b5646a0",
+   "note": "\"tolerably abundant in England and Wales\" names Wales and says the bird is found there, which fits Lives.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the south of Scotland it is well-known”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5753a809862f967f4abb1e48ad4e37ec14b371f66184c3684acc9ff6fba488e8",
+   "note": "\"In the south of Scotland it is well-known\" says the bird is found there. The book means only the south, and parts of the north, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Norway it is numerous up to the Trondhjemsfjord, above which it becomes rare; but in Sweden its northern range is less extensive, though the bird is common in the southern parts of that country”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5892f14ede8d5d0d234d7a4fb881a6ceeafd2fbfeb00749f67d8b04382c68295",
+   "note": "\"In Norway it is numerous up to the Trondhjemsfjord\" says the bird is found in Norway. The book means only the part south of the fjord, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Norway it is numerous up to the Trondhjemsfjord, above which it becomes rare; but in Sweden its northern range is less extensive, though the bird is common in the southern parts of that country”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "10b743ca52b3e931143cec223c6b4ebabea3ae1b8b257a7aeccf20855ddadbe7",
+   "note": "\"the bird is common in the southern parts of that country\" (Sweden) says it is found there. The book means only the south, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Russia it is generally distributed”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0ec9cc9f789de04f1eaa9af20b56ddb4e089c4bc4d3e9085f83d827f2d723e6b",
+   "note": "\"Below 60°–61° N. lat. in Russia it is generally distributed as far as the western slopes of the Ural Mountains\" says it is found in European Russia. The book means only the part south of that latitude, and it sets Siberia apart as unknown.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “almost confined to the higher wooded districts in the Spanish Peninsula and Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "964e24788350c2331182324edfbbdcc117229fb62fe5153e7eaa533c98227dd6",
+   "note": "\"the Spanish Peninsula\" means the whole Iberian Peninsula, so it covers both Spain and Portugal. The book says the bird is in the higher wooded districts there but does not say which of the two lands holds them.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “almost confined to the higher wooded districts in the Spanish Peninsula and Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1ddfef4beab210346ad67ea32b82a8e167181954c1f248192ff6977abbad72d7",
+   "note": "\"the Spanish Peninsula\" covers Portugal only as part of a name for Iberia as a whole. The book never names Portugal, so it is unclear whether it carries the bird being found in Portugal itself.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “almost confined to the higher wooded districts in the Spanish Peninsula and Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4499adf75dd15a5e1b363c2e74d712b830199c12c17cbde60bead46feecb449b",
+   "note": "\"almost confined to the higher wooded districts in ... Italy\" says the bird is found in Italy, though locally. That is enough for \"Lives\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Asia Minor it is known to breed in small numbers”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "37121b53fc7cb1b54a63911ea5e32c3b1d00abfebe9209ccbb25f5761c099c49",
+   "note": "\"Asia Minor it is known to breed in small numbers\" names Anatolia, the main part of Turkey, as a breeding place. The book means only that part, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belgium”, “Netherlands (main part)” and “Ukraine” are filled and listed under “Lives”, for these words of Wikipedia’s: “Belgium, the Netherlands, Norway and Ukraine”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f5311cc80586b8387a817fcd1975ad83db24f66275caa081eae2fe65e923bdc9",
+   "note": "\"This species has […]\" names these lands as places the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Finland”, “Estonia” and “Albania” are filled and listed under “Lives”, for these words of Wikipedia’s: “Finland, Estonia, Italy and Albania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c79e506ec46a22f52ef134a95ac5c9978b1f2d93291127e5733697ce8134b48b",
+   "note": "\"Declines have occurred […]\" speaks of the bird's populations in these lands, which implies it lives there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s6"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f961407e50b623383069e5e9e4e1d77d6274800b550e93bdae9303fb6bdd2266",
+   "note": "The sentence says the owl is 'evaluated as being […]' and gives no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "75a6a4681fac13a16f4942f6a98ab5328e6d01006eaa9fdf0361a738f432ef3b",
+   "note": "The sentence speaks only of 'Appendix II of […])'. That is not a Red List status.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s song, written out",
+   "key_sha256": "fcd4a6efa4e02318f3c3bb525e9ee8e113d5592f11dfa290e4ba9c71e0d87e9f",
+   "note": "The block is 'the male has […]', which is the male's song written out.",
+   "rests_on": [
+    "wp:Description/p7/s1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call that is a duet",
+   "key_sha256": "5b6cb8247f481377c9d26b2c8c90c0f2e5dfd3c4b63476b4699a1e846b9f696f",
+   "note": "The grounds say 'this stereotypical call […]' and 'a call and […]'. The title names the bird's best-known call and claims nothing more of the part's other lines.",
+   "rests_on": [
+    "wp:Description/p7/s2",
+    "wp:lead/p4/s3",
+    "wp:Description/p7/s1",
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "4764962fd156aa203d07c77688ead61c3bb737de6c534b6a15c1c34e9a9b8ddf",
+   "note": "The figure '37–46 cm' is given in the sentence as the bird's 'length'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "f893e3b313f97d17b1f1135f70b37861480ceeabd1a970012ab9172470745657",
+   "note": "The figure '81–105 cm' is the sentence's 'wingspan', which is the wings spread.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8e3c474c584b7eaebaa771df27ee0e3c968b855b39c22b266bd0e9aa0ae4fa64",
+   "note": "The part holds length, wingspan, weight ('385 to 800 g'), plumage and head features, and the size difference between the sexes. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "eaafa658860986b6e7c8ae4e7019bf364c75b769273b7e999635984375b2fb90",
+   "note": "The quotation is from 'Howard Saunders, An Illustrated Manual of British Birds, 1899', which is a book of 1899.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and senses",
+   "key_sha256": "a745c4de3bec1fbf51f58490d71b2d6e9765eb6602dfdfe238d2433e9867883b",
+   "note": "The part covers hearing ('ten times better […]'), silent flight, pairing for life, year-round territory and juvenile dispersal. These are behaviour and senses, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p6/s2",
+    "wp:Description/p2/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "c3e3f673b0bfa476ae4354f58c9f4c703d43b22c3fbc0c2728ae38c64d22fbe0",
+   "note": "The title covers what stands under it: the Red List status 'least concern', the RSPB Amber List, the European population estimate and its trend, and the rise in avian malaria all fall under conservation, and 'typical lifespan is […]… over 18 years… wild' is the life span. The title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s3",
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book often means a part: Norway mostly up to one fjord, Russia below 60°–61° north, Italy almost only its higher wooded districts. Turkey stands for the book’s “Asia Minor”. The Spanish Peninsula and North Africa, where the book also has the bird, are not drawn; “About this map” lists every such place.",
+   "key_sha256": "53fee059111e370fb0633db8e2ce6f9cab9878f55b80dee91c78826a266b7b4c",
+   "note": "The book has Norway 'numerous up to the Trondhjemsfjord', Russia 'Below 60°–61° N. lat.', and the bird 'almost confined to the higher wooded districts' of Italy. Turkey stands for 'Asia Minor', and the map lists the Spanish Peninsula and North Africa as not drawn, all matching the grounds.",
+   "rests_on": [
+    "voice1",
+    "range1",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Throughout temperate Europe the Tawny Owl is found in suitable localities, but in the south it is very local, being almost confined to the higher wooded districts in the Spanish Peninsula”, and the map does not draw it: a part of a continent, told by its climate, and a peninsula that two lands share, where the book does not say in which of the two the bird is found; neither is an area of the map’s set.",
+   "key_sha256": "837e3dbe2d715667cba6c3f2e0c9f108db5330dff4ccd0b9fce151857d9d4615",
+   "note": "'Throughout temperate Europe' marks out part of a continent by its climate. 'the Spanish Peninsula' is shared by more than one land, and the book does not say in which of them the bird is found.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “In North Africa”, and the map does not draw it: a part of a continent, told by a direction; the book names no land of it one by one.",
+   "key_sha256": "9e9f467555a49fb4d19ca8086205b21ad27e069528946dcc113846dd8d8ece2a",
+   "note": "The book says only 'In North Africa … it is known to breed in small numbers' and names no single land of it.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; six lands are added for two sentences of Wikipedia’s. The book and the first line below both have the bird right across temperate Europe, but only lands that a source names one by one are filled. The Iberian Peninsula and western Siberia, named in that line, are not drawn. Ireland is plain: the bird is missing there.",
+   "key_sha256": "cf585ca77d3e1136fbfd21cca64e7965d4742a9cfba17a51c9333bdc5bd85d59",
+   "note": "The two Wikipedia sentences add Belgium, the Netherlands, Ukraine, Finland, Estonia and Albania (six lands; Norway and Italy already come from the book). Both the book ('Throughout temperate Europe') and Wikipedia ('across temperate Europe … Iberian Peninsula … western Siberia') support the rest. Wikipedia says the bird 'is absent from Ireland', which carries the Ireland line.",
+   "rests_on": [
+    "voice1",
+    "range1",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "which",
+   "kind": "say",
+   "round": "952",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book often means a part: Norway mostly up to one fjord, Russia below 60°–61° north, Italy almost only its higher wooded districts. Turkey stands for the book’s “Asia Minor”, and the main parts of Spain and Portugal for its “Spanish Peninsula”. North Africa, where the book also has the bird, is not drawn; “About this map” lists every such place.",
+   "key_sha256": "9d583a172fa1a22d9a59b6541dc87269bdee927bced6c9e7c422f4004a659fd2",
+   "note": "The book has 'numerous up to the Trondhjemsfjord, above which it becomes rare', 'Below 60°–61° N. lat. in Russia' and 'almost confined to the higher wooded districts in the Spanish Peninsula and Italy'. It also has 'In North Africa and Asia Minor it is known to breed', and the not-drawn list includes 'In North Africa', which matches the line.",
+   "rests_on": [
+    "voice1",
+    "range1",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "952",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; six lands are added for two sentences of Wikipedia’s. The book and the first line below both have the bird right across temperate Europe, but only lands that a source names one by one are filled. Western Siberia, named in that line, is not drawn. Ireland is plain: the bird is missing there.",
+   "key_sha256": "a44a0519f3fcb9ccde77bc0f7766d4473baf5b90e91badb9b40911a88200de70",
+   "note": "The six added lands are Belgium, Netherlands, Ukraine, Finland, Estonia and Albania, from two Wikipedia sentences; Norway and Italy are already filled from the book. 'Throughout temperate Europe' (book) and 'across temperate Europe … to western Siberia' (Wikipedia) carry the line, and 'It is absent […]' carries the Ireland statement.",
+   "rests_on": [
+    "voice1",
+    "range1",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "habitat2",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "952",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “almost confined to the higher wooded districts in the Spanish Peninsula”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2d391778e77936214817a176965302909bd9c8adeeed9016481b393b17da1abb",
+   "note": "'Spanish Peninsula' is an older name for the Iberian Peninsula, which holds Spain, and the book says the bird is found there. The book means only part of it ('almost confined to the higher wooded districts'), which is no fault under the rule.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "952",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “almost confined to the higher wooded districts in the Spanish Peninsula”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8fbb9453bfddaa382b79e6915b6825f6feb4a5183fce144031716ba1a0b66168",
+   "note": "'Spanish Peninsula' is the older name for the whole Iberian Peninsula, which includes Portugal, and the book says the bird is found there. The book means only the 'higher wooded districts', a part, which is no fault under the rule.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book often means a part: Norway mostly up to one fjord, Russia below 60°–61° north, Italy almost only its higher wooded districts. Turkey stands for the book’s “Asia Minor”, and the main parts of Spain and Portugal for its “Spanish Peninsula”. North Africa, where the book also has the bird, is not drawn; “About this map” lists every such place.",
+   "key_sha256": "6c3df6ea984c20d1dd47cca36185f3934a7232a9c6ec05a9f88ab79942ebc3d3",
+   "note": "The book's words carry each part: \"numerous up to the Trondhjemsfjord, above which it becomes rare\", \"Below 60°–61° N. lat. in Russia\", \"almost confined to the higher wooded districts in the Spanish Peninsula and Italy\" and \"Asia Minor it is known to breed\". \"In North Africa\" stands among the places named but not drawn, as the line says.",
+   "rests_on": [
+    "voice1",
+    "range1",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; six lands are added for two sentences of Wikipedia’s. The book and the first line below both have the bird right across temperate Europe, but only lands that a source names one by one are filled. Western Siberia, named in that line, is not drawn. Ireland is plain: the bird is missing there.",
+   "key_sha256": "56262069367e66798b07aad979669907311e4ea3ddd57a4a5c535ff7dd87e296",
+   "note": "The six added lands are Belgium, the Netherlands, Ukraine, Finland, Estonia and Albania, from two sentences; Norway and Italy are already filled from the book. \"Throughout temperate Europe\" (book) and \"across temperate Europe … to western Siberia\" (Wikipedia) carry the rest, Russia is filled only in Europe, and \"It is absent […]\" carries Ireland.",
+   "rests_on": [
+    "voice1",
+    "range1",
+    "range2",
+    "habitat1",
+    "habitat2",
+    "habitat2",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix aluco",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the areas “Belgium”, “Netherlands (main part)” and “Ukraine (main part)” are filled and listed under “Lives”, for these words of Wikipedia’s: “Belgium, the Netherlands, Norway and Ukraine”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7c6f9521d6d4ae8340b2f5d12a186d9ed3af9471f03ed4d3497b1797607d7ffb",
+   "note": "\"This species has […]\" names each land as a place where the bird lives, with no hedge. Filling only the main part of the Netherlands and Ukraine is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  }
+ ]
+}

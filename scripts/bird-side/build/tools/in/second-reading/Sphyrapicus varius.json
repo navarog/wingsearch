@@ -1,0 +1,72 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The vernacular names are printed in capitals and small capitals (type style); the hyphen of Red-throated falls at a line end in the print (RED- / THROATED). The stress mark of va'rius is printed as a straight tick, in the same place as in the words.",
+   "words": "S. va'rius. (Lat. varius, variegated. Fig. 404.) Yellow-bellied Woodpecker. Red-throated Sapsucker. Squealer."
+  },
+  "g-1": {
+   "same": true,
+   "note": "The print has SPHYROPI'CUS. in capitals with the stress mark, letter for letter as in the words.",
+   "words": "SPHYROPI'CUS."
+  },
+  "g-2": {
+   "same": true,
+   "note": "Printed in capitals and small capitals (type style); Woodpeckers is divided at a line end (WOOD- / PECKERS.).",
+   "words": "Sap-sucking Woodpeckers."
+  },
+  "g_tongue-1": {
+   "same": true,
+   "words": "Tongue scarcely extensile; tip obtuse, brushy; hyoid bones short."
+  },
+  "g_food-1": {
+   "same": true,
+   "words": "Birds of this remarkable genus feed much upon fruits, as well as insects, and also upon sap and soft inner bark (cambium); they injure fruit-trees by stripping off the bark, sometimes in large areas, instead of simply boring holes."
+  },
+  "g_name-1": {
+   "same": true,
+   "note": "Curly double quotation marks in the print and in the words, with the comma inside the closing mark in both.",
+   "words": "Of the several small species commonly called “sapsuckers,” they alone deserve the name."
+  },
+  "look-1": {
+   "same": true,
+   "words": "Crown crimson, bordered all around with black; chin, throat, and breast black, enclosing a large crimson patch on the former (in ♂; in ♀ this patch white)"
+  },
+  "yellow-1": {
+   "same": true,
+   "words": "in any plumage the bird is recognized by its yellowness, different from what is seen in any other eastern species, and broad white wing-bar"
+  },
+  "size-1": {
+   "same": true,
+   "note": "The dash of 15.00–16.00 stands at a line end in the print.",
+   "words": "Length 8.25–8.75; extent 15.00–16.00; wing 4.80–5.20; tail 3.25."
+  },
+  "length-1": {
+   "same": true,
+   "words": "Length 8.25–8.75"
+  },
+  "extent-1": {
+   "same": true,
+   "note": "The dash of 15.00–16.00 stands at a line end in the print.",
+   "words": "extent 15.00–16.00"
+  },
+  "range-1": {
+   "same": true,
+   "words": "Eastern N. Am., common in most U. S. localities, as either summer resident or migratory; in the interior N. to 61° or farther, N. W. to the borders of British Columbia; in the U. S. west to the Dakotas, Nebraska, Kansas, Indian Territory, and Texas; S. in winter from Virginia to Central Am. and the West Indies; accidental in Greenland."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "The Sapsucker breeds throughout the greater part of its N. Am. range, S. in the mountains of North Carolina and Tennessee; eggs 5–7, about 0.87 × 0.67, varying at least 0.10 in length; they are mostly laid late in May and early in June."
+  },
+  "tongue-1": {
+   "same": true,
+   "note": "The fraction is set very small in the print; it reads as one third (⅓), the lower figure being hard to see but looking like 3.",
+   "words": "The hyoid bones are the shortest of those of any N. Am. species; the tongue is protrusible only about ⅓ inch beyond bill."
+  },
+  "true-1": {
+   "same": true,
+   "words": "This is the true Sapsucker, which injures the orchardist, and brings the beneficial species of Dryobates into disrepute."
+  }
+ }
+}

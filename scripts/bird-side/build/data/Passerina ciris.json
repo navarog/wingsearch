@@ -1,0 +1,339 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Passerina ciris",
+ "common": "Painted Bunting",
+ "card": {
+  "id": 183,
+  "common": "Painted Bunting",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 23,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Poachers sell these birds as pets, making it harder for wild populations to thrive.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 506,
+   "page": "450",
+   "lines": [
+    [
+     506,
+     32
+    ],
+    [
+     506,
+     33
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "450",
+     "text_layer": "C. ci'ris.",
+     "text": "C. ci'ris.",
+     "differences": []
+    },
+    {
+     "leaf": 506,
+     "page": "450",
+     "text_layer": "keiris, name of a bird into which Scylla, daughter of Nisus, was transformed.) Painted Finch. Painted Bunting. Nonpareil. Pope.",
+     "text": "keiris, name of a bird into which Scylla, daughter of Nisus, was transformed.) Painted Finch. Painted Bunting. Nonpareil. Pope.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. ciris, “Painted Finch” or “Painted Bunting”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n503/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 506,
+   "page": "450",
+   "lines": [
+    [
+     506,
+     43
+    ],
+    [
+     506,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "450",
+     "text_layer": "South Atlantic and Gulf States, abundant; up the coast to Carolina, and in the interior to Illinois and Kansas; winters in Mexico, C. Am., Cuba, etc.; accidental in Mass.",
+     "text": "South Atlantic and Gulf States, abundant; up the coast to Carolina, and in the interior to Illinois and Kansas; winters in Mexico, C. Am., Cuba, etc.; accidental in Mass.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n503/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n503/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 506,
+   "page": "450",
+   "lines": [
+    [
+     506,
+     45
+    ],
+    [
+     506,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "450",
+     "text_layer": "An exquisite little creature of matchless hues, well named the \" incomparable\"; a fair songster, and a favorite cage-bird in Louisiana.",
+     "text": "An exquisite little creature of matchless hues, well named the “incomparable”; a fair songster, and a favorite cage-bird in Louisiana.",
+     "differences": [
+      {
+       "text_layer": "\" incomparable\"",
+       "scan": "“incomparable”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n503/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n503/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 506,
+   "page": "450",
+   "lines": [
+    [
+     506,
+     46
+    ],
+    [
+     506,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "450",
+     "text_layer": "Nest in bushes, hedges, and low trees; eggs 0.7.5 X 0.55, pearly white, speckled with reddish and purplish browns, chiefly about the larger end.",
+     "text": "Nest in bushes, hedges, and low trees; eggs 0.75 × 0.55, pearly white, speckled with reddish and purplish browns, chiefly about the larger end.",
+     "differences": [
+      {
+       "text_layer": "0.7.5 X 0.55",
+       "scan": "0.75 × 0.55"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n503/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n503/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 506,
+   "page": "450",
+   "lines": [
+    [
+     506,
+     33
+    ],
+    [
+     506,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "450",
+     "text_layer": "Adult J: Crown and hind neck and sides of head and neck rich blue; back and scapulars beautiful golden-green; eyelids and entire under parts intense vermilion-red; rump duller red; wings dusky, glossed with green and reddish; tail dusky reddish or purplish-brown.",
+     "text": "Adult ♂: Crown and hind neck and sides of head and neck rich blue; back and scapulars beautiful golden-green; eyelids and entire under parts intense vermilion-red; rump duller red; wings dusky, glossed with green and reddish; tail dusky reddish or purplish-brown.",
+     "differences": [
+      {
+       "text_layer": "Adult J:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n503/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n503/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 506,
+   "page": "450",
+   "lines": [
+    [
+     506,
+     42
+    ],
+    [
+     506,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "450",
+     "text_layer": "In confinement the ^ is liable to lose its brilliant colors, the scarlet turning to orange, etc.",
+     "text": "In confinement the ♂ is liable to lose its brilliant colors, the scarlet turning to orange, etc.",
+     "differences": [
+      {
+       "text_layer": "the ^ is",
+       "scan": "the ♂ is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n503/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n503/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "voice1",
+     "nest1",
+     "look1",
+     "look2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 506,
+   "parts": [
+    "Bill dark horn-color; feet dark brown."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 506,
+   "parts": [
+    [
+     "Size of a/wcena;",
+     "following species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "voice1",
+  "nest1",
+  "look1",
+  "look2"
+ ]
+}

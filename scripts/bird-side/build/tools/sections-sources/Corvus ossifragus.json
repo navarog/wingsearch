@@ -1,0 +1,26 @@
+{
+ "bird": "Corvus ossifragus",
+ "files": {
+  "sections/wikipedia/Fish_crow.html": {
+   "url": "https://en.wikipedia.org/wiki/Fish_crow",
+   "fetched": "2026-12-06T15:52:14Z",
+   "bytes": 224286,
+   "sha256": "7a47fc7f2be71b9b4c340b6054695b77ebf32ad65109d26a1de2d8e2f593a590",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1420315.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1420315.json",
+   "fetched": "2026-12-05T02:41:23Z",
+   "bytes": 124825,
+   "sha256": "a4509797692439146a3933d7d5b647bb7a9d5cdfc558182a9e0e54a0f30d2801",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1420315.html": {
+   "url": "https://www.wikidata.org/wiki/Q1420315",
+   "fetched": "2026-12-06T15:52:25Z",
+   "bytes": 461356,
+   "sha256": "c9fd0b6360ac8061786511f6ce3de51f9765fa259a30683e56628f441a7c56b3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

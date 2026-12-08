@@ -1,0 +1,114 @@
+{
+ "bird": "Pastor roseus",
+ "fills": [
+  {
+   "area": "BGR",
+   "kind": "breeds",
+   "words": "In Bulgaria, the Dobrudscha, Southern Russia",
+   "fact": "map1",
+   "why": "“large colonies have been found nesting, though not regularly”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "In Bulgaria, the Dobrudscha, Southern Russia",
+   "fact": "map1",
+   "why": "“large colonies have been found nesting, though not regularly”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "numbers winter in India",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "an almost annual summer-visitor to Italy",
+   "fact": "map3"
+  },
+  {
+   "area": "KAZ",
+   "kind": "lives",
+   "words": "Xinjiang, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan and Turkmenistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-XJ",
+   "kind": "lives",
+   "words": "Xinjiang, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan and Turkmenistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "UZB",
+   "kind": "lives",
+   "words": "Xinjiang, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan and Turkmenistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KGZ",
+   "kind": "lives",
+   "words": "Xinjiang, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan and Turkmenistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TKM",
+   "kind": "lives",
+   "words": "Xinjiang, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan and Turkmenistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TJK",
+   "kind": "lives",
+   "words": "Xinjiang, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan and Turkmenistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-UKR",
+   "kind": "lives",
+   "words": "Ukraine",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "a visitor to the British Islands",
+   "why": "the book has it there as a visitor that has occurred at intervals, which the page takes for a straggler",
+   "fact": "nd1"
+  },
+  {
+   "words": "Over the rest of Europe the bird is an irregular migrant, increasing in frequency to the southward; and, though rarer in the extreme west, it has been found near Seville in Spain",
+   "why": "the book has the bird there as an irregular migrant, and names Spain for a find near Seville; the page takes that for a straggler",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Dobrudscha",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "the vicinity of Smyrna in Asia Minor",
+   "why": "the country round one town: one district of the land, which is not filled for it",
+   "fact": "nd5"
+  },
+  {
+   "words": "extends through Turkestan to Lake Saisan",
+   "why": "a direction and a limit (“through … to”); no area of the map’s set has either name",
+   "fact": "nd6"
+  },
+  {
+   "words": "vast flocks traverse Palestine in spring; and on migration the bird has occurred at intervals in North Africa",
+   "why": "birds on their way, by the book: flocks that cross Palestine in spring, and a bird met at intervals in North Africa on migration",
+   "fact": "nd7"
+  }
+ ]
+}

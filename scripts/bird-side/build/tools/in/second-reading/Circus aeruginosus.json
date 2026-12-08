@@ -1,0 +1,67 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The print has the ligature æ in 'æruginosus', as in the words; hyphen in 'Marsh-Harrier' present.",
+   "words": "1237. Circus æruginosus. The Marsh-Harrier."
+  },
+  "names-1": {
+   "same": true,
+   "note": "The line goes on after 'B.' with a semicolon and further names (Safed Sira, Tika Bauri, Mussal-); these stand after the last word given and were not compared.",
+   "words": "Kutar, Kulesir, H.; Mat-chil, B."
+  },
+  "female-1": {
+   "same": true,
+   "note": "The second letter of the italic 'Females' is heavily inked and a little blotted; it reads as e but cannot be told for certain from a blotted e; no other letter suggests itself clearly.",
+   "words": "Females are dark brown except the crown, nape, chin, and more or less of the throat, which are buff with brown stripes."
+  },
+  "soft-1": {
+   "same": true,
+   "words": "Bill black; cere and base of bill greenish yellow; iris yellow, brownish yellow in females and young; legs and feet rich yellow (Hume)."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All six decimal points are raised points (9·5, 3·4, 22·5, 9·75, 16·5, 3·5); the mark after 3·4 is a colon, as in the words.",
+   "words": "Length of males 21; tail 9·5; wing 16; tarsus 3·4: length of females 22·5; tail 9·75; wing 16·5; tarsus 3·5."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The dot of the i in 'suitable' and of the second i in 'localities' is worn away.",
+   "words": "Common in suitable localities throughout India, Ceylon, and Burma from September or sometimes earlier, till April or May."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Beyond Indian limits the Marsh-Harrier ranges over the greater part of Asia, Europe, and Africa."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The mark after 'water' reads as a comma.",
+   "words": "The Marsh-Harrier is commonly found about swampy plains or on the edges of large pieces of water, sometimes it may be met with hunting over dry grass plains."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Though a more powerful bird its movements are very similar to those of the smaller Harriers, but it occasionally flies at considerable elevations like a Buzzard."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The cut-out ends with 'carry' at the foot of the page, with no mark after it, as in the words.",
+   "words": "It lives on frogs, fish, insects, small or weakly birds, and eggs, and often carries off wounded snipe or teal, or makes a meal off a wounded duck that is too heavy for it to carry"
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Worn type: the i of 'believed', 'district' and 'writers' has lost its dot, and the second e of 'species' is broken; all read as given. The mark after 'India' is a colon.",
+   "words": "This bird, though migratory as a rule, appears occasionally to breed in India: eggs believed to belong to this species were obtained by Mr. Rhodes Morgan in the Kurnool district, and other writers have noticed the bird in Northern India in the hot season and rains."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Worn type: the i of 'Like', 'which', 'either' and 'slightly' has lost its dot. The decimal point in 1·5 is a raised point.",
+   "words": "Like other Harriers, it makes its nest of grass or straw on the ground or amongst reeds, and lays 4 or 5 eggs, which are either pure white or slightly spotted and measure about 2 by 1·5 inches."
+  },
+  "names-2": {
+   "same": true,
+   "note": "The line begins with 'mans of Bengal ;' before 'Kuralagoya'; not compared.",
+   "words": "Kuralagoya, Cing.; Prandu, Tam. (Ceylon)."
+  }
+ }
+}

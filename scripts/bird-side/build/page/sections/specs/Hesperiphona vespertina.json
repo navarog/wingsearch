@@ -1,0 +1,680 @@
+{
+ "bird": "Hesperiphona vespertina",
+ "slug": "evening-grosbeak",
+ "name": "Evening Grosbeak",
+ "sources": {
+  "wikipedia": "Evening_grosbeak",
+  "wikidata": "Q25167830"
+ },
+ "why": [
+  "The lead is the evening in the bird’s names: the article explains both words of the scientific name and tells when the first specimen was collected, and the 1903 book is at its warmest on what the name calls to mind. The page has no picture, because the packet names no figure of the book, so the look is told in words under Size and look.",
+  "The article is short (34 sentences), so its words are spent on the figures that matter: the length against the spread wings and the bill, and the weights of males and females on a ruler with Wikidata’s figure. The clutch, the eggs and the story of the first nest are the 1903 book’s alone. Habitat stands with Range under “Where it lives”; the map is filled for one sentence of Wikipedia’s, since the book’s range could not be filled by the rule of names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The evening in its name",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Evening is in its English name, and in both words of its scientific name, Hesperiphona vespertina.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2",
+       "wp:Taxonomy/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "Hesperiphona is built from two Ancient Greek words: hesperos, “evening”, and one that means “sound” or “cry”. Vespertina, the species part of the name, comes from the Latin vespertinus: “of evening” or “of twilight”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2",
+       "wp:Taxonomy/p3/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "William Cooper, an American naturalist, formally described the species in 1825. The specimen sent to him had been collected near Sault Ste. Marie, in Michigan, in the evening.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The sender was Henry Schoolcraft, an ethnologist.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book calls it a bird of distinguished appearance when in full plumage, and goes on:",
+      "on": [
+       "sun"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "sun",
+      "from": "whose very name suggests",
+      "to": "the fading light of day"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–22",
+        "unit": "cm",
+        "as": "16 to 22 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "30–36",
+        "unit": "cm",
+        "as": "30 to 36 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its bill",
+        "stat": {
+         "id": "bill",
+         "fig": "1.6–2",
+         "unit": "cm",
+         "as": "1.6 to 2 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males, weighed in winter",
+        "stat": {
+         "id": "w-m",
+         "fig": "38.7–86.1",
+         "unit": "g",
+         "as": "38.7 to 86.1 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Females, weighed in winter",
+        "stat": {
+         "id": "w-f",
+         "fig": "43.2–73.5",
+         "unit": "g",
+         "as": "43.2 to 73.5 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        },
+        "other": true
+       },
+       {
+        "label": "A grown bird, on Wikidata",
+        "stat": {
+         "id": "w-wd",
+         "wd": "P2067:2"
+        },
+        "other": true
+       }
+      ],
+      "note": "The first two rows are Wikipedia’s: a large sample of birds weighed in winter in Pennsylvania, where males averaged 60 g and females 58.7 g. The last row is Wikidata’s “adult weight”."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "This finch is bulky, and its tail is short. Its large bill is pale in grown birds, whose wings and tail are black.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "On the grown male the forehead and the body are bright yellow and the head is brown; his wing shows a large white patch. The grown female is olive-brown in the main, greyer on her underparts, and she has white patches in her wings.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Breeding_and_ecology/p3/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Breeding_and_ecology/p3/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Breeding_and_ecology/p3/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It mainly eats insects, berries and seeds. It looks for food in bushes and trees, and sometimes on the ground.",
+      "on": [
+       "wp:Breeding_and_ecology/p3/s1",
+       "wp:Breeding_and_ecology/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, in one nest",
+       "stat": {
+        "id": "clutch",
+        "word": "size3",
+        "from": "4 eggs",
+        "to": "4 eggs"
+       },
+       "whose": "A 1903 book’s words."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in a tree. The nest rests in a fork, or else on a branch that grows horizontal.",
+      "on": [
+       "wp:Breeding_and_ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book describes one nest: in a pine tree, “at a height of 35 feet”, in the fork of a limb, strongly built on a foundation of twigs, with fine rootlets laid neatly on top.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour, in the 1903 book: light bluish-green, with dark brown and black spots and blotches set irregularly.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it is not nesting, it often feeds in flocks.",
+      "on": [
+       "wp:Breeding_and_ecology/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A 1903 book says that during its migrations it may appear unexpectedly in large roving flocks.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is loud and distinctive: a “chew”, rather like a glorified house sparrow.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "Western U. S.",
+       "to": "Western U. S."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "adjoining British Provinces",
+       "to": "adjoining British Provinces"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "N. to the region of the Saskatchewan",
+       "to": "E. regularly to Lake Superior"
+      },
+      "why": "directions and limits (“N. to”, “E. … to”): a river’s country and a lake, which are no areas of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "irregularly to Kansas",
+       "to": "and New England"
+      },
+      "why": "the book has the bird reach these lands only irregularly, at the far end of a limit (“E. … to”)"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “Western U. S.” the main part of the United States is filled whole, though the book means the west of it, northerly. The book’s “adjoining British Provinces” are not drawn. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p3/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p3/s1",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States is filled from a book of 1903, as “Lives”; Canada and Mexico are filled, each whole, as “Breeds” for one sentence of Wikipedia’s. The first line below says how much less of the United States is meant. The winter wandering of the second line is not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding forests are coniferous or mixed. They lie across Canada, in the mountainous areas of the western United States, and also in Mexico.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its migration is variable. There are winters in which its wanderings may take it as far as the south of the United States.",
+      "on": [
+       "wp:Breeding_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The British Isles have just two records of it so far: it is a vagrant there, and an extremely rare one.",
+      "on": [
+       "wp:Breeding_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book places it in the western United States, northerly, and the adjoining British Provinces: north to the region of the Saskatchewan, east regularly to Lake Superior, and irregularly to Kansas, Kentucky, Ohio, Ontario, Quebec, New York, Pennsylvania and New England.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In historical times its range has grown far to the east. Two things possibly lie behind this: bird feeders in winter, and the Manitoba maples, other maples and shrubs planted around farms.",
+      "on": [
+       "wp:Breeding_and_ecology/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A 1903 book called it common in its ordinary range, but somewhat irregularly spread.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its nest and eggs remained unknown, a 1903 book says, until May 10, 1886, when those of its western variety were discovered in Yolo County, California.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Another nest with eggs was taken on June 18, 1896, in El Dorado County, California.",
+      "on": [
+       "nest1896"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In some places it is known as the “sugar-bird”, a 1903 book says, for its fondness for the maple.",
+      "on": [
+       "name1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Sometimes these birds swallow fine gravel.",
+      "on": [
+       "wp:Breeding_and_ecology/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In the Ojibwe language the bird was called “Paushkundamo”: that is how William Cooper recorded the name.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Cooper’s own scientific name for it, in 1825, was Fringilla vespertina.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In 1850 Charles Lucien Bonaparte brought in a new genus, Hesperiphona.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Checklists do not agree on its genus. The IOC checklist places it in Hesperiphona, together with its close relative the hooded grosbeak; the Clements and AOS checklists place the two in Coccothraustes, with the hawfinch.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The 1903 book has the grown male a dull yellow overlaid with a sooty-olive shade, deepest in front and quite black on the crown.",
+   "on": [
+    "male"
+   ],
+   "why": "Size and look has four tiles, and its line on the colours is the article’s; the book’s black crown beside the article’s brown head is told in the doubts"
+  },
+  {
+   "say": "In looks it is close to the hawfinch of Eurasia; the two are finches of the same heavy build.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "Size and look has four tiles; the hawfinch is named under Its names"
+  },
+  {
+   "say": "The article also measures the folded wing, the tail and the leg bone called the tarsus.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "measures of a bird in the hand; the page may show 33 of Wikipedia’s own words and spends them on the length, the wings, the bill and the weights"
+  },
+  {
+   "say": "The males of the winter sample averaged 60 g and the females 58.7 g.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "told in the note under the ruler of weights and not as two figures more, to keep within the few words of Wikipedia’s that a short article allows"
+  },
+  {
+   "say": "Wikidata has a second mass, 3.95 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "not a grown bird’s weight, and nothing read says whether an egg or a hatchling was weighed"
+  },
+  {
+   "say": "Wikidata’s “litter size” is 3.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a number with a fraction, by its look a mean, and the item does not say so; a page may not show it. The book’s one nest of 4 eggs stands under Nesting"
+  },
+  {
+   "say": "The 1903 book gives the eggs of its one nest as averaging 0.92 × 0.64.",
+   "on": [
+    "size3"
+   ],
+   "why": "a measure for which the passage names no unit; of little use to a child, and Nesting is full"
+  },
+  {
+   "say": "The 1903 book explains the Latin vespertina as “of Hesperus”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "Hesperus would need explaining, and no source in hand explains it; the lead gives the article’s meanings of the word"
+  },
+  {
+   "say": "The article counts three subspecies.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "the word needs explaining, and where each lives stands only in a list, which this page does not cite"
+  },
+  {
+   "say": "It is a perching bird of the finch family.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the look already calls it a finch; the order and the family’s Latin name are not for a child of ten"
+  },
+  {
+   "say": "The nest taken in 1896 was pictured in colours in the Nidologist for September 1896, the 1903 book says.",
+   "on": [
+    "nest1896"
+   ],
+   "why": "a pointer to a journal of the time; the fun fact keeps the nest, its place and its day"
+  },
+  {
+   "say": "It forages in trees and bushes.",
+   "on": [
+    "wp:lead/p3/s3"
+   ],
+   "why": "the opening says once more what the body says; the food line rests on the body’s two sentences, which add the ground"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Evening grosbeak”, the revision of 4 October 2026: no sentence names a threat or says whether its numbers rise or fall; two say that its range has spread to the east, which the page shows. Wikidata, item Q25167830, as it stood on 30 September 2026: the status, a clutch figure and two weights, nothing on either. Coues, 1903, vol. 1, pp. 376–377: how common it was in 1903, nothing on a threat or a change in numbers."
+  }
+ ],
+ "doubts": [
+  "The name: no sentence of the article says outright that the bird is called “evening” because its first specimen was collected at that hour. The lead sets the meanings of the names and the hour of collecting side by side and does not join them; its title says only that the evening is in the name.",
+  "Sault Ste. Marie: the reader tool cuts the article’s sentence in two after “Ste.”, so the place stands in two sentences of the record (Taxonomy, paragraph 1, sentences 2 and 3). The line cites both.",
+  "The scientific name: the article says of “the specific epithet” that it is from the Latin vespertinus; the page calls it “the species part of the name” and gives the word itself, vespertina, from the article’s first sentence.",
+  "The length: Wikipedia gives 16 to 22 cm; the 1903 book 7.50–8.50 inches (19.1–21.6 cm), which lies inside it. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia’s 30 to 36 cm stands alone. The game card prints 33 cm, inside that span; it is not shown.",
+  "The weight: the article gives spans and averages for the males and the females of one winter sample in Pennsylvania. The spans are drawn; the averages (60 g and 58.7 g) are told in the note under the ruler. Wikidata’s “adult weight” of 59 g, from a paper on avian body sizes, lies between the two averages and is drawn as a third row. Wikidata’s other mass (3.95 gram, “birth weight”) is not shown.",
+  "The clutch: the article gives none, in its sentences, its lists or its box. Wikidata’s “litter size” is 3.5, a number with a fraction, which a page may not show. The 1903 book tells of one nest that held 4 eggs; those words stand as the figure. A second reader doubted the plain name “Eggs in a clutch” over them, since one nest’s eggs are not the bird’s usual clutch; so the name over the figure says “in one nest”, as two other pages’ names carry a limit (“typically”, “in Europe”).",
+  "The male’s colours: the article gives a brown head with a bright yellow forehead; the 1903 book a dull yellow overlaid with sooty olive, quite black on the crown. The page shows the article’s; the book’s is among the candidates.",
+  "Where it breeds: the opening names three lands: Canada; the United States, for the mountain country of its west; Mexico. The like sentence of the body can be read to mean the western mountain country of both of the last two. The range line and the map follow the opening.",
+  "The spread to the east: the opening calls its cause likely, the body possible. The page says “possibly” and rests on the body’s sentence.",
+  "The map, the book: nothing of the 1903 book’s is filled. Its range is “Western U. S., northerly, and adjoining British Provinces”, with limits to the north and east and a row of eastern lands that the bird reaches only irregularly. The United States filled whole for those words was called false by a second reader on the Yellow-headed Blackbird’s page (same book, like words), and the set’s region “West” was doubted there; so the words are not drawn here. The two counties of California where nests were found are districts, which the rule does not fill. A first spec listed all six places in “About this map” with the reasons. The guide gives a bird whose book names no land of the set no `map`, and the checker refuses a box “About this map” that speaks of a book where no book fills a place; the builder took the list out after the first proof run. The line rng3 tells the book’s range, and the lines on the nest tell where nests were found.",
+  "The map, the sentences: three places for the opening’s sentence on where it breeds. Canada and Mexico by the clause “named”; the main part of the United States by the clause “part” (the main part and not the whole land: the mountain country of the west lies there, and other pages of this batch draw it so). Each is filled whole, so the far north of Canada and the east of the United States are painted as breeding land; the line under the legend says how much less the sentence means.",
+  "The map, not added from the article: the southern United States as a winter land (a hedge, “may”, and an end of the wandering; the whole land in the colour of winter would also paint over the breeding fill), the British Isles (a vagrant with two records), Michigan (where one specimen was collected), North America as a whole (a continent, which would paint Greenland and Central America).",
+  "The status: Wikidata’s “vulnerable” names no edition of the Red List, only the day Wikidata looked it up (22 July 2019), so the page says in which year Wikidata looked. No sentence of the article speaks of a status; its box says Vulnerable too. So status_read is empty.",
+  "Why it is vulnerable: no source in hand says. The article names no threat and no count of birds, only that the range has spread east; the 1903 book calls the bird common in its ordinary range. A note in the sources says that a threat was looked for and not found. The card’s own line of text speaks of the spread east and of the bird staying vulnerable; a page shows only the card’s nest.",
+  "The genus: the article has two placements, Hesperiphona and Coccothraustes. The card, the article’s first sentence and this page use Hesperiphona. The line under Its names gives one checklist for Hesperiphona and leaves out the handbook that the sentence also names: its title in full would be a row of the article’s own words.",
+  "The western variety: the 1903 book says the nest and eggs first found were those of the bird’s western variety; the fun fact keeps those words. The book’s account of the nest (a pine, 35 feet up, 4 eggs) follows that sentence and begins “This nest”, so it is the nest of 1886; the page says only “one nest”.",
+  "The picture: the book’s heading points to a figure (“Fig. 236”), but the packet sets none for this bird, so the page has no picture and opens with its lead.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Length: 53 statements and about 940 words on the face. The article is short, so 18 of the statements rest on the 1903 book; the map with its legend and the lines by it takes about 220 of the words.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. The book’s “Western U. S.” now fills the main part of the United States (ruled: the United States). Wikipedia’s place for the United States is taken out: the generator lets no sentence paint over the whole of a fill of the book’s. Canada and Mexico stay as Wikipedia’s places."
+ ],
+ "status_read": []
+}

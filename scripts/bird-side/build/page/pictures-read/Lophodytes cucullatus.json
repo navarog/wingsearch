@@ -1,0 +1,25 @@
+{
+ "bird": "Lophodytes cucullatus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf749",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a duck swimming on rippled water, seen from the side with its head to the right. A tall rounded crest stands on its dark head, with a large white patch behind the eye; the bill is thin and dark, the breast white with two dark bars at its side, and the back dark.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of one duck afloat on rippled water, in side view with the head to the right; it has a tall rounded crest on a dark head with a large white fan-shaped patch behind the eye, a thin dark bill, a white breast crossed at the side by two dark curved bars, and a dark back. Nothing in the description is absent from the picture. It leaves out the pale ringed eye, the dark neck, the grey finely hatched flank, the long dark wing feathers striped with white that lie over the flank, the leg and foot showing through the water under the body, and the clouded sky with a low horizon behind the bird.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf749",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 477, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page reads ANATIDAE (with the AE ligature) and the page number 477, and the figure fills the upper part of the page above the heading THE HOODED MERGANSER, so page number and place are right. I searched all four quarters and read no name, initials, monogram or title on the figure; the only doubtful spots are two tiny clusters of curled strokes in the water (at the left edge of the lower left quarter, and at the bottom centre where the lower quarters meet), which I took for ripple hooks and could not resolve into any letters. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

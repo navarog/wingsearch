@@ -1046,6 +1046,52 @@
    "rests_on": [
     "habitat1"
    ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Europe, the main part of Italy and Russia in Europe are each filled whole, though the book says less: the greater part of Europe, parts of Italy, the south of Russia. The book’s Asia is not drawn as “Breeds”: Asia is filled as “Lives” for Wikipedia’s word. “About this map” says why, and lists the other places the book names that are not drawn.",
+   "key_sha256": "d81a4be010b98b7d555139257a2093c80cb883880b0a957f9e4191deb6e08718",
+   "note": "The book says \"over the greater part of Europe\", \"Northern and Central Italy\" and \"Southern Russia\", and the map fills Europe, Italy (main part) and Russia (in Europe) whole, as the line admits. \"It breeds throughout Asia\" stands under \"Named in the book, not drawn\", while Asia is filled as Lives for Wikipedia's \"Asia\".",
+   "rests_on": [
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "Europe, Italy and Russia in Europe are filled from a book of 1899, Asia and Africa for a sentence of Wikipedia’s. Africa is filled whole, though a line below says most of it, and Europe whole, though another line has the bird only as a vagrant in Iceland.",
+   "key_sha256": "c7f2918c486d4f70eb81624d7ec6ff07f44f9323883f9a0d4a30d3f735950fff",
+   "note": "Europe, Italy and Russia rest on Saunders 1899, and Asia and Africa on Wikipedia's \"native throughout Europe […]\". The page's lines do say \"most of Africa\" and \"a vagrant (a stray) in Iceland\", and Iceland lies within the filled Europe.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “considerable numbers breed in colonies in the marshes of Northern and Central Italy, the valley of the Danube, and Southern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aff4dc6f26e38c4d48439e80b2521cac99caef6046397f18b40a7eab3f93b556",
+   "note": "The book's words \"considerable numbers breed in colonies in the marshes of Northern and Central Italy\" name Italy and say the bird nests there, which carries Breeds. The book means only the north and centre of the area, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
   }
  ]
 }

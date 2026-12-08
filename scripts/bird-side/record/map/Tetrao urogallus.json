@@ -20,7 +20,7 @@
    "fact": "map2"
   },
   {
-   "area": "NOR",
+   "area": "su-NOR",
    "kind": "lives",
    "words": "Norway, Sweden, Finland, Russia and Romania",
    "fact": "mapw1",
@@ -55,7 +55,7 @@
    "source": "wikipedia"
   },
   {
-   "area": "FRA",
+   "area": "su-FXX",
    "kind": "lives",
    "words": "France",
    "fact": "mapw3",

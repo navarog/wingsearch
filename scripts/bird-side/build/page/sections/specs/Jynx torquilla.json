@@ -1,0 +1,972 @@
+{
+ "bird": "Jynx torquilla",
+ "slug": "eurasian-wryneck",
+ "name": "Eurasian Wryneck",
+ "sources": {
+  "wikipedia": "Eurasian_wryneck",
+  "wikidata": "Q25678"
+ },
+ "why": [
+  "The lead is the head that twists: the article and the 1895 book both take the bird’s English name from it, the article gives a figure for the turn and tells of the snake-like threat at the nest. The book’s cut of the bird’s head stands beside it.",
+  "Where the sources give numbers they are shown: the length against Wikidata’s wingspan on one ruler, a weight, the clutch and the days on the eggs. Habitat has a part of its own, since the article says much of orchards and ants. The map is the 1895 book’s (Europe, Central Asia, Kashmir, India, Myanmar, Africa), with Algeria, Morocco, Pakistan and Japan added for sentences of the article."
+ ],
+ "hero": {
+  "figure": "blanford1895-leaf92",
+  "alt": "An old black-and-white engraving of a bird’s head, seen from the side and facing right. The bill is straight and sharply pointed; the top of the head is dark, and the cheek and throat are marked with fine wavy bars.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap21"
+  },
+  "credit": "From Blanford, 1895, p. 79, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The head that twists round",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird can turn its head through almost half a circle. That gave it its English name.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far its head can turn",
+       "stat": {
+        "id": "turn",
+        "fig": "180",
+        "unit": "°",
+        "as": "almost 180 degrees",
+        "on": [
+         "wp:lead/p3/s1"
+        ],
+        "q": "nearly"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Disturbed at the nest, it twists its head like a snake and hisses. That is its threat display.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "When it is held in the hand, or disturbed on its nest, the neck writhes and twists every way.",
+      "on": [
+       "wp:Behaviour/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–18",
+        "unit": "cm",
+        "as": "16–18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy (nominate subspecies)",
+       "stat": {
+        "id": "weight",
+        "fig": "23–52",
+        "unit": "g",
+        "as": "23 to 52 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       },
+       "whose": "For the subspecies tschusii: 26–50 g."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its body is shaped like a thrush’s rather than a woodpecker’s: slim, and long-looking.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Above it is pale brown in several shades, mottled and barred, with blackish and rufous bars and black streaks that are wider. Below it is creamy white with brown marks shaped like arrow-heads; on the belly and lower breast these shrink to spots.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open country, woods and orchards are its home. In summer it is found in gardens, parkland, hedgerows and heaths too, above all where some old trees stand.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "In summer it also prefers the drier places, and it avoids ground that is wet.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "On Swiss farmland it has been found to pick old pear orchards rich in ants’ nests ahead of other habitats.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "An 1895 book says it is generally seen in high grass, or on bushes or low trees.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "ants",
+        "to": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p3/s1",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle with its wings spread stands for “beetles”. “Ants” is an 1895 book’s word; “beetles” is Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It lives chiefly on ants. It also takes spiders, woodlice, moths, and beetles with their larvae.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It does not use its beak to make holes in bark. Its tongue shoots out and back very quickly to pick prey up; sometimes it catches insects on the wing.",
+      "on": [
+       "wp:Behaviour/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Though it spends much time high in the branches of trees, it feeds mostly on the ground, where it moves in short hops, tail raised.",
+      "on": [
+       "wp:Behaviour/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "7–10",
+        "unit": "eggs",
+        "as": "seven to ten eggs",
+        "on": [
+         "wp:lead/p2/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12",
+        "unit": "days",
+        "as": "twelve days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "incub-wd",
+         "wd": "P7770"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest site varies. It may be a hole already there in the trunk of a tree, a hole in some bank, a crack in a wall, the burrow of a sand martin, or a nest box.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It brings in no material for the nest. An 1895 book says likewise that the hole is not lined.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "lined"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are dull white. A clutch normally has seven to ten; now and then there are five or six, or eleven or twelve.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Male and female both sit on the eggs, but the female does more of it. For about twenty days the chicks are fed by both parents; then they fledge.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Wrynecks have a display for two, seen whatever the time of year: the birds perch face to face, beaks opened wide and heads thrown far back, and bob up and down.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a string of harsh, shrill notes, written “quee-quee-quee-quee”, that goes on for several seconds. To the ear it is like a small falcon, the hobby for one, or like the lesser spotted woodpecker.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "In alarm it calls “tuck” several times in a short, staccato series. An 1895 book calls its call peculiar and plaintive.",
+      "on": [
+       "wp:Description/p2/s2",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It can cling to a tree trunk, often moving at a slant, sometimes propped on its tail. An 1895 book says it but rarely climbs trees like a woodpecker.",
+      "on": [
+       "wp:Behaviour/p3/s3",
+       "habitat3"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "Two of its toes point forwards and two backwards, which is good for clinging to upright surfaces.",
+      "on": [
+       "wp:Description/p1/s14"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest2",
+       "from": "The eggs are laid in Europe about May",
+       "to": "The eggs are laid in Europe about May"
+      }
+     },
+     {
+      "area": "sub-central-asia",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "Central and Northern Asia",
+       "to": "Central and Northern Asia"
+      }
+     },
+     {
+      "area": "IN-JK",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "found it nesting in Kashmir",
+       "to": "found it nesting in Kashmir"
+      }
+     },
+     {
+      "area": [
+       "IND",
+       "MMR"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map4",
+       "word": "habitat1",
+       "from": "A winter vistor to the plains of India and Burma",
+       "to": "A winter vistor to the plains of India and Burma"
+      }
+     },
+     {
+      "area": "con-africa",
+      "kind": "winters",
+      "word": {
+       "id": "map5",
+       "word": "range2",
+       "from": "in winter in parts of Africa",
+       "to": "in winter in parts of Africa"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "extending south to Madras",
+       "to": "Karennee"
+      },
+      "why": "limits (“south to”, “to”): the book says how far south the bird goes in India and in Burma"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "Not recorded from the Malabar coast, Ceylon, nor Tenasserim",
+       "to": "Not recorded from the Malabar coast, Ceylon, nor Tenasserim"
+      },
+      "why": "the book says the bird was not recorded there; the Malabar coast and Tenasserim lie inside the filled India and Myanmar, and no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "summer",
+       "from": "Gilgit",
+       "to": "Gilgit"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "Northern Asia",
+       "to": "Northern Asia"
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe, Africa, India and Myanmar (the book’s Burma) are filled whole, though the 1895 book has the bird in only a part of each. Kashmir is drawn as the state of Jammu and Kashmir. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range2",
+     "habitat1",
+     "range1",
+     "nest1",
+     "nest2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "DZA",
+      "MAR"
+     ],
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "Algeria and Morocco"
+     }
+    },
+    {
+     "area": "PAK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s7",
+      "from": "Pakistan"
+     }
+    },
+    {
+     "area": "JPN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s8",
+      "from": "Japan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1895; Algeria, Morocco, Pakistan and Japan are added for sentences of Wikipedia’s. Africa is filled whole, though the lines below speak only of tropical Africa, a belt below the Sahara, and the north-west. Great Britain, Ireland and Iceland stay filled with Europe, though the second line below has the bird breed in none of them now. Iran, named below, is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds mainly in the temperate parts of Europe and Asia. Most populations migrate, and spend the winter in tropical Africa, or in the south of Asia, from Iran as far as the Indian subcontinent; some in north-western Africa stay all year.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The nominate subspecies breeds over all of Europe as far as the Urals, but not in Ireland or Iceland. Great Britain lost it as a breeding bird late in the 20th century; small numbers still pass through regularly on migration.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is Europe’s only woodpecker that migrates over long distances. European birds winter in a wide belt of Africa below the Sahara, from Ethiopia in the east to Sierra Leone, Gambia and Senegal in the west.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The whole world is thought to hold up to fifteen million of these birds, and they are spread over a very wide range.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Their numbers may be falling somewhat, but not fast enough to move the bird into a more threatened category.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Modern farming is bad for such birds: hedges, single trees and patches of forest are taken away, and more pesticide and fertiliser is used.",
+      "on": [
+       "wp:Behaviour/p2/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In Switzerland, where its numbers have fallen too, the bird has responded well to help such as nest boxes put up in suitable habitats.",
+      "on": [
+       "wp:Status/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People once used this bird as a charm to win back a lover who had strayed: it was tied to a string and whirled round.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Looking for a safe hole that predators cannot reach, a wryneck sometimes throws out whoever lives there already, eggs and nestlings too.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Sometimes a wryneck plays dead: it hangs limp, with its eyes shut.",
+      "on": [
+       "wp:Behaviour/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The first record of the English word “wryneck” is from 1585; it speaks of that same twisting.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1895 book, headed “The Common Wryneck”, also takes the name from the bird’s habit of twisting its head round.",
+      "on": [
+       "H:s",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Jynx, the genus name, is taken from iunx, which was this bird’s name in Ancient Greek. Torquilla is Medieval Latin, made from torquere, “to twist”, for the odd, snake-like way the head moves.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s1",
+       "wp:Taxonomy_and_etymology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam5",
+      "say": "It belongs to the woodpecker family and is also called the northern wryneck. The one other wryneck species, the red-throated wryneck, lives all year in Africa south of the Sahara.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_etymology/p4/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "it says the bird does not reach the mark for a category of more threat, which agrees with Least Concern; it names no other status and no year"
+  },
+  {
+   "on": "wp:Status/p1/s6",
+   "why": "a law of one country and a European convention, not the Red List; 1981 is the year in the Act’s name, not of a Red List listing"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Sometimes the head is left to droop sideways and hang limp; in excitement the bird shakes and twists it hard.",
+   "on": [
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s5"
+   ],
+   "why": "cut for length; the lead and the line on the display already tell of the head"
+  },
+  {
+   "say": "In summer it usually goes in pairs; on migration and in winter it sometimes forms small groups.",
+   "on": [
+    "wp:Behaviour/p1/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Its head is carried high, the beak tilted a little upwards.",
+   "on": [
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "cut for length; Behaviour and voice keeps the display, the calls and the climbing"
+  },
+  {
+   "say": "Birds back from migration set up territories. The same ones are taken first each year, yet broods there do no better than elsewhere; having other wrynecks near also draws a bird.",
+   "on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s4",
+    "wp:Behaviour/p2/s5",
+    "wp:Behaviour/p2/s7"
+   ],
+   "why": "a study’s findings that take several sentences to say rightly; cut for length"
+  },
+  {
+   "say": "Older orchards probably suit it for their thick foliage, likely to hold many aphids, and for the nearly bare ground under the trees: both put more ants within its reach.",
+   "on": [
+    "wp:Behaviour/p2/s6"
+   ],
+   "why": "cut for length; Habitat keeps the pear orchards of Switzerland"
+  },
+  {
+   "say": "Vegetable plots are useful to it where they have bare ground to feed on.",
+   "on": [
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "What limits a crevice-nester like this one is how many nest sites there are, and how many ants and how easily found.",
+   "on": [
+    "wp:Behaviour/p2/s8"
+   ],
+   "why": "cut for length; Conservation keeps what farming does"
+  },
+  {
+   "say": "It also lives in deciduous woodland, and in Russia and Scandinavia in conifer forest.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "the first line of Habitat says woods; cut for length"
+  },
+  {
+   "say": "It flies rather slowly, rising and falling.",
+   "on": [
+    "wp:Behaviour/p3/s5"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "A young bird wears the adults’ pattern, a little duller and with less contrast.",
+   "on": [
+    "wp:Description/p1/s15"
+   ],
+   "why": "cut to keep the page at 60 statements"
+  },
+  {
+   "say": "Its bill is shorter than other woodpeckers’ and less like a dagger; it is brown and slender, broad at the base and sharp at the tip.",
+   "on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s11"
+   ],
+   "why": "the picture shows the bill; cut for length"
+  },
+  {
+   "say": "Rump and tail are grey with brown speckles and bands; cheeks and throat buff with brown bars; the eyes hazel, the legs pale brown.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s12"
+   ],
+   "why": "a list of feathers; the look has one line"
+  },
+  {
+   "say": "An egg measures 20.8 by 15.4 mm on average, and the article gives its weight as about 0.2 g.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the weight cannot be right for an egg of that size (told in the doubts), and two numbers in one measure are no figure a page can draw"
+  },
+  {
+   "say": "An 1895 book: the eggs are white, 7 to 12 in number, and measure about ·81 by ·64.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the clutch lies inside what the article’s line tells (five to twelve at the widest); the measure names no unit"
+  },
+  {
+   "say": "An 1895 book gives the length as 7·5, the tail as 2·8 and the wing as 3·4.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit, and the book’s measures are no figures of the data; the article’s length stands"
+  },
+  {
+   "say": "An 1895 book: in Europe the eggs are laid about May, in a hole not always made by the bird, often in a lime-tree.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article says May and June and a hole that is there already; the book’s sentence fills Europe on the map, and the difference is told in the doubts"
+  },
+  {
+   "say": "An 1895 book: it feeds on various insects, chiefly ants, which it sometimes catches on the ground.",
+   "on": [
+    "food1"
+   ],
+   "why": "the book’s “ants” stands under the picture; the article’s lines say the same and more"
+  },
+  {
+   "say": "The article’s opening adds that it finds its prey on the ground or in wood that is decaying.",
+   "on": [
+    "wp:lead/p2/s4"
+   ],
+   "why": "the line on feeding on the ground says most of it; cut for length"
+  },
+  {
+   "say": "As a rule a pair has one brood.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "cut to keep the page at 60 statements"
+  },
+  {
+   "say": "The eggs are laid in May and June.",
+   "on": [
+    "wp:lead/p2/s5"
+   ],
+   "why": "cut for length; the sentence carries the figure of the clutch"
+  },
+  {
+   "say": "Linnaeus first described it in 1758, in his Systema Naturae; the type specimen was from Sweden.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s1",
+    "wp:Taxonomy_and_etymology/p1/s2"
+   ],
+   "why": "cut for length; Its names keeps the meaning of the names"
+  },
+  {
+   "say": "The woodpecker family has four subfamilies, and the wrynecks stand at the base of the other three.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p3/s1",
+    "wp:Taxonomy_and_etymology/p3/s3"
+   ],
+   "why": "needs subfamilies and family trees explained; not for a child of ten"
+  },
+  {
+   "say": "Six subspecies are accepted; the one named tschusii (Italy, Corsica, Dalmatia, a part of the Balkans) is smaller, and redder in its brown.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "needs “subspecies” explained; the page names two only where it must, under the weight and the range"
+  },
+  {
+   "say": "A stray has been seen on Alaska’s islands in the Bering Sea.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ],
+   "why": "a vagrant: no place of the bird, and not filled on the map"
+  },
+  {
+   "say": "The African winter range ends southwards in Cameroon and the Congo (DRC); birds of West Asia winter in the same lands.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "cut for length; Range has three long lines"
+  },
+  {
+   "say": "Breeders of Central and East Asia go for the winter to the Indian subcontinent, or to the south of East Asia, southern Japan included.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "cut for length; the first line of Range gives the winter lands of Asia in short"
+  },
+  {
+   "say": "Northwards the range reaches the Arctic Circle; in the south-west it takes in Spain and Portugal.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "cut for length; all three lie inside the filled Europe"
+  },
+  {
+   "say": "Russia is believed to hold 300,000 to 800,000 birds; how their numbers change is not known.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "a figure for one country with nothing to set beside it; cut for length"
+  },
+  {
+   "say": "Of mainland Europe’s largest populations (eight countries are named), only Romania’s is thought to be growing.",
+   "on": [
+    "wp:Status/p1/s4"
+   ],
+   "why": "a list of countries; cut for length"
+  },
+  {
+   "say": "In the United Kingdom, where numbers are falling, a law of 1981 protects it; the European Union protects it as a migrant under its Birds Directive.",
+   "on": [
+    "wp:Status/p1/s6",
+    "wp:Status/p1/s7"
+   ],
+   "why": "laws of single lands; Conservation keeps the status, the numbers, farming and the nest boxes"
+  },
+  {
+   "say": "Wikidata has an adult weight of 37 g.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "it lies inside the article’s span for the nominate subspecies, which stands; told in the doubts"
+  },
+  {
+   "say": "Wikidata gives a litter size of 9.2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count"
+  },
+  {
+   "say": "Wikidata says the bird is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is given only as an item number, and no sentence of the article speaks of day or night"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the twisting head is taken as what the bird is known for; the article and the 1895 book both derive the English name from it. The article’s figure for the turn is said in the line as almost half a circle, and stands as a figure under it.",
+  "The picture: the book’s Fig. 21, a head, from the leaf of the account (p. 79). The caption is the book’s lettering, which writes the genus with an I. The description keeps to what the cut shows: a head from the side, the bill, the dark crown, the barred cheek and throat.",
+  "The length: the article’s opening says about 16–18 cm, its Description gives the same span with no hedge; the figure rests on the Description. The 1895 book has “Length 7·5” and names no unit; if inches are meant that is about 19 cm, a little over the article’s span. The book’s measures are not shown.",
+  "The wingspan: the article gives none. Wikidata’s 26 cm (its source: the British Trust for Ornithology’s BirdFacts) is shown and named as Wikidata’s; the card prints 26 as well.",
+  "The weight: the article gives one span for the nominate subspecies and one for tschusii; both are on the page, the first as the figure and the second in a small line under it. Wikidata has two masses, 37 g marked adult weight and 2.7 g marked birth weight; the first lies inside the article’s span, and neither is shown. The page does not explain “nominate subspecies”: no sentence in hand does.",
+  "The clutch: the article’s opening has seven to ten; its Breeding section says normally seven to ten, with five or six at one end and eleven or twelve at the other now and then. The figure rests on the opening, whose sentence has no hedge, and the line under it keeps “normally”. The 1895 book has 7 to 12; Wikidata’s litter size is 9.2, no whole number, and is not shown.",
+  "Days on the eggs: the article says twelve, Wikidata 13 (its source: the British Trust for Ornithology). Both are shown, Wikidata’s under the article’s.",
+  "The eggs: the article gives a weight of about 0.2 g for an egg of about 21 by 15 mm, which looks like a slip (Wikidata has 2.7 g as a birth weight). Neither the weight nor the size is shown.",
+  "The feeding of the chicks, about twenty days, is told in a line: the generator reads number words only up to twelve, so it cannot stand as a figure.",
+  "The nest hole: the article has the bird use a hole that exists already and says it makes no holes in bark; the 1895 book says the hole is not always made by the bird, which lets it sometimes be. Only the article’s is on the face; the book’s sentence fills Europe on the map.",
+  "Feeding on the ground: mostly, by the article; the 1895 book says it sometimes catches ants there. The article’s stands.",
+  "Climbing: the article has it cling to trunks and sometimes prop itself with the tail; the 1895 book says it but rarely climbs like a woodpecker. Both stand in one line.",
+  "The voice: harsh and shrill in the article, peculiar and plaintive in the 1895 book. Both are shown.",
+  "The map, the book’s fills: Europe (“Breeds”, for the sentence on the eggs laid there; another sentence of the book says the greater part of Europe); Central Asia (“Lives”: the book says only found in summer; in the map’s set the area is the five lands from Kazakhstan to Tajikistan, which may be less than the book’s Central Asia); Kashmir as the state Jammu and Kashmir, the smallest area with the name (the set also has a wider area of that name, which would hold Gilgit); India and Myanmar (“Winters”, whole, though the book names their plains); Africa (“Winters”, whole, though the book says parts of it).",
+  "The map, not drawn from the book: the southern limits in India and Burma; the Malabar coast, Ceylon and Tenasserim, where the book says it was not recorded (the first and the last lie inside filled lands); Gilgit and Northern Asia (no area has either name).",
+  "The map, from the article: Algeria and Morocco as “All year” (a subspecies is resident there; clause “named”; the islands named after them with “possibly” are not filled); Pakistan as “Breeds” and Japan as “Lives” (each named outright; clause “named”). Ireland and Iceland were first left plain (“Not here”) for the sentence that takes them out of the breeding range; a second reader doubted it, since the sentence does not say the bird is missing there altogether, and the two were given back to the filled Europe. Great Britain was never taken out: the same sentence still has the bird there on migration. So the map shows “Breeds” for all three, and the line under the map says that the bird breeds in none of them now.",
+  "The map, not filled from the article: China (named for parts of it), Sakhalin, Russia, and the lands of the African winter range (each an end of a range, inside an Africa the book already fills). So much of the Asian range is not drawn; the line under the map names Iran as one such land.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article states the same and names no year. Three sentences are named in status_read: the one with the status, the one on a category of more threat, and the one on the United Kingdom’s law and the Bern Convention.",
+  "The fun fact of the charm: the article tells it in the past tense and gives no time or place; the page says “once”. The card’s line on witchcraft and the word “jinx” is not a source for a page, and the article does not derive that word.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s); the litter size (a fraction); the two masses; “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Length: 60 statements; the map with its legend, its two lines and the three lines of Range takes about a quarter of the words on the face. The cuts made for length are among the candidates."
+ ]
+}

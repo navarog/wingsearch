@@ -1,0 +1,26 @@
+{
+ "bird": "Nestor notabilis",
+ "files": {
+  "sections/wikipedia/Kea.html": {
+   "url": "https://en.wikipedia.org/wiki/Kea",
+   "fetched": "2026-12-06T15:51:27Z",
+   "bytes": 458595,
+   "sha256": "fdbbfd9ab9dbf01efb827ff76ccd0afc8a1dde14cd345276b6e7e025267b11e4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q193337.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q193337.json",
+   "fetched": "2026-12-05T03:02:53Z",
+   "bytes": 143324,
+   "sha256": "47dbad7f2e416fe3b65542d3cea745f20d16d726de2cfbd83448baf2500105d8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q193337.html": {
+   "url": "https://www.wikidata.org/wiki/Q193337",
+   "fetched": "2026-12-06T15:51:38Z",
+   "bytes": 526935,
+   "sha256": "261f0d76db26cb16cd34a0c2d940e0bb4ebf553749e6853017f4fc87e3975bf4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

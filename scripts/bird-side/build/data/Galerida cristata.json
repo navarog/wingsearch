@@ -1,0 +1,880 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Galerida cristata",
+ "common": "Crested Lark",
+ "card": {
+  "id": 378,
+  "common": "Crested Lark",
+  "set": "asia",
+  "points": 5.0,
+  "wingspan_cm": 34,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This lark raises its crest when it sings, in territorial disputes, and in courtship displays.",
+  "power": "Discard 1 [seed]. If you do, lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 445,
+   "page": "253",
+   "lines": [
+    [
+     445,
+     1
+    ],
+    [
+     445,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 445,
+     "page": "253",
+     "text_layer": "THE CRESTED LARK. Alauda cristata, Linnaeus.",
+     "text": "THE CRESTED LARK. Alauda cristáta, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Alauda cristata, Linnaeus",
+       "scan": "Alauda cristáta, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Crested Lark”, Alauda cristata, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n444/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 445,
+   "page": "253",
+   "lines": [
+    [
+     445,
+     3
+    ],
+    [
+     445,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 445,
+     "page": "253",
+     "text_layer": "The Crested Lark is a tolerably common bird just across the Channel, for instance at Boulogne, Wimereux and Cape Oris Xez (J. H. Gurney), yet authenticated specimens have seldom been obtained, even in the south of England.",
+     "text": "The Crested Lark is a tolerably common bird just across the Channel, for instance at Boulogne, Wimereux and Cape Gris Nez (J. H. Gurney), yet authenticated specimens have seldom been obtained, even in the south of England.",
+     "differences": [
+      {
+       "text_layer": "Cape Oris Xez",
+       "scan": "Cape Gris Nez"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n444/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n444/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 445,
+   "page": "253",
+   "lines": [
+    [
+     445,
+     17
+    ],
+    [
+     445,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 445,
+     "page": "253",
+     "text_layer": "The Crested Lark flourishes best in warm countries, but it can bear cold well, though snow interferes with its means of subsistence, and it is resident in small numbers as far as 6o~ X. laL in Sweden and Russia.",
+     "text": "The Crested Lark flourishes best in warm countries, but it can bear cold well, though snow interferes with its means of subsistence, and it is resident in small numbers as far as 60° N. lat. in Sweden and Russia.",
+     "differences": [
+      {
+       "text_layer": "6o~ X. laL",
+       "scan": "60° N. lat."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n444/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n444/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 445,
+   "page": "253",
+   "lines": [
+    [
+     445,
+     20
+    ],
+    [
+     446,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 445,
+     "page": "253",
+     "text_layer": "In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent: in the north of France it is fairly common; while in Central and Southern Europe it is abundant.",
+     "text": "In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent; in the north of France it is fairly common; while in Central and Southern Europe it is abundant,",
+     "differences": [
+      {
+       "text_layer": "frequent: in",
+       "scan": "frequent; in"
+      },
+      {
+       "text_layer": "abundant.",
+       "scan": "abundant,"
+      }
+     ]
+    },
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "especially on dry sandy soils, except in Corsica, Sardinia and Malta, in which it is nearly unknown.",
+     "text": "especially on dry sandy soils, except in Corsica, Sardinia and Malta, in which it is nearly unknown.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n444/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n444/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     2
+    ],
+    [
+     446,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "It is numerous in North Africa, and as far south as Senegal on the west; but there and elsewhere an approach to the desert is generally accompanied by a more sandy tint, and sometimes by an increase of size and a greater development of bill.",
+     "text": "It is numerous in North Africa, and as far south as Senegal on the west; but there and elsewhere an approach to the desert is generally accompanied by a more sandy tint, and sometimes by an increase of size and a greater development of bill.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     6
+    ],
+    [
+     446,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "Allowing for these and other climatic variations, which have led to the fabrication of at least thirty species and subspecies, the Crested Lark may be said to range eastward from Morocco to Abyssinia, Arabia, and Northern China.",
+     "text": "Allowing for these and other climatic variations, which have led to the fabrication of at least thirty species and subspecies, the Crested Lark may be said to range eastward from Morocco to Abyssinia, Arabia, and Northern China.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     10
+    ],
+    [
+     446,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "The nest, often commenced early in March, is usually placed in some depression of the dry ground, such as a hoof-print, or amongst herbage, but at times on an old wall or bank of earth, or even on the ridge of a low thatched shed in the fields; the materials employed being dry grass and roots.",
+     "text": "The nest, often commenced early in March, is usually placed in some depression of the dry ground, such as a hoof-print, or amongst herbage, but at times on an old wall or bank of earth, or even on the ridge of a low thatched shed in the fields; the materials employed being dry grass and roots.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     14
+    ],
+    [
+     446,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "The eggs, 4-5 in number, vary from greyish-white distinctly spotted with brown and violet-grey, to greenish-grey mottled with olive-brown: measurements \"95 by \"69 in.",
+     "text": "The eggs, 4–5 in number, vary from greyish-white distinctly spotted with brown and violet-grey, to greenish-grey mottled with olive-brown: measurements ·95 by ·69 in.",
+     "differences": [
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      },
+      {
+       "text_layer": "\"95 by \"69 in",
+       "scan": "·95 by ·69 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     17
+    ],
+    [
+     446,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "The Crested Lark is a tame and conspicuous bird, frequenting sandy roads — in which it is fond of dusting itself — and running with great rapidity: I have actually seen it glide beneath a horse when at a slow walk, rather than take wing.",
+     "text": "The Crested Lark is a tame and conspicuous bird, frequenting sandy roads—in which it is fond of dusting itself—and running with great rapidity: I have actually seen it glide beneath a horse when at a slow walk, rather than take wing.",
+     "differences": [
+      {
+       "text_layer": "roads — in",
+       "scan": "roads—in"
+      },
+      {
+       "text_layer": "itself — and",
+       "scan": "itself—and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     22
+    ],
+    [
+     446,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "The bird is not gregarious, and is generally seen singly, or in pairs and family parties.",
+     "text": "The bird is not gregarious, and is generally seen singly, or in pairs and family parties.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     23
+    ],
+    [
+     446,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "The short but rather liquid, flute-like and melodious song of the male is generally uttered on the ground, though often during a short flight, and occasionally from a bush; the call-note may be syllabled as coo-hai.",
+     "text": "The short but rather liquid, flute-like and melodious song of the male is generally uttered on the ground, though often during a short flight, and occasionally from a bush; the call-note may be syllabled as coo-hai.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     27
+    ],
+    [
+     446,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "The young are fed on insects and their larvae, but seeds and grain form the principal food of this species, and in snowy weather it may be seen examining horse-droppings &c.",
+     "text": "The young are fed on insects and their larvæ, but seeds and grain form the principal food of this species, and in snowy weather it may be seen examining horse-droppings &c.",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     37
+    ],
+    [
+     446,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "Owing to the shortness of its tail and wings, the dimensions — length 7 in., wing 4-2 in. — are less than those of the Sky-Lark, though the bird is rather more bulky.",
+     "text": "Owing to the shortness of its tail and wings, the dimensions—length 7 in., wing 4·2 in.—are less than those of the Sky-Lark, though the bird is rather more bulky.",
+     "differences": [
+      {
+       "text_layer": "dimensions — length",
+       "scan": "dimensions—length"
+      },
+      {
+       "text_layer": "4-2 in. — are",
+       "scan": "4·2 in.—are"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     38
+    ],
+    [
+     446,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "length 7 in.",
+     "text": "length 7 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "label": "Length",
+   "value": "7",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     38
+    ],
+    [
+     446,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "wing 4-2 in.",
+     "text": "wing 4·2 in.",
+     "differences": [
+      {
+       "text_layer": "4-2",
+       "scan": "4·2"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "4·2",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "10.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     17
+    ],
+    [
+     446,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "Incubation, in which the male takes part, lasts a fortnight.",
+     "text": "Incubation, in which the male takes part, lasts a fortnight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 446,
+   "page": "254",
+   "lines": [
+    [
+     446,
+     33
+    ],
+    [
+     446,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 446,
+     "page": "254",
+     "text_layer": "The characteristics of this species are the long, drooping, pointed crest, large bastard primary, orange-tawny hue of the under side of the wing and inner portion of the quillfeathers, and the absence of white from the tail — the feathers of which are tawny brown and black.",
+     "text": "The characteristics of this species are the long, drooping, pointed crest, large bastard primary, orange-tawny hue of the under side of the wing and inner portion of the quill-feathers, and the absence of white from the tail—the feathers of which are tawny brown and black.",
+     "differences": [
+      {
+       "text_layer": "quillfeathers",
+       "scan": "quill-feathers"
+      },
+      {
+       "text_layer": "tail — the",
+       "scan": "tail—the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n445/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "range3",
+     "range4",
+     "range5",
+     "nest2",
+     "nest3",
+     "habits1",
+     "voice1",
+     "voice2",
+     "food1",
+     "size1",
+     "number1",
+     "number2",
+     "nest4",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 445,
+   "parts": [
+    [
+     "The late Mr.",
+     "12th iSSo."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 445,
+   "parts": [
+    [
+     "The late CapL",
+     "requisite confirmation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 446,
+   "parts": [
+    [
+     "Its flight is",
+     "the Wood-Lark."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "range3",
+  "range4",
+  "range5",
+  "nest2",
+  "nest3",
+  "habits1",
+  "voice1",
+  "voice2",
+  "food1",
+  "size1",
+  "number1",
+  "number2",
+  "nest4",
+  "look1"
+ ]
+}

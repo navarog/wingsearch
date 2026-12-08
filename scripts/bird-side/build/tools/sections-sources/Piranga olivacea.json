@@ -1,0 +1,26 @@
+{
+ "bird": "Piranga olivacea",
+ "files": {
+  "sections/wikipedia/Scarlet_tanager.html": {
+   "url": "https://en.wikipedia.org/wiki/Scarlet_tanager",
+   "fetched": "2026-12-06T17:08:51Z",
+   "bytes": 209385,
+   "sha256": "4302d524d2b443650f0f21665b4b0e92f424816b3a09c4e9ef828b30ddc684fd",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1193366.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1193366.json",
+   "fetched": "2026-12-05T05:51:16Z",
+   "bytes": 156725,
+   "sha256": "2f3e5eeda5da955f72d53f8fad4ff113031cc9e018711c89b8ab1d3804eb9206",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1193366.html": {
+   "url": "https://www.wikidata.org/wiki/Q1193366",
+   "fetched": "2026-12-06T17:08:57Z",
+   "bytes": 580362,
+   "sha256": "eaee3e4db378601888a4a66debf2001312dc2ea4fb16f84f5e8022b0f203a5a5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

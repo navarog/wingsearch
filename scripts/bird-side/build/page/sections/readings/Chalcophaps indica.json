@@ -1,0 +1,1074 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The back and the wings of this dove are a bright emerald green. It is also called the green dove and the green-winged pigeon.",
+   "key_sha256": "c20790f67889a5454eba2a602846098d15ca8299c16a2ea3adcef36d11bb61c9",
+   "note": "The grounds say 'The back and […]' and give the names green dove and […].",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book describes a male: the green of its wings and back is rich and metallic, and turns to a rich bronze when the specimen is held away from the light.",
+   "key_sha256": "cf9e12c438bb66a93c0349e1b259271eb668390bfb83d985fefde5b112ce88b3",
+   "note": "The 1909 book says of the adult male 'rest of wings and back rich metallic green, changing to rich bronze when specimen is held away from the light'. The line speaks only of the green part, so leaving out the dull brown primaries is no fault.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That book heads its account “Indian Bronze-winged Dove”.",
+   "key_sha256": "075ad567d8103aaf21f86de0f743d49f3e5db3b9cc274f164e4a6dfa82840409",
+   "note": "The account is headed 'INDIAN BRONZE-WINGED DOVE' in McGregor's 1909 manual.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: usually 23–27 cm",
+   "key_sha256": "1404ee432d0632d61c9ee80e7e03c24943d27e12a6d3d252eaa98b4a4b8cc42a",
+   "note": "The sentence says 'typically 23–27 […]'. 'Usually' keeps that hedge, and the figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a stocky pigeon of medium size. Head and underside are a dark, wine-tinted pink that turns greyish low on the belly.",
+   "key_sha256": "3ff083b02949571d4210769e04470f85b47a6bbda1d593ad85b07b9cf673462c",
+   "note": "The grounds say 'stocky, medium-sized pigeon' and 'dark vinous pink […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail and the flight feathers are blackish. When the bird flies, broad bars of black and white are seen low on its back.",
+   "key_sha256": "0d7d68cd641af0a50755ed811ad9ce6cbdf421f19cb378909b9ef5f4cf2afb62",
+   "note": "The grounds say 'flight feathers and […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is bright red and its eyes are dark brown; legs and feet are rufous (reddish brown).",
+   "key_sha256": "745e82be24c14070dc6925a90004e7fa528c78134149aa7066b9326bd61deb6c",
+   "note": "The grounds say 'eyes are dark […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book has the bill coral-red and dark at its base, the legs dark carmine and the feet bluish.",
+   "key_sha256": "870e60e7bb4c0cfb3d30a61a33e701dd15390744df61201ec655c80b604d60a9",
+   "note": "The 1909 book says 'bill coral-red, dark at base; legs dark carmine; feet bluish'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The male has a grey crown and, at the edge of his shoulders, a white patch; the female lacks both. Females tend to look browner and to carry a mark of grey on the shoulder.",
+   "key_sha256": "d61fe2e0f1b2358a720e0b2597ba8e8dbe49b04425099e9bb61538be41fa275a",
+   "note": "In 'a white patch […]', the 'which' may refer to the grey crown alone. The line's 'the female lacks both' reads more into it than is certain, especially since the female is said to have a grey shoulder mark.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds look like females, but brown scallops mark the feathers of body and wings.",
+   "key_sha256": "819b36818e6e68372e87688ed5fea060fc58d9d66edfc3afd9951158884a3a72",
+   "note": "The grounds say 'Immature birds resemble […]'.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is seeds and fruits, and they come from a wide range of plants.",
+   "key_sha256": "0b79a17f315f6f15861c5c097947eaddfd2db52677b01249017630639b96acea",
+   "note": "Grounds: \"eats seeds and […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks on the ground for fruit that has fallen. Little of its time is spent up in trees, except when it roosts.",
+   "key_sha256": "3e2e7e28a812eaa02381b645d728e9291ea087d5fbd50405fa9bfb1e880b2382",
+   "note": "Grounds: \"searches for fallen […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "867fa362c819f43640e15fcd61d167e9bb39ff226e4c3008de8b8cca86c33951",
+   "note": "Grounds: \"lays two cream […]\"; the figure of 2 eggs matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "nesth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest in a […] 5 m",
+   "key_sha256": "5056ebe7975fe79e4d4891b5274fcd18876a582450a1f69eae8ee6d06936609b",
+   "note": "Grounds: \"a scant stick […]\"; the number, the unit and the hedge \"up to\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "court1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males do a bobbing dance when they court.",
+   "key_sha256": "1889e69d3b9505aefd2f9e3903bf57f830f7b5427df54a9d720fa5fb5245e837",
+   "note": "Grounds: \"Males perform a […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest, set in a tree, is a scant one made of sticks.",
+   "key_sha256": "d26e1f08c7258e4663e0007e2dfb9c58af49a36457fa49901e4dbb4ad80cf591",
+   "note": "Grounds: \"builds a scant […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are cream-coloured.",
+   "key_sha256": "db2fce18e99877d630223ea3026fa6917e707952b99d8fe04b06318bbd815e1e",
+   "note": "Grounds: \"lays two cream […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call is soft, low and moaning: a row of roughly six to seven coos that begins quietly and rises.",
+   "key_sha256": "090339390e24fb9198627c07d72e730efba6518a2b42c9fd45a9e58061f8bd94",
+   "note": "Grounds: \"a low soft […]\". The hedge \"about\" is kept as \"roughly\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another call is nasal and is written “hoo-hoo-hoon”.",
+   "key_sha256": "f416d2bee8237638f98158a54c06f0aa7e2be43a36eeedf538787c149715a608",
+   "note": "Grounds: \"It also calls […]\\\"\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes about singly, as a pair, or as a small group.",
+   "key_sha256": "a0be35f9efa803e90dd90daf267f2f95c7521fef295c6890f9b089712456680e",
+   "note": "Grounds: \"either single, or […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies fast and straight. The wingbeats are regular, and now and then the wings give a sharp flick, as with pigeons in general.",
+   "key_sha256": "05bb4ca2401f3240a6e922710ed234aea2deb5de715ded04f5cccc1bdcf09de0",
+   "note": "Matches \"fast and direct […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between patches of thick forest it often keeps low in flight. If something disturbs it, it frequently walks away.",
+   "key_sha256": "8e95ccd184ac74c03bc13a55cd0a6c947d94a2538bad9091781a614b755666dd",
+   "note": "Keeps both hedges of \"often flies low […]\" and \"when disturbed, it […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "tame",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is generally tame, and people can come near it.",
+   "key_sha256": "3b4d184b18115c661ce678b8a194da73d8542278f080fad522faef2edcfa0308",
+   "note": "Restates \"generally tame and approachable\" and keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India’s main part is filled whole for the book’s “Indian … Peninsula”. The book’s Ceylon is drawn as Sri Lanka, its Moluccas as Maluku and Maluku Utara, its Celebes as six areas: the five named Sulawesi, and Gorontalo. “About this map” lists the places the book names without a fill of their own; the fill of south-east Asia as a whole rests on a sentence of Wikipedia’s, not on the book’s words.",
+   "key_sha256": "c8391647897a96bc8d25967d3460b5edb29bdd88c03aa9ddc211a93a5bc45a65",
+   "note": "The legend gives \"Indian and Malay Peninsulas\" → India (main part), Ceylon → Sri Lanka, Moluccas → Maluku and Maluku Utara, and Celebes → five Sulawesi areas plus Gorontalo. \"Southeast Asia\" is marked as Wikipedia's words, and the book's unfilled places are listed under \"Named in the book, not drawn\"; the book's \"Indian Peninsula\" covers only part of India's main part, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This dove is native to Southeast Asia and the Indian subcontinent, in their tropical and subtropical parts. It stays there all year and breeds there.",
+   "key_sha256": "3453701a56c4dc4bfe05733609fd471c72301e19dba722b500ee4eb6136710e3",
+   "note": "\"Resident breeding pigeon […]\" carries both native, all year (resident) and breeds.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book lists the Indian and Malay Peninsulas, the Indo-Chinese countries, the Sunda Islands, the Nicobars, the Andamans, the Moluccas, Ceylon, Celebes and New Guinea.",
+   "key_sha256": "654c9c094d27f91ef789aeecef43eedeb085b3ba4d3a3b73cc6f0f47a01073c5",
+   "note": "The list matches McGregor's words word for word, and the source is A Manual of Philippine Birds, 1909, a book.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in tropical forest and in other dense, wet woodland like it, and also on farms and in mangroves.",
+   "key_sha256": "6388d6b1b94be8a9dba4912450c2da3066355d5c2a0a8e408f884dd19840bcb1",
+   "note": "\"Tropical forests and […]\"; leaving out \"common\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book on Philippine birds says it may be found on nearly every island that has forest, or even a small growth of trees, to give it sheltered feeding grounds.",
+   "key_sha256": "05db40c34892594a5d91052752a9c3fcbd7c54d9c1ebf65e33196a8157c6593e",
+   "note": "McGregor's A Manual of Philippine Birds, 1909, says \"may be found in nearly every island where forest, or even a small growth of trees, exists to afford protected feeding grounds\", and the line keeps \"may\" and \"nearly\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls this dove widespread, and common in tropical forests and in woodland like them.",
+   "key_sha256": "629ecd762245092dd68e09d7c4e4c4ba4b6ba37a728c68d760d8f7643989cc9e",
+   "note": "The article's words \"a widespread resident […]\" and \"a common species […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book on Philippine birds says it is abundant in no place.",
+   "key_sha256": "725c9e6329a0f813bd9bee076184b363c4e04a33798c8d5968e1a8767e3737b2",
+   "note": "The 1909 Philippine book says \"In no place abundant\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tamil Nadu, one of India’s states, has this dove as its state bird.",
+   "key_sha256": "e2031d86eed7b959fae86fbb9a03fcf0ce47d6f40041464e2783a9988a2c8adc",
+   "note": "The ground says it \"is the state […]\", and the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book says collectors value this dove little, since it is so widely found. Yet its solitary, unobtrusive ways usually lead a beginner to mistake it for a rarity.",
+   "key_sha256": "bcec1fc0784fa2f867c67a83c2ca40eec85774b0ed172384f7d036c6778bbc1a",
+   "note": "McGregor's 1909 manual says the bird is \"little valued by the collector\" because of its wide distribution, and that its \"solitary and unobtrusive habits usually lead the novice to mistake it for a rarity\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flying through forests, this dove is particularly good at weaving its way.",
+   "key_sha256": "d4d03c83c5e6ec4c1f89bbd47e99dda3214fe371fa8fd276f3ceb9362aa84754",
+   "note": "The ground says \"a particularly good […]\", and the line matches it.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s9"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it the common emerald dove, and gives grey-capped emerald dove as one more name.",
+   "key_sha256": "66db5753e3cb196e9543da0620c16632451ac39ca54608058a38c6a2c9e8000a",
+   "note": "The ground says \"common emerald dove … also called … grey-capped emerald dove\", and the line names both.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Stephan’s emerald dove and the Pacific emerald dove are two other doves; both were considered to be of one species with this one.",
+   "key_sha256": "bbad6933a1fffb8155252c738ecd6a2657a8166c2ed48b0e070fefbf49f61471",
+   "note": "The ground says only \"were both considered conspecific\" and does not state with which species. \"With this one\" is a likely reading in context, but the words do not carry it.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1743 George Edwards, an English naturalist, pictured and described the dove in a book of his. His English name for it was “Green Wing’d Dove”.",
+   "key_sha256": "6e043bdbef467b66bb6d8892103e8f00d6c7042484d0f2e8e6c2f4aa8d32d03b",
+   "note": "The ground says Edwards, an English naturalist, in 1743 \"included a picture […] and \"used the English […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He drew a live bird, which was at a merchant’s home in Rotherhithe, near London. He was told that the East Indies were where it came from.",
+   "key_sha256": "20cb276d00c0dce3b474e9d39a2e73088a988433fe1fb9784384bfe3aefe6dbe",
+   "note": "The ground says the drawing was \"made […]\" and that Edwards \"was told […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, put the dove among the other pigeons in 1758 and coined the name Columba indica for it. The word indica means “Indian” in Latin; Linnaeus used it for the East Indies.",
+   "key_sha256": "b7b2a3e589b123c990267a301e11b2775bab66ce7db35cb470cfeea4a2af583f",
+   "note": "The ground says Linnaeus in 1758 \"placed the common […]\" and \"coined the binomial […]\". It also says \"indica is Latin […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is placed in the group (genus) Chalcophaps, which John Gould, an English ornithologist, introduced in 1843.",
+   "key_sha256": "c5c33a7f8c54af9f0dc4618c7954e8564d8e9c7533e2ee598e8be3b909a52aa9",
+   "note": "The ground says the bird is \"now placed […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book on Philippine birds gives names for it, each with a place: ba-to ba-tó si-li (Manila), ma-ná-tad (Bohol), ac-bá-on (Ticao), ba-na-tá (Cagayancillo) and li-mú-kin (Calayan).",
+   "key_sha256": "0281aa581e756fdf5b38f97defcd7c5a9388cdbf990797e7b9fc641eb98f7cd1",
+   "note": "McGregor's 1909 Manual of Philippine Birds lists the same five names with the same places, from \"Ba-to ba-tó si-li, Manila\" to \"li-mú-kin, Calayan\".",
+   "rests_on": [
+    "names"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Common emerald dove”, the revision of 23 November 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q795565, as it stood on 1 September 2026: no mass. McGregor, 1909, pp. 59–60, in the passages held for this page: none.",
+   "key_sha256": "e573890bd3464c2f9b294b069d0404abdedb07d9a88bac488806f15f9ec4da9d",
+   "note": "No sentence, list, caption or box row of the article gives a weight. The Wikidata statements hold no mass (P2067), and the book passages give no weight."
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Common emerald dove”, the revision of 23 November 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q795565, as it stood on 1 September 2026: no wingspan. McGregor, 1909, pp. 59–60, in the passages held for this page: the only measure of a wing is one male’s wing of 152 millimetres; no spread of the wings is given.",
+   "key_sha256": "a40735d6edb4a5b5a2f4d3b4b6a273e8f6bb348ffd9b102ff59dfab6248d772e",
+   "note": "The article and Wikidata give no wingspan. The book's only wing measure is 'Adult male. … A specimen from Mindoro measures: … wing, 152', which is a wing, not a spread of the wings."
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male that a 1909 book measured lies inside the span that Wikipedia’s article gives for the length.",
+   "key_sha256": "d29886d1f57f24548a1e9c8bfada26757f77c39008abda3e01da4dfd5fd20b8e",
+   "note": "The book's 'Length, 255' (mm) for the adult male is 25.5 cm. That lies inside Wikipedia's 'typically 23–27 cm … in length'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wing"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”. Both words are Wikipedia’s.",
+   "key_sha256": "0a0588b9b0124c65d11f4dd98241a509f92ce7e2561e96356cf2889bceade551",
+   "note": "Both words come from 'It eats seeds […]'. The cherry picture is marked 'stand-in' against 'fruits'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Malay Peninsulas”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "e2e5dd570765f3929452f86bf7f1833b6d13f2f6c8b222d0e58d699fa652c3ae",
+   "note": "The book says 'Indian and Malay Peninsulas'; the plural belongs to both together. The book does not name a 'Malay Peninsulas' as the line quotes, and the map's set of names is not among the grounds.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Indo-Chinese countries”, and the map does not draw it: a group of countries that the book does not name one by one; no area of the map’s set has that name.",
+   "key_sha256": "c64cec95b58c9f7935875fdd3783ea557ed1ce6380a2768a58d1e1bc0c8fe2b7",
+   "note": "The book's words 'Indo-Chinese countries' name a group and list none of its countries one by one.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Sunda Islands”, and the map does not draw it: a group of islands; no area of the map’s set has that name.",
+   "key_sha256": "174b1cbeba78a0b47a83a1a1f053d8e55263f0795cdf3a966ffed1785adf3e82",
+   "note": "The book's 'Sunda Islands' is a group of islands, and the line rightly calls it so.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “New Guinea”, and the map does not draw it: an island shared by two lands; no area of the map’s set is the island itself.",
+   "key_sha256": "c3adb27db51bfae851554cfd3bf7b6ea65ddc7c85119eba88f36c99c703d4a8d",
+   "note": "The book says only 'New Guinea'. That it is 'an island shared by two lands' is not carried by any ground, and the map's set of names is not given.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1909, but for south-east Asia, which a sentence of Wikipedia’s adds. India’s main part and south-east Asia are filled whole, though the first line below has the bird only in their tropical and subtropical parts. The Indian subcontinent as a whole, named in that line too, is not drawn: of it the map shows India’s main part and Sri Lanka, from the book. New Guinea, named in the small line below, gets no fill of its own.",
+   "key_sha256": "f483e05e96ed7b37d6ad4338da280b3e5ea7c5525bccda8bbcce54295412e1d7",
+   "note": "The map's 'Lives' list holds India (main part), Sri Lanka, the Sulawesi provinces, Maluku and the Nicobar and Andaman Is. from the book, and South-Eastern Asia from Wikipedia's 'native to the […]'. New Guinea is listed only as 'named in the book, not drawn', as the note says.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Indian and Malay Peninsulas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9909d0189a9a91c87da5289f7f26b439bd785f7491ab2489bc9fad0a23dd660b",
+   "note": "The book's range line 'Indian and Malay Peninsulas' says the bird is found in the Indian Peninsula, which is a part of India; 'Lives' fits a range line. The book means only peninsular India, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nicobar Is.” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Nicobars, Andamans, Moluccas, Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a909feca033a2f9724b4bb9c268930ba3ae74a0d651af6d30787aec2c5f61391",
+   "note": "The 1909 book's range list names \"Nicobars\", a shorter name for the Nicobar Islands, as a place where the bird is found.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Andaman Is.” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Nicobars, Andamans, Moluccas, Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "027cccaa3201b0edfb8b19fb95e27424df1d6c3724fd16ea89ea7526160cc734",
+   "note": "The book's range list names \"Andamans\", a shorter name for the Andaman Islands, as a place where the bird is found.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maluku” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Nicobars, Andamans, Moluccas, Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b80927b237fe5695eeada977ec5ba561a7d51411c89b87a8725598469e655905",
+   "note": "The book's range list names \"Moluccas\", the older name for the Maluku islands; Maluku province is part of that land, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maluku Utara” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Nicobars, Andamans, Moluccas, Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6ee5b65fb3111d055be1688a87b2f044c9f2206eaa91e273a106efbab11fe3ce",
+   "note": "\"Moluccas\" in the book's range list covers the northern Moluccas, so Maluku Utara is part of the land named, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Nicobars, Andamans, Moluccas, Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f8aa25af1e83712c64e36a81cd69961b2e82ec060878c92918835db4c614baed",
+   "note": "The book's range list names \"Ceylon\", the older name of Sri Lanka, as a place where the bird is found.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sulawesi Utara” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Celebes”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7de42d8e3fc5ec4ef32452cfbc1cdf807e66975e139d4c73317ad810d5d412e3",
+   "note": "The book names \"Celebes\", the older name of Sulawesi; Sulawesi Utara is a part of that island, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Gorontalo” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Celebes”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b9bf2e0f851aeb17cdbdad4cd6a96f633b6d58c6879c9abfc2cee2602e32bf37",
+   "note": "The book names \"Celebes\" (Sulawesi); Gorontalo is a province on that island, a part of the land named, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sulawesi Tengah” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Celebes”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "911b7a89dc002ca0ad9ba398c1ada6550518d07324a157f53bbdeed0c960153e",
+   "note": "The book names \"Celebes\" (Sulawesi); Sulawesi Tengah is a part of that island, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sulawesi Barat” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Celebes”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3e15612d7466182ca061736500930fd3b6d29df2c582e643574f5b65baab101c",
+   "note": "The book names \"Celebes\" (Sulawesi); Sulawesi Barat is a part of that island, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sulawesi Selatan” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Celebes”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "30f59859cce0f739ea8af9a6deb44f7b6af3cbc66f1a0a1de42377b351ec15c9",
+   "note": "The book names \"Celebes\" (Sulawesi); Sulawesi Selatan is a part of that island, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sulawesi Tenggara” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Celebes”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "475e371cbe254b9d2392570987aef014dc0809a4d22bb8e46de94c0a3d0765e2",
+   "note": "The book lists \"Celebes\" in the bird's range, and Celebes is the older name of Sulawesi. Sulawesi Tenggara is one part of it, which the rule allows to be filled whole under \"Lives\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South-Eastern Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Southeast Asia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2e0629e6a2b6ee044b7b5a598b030ce9a5daa3e6bc22cbc51fcf66162ed00b20",
+   "note": "The sentence says the bird is a \"resident breeding pigeon […] ... Southeast Asia\". Those parts fill South-Eastern Asia whole under the page's clause.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dove with emerald wings",
+   "key_sha256": "180caa1453a8b54aa8f9f9a94a6d5baf4c46a5562a0b963e9bdc417d64a8d43c",
+   "note": "Wikipedia says \"The back and […]\", and the 1909 book gives the wings and back as \"rich metallic green\". The title claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s2",
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One male from Mindoro, in a 1909 book",
+   "key_sha256": "a016375afc01c8c64d6053f372e8bcf4edd76e080ef2baed173bfc2dd7b1d94b",
+   "note": "The 1909 book says, under \"Adult male\", \"A specimen from Mindoro measures: Length, 255\". That is 25.5 cm of one male from Mindoro.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing of that male",
+   "key_sha256": "08969fb737d266f7cad7b803ecdb82d8c8f6a9e955a2ef56cd149e9a3c67cfa2",
+   "note": "The same Mindoro adult male has \"wing, 152\", which is 15.2 cm. The row is named for the wing, not the wingspan.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3c126ff76d04e028ca7b4bf801d3e0c9442f52f61bc0b80dcd08f9fc1d1066d7",
+   "note": "Everything under the title is size, build and plumage: \"typically 23–27 cm\", the Mindoro measurements, and the colours of the bill, eyes, legs, sexes and young. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wing",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "size1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "2d8a451afae7b40084e487dca47ad2d93529bb65f84ab9e9860bb6489f082bfe",
+   "note": "Under the title stand the calls (\"about six to […]\", \"hoo-hoo-hoon\"), going singly, in pairs or small groups, flight, walking away when disturbed, and \"generally tame and approachable\". All of these are behaviour or voice.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s7",
+    "wp:Behaviour_and_ecology/p1/s8",
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "42c6fbc3726fc35489e6704ebb181fe709ef1656071221e625a6d1bd914a5ed2",
+   "note": "Under the title stand the book's range list, Wikipedia's \"native to ... Indian subcontinent and […]\", the habitats (\"tropical forests ... farms and mangroves\") and the 1909 note on Philippine islands. All of these are about where it lives.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "wp:lead/p1/s1",
+    "range",
+    "range",
+    "range",
+    "range",
+    "range",
+    "wp:lead/p1/s1",
+    "range",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "look3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A grey crown marks the male; the female has none. He also has a white patch at the edge of his shoulders. Females tend to look browner and to carry a mark of grey on the shoulder.",
+   "key_sha256": "013d24935f22a9a3f7d7a5decbdfc1498e0cc9e66a6b2f67c9b611067cdfafc0",
+   "note": "Grounds: \"a white patch […]\" and \"Females will tend […]\". The line keeps the hedge \"tend to\" and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "India’s main part is filled whole for the book’s “Indian … Peninsula”. The book’s Ceylon is drawn as Sri Lanka, its Moluccas as Maluku and Maluku Utara, its Celebes as six areas: the five named Sulawesi, and Gorontalo. “About this map” lists the places the book names without a fill of their own; the fill of south-east Asia as a whole rests on a sentence of Wikipedia’s, not on the book’s words.",
+   "key_sha256": "4cec0e2a321c54d18268afc928b71dbfb77a1f8cd7e91defca1282a84acbf777",
+   "note": "The legend shows India (main part) for \"Indian and Malay Peninsulas\", Sri Lanka for Ceylon, Maluku and Maluku Utara for Moluccas, and the five Sulawesi areas plus Gorontalo for Celebes. South-Eastern Asia is filled for Wikipedia's \"Southeast Asia\", and the undrawn names are listed. The book means only the peninsular part of India, which is no fault under the rule.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Stephan’s emerald dove and the Pacific emerald dove are two other doves. The article says that both were considered conspecific, that is, of one and the same species.",
+   "key_sha256": "e959daf5602ce462100f0741e6cb839187242817d675ec3a989a9576e77dedf5",
+   "note": "The ground says only \"were both considered conspecific\" and does not say with what. The gloss \"of one and the same species\" can be read to mean the two doves were one species with each other, which the ground does not clearly carry.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Malay”, and the map does not draw it: the Malay Peninsula, the second of the two peninsulas in the book’s words; no area of the map’s set has that name.",
+   "key_sha256": "f56938237d8c727583064cfe841a2c1f687365b57a552c74cdd762e47d083cb3",
+   "note": "The book's words are \"Indian and Malay Peninsulas\", so Malay is the second peninsula. The map lists \"Named in the book, not drawn: Malay\". The full area set is not among the grounds, so the claim that no area has that name rests on the map's not-drawn list.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “New Guinea”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "13c2ddd93117a3191525e8e95c2aec8222b2eed3747a904963f122b416ec0082",
+   "note": "The book names \"New Guinea\", and the map lists it under \"Named in the book, not drawn\". The area set itself is not given, so the claim that no area has that name rests on that list.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1909, but for south-east Asia, which a sentence of Wikipedia’s adds. India’s main part and south-east Asia are filled whole, though the first line below has the bird only in their tropical and subtropical parts. The Indian subcontinent as a whole, named in that line too, is not drawn: of it the map shows India’s main part and Sri Lanka, from the book. New Guinea, named in the small line below, gets no fill of its own.",
+   "key_sha256": "4266a642212ba569245b2ad309c4bfea0d1667c61a391781ae733e454b8fae12",
+   "note": "The legend gives South-Eastern Asia from Wikipedia's words and the other fills from the 1909 book. The Wikipedia sentence says \"tropical and subtropical […]\", and the map's lives list shows India (main part) and Sri Lanka. New Guinea is listed as not drawn.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ba97892d9f5529773633787c8506a3d8b512f6b383c7888d56944a28a3c15506",
+   "note": "The title stands over the length (\"typically 23–27 cm\"), the 1909 specimen's measures, and the plumage, bill, eye, leg, sex and immature descriptions. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wing",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "size1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chalcophaps indica",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "8084854050cba9b7cd9ce6831194cd5a6f6a1cbae8fb46190079628f0e4edc0e",
+   "note": "The title stands over the range (\"native to the […]\", the 1909 book's list, and the map) and the habitat (\"tropical forests ... farms and mangroves\", \"nearly every island where forest ... exists\").",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "wp:lead/p1/s1",
+    "range",
+    "range",
+    "range",
+    "range",
+    "range",
+    "wp:lead/p1/s1",
+    "range",
+    "wp:Distribution_and_habitat/p1/s1",
+    "food1"
+   ]
+  }
+ ]
+}

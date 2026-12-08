@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals 'THE LITTLE BUSTARD.'; second line in capital and small capitals 'OTIS TÉTRAX,' with the acute on the E and a comma after it, then 'Linnæus.' with the ligature and no brackets.",
+   "words": "THE LITTLE BUSTARD. Otis tétrax, Linnæus."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The words are the end of the line; before them the print has 'nest was found near Fehrbellin (north of Berlin).'",
+   "words": "It is, however,"
+  },
+  "habitat1-2": {
+   "same": true,
+   "note": "'winter-visitor' with a hyphen inside the line; 'La Vendée' with the acute.",
+   "words": "chiefly a winter-visitor to Germany; but it has greatly increased of late years on the undulating plains which stretch across France from Marne to La Vendée, arriving about the end of March or early in April, and leaving in September."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Comma after 'Greece' before 'and Southern Russia' is in the print.",
+   "words": "In the Spanish Peninsula it is very common on broken or rolling ground; but to the north of Italy it is only a visitor, though resident in the south as well as Sicily and Sardinia; while it is tolerably plentiful along the valley of the Danube, as well as in the Balkan Peninsula, Turkey, Greece, and Southern Russia."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "The letters and marks agree. The hyphen of 'winter-quarters' falls exactly at a line end in the print (winter-/quarters), so the picture alone cannot show for certain whether the hyphen belongs to the word or only to the line division; 'North-western' has its hyphen inside the line.",
+   "words": "Eastward it extends to Turkestan, and on migration it is known to cross the lofty Pamir plateau on the way to its winter-quarters in North-western India."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "The print has curly double quotation marks round 'Poule de Carthage', set with a thin space inside them, and the semicolon after the closing mark, as in the words.",
+   "words": "In Africa north of the Sahara it is abundant, being well known in Algeria and Tunisia by the name of “Poule de Carthage”; it is, however, rare in Egypt."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'prut, prut' is in italics; 'Canepetière' is in roman with a small accent over the e that reads as a grave; 'breeding-plumage' with a hyphen.",
+   "words": "The male assumes his breeding-plumage in April, at which time he selects a spot about three feet in diameter, on which he passes several hours each day, with head and neck thrown back, wings somewhat extended, and tail erect, pouring forth his peculiar cry of prut, prut (whence the French name Canepetière), jumping up at the conclusion of each call, and striking the ground in a peculiar manner on his descent."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'incubating' is divided at the line end (in-/cubating).",
+   "words": "Conflicts take place for the females, but instead of uniting in flocks whilst the latter are incubating, each male is to be found in the vicinity of a hen."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The l of 'slightly' is broken in the print and looks like '!' ('s!ightly'); it is a damaged letter l. Raised points in '1·95 by 1·5 in.'; short dash in '3–4'.",
+   "words": "The nest, slightly made of dry grass, is placed on the ground, among herbage sufficiently high to conceal the bird; the eggs, 3–4 in number, are of a very glossy olive-brown or pale green, clouded with darker patches, and often beautifully zoned with rufous: measurements 1·95 by 1·5 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The first clutch is laid about the end of May, a second being frequently produced in the latter part of July."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'field-mice &c.' with the hyphen, no comma before '&c.' and its full stop.",
+   "words": "The food consists of herbs, grain, insects, slugs, small snails, frogs, field-mice &c."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "'17' has no decimal point; the print goes on ' ; wing' after 'in.'.",
+   "words": "Length 17 in."
+  },
+  "wanderer-1": {
+   "same": true,
+   "words": "Unlike the preceding species, the Little Bustard was never more than a wanderer to the British Islands, and, since its presence was first noticed in 1751, most of the tolerably numerous occurrences on record have been during the colder half of the year."
+  },
+  "wing-1": {
+   "same": true,
+   "note": "Raised point in '9·5'; 'wing' with a small w.",
+   "words": "wing 9·5 in."
+  }
+ }
+}

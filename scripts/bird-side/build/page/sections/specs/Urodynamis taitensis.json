@@ -1,0 +1,814 @@
+{
+ "bird": "Urodynamis taitensis",
+ "slug": "long-tailed-cuckoo",
+ "name": "Long-Tailed Cuckoo",
+ "sources": {
+  "wikipedia": "Long-tailed_koel",
+  "wikidata": "Q1269217"
+ },
+ "why": [
+  "The lead is the journey: the article and the 1873 book both begin with a bird that breeds in New Zealand and is at home on Pacific islands for the rest of the year, and the article has the distances. The packet sets no picture, so the page opens with that lead and its ruler.",
+  "Nesting carries the other thing the bird is known for, eggs laid in other birds’ nests; there the article and the book name different foster birds, and each is told as its source’s. The numbers the sources give are drawn: the journey against the width of the winter range, and the article’s length and wingspan against the bird the book measured."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long Pacific journey",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This cuckoo is a traveller. It breeds in New Zealand and nowhere else, and is there for spring and summer; the winter it passes on islands of the Pacific.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "One way, on average",
+        "stat": {
+         "id": "oneway",
+         "fig": "2,500–3,500",
+         "unit": "km",
+         "as": "around 2500–3500 kilometres",
+         "on": [
+          "wp:Distribution_and_habitat/p4/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Winter range, end to end",
+        "other": true,
+        "stat": {
+         "id": "winterwide",
+         "fig": "11,000",
+         "unit": "km",
+         "as": "almost 11,000 km",
+         "on": [
+          "wp:Distribution_and_habitat/p4/s5"
+         ],
+         "q": "nearly"
+        }
+       }
+      ],
+      "note": "The one-way journey leads to Polynesia, starting in New Zealand."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1873 book on New Zealand’s birds calls it a native of the warm South Pacific islands, a summer visitor that breeds in the country.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Māori believed that planting time for kūmara (sweet potato) had come when the cuckoos arrived, and harvest time when they left.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "40–42",
+        "unit": "cm",
+        "as": "approximately 40–42 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "47–52",
+        "unit": "cm",
+        "as": "approximately 47–52 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "120",
+        "unit": "g",
+        "as": "about 120 grams",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Length in an 1873 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread"
+       },
+       {
+        "label": "Wings spread, 1873 book",
+        "other": true,
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      ],
+      "note": "The book’s length lies inside the article’s span; the book’s wingspan lies a little above the article’s."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its wings are pointed and broad, and its long tail has a softly rounded tip. The beak is stout and short, with a slight hook at the tip.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "tail",
+      "say": "How long is the tail? An 1873 book measured 9·75 inches of tail on a bird 16·5 inches long: more than half of it.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Above, it is brown with brown bars; below, white with dark streaks. Males and females have similar features.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In New Zealand its main home is native forest, and there above all the canopy.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Pine plantations, scrub, farmed land and gardens in the suburbs are homes too.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It likes forest best, on the mainland and on islands near the shore or farther out. In mountains it is more often on ridges with plants on them than in valleys.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "Its homes on the islands of the Pacific are coconut plantations, gardens and forest of the lowlands.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food4",
+        "from": "large insects",
+        "to": "large insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "word": "insects",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “large insects”. Both words are an 1873 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are most of what it eats. An 1873 book names lizards and large insects as its main diet.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "food4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Other birds are on its list too: their eggs and nestlings, and grown birds up to the size of sparrows, thrushes and New Zealand bellbirds. So are lizards. Now and then it eats seeds and fruit.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "The 1873 writer cut cuckoos open and found plenty of remains in their stomachs: a large night beetle, the stinking bug Kekereru, the large bush cicada, spiders and caterpillars.",
+      "on": [
+       "insects"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "This cuckoo builds no nest of its own, and it does not bring up its young.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The name for such a bird is brood parasite: the eggs go into nests of other kinds of birds, and those birds raise the chicks.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hosts",
+      "say": "Wikipedia’s article names the hosts: mostly whiteheads on the North Island, and brown creepers and yellowheads on the South Island.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "hosts2",
+      "say": "It also lays in the nests of robins and tomtits, and one case is reported of it laying in the nest of a New Zealand fantail.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bookhost",
+      "say": "In an 1873 book the Grey Warbler brings up the young cuckoos. The book adds that very little was known then of how this cuckoo breeds.",
+      "on": [
+       "voice1",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hatch",
+      "say": "The cuckoo’s eggs hatch first, before the host’s own. Then the young cuckoos throw the host’s eggs out.",
+      "on": [
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "People sometimes call it the “screamer”. Its sound is a shrill whistle, intense and loud.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1873 book: its long, shrill cry at night is generally the first sign that it has arrived in the country.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "night1",
+      "say": "It looks for food mainly at night. It does so in shrubs or in the tops of trees, and hardly ever on the ground.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "day1",
+      "say": "An 1873 book: in the cool early morning it goes to low bushes and underwood. Once the sun is up it hides in the top branches of a kahikatea or another tall tree till sunset.",
+      "on": [
+       "voice4",
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tui",
+      "say": "An 1873 book says the Tui never leaves it in peace: when a cuckoo shows itself, the Tui chases it from tree to tree and right out of the woods.",
+      "on": [
+       "nest1",
+       "chase"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZL",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "it migrates to New Zealand",
+       "to": "it migrates to New Zealand"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "voice1",
+       "from": "visits our country in the summer and breeds with us",
+       "to": "visits our country in the summer and breeds with us"
+      }
+     },
+     {
+      "area": "WSM",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "the occurrence of this species in Samoa",
+       "to": "the occurrence of this species in Samoa"
+      }
+     },
+     {
+      "area": [
+       "TON",
+       "FJI"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "the Friendly, the Society, the Marquesas, and the Fiji groups of islands",
+       "to": "the Friendly, the Society, the Marquesas, and the Fiji groups of islands"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "the Society, the Marquesas",
+       "to": "the Society, the Marquesas"
+      },
+      "why": "these are two of the groups of islands that the book lists"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "no mention of its occurrence in any part of Australia or Tasmania",
+       "to": "no mention of its occurrence in any part of Australia or Tasmania"
+      },
+      "why": "the book says that the work it cites makes no mention of the bird there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New Zealand is filled whole. Tonga is filled for the book’s “Friendly” islands, an older name of it. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NFK",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p4/s4",
+      "from": "Norfolk Island"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1873, which names no season for Samoa, Tonga and Fiji. Norfolk Island is added for a sentence of Wikipedia’s. Palau, Pitcairn Island, the Kermadecs and the Lord Howe group, named in the lines below, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "New Zealand is the one land where it breeds; Wikidata lists the bird as endemic to it. It comes in early October, and February or March is when it leaves, sometimes April, and now and then later still.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wd:P183"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1873 book has it arriving about the second week of October and gone by the end of February.",
+      "on": [
+       "arrive",
+       "plentiful"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its winter islands are spread over the whole width of the southern Pacific: Palau lies at the western end, Pitcairn Island at the other.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s3",
+       "wp:Distribution_and_habitat/p4/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Three groups of subtropical islands lie part of the way to the tropical Pacific: the Lord Howe group, the Norfolk group and the Kermadecs. There it is found all year.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In New Zealand the bird is a species at risk; it is very uncommon.",
+      "on": [
+       "wp:Predators/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Rats and stoats are among the animals that prey on it.",
+      "on": [
+       "wp:Predators/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In 1873 a book called it comparatively common in the southern part of the North Island and all through the wooded parts of the South Island.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Māori have Polynesian ancestors, and the routes this cuckoo flies in spring almost certainly helped to guide them to New Zealand.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A young cuckoo can copy the calls of the chicks of its host.",
+      "on": [
+       "wp:Breeding/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "To the writer of an 1873 book the cuckoo seemed a sort of natural ventriloquist: its cry, made a few yards from the listener, sounds as if it came from far away, so the bird is not easy to find.",
+      "on": [
+       "voice4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Wikipedia’s article calls the bird the long-tailed koel. It lists other names too: koekoeā (in Māori), screamer, screecher, home owl, sparrow hawk, and long-tailed cuckoo, with or without “Pacific” in front.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1873 book heads its account Eudynamis taitensis, the Long-tailed Cuckoo. As native names it gives Koekoea, Kawekawea and Koheperoa.",
+      "on": [
+       "H:s",
+       "native"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The article says it was once placed with the true koels, Eudynamys, and is no part of that genus.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In most of the lands where it winters, people call it kārewarewa, an indigenous name, or some local form of that word.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1873 book: in December 1856 the writer took from one cuckoo’s stomach the body of a young bird, partly fledged and hardly damaged, apparently a Piopio; to him it showed how much the cuckoo’s throat can take.",
+   "on": [
+    "food5"
+   ],
+   "why": "the page ran long (over 1,400 words on the face at first); Food keeps what the writer found in the stomachs"
+  },
+  {
+   "say": "A young bird looks very different from a grown one: spotted, and buff below and along the sides of neck and head.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long; Size and look keeps the grown bird"
+  },
+  {
+   "say": "No other species stands in its genus, Urodynamis.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the page ran long; Its names says that it is no true koel"
+  },
+  {
+   "say": "An 1873 book: it seems most plentiful in November and December and grows scarcer in January.",
+   "on": [
+    "plentiful"
+   ],
+   "why": "the page ran long; Range keeps the book’s arrival and its leaving"
+  },
+  {
+   "say": "After the one-way figure the same sentence adds a travel of over 6,000 km.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ],
+   "why": "the sentence does not say plainly what the larger figure covers (both ways, by its look); a row named for it would say more than the words carry"
+  },
+  {
+   "say": "Males are very territorial; to draw a female a male spreads his wings and flutters them while he calls.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long; Behaviour keeps the voice, the night and the book’s two scenes"
+  },
+  {
+   "say": "A cuckoo has many partners in its life; pairs form and part easily.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "not for a child of ten, and Nesting is full"
+  },
+  {
+   "say": "It usually lives alone.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The foster parents feed the young cuckoos on insects.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "The forest it uses is usually dense, with a closed canopy: podocarps, beech or broadleaf species, or a mix.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "hard words for a child of ten; Habitat says native forest and the canopy"
+  },
+  {
+   "say": "Pines often stand around such forest; it can be near mānuka by rivers; now and then it turns up in parks and gardens where people live.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "three half-sentences of the article that say little more than the two Habitat lines"
+  },
+  {
+   "say": "The article finds it on Little Barrier Island, on the South Island’s West Coast, in Nelson and all over the middle of the North Island.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "a list of places inside the New Zealand the map already fills; Range has its four tiles"
+  },
+  {
+   "say": "Its nearest relative is the channel-billed cuckoo, a bird of Indonesia, Australia and Papua New Guinea.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "about another bird; Its names keeps to this one’s names"
+  },
+  {
+   "say": "The grown bird in detail: a streaked dark-brown crown, a white stripe over the eye with a dark one under it, white spots on the wing, a white tip to the tail, legs and feet grey to green.",
+   "on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s7"
+   ],
+   "why": "a list of feather tracts in half-sentences; Size and look keeps the plain colours"
+  },
+  {
+   "say": "An 1873 book: it gives its long shrill note every ten or fifteen minutes till about noon, is then silent for two hours or more, and may be heard on quiet summer nights till daybreak.",
+   "on": [
+    "note",
+    "night"
+   ],
+   "why": "the page ran long; the book’s cry at night and its hiding by day are shown"
+  },
+  {
+   "say": "The 1873 writer’s own belief: the cuckoo sits on its eggs itself and then leaves the young to the Grey Warbler.",
+   "on": [
+    "voice8"
+   ],
+   "why": "an old guess that the article’s account of the eggs speaks against; told in the doubts, not on the face, where it could be taken for a fact"
+  },
+  {
+   "say": "An 1873 book: the Grey Warbler brings up the young of the Shining Cuckoo as well.",
+   "on": [
+    "voice1"
+   ],
+   "why": "about two other birds"
+  },
+  {
+   "say": "An 1873 book: while it searches for food it moves about with much activity.",
+   "on": [
+    "food2"
+   ],
+   "why": "says little; the same passage’s hiding place in a tall tree is shown"
+  },
+  {
+   "say": "An 1873 book gives more measures of its bird in inches: the folded wing, the bill, the leg, the toes.",
+   "on": [
+    "size1"
+   ],
+   "why": "small parts; the length, the spread wings and the tail are shown"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays.",
+   "looked": "Wikipedia, “Long-tailed koel”, the revision of 10 May 2026: no sentence, list or box gives a number of eggs. Wikidata, item Q1269217, as it stood on 4 December 2026: the two statements read (the status and “endemic to”) give none. Buller, 1873, pp. 73–75: the passages in hand give none; the book says very little was known of how the bird breeds."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The hosts: the article names whiteheads, yellowheads and brown creepers, then robins, tomtits and one fantail; the 1873 book names the Grey Warbler alone and admits that little was known. Both stand in Nesting, each named as its source’s; nothing is corrected. The book writer’s own belief, that the cuckoo sits on its own eggs first, is among the candidates and not on the face.",
+  "The wingspan: the article has about 47–52 cm, the 1873 book 21 inches, which is 53.3 cm and lies above the article’s span; the card prints 50. The article’s stands as the figure, the book’s on the ruler beside it. The length agrees: 16·5 inches is 41.9 cm, inside the article’s 40–42 cm.",
+  "The tail: the book’s 9·75 inches is no number of the proved data, so it stands in a line in the book’s own inches, with the comparison to the 16·5 inches of the whole bird; no metric figure is made of it.",
+  "The months: the article has the bird in New Zealand from early October to February or March, at times April or later; the 1873 book has it gone by the end of February. Both are shown, the book’s as a small line under the article’s.",
+  "How common: the article calls it very uncommon in New Zealand, the 1873 book comparatively common in parts of both main islands. The two are 150 years apart; each stands under Conservation as its source’s.",
+  "The name: the card and the 1873 book call it Long-tailed Cuckoo, the article long-tailed koel. The book’s genus is spelt Eudynamis, the article’s Eudynamys; the page keeps each spelling with its source.",
+  "The status: Wikidata’s Least Concern (the Red List’s edition 2021.3) stands first. The one sentence of the article that speaks of a status calls the bird a species at risk in New Zealand, without a body or a year; it stands beside Wikidata’s as the second line (status-wp). The article’s box also gives Least Concern, in no sentence.",
+  "Endemic: Wikidata’s statement (its source is the database of the New Zealand Threat Classification System) says endemic to New Zealand, though the bird winters far away; the page gives it as Wikidata’s word, in the same line as the article’s only breeding land. No statement of Wikidata’s in the packet rests on an address of a Cornell Lab site.",
+  "The map, New Zealand: filled whole as “Breeds” for the book’s words that it migrates there, the legend’s word resting on the book’s summer visit and breeding. That takes in the Chatham Islands and the far southern islands, of which no source in hand speaks. The North and South Islands, where the book calls it comparatively common, lie inside the fill; the book’s words on them stand under Conservation.",
+  "The map, the islands: Samoa is the area of that name alone; American Samoa is not filled, though the book’s Samoa of 1873 may have meant the whole group. Tonga is filled for the Friendly islands, an older name. The Society and Marquesas groups have no area of their own in the set (the set has French Polynesia, which the book does not name) and are not drawn. In the box “About this map” their reason says only that they are two of the book’s groups of islands: two second readers doubted a reason that speaks of the map’s set, which they are not given. The three filled lands are “Lives”, not “Winters”: the book gives no season there.",
+  "The map, Wikipedia’s places: Norfolk Island is added as “All year” (clause “named”). Not added: Polynesia, which the set has as a subregion and one sentence names as the end of the journey (it would paint over the book’s Samoa and Tonga, and a subregion is more than the sentence’s passing word carries); Palau and Pitcairn Island (ends of the winter range that would stand apart); the Kermadec and Lord Howe islands (no area of the set has those names); the West Coast, Nelson and the North Island (inside the book’s New Zealand).",
+  "The sentence with the one-way journey goes on to a second figure, over 6,000 km, without saying plainly what it measures; only the one-way figure is drawn.",
+  "The habitat sentence that has the bird prefer forest breaks off after its words on sea level; the page takes from it the forest, the islands and the ridges, and leaves the sea level out.",
+  "The food pictures: the build has no picture of a lizard, a main food in both sources, so lizards are said in the lines. Both pairs of picture and word were read before; the page asks for no new reading of a picture.",
+  "Length: 58 statements. A first build had 60 and over 1,400 words on the face; lines were shortened and four facts went to the candidates. The map with its legend and the two rulers still make the face longer than the guide’s aim."
+ ]
+}

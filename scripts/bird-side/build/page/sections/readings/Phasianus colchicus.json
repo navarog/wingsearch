@@ -1,0 +1,966 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The common pheasant is among the most hunted birds in the world. People took it to many regions for that purpose, and game farms breed it for sale.",
+   "key_sha256": "08bae8fa564514b205ba5418f722c006996b33b2012bd976f194c9433e60d398",
+   "note": "Grounds: \"one of the […]\". The line keeps this without adding anything.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "freed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Set free on shooting estates, each year: about 47,000,000 birds",
+   "key_sha256": "71fdf88510158fcf115f1cc9739469ee4e0753549ed310db6a72da0da0e24bda",
+   "note": "Grounds: \"around 47,000,000 pheasants […]\". The hedge is kept as \"about\", and the name matches what the figure counts.",
+   "rests_on": [
+    "wp:British_Isles/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 50 million pheasants that were raised in captivity are let out each summer in the United Kingdom. Since the 1980s that number has grown a great deal.",
+   "key_sha256": "ea3a8cb2660fb585578fbb8c5173ec828b2b39dd4d26a8f8fd032ac733f01cbc",
+   "note": "Grounds: \"In the United […]\". \"Grown a great deal\" is a plain rendering of \"significantly increased\".",
+   "rests_on": [
+    "wp:Cultivation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few of them last a year: most are shot while the hunting season is open.",
+   "key_sha256": "5107d7bff48539e0829f3a0d8c8fb5ba991d254a8638a0d8cfe66b4a36b18ff5",
+   "note": "Grounds: \"Most of these […]\". \"While the hunting season is open\" matches \"during the open season\"; leaving out the dates is no fault.",
+   "rests_on": [
+    "wp:Cultivation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 56–86 cm",
+   "key_sha256": "cb09ea3b9c0663967dcb96319189c2fc6bc1b1156a8bfc2db83f40aba2c06fe5",
+   "note": "Grounds: \"Wingspan ranges from […]\". The number, unit and span match, and the figure is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 0.5–3 kg",
+   "key_sha256": "c26de7a7f4b7bdf6ae61090f497e60bb5f1151c7f947faeb825a0b116e2b664a",
+   "note": "Grounds: \"Body weight can […]\". The span is given as the range of body weight, as the sentence says.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male of one subspecies: 60–89 cm",
+   "key_sha256": "6958a7fd9237866d5f280078c9c20623df4449899cc75b1a843107d0b181a0ec",
+   "note": "Grounds: \"The adult male […] ... is 60–89 cm ... in length\". \"Male of one subspecies\" correctly limits the figure to that subspecies.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "tail-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "His tail alone: nearly 50 cm",
+   "key_sha256": "ca5b58de6842cc73c4a94a0042e21c8ed4eaa577d66c40d8a2e07a2b1bf05b70",
+   "note": "Grounds: the male's tail is \"accounting for almost […]\". \"Nearly 50 cm\" keeps the hedge \"almost\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Female: 50–63 cm",
+   "key_sha256": "720dc406f14813d0d8e08b1d84a4e31932bfc487a69e899884a23f365b070f32",
+   "note": "Grounds: \"The female (hen […] ... measuring 50–63 cm ... long\". The figure is said of the female, as the sentence says.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "tail-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her tail alone: about 20 cm",
+   "key_sha256": "366c48106ea085c21362079474d92ab8f555b504b032604a8fb373404f09835b",
+   "note": "Grounds: \"including a tail […]\". \"About 20 cm\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The body of a male of the subspecies colchicus is barred with chestnut-brown and with either a fiery copper-red or a bright gold, under a sheen of purple and green. His head is a shiny bottle green, with a small crest and a red wattle.",
+   "key_sha256": "d2d9d46ec58c79b4602980e129adab423a7cc16eb40024a998b06e6d545b4489",
+   "note": "The grounds say \"barred bright gold […]\" and \"iridescent bottle green ... small crest and […]\". The line only leaves out the blue/purple hues and the rump.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mottled brown all over and duller in colour: the hen and the young are much less showy than the male.",
+   "key_sha256": "1d7e7ba155ff8f73f8bd0c139b9fc8e12077179be48fd9f929cbebea9c0417b2",
+   "note": "The grounds say \"female (hen) and […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farmland and woodland, scrub and wetlands: pheasants are found in all of them.",
+   "key_sha256": "4d4ff22b7be259d1672ae1be4cdbf839d4e1195b566a920d63774d1a45ee009f",
+   "note": "The grounds say \"found in woodland […]\".",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its natural habitat is grassland with water close by and small clumps of trees. Dry soil or damp soil, it puts up with both.",
+   "key_sha256": "d41c5b4ad6baa1555524b8a33525f8c77c4656a16af307997dac4b6c873bca40",
+   "note": "The grounds say \"In their natural habitat ... grassland near water […]\".",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says pheasants cannot do without water and cover. Trees, it says, they do not strictly need, for in summer they do not always roost in them.",
+   "key_sha256": "094a59984047f7f93a88f6d0f2a118f9f22bf5147dcf0246d259986ab321bc2e",
+   "note": "The 1899 book says \"Water and cover are indispensable, though trees are not absolutely essential, for Pheasants do not constantly roost in them during the summer\". The book and year match.",
+   "rests_on": [
+    "cover"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pheasants eat many kinds of food. From plants they take berries and other fruit, grain, seeds and leaves. Their animal food includes many kinds of small creatures without a backbone, such as earthworms and slugs, grasshoppers, caterpillars and other insects, wireworms, leatherjackets, and the eggs of ants.",
+   "key_sha256": "47b2071333a509f079b718a53c4dd1aea9aa8e3288e9e5fdf194f7a7ed5b5f4b",
+   "note": "The grounds say \"wide variety of […]\" and \"fruit, seeds, grain […]\". They also say \"a wide range […]\". Leaving out mast is no fault.",
+   "rests_on": [
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then a pheasant takes a small animal with a backbone: a lizard, a small bird, a field vole or some other small mammal.",
+   "key_sha256": "e89880306d72313e51ea68ce541861d3fb5cd6e0156ef80fc015e218c0c5f902",
+   "note": "The grounds say \"Small vertebrates like […]\". The line keeps the hedge as \"now and then\".",
+   "rests_on": [
+    "wp:Ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book adds acorns and snails, and says that ants and their larvae are the chief food of the young.",
+   "key_sha256": "a4e8e0fa75ce14be4d9278768b0ec0f383d5442a919ec321a85ec09479ff66bf",
+   "note": "The 1899 book names \"acorns\" and \"snails\" and says \"ants and their larvæ forming the chief sustenance of the young\". The book and year match.",
+   "rests_on": [
+    "food"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks fly after: 12–14 days",
+   "key_sha256": "d9810c2dc006f72ec4566304f7a8e365592ed123e6dc470e3bc4ef9ef4914251",
+   "note": "The grounds say \"flying after 12 […]\".",
+   "rests_on": [
+    "wp:Nesting/p2/s6"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground and nowhere else: a hollow that the hen scrapes out and lines with some grass and dead leaves, often under thick cover or a hedge.",
+   "key_sha256": "0dc9ac4cc2f7072a9e90c384460f72cd414089f53e13653b3870cdc7d5f8b64b",
+   "note": "The grounds say \"nest solely on […]\" and \"Hens scrape a […]\". The hollow \"lined with\" grass and leaves fairly carries the hen lining it.",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding starts in April. The eggs are brown-olive, and it is the hen who sits on them. An 1899 book calls them olive-brown or sometimes pale blue.",
+   "key_sha256": "d1bfc9a4a174f08adf7d8cc90c116d4b717f15f24e4d0311687467704b8c54d7",
+   "note": "The grounds carry each part: \"Breeding beings in April\", \"brown-olive in colour\", \"The hen afterwards […]\", and the 1899 Saunders words \"olive-brown or sometimes a pale blue colour\".",
+   "rests_on": [
+    "wp:Nesting/p2/s1",
+    "wp:Nesting/p2/s3",
+    "wp:Nesting/p2/s4",
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks are off the nest within a few hours of hatching, but for several weeks they keep close to the hen.",
+   "key_sha256": "276f014a02ded1b789e1c7c2ee63f09bf0fc411a59bb8fd0a83c1043574e772d",
+   "note": "This restates \"stay near the […]\".",
+   "rests_on": [
+    "wp:Nesting/p2/s5"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pheasant flies well over a short distance, but it would rather run. When startled it can shoot up all at once, very fast, with a whirring sound of its wings, often calling kok kok kok, which warns other pheasants.",
+   "key_sha256": "6c025bfcb16fff0efa53a07f3801ca620c7a5b046d7c25301bdb5cf62d05a8da",
+   "note": "The grounds say \"able short-distance […]\", \"whirring\" and \"often giving […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Ecology/p4/s1",
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "cruise",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cruising flight: 43–61 km/h",
+   "key_sha256": "70840360662e896b4c9870744ae47a3fb9b88fb4269d716e5c0f5a19866418a5",
+   "note": "The sentence gives \"43–61 km […]\"; number, unit and span match.",
+   "rests_on": [
+    "wp:Ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "chased",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "When chased: up to 90 […]",
+   "key_sha256": "4da5825634b8dc31aebf45b7626f9720d299a3279ef0b2fed453b95ca358d05e",
+   "note": "The sentence gives \"when chased they […]\"; the \"up to\" is kept.",
+   "rests_on": [
+    "wp:Ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says “nearly every country” and has the bird no farther north than the south of Sweden and Norway. Turkey stands for the book’s “Asia Minor” and “Turkey”. The United Kingdom, Greece, Albania and Corsica, which the book also names, lie inside the filled Europe.",
+   "key_sha256": "96ad9730faf48a71031761725367630676dea83c8c614c91d485f4cd8c33d8ce",
+   "note": "The line matches the legend (Europe for \"nearly every country of Europe\", Turkey for \"portions of Asia Minor, Turkey\") and the book's limit \"up to the southern districts of Sweden and Norway\". The UK, Greece, Albania and Corsica are named in the book and lie within Europe.",
+   "rests_on": [
+    "europe",
+    "name",
+    "now"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Asia is the pheasant’s own home, and there it is widespread. It is also native to the far south-east of Europe, in the foothills on the north side of the Caucasus Mountains.",
+   "key_sha256": "12b467922e72adea8146402375f00e3268257be396bab074247a8254f491c92f",
+   "note": "This restates \"native to Asia […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have carried it far beyond that home: to the rest of Europe in Roman times, and to New Zealand, Japan and North America as well. In Japan the attempt has largely failed, and so have most of those south of the equator.",
+   "key_sha256": "cdff66cd53ed48edcba88fc2788b71156dcdc1b4e9c8bdf9206d48650e68ebcd",
+   "note": "The grounds say \"introduced to Europe […]\", give Europe \"apart from […], and say \"The introduction ... to Japan has […]\" and \"Introductions in the […]\"; the hedges are kept.",
+   "rests_on": [
+    "wp:Introduced_populations/p1/s1",
+    "wp:Introduced_populations/p1/s3",
+    "wp:lead/p4/s3",
+    "wp:lead/p4/s4",
+    "wp:Introduced_populations/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America people began to release pheasants in 1773; the first big success came in 1881, in a valley of Oregon. Today the bird is well established across much of the Plains states, the Midwest and the states of the Rocky Mountains, and in Canada and Mexico as well.",
+   "key_sha256": "b27878e6cd69b4cf157f2303bd4fd34edbb63e15786848703f86cb42c882042e",
+   "note": "The grounds give \"beginning in 1773\", \"first large-scale […]\" and \"well established throughout […]\".",
+   "rests_on": [
+    "wp:North_America/p1/s1",
+    "wp:North_America/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States pheasants are in no danger, yet for 30 years their numbers have been going down, mostly in farming country.",
+   "key_sha256": "a8eb03a7709e79dcbadf5332550b25c47db4a22656eb1a870bb9d5fd1e8f4329",
+   "note": "This restates \"not in any […]\".",
+   "rests_on": [
+    "wp:Management_strategies/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many subspecies could disappear, because they breed with birds that people have brought in. Europe’s last black-necked pheasants live on in the Nestos delta in Greece; an estimate of 2012 put them at 100 to 250 birds.",
+   "key_sha256": "e664b3ae2205791aa5a4ba68e7a802df2249a7e77273a7a7c67cf8e869b498da",
+   "note": "\"in danger of […]\" and \"The last black […]\" carry the line, hedges included.",
+   "rests_on": [
+    "wp:Subspecies/p6/s1",
+    "wp:Subspecies/p6/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Native species suffer badly from pheasant farming, which is common and often done intensively.",
+   "key_sha256": "babeb45abc49c6a3fedfe4b1c886b10a980222d333ecbf0b3fd84bf62acf0605",
+   "note": "\"a common practice […]\" matches \"common and often done intensively\" and \"suffer badly\".",
+   "rests_on": [
+    "wp:Cultivation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South Dakota has the ring-necked pheasant for its state bird, although the species does not come from the United States. Only one other state’s bird is not a native either.",
+   "key_sha256": "8d6ca70d4d0dab404d2078b7dcacbd022ee1416c9f63ee4fb9fafe3745d1b6c4",
+   "note": "\"state bird of […]\" carries both sentences.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common for pheasants to lay eggs in the nests of other birds. It has been seen with grey partridges, prairie chickens and several kinds of duck, rail and grouse.",
+   "key_sha256": "05908c14a121884b071499c12061cc471e11c8b1d872f5af30eae25d043e621f",
+   "note": "\"Nest parasitism ... is common […]\" and \"observed in grey […]\". Leaving out turkeys and others is an omission, not a fault.",
+   "rests_on": [
+    "wp:Nesting/p3/s1",
+    "wp:Nesting/p3/s2",
+    "wp:Nesting/p3/s5"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that pheasants, once well on the wing, fly at a tremendous pace and have been seen to cover nearly four miles without a stop. It adds that they swim quite easily too.",
+   "key_sha256": "a058211a0ae2e2a2f6f12db0a934e1c8c58bea97b48a2b5b9917cc39e023e59a",
+   "note": "Saunders 1899: \"When well on the wing their pace is tremendous, and they have been seen to fly nearly four miles at a stretch; they also swim with considerable facility.\" Kind of source and year are right.",
+   "rests_on": [
+    "flight"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Phasianus is Latin for pheasant; colchicus, also Latin, means “of Colchis”. Colchis lay in the west of today’s Georgia, on the Black Sea; in that country Europeans came to know pheasants.",
+   "key_sha256": "af9add2119926cc57c5999d8016f1081adc68bb316f44173ae35e2b434f9cd11",
+   "note": "\"Latin phasianus 'pheasant'\", \"colchicus is Latin […]\" and \"referring to the […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy_and_systematics/p2/s5"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe, where no relative of it occurs, people simply say “the pheasant”; an 1899 book heads its account so. In North America the whole species is called the ring-necked pheasant, a name that also covers the subspecies with a white ring round the neck.",
+   "key_sha256": "4b9836e1096e992d844ca9ce0de28ebdffe319b2c26544d5e2cb29313f940d5e",
+   "note": "\"mainly in places […]\", Saunders 1899 heading \"THE PHEASANT\", and \"Ring-necked pheasant […]\".",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the species in 1758, under the scientific name it still bears. To tell it from every other species he knew, a few words were enough: a red pheasant with a blue head.",
+   "key_sha256": "12de29dd21f9b9fd3ad769302658726b111fd16dd16583bb8dace4f62b529c6c",
+   "note": "\"first scientifically described […] ... 1758 ... Systema Naturae under […]\" and \"distinct enough from […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In China the bird is so familiar that people usually just say “mountain chicken”, a Chinese word for any pheasant.",
+   "key_sha256": "2c6da8f2ab79c4ef6b04605e0576d0cfa7e8c4685dc38157d96fe0950a8ccaab",
+   "note": "\"such a familiar […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s4"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each length counts the tail in. The male measured is of the subspecies named colchicus, like the species.",
+   "key_sha256": "84f1148dbeb288381caf33db52f8c9c48d0b354df9ac3a62c97eabc651300bd6",
+   "note": "Male \"60–89 cm in length with […] of the total length\" and female \"50–63 cm long including a […]\" both include the tail. The male is of \"the nominate […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are an 1899 book’s.",
+   "key_sha256": "59c6b6d15e2b225b61c1af2169a3d7e3e2cb66b347f968507c628e34aa2b48f2",
+   "note": "Saunders 1899 lists \"grain, berries ... injurious insects\", so all three words are the book's. The reader judged the beetle picture a \"stand-in\" for insects.",
+   "rests_on": [
+    "food",
+    "food",
+    "food"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “up to the southern districts of Sweden and Norway”, and the map does not draw it: a limit (“up to”): the book says how far north in Europe the bird is met with.",
+   "key_sha256": "6f9ac020cf3fd062bd55e2e6340f0f259d4f7baa3f70ca8676be8b03b5454e24",
+   "note": "\"met with in nearly every country of Europe, up to the southern districts of Sweden and Norway\" is a northern limit of where the bird is met with in Europe.",
+   "rests_on": [
+    "europe"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the banks of the Colchian Phasis—the modern Rion”, and the map does not draw it: a river; the book names no land there.",
+   "key_sha256": "4ab7e32ee8656495cceb65863d65679c896f02a46721da1808b1dfb65d66424d",
+   "note": "\"the banks of the Colchian Phasis—the modern Rion\" names a river. \"Colchian\" is only an adjective for an ancient land, not an area the map could fill.",
+   "rests_on": [
+    "name"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Roumelia”, and the map does not draw it: an old name of a region in the south-east of Europe, not the name of one land; it lies inside Europe, which is filled.",
+   "key_sha256": "47bdb87b3f1b347b0a69fb566da3710b0bf52bedf0a19625ca3213eb6a64b8c9",
+   "note": "The book lists \"Roumelia\" among regions it inhabits. The grounds do not themselves say it is an old regional name inside Europe, but that does not go against them. Europe is filled per the map's rule.",
+   "rests_on": [
+    "name"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “along the southern shores of the Caspian about as far as Astrabad”, and the map does not draw it: a stretch of the shore of a sea, with a limit (“about as far as”); the book names no land there.",
+   "key_sha256": "a2766b340bb039b23918bcf0b9d3c1e5931934e8889d893fa53f1ca83561061d",
+   "note": "\"along the southern shores of the Caspian about as far as Astrabad\" is a shore stretch with a hedged limit; Astrabad is a town, not a land of the map.",
+   "rests_on": [
+    "east"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the various species which inhabit Afghanistan, Turkestan, Mongolia, and China”, and the map does not draw it: the book places other species of pheasant in these lands, and says a desert cuts this bird off from them.",
+   "key_sha256": "e7f84d51cfd3600d68276cd9cae59e76db3d2fe2dc580c33c8a5bab80c8d2d1f",
+   "note": "\"a desert cuts it off from the various species which inhabit Afghanistan, Turkestan, Mongolia, and China\" places other species in those lands, as the line says.",
+   "rests_on": [
+    "east"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “some of the Outer Hebrides”, and the map does not draw it: a group of small islands off Scotland; they lie inside Europe, which is filled.",
+   "key_sha256": "b352391313845d007f73f57b27396f1ff76243265083a41094e66ba476e4b727",
+   "note": "\"acclimatized in some of the Outer Hebrides\" names a group of islands, which is not a ground for a fill. Europe is filled.",
+   "rests_on": [
+    "now"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and Turkey are filled from a book of 1899, which took the pheasants of China for other species. China, Taiwan and five states of the United States are added for sentences of Wikipedia’s. The rest of Asia, where the first line below has the bird widespread, is left plain; so are Japan, New Zealand, Canada, Mexico and every other state of the United States.",
+   "key_sha256": "a064a1955e3c6b239a11ef70d1112b80cd5a92e2082634f8a4f063e657db505e",
+   "note": "The map's Lives list (Europe, Turkey, PRC, Taiwan, Colorado, Idaho, Montana, Wyoming, South Dakota) matches the line. The book sets China's birds apart as \"various species\", and \"native to Asia […]\" is the first line below.",
+   "rests_on": [
+    "europe",
+    "name",
+    "east",
+    "wp:Taxonomy_and_systematics/p3/s4",
+    "wp:Distribution/p1/s1",
+    "wp:North_America/p1/s3",
+    "wp:North_America/p2/s4",
+    "wp:lead/p2/s1",
+    "wp:Introduced_populations/p1/s1",
+    "wp:Introduced_populations/p1/s3",
+    "wp:lead/p4/s3",
+    "wp:lead/p4/s4",
+    "wp:Introduced_populations/p2/s2",
+    "wp:North_America/p1/s1",
+    "wp:North_America/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “it is met with in nearly every country of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4dbc4f69208f7e3c18056057fdaabe1694b21fd1c8313eb6cd22054618b7a9c2",
+   "note": "\"it is met with in nearly every country of Europe\" names Europe and says the bird is found there (Lives). Under the rule it is no fault that \"nearly\" and \"up to the southern districts of Sweden and Norway\" mean only part of the area.",
+   "rests_on": [
+    "europe"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it inhabits portions of Asia Minor, Turkey”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2cbc4dc96088404ca09e57c725b008d5934302f2ab7621f2cb6fb42602955826",
+   "note": "\"it inhabits portions of Asia Minor, Turkey\": Asia Minor is an older name for most of the modern area, and the book says the bird inhabits it. \"Portions\" means only part, which is no fault under the rule. In 1899 \"Turkey\" may have meant European Turkey.",
+   "rests_on": [
+    "name"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” is filled and listed under “Lives”, for these words of Wikipedia’s: “China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e0de6e8ef61b7cee78117547e4ecbf329041b0b51019f11ee94add8ee8fb300b",
+   "note": "The sentence calls P. colchicus \"such a familiar […]\", with no hedge, which names China as a land where the bird lives.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s4"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Taiwan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Taiwan”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4bd10b1ff700b7b2c22dc35a80fd96a66e3b988ad2d9b3fe5a3d69d645698fdc",
+   "note": "Taiwan closes the list of the bird's native range: \"their original range extending ... to ... Mainland China, and Taiwan\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Colorado”, “Idaho”, “Montana” and “Wyoming” are filled and listed under “Lives”, for these words of Wikipedia’s: “Colorado, Idaho, Montana, Wyoming”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3eade265c8fe37c5ebb6264dd7f78216ecbac62f9ac39f20594f4a8602e34edf",
+   "note": "\"Pheasants have become […].)\" names these states as lands where the bird lives. \"Much of\" means part of the area, which the rule lets fill the whole state.",
+   "rests_on": [
+    "wp:North_America/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “South Dakota” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Dakota”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9ac1538eb028679b9ab41e047323b178ada644d0acbd6065f687d24696867616",
+   "note": "The sentence speaks only of hunting: \"South Dakota alone […] harvest implies the birds are there, but the sentence never names South Dakota as a place where the bird lives.",
+   "rests_on": [
+    "wp:North_America/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d645ed067417d238a4c37beada474b2bb090ad60ec0a548f27c97529664c63a0",
+   "note": "The sentence is about control measures such as mowing, organised hunts and trapping. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Management_strategies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunted around the world",
+   "key_sha256": "58d99edc54584f9860bc33195bc3d54b0b13cd63de9dcc20e265caad9854d1ad",
+   "note": "The grounds say it is \"one of […]\" and \"introduced for that […]\", which carries \"Hunted around the world\".",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:British_Isles/p2/s3",
+    "wp:Cultivation/p2/s1",
+    "wp:Cultivation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book, average of an old cock:",
+   "key_sha256": "f203cfc1fa4ac82db5b9f1637c7dc7f3080891a484ec72a3240fde6300d3663e",
+   "note": "Saunders's book of 1899 says \"The average weight of an old cock-bird is from 3–3½ lbs.\", so both the year and \"average of an old cock\" match.",
+   "rests_on": [
+    "weight"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "081776c694ac43c6960cf718b8891f4e70699ec4442b274bdd682b38aac74960",
+   "note": "Everything under the title is size (length, wingspan, weight, tail) or look (plumage, head, the hen's dull mottled brown), so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "weight",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "a07fd556600aed85e95ba9c7b50807ed668b4e0bcba856899ad45e401e793b12",
+   "note": "The ground says hens \"lay a clutch […]\", which is what the name \"Eggs in a clutch\" stands over.",
+   "rests_on": [
+    "wp:Nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "de6b5d6a901eb95322c9b65164b485a53838bdbedae2277db6631354088a6d41",
+   "note": "The quotation \"From 10–14 eggs\" comes from Saunders's book of 1899, so \"An 1899 book says\" names the right kind of source and year.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "760ebd96198cee79ac645206bc8855a44cba7ac7d4db2f2bb7f12bb359f4a2d8",
+   "note": "The ground says \"The hen afterwards […].\" \"Days the eggs are sat on\" is a plain name for that incubation period.",
+   "rests_on": [
+    "wp:Nesting/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and flight",
+   "key_sha256": "4405bfeb339ac85d9fdf173b88162b27714bc7927bb455972083bc8260dade70",
+   "note": "What stands under the title is about flight (\"short-distance fliers\", flight speeds) and behaviour (\"they prefer to run\", \"kok kok kok […]\"), so the title claims nothing more.",
+   "rests_on": [
+    "wp:Ecology/p4/s1",
+    "wp:Ecology/p4/s2",
+    "wp:Ecology/p4/s3",
+    "wp:Ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says “nearly every country” and has the bird no farther north than the south of Sweden and Norway. Turkey stands for the book’s “Asia Minor” and “Turkey”. The United Kingdom, Greece, Albania and Corsica, which the book also names, lie inside the filled Europe.",
+   "key_sha256": "55e16105ad879ed6f9e381fb4513dd7eb999d0b1c12a0f583d2ba3a3447c7e32",
+   "note": "The book says “nearly every country of Europe, up to the southern districts of Sweden and Norway” and “portions of Asia Minor, Turkey, Greece, Albania … Corsica”. It names the United Kingdom on p. 499, and the legend shows Europe and Turkey filled under Lives, so the line describes the map and the book correctly.",
+   "rests_on": [
+    "europe",
+    "name",
+    "now"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe and Turkey are filled from a book of 1899, which took the pheasants of China for other species. China, Taiwan and four states of the United States are added for sentences of Wikipedia’s. The rest of Asia, where the first line below has the bird widespread, is left plain; so are Japan, New Zealand, Canada, Mexico and every other state of the United States.",
+   "key_sha256": "001f9147a128de5ff6834fad79d6fa9109b20f3c00defb0718c928e99364ab52",
+   "note": "The map lists Lives: Europe and Turkey from the 1899 book, and China, Taiwan, Colorado, Idaho, Montana and Wyoming from Wikipedia. The book's “a desert cuts it off from the various species which inhabit … China” carries “took the pheasants of China for other species”, and the map fills no other part of Asia, nor Japan, New Zealand, Canada, Mexico or any other US state.",
+   "rests_on": [
+    "europe",
+    "name",
+    "east",
+    "wp:Taxonomy_and_systematics/p3/s4",
+    "wp:Distribution/p1/s1",
+    "wp:North_America/p1/s3",
+    "wp:lead/p2/s1",
+    "wp:Introduced_populations/p1/s1",
+    "wp:Introduced_populations/p1/s3",
+    "wp:lead/p4/s3",
+    "wp:lead/p4/s4",
+    "wp:Introduced_populations/p2/s2",
+    "wp:North_America/p1/s1",
+    "wp:North_America/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Pheasants raised in captivity are let out each summer in the United Kingdom. Since the 1980s their number has grown a great deal.",
+   "key_sha256": "8d7a94353a08f754bca6bb188f23d6e856d47017801d7da57447e10567a1a19e",
+   "note": "The source says \"reared in captivity […]\" in the UK, \"a number which […]\". The line leaves out the 50 million figure, which is allowed.",
+   "rests_on": [
+    "wp:Cultivation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "The nest is on the ground: a hollow that the hen scrapes out and lines with some grass and dead leaves, often under thick cover or a hedge.",
+   "key_sha256": "f7d3a469a9ab9350965cde36761e397c068b4b92b9127fa7cebcbb0289847c99",
+   "note": "Grounded in \"nest solely on […]\" and \"Hens scrape a […]\". \"Often\" keeps the hedge \"frequently\".",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phasianus colchicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "641",
+   "verdict": "true",
+   "line": "Hunted around the world",
+   "key_sha256": "8898e87acc25e389e0fd00fabfdc4e641f880160c6ec53f11959b51033f08501",
+   "note": "The title rests on \"one of the […] the release figures beneath it. It claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:British_Isles/p2/s3",
+    "wp:Cultivation/p2/s1",
+    "wp:Cultivation/p2/s2"
+   ]
+  }
+ ]
+}

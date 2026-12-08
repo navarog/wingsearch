@@ -1,0 +1,65 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals as given. Second line in capitals and small capitals (large M); Linnæus has the æ ligature.",
+   "words": "THE BLUE-HEADED WAGTAIL. Motacilla flava, Linnæus."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "As a rule, however, the Blue-headed Wagtail can hardly be considered as more than an irregular visitor on migration; generally in spring, but not unfrequently in autumn."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "Færoes has the æ ligature in the print, as given.",
+   "words": "The Blue-headed Wagtail has wandered to the Færoes; and I have examined a specimen in the British Museum obtained by Gould in summer as far north in Norway as the Dovrefjeld."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Southward, it is found throughout Europe; breeding in the west down to the shores of the Mediterranean, where it is partially resident, and pushing its migrations in winter to the south of Africa."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Eastward, it is found across Asia to the Pacific; and also in Alaska, where it breeds up to 64° N. lat."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Breeding commences in the latter half of May; the nest being placed on the ground among herbage in meadows and corn-fields."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Both decimals open with a raised point and no nought (·78 and ·56), as given.",
+   "words": "It is composed of fine roots, grass and moss, lined with horsehair and a few feathers; the 4–6 eggs being yellowish-white, clouded with pale brown, and sometimes scrolled with black at the larger end: measurements ·78 by ·56 in."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "larvæ has the æ ligature; single curly quotes round Kuh-stelze. with the full stop inside, as given.",
+   "words": "The food consists of insects and their larvæ; and the bird is very partial to small flies, in pursuit of which it may be seen strutting and fluttering within a few inches of the muzzles of grazing horses or cattle; whence the German name ‘Kuh-stelze.’"
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "The call-note is a shrill chit-up."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 3·2, as given.",
+   "words": "wing 3·2 in."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Raised point in 6·3, as given. The print goes on with a semicolon after 'in.'; that lies after the last word given.",
+   "words": "Length 6·3 in."
+  },
+  "vari1-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after species; that lies after the last word given.",
+   "words": "This Wagtail runs to varieties which are, in the opinion of some ornithologists, entitled to take rank as species"
+  },
+  "gould-1": {
+   "same": true,
+   "note": "Print agrees word for word. 'Wagtail' is divided 'Wag-' / 'tail' at the end of the first line (one word); the year is set in old-style figures 1832; the words given end at 'islands', after which the print goes on with ' ; two years later Doubleday shot an' (not compared).",
+   "words": "In 1832 it was pointed out by Gould that the Blue-headed Wagtail of the Continent was distinct from the Yellow Wagtail, which is a regular visitor to our islands"
+  }
+ }
+}

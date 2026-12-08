@@ -1,0 +1,14 @@
+{
+ "bird": "Mniotilta varia",
+ "readings": [
+  {
+   "icon": "delapouite/caterpillar",
+   "word": "lepidopteran larvae",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a caterpillar seen from the side, crawling with its middle arched up in a hump: a body of many ringed segments, small stubby feet at both ends, a rounded head (could also be: a worm, grub or centipede; caterpillar is likelier because of the humped looping walk and the stubby feet)",
+   "verdict": "fits",
+   "note": "The picture shows a looping caterpillar, and caterpillars are the larvae of butterflies and moths, which is what the words name.",
+   "round": "icons-701"
+  }
+ ]
+}

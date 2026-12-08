@@ -1,0 +1,1217 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Spatula clypeata",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This common, widespread duck cannot be mistaken in the Northern Hemisphere: its bill is big and shaped like a spatula.",
+   "key_sha256": "966aa710b6ae1f6102133b25bc151b21acdeac022033e8daf90953b8431696e1",
+   "note": "The grounds say 'a common and […]' and 'unmistakable in the […]'. The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "bill2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is wide and flat. Along its edge sit lamellae: small parts shaped like combs, which work like sieves. They let the duck skim crustaceans and plankton off the top of the water.",
+   "key_sha256": "740d2f2c6d11a6d4184d5890f89eb43183ad7a3b3af05bb27c03429dd4c16bdb",
+   "note": "The line rewords 'wide, flat bill… lamellae – small, comb […]' and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "bill3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To feed, it dabbles for plant food. Often it swings its bill from one side to the other and strains food out of the water with it.",
+   "key_sha256": "afa5b0426de9705cc5fd3dd073348ae1c92cff9952313f6907fcd91bd415e761",
+   "note": "'feed by dabbling […]'. The line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "bill4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In shovelers the sieve is more specialised, and that puts them ahead of other dabbling ducks: through most of the year they need not compete with them for food.",
+   "key_sha256": "66d76ae3aa762027e87916aea81d7797059facb6559660eb1f1ca9627bd3d1c7",
+   "note": "'This adaptation, which […]'. The line keeps 'most of the year'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 44–52 cm",
+   "key_sha256": "d36fa7f3804293e0835a4b21147250f767c0304660f0ecc38eb93773ebe16b36",
+   "note": "'They are 44 […]… long'. The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 70–84 cm",
+   "key_sha256": "5408be811df54d64e564cad6285c6f8e211d8ecd494d9dedab1c618452426f8b",
+   "note": "'a wingspan of […]'. The figure is the wingspan, as the line's name says.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 500–800 g",
+   "key_sha256": "cb515d2f8388f8a35e645b457576d50fe74e9cc141296b29bcbda8c54647eba5",
+   "note": "'a weight of […]'. The line gives the sentence's main span and leaves out the rare extremes (300 g, 1,000 g), which is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding drake, the male, has a dark green head with a sheen; in poor light or from far off it looks black. His breast is white, his belly and flanks are chestnut, and his bill is very dark grey or black.",
+   "key_sha256": "5c7b8cf0e0f1a8f9bb22876c6eb1ea0bf62d03b2f9ebaed2d7d9c5cba33e3e68",
+   "note": "'iridescent, dark green head… appears black at […]'. The line leaves out only the mallard comparison.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is mottled brown and dull, with plumage like a female mallard’s. Her long, broad bill easily tells her apart.",
+   "key_sha256": "9379d0e5471ac11b064704c9b63e03ddd1c9e2fb0c73ca35b147abeb2008f19d",
+   "note": "'a dull, mottled brown… plumage similar to […]'. The line matches and leaves out only the bill colours.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open wetlands are its home: wet grasslands, for example, or marshes with some plants rising out of the water.",
+   "key_sha256": "65a5947ed9f349dd4dfb07454b3704f5e7cb70fc40cdc8c20550f84d93c23353",
+   "note": "'a bird of […]'. 'For example' keeps the sense of 'such as'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its favourite places are marshes with a muddy bottom that are rich in invertebrates, animals without a backbone.",
+   "key_sha256": "501cb7b33d4d1a604f0ae23acaf3e8e11daeec0d49ae587ccfe54fbd82ecca12",
+   "note": "'mud-bottomed marshes […]' carries 'favourite places are marshes with a muddy bottom that are rich in invertebrates'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It uses its highly specialised bill to look for water animals without a backbone (aquatic invertebrates), and it dabbles for plant food.",
+   "key_sha256": "537cf458a49f6a074dad723af1da4a4965871eaccd8dc69296b37276da5df6b7",
+   "note": "'use their highly […]' and 'feed by dabbling […]' carry the line. Leaving out the 'often' that goes with the side-to-side swinging is no fault.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book lists its food: grasses, worms, slugs, snails, water insects and other insects, and small crustaceans.",
+   "key_sha256": "a2cb197163159c21c5cfb37334f73101b9c0fc7e4ca1dbf441e469e21c67687b",
+   "note": "Saunders 1899 lists 'grasses, worms, slugs, snails, aquatic and other insects, and small crustaceans', and the ground gives the year 1899.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: about 9 eggs",
+   "key_sha256": "467d1f745273c28d61c81d7c84aec966574b5c1ffb60dc3b294fd429b1b46155",
+   "note": "The sentence says 'Hens typically lay […]'. The figure keeps 'about' but drops the hedge 'typically'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: 4.6–5.7 cm",
+   "key_sha256": "ff910a087c270de19c12204453e82a398408089b8322ce55f1a92f6a8d04e5b7",
+   "note": "'The eggs measure […] ... in length' matches the figure, its unit and its name.",
+   "rests_on": [
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "egg-wid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s width: 3.3–3.9 cm",
+   "key_sha256": "a1f1d9438a9d495e1627365f50dbcea29c6397e52e604b17e0728b1da9e0e848",
+   "note": "'3.3–3.9 cm ... in width' matches the figure, its unit and its name.",
+   "rests_on": [
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest: a shallow dip in the ground, which the bird lines with plants and down. For nesting it prefers grassy places at a distance from open water.",
+   "key_sha256": "3642169530da40d08a7b76241755a71c7400d6ff8c2e0040ae7365546335c29e",
+   "note": "'shallow depression in […]' and 'prefers to nest […]' carry the line.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: usually on dry ground, made of fine grass, with a lining of down the female plucks from her own body once she has begun to sit. The eggs are pale greenish-buff.",
+   "key_sha256": "76e6768436b5699ea0421350c6538b65fb9939ff9171168994e5ee70cad91267",
+   "note": "Saunders 1899 says 'usually on dry ground', 'made of fine grass', 'lining of down plucked by the female from her body after she begins to sit' and 'pale greenish-buff'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "nest5",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Drakes are very territorial in the breeding season. They defend their territories and their mates against rival males.",
+   "key_sha256": "30ee26606aff5bc5f3565489e3b6ac3ed5f58acf172d6209c67e051822da5c20",
+   "note": "'Drakes are very […]' matches the line.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Away from the breeding season it is less sociable than some of the dabbling ducks: its flocks tend to be small.",
+   "key_sha256": "2a4c85f31150d2408ea06522985385b0f68c1fdc00a34d035421b02a161547d4",
+   "note": "'less gregarious than […]' carries the line, and the hedges 'some' and 'tends' are kept.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s3"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a fairly quiet bird. The male gives a clunking call; the female’s quack is like a mallard’s.",
+   "key_sha256": "e683974ab9bceabb6c6be7ac1d4e0c3d976ef75e18e2f89be219295c0f92fb87",
+   "note": "Matches \"This is a […]\" and \"The male has […].\"",
+   "rests_on": [
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes its note at pairing time as “took, took” and calls the bird comparatively silent at other times.",
+   "key_sha256": "78dab9a21187fab72ee295434cb0a202a2c681977188b1a56629c1f33ffe5faf",
+   "note": "The 1899 Saunders manual says \"The note in pairing-time may be syllabled as took, took; otherwise the bird is comparatively silent.\" The \"may\" concerns only how the sound is spelled, so \"writes\" loses nothing about the bird.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "England, Wales, Scotland and Asia are each filled whole. The book says less: it names counties, calls the bird almost unknown in the Outer islands of Scotland, and places it in Asia “south of 68°”.",
+   "key_sha256": "ed3dceecf966e2527354ccdf9da6bed2f6b21e36911aca79461b0399f55d0c48",
+   "note": "The legend fills England, Wales, Scotland and Asia whole. The book does name counties (Norfolk, Lincolnshire, Kirkcudbrightshire and others), says \"almost unknown in the Outer islands\" and \"Across Asia south of 68°\", so the line describes the gap correctly.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Large parts of Eurasia are breeding country for it. So are the west of North America and, in the United States, the country around the Great Lakes.",
+   "key_sha256": "9dc04c1d29ea587d04d54d788b9f471362d601516a536223f5455f56a0634610",
+   "note": "Matches \"breeds in large […].\"",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Winter finds it in the south and west of Europe, in the Caribbean and Central America, in the north of South America, on the Indian subcontinent, in Southeast Asia, Japan and the Malay Archipelago.",
+   "key_sha256": "09f782402a0458a9793f1568a96a373187d22b32634cb6b2e609a0a09b1b5018",
+   "note": "Every area the line names stands in one of the two sentences (\"western and southern Europe … Malay Archipelago, Japan\" and \"Southeast Asia, Central America\"). Leaving out \"and other areas\" is an omission, not an addition.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates strongly, and mostly winters to the south of where it breeds.",
+   "key_sha256": "4ddee812cc0071ba35c8b108dba77cd8887fbac5b6c063bfa3874f53ef10dfe8",
+   "note": "Matches \"strongly migratory and […]\"; the hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the ducks of North America only the mallard and the blue-winged teal are more numerous overall.",
+   "key_sha256": "8a475b9fc45c90393cd9b7a7e69b4db23c2678e09ac7ecf2ad760042c3032430",
+   "note": "Restates \"second only to […]\" among North American ducks.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s4"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since the 1960s their numbers have been healthy, and in recent years they have grown, to over 5 million birds (2015). The most likely reason: good conditions where the birds breed, migrate and winter.",
+   "key_sha256": "6dc9fb3eedb993cf85f33ba7e8be06d6ef5f2b1aa197dfba070b128d42be0452",
+   "note": "Keeps \"healthy since the […])\" and the hedge \"most likely\" for the habitat reason.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s5"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "gbpairs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Great Britain’s breeding pairs: about 1,300–1,450 pairs",
+   "key_sha256": "1a7e861277cf9af8d6fcfe07e6f2532473a29ac2540e24d7fe1adee710ba1dec",
+   "note": "\"around 1,300-1,450 […]\" in Great Britain; the number, the unit and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s4"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book on British birds says that ever more shovelers stayed to breed once the Act for the Preservation of Wild Fowl had passed in 1876.",
+   "key_sha256": "b530ef19244020858ce188813aa8e3af73aa6ef9c451197bb57c6777734f62d0",
+   "note": "The 1899 book says \"since the Act for the Preservation of Wild Fowl was passed in 1876 increasing numbers have remained to breed with us.\"",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shovelers that winter on the Indian subcontinent cross the Himalayas, a hard journey. Often they stop to rest in wetlands a little south of the mountains, then fly on south to warmer lands.",
+   "key_sha256": "4311df2287f882454cd06206498d6fd1ccbc10a713ede809ce7e3e92573a726e",
+   "note": "The source says \"often taking a […]\". The line keeps \"often\", and \"a little south\" is a plain rendering of \"just south\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Drakes court with elaborate displays, in the air as well as on the water. Not uncommonly, a single hen may have a dozen males or more chasing her.",
+   "key_sha256": "dd60dac93e88870b0a0606c1128e708cc142a3a6bd2b3af142a6b5b3874db4b0",
+   "note": "The source says \"both on the […] may pursue a single hen\". The line keeps both the hedge and the \"may\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s6"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season the drake wears a plumage called eclipse and looks like the female, but he keeps his pale blue forewing.",
+   "key_sha256": "235e15b8c160dc22c4c96f969fb94073c3659f7d2ca71fa4109362278439e881",
+   "note": "The source says \"In nonbreeding eclipse […]\". \"Outside the breeding season\" fairly renders \"nonbreeding\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name comes from its bill. Where no related species occurs, it is often just called the shoveler.",
+   "key_sha256": "d7c23c73cb42212a91aece2bf4e2f2e83e81ecaf6e3bdc6535ceebd99fcbcebc",
+   "note": "The source has \"bills (from which […])\" and \"often known simply […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, first described it formally in 1758 and named it Anas clypeata.",
+   "key_sha256": "8dc1705dbfc19243fa4469ef136cbbe968e79a98ae69632796b6d9e45be1afdd",
+   "note": "The source says \"first formally described […]\" and \"introduced the binomial […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was later moved to the genus Spatula: in Latin that word means a spoon, or a spatula. The word clypeata comes from the Latin for “shield-bearing”.",
+   "key_sha256": "397d1d944bdb933b6b2295efd96bb6c086ff9c2bb878adb9f57324e5b8383223",
+   "note": "The source has \"moved to the […]'\" and \"Latin clypeata, 'shield-bearing'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Shoveler” and says the bird is sometimes called the “Spoon-bill” or “Broad-bill”.",
+   "key_sha256": "99b72b21bfb71094d346b86f1b9d5cc0dfb9576166acb2b0724787d62d677f6e",
+   "note": "Saunders, An Illustrated Manual of British Birds (1899), heads the account \"THE SHOVELER\" and says \"sometimes called the 'Spoon-bill' or 'Broad-bill'\".",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. A shrimp is shown for “small crustaceans”. Both are an 1899 book’s words.",
+   "key_sha256": "e4b460493d6603f7dc2c2bc2047f651dbb6fe80a5eb2c4ef3ff817ccd0c0a93a",
+   "note": "Both words are in the 1899 book: \"aquatic and other insects, and small crustaceans\". The pictures are delapouite/flying-beetle, seen as a scarab beetle (a stand-in), and delapouite/shrimp. The shrimp picture was not read, so only its file name supports the claim that a shrimp is shown.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “from Denmark, the Baltic, and even Archangel south-ward, it nests down to the African side of the Mediterranean”, and the map does not draw it: limits (“from … south-ward … down to”): the book says where its nesting range begins and how far south it reaches, not that it fills those lands.",
+   "key_sha256": "85dedb9ccb83e60127747b963ffda774b3d628e469ed0f956fbcefadc071a4db",
+   "note": "The book says \"from Denmark, the Baltic, and even Archangel south-ward, it nests down to\", which can be read as saying it does nest in Denmark. The note's claim that the book only gives limits and does not say the bird nests in those lands is arguable.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Nubia; it is even said to be resident in the elevated regions of Abyssinia; and its migrations extend to Cape Colony”, and the map does not draw it: Nubia is no area of the map’s set; of Abyssinia the book only passes on what is said (“it is even said”); and Cape Colony is a limit (“its migrations extend to”).",
+   "key_sha256": "ff0fec9871a1ded4487991eec752dfcd6d45bb99ba0b77c7d59cca8aed668a07",
+   "note": "The book says \"it is even said to be resident in the elevated regions of Abyssinia\" (a hearsay hedge) and \"its migrations extend to Cape Colony\" (a limit). That Nubia is outside the map's set cannot be checked, because the set is not among the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Malay Archipelago”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "bdcab6be2c8c0aa836c5668600d25a3ea290d4745fc61b7c92c2951d8381d3c1",
+   "note": "The book's words are \"visiting ... the Malay Archipelago\". That names a region and not one area of the map's set, so leaving it undrawn is right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in America this widely-distributed species breeds from Alaska to Texas, wintering as far south as Panamá”, and the map does not draw it: “America” is no one area of the map’s set; Alaska and Texas are the two ends of a stretch (“from … to”), and Panamá is a limit (“as far south as”).",
+   "key_sha256": "4d6990f7d08eedd7e096d9fcf9000d0c63cc18608d56044720dfa8db1c674e49",
+   "note": "The book has \"breeds from Alaska to Texas\", a stretch with its two ends, and \"wintering as far south as Panamá\", a limit. \"America\" is not one area of the set.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. Australia, which the book has the bird visit, is left plain: a sentence of Wikipedia’s calls it a rare vagrant there. The lines below name more land than is drawn: the rest of western North America, northern South America, and of Europe all but Great Britain, Ireland and the south.",
+   "key_sha256": "d623dc2e0245340afaddc2348e42990d0f216ebb705a06ed4c7c73303bee8c9e",
+   "note": "The note says Australia \"is left plain\" because Wikipedia has \"It is a […]\". But the map's own words list Australia under \"Winters\" as well as under \"Not here\", so it is unclear whether Australia is plain.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2",
+    "range2",
+    "range1",
+    "wp:Habitat_and_distribution/p2/s5",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “rarer in Wales, and on the west side of England”. The legend’s word rests on: “It nests regularly”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "72a217e623467f9d32fb7bafbf468f2b5ebf40b3cf438c09acb649de14c33f39",
+   "note": "The sentence is about nesting: \"It nests regularly in some parts of Norfolk and Lincolnshire...\". It names \"the west side of England\" where \"a few pairs inhabit\". Breeding in part of England fills the whole area under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “rarer in Wales, and on the west side of England”. The legend’s word rests on: “It nests regularly”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7792054eeb091fdb37385c8fe3c9639a8ea36823f483c340f97b3b9e13eaf2f8",
+   "note": "\"It nests regularly\" is said of Norfolk and Lincolnshire, not Wales. \"Though rarer in Wales\" does not plainly say the bird nests in Wales, so it is unclear whether the words carry \"Breeds\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scotland it nests”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f80558f4a659813cc60e89e9a68efa8019de03b1c3d2c372b5f6ecb452e45b97",
+   "note": "The book says \"In Scotland it nests in Kirkcudbrightshire, Roxburgh...\". This names Scotland as breeding ground, though only for parts of it.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “Across Asia south of 68° it is found”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "be700810a36461bdcb0ae9e2064a90f93b364e133f742388bb85ebdc9a220b8f",
+   "note": "The book says \"Across Asia south of 68° it is found in suitable localities\". This says the bird is found in Asia, though only in the part south of 68°, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d361e1ac70539bc162e6f1bdf34dc8b7a55a06bcf0386a5795d78cf22c759891",
+   "note": "The book says \"visiting India ... during cold weather\". This names India as a place the bird stays in winter.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d7aff6c16807e29fb47da3bd0361453848e7e7c0f7ff6caf9d825612f7f3c9da",
+   "note": "The book says \"visiting ... China ... during cold weather\". China is a shorter name for the People's Republic of China, and the words say the bird is there in winter.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ec46723a267912f9ef1fa68b6b7908744b57331eb0c247e2813e3f303c82d3be",
+   "note": "The book says \"visiting ... Japan ... during cold weather\". This names Japan as a place the bird stays in winter.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9f728fa91dbf51c3cd2c85c358a3126837ca156f835fbd5779af71999746f669",
+   "note": "The 1899 book says the bird is found in Asia, \"visiting ... Australia ... during cold weather\". That names Australia as a place it spends the cold season, which carries \"Winters\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kiribati” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5435551a119a2790391bce366b1c98220b85b4239d4b4dc6fed23c815c4fa398",
+   "note": "\"even the Gilbert Islands during cold weather\" names an older name for part of Kiribati as a place visited in winter. The book means only that part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In the cold season the Shoveler is abundant in Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b01bace25582867d9dc647382ce616c53501cd1a4a6974be75808ffd8f3e2dae",
+   "note": "\"In the cold season the Shoveler is abundant in Egypt\" says the bird spends the winter there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "35133d4392a7ac468708834bd8d834bd21e3fa406b350e3be0f1ce0bd822ec90",
+   "note": "\"It breeds across […]\" names Ireland as a breeding place. Filling it whole under \"Breeds\" is carried.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s5"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “the United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3e71fb17f4c94dd0ee930f52de63207a2a773730f5c5503176d3507ebcace02c",
+   "note": "\"breeds in ... the Great Lakes […]\" names a part of the land as a breeding place, so the part-fills-whole clause applies.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b81dbb943617240259094b34a435717a3109aafde8a94d42d5a906e8262a7652",
+   "note": "\"winters in southern Europe\" is stated with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Central America” and “Caribbean” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America, the Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "35f740a52a8441b6615b21f7928272d7bcd3758bee4d4607a3f01546bcfaf4a2",
+   "note": "\"winters in ... Central America, the Caribbean\" is stated with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Australia” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Australia”.",
+   "key_sha256": "879d8c75ddfa87f44cc2f9d8b85be6881a55cf286773938e50764d76e1959b65",
+   "note": "\"It is a […]\" says the bird does reach Australia rarely, not that it is missing there, so \"Not here (the bird is missing there)\" overstates it. It also sits against map-8, which fills Australia under \"Winters\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a611d6a5a36cd9f0a73974d760f9e6336b42ee7857f77e7793c7899b26c56901",
+   "note": "The sentence gives only \"least concern\" and no year, so it states no other or newer Red List status.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bill like a sieve",
+   "key_sha256": "c598e8683d0a6b98662d6737144e2bab795d0215a99f3d534fc0ee7e11ee50ff",
+   "note": "The grounds say the bill's lamellae \"act like sieves\" and that the birds use \"the bill to […]\", which carries \"A bill like a sieve\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "4e924984c7e2fcb918d2be095706c410bd40544b74fd625c65b5c150dd8621ab",
+   "note": "The sentence says \"They are 44 […] ... long\", so the figure is the bird's length.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "713627b2630beb50ff74fd8b592a6d73884bfd5859c098ba0ea2a9aa5cc281cd",
+   "note": "The sentence says the bird has \"a wingspan of […]\", which is the wings spread.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "558b6841cb0d1b8c5fa6125c207ae7602c664c728e709fdba25ba5459f26e809",
+   "note": "What stands under the title is length, wingspan and weight (\"44–52 cm\", \"70–84 cm\", \"500–800 g\") and the plumage of drake and female, which is size and look.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "d4c9ae6dc19dd0e0db40bca865ceac5897299708c7fa7be1856e1da78d1ed10c",
+   "note": "The quoted words are from Howard Saunders, An Illustrated Manual of British Birds, 1899, so \"An 1899 book\" is right.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a36da30c41065479d7bf7f6c1288468a472c702d8c076be04840076d4b3d1017",
+   "note": "Under the title stand territorial behaviour and flocking (\"Drakes are very territorial\", \"less gregarious\") and calls (\"clunking call\", \"took, took\"), which are behaviour and voice.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5",
+    "wp:Habitat_and_distribution/p3/s3",
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and numbers",
+   "key_sha256": "709ad59227cd1016fdcf74de23807ca17d63a6dfda0a333a637146d5e47540b9",
+   "note": "Under the title stand the IUCN status \"least concern\" and figures of abundance and population (\"more than 5 […])\", \"around 1,300-1,450 pairs\", \"increasing numbers have remained to breed\"), which are conservation and numbers.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Habitat_and_distribution/p3/s4",
+    "wp:Habitat_and_distribution/p3/s5",
+    "wp:Habitat_and_distribution/p2/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "England, Wales, Scotland and Asia are each filled whole. The book says less: it names counties, calls the bird almost unknown in the Outer islands of Scotland, and places it in Asia “south of 68°”.",
+   "key_sha256": "6dfa25b5c099e92a75011ca35dd7612eacd2563b585aa0c72983437332636702",
+   "note": "The legend fills England, Wales, Scotland and Asia whole. The book names English and Scottish counties, says \"almost unknown in the Outer islands\" and \"Across Asia south of 68° it is found\", so the line's account of the gap is borne out.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Australia sees it as a rare vagrant.",
+   "key_sha256": "89bb6e7b7c508e7e1940f710bf017c9fe7329972fa3078efdc49dd60d2db24b6",
+   "note": "The ground says \"It is a […]\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “from Denmark, the Baltic, and even Archangel south-ward, it nests down to the African side of the Mediterranean”, and the map does not draw it: by the page’s rule a limit is not filled, and these names are limits: the northern edge of the nesting range (“from … south-ward”) and its southern end (“down to”).",
+   "key_sha256": "125d111cfef2598ccec35f1e8bb8975bca7e96c6d5b7e3e97a116b33caf6e17b",
+   "note": "The book's \"from Denmark, the Baltic, and even Archangel south-ward, it nests down to the African side of the Mediterranean\" gives a northern start and a southern end. These are limits, and the map list shows them as not drawn.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. Australia is filled for the book, which has the bird visit it in cold weather; the last line below calls it a rare vagrant there. The lines below name more land than is drawn: the rest of western North America, northern South America, and of Europe all but Great Britain, Ireland and the south.",
+   "key_sha256": "d61b811779eb84a144add066b0ac5608b1fd940caa02a8097b9e6c647f447a68",
+   "note": "Australia is filled for the book's \"visiting … Australia … during cold weather\", and the last line says \"rare vagrant to Australia\". The Wikipedia lines name western North America, northern South America, Eurasia and western Europe, which go beyond what the map fills (US main part, Ireland, Southern Europe, GB parts).",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest2",
+    "range2",
+    "range2",
+    "range1",
+    "wp:Habitat_and_distribution/p2/s5",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rarer in Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a833089b049957078933b3ae053252deff7d36ecdb9640029cfe31964daf9c3e",
+   "note": "\"Though rarer in Wales\" says the bird is present in Wales, if less common, so it is not called missing or a straggler. That carries Lives under the page's rule, though the book's words are thin.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "f6d26983d1bf1d5f503b6a9d7101da8ded6e84dc7526192756428167616beac9",
+   "note": "\"Hens typically lay […]\" is a clutch size. The label \"Eggs in a clutch\" names it without claiming more, and the hedges sit in the figure itself.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. A shrimp is shown for “small crustaceans”. Both are an 1899 book’s words.",
+   "key_sha256": "0b2d4d8c25c044d4ad2474bdde982e27d50fb8e2b6302ada0cfd82371e9c7f74",
+   "note": "Saunders' 1899 Manual says the Shoveler feeds on \"aquatic and other insects, and small crustaceans\", so both words and the year are carried. The beetle is judged a stand-in, which \"stands for\" admits, and the shrimp fits \"small crustaceans\".",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "This bird cannot be mistaken in the Northern Hemisphere: its bill is big and shaped like a spatula.",
+   "key_sha256": "bc50860b1141a029990e63b4ae29a9c9cb65b3954a31b7686a1f152959c99358",
+   "note": "The line restates 'unmistakable in the […]' in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "Its name comes from its bill.",
+   "key_sha256": "0651e14dde2e2d58230dfc1e671f6a69b05517911d5f8ba1a1dfc4f988ef96eb",
+   "note": "The ground says of the bills 'from which […]', which is exactly what the line says.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "612",
+   "verdict": "true",
+   "line": "A bill like a sieve",
+   "key_sha256": "16fa8d07490ef24021bfeb93f2eaf2e415509d2622d6cdc678b97e9b5d39c9f1",
+   "note": "The grounds say the bill's lamellae 'act like sieves' to skim and strain food, so calling it 'a bill like a sieve' fairly sums up the part and claims nothing beyond it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "which",
+   "kind": "say",
+   "round": "615",
+   "verdict": "true",
+   "line": "England, Wales, Scotland and Asia are each filled whole. The book says less: it names counties, calls the bird almost unknown in the Outer islands of Scotland, and places it in Asia “south of 68°”.",
+   "key_sha256": "a7ff963114883f79b63cc67e87318c4117f5039e792e94066c13fcaaba0836ae",
+   "note": "The map lists Wales and Asia under Lives and England and Scotland under Breeds, each as a whole area. The book names counties (Norfolk, Lincolnshire, Kirkcudbrightshire, and others), says “almost unknown in the Outer islands”, and limits Asia to “south of 68°”, so the line describes the narrowing correctly.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "615",
+   "verdict": "true",
+   "line": "The book names “from Denmark, the Baltic, and even Archangel”, and the map does not draw it: by the page’s rule a limit is not filled, and these names are limits: the northern edge of the nesting range.",
+   "key_sha256": "6691291b3d380eeded228a1990a774fd243271b6414ae00c70117cd5760e3d49",
+   "note": "The book reads “from Denmark, the Baltic, and even Archangel south-ward, it nests down to…”. These names mark the northern edge of the nesting range, which is a limit and not an area where it is found.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "615",
+   "verdict": "true",
+   "line": "The book names “it nests down to the African side of the Mediterranean”, and the map does not draw it: by the page’s rule a limit is not filled: these words give the southern end of the nesting range (“down to”), and the side of a sea is no area of the map’s set.",
+   "key_sha256": "7a7b07449acd6fa8193ba6d6797c94629f515243f6db39870c827f9a3513978a",
+   "note": "“it nests down to the African side of the Mediterranean” gives the southern end of the nesting range. The side of a sea is not one of the map's areas.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "615",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. Australia is filled for the book, which has the bird visit it in cold weather; the last line below calls it a rare vagrant there. The lines below name more land than is drawn: the rest of western North America, northern South America, and of Europe all but Great Britain, Ireland and the south.",
+   "key_sha256": "ac6fc3c542c2ce8d95e49c0f8ccda65de1fed3ecd0d1a407accd76b0fde5960d",
+   "note": "Australia is filled under Winters from “visiting … Australia … during cold weather”, and the page's last line says “a rare vagrant […]”. The lines name western North America, northern South America and western Europe, and the map draws only the US main part, Southern Europe, England, Scotland, Wales and Ireland, so the claim of more land named than drawn holds.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest2",
+    "range2",
+    "range2",
+    "range1",
+    "wp:Habitat_and_distribution/p2/s5",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "England, Wales, Scotland and Asia are each filled whole. The book says less: it names counties, calls the bird almost unknown in the Outer islands of Scotland, and places it in Asia “south of 68°”. The Gilbert Islands, which the book names last among the lands the bird visits in cold weather, are not drawn.",
+   "key_sha256": "f1292757ba10d8ca61fc39b1d6ff03326dc8282fc765a36353221a8304bf97d0",
+   "note": "The map fills England and Scotland (Breeds) and Wales and Asia (Lives) whole. The book names counties, says \"almost unknown in the Outer islands\" and \"Across Asia south of 68°\", and lists \"and even the Gilbert Islands\" last among cold-weather visits; the map lists the Gilbert Islands as not drawn.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "The book names “and even the Gilbert Islands”, and the map does not draw it: by the page’s rule a far land that an old book alone names is not filled, and the book itself sets these islands apart with “and even”.",
+   "key_sha256": "3fd67b8cb82dc4cd0491cb0419fb514c0aaaa962d1ecf2fdfe695b87ac659b07",
+   "note": "The book's words \"Australia, and even the Gilbert Islands during cold weather\" carry the \"and even\" part. The page's rule that a far land named only in an old book is not filled is not among this item's grounds, so that reason cannot be checked.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. Australia is filled for the book, which has the bird visit it in cold weather; the last line below calls it a rare vagrant there. The lines below name more land than is drawn: the rest of western North America, northern South America, and of Europe all but Great Britain, Ireland and the south.",
+   "key_sha256": "5e73ae1c65269f3a03bfda17a3e71cba31cb6599b03b582dd683755b7dd6f444",
+   "note": "The legend fills Australia as Winters from the book's \"visiting … Australia … during cold weather\", and the last line says \"rare vagrant to Australia\". The lines below name \"western North America\", \"northern South America\" and parts of Europe (\"large areas of […] and southern Europe\") beyond what is filled. The note leaves out the Malay Archipelago, which is named below and not drawn; leaving a thing out is no fault.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest2",
+    "range2",
+    "range2",
+    "range1",
+    "wp:Habitat_and_distribution/p2/s5",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "The book names “and even the Gilbert Islands”, and the map does not draw it: the book names these islands last, with “and even”, as the farthest place the bird visits in cold weather; the page leaves so far a place unfilled.",
+   "key_sha256": "0a51c088ccdd545a3f04346fe3c6c722258aa4a1ebc4575f1b4d067da6e1c881",
+   "note": "The book does name the Gilbert Islands last, with \"and even\", among places visited \"during cold weather\". But it never calls them the farthest place: \"and even\" marks them as remarkable, so \"the farthest place the bird visits\" reads more into the words than they carry.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula clypeata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "622",
+   "verdict": "true",
+   "line": "The book names “and even the Gilbert Islands”, and the map does not draw it: a ruling of the map’s owner (7 Dec 2026): a far land that only an old book names is not filled, and the book’s words stay as a line under the map. The book names these islands with “and even”, at the end of the lands the bird visits in cold weather.",
+   "key_sha256": "596c335f2a2e535e9bbd9571a0c25d3f5ba2b6d8f5d801808019aa40c01e4d19",
+   "note": "Saunders (1899) lists \"visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather\". So the islands come last, with \"and even\", among the lands visited in cold weather, as the line says. The ruling of 7 Dec 2026 is not among the grounds, so I took it as the item gives it.",
+   "rests_on": [
+    "range2"
+   ]
+  }
+ ]
+}

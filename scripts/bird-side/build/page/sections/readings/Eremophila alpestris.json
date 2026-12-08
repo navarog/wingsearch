@@ -1,0 +1,1023 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer the male has two black “horns”: tufts of feathers on his head. They gave the bird its American name.",
+   "key_sha256": "1a7aa2d6974a51d92b5a89d411f2b3aaa1692223de586e84533c8bd492eab846",
+   "note": "The grounds say \"The summer male […]\". The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book traces the horn: a black bar crosses the front of the top of the head, runs along the sides of the crown and ends in a tuft.",
+   "key_sha256": "8194961205ae65c2ef36ef52cb745f807b1f493cb442fff6c3d602f5a0ade660",
+   "note": "Coues 1903, p. 505 says \"bar across front of vertex, thence extended along sides of crown, and produced into a tuft or 'horn,' black\". The line follows these words and names the right book and year.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe calls it the “shore lark”: across most of Europe people see it most often in winter, on the flats of the seashore.",
+   "key_sha256": "098b90c713de985820150c4c081ca47b173871687b997941f66729c8473f7f92",
+   "note": "The grounds say \"In most of […]\". The line keeps both hedges, \"most of\" and \"most often\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlike most other larks it is easy to know on the ground: its face is boldly marked in yellow and black.",
+   "key_sha256": "2ad4e64b05f80c18162a0f1881843bfdc2338bd29fcd96180bafb6b7053168e6",
+   "note": "The grounds say \"Unlike most other […]\". \"Easy to know\" is a plainer word for \"distinctive-looking\", and the face pattern is part of what the source describes.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is mainly brown-grey, below it is pale.",
+   "key_sha256": "7d2057c14edeca2cb5e10105d01703dc53bdaf56c45314d6c401929925f22343",
+   "note": "The grounds say \"mainly brown-grey […]\". The line keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book adds a large, distinct black patch on the breast, shaped like a shield.",
+   "key_sha256": "c5239575f158ed371ad8a1be9462e062cc222cc5001698e817844724bc345cd0",
+   "note": "Coues 1903, p. 505 says \"A large, distinct, shield-shaped black area on breast\". The line matches it and names the right book and year.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail is mostly black, except for the middle feathers. Against the paler body that contrast shows best in flight.",
+   "key_sha256": "8cb7e10b7b53694c37f00483cf1977c1d6630dcabd9cbe2ba2db851f3c5cb789",
+   "note": "The grounds say \"Except for the […]\". \"Shows best in flight\" is a fair plain rendering of \"especially noticeable\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives two measures of the male, his length and his extent, and names no unit beside them.",
+   "key_sha256": "7fffd957afa0a95585d817d5d02ade299f4fbce556256fda9f608ab1778812b6",
+   "note": "Coues 1903, p. 506 says \"Length of ♂ 7.00–7.50; extent 13.00–14.00\". These are two measures of the male, and no unit is printed beside them.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open ground is where this bird lives.",
+   "key_sha256": "13698e5fa1a5d065980de144c1abbff91db55c74b27bacf36d196fcdab6923f0",
+   "note": "The grounds say \"This is a […].\" The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America has no other larks for it to compete with. There you can find it on prairies and farmland as well, in deserts, and on airports and golf courses.",
+   "key_sha256": "7dbbb1a8c22eb1da9e81a31efeb110855970b09535b05c8d71adeb176f770334",
+   "note": "The grounds say \"In North America […]\". The line keeps every place and the word \"also\" as \"as well\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding places in Eurasia lie above the tree line, up in mountains and far in the north.",
+   "key_sha256": "832d40b73f71ec9dfe37df8f6953ab7ab1a9ae34f87e2e4f9d40b4c6732c6631",
+   "note": "The ground says \"In Eurasia it […]\". The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "67606d3c7fe9e3eeda86feb3cc71fa252c07f954d77b641141314bf7a98b9c3d",
+   "note": "The ground says \"a clutch of […]\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "prep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Readying the site: 2–4 days",
+   "key_sha256": "ece9903c8048ce315d3e2ab7b822d3dc2aeb0a6693708f93d37b4775fbe03cf9",
+   "note": "The ground says \"She will spend […]\". The name and figure match.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: 10–12 days",
+   "key_sha256": "6156e8b09e6d3722d57be56098086a4e7d3d18c5b215fad33cc236cc5df69d76",
+   "note": "The ground says \"Incubation will take […]\". 'Sitting on the eggs' fairly names incubation.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "nestl",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks in the nest: 8–10 days",
+   "key_sha256": "cc87897bc8f4cee71d8363b91f9d38b053bb13bbe43538250d7085618fb21de5",
+   "note": "The ground says \"the nestling period […]\". The figure and name match.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female picks the nest site, early in spring: a natural dip in bare ground, or a hollow she digs herself with bill and feet.",
+   "key_sha256": "3404cac58624d5c91f34717e73d97b0090952b78219f753db716a2e3052e387d",
+   "note": "The ground says \"selected in the […] gives \"a natural depression […]\". The line matches, including the 'only'.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "She weaves it of small roots, cornstalks, fine grasses and other plant stuff, then lines it with feathers, fur and down, and occasionally lint.",
+   "key_sha256": "1d58f7e538d4065381bb2fa7c86bddea2fe795ee718362b7addfd5162e842454",
+   "note": "The ground says \"She weaves fine […]\". The same items are given, and the hedge 'occasionally' is kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are gray with brown spots. Each is about 1 inch long and 0.5 inch wide.",
+   "key_sha256": "0eee07b0c0c347666e785b39098806771901eb02b56136a92804dc8d7a8d5990",
+   "note": "The ground says \"gray eggs with […]\". The colour, the figures and the 'about' are all kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "court1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When courting, the male sings to the female as he flies in circles above her.",
+   "key_sha256": "63a12cba3dd0f258efc1523f730f8a16569841f2e68742099d1fbe039a11265b",
+   "note": "The ground says \"the male singing […]\". The line matches.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "court1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Then he folds his wings and dives at her, opening them again just before he would reach the ground.",
+   "key_sha256": "dadf314dcca4f165db92a772c52ade04f907b95471896b46c21d96d953144cbf",
+   "note": "The ground says \"fold his wings […]\". 'Dives at her' is a plain rewording of this.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are high-pitched and weak; they lisp or tinkle.",
+   "key_sha256": "b9f3fbe0f5047183d55530985f996b23d10000c2f27b735bca1ad7d13d93ce17",
+   "note": "\"Vocalizations are high […].\" Calls are among the vocalizations, so narrowing to calls adds nothing.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like many larks it sings while flying: a few chips first, then a warbling trill that climbs.",
+   "key_sha256": "622370c209c6d36b15c9d48d473aaf7c59903efe18999942afed36dd6371eba6",
+   "note": "\"given in flight […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "par1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents feed the chick and defend it during its time in the nest.",
+   "key_sha256": "5e2c4809f3a70b512e5b8494db68416fa5340bd12890eadd5125c64e60bed87d",
+   "note": "\"During the nestling […].\"",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "par1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the south a female can have two or three broods in one year; in the north one brood is more common.",
+   "key_sha256": "9a49bf0c0bc808c3da2767668e62f4519cfcf8afe566a7bc4e5a7b7588d2a276",
+   "note": "\"can lay 2 […]\": the hedges \"can\" and \"more common\" are kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada (the book’s “British America”), the United States without Alaska and Hawaii, and Europe are each filled whole. The book says “easterly parts”, “E. U. S.” and “alpestris of Europe”, all of what it calls the typical form.",
+   "key_sha256": "aec686ddb0d27e8cd010331a11138d1f54f480642640cffa668093dcbe623f9b",
+   "note": "The legend fills Europe (Lives), Canada (Breeds) and United States (main part) (Winters) under the quoted words. All three phrases stand in the book's sentence about \"the typical form\". Leaving out Greenland and the UK is no fault.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds over much of North America, with the high Arctic at one end and the Isthmus of Tehuantepec at the southern end. It also breeds in the northernmost parts of Europe and of Asia, and in mountains of south-east Europe.",
+   "key_sha256": "9243eef2919dfea082c9b63338d2ae31c4cfafa0d0f906fae5a8ba1eb8ccdfa4",
+   "note": "\"across much of […]\" is restated without addition.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Colombia has one more population, isolated on a plateau.",
+   "key_sha256": "18fd434bc57a462f3534f3825242062fe1e6c1b45c23083704c3f37b12276906",
+   "note": "\"There is also […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in the southern part of the range mainly stay all year. Northern ones migrate and spend the winter further south.",
+   "key_sha256": "ac0e39f987eab4d35e3f91286e545b4694d447c940ef931b7140ffccd577a00c",
+   "note": "\"mainly resident in […] ... northern populations ... are migratory, moving […]\": the word \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Along the coasts of the UK, and in eastern England, it stops over in winter.",
+   "key_sha256": "40bf2944358e9da2edb4d49f39f06ffdb1cfee2a5837ab38c4bdf0a4b0c7a416",
+   "note": "\"In the UK […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under the United States’ Endangered Species Act, one subspecies was listed as threatened in 2013: the streaked horned lark.",
+   "key_sha256": "71303c0bc688358dba1e04ca1c12c47cec1a2aa6798ddece524e0b9b9ac75a94",
+   "note": "\"In 2013, the […].\" The line carries the year, the subspecies and the status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "According to the Breeding Bird Survey of North America, populations of the horned lark are going down.",
+   "key_sha256": "4b7322a10f2b9fe899341b88456c89598c6a58c6dd08a224a08b0ea57407476f",
+   "note": "Grounds: \"Horned lark populations […].\" The line restates this plainly.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2016 a conservation plan for landbirds, by Partners in Flight, put it among the common birds that are in steep decline.",
+   "key_sha256": "b13fbd6f10fb5b6b09ea595634d1d90730ab3fee71583080b550764c370ce192",
+   "note": "Grounds: \"In 2016, the […]'.\" The line matches and adds nothing.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The decline could come from loss of habitat, through farm pesticides, growing towns, people moving in, and reforestation, which turns the disturbed places these birds prefer back into forest. Collisions at airports and at wind farms could play a part too.",
+   "key_sha256": "925bfcd37f38185d0fa4fe434e97cfbed641ebaa79c2cceb832419bdf699cc1e",
+   "note": "Grounds: decline \"could be […].\" The line keeps the hedge \"could\" and every cause, and adds none.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beside her nest the female often lays a “doorstep”: dung, corncobs or pebbles on one side.",
+   "key_sha256": "509e0fcdbd314bd4319a512eeded1a98f9724c71680e0c906f6488009ee77360",
+   "note": "Grounds: \"she often adds […].\" The line keeps \"often\" and the same three things.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s8"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One guess is that it covers the earth she dug out and hides the nest better.",
+   "key_sha256": "fced2a037ca51b062c2d082c083e591b511d51773cb530e38c6d2d921a4e6bd8",
+   "note": "Grounds: \"It is speculated […].\" \"One guess is\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s9"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2020 the frozen body of a horned lark, a female, came to light in Siberian permafrost in the Russian Far East. It was complete and well preserved.",
+   "key_sha256": "1e0cce48a13257fe130ba576f6ec76b1d3f481a46e4102b64a3c6c778cbe1304",
+   "note": "Grounds: \"In 2020, a […].\" Every detail of the line is there.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her death lies between about 44,000 and 49,000 years back.",
+   "key_sha256": "13d56281846d8a60c4c18a3f2cfa61732b517a8ad0f9dfc86b40e1a5ef062510",
+   "note": "Grounds: \"It died around […].\" \"About\" keeps \"around\". Dropping the garbled \"±1,100 thousand\" error margin is an omission, not an added claim.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that this bird, or some of its subspecies, starts nesting very early in April or even in March, sometimes before the snow is gone.",
+   "key_sha256": "0b5e33329bf3d38efcc686ce2137a3d33c1dcfe35e19d5b0711117267e7c8679",
+   "note": "Grounds: Coues, Key to North American Birds, 1903: \"Nesting of this species, or some of its subspecies, begins very early in April, or even in March, sometimes before the snow is gone.\" The year and the kind of source match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758 as Alauda alpestris.",
+   "key_sha256": "62b042be3cdf93e19aac03a7a4a886a5d6bb37f593af1c55171945bb3516ed3e",
+   "note": "Grounds: \"formally described in […].\" The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alpestris is a Latin word made from Alpes, the Alps. In English it says “of the high mountains”.",
+   "key_sha256": "51db9f2ad0e1e23d7901f523a52822c1882601c9828e8b4e42c03dde84fe1f71",
+   "note": "Grounds: \"alpestris is Latin […].\" The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives “alpine” for alpestris and heads its account with two names: Horned Lark and Shore Lark.",
+   "key_sha256": "abf99adb6cd34caccb956e8ea5d456880537a4b477cb3e4b325596c75d53243a",
+   "note": "The 1903 Coues passage reads \"Lat. alpestris, alpine\" and then \"Horned Lark. Shore Lark.\", so the line matches its ground.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Eremophila, which it shares with Temminck’s lark. A German naturalist, Friedrich Boie, introduced that genus in 1828.",
+   "key_sha256": "f3b9600bfa6f1d9d0da65b8431ada28fdbf57d2caef3fa13c4899a36e8213888",
+   "note": "The sentence says \"now placed together […]\", which the line restates.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forty-two subspecies are recognized at present, and many of them have “shore lark” as their common name.",
+   "key_sha256": "e2ab5a09367c303b4424bf4ecb0734c7cbe61d9f59828486e2e3c7eb5230530e",
+   "note": "The grounds say \"Forty-two subspecies […]\" and \"Many subspecies are […]'\". The line keeps \"many\" and puts \"currently\" as \"at present\".",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the bird’s weight as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Horned lark”, the revision of 18 November 2026: a list under the heading “Description” has a line for the weight; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q207249, as it stood on 14 November 2026: no mass. Coues, 1903, vol. 1, pp. 505–506: none.",
+   "key_sha256": "24f650a34be3244655cde9c6713d01061e268b58ad50c6595dbf6f404ec68812",
+   "note": "The weight stands only in the Description list (\"Weight: 1.0-1.7 oz (28-48 g)\") and in no sentence. Wikidata lists no P2067 mass, and the Coues passages give length and extent but no weight."
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Northern Hemisphere at large”, and the map does not draw it: a half of the world; no area of the map’s set has that name.",
+   "key_sha256": "c03389da33a2f65547ff89ef32da50444426d7e4eb11f14317a6920434ad9abc",
+   "note": "The book's words are \"Northern Hemisphere at large\". That is half the world, not an area of the map's set, so leaving it undrawn is right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the region about Hudson’s Bay”, and the map does not draw it: a region told by a bay; a bay is no land, and no area of the map’s set has that name.",
+   "key_sha256": "4cf78a83faf931a012747c9c0e28f11ced5bfba40223d49bf52132f7e840b724",
+   "note": "The book's words are \"as the region about Hudson's Bay\". This places a region by a bay and names no area of the map's set.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “abundantly in Labrador”, and the map does not draw it: Labrador is a part of Canada, which the map already fills as “Breeds” for the words before these.",
+   "key_sha256": "0f10be2b1fb40611e57947f818ab648b6f8b8c6079f8b0984d1dfd26878df82a",
+   "note": "The book has \"breeds ... in easterly parts of British America ... and abundantly in Labrador\", and the map lists Breeds: Canada for the earlier words. Labrador lies within Canada as it is today.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. to the Carolinas and Illinois, or about lat. 35°”, and the map does not draw it: a limit (“S. to”) and a line of latitude: the book says how far south the winter flocks go, not that the bird fills those states.",
+   "key_sha256": "95738834e4f5de4c0ed5f18f0abf1c66be51a8d816979f4518df2d52f95f2d5b",
+   "note": "The words \"in winter S. to the Carolinas and Illinois, or about lat. 35°\" give how far south the winter flocks go, which the map's rule does not fill.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a 1903 book; the United Kingdom is added as a winter land for a sentence of Wikipedia’s. The first line below has more breeding land than the map: much of North America, and the north of Asia. Colombia is not filled.",
+   "key_sha256": "66207267cc8e6e289eb7f96e069d6930b03b21e7ec38ef31cda757e68b12e95e",
+   "note": "The map shows Winters: United Kingdom, resting on \"In the UK […]\", and Breeds: only Canada and Greenland. Wikipedia's line has breeding \"across much of […] Colombia is not among the map's fills.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “identical with alpestris of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9c95be730df3035d13976f811fafedcf02f50e01abce523df24415e15c0ab7ea",
+   "note": "\"identical with alpestris of Europe\" names Europe only in passing, to say the typical form is the same as the European bird. It implies, but does not plainly state, that the bird is found in Europe. If read as presence, the book means only a part of Europe, which the rule allows.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds beyond the U. S. in easterly parts of British America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cdbcfca84dc019d87d0e5cc4c1e19cdd0c601205559d770b642f992d92cbf1ac",
+   "note": "The book says the bird \"breeds beyond the U. S. in easterly parts of British America, as the region about Hudson’s Bay, and abundantly in Labrador\". British America is an older name for this land, and the book says it breeds there. It means only the eastern part, which the rule allows.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “also Greenland”. The legend’s word rests on: “breeds beyond the U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "daf76b666e0db624e959a691cf0d95e534c1d69d261adb3cdb52853e2b49307b",
+   "note": "\"also Greenland\" continues the list after \"breeds beyond the U. S. in ... British America ... and abundantly in Labrador\", so the book says the bird breeds in Greenland.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “common in flocks in the E. U. S. in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d2a808cce41fd25e1689937cec7d4a1ebe5a034cf64bbcb81f4f3495f09a68a7",
+   "note": "\"common in flocks in the E. U. S. in winter\" says the bird spends the winter in the eastern United States. The book means only part of the area, which the rule allows; \"S. to the Carolinas\" is only the limit.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” is filled and listed under “Winters”, for these words of Wikipedia’s: “UK”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a4fde124d8566c4b19573d18043ff7d349523f0281f4d6ec71a7d6eea59b142b",
+   "note": "\"In the UK […]\" names the UK, without a hedge, as a place where the bird is found in winter.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5fc9346e816bc4b3e4930a9c112614751f37c4bb4215d45e79f2803bd5b06386",
+   "note": "The sentence gives Partners in Flight's \"Common Bird in […]\" and the State of […]. Neither is a Red List status, so the sentence states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The black “horns”",
+   "key_sha256": "ff3b5b5194163c6f803eca6cf2877935fe418caba1bc99949b7631ce466f91c5",
+   "note": "The part opens with the summer male's two black \"horns\", feathers on the head that gave the American name, and the 1903 book's black tuft or \"horn\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s2",
+    "look2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "cc8ac4a8d6d00027c35920431bdc6fc540c7d7999aad0b6b5392c5f3db53270f",
+   "note": "Wikidata gives \"wingspan: 32 centimetre\", and \"Wings spread\" is a plain word for wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "a10d3a5775e80f21cb1909faf0bef483464ad6d69a3d4f31dfe4ee0c393efdff",
+   "note": "The 32 cm figure is Wikidata's: \"Wikidata’s item of the bird (Q207249) says: wingspan: 32 centimetre\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ae70119c7a12983328268d319cf1e5445ca77f49c93eaf3cc747f12b3c8baf85",
+   "note": "What stands under the title is the wingspan, the 1903 length and extent, and the colours of the upperparts, breast and tail. All of these are size or look.",
+   "rests_on": [
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "look1",
+    "wp:Description/p1/s2",
+    "size3",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "cde25ed1ec3cfd523850b2da25d28a46e7064945f4e09bae244851e55df45c0d",
+   "note": "The quotation \"eggs 3–5\" comes from Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 506, which is a book of 1903.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces that nest type without adding anything.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "26007a7da190c6857b9fc4db2649a3f8f593169deb8aa6726c32da9e58971187",
+   "note": "The lines below cover courtship flight and dive, calls, flight song, parental feeding and defence, and broods per year. These are behaviour and voice, and the title claims nothing more; the brood count is breeding biology but still fits under behaviour.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s2",
+    "wp:Breeding_and_nesting/p1/s3",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Breeding_and_nesting/p2/s3",
+    "wp:Breeding_and_nesting/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Canada (the book’s “British America”) and the United States without Alaska and Hawaii are each filled whole, though the book says “easterly parts” and “E. U. S.”. The book says this of what it calls the typical form. Europe is filled for a sentence of Wikipedia’s, not for the book’s words.",
+   "key_sha256": "77c8a9e3da87353796640d39ffa235c264fcaf4e6f81a5aadebf211f95719332",
+   "note": "The book says \"breeds beyond the U. S. in easterly parts of British America\" and \"in the E. U. S. in winter\" of \"the typical form\", and the legend shows Canada and the United States (main part) filled whole. The legend also shows Europe filled for Wikipedia's words \"most of Europe\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “identical with alpestris of Europe”, and the map does not draw it: the book names Europe only to say that its typical form is the same as the European bird; it does not plainly say that the bird is found there.",
+   "key_sha256": "1860debadd17cca706a165a6807ebb6b9f51eb212e12a629f289cbe18051d285",
+   "note": "The book's words are \"the typical form, identical with alpestris of Europe\". This says only that the form is the same as the European bird, not that it is found in Europe, so the line reads them fairly.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Canada, Greenland and the United States are filled from a 1903 book. Europe is filled whole as a winter land for a sentence of Wikipedia’s that speaks of most of Europe. The first line below has more breeding land than the map: much of North America, the far north of Europe and of Asia, and mountains of south-east Europe. Colombia is not filled.",
+   "key_sha256": "195d1e7cb87b7a2b7528c26ba7d60b66a062b40edc416fe516df2d2de3ade9f7",
+   "note": "The map fills Canada and Greenland as breeding and the United States as wintering from the 1903 book, and Europe as wintering for \"most of Europe\". The Wikipedia line \"breeds across much […]\" gives more than the map, and Colombia is not among the filled areas.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” is filled and listed under “Winters”, for these words of Wikipedia’s: “most of Europe”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2671215cf3cfd4caafd3d62b70af2a9cddfe8b9f8aa06bbb089b17cfaeb28488",
+   "note": "The sentence \"In most of […]\" speaks of where it is seen and of the name. It carries the wintering only by implication and with the hedges \"most of\" and \"most often\", so it is unclear that it plainly says the bird winters in Europe.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Canada (the book’s “British America”) and the United States without Alaska and Hawaii are each filled whole, though the book says “easterly parts” and “E. U. S.”. The book says this of what it calls the typical form. Europe and the United Kingdom are filled for sentences of Wikipedia’s, not for the book’s words.",
+   "key_sha256": "f18260bb6405d0409a4acf6e505781c11d17d2dd632410eb121c1059d9e828d9",
+   "note": "The book says \"breeds beyond the U. S. in easterly parts of British America\" and \"common in flocks in the E. U. S. in winter\" of \"the typical form\". The legend fills Europe and the United Kingdom from Wikipedia's words \"most of Europe\" and \"UK\", so the line matches its grounds.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Canada, Greenland and the United States are filled from a 1903 book. For sentences of Wikipedia’s, Europe is filled whole, though one speaks of most of Europe, and the United Kingdom is marked as a winter land. The map marks only Canada and Greenland as breeding lands; the first line below names more: much of North America, the far north of Europe and of Asia, and mountains of south-east Europe. Asia and Colombia are not filled.",
+   "key_sha256": "98739165139569b031d7fcba98f038a7b1257de3d868dc4612ad6cb5791ec4be",
+   "note": "The map lists Lives: Europe, Breeds: Canada and Greenland, and Winters: United States and United Kingdom, with Canada, Greenland and the United States filled from Coues 1903. The breeding sentence names \"much of North America… northernmost Europe and […]\", and Asia and Colombia are not on the map, so each claim holds.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “most of Europe”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5b9a9261622013e51cfab3bb553d3275eff54c0948a135d757ae33ada453e47a",
+   "note": "The sentence says only that in most of […]\". That speaks of winter sightings and the name, not plainly of the bird living there, so it is unclear that it carries a \"Lives\" fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Canada (the book’s “British America”) and the United States without Alaska and Hawaii are each filled whole, though the book says “easterly parts” and “E. U. S.”. The book says this of what it calls the typical form. The United Kingdom is filled for a sentence of Wikipedia’s, not for the book’s words.",
+   "key_sha256": "67deca5dd7799b38c99e950da990cf102513efa5dd8f8910eafc8b21a8e99f47",
+   "note": "The map lists Breeds: Canada, Greenland and Winters: United States (main part), United Kingdom. The book's words are \"easterly parts of British America\" and \"E. U. S.\", it speaks of \"the typical form\", and the UK fill rests on Wikipedia's \"UK\". The line reports all of this as the grounds give it.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Canada, Greenland and the United States are filled from a 1903 book; the United Kingdom is marked as a winter land for a sentence of Wikipedia’s. The map marks only Canada and Greenland as breeding lands; the first line below names more: much of North America, the far north of Europe and of Asia, and mountains of south-east Europe. The rest of Europe, Asia and Colombia are not filled.",
+   "key_sha256": "97a6081bc391287ac043eedb330a925ec0ffdbeb391e33e4de22d933c38f360a",
+   "note": "The map fills Breeds: Canada, Greenland and Winters: United States (main part), United Kingdom, citing the 1903 Coues book and the Wikipedia sentence \"In the UK […]\". The line above names \"much of North America\", \"northernmost parts of Europe and of Asia\" and \"mountains of south-east Europe\", and Colombia, the rest of Europe and Asia are not among the filled lands.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Canada (the book’s “British America”) and the United States without Alaska and Hawaii are each filled whole, though the book says “easterly parts” and “E. U. S.”. The book says this of what it calls the typical form.",
+   "key_sha256": "4145fcccfac17099f2262d639a1cfce3a5da0a78f69a341c4dd7b11a074afacd",
+   "note": "The legend fills Canada for \"breeds beyond the U. S. in easterly parts of British America\" and United States (main part) for \"common in flocks in the E. U. S. in winter\". The line says plainly that both are filled whole though the book names only eastern parts, and that the book speaks of \"the typical form\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "false",
+   "line": "She died between about 44,000 and 49,000 years ago.",
+   "key_sha256": "b6b643a1877eed3390f9380c85f171b0e0af78bdf33e7e0a81d8549728193351",
+   "note": "The ground says \"It died\" and gives no sex, so \"She\" adds a thing the grounds do not carry. The line also drops the stated uncertainty \"±1,100 thousand years\", and \"about\" does not carry a margin that large as written.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Canada, Greenland and the United States are filled from a 1903 book, the United Kingdom for a sentence of Wikipedia’s. The first line below names more breeding land: much of North America, the far north of Europe and of Asia, and mountains of south-east Europe. The rest of Europe, Asia and Colombia are not filled.",
+   "key_sha256": "c8c11074c015fb215f7727d798ecffd73a10e3d1fc8a0fbc6b60bfc676e3236b",
+   "note": "The map shows Breeds: Canada, Greenland and Winters: United States (main part), from Coues 1903, and the United Kingdom for \"In the UK […]\". The first line names \"much of North America… northernmost Europe and […]… mountains of southeast Europe\", and no other part of Europe or Asia, nor Colombia, is filled.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eremophila alpestris",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "She died about 44,000 to 49,000 years before the present, a span the article gives with a margin of error.",
+   "key_sha256": "7b0f41b80c0c233cf42b71a506bd6afaeb6f0a52d58a15999064eee0e6bd08b9",
+   "note": "The grounds say \"It died around […]. The line keeps the hedge (\"about\") and the span, and it only mentions the margin of error without restating the oddly worded \"±1,100 thousand\" figure.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ]
+  }
+ ]
+}

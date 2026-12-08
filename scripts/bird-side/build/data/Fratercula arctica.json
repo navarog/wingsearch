@@ -1,0 +1,753 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Fratercula arctica",
+ "common": "Atlantic Puffin",
+ "card": {
+  "id": 17,
+  "common": "Atlantic Puffin",
+  "set": "core",
+  "points": 8.0,
+  "wingspan_cm": 53,
+  "egg_limit": 1.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Puffins' breeding areas are threatened by climate change.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 1061,
+   "page": "707",
+   "lines": [
+    [
+     1061,
+     2
+    ],
+    [
+     1061,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 1061,
+     "page": "707",
+     "text_layer": "THE PUFFIN. Fratercula arctica (Lintic^us).",
+     "text": "THE PUFFIN. Fratércula árctica (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Fratercula arctica (Lintic^us)",
+       "scan": "Fratércula árctica (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Puffin”, Fratercula arctica (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1060/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1061,
+   "page": "707",
+   "lines": [
+    [
+     1061,
+     6
+    ],
+    [
+     1061,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1061,
+     "page": "707",
+     "text_layer": "Even in winter it is seldom altogether absent from British waters; while from the end of March to early in April or May — according to latitude — it begins to return to its breeding-places, which it leaves with great regularity in the latter part of August.",
+     "text": "Even in winter it is seldom altogether absent from British waters; while from the end of March to early in April or May—according to latitude—it begins to return to its breeding-places, which it leaves with great regularity in the latter part of August.",
+     "differences": [
+      {
+       "text_layer": "May — according to latitude — it",
+       "scan": "May—according to latitude—it"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1060/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1060/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1061,
+   "page": "707",
+   "lines": [
+    [
+     1061,
+     10
+    ],
+    [
+     1061,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1061,
+     "page": "707",
+     "text_layer": "At the present day comparatively few nest in the Isle of Wight, or on the mainland of Dorsetshire, Devon and Cornwall; but numbers breed in the Scilly Islands, and myriads burrow in the slopes of Lundy Island, which consequently received its name (Junde puffin, ey island) from the Scandinavian rovers who formerly resided there.",
+     "text": "At the present day comparatively few nest in the Isle of Wight, or on the mainland of Dorsetshire, Devon and Cornwall; but numbers breed in the Scilly Islands, and myriads burrow in the slopes of Lundy Island, which consequently received its name (lunde puffin, ey island) from the Scandinavian rovers who formerly resided there.",
+     "differences": [
+      {
+       "text_layer": "(Junde puffin",
+       "scan": "(lunde puffin"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1060/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1060/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1061,
+   "page": "707",
+   "lines": [
+    [
+     1061,
+     15
+    ],
+    [
+     1061,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1061,
+     "page": "707",
+     "text_layer": "Many haunts exist in Wales, as well as a few in the Isle of Man; but the Flamborough range of cliffs, and some of the Fame Islands, are the only resorts known on the east side of England.",
+     "text": "Many haunts exist in Wales, as well as a few in the Isle of Man; but the Flamborough range of cliffs, and some of the Farne Islands, are the only resorts known on the east side of England.",
+     "differences": [
+      {
+       "text_layer": "Fame Islands",
+       "scan": "Farne Islands"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1060/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1060/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1062,
+   "page": "708",
+   "lines": [
+    [
+     1062,
+     4
+    ],
+    [
+     1062,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1062,
+     "page": "708",
+     "text_layer": "This species is the most abundant of the rock-birds which visit the Faeroes, and there are vast colonies on the coast of Norway — especially north of the Arctic circle — as well as in Iceland.",
+     "text": "This species is the most abundant of the rock-birds which visit the Færoes, and there are vast colonies on the coast of Norway—especially north of the Arctic circle—as well as in Iceland.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      },
+      {
+       "text_layer": "Norway — especially north of the Arctic circle — as",
+       "scan": "Norway—especially north of the Arctic circle—as"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the dash is printed in two pieces, a short stroke and a long one with a hair's gap between them, as a dash is lengthened to fill out its line; it stands between the same two words and is set as one dash, as the other dash of the passage is",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Norway—especially",
+        "picture_has": "Norway—-especially",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. At the end of the second line the dash after 'Norway' is followed by a second, short stroke with a small gap between them, so the mark looks like a long dash and a hyphen; 'especially' begins the next line. It may be one dash lengthened to fill the line. The second dash, 'circle—as', is a single clean dash. All letters agree, Færoes has the æ ligature.",
+      "words": "This species is the most abundant of the rock-birds which visit the Færoes, and there are vast colonies on the coast of Norway—especially north of the Arctic circle—as well as in Iceland.",
+      "then": "kept: the dash is printed in two pieces, a short stroke and a long one with a hair's gap between them, as a dash is lengthened to fill out its line; it stands between the same two words and is set as one dash, as the other dash of the passage is"
+     }
+    ]
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1062,
+   "page": "708",
+   "lines": [
+    [
+     1062,
+     10
+    ],
+    [
+     1062,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1062,
+     "page": "708",
+     "text_layer": "Southward, our form breeds on the Atlantic coast of America down to the Bay of Fundy, migrating in winter as far as Massachusetts.",
+     "text": "Southward, our form breeds on the Atlantic coast of America down to the Bay of Fundy, migrating in winter as far as Massachusetts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1062,
+   "page": "708",
+   "lines": [
+    [
+     1062,
+     12
+    ],
+    [
+     1062,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1062,
+     "page": "708",
+     "text_layer": "Returning to Europe, the Puffin nests on many of the smaller Channel Islands, as well as on the coast of France, and I observed numbers off the Berlengas Islands in June: while in winter the bird is not uncommon in the Mediterranean as far east as Sicily, and it has wandered to the Canary Islands.",
+     "text": "Returning to Europe, the Puffin nests on many of the smaller Channel Islands, as well as on the coast of France, and I observed numbers off the Berlengas Islands in June; while in winter the bird is not uncommon in the Mediterranean as far east as Sicily, and it has wandered to the Canary Islands.",
+     "differences": [
+      {
+       "text_layer": "June: while",
+       "scan": "June; while"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1062,
+   "page": "708",
+   "lines": [
+    [
+     1062,
+     17
+    ],
+    [
+     1062,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1062,
+     "page": "708",
+     "text_layer": "In May a single egg is deposited in the fissure of a cliff, or at some distance down a burrow in short turf or loose soil; it is at first of a dull white, freckled or even zoned with pale brown or lilac, but the rough granular shell soon becomes stained: measurements 2-25 by I \"6 in.",
+     "text": "In May a single egg is deposited in the fissure of a cliff, or at some distance down a burrow in short turf or loose soil; it is at first of a dull white, freckled or even zoned with pale brown or lilac, but the rough granular shell soon becomes stained: measurements 2·25 by 1·6 in.",
+     "differences": [
+      {
+       "text_layer": "2-25 by I \"6 in",
+       "scan": "2·25 by 1·6 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1062,
+   "page": "708",
+   "lines": [
+    [
+     1062,
+     21
+    ],
+    [
+     1062,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1062,
+     "page": "708",
+     "text_layer": "In some places the eggs are laid under stones, or without cover on ledges.",
+     "text": "In some places the eggs are laid under stones, or without cover on ledges.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1062,
+   "page": "708",
+   "lines": [
+    [
+     1062,
+     22
+    ],
+    [
+     1062,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1062,
+     "page": "708",
+     "text_layer": "Incubation lasts fully a month, and the nestlings, which are covered at first with black down, remain for about three weeks in their retreat; being fed with herring-fry and other small fishes, carried transversely in the bills of their parents — as many as eight at a time.",
+     "text": "Incubation lasts fully a month, and the nestlings, which are covered at first with black down, remain for about three weeks in their retreat; being fed with herring-fry and other small fishes, carried transversely in the bills of their parents—as many as eight at a time.",
+     "differences": [
+      {
+       "text_layer": "parents — as",
+       "scan": "parents—as"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1062,
+   "page": "708",
+   "lines": [
+    [
+     1062,
+     26
+    ],
+    [
+     1062,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1062,
+     "page": "708",
+     "text_layer": "Crustaceans and other marine creatures are also eaten; the birds going out to procure food with great regularity, and flying long distances — sometimes fifty miles — on the quest.",
+     "text": "Crustaceans and other marine creatures are also eaten; the birds going out to procure food with great regularity, and flying long distances—sometimes fifty miles—on the quest.",
+     "differences": [
+      {
+       "text_layer": "distances — sometimes fifty miles — on",
+       "scan": "distances—sometimes fifty miles—on"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the dash is printed in two pieces, a short stroke and a long one with a hair's gap between them, as a dash is lengthened to fill out its line; it stands between the same two words and is set as one dash, as the other dash of the passage is",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "distances—sometimes",
+        "picture_has": "distances-—sometimes",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. The dash after 'distances' is longer than the dash in 'miles—on' and seems to be in two pieces: a short stroke next to 'distances', a very small gap, then the long dash. It may be one dash with a worn place. All letters and the other marks agree.",
+      "words": "Crustaceans and other marine creatures are also eaten; the birds going out to procure food with great regularity, and flying long distances—sometimes fifty miles—on the quest.",
+      "then": "kept: the dash is printed in two pieces, a short stroke and a long one with a hair's gap between them, as a dash is lengthened to fill out its line; it stands between the same two words and is set as one dash, as the other dash of the passage is"
+     }
+    ]
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 1062,
+   "page": "708",
+   "lines": [
+    [
+     1062,
+     35
+    ],
+    [
+     1062,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1062,
+     "page": "708",
+     "text_layer": "length 13 in.",
+     "text": "length 13 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up"
+   ],
+   "label": "Length",
+   "value": "13",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "33.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 1062,
+   "page": "708",
+   "lines": [
+    [
+     1062,
+     35
+    ],
+    [
+     1062,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1062,
+     "page": "708",
+     "text_layer": "wing 6 in.",
+     "text": "wing 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1062,
+   "page": "708",
+   "lines": [
+    [
+     1062,
+     36
+    ],
+    [
+     1062,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1062,
+     "page": "708",
+     "text_layer": "In autumn the horny frontal sheath of the bill is shed in several pieces, and the bill is consequently much smaller in winter, as well as duller in colour.",
+     "text": "In autumn the horny frontal sheath of the bill is shed in several pieces, and the bill is consequently much smaller in winter, as well as duller in colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1061/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "nest2",
+     "range2",
+     "range3",
+     "range5",
+     "nest3",
+     "nest4",
+     "nest5",
+     "food1",
+     "food2",
+     "number1",
+     "number2",
+     "range6"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 1061,
+   "parts": [
+    [
+     "The Puffin is",
+     "the AIcce."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 1062,
+   "parts": [
+    [
+     "A large race",
+     "70° N. lat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 1062,
+   "parts": [
+    [
+     "A detailed description",
+     "being larger."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "nest2",
+  "range2",
+  "range3",
+  "range5",
+  "nest3",
+  "nest4",
+  "nest5",
+  "food1",
+  "food2",
+  "number1",
+  "number2",
+  "range6"
+ ]
+}

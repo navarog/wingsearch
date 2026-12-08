@@ -1,0 +1,26 @@
+{
+ "bird": "Eudyptes chrysocome",
+ "files": {
+  "sections/wikipedia/Western_rockhopper_penguin.html": {
+   "url": "https://en.wikipedia.org/wiki/Western_rockhopper_penguin",
+   "fetched": "2026-12-06T15:53:12Z",
+   "bytes": 255706,
+   "sha256": "b09af7a8728dbf058bd6af520404a9235bec06c1be204bf5541931133d9b573f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q688641.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q688641.json",
+   "fetched": "2026-12-05T05:37:41Z",
+   "bytes": 155726,
+   "sha256": "ec6c553fb45e08070778112d92a2fbe261ece6e7fa245de2246d85679a4291e3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q688641.html": {
+   "url": "https://www.wikidata.org/wiki/Q688641",
+   "fetched": "2026-12-06T15:53:22Z",
+   "bytes": 551187,
+   "sha256": "e10a9fae5dce6fc1bb09dccc281e79b56d1c8e272cdef2479617485e4023540e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

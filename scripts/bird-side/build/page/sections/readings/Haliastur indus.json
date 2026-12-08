@@ -1,0 +1,989 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Haliastur indus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among birds of prey, a grown brahminy kite is easy to pick out: its head and breast are white, against a reddish-brown body.",
+   "key_sha256": "5f3af80dd18566bd52e9a88b6449b30e144a13505ff99a96ed1fe9fb123a8a16",
+   "note": "The grounds say: \"reddish-brown body […].\" They speak of adults, and the line says \"a grown brahminy kite\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 45–51 cm",
+   "key_sha256": "21fe70d7ea1c34f051226f26ea6d38b9690a811a14d53ded94b4acc1efa01a94",
+   "note": "The grounds say \"measures 45–51 […]\". The number, the unit and the name of the figure all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 109–124 cm",
+   "key_sha256": "160503ae67910815a94847d155da7fda58be3fe18101036f208caed008246cfc",
+   "note": "The grounds say \"109–124 cm […]\". \"Wings, spread\" is the wingspan, so the figure is named rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing tips are black. Apart from them and from the white of head and breast, the feathers are chestnut.",
+   "key_sha256": "b3f2668991f0fa5202cb653eaf3b7971b1fd74c5a43753422bf8b20a2aebe997",
+   "note": "The grounds say \"chestnut plumage except […]\". The line says the same in other words.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found mainly by the coast and on wetlands inland. There it eats dead fish, among other prey.",
+   "key_sha256": "c4b6d87351ef3aaa76d49eb71c5192a25397643c2f371499fb4148f67c6db6ac",
+   "note": "The grounds say \"found mainly on […]\". The line keeps the hedge \"mainly\", and \"among other prey\" matches \"and other prey\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 320–673 g",
+   "key_sha256": "35d248b51fa3f3c13cdaff479d077ea845bbf35eab9c6c35822008bf504f29bf",
+   "note": "The grounds say \"weighs 320–673 g\". The figure and the unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is about as big as the black kite and flies in the typical way of a kite, its wings held at an angle. Its tail, though, is rounded; the red kite and the black kite have forked tails.",
+   "key_sha256": "d48654958dacaf8167942cc8f7ea594f3995911986b98475fea3a368932052b7",
+   "note": "The grounds say \"about the same […]\" and \"tail is rounded unlike ... red kite, and […]\". The line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book gives the female’s measures and says males are very little less.",
+   "key_sha256": "058952ce2c5e1a12e70e1f7d2ab5a00e8e415dbc6551e16296f3711dfb4aa476",
+   "note": "The grounds are Blanford, 1895, a book, which gives \"Length of female about 19...\" and \"Males very little less.\" The line names the right kind of source and the right year.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are browner. They can still be told from the black kites of Asia, whether those stay or migrate: the young brahminy kite looks paler, and it has shorter wings and a rounded tail.",
+   "key_sha256": "f3bd3c35f9648e19862dd9be527b50d9cb0e764679e8a62c4da99efa0ec3ae27",
+   "note": "The grounds say \"juveniles are browner […].\" \"Whether those stay or migrate\" renders \"resident and migratory races\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book found it common on the sea-coast and near rivers, marshes and large tanks, but rare in the drier parts of the country and in hill forest. It is rarely seen away from water, the book says.",
+   "key_sha256": "199ee0ecbf12c7941e01a6edbe065165aebc71ec9eac50b2ec8f2ea4c698e1b3",
+   "note": "The grounds are Blanford, 1895: \"common on the sea-coast, and near rivers, marshes, and large tanks, rare in the drier parts of the country and in hill forest\" and \"it is rarely seen away from water.\" The line leaves out the range (India, Ceylon, Burma), which is allowed.",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says it abounds in Calcutta and many other ports, where it perches on the rigging of ships and feeds on refuse thrown overboard.",
+   "key_sha256": "b27d34cde644d2bca02c842649738f6e79f86424ce370a05b9254dee00e55041",
+   "note": "Matches Blanford 1895, p. 373: 'abounds in Calcutta and many other ports, perching on the rigging of ships and feeding on refuse thrown overboard.' The source kind and year are right.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is seen mainly on the plains. In the Himalayas, though, it can sometimes turn up above 5000 feet.",
+   "key_sha256": "62daf55920395dc94105b1cd3f5d9ee445f8af05d330448a31adc65357ccaac1",
+   "note": "'mainly seen in […].' Both hedges, 'mainly' and 'sometimes', are kept.",
+   "rests_on": [
+    "wp:Distribution_and_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is chiefly a scavenger. Its main food is dead fish and crabs, above all in marshland and wetlands. Now and then it also hunts live prey, bats and hares for example.",
+   "key_sha256": "c66cdcc924a64e75e5ede5879bf43f55fe834d65496539fc0f8723e84e24098b",
+   "note": "'primarily a scavenger […].' The line keeps every hedge.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In India it also eats cooked food or rice that has been left as an offering.",
+   "key_sha256": "39d8fa6c41e4239403b4cd325d74ae944088673e673a14d28990143af9ddb4a0",
+   "note": "'It also eats […].' The line says the same.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book has it pick small fish off the surface of the water with its claws, and catch frogs or crabs in paddy-fields and marshes. At other times, the book says, it feeds on insects, or robs crows or kites.",
+   "key_sha256": "50723c0c0df2301ae2b3771243790894fa5a76fe3c9daad7c8bbeb75107f9a92",
+   "note": "Both Blanford 1895 sentences are rendered faithfully: fish picked off the water surface with its claws, frogs or crabs in paddy-fields and marshes, and 'at other times' insects or robbing Crows or Kites.",
+   "rests_on": [
+    "food3",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These kites may also try to steal the prey of other birds.",
+   "key_sha256": "101a7cceb37f23303b41341a7f9b6d9ac52f94da2144c5efe89c5c7117e4137d",
+   "note": "'They may also […].' The line keeps the 'may'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e47535a6f62da9a7a8460190cfc35d02da37dbda7f90e4309991d5c068547d30",
+   "note": "'A clutch of two ... eggs' gives 2 eggs, with no hedge in the source.",
+   "rests_on": [
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 26–27 days",
+   "key_sha256": "0549a3fd2475bd10ede5f122a19ba24e7c5c3b390daf51a6eb39f8a8ca57d638",
+   "note": "'The incubation period […].' The 'about' and the span are kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s8"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest is built of sticks and small branches and lined with leaves; inside it has a bowl. It sits in a tree of one kind or another, often a mangrove.",
+   "key_sha256": "3dea5652863ec138ec322979b5d1e0047855a77708c495e509679eeb727ae98f",
+   "note": "'constructed of small […].' The line keeps 'often'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They show a good deal of faithfulness to a place: year after year they nest in the same area. In a few rare cases they were seen nesting under trees, on the ground.",
+   "key_sha256": "95c34e6317dae53297f3a7828a2e369f86b82aa24970defad81926c3a2b4907d",
+   "note": "'considerable site fidelity […]' and 'In some rare instances ... nest on the […]' are both rendered faithfully.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are oval and measure 52 by 41 mm. Their colour is a dull or a bluish white. Both parents share in building the nest and in the feeding, but probably only the female sits on the eggs.",
+   "key_sha256": "04c131605852b03819a1f53be8935b375fdfc129c5aa145a8e91a96250f24652",
+   "note": "The ground says \"dull-white or […]\" and \"likely only the […]\". The hedge is kept as \"probably\", and leaving out the clutch of two is no fault.",
+   "rests_on": [
+    "wp:Behaviour/p1/s6",
+    "wp:Behaviour/p1/s7"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book calls the eggs greyish white, unspotted or scantily speckled or blotched with reddish brown.",
+   "key_sha256": "4c3225b9c56ce5f5ce443dcdff9cfe3e7a90bb4d414ffd40e441e45577831ca9",
+   "note": "The line matches Blanford 1895, p. 374: \"greyish white, unspotted or scantily speckled or blotched with reddish brown\". The kind of source and the year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In South Asia the birds breed between December and April. In Australia’s south and east the season runs from August to October; in its west and north, from April to June.",
+   "key_sha256": "97f2d968a0262659a8c2a93e6097af0344d822444946d6e5c7f8b55c74ff2d77",
+   "note": "South Asia \"December to April\", southern and eastern Australia \"August to October\", and the north and west \"April to June\" are all given as the grounds give them.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "roost1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They sleep together in roosts, on big trees that stand alone. In one place, as many as 600 were seen.",
+   "key_sha256": "bec820bf7643943d0d92f8067043075df171fb5f380cbfaff1bc9b9e6c3eb9b0",
+   "note": "The ground says \"roost communally on […]\". The line keeps the \"as many as\" hedge.",
+   "rests_on": [
+    "wp:Behaviour/p4/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "mob1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They may mob bigger birds of prey, the Aquila eagles for example.",
+   "key_sha256": "abb1b5abf410633ac8d366034da9c68207a9eb461582cfa6d8985899a4ca4e57",
+   "note": "The ground says \"They may mob […]\". The hedge \"may\" and the \"such as\" are kept.",
+   "rests_on": [
+    "wp:Behaviour/p5/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "mob1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some cases where they mobbed steppe eagles, the kites came under attack and were injured or killed.",
+   "key_sha256": "b122455ebb8a56a633ce1c08ff8d04593c739efe3be9b982325ff7e6e5f6ff64",
+   "note": "The ground says \"In some incidents […]\". The line keeps \"some\".",
+   "rests_on": [
+    "wp:Behaviour/p5/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call sounds like mewing and is written “keeyew”.",
+   "key_sha256": "c7f78ab98dbdfe45adeddc942f7ac05517a48cedf3ddeecc8532408fdb84925a",
+   "note": "The ground says \"The call is […]\". The line is a fair plain rewording.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book calls the cry kite-like: a peculiar squealing sound, uttered on the wing.",
+   "key_sha256": "31d78e21ac7c149433a38069632c23cce3ed51595670c0ce39f934beaa05fa2d",
+   "note": "Blanford 1895, pp. 373–374, says \"The cry is Kite-like, a peculiar squealing sound, uttered on the wing\". The year and kind of source are right.",
+   "rests_on": [
+    "cry1",
+    "cry2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "swim1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A kite fishing over water may sometimes come down in it. Then it swims, and gets back into the air without much trouble.",
+   "key_sha256": "489f42a13843b64271db8252a6502db5215b56aa1b71f816a5fce5cac107d73d",
+   "note": "The ground says \"may sometimes land […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "India, Sri Lanka and Myanmar are filled whole, though the 1895 book calls the bird rare in the drier parts of the country and in hill forest. Its Ceylon is drawn as Sri Lanka, its Burma as Myanmar, its Siam as Thailand. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "c41ca3c43fcd123f8d44baf19813949a4c161bc290e780d3092655de46800b04",
+   "note": "The fills of India, Sri Lanka and Myanmar, the old-name renderings and the \"rare in the drier parts of the country and in hill forest\" caveat match the book. But the page fills South-Eastern Asia and Australia (main part), which take in Cochin-China, the Malay Peninsula and Northern Australia, so calling these places \"not drawn\" can be read as more than the map shows.",
+   "rests_on": [
+    "habitat1",
+    "name10"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a familiar bird in the skies above Nepal, India, Sri Lanka, Bangladesh, Pakistan and Iran, over southeast Asia, and south as far as New South Wales in Australia. All over that region the bird is widespread, and it stays the whole year.",
+   "key_sha256": "5f3e79c9d5414619cc28e0497135d055af84b75a51fd0649a3f599f534cb9aaf",
+   "note": "The grounds say \"a familiar sight […]\" and \"widespread and resident\". The line gives the same lands and reads \"resident\" fairly as staying the whole year.",
+   "rests_on": [
+    "wp:Distribution_and_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book finds it throughout India, Ceylon and Burma and says it does not range further west; to the east it names China, Cochin-China, Siam and the Malay Peninsula.",
+   "key_sha256": "195c50dbf8723b3c3b32eefabed34404b47a2277011520607bddea7f36adbdb8",
+   "note": "Blanford 1895, p. 373, says \"Throughout India, Ceylon, and Burma\", \"does not range further to the westward\" and \"eastward it is found in China, Cochin-China, Siam, and the Malay Peninsula\". The source kind and year match.",
+   "rests_on": [
+    "habitat1",
+    "name10"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some parts of its range it moves with the seasons, and these moves are linked to rainfall.",
+   "key_sha256": "40b4bcbae01c1612a2989550a71851644b748af5ddaebd645e3db9a1e697c04f",
+   "note": "The source says \"seasonal movements associated […]\". The line keeps the hedge \"some parts\".",
+   "rests_on": [
+    "wp:Distribution_and_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some parts the species is declining; Java is one such part.",
+   "key_sha256": "4b7064e7ccbbc5546fbfe1b8866bdc0176960705d31b59a2211fd811c243a0a3",
+   "note": "The source says \"on the decline […]\". The line keeps \"some parts\" and gives Java only as one example.",
+   "rests_on": [
+    "wp:Distribution_and_status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds may play: they let leaves fall and try to catch them again in mid-air.",
+   "key_sha256": "401f35c61e010d1872416477c8d20d5f8308620f7b53770c8b71b4cbfc06f23c",
+   "note": "The source says \"Young birds may […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is on record from the Mekong River: Irrawaddy dolphins herd fish up to the surface, and brahminy kites take advantage.",
+   "key_sha256": "570c45474928e18032d97f47f44db7d9e80f24c3ace0c0342b14265a8d6ec792",
+   "note": "The source says \"recorded taking advantage […]\". The line adds nothing to this.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says this kite seldom attacks small birds unless they are sickly or weak. Yet a Mr. Rainey saw one kill and eat a kingfisher, which had carried off a small fish just as the kite was stooping at it.",
+   "key_sha256": "d44e2c7651a06933ec3eb822d05d7a613defc373531da98ad79a5ae42fac76e6",
+   "note": "Blanford 1895 says \"seldom assailed by it unless sickly or weak\" and that Mr. Rainey saw one \"kill and eat a Kingfisher ... that had carried off a small fish on which the Kite was in the act of stooping\". The line matches this.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says the name Brahminy Kite comes from the bird’s link with Vishnu.",
+   "key_sha256": "4afdba79dd26b2263b11070d282b00f8c9d48c1c5e1e5008ffa7c47fe94abb77",
+   "note": "Blanford 1895, p. 374, says \"The name of Brahminy Kite is due to the association of this bird with Vishnu\". The source kind and year match.",
+   "rests_on": [
+    "name11"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Hinduism this kite counts as the present-day representation of Garuda, Vishnu’s mount.",
+   "key_sha256": "3491c05e1f2f07636ae37ba43bf2a5aaae50234589b131a55e7916aa2908529a",
+   "note": "The source says \"In Hinduism, it […]\". The line says the same.",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another of its names is “red-backed sea-eagle”.",
+   "key_sha256": "246412ac695ccee6a9c8033cb58c734843b4edd07c6c99e641fe7b650e22ae86",
+   "note": "The source says \"also known as […]\". The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Indonesia its name is elang bondol, and it is Jakarta’s official mascot.",
+   "key_sha256": "b307b483afcb5865d296b6d6d8fbea20af0b33c2aeb2c8543b0c97195cef65b6",
+   "note": "The source says \"Known as elang […]\", and the line says the same.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mathurin Jacques Brisson, a French zoologist, described and pictured it in 1760, from a specimen that had been collected at Pondicherry in India. His French name for it was L’aigle de Pondichery.",
+   "key_sha256": "e92b9a06148be352aff8f3cacd7345752ad450dfea291c4a6ae264c5925fdd5f",
+   "note": "The source gives \"In 1760, French […]\" and \"He used the […]\". The line matches both.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scientific name came later: in 1783 Pieter Boddaert, a Dutch naturalist, coined Falco indus.",
+   "key_sha256": "963ea7fef6e5ddc319fa1655e16761240b3a9fd5b8135dc2007a8a2ae2c0aeae",
+   "note": "The source says \"Neither Brisson nor […]\". \"Came later\" is carried by this.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Langkawi, an island of Malaysia, is named after this bird. “Kawi” is a stone like ochre, used to decorate pottery; the word points to the main colour of the bird’s plumage.",
+   "key_sha256": "2da899628bcbc0fc41cb60013c9c3252d3026dbb2f3dfffa6089def049b9fad9",
+   "note": "The source says \"the island of Langkawi… is named after […])\". \"An island of Malaysia\" is a plainer form of \"In Malaysia, the […]\".",
+   "rests_on": [
+    "wp:In_culture/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The spread wings measure more than twice the bird’s length.",
+   "key_sha256": "a8a6af1517f79f1d4173d915c9d075b14e5f7fbb1a745265f4ccda553ed00f8e",
+   "note": "The length is 45–51 cm and the wingspan 109–124 cm. Even the smallest wingspan (109) is more than twice the greatest length (2×51=102).",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Crabs” is Wikipedia’s word; “frogs” and “insects” are an 1895 book’s words.",
+   "key_sha256": "63c945d5572fdc43e310c4395247f3686d91a3bab43698eff6d4325c4ca9720e",
+   "note": "\"crabs\" comes from Wikipedia's \"dead fish and crabs\". \"frogs\" (\"captures frogs or crabs\") and \"insects\" (\"feeds on insects\") come from Blanford 1895. The insects picture is a flying beetle, judged a stand-in.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "food3",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Cochin-China”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "07900bf97debbd8df37add13c6b7781f8390fb441bf5c0d9f435d9f7315ff29e",
+   "note": "The book does name \"Cochin-China\", and the map grounds list it as \"Named in the book, not drawn\". The area set itself is not given here, so the claim that no area has that name rests on the map summary.",
+   "rests_on": [
+    "name10"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Malay Peninsula”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "6ef081858604bc801a1303f73693a29ced1880f562bb2ef174ae90a929ca2d91",
+   "note": "The book does name \"the Malay Peninsula\", and the map grounds list it as not drawn. The area set is not shown, so the claim that no area has that name rests on that summary.",
+   "rests_on": [
+    "name10"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout the Malay Archipelago and Northern Australia”, and the map does not draw it: the book names these lands for closely allied forms or subspecies, which it tells apart from this bird, so nothing is filled for these words.",
+   "key_sha256": "3e0d509ccd97ede3467baf9bc88e03ee7899f1732b3d0811a12a7209f9812b4c",
+   "note": "The book gives these lands for \"closely allied forms or subspecies known as H. intermedius and H. gerrenera\", set apart from \"This bird\". It is right that nothing is filled for these words.",
+   "rests_on": [
+    "name10"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1895, but for Nepal, Pakistan, Bangladesh, south-east Asia and the main part of Australia, which sentences of Wikipedia’s add. All of that part of Australia is filled, though the first line below has the bird no further south than New South Wales. Iran, named in that line too, is left plain: by the 1895 book the bird does not range further west.",
+   "key_sha256": "476c62023dd1127686419915b45e70af47c617e34a142edd131a5863e6a3c293",
+   "note": "From the book: India, Ceylon, Burma, China and Siam, matching the fills India, Sri Lanka, Myanmar, PRC and Thailand. Nepal, Pakistan, Bangladesh and […] come from the Wikipedia sentence, and Australia from \"found in… Australia\" in the lead. The note openly admits that main-part Australia is filled beyond \"as far south […]\" and that Iran is left plain because the book says \"does not range further to the westward\".",
+   "rests_on": [
+    "habitat1",
+    "name10",
+    "wp:Distribution_and_status/p1/s1",
+    "wp:Distribution_and_status/p1/s1",
+    "wp:Distribution_and_status/p1/s1",
+    "wp:Distribution_and_status/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_status/p1/s1",
+    "habitat1",
+    "name10"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Throughout India, Ceylon, and Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4db408d9e1c9a46d5ceb1e08d37227fcbf60e41edde08e32946a4412f6aa50bf",
+   "note": "The words \"Throughout India, Ceylon, and Burma\" say the bird is found in India. In 1895 the book's \"India\" meant British India, which covers the map's India and more, so the area is fully covered.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Throughout India, Ceylon, and Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5a4dab5549bfdc23a2436169451c52cd5c0c3bfafd307fb5637713780e3995b4",
+   "note": "The words \"Throughout India, Ceylon, and Burma\" name Ceylon, the older name of Sri Lanka, as a place where the bird is found.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Throughout India, Ceylon, and Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "11a3daaecf03494aa80a6c6d472b3354173c79882057cec6431202c4c1c46320",
+   "note": "The words \"Throughout India, Ceylon, and Burma\" name Burma, the older name of Myanmar, as a place where the bird is found.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “eastward it is found in China, Cochin-China, Siam”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4a658557455c3876817fd9213c238221a399b46ef86f1a1bacc268a341619eb8",
+   "note": "\"eastward it is found in China\" says the bird is found in China. The book likely means only part of China, which the rule allows. \"eastward\" introduces the list and is not a limit.",
+   "rests_on": [
+    "name10"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “eastward it is found in China, Cochin-China, Siam”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8e520489e5f78a64958a443fa343c28b382a0e036aa82fd6b77fd433c8ec3b17",
+   "note": "\"eastward it is found in ... Siam\" names Siam, the older name of Thailand, as a place where the bird is found.",
+   "rests_on": [
+    "name10"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f5e282ce846db1c753e42194c96dd3d28f42667cc6b67a78bc284be1d5b8dbc0",
+   "note": "\"a familiar sight […] ... Nepal ... widespread and resident\" names Nepal without a hedge as a place where the bird lives.",
+   "rests_on": [
+    "wp:Distribution_and_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4a1c235dcae8a3d8265f971477927b7c7f5246e3a91a2e09e157861a1a31f0f1",
+   "note": "\"a familiar sight […] ... Pakistan ... widespread and resident\" names Pakistan without a hedge as a place where the bird lives.",
+   "rests_on": [
+    "wp:Distribution_and_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bangladesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bangladesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "70895af4c0b9ea6eb2608bf6ca894bd6590e369db17397bf2e642fe625428fa1",
+   "note": "\"a familiar sight […] ... Bangladesh ... widespread and resident\" names Bangladesh without a hedge as a place where the bird lives.",
+   "rests_on": [
+    "wp:Distribution_and_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South-Eastern Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “southeast Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "83273eb0b012a1cdfda1c2a8ef3cb934e4780917176814634a4523802d03972e",
+   "note": "\"a familiar sight […] ... southeast Asia ... widespread and resident\" names southeast Asia without a hedge as a place where the bird lives.",
+   "rests_on": [
+    "wp:Distribution_and_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "31aa58e11e2fc2b4f8e4790ae04dddb3385db7ca17e1f88b02286b41d50183e7",
+   "note": "\"found in the […]\" names Australia without a hedge as a place where the bird is found.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b0f1ede6a3b7fd5029ce4c33f6ff26109d626a20bbea88fdcb56f18ba33a478c",
+   "note": "The sentence says only \"evaluated as being […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Distribution_and_status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chestnut kite with a white head",
+   "key_sha256": "8c25fcbd8d697d25212c95e650c9b9f0cf613eae7a0ff1da5c8642f7eb284157",
+   "note": "The grounds say \"chestnut plumage except […] carries \"chestnut kite with a white head\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3e4530b78805be5b2ea273bf67efc562792d0571651cc2362c57c5d3768aa85d",
+   "note": "What stands under the title is weight, a size comparison with the black kite, the 1895 measures, and how the plumage and shape look. All of this is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s4",
+    "size2",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says:",
+   "key_sha256": "81aa7c6cb998b6f87a98d030c708dc33ec7fabafed4c7e0d45b645aa1a29762e",
+   "note": "The quotation is from W. T. Blanford, The Fauna of British India: Birds, vol. III, 1895, so \"An 1895 book\" names the right kind of source and the right year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the line introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "deb66107a05215f4eddcab5c530218539526abb0abb6c8e7b2ab78f3b543ba7c",
+   "note": "Under the title stand communal roosting, mobbing, the call \"keeyew\", the 1895 cry and swimming after landing in water. These are behaviour and voice and claim nothing more.",
+   "rests_on": [
+    "wp:Behaviour/p4/s1",
+    "wp:Behaviour/p5/s1",
+    "wp:Behaviour/p5/s2",
+    "wp:Description/p3/s1",
+    "cry1",
+    "cry2",
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "India, Sri Lanka and Myanmar are filled whole, though the 1895 book calls the bird rare in the drier parts of the country and in hill forest. Its Ceylon is drawn as Sri Lanka, its Burma as Myanmar, its Siam as Thailand. “About this map” lists the places the book names without a fill of their own; the fills of south-east Asia as a whole and of Australia rest on sentences of Wikipedia’s, not on the book’s words.",
+   "key_sha256": "80d88c1460c42b6c5e91edba4e3c158b08cdbb8e19df98c018ed0bfd85fe5f16",
+   "note": "The book says \"Throughout India, Ceylon, and Burma… rare in the drier parts of the country and in hill forest\", and the legend draws these as India, Sri Lanka and Myanmar, with Siam as Thailand. The legend marks \"southeast Asia\" and \"Australia\" as Wikipedia's words, and \"Named in the book, not drawn\" lists Cochin-China, the Malay Peninsula and the Malay Archipelago/Northern Australia. The grounds do not show the heading \"About this map\" itself.",
+   "rests_on": [
+    "habitat1",
+    "name10"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Crabs” is Wikipedia’s word; “frogs” and “insects” are an 1895 book’s words.",
+   "key_sha256": "892eeff0ced57ab0763b66bef12d53ababc88af127c8706a7946fa75f92cad9d",
+   "note": "“Crabs” stands in the Wikipedia sentence (“feeding mainly on […]”), and “frogs” and “insects” stand in Blanford's Fauna of British India, 1895 (“captures frogs or crabs”, “feeds on insects”). The beetle picture is judged a stand-in for “insects”, as the line says.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "food3",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "which",
+   "kind": "say",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "Sri Lanka, Myanmar and the main part of India, which leaves out the Andaman and Nicobar Islands, are filled whole for the 1895 book, though it calls the bird rare in the drier parts of the country and in hill forest. Its Ceylon is drawn as Sri Lanka, its Burma as Myanmar, its Siam as Thailand. “About this map” lists the places the book names without a fill of their own; the fills of south-east Asia as a whole and of Australia rest on sentences of Wikipedia’s, not on the book’s words.",
+   "key_sha256": "45794ac01a512a9567507aea92f3b7fe4812bc5a5593a2f86bbfa55a9e2fafde",
+   "note": "The book's words carry the fills of India, Ceylon (Sri Lanka) and Burma (Myanmar), the rarity \"in the drier parts of the country and in hill forest\", Siam as Thailand, the places named but not drawn, and the Wikipedia-based fills of south-east Asia and Australia. The added clause \"which leaves out the Andaman and Nicobar Islands\" is not in any ground; the grounds give only \"India (main part)\" without saying what it leaves out.",
+   "rests_on": [
+    "habitat1",
+    "name10"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The fills are from a book of 1895, but for Nepal, Pakistan, Bangladesh, south-east Asia and the main part of Australia, which sentences of Wikipedia’s add. All of that part of Australia is filled, though the first line below has the bird no further south than New South Wales. Iran, named in that line too, is left plain: by the 1895 book the bird does not range further west.",
+   "key_sha256": "9d8a35feddec8d591ea4c32a8b3dfae50f77e477895c35c7d3bc9964cb481cc0",
+   "note": "The legend shows Nepal, Pakistan, Bangladesh, South-Eastern Asia and Australia (main part) resting on Wikipedia's words, and the rest on the 1895 book. The Wikipedia line says \"as far south […]\" and names Iran, which is not among the filled areas. The book says \"This bird does not range further to the westward\".",
+   "rests_on": [
+    "habitat1",
+    "name10",
+    "wp:Distribution_and_status/p1/s1",
+    "wp:Distribution_and_status/p1/s1",
+    "wp:Distribution_and_status/p1/s1",
+    "wp:Distribution_and_status/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_status/p1/s1",
+    "habitat1",
+    "name10"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the area “India (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Throughout India, Ceylon, and Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0bb03bef72ee94a042ff8f681878f8b34b74ef0e0eb030977df4e7ca663e7449",
+   "note": "\"Throughout India, Ceylon, and Burma\" names India as a land where the bird is found, which carries Lives for India (main part). The rarity in drier parts and hill forest does not undo the fill.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Haliastur indus",
+   "fact": "which",
+   "kind": "say",
+   "round": "622",
+   "verdict": "true",
+   "line": "Sri Lanka, Myanmar and the main part of India are filled whole for the 1895 book, though it calls the bird rare in the drier parts of the country and in hill forest. Its Ceylon is drawn as Sri Lanka, its Burma as Myanmar, its Siam as Thailand. “About this map” lists the places the book names without a fill of their own; the fills of south-east Asia as a whole and of Australia rest on sentences of Wikipedia’s, not on the book’s words.",
+   "key_sha256": "3a97c1c7e6e13b6cc162af185253185d3beabe6e3c53f7d4148f82005eb3ad15",
+   "note": "The book's words \"Throughout India, Ceylon, and Burma … rare in the drier parts of the country and in hill forest\" and \"Siam\" match the legend's India (main part), Sri Lanka, Myanmar and Thailand. The \"not drawn\" list (Cochin-China, the Malay Peninsula, the Malay Archipelago and Northern Australia) matches the line's account. The legend shows the South-Eastern Asia and Australia fills resting on Wikipedia's words, as the line says.",
+   "rests_on": [
+    "habitat1",
+    "name10"
+   ]
+  }
+ ]
+}

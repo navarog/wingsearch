@@ -1,0 +1,910 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small sea duck is named after Harlequin, a character in colourful clothes from the commedia dell’arte, a theatre of Italy.",
+   "key_sha256": "3eaf3698add53dfb8cfc1e670d56418dcbc18b1a8fc3e2d9554e38a85b7a16aa",
+   "note": "Matches \"small sea duck\" and \"takes its name […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name comes from histrio, the Latin word for an actor. A 1903 book explains: the bird is decked out in various colours, as if to play a part.",
+   "key_sha256": "ff7708aec2e7807e8dcd3619ae5e1d0c8676f0357b155bc594cb438eeaa71968",
+   "note": "\"species name comes […]'\". Coues 1903 explains histrionicus as \"the bird being tricked out in various colors, as if to play a part\", and histrionicus is both the genus and species name.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "gname"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds this one species of its genus remarkable for its fantastic markings: the male is patched with different colours.",
+   "key_sha256": "b0f47c75c0c77bfff5a00ab4de8109d9705f82a506b7ef275efbf893ac8d97a5",
+   "note": "Coues 1903 writes of the genus: \"One species, remarkable for its fantastic markings, the ♂ being patched with different colors\". The genus's one species is this bird.",
+   "rests_on": [
+    "gone"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding male is slate blue, dark on head and neck and mostly lighter on the body, with chestnut sides.",
+   "key_sha256": "dfa12f4e57ab7b091b709fd56702f565472ef9602ac0aec6dd4a5830ed7a8292",
+   "note": "\"The head and […]\" and \"The body is […]\". \"Largely\" is kept as \"mostly\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His white marks: before the eye a big crescent, behind it a small round dot, down the neck’s side a bigger oval spot, and between head and breast a collar edged with black.",
+   "key_sha256": "33de3eb2ac2fac7242eb5a166aa63afb10eeea25947ab035a70024ce063088fa",
+   "note": "\"large white crescent […]\" and \"A black-bordered […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "lookf",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three white patches mark the head of a female; her feathers are brownish grey, less colourful than a male’s.",
+   "key_sha256": "cc0cd587e7181a0348c32339a46b3221a81fdf0521bdb1ad4ca00c232b75ea04",
+   "note": "\"Adult females are […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "sizef",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its measures for the male; the female, it says, is at or under the lowest or the average of them.",
+   "key_sha256": "f3a69e9e16d752f624809ecd66602eff7069a06ad1655ef643a71a39f12eb3f1",
+   "note": "Coues 1903 gives the measures for \"♂\", then \"♀ at or under these minima or averages\".",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds along cold streams whose water moves fast.",
+   "key_sha256": "cfaefd4288bace3c40545e510e9fc21a3c2fa3b510d20db0bb4755840c0bf991",
+   "note": "\"Their breeding habitat […]\". The places are left out, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is usually found near white water and pounding surf.",
+   "key_sha256": "db1f9a5d15cf37cce7252848d1e6b768a003c01b8e988e2a226bfa37c3c08f44",
+   "note": "\"They are usually […]\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates, though over no great distance. Most birds winter by rocky shores along the Pacific and the Atlantic coast.",
+   "key_sha256": "c0ddd242b347f5540e8f79276114a86b156c4d265b40dc71defd872d09cebded",
+   "note": "\"They are short […]\"; the hedge \"most\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects, crustaceans and molluscs are what it eats.",
+   "key_sha256": "d3763270d12ce6fad602f3ac55d8eeab46efd9e9dc3c7319620e0193947e0bf8",
+   "note": "The ground says \"They eat molluscs […]\". The line names the same three foods in another order.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gets its food by diving or by swimming below the surface, and it dabbles too.",
+   "key_sha256": "fd4f39c9218b87a51889e3d360401a39cb30ab8d73a7e3680bc3b453776e98f2",
+   "note": "The ground says \"feed by swimming […]\" and \"They also dabble\". The line restates both.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–8 eggs",
+   "key_sha256": "fe9007cc116ff8e9ffd8a937fa39bb102ae90bc278d2c3199c2a5c81fa14a407",
+   "note": "The ground says \"4 to 8 […]\". The figure and the name match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 27–29 days",
+   "key_sha256": "539a0b2682c85ff0d7b80988edabbe301949bd0ff109ea0844d9a6442395964c",
+   "note": "The ground says the eggs \"are incubated for […]\". \"Sat on\" is a plain word for incubated.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: 5.1–6.2 cm",
+   "key_sha256": "ec6721293840fb29bb2d601fd2a9e0a7ddce906787abe3185a019faf3730c138",
+   "note": "The ground says \"5.1–6.2 cm ... in length\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "egg-wid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s width: 3.6–4.1 cm",
+   "key_sha256": "f922f8cfe3f388b88277404e382fa976fd3aed388397f9a839531896aa968da8",
+   "note": "The ground says \"3.6–4.1 cm ... in width\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually the nest lies on the ground close to a stream, in a spot that is well hidden.",
+   "key_sha256": "e1d11a7c810561cdebd01577afeec9c55366d141b6ee2dbfc9b05deed4b13f69",
+   "note": "The ground says \"usually located in […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the nest is on the ground, under rocks and the like, or (with a question mark) in the hollow of a tree or stump; it is made of weeds, grasses and the parents’ down.",
+   "key_sha256": "ed798db892822753959c447ed82636c83341539bdde6b68e2c2abde63d628942",
+   "note": "Coues 1903 gives \"hollow of a tree or stump (?), or on ground, under rocks, etc., of weeds and grasses and parents' down\". The line keeps the question mark on the hollow and names the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the eggs pale buff or creamy.",
+   "key_sha256": "0084351f1bf927f85b1de843ad98d810f460269176012a9c2d665d0395ea88eb",
+   "note": "Coues 1903 says the eggs are \"pale buff or creamy\". The source kind and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A harlequin duck keeps to one mate. Pairs form during winter, the mating season, and their bonds last for more than one year.",
+   "key_sha256": "c80c1e41be8ac4b0eb7d4fa155f9dea2b65fe817ef409c27abf5c452e2a9359c",
+   "note": "The ground says \"monogamous mating system […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males rarely take part in caring for the young.",
+   "key_sha256": "0e9e496f05584cfd8ba514dbb71d6e51d1ced006223c939b44813a4ff3e4e5b5",
+   "note": "The ground says \"the males rarely […]\", and the line keeps \"rarely\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courting starts in a young duck’s first winter. A female finds success by her second year; a male rarely forms a lasting bond before his fourth winter.",
+   "key_sha256": "b18ea915383244135d93cef7d97cad5d7d3189806f265c591a5a46b880eba841",
+   "note": "The ground has \"begin courtship in […]\" and males \"rarely form a […]\". The line keeps all three and the hedge \"rarely\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female alike choose their mate and defend their bond, to show that they are faithful to their partner.",
+   "key_sha256": "c278524d0a9a3b62312b554b2f3465d99b458e52a316c550c1dc461138ff3ecf",
+   "note": "The ground says \"Both female and […]\". The line only uses plainer words.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe, Asia and North America are filled whole, though the book adds “northerly and chiefly coastwise”. Colorado and California are filled whole as “Breeds”, though the book means the mountains it names in them. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "c85e214b97fd4b12646a77c414869044c8b9084a4d301451048070ab730e04d9",
+   "note": "The legend fills Europe, Asia, North America (Lives) and Colorado, California (Breeds) from the book's words. The line openly gives the book's limits \"northerly and chiefly coastwise\" and \"Rocky Mts. … Sierra Nevadas\", and the list \"Named in the book, not drawn\" exists as it says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Iceland, in Greenland, in the east of Russia, and in the north-west and the north-east of North America.",
+   "key_sha256": "a02bf13e087e5eb78c174d4886da11c8e71167cf7566526b1c0de4a41648eb78",
+   "note": "The ground says \"Their breeding habitat is … northwestern and northeastern […]\", which names the same lands as the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In western Europe it turns up as a very rare migrant.",
+   "key_sha256": "ab907aa15f29d484748c23ffbfbce5dbf09616a78b45cb9cce04f57ab2f19024",
+   "note": "The ground says \"They are very […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it going south in winter to the “Middle States” and California, but not common on the Atlantic coast beyond northern New England.",
+   "key_sha256": "7ab127a0c377368527452b798a887ced2880809f21892d5c0abc98d932f51a8b",
+   "note": "The book is Coues, Key to North American Birds, 1903, and it says \"S. in winter to Middle States and California, but not common on Atlantic coast beyond northern New England\". The line gives the right kind of source and year and matches the words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In eastern North America its numbers are falling, and the population there is considered endangered.",
+   "key_sha256": "b1dfdc895809277361606c27bb8745527eee4cf4dca9634bf0435be1c4c01bcd",
+   "note": "The ground says \"The eastern North […]\", and the line keeps \"considered\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two possible causes are named: hydroelectric projects, which take away habitat, and oil spills near the coast, which kill birds.",
+   "key_sha256": "f66fbbb596de360622a3bc39b0d23e2ba609631cad1ac4f6c98d6f7570f29f9a",
+   "note": "The ground says \"Possible causes include […]\". The line keeps \"possible\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After a dive it bounces like a cork: its smooth, tightly packed feathers hold a lot of air and make it float extremely well.",
+   "key_sha256": "dd7ba88f462e3d9b868ea654f396b438f004218b50f81ddbda74b4ce354a241b",
+   "note": "The grounds say \"smooth, densely packed […]\" and \"exceptionally buoyant, making […]\". The line keeps both claims and the link between them.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The trapped air is vital, too, for keeping so small a body warm in chilly water.",
+   "key_sha256": "ec385242205ddb5108db2bcc5e87b6d9bb80bf9d8a8d3969fcf8f58c85d28f23",
+   "note": "The grounds say the trapped air \"is vital for […]\", and the line restates this plainly.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair can “divorce”: one partner or the other may leave to go after a better mate. This is uncommon, though.",
+   "key_sha256": "45ab8a3235aba6cc99265c98e279b2523578392f9f8ac517b11bcd0824ec0802",
+   "note": "The grounds say \"Either partner is […]\", and the line carries the hedge.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the only living species of its genus. Two more harlequin ducks, prehistoric ones, are known from fossils: one from Oregon, and one that lived in California.",
+   "key_sha256": "715ef56681f72079d440cb13b49d3e7db76913c4d7e80fd805ff37aa4f301493",
+   "note": "The grounds give \"only extant species […]\", H. shotwelli from Miocene deposits of Oregon, and H. ceruttii, which \"lived […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its other names are glacier duck, totem pole duck, white-eyed diver, blue streak, squeaker, and lords and ladies.",
+   "key_sha256": "a51524c8f7ea3bfc6d15004370bdb3f1f89af866e485c0f1bdbd2f13ef41dfdc",
+   "note": "Every name in the line stands in the article's list \"Other names include … glacier duck … totem pole duck … white-eyed […]\". Leaving some names out is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives Painted Duck, Mountain Duck, Rock Duck, Lord and Lady, and Squealer; Wikipedia’s article has “squeaker” and “lords and ladies”.",
+   "key_sha256": "5db5f5162d8307956a689392444ec160ca75bea935cfd03283d0e487b03bf7c5",
+   "note": "Coues, Key to North American Birds, 1903, lists \"Painted Duck. Mountain Duck. Rock Duck. Lord and Lady. Squealer.\" The article has \"squeaker, lords and ladies\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "George Edwards, an English naturalist, pictured and described this duck in 1747, in a book on uncommon birds. His etching was made from a preserved bird brought from Newfoundland to London.",
+   "key_sha256": "27e1fc9e499404dcd7798d2844a7e0f099592648f9cb79965ea41950948df2b7",
+   "note": "The grounds say that in 1747 the […] illustrated and described it in \"A Natural History […]\". The etching was made from \"a preserved specimen […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus named it Anas histrionica in 1758, placing it among the geese, swans and ducks of the genus Anas. Its genus of today, Histrionicus, was set up by René Lesson in 1828.",
+   "key_sha256": "df8e247479220a3a726382640e4ac419f6d3b427c078114f6892a53e22dd867b",
+   "note": "The grounds say that in 1758 Linnaeus \"placed the harlequin […]\" and \"coined the binomial […]\". They also say the genus Histrionicus was \"introduced in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: how much it weighs. Wikipedia gives it only in a table of measurements, which this page does not cite. Read for it: Wikipedia, “Harlequin duck”, the revision of 23 November 2026: a table under the heading “Standard Measurements”, in the section Description, has a row for the weight; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, pp. 932–933: none. Wikidata, item Q331179, as it stood on 13 November 2026: no mass.",
+   "key_sha256": "c4997b38fe7c734cec7bbd5bac827343ad5d00863cdb06ac3dbf84a33e554ae6",
+   "note": "The weight stands only in the table \"Standard Measurements\" under Description (\"weight | 600 g (1.3 lb)\"); no sentence of the running text gives a weight. Wikidata lists no mass (P2067), and the Coues passages give none."
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A beetle stands for “insects”, a shrimp for “crustaceans”; both words are Wikipedia’s. Molluscs, which it eats too, have no picture here.",
+   "key_sha256": "9e8dd8ab09868322012b6254ef72a910d48f66afe37913647d18d47f71aa55bd",
+   "note": "Both words are Wikipedia's (\"They eat molluscs […]\"), and the beetle was confirmed as a stand-in. The picture under \"crustaceans\" is shown as a shrimp only by its file name; the reader's check is \"unread\", so its being a shrimp is not confirmed.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. in winter to Middle States and California”, and the map does not draw it: the book gives these as a limit: how far south the bird goes in winter.",
+   "key_sha256": "37f2ce04bac58b134e54d53bc14cb11685a330dd09630bb9df41c4d10cbcf692",
+   "note": "Coues gives \"S. in winter to Middle States and California\", which is a southern limit of the winter range, not a place named as winter quarters. Leaving it undrawn fits the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “not common on Atlantic coast beyond northern New England”, and the map does not draw it: the book names a coast and a limit here, and says the bird is not common beyond it.",
+   "key_sha256": "187a66d19615b72c38379d476e538f8155df5cb15145b4bfb10bdf88289e2d13",
+   "note": "The book says \"not common on Atlantic coast beyond northern New England\". That is a coast and a limit with a hedge of rarity, as the note says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Rocky Mts. of U. S.”, and the map does not draw it: a range of mountains; the book names the United States only as the land the range lies in.",
+   "key_sha256": "4a65dd73e765ad4d0bd157aa31054437bcdf2d00c3ba052d16101396abd9533c",
+   "note": "\"Breeds in Rocky Mts. of U. S.\" names a range of mountains. The U. S. is given only as where the range lies.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “lat. 38° in Sierra Nevadas”, and the map does not draw it: a line of latitude and a range of mountains.",
+   "key_sha256": "7a2e16531bab9826c6a16cdb59584b735ba7268fd9728981b42e0277da34fd5c",
+   "note": "\"lat. 38° in Sierra Nevadas\" is a line of latitude and a range of mountains. California, named next to it, is filled from the breeding words, not from this phrase.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “north, as from Newfoundland to Alaska”, and the map does not draw it: a direction and a limit (“from … to”): the book gives the two lands as the ends of a stretch.",
+   "key_sha256": "c901c26a093b5e173a61271a73d47772fe6ac2ae9f8517457f7b5aaa8d3d7d32",
+   "note": "\"and north, as from Newfoundland to Alaska\" is a direction plus a from–to stretch. Its two lands are the ends of that stretch.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The three continents, Greenland, Colorado and California are filled from a book of 1903; Iceland and Russia are marked “Breeds” for a sentence of Wikipedia’s, Russia whole though the sentence means its east. The first line below names far less land than the map fills. Greenland keeps the book’s “Lives”, though that line has the bird breeding there, and western Europe is filled, where the second line knows only a very rare migrant.",
+   "key_sha256": "702a499035ccd0d6931a319f17b9a15b001b173e52a0f31e97b6db7737b71ee8",
+   "note": "The map's own words confirm each point. Lives: Europe, Asia, North America, Greenland; Breeds: Colorado, California, Iceland, Russia. Wikipedia says \"eastern Russia\" breeds, Greenland breeds, and \"very rare migrants […]\". The book's \"northerly and chiefly coastwise\" covers less land than whole continents.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Europe, Asia, North America, northerly and chiefly coastwise, but also in interior”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "33c6fa7aca256ff778bed5c747731383703e821e8c4014a9b8506cdb52f886e9",
+   "note": "The book names \"Europe\" as a land where the bird is found. The rule fills the whole area, though \"northerly and chiefly coastwise\" means only a part of it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “Europe, Asia, North America, northerly and chiefly coastwise, but also in interior”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "71022ff9c6281010b61469830d90f370deebb46ed3912f29ac8957aa0ae840e0",
+   "note": "The book names \"Asia\" as a land where the bird is found. The rule fills it whole, though the book means its northerly, chiefly coastal part.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “Europe, Asia, North America, northerly and chiefly coastwise, but also in interior”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "16b776e12e4ffb1b614420e636d70aeacbaf073a03cf089270c644f0b54dcd47",
+   "note": "The book names \"North America\" as a land where the bird is found. The rule fills it whole, though the book means its northerly, chiefly coastal part.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Greenland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "809576316e3d97ee0831ea050613f1fdfdf11af8a69481c0d1f467044bbc1e8e",
+   "note": "The book's range list ends with \"Greenland\", so the bird is found there. \"Lives\" claims no more than that.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colorado” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds in Rocky Mts. of U. S., as in Colorado; also at lat. 38° in Sierra Nevadas of California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4dee1c201dc4438bba2c75a128cc7f787583b5c51f201188e2c3a58342490a57",
+   "note": "\"breeds in Rocky Mts. of U. S., as in Colorado\" says the bird nests in Colorado. The book means only the mountain part, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds in Rocky Mts. of U. S., as in Colorado; also at lat. 38° in Sierra Nevadas of California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "093a74099ee47e350e3db96d93143382a63e1095c9830db07843bce305bfd865",
+   "note": "The book says \"breeds ... also at lat. 38° in Sierra Nevadas of California\", which names California as a breeding place. The book means only a part of the state, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Iceland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "809d89f377caffdee3f50eeb55c968993f2c6c1dd01917965bfce149bffa794b",
+   "note": "\"Their breeding habitat is ... Iceland\" names Iceland as a breeding place without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “eastern Russia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "fd7fc7da9f09b46c65893b0d83bcad78b8b8d3998cd9194e68d0899f18297a11",
+   "note": "The breeding habitat includes \"eastern Russia\". Only the eastern part is meant, but the page's stated clause lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9bee0a3afa9d91f382667ab087ae7bc52d4ca26e5c9e918fce43e12e7414f377",
+   "note": "\"The eastern North […] considered endangered\" speaks of one population, not the species, and names no Red List status or year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dressed to play a part",
+   "key_sha256": "2bcc28aba801bd8feddcf98be9784b34b6822e4bd2f40e5acb5bea8966b49568",
+   "note": "The title rests on Harlequin, \"a colourfully dressed character\" of the theatre, and on the book's \"tricked out in various colors, as if to play a part\". The page notes that the book's words are said of the genus.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "gname",
+    "gone"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length",
+   "key_sha256": "a9a7ce6b598337fd802443b0b0273c2005981ef20fbd870fcf7d3f1d97f6c7c3",
+   "note": "\"Length of ♂ 16.00–17.00\" inches is 40.6–43.2 cm, and it is the male's length.",
+   "rests_on": [
+    "lenm"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book.",
+   "key_sha256": "25a8da2679fcc71e049b2ff8a520176ca7f6fb34a6bbc035dd1aa93ebd72d5ae",
+   "note": "The source is Coues, Key to North American Birds, 1903, which is a book of 1903.",
+   "rests_on": [
+    "lenm"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings, spread",
+   "key_sha256": "a7adaa8be30af6742ccb1a3652e366a8957ea6c004f6022bf886985119cef750",
+   "note": "\"Length of ♂ 16.00–17.00; extent 24.00–27.00\": the extent is the spread of the wings, given in the male's measurements, and 24–27 inches is 61.0–68.6 cm.",
+   "rests_on": [
+    "extm"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book.",
+   "key_sha256": "a9e1a7b490ebf50e6e07aebee757f235ec5eea328e2c0d7ffc20f5e6415a82f2",
+   "note": "The figure comes from Coues, 1903, a book of 1903.",
+   "rests_on": [
+    "extm"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length",
+   "key_sha256": "4c180d8bec558aa394affa1c282858d596d545a1edaf586cb62e532cc9ae43cf",
+   "note": "\"Length of ♂ 16.00–17.00\" is the male's length, which is 40.6–43.2 cm.",
+   "rests_on": [
+    "lenm"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "His wings, spread",
+   "key_sha256": "edf7f1a70ce18402bfe9d23c42c361e419a5038f85bec66bda6efca7fef12021",
+   "note": "Coues lists \"Length of ♂ 16.00–17.00; extent 24.00–27.00\". The extent is the spread wings, it is given among the male's measures, and 24–27 in is 61.0–68.6 cm.",
+   "rests_on": [
+    "extm"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ecead3e09068ecf71cda0fdc696059a9008166a9ae6d12a865171af697f6567c",
+   "note": "The title stands over the length and extent figures and the plumage lines for male and female, all of which are size or look.",
+   "rests_on": [
+    "lenm",
+    "extm",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s11",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "1b46a1a82fa02e5f5eed29f960515fb569c81d759ea4bc0369fe27fadd6830db",
+   "note": "The grounds cite \"Elliott Coues, Key to North American Birds, vol. 2, 1903\", a book of 1903, which gives \"eggs 6–8–10\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground.\", and the page shows \"ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "What he called it in English",
+   "key_sha256": "1521fba809b814343dc0e785a5f0077e1cade6beab6474f6ade1a5eb0ceea340",
+   "note": "\"He used the […]\\\"\" carries the label. The grounds do not say who \"he\" is, and the label claims no more than they do.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s. Molluscs, which it eats too, have no picture here.",
+   "key_sha256": "6ea51fe18f5153b218c0299bc0d129074440d29ba4a17af22b5123da1424c9da",
+   "note": "The grounds say \"They eat molluscs […].\" The page shows only \"crustaceans\" and \"insects\", so both words are Wikipedia's and molluscs have no picture. The beetle picture under \"insects\" is judged a stand-in, which matches \"stands for\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Histrionicus histrionicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s. Molluscs, which it eats too, have no picture here.",
+   "key_sha256": "a66cca16c69d39e95829454d6c0d10c8c972b3f3715c7444496e0e6a1469e183",
+   "note": "The grounds say \"They eat molluscs […].\" The page shows \"crustaceans\" and \"insects\", and the insects picture is a beetle judged a stand-in, so \"stands for\" fits. Molluscs are in the sentence and have no picture on the page.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s3"
+   ]
+  }
+ ]
+}

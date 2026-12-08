@@ -1,0 +1,905 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Icterus galbula",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male is orange and black. Lord Baltimore, who lived in the 17th century, had colours like these on his coat of arms, and that likeness gave the bird its common name.",
+   "key_sha256": "8b1abbb3068d40490fd5a4fce33e67b7bd67f3fb9b78522df5b2776d83641426",
+   "note": "Grounds: the name comes from 'the resemblance […]'. The male is orange on parts and 'all of the rest' is black.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The orange differs from male to male: in some it looks yellowish, in others very deep and flaming. White wing bars are always there on a grown bird.",
+   "key_sha256": "330ffe379c21404651c5e8eee7c1a57452e8040bb830c535848003ab8a4ca422",
+   "note": "Grounds: 'some birds appearing […]' and 'Adults always have […].'",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the grown male: head, neck and back black; the rump and all the under parts from the throat fiery orange, stronger or weaker with age and season.",
+   "key_sha256": "b110642735b648f4851715e37142ae692f69789aa5820dc9544f0ceae1e6e898",
+   "note": "Coues 1903, p. 475: 'Head and neck all round, and back, black; rump … and all under parts from throat fiery orange, of varying intensity according to age and season.' The book and the year match the grounds.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says “Baltimore” is not from the city of that name. It is from the title of Sir George Calvert, the first baron of Baltimore; the bird’s colours were chosen for his livery, or are like those of his coat of arms.",
+   "key_sha256": "e08cbeda54babd5bda28512b6e423a58b6040dad48430a278d7937c548e44566",
+   "note": "Coues 1903: '“Baltimore” is not from the city of that name, but from the title of Sir George Calvert, first baron of Baltimore; the colors of the bird being chosen for his livery, or resembling those of his coat-of-arms.'",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Maryland has it as its state bird. A baseball team, the Baltimore Orioles, is named after it and has it as its mascot.",
+   "key_sha256": "a2bdd57a062f553c157860878e4801325b9d2ea625533d9cc4a3ae94e3b99169",
+   "note": "Grounds: 'the state bird […].'",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 17–22 cm",
+   "key_sha256": "5faadfe6e1aa1257911e68c9f0d8292f0ff0bdb8231e2b6220a801642cdb11c6",
+   "note": "Grounds: 'measures 17–22 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 23–32 cm",
+   "key_sha256": "3b7f13633b590ddf34c5f3c16c6e1697cfce2265929b5a97483619eb4896ed0a",
+   "note": "Grounds: 'spans 23–32 […]', which is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 22.3–42 g",
+   "key_sha256": "28f65789ac87d6609f5ecadf299ba46decd6dfcf1af5218b46fe1483fd2a411e",
+   "note": "Grounds: 'a range of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "weight-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy On average:: 33.8 g",
+   "key_sha256": "374a396afcafcd10dc83a7b081a4ab7f9c1c23856c9105ed86725a0ad6e20217",
+   "note": "Grounds: 'The body weight […]'. The label has a stray doubled colon, but it names the figure rightly.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On breast and belly the grown female is a dull orange-yellow; above she is yellow-brown, and her wings are darker.",
+   "key_sha256": "95a2b2fe501ef7e6f264f9207c76642c310c737bdc2c595efeafb913a7b4f2cd",
+   "note": "Grounds: 'yellow brown on […].'",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young oriole looks much like the female. A young male gets his adult feathers only in the fall of his second year.",
+   "key_sha256": "86cfd4f4e650b5c0fbaf8d50978fd0b3ed4b9ddfb067b72955f4424f08eeff02",
+   "note": "Grounds: 'The juvenile oriole […].' Here 'only in the fall of his second year' means 'not until then', which is what the grounds say.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Large, leafy deciduous trees are where it is often found, high up. Deep forest is generally not its home.",
+   "key_sha256": "e7365541daf4c577f2e8aab756a93c721cd30669139d918483191622c9bbb13d",
+   "note": "Grounds: 'often found high […]'. The line keeps both hedges, 'often' and 'generally'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Suburbs, parks in towns, farmland and orchards are places where it is often found in recent times, so long as they keep their woodlots.",
+   "key_sha256": "99f8d14a77fa1538ee4de978c349842eb7451411578cf83f74b3291c91b61cc3",
+   "note": "Grounds: 'In recent times […].' The line keeps the time, the hedge and the condition.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flowering canopy trees are its winter home in Mexico; often they stand above plantations where coffee is grown in shade.",
+   "key_sha256": "fed883b4c0dd359241c20cecb3c2bb17d37cf5ee39c9f3ef1c19e59fd53a933c",
+   "note": "Grounds: 'In Mexico, they […].' The line matches, and 'often' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it mainly eats is nectar, berries and insects. People often see it sipping at feeders put out for hummingbirds.",
+   "key_sha256": "f53ffa41bc59d19c7a8e4d6374338263c91f33d4bb8cd5f5c04dc16e010e9b5b",
+   "note": "Grounds: 'mainly eat insects […].' The line keeps 'mainly' and 'often'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Perhaps its favourite prey is the forest tent caterpillar, a moth that it typically eats in the larval stage. It beats the caterpillar on a branch until the hairs that protect it come off, and then eats it.",
+   "key_sha256": "f76999be7588831c068a99995e21d072a3acc196e00c09e52f14f8a26044d25b",
+   "note": "Grounds: 'favored prey is […].' The line keeps 'perhaps' and 'typically'; leaving out the nuisance clause is allowed.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spiders, bugs, wasps, grasshoppers and beetles are eaten too.",
+   "key_sha256": "42eb312aaaceebc0d27e6a7e7eb48147860715a602549fb736cd741fb020602e",
+   "note": "Grounds: 'They will also […].' The line names the same five kinds of prey.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–7 eggs",
+   "key_sha256": "6731f5bf195fbf66b33227c6307d96273359bf30c2f6d095d246b50cdadda282",
+   "note": "Grounds: 'The female lays […]'. The span 3–7 matches, and leaving out the norm of about four is allowed.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–14 days",
+   "key_sha256": "f8da39143021bdd7974b672ea4121adf962901b534d7aef67571aa68c69cf620",
+   "note": "Grounds: 'The incubation period […].' The span and unit match, and 'days the eggs are sat on' is a plain word for incubation.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest height, usually: about 7–9 m",
+   "key_sha256": "68822167508339b2dd6641e6952f456da3f5367f117898e2f91179026d2aa578",
+   "note": "Grounds: 'the nest usually […].' The line keeps 'usually' and 'about', and the span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest: a pouch like a bundle, tightly woven from whatever fine stuff of plants or animals is at hand. It sits at a branch’s end and hangs down underneath.",
+   "key_sha256": "e7adff476d9d84f93570e2a95343aecfd9d839fb85f6688fcb6c47c5042f9b73",
+   "note": "The grounds say the nest is \"built […]\" and is a \"tightly […]\". The line keeps all of this and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has both sexes work at the nest, diligently and intelligently.",
+   "key_sha256": "fc080571ea3f254d314b6694ca6fed1044f878b4b2cf0a51f65594d1ca3789e2",
+   "note": "Coues's Key, vol. 1, 1903, says \"Both sexes work diligently and intelligently at the nest\". The line names the right kind of source and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the nest is shaped like a pouch, with a rather narrow entrance; its walls are firm but thin, so the hollow inside is comparatively large.",
+   "key_sha256": "d8e7e9243ab1911ca5eb8d95d490add48df9699200bb8260576d182b764dcd00",
+   "note": "The book has \"the shape is pouch-like, with the entrance somewhat contracted; the walls are firm, but thin, so that the cavity is comparatively large\". \"Rather narrow\" fairly renders \"somewhat contracted\", and the source is the 1903 book.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The norm is around four eggs. They measure 2.3 cm by 1.6 cm on average, and their colour runs from a pale grey to a bluish white.",
+   "key_sha256": "d5b33603cbeb03d2a4b7e6370209fbd1bde12cb1f252ea6627d4704e842f0b24",
+   "note": "The grounds say \"the norm being […]\", and the line keeps the hedge. They also give \"pale gray to […] ... on average\", and the line has the same figures, unit and hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents feed the hatched nestlings by regurgitation, and for two weeks the female broods them. After that the young begin to fledge; soon they are largely independent.",
+   "key_sha256": "b14567897904a258577e149ffcd36751830f4769e5787261511df4b1ee0ea9b5",
+   "note": "The grounds say the nestlings are \"fed by […]\". They go on: \"the young start […].\" The line keeps \"largely\".",
+   "rests_on": [
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sweet whistles that are easy to recognise make up its short song. In letters it comes out something like “tyew”, “pyeer”, “peededoo”, “teer”.",
+   "key_sha256": "cc40a7653714fcac12c7a3e82c3e9c0682b1bbb3d647590e7c2142cd7554abd6",
+   "note": "The grounds give \"a short set […].'\" The line's \"something like\" stays within that.",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "song2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male sings to announce his territory and protect it. The female sings as well, to communicate, and when she guards her nest she has a distinctive call like a fierce screech.",
+   "key_sha256": "aa4c85036b6d23d4fc7ec8869735c235abe8e29dbd1712ecba2dea233e376cb6",
+   "note": "The grounds say \"Male orioles sing […]\". They also say the female \"also sings to […].\" The line matches both.",
+   "rests_on": [
+    "wp:Song_and_calls/p2/s3",
+    "wp:Song_and_calls/p2/s4"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "show1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male sets up a territory in spring and then displays to females: singing and chattering, he hops from one perch to the next in front of them.",
+   "key_sha256": "1ededa6908d31882f2869c1c918842c176e0ece0405d89d7583aee129b63fe67",
+   "note": "The grounds say \"In the spring […].\" The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "show1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He also bows to them, his wings lowered and his tail fanned.",
+   "key_sha256": "3966adec63f16c062b9d60cdbde055cf66294d2099578150cf0c33884ba29891",
+   "note": "The grounds say \"Males also give […].\" The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “U. S.”; the map fills the United States whole, without Alaska and Hawaii, and draws it as “Breeds” because the book has the bird breed nearly throughout its North American range. The fill takes in the West beyond the book’s western limit, and the Gulf coast, where the book says it probably does not breed. Mexico and Central America are filled whole as “Winters”.",
+   "key_sha256": "0e4718b0806f5533a7e45952d7f5b1015bba5638c1da56afe73808acee286520",
+   "note": "The legend shows Breeds as \"U. S.\" on \"United States (main part)\" and Winters as Mexico and Central America. The book says \"breeds nearly throughout its N. Am. range, the Gulf coast region probably only excepted\" and gives a western limit \"nearly or quite to the Rocky Mts.\" The line openly admits both overreaches of the fill, so it describes the map truly; \"main part\" carries the exclusion of Alaska and Hawaii.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common breeding bird of eastern North America, and it migrates. In summer its range reaches north-west to eastern Montana and the Canadian Prairies; eastward it takes in the south of Ontario and of Quebec, and New Brunswick; southward it crosses the eastern United States, as far as northern Georgia, Alabama and central Mississippi.",
+   "key_sha256": "b58b13e4106cf4fe0b3f6085446aa1f54c0885d845b213e380165cee0c8eb9be",
+   "note": "Matches 'common in eastern […]' and the summer range from 'the Canadian Prairies […]' south 'to central Mississippi […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates for the winter, mostly to northern South America and Central America. Its winter range goes north to Mexico, and sometimes, in the United States, to the southern coast.",
+   "key_sha256": "d42cb38326b607c5c4ad69fb92edca13ceff3567b08044753f00ca45ef1f9066",
+   "note": "'Predominantly in Central […]' are kept, with the hedges as 'mostly' and 'sometimes'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it pass north in late April and May, reaching the northern districts about the middle of May.",
+   "key_sha256": "7e5fe720707d879a1009cc61695b6763d2d284eec9ae32b65039ff6d0224d529",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says 'passes N. in late April and May, reaching our northern districts about the middle of the latter month'. The 'about' is kept.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers went down by more than 1.5% a year between 1966 and 2015, all through the north and east of its breeding range.",
+   "key_sha256": "d90c87cefcde7da4215ffcce894c3c6067e8299b44d3c97d15454783c8e6432e",
+   "note": "Matches 'From 1966 to 2015 ... a greater than […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of the causes was Dutch elm disease: it destroyed a meaningful share of the elm trees, the bird’s favourite places to nest.",
+   "key_sha256": "36822c89fe030dc66fbb161a45e74c9d4c4c91ebd9167122ffd3fc516a8de0d4",
+   "note": "Matches 'Among other causes […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "pred1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Predators often met at its nests can include domestic cats, tree squirrels, black-billed magpies, blue jays, American crows and common grackles.",
+   "key_sha256": "11070937996af3b5e850946a22fa775dbfe8881e1089420102e3585e49d57c1e",
+   "note": "The ground's 'Common predators at […]' is kept as 'often met ... can include', and the same six predators are named.",
+   "rests_on": [
+    "wp:Mortality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "life-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oldest known in the wild, in full years: 11 years",
+   "key_sha256": "c1bd72889611267e534d72a907272f9a5f84d9f283b5f9e2436512cbaa3c9836",
+   "note": "'Lived to 11 […]' gives 11 in full years, and the label says 'in full years'.",
+   "rests_on": [
+    "wp:Mortality/p2/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "life-cap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Longest recorded in captivity: up to 14 years",
+   "key_sha256": "be789987bd23a36484c2eba754f5340747e269b7b522f67e1d549f2e9c4ea834",
+   "note": "Matches 'recorded living up […]', with the 'up to' kept.",
+   "rests_on": [
+    "wp:Mortality/p2/s2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The only fruit it seems to like is ripe and dark in colour. It seeks out the reddest cherries, the deepest-purple grapes, the darkest mulberries; yellow cherries and green grapes it will ignore, even ripe ones.",
+   "key_sha256": "bb58259f8d8031158355e2c87e104903efbb60cc2441708c41f768edb1197e9f",
+   "note": "'Seem to prefer […]' is kept with its hedge 'seem'. The examples match 'darkest mulberries, the […] the fruit ignored matches 'will ignore green […]'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Sometimes it “gapes”: it stabs its closed bill into a soft fruit, then opens the bill and laps up the juice with its tongue.",
+   "key_sha256": "88dd32a73548842adda843c1d46f963e840877b80e7e109fa24b04bd55364278",
+   "note": "In 'stabbing their closed […]', 'them' could mean the bills or the fruits. The line settles this as 'opens the bill', which the grounds do not clearly carry.",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both give warning calls, an unmusical chatter, in a fight. Orioles of other species that are nearby and hear this chatter will answer the alarm and try to help in defending the territory.",
+   "key_sha256": "9742aa4f5b78f7b0a7018bbc12e191d5e7a39085b8936b46a293db6008754161",
+   "note": "The line matches \"Both male and […]\" and \"other species of […]\".",
+   "rests_on": [
+    "wp:Song_and_calls/p2/s5",
+    "wp:Song_and_calls/p2/s6"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists more names for it: Golden Robin, Fire-bird, Pea-bird, Hammock-bird, Hanging-bird and Hang-nest.",
+   "key_sha256": "7d3b5f435ac89723b0a927d06650ec99eb9e28179f79e00d39e6b4013f24578d",
+   "note": "Coues, Key to North American Birds, 1903, lists \"Golden Robin. Fire-bird. Pea-bird. Hammock-bird. Hanging-bird. Hang-nest.\" after \"Baltimore Oriole\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 1973 until 1995 it counted as one single species together with Bullock’s oriole of the west; the species was called the northern oriole. The reason: the two had been observed to interbreed.",
+   "key_sha256": "c7b8f7f4019ef2859795e4adde293fbf5171435cb81409ac719d82f63105c0f0",
+   "note": "The ground says \"Observations of interbreeding… led to both […]\", and calls Bullock's oriole \"western\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, the Swedish naturalist, formally described it in 1758 and named it Coracias galbula.",
+   "key_sha256": "1c09f17901f6c09c01a3a730bb80ee6e6808e011caeaad52b2fa24500754859d",
+   "note": "The ground says \"formally described in […]\". The line leaves out the edition, which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s.",
+   "key_sha256": "655003f9c7839af2f3266cb993cf4c134d484d675c4ebe3d59537ec3380b7124",
+   "note": "\"insects\" and \"berries\" come from \"They mainly eat […] \"caterpillars\" from \"forest tent caterpillars\". The picture under \"insects\" is a beetle shown as a stand-in.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “adjoining British Provinces”, and the map does not draw it: a group of provinces told only by where they lie (“adjoining”); the book names none of them here, and no area of the map’s set has that name.",
+   "key_sha256": "4d9df7d69811378aadf8ac7af014f82848f8bf651fb2b5e9702b0d1d145e18fa",
+   "note": "The book says \"U. S. and adjoining British Provinces\" and names no province in that phrase.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the interior N. to Saskatchewan and Keewatin, about lat. 55°; W. in the U. S. nearly or quite to the Rocky Mts. of Montana, Wyoming, and Colorado, and in Brit. Am. to Assiniboia”, and the map does not draw it: limits (“N. to”, “W. … to”): the book says how far north and west the bird goes, not that it fills those lands; the three states it names lie inside the United States, which is filled.",
+   "key_sha256": "5063c0b061ff89459c6d327ca59b2f620efc27fd7606d258cad7e2cc07708d08",
+   "note": "\"N. to Saskatchewan and Keewatin\" and \"W. … to the Rocky Mts. of Montana, Wyoming, and Colorado, and in Brit. Am. to Assiniboia\" are limits. Montana, Wyoming and Colorado are U.S. states, and the U.S. is filled.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “accidental in Cuba and the Shetland Islands”, and the map does not draw it: the book calls the bird accidental there: a straggler, not a bird of the place.",
+   "key_sha256": "65eb4479fe1b9a32545a6c0394e2d6fd755ef36510250587f380e16ee417e6db",
+   "note": "The book says \"accidental in Cuba and the Shetland Islands\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Gulf coast region probably only excepted”, and the map does not draw it: a stretch of coast for which the map’s set has no area; the book says the bird probably does not breed there.",
+   "key_sha256": "ed545cd3f640ac6a5ce0de5ce9865e78aa07b8024b9a22bc475a9324857bbe76",
+   "note": "The book says \"breeds nearly throughout its N. Am. range, the Gulf coast region probably only excepted\". The line keeps the hedge \"probably\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii), Mexico and Central America are filled from a 1903 book, each whole. Ontario, Quebec and New Brunswick are filled whole for a sentence of Wikipedia’s, which names only the south of the first two. Not drawn, though the lines below name them: the Canadian Prairies, and northern South America, where it also winters.",
+   "key_sha256": "3d4cbd0acc185c5f7380c31012fa9e81f3f0abe2d89b9fc03168e1a40fe852a6",
+   "note": "The map gives \"Breeds: United States (main part). Winters: Mexico, Central America\" from the book, and \"Lives: Ontario, Québec, New Brunswick\" from the sentence naming \"southern Ontario, southern […]\". The Canadian Prairies and \"northern South America\" (winter) are named in the grounds but not drawn.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "In full, the wild bird’s age was 11 years plus 7 months.",
+   "key_sha256": "e93357d81b1a8b414c87c8c45fe336597680cb9cf69664730adfb60704ac11cb",
+   "note": "The source says the oldest recorded bird \"lived to 11 […]\", which matches the line exactly.",
+   "rests_on": [
+    "wp:Mortality/p2/s1",
+    "wp:Mortality/p2/s2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “U. S.”. The legend’s word rests on: “breeds nearly throughout its N. Am. range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6495c106d88427bda32d156ba75a73bf809609a8e899de3ce4312ab55ed2e880",
+   "note": "The book names \"U. S.\" and says the bird \"breeds nearly throughout its N. Am. range, the Gulf coast region probably only excepted\". The book means only part of the US (west nearly to the Rocky Mts., Gulf coast excepted), which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “S. in winter through Mexico and Central Am. to Panama”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0b5f22461d5b750b7f3427b2108cf35da798cfada001449c6f817bfdc1f90fe0",
+   "note": "\"S. in winter through Mexico\" says the bird is in Mexico in winter, so filling it under Winters is carried. The book does not say whether it winters in all of Mexico or only passes through part, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Winters”, for these words of the book: “S. in winter through Mexico and Central Am. to Panama”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "914d3af17fbbb0c64d80b195a597b191b7ad355b6f938e65184431b263be74f7",
+   "note": "\"S. in winter through Mexico and Central Am. to Panama\" covers every land the area holds, Mexico and Panama included, as a place the bird is in winter.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Ontario”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "03b1adab004f55dc640eb0376bb03808e1a7bca5ee2c979eb48b4f2abba7dfa6",
+   "note": "\"Baltimore orioles live […] … southern Ontario\" names a part of Ontario as a place the bird lives. By the stated clause, a part fills the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Québec” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Quebec”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2cb57f84f0c1889241d6e79085f23a6f810f4cb5b5df5f83bcb7ce938009b66b",
+   "note": "\"live … in summer … through … southern Quebec\" names a part of Québec as a place the bird lives. By the stated clause, a part fills the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Brunswick” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Brunswick”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "38b211a11a21a8e9de0501f558fbb5917ad7b22c3b5fcd26609d486779aa3981",
+   "note": "\"live … in summer … through … New Brunswick\" names the whole province, without hedge, as a place the bird lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lord Baltimore’s colours",
+   "key_sha256": "a6f5845d4ac6630f085c710bacbebb7b77cf9941beefc8f6677194303788a42b",
+   "note": "The grounds say the common name comes from \"the resemblance […]\". The 1903 book says the same, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s5",
+    "look1",
+    "H:s",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "c32d02bae9603f68fbefb0cff0a59a8e52decd9af1a9f5188425b1a4dcc0ad63",
+   "note": "The sentence says the bird \"measures 17–22 cm … in length\", so the row name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "6ce56052d645512ef54b2f102cad90b8ae1afa434e5b289318837b0c3a584ed2",
+   "note": "The sentence says the bird \"spans 23–32 cm … across the wings\", which is the wingspan, so \"Its wings, spread\" names the figure rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c7414e4665eb1a35e583c193c518c953af5811eb7a4d273b820ff87d55113fbb",
+   "note": "The title stands over the length, wingspan and weight figures (\"measures 17–22 cm… spans 23–32 cm… body weight averages […]\") and over the female and juvenile plumage lines. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "ad87d7f0b5951a2c9f287616317391c4c24aff1282e5d8943af21fc69b0b5628",
+   "note": "The quoted words (\"Eggs 4–6, oftenest 4 or 5\") come from Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 476. That is a book of 1903, as the label says.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The label stands over \"wild\", which matches the card's \"nest: wild.\"",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8b93700a6c3f860732ec932a8a72497174be9d01579f6a98edad9408beac88ad",
+   "note": "The lines beneath cover song (\"short set of […]\"), singing for territory and the female's screech call. They also cover display behaviour (\"display to females […]\", \"bow display\"), so \"Behaviour and voice\" fits what stands under it.",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s1",
+    "wp:Song_and_calls/p2/s3",
+    "wp:Song_and_calls/p2/s4",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "5147b63261b56ed5278a770dae261d5c8a911b281218388019f872b92b3d7fc9",
+   "note": "Beneath it are the Red List status (least concern), the population decrease and its causes, nest predators, and longevity (\"11 years and […]\"). The title \"Conservation and life span\" claims nothing beyond these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Mortality/p1/s2",
+    "wp:Mortality/p2/s1",
+    "wp:Mortality/p2/s2"
+   ]
+  },
+  {
+   "bird": "Icterus galbula",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sometimes it “gapes”: it stabs its closed bill into a soft fruit, then opens it and laps up the juice with its tongue.",
+   "key_sha256": "7efd2a444a33fa9ca53594a03e01231ed34564ec445ac437563b74806ca097e3",
+   "note": "The ground says \"sometimes use their […]\"; the line keeps \"sometimes\" and adds nothing. \"Opening them\" refers to the bills, so \"opens it\" is a fair reading.",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  }
+ ]
+}

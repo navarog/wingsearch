@@ -1,0 +1,697 @@
+{
+ "bird": "Motacilla flava",
+ "slug": "western-yellow-wagtail",
+ "name": "Western Yellow Wagtail",
+ "sources": {
+  "wikipedia": "Western_yellow_wagtail",
+  "wikidata": "Q25984"
+ },
+ "why": [
+  "The lead is the tail: the article has the bird wagging it all the time, as its genus does, and gives it the shortest tail among Europe’s wagtails; even the Latin name of the genus was long misread as a word about a tail. A child can watch for the wagging.",
+  "The article is short, so the 1899 book carries much of Food, Nesting and the map. Where the sources give numbers they are drawn: the length against the book’s two measures, the clutch, the count of subspecies. Habitat was one sentence and stands with Range under “Where it lives”; Behaviour is the voice alone, which two sources write out in two ways."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf273",
+  "alt": "An old black-and-white engraving of a slender bird standing on the ground among low plants, seen from the side and facing right. It has a thin pointed bill, a pale stripe over the eye, pale underparts and a long tail, and long blades of grass bend over behind it.",
+  "credit": "From Saunders, 1899, p. 127, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The wagging tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small, slender bird has a long tail and wags it all the time, as is typical of its genus.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Of Europe’s wagtails, it is the one with the shortest tail.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Motacilla, its genus name, is what the wagtail was called in Latin. The word is really a diminutive of motare, which means “to move about”; but from medieval times on, its ending cilla was misunderstood as “tail”.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "length",
+        "fig": "15–16",
+        "unit": "cm",
+        "as": "15–16 cm",
+        "on": [
+         "wp:lead/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "length",
+        "label": "Its length"
+       },
+       {
+        "label": "Length, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "label": "One wing, in the same book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "Wikipedia gives the length as a span, from 15 to 16 cm; the 1899 book gives one length, and one wing."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A breeding adult male is, in the main, yellow underneath and olive on top.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The yellow may be watered down to whitish in other plumages, above all in young birds.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The head of a breeding male differs in colour and pattern from one subspecies to the next: there is a variety of them.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "It is often hard, even impossible, to tell which subspecies a female belongs to.",
+      "on": [
+       "wp:Subspecies/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "word": "size1",
+        "from": "flies",
+        "to": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "size1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an insect-eater.",
+      "on": [
+       "wp:lead/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1899 book gives its food as insects and their larvae, and says it is very fond of small flies.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–8",
+        "unit": "eggs",
+        "as": "4–8 speckled eggs",
+        "on": [
+         "wp:lead/p2/s8"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "4–6 eggs",
+         "to": "4–6 eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It makes its nest in a tussock.",
+      "on": [
+       "wp:lead/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book places the nest on the ground, among the plants of meadows and corn-fields, and has it built of fine roots, grass and moss, lined with horsehair and a few feathers.",
+      "on": [
+       "nest2",
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are speckled.",
+      "on": [
+       "wp:lead/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book describes the eggs as yellowish-white, clouded with pale brown, and sometimes scrolled with black at the larger end.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "An 1899 book has breeding begin in the second half of May.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:lead/p2/s6",
+      "from": "a high-pitched jeet",
+      "to": "a high-pitched jeet"
+     },
+     "lead_in": "Its call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "An 1899 book writes the call-note as “chit-up”, and calls it shrill.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "it is found throughout Europe",
+       "to": "it is found throughout Europe"
+      }
+     },
+     {
+      "area": "con-asia",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range5",
+       "from": "it is found across Asia",
+       "to": "it is found across Asia"
+      }
+     },
+     {
+      "area": "US-AK",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range5",
+       "from": "also in Alaska",
+       "to": "where it breeds up to 64° N. lat."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "breeding in the west down to the shores of the Mediterranean",
+       "to": "breeding in the west down to the shores of the Mediterranean"
+      },
+      "why": "a direction and a limit (“in the west down to”), and the limit is the shore of a sea"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "pushing its migrations in winter",
+       "to": "to the south of Africa"
+      },
+      "why": "a limit (“to”): the book says how far its winter journeys reach, and names a part of a continent by a direction"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range5",
+       "from": "to the Pacific",
+       "to": "to the Pacific"
+      },
+      "why": "a limit (“to”), and an ocean: no land of the map’s set"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe and Asia are each filled whole for the book’s words, and Alaska is filled whole though the book has the bird breeding there only up to 64° N. The Faroe Islands lie inside the filled Europe, though the book says only that its Blue-headed Wagtail has wandered to them. The south of Africa, which the book names as the end of its winter journeys, is among the places that “About this map” lists as not drawn.",
+    "on": [
+     "nest1",
+     "range5",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "EGY",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Egypt"
+     }
+    },
+    {
+     "area": "sub-southern-asia",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "southern Asia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe, Asia and Alaska are filled from a book of 1899. Egypt and southern Asia are marked for a sentence of Wikipedia’s: a small population stays in Egypt all year, and southern Asia is a winter land. Tropical Africa, the other winter land in the lines below, is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across much of the temperate part of Europe and Asia. Its home is open country close to water, wet meadows for example.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most populations migrate: they spend the winter farther south, in tropical Africa and in southern Asia.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1899 book has its winter journeys reach the south of Africa.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book finds it right across Asia to the Pacific, and in Alaska too, where it breeds up to 64° N.",
+      "on": [
+       "range5"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Sometimes, Wikipedia’s article says, the Beringian region’s populations are set apart under a name of their own: the eastern yellow wagtail.",
+      "on": [
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The population that breeds in Egypt is small. Unlike most others it does not migrate: it stays there the whole year.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In Egypt’s Old Kingdom the yellow wagtail was held to represent Atum himself: so the Pyramid Texts have it.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The wagtail may also have been what first inspired the Bennu bird, and the Bennu in its turn is supposed to have inspired the phoenix of Greek myth.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It hunts small flies right in front of grazing horses and cattle: an 1899 book says it may be seen strutting and fluttering within a few inches of their muzzles.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "That, says the book, is where its German name “Kuh-stelze” comes from.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names and forms",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758 as Motacilla flava, and that is still its scientific name. Conrad Gessner, a naturalist from Switzerland, had used the very same Latin name as early as 1555.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Flava means golden-yellow in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book heads its account “The Blue-headed Wagtail”, with the scientific name Motacilla flava. It gives that name to the blue-headed bird of the Continent, which it holds distinct from the Yellow Wagtail that visits Britain.",
+      "on": [
+       "H:s",
+       "gould"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Wikipedia’s article uses blue-headed wagtail for one form of the bird and yellow wagtail for another. In northern France the two share a narrow zone of hybrids.",
+      "on": [
+       "wp:Subspecies/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Recognised subspecies",
+       "stat": {
+        "id": "ssp",
+        "fig": "10",
+        "unit": "subspecies",
+        "as": "ten recognised subspecies",
+        "on": [
+         "wp:Subspecies/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Elsewhere the article says that subspecies have been described by the dozen over the years, and that some 15 to 20 count as valid at present, depending on the author.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "An 1899 book already said that this wagtail runs to varieties, which some ornithologists thought entitled to rank as species.",
+      "on": [
+       "vari1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 manual of British birds says that, as a rule, its Blue-headed Wagtail is hardly more than an irregular visitor on migration, mostly in spring.",
+   "on": [
+    "range2"
+   ],
+   "why": "said of the book’s Blue-headed Wagtail as a visitor to Britain; the card’s species also takes in the form the article calls yellow wagtail, so the line would mislead about the species as a whole. Told in the doubts"
+  },
+  {
+   "say": "An 1899 book: the bird has wandered to the Faroes, and one was got in summer in Norway, as far north as the Dovrefjeld.",
+   "on": [
+    "range4"
+   ],
+   "why": "a straggler’s place and one specimen; both lands lie inside the filled Europe, and the line under the legend tells of the Faroes"
+  },
+  {
+   "say": "An 1899 book: in the west of Europe it breeds down to the Mediterranean’s shores, where some stay all year.",
+   "on": [
+    "nest1"
+   ],
+   "why": "Range has its three lines; the words are listed in the box of the map as not drawn"
+  },
+  {
+   "say": "An 1899 book gives the size of an egg in inches.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the measure is no number of the proved data and would stand in inches"
+  },
+  {
+   "say": "A book of poems of 2021 by Polly Atkin holds a poem on the yellow wagtail, titled with a scientific name.",
+   "on": [
+    "wp:In_culture/p2/s1"
+   ],
+   "why": "weighed as a third fun fact: about a book more than about the bird"
+  },
+  {
+   "say": "The birds of the hybrid zone in France vary in looks; one type goes by the everyday name Channel wagtail.",
+   "on": [
+    "wp:Subspecies/p2/s2"
+   ],
+   "why": "Its names and forms has four tiles already; the line on the two forms tells of the zone"
+  },
+  {
+   "say": "Linnaeus’s description stands in his Systema Naturae, in its tenth edition; he gave Europe as the place of the type, which is now narrowed to the south of Sweden.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "terms of naming that a child of ten would not miss; the year and the name are kept"
+  },
+  {
+   "say": "Gessner’s book of 1555 was the Historia animalium.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the line on the names is long already"
+  },
+  {
+   "say": "Its family, Motacillidae, holds the pipits and the longclaws too.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a fact about the family, not about this bird"
+  },
+  {
+   "say": "The article calls the bird’s classification confusing, and says that it and the citrine wagtail make up a group of species that are hard to tell apart.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "terms of science that the page cannot explain from its sources"
+  },
+  {
+   "say": "A second zone of hybrids lies in Romania and near it, between two named subspecies.",
+   "on": [
+    "wp:Subspecies/p2/s3"
+   ],
+   "why": "needs two subspecies explained by their scientific names; not for a child of ten"
+  },
+  {
+   "say": "Wikidata lists the bird’s daily cycle as “diurnality”.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "Wikidata names the source only by an item number, and the word is not one for a child; not shown"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Western yellow wagtail”, the revision of 18 November 2026: no sentence gives one. Wikidata, item Q25984, as it stood on 13 November 2026: no mass. Saunders, 1899, pp. 127–128: a length and one wing, no weight."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Western yellow wagtail”, the revision of 18 November 2026: no sentence speaks of either. Wikidata, item Q25984, as it stood on 13 November 2026: the status alone. Saunders, 1899, pp. 127–128: neither."
+  }
+ ],
+ "doubts": [
+  "The book’s bird: Saunders heads his account “The Blue-headed Wagtail”, Motacilla flava, and opens it with Gould’s finding of 1832 that the Blue-headed Wagtail of the Continent was distinct from the Yellow Wagtail, a regular visitor to Britain. The article uses blue-headed wagtail for one form of the species and yellow wagtail for another. So the book’s account is of one form of the card’s species, and what the page takes from it (the length and the wing, the 4–6 eggs, the nest, the eggs’ colour, the breeding month, the food, the call, the German name, the varieties, the picture, the map’s fills and the range lines) is said by the book of that form. The box behind each of these lines says whose account it is, and the line on the book’s name under Its names and forms says on the face that the name is for the blue-headed bird of the Continent and not for the Yellow Wagtail; that the two are forms of one bird rests on the article, in the smaller line under it. Under its heading the 1899 book describes a bird found through Europe, across Asia and in Alaska, so its Motacilla flava is wide; but what it says of that bird as a visitor (irregular, on migration) is not shown, since the card’s species takes in more than the book’s Blue-headed Wagtail. No passage in hand is of the book’s Yellow Wagtail.",
+  "The length: Wikipedia gives 15–16 cm, the 1899 book 6·3 inches, which is 16.0 cm and lies at the upper end of Wikipedia’s span. Both are shown on one ruler.",
+  "The wingspan: the article gives none. Wikidata’s 0.26 metre (its source is a paper on the flight speeds of birds) is shown and named as Wikidata’s; the card prints 25 cm. The book’s 3·2 inches is one wing and is shown as that.",
+  "The clutch: Wikipedia has 4–8 eggs, the 1899 book 4–6. Both are shown.",
+  "The nest: Wikipedia has it in tussocks; the 1899 book on the ground among herbage in meadows and corn-fields. Both are shown, the book’s in the smaller line. The page does not explain the word tussock: no source in hand does.",
+  "The call: Wikipedia writes it one way, the 1899 book another (“chit-up”). Both are shown, Wikipedia’s in a marked block.",
+  "The subspecies: one sentence of the article lists ten as recognised, another counts some 15 to 20 as valid depending on the author. Both are shown under Its names and forms, the ten as a figure.",
+  "Alaska: the 1899 book has the bird breeding in Alaska, and the map fills it. The article says the populations round Beringia are sometimes split off as the eastern yellow wagtail, but names no land of the map’s set there, so nothing is taken out of the map; the two stand side by side as the third line of Where it lives.",
+  "The map, Europe and Asia: the book’s words fill both continents whole as “Lives”. In the map’s set Europe holds Iceland and the Faroe Islands; of the Faroes the book says only that its Blue-headed Wagtail has wandered there, and no sentence of the article names them, so they stay filled and the line under the legend says so. “To the Pacific” is read as a limit and is listed as not drawn.",
+  "The map, Africa: the book’s south of Africa is the end of the winter journeys, a limit, and is not drawn; the article’s tropical Africa is no area of the map’s set. So of Africa only Egypt is filled, and the line under the map says that tropical Africa is not drawn.",
+  "The map, Egypt: filled as “All year” for the article’s sentence (clause “named”). The sentence calls the population small; it does not call it cut off, and the page reads it as a place of the bird.",
+  "The map, southern Asia: the article names it as a winter land, and the map’s set has an area of that name (Southern Asia: from Iran to Bangladesh and Sri Lanka). It is filled as “Winters” inside the book’s Asia (clause “named”). The sentence may mean the south of Asia more loosely than the set’s area.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence on a status, a threat or the bird’s numbers; Conservation has the status and the one thing the article says of a population’s size. A second reader of the whole page held that line (Egypt’s small population, which does not migrate) to be no fact of conservation. It stays: a part needs two tiles, Conservation stands on every page, and no other sentence of the article, no statement of Wikidata’s and no passage of the book says anything nearer to it.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The German name: the 1899 book gives “Kuh-stelze” without a translation, and the page gives none.",
+  "The lead: the wagging tail is taken as what the bird is known for; the yellow that is also in its name stands under Size and look and under Its names and forms.",
+  "Length: 54 statements and about 1,000 words on the face, above the guide’s aim of 800; the map with its legend and its two lines takes a good part of them. The article has 28 sentences, and the page uses most of what a child of ten can be told from them."
+ ],
+ "status_read": []
+}

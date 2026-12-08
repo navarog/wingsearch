@@ -1,0 +1,106 @@
+{
+ "bird": "Chalcophaps indica",
+ "fills": [
+  {
+   "area": "su-INX",
+   "kind": "lives",
+   "words": "Indian and Malay Peninsulas",
+   "fact": "map1"
+  },
+  {
+   "area": "su-INN",
+   "kind": "lives",
+   "words": "Nicobars, Andamans, Moluccas, Ceylon",
+   "fact": "map2"
+  },
+  {
+   "area": "su-INA",
+   "kind": "lives",
+   "words": "Nicobars, Andamans, Moluccas, Ceylon",
+   "fact": "map2"
+  },
+  {
+   "area": "ID-MA",
+   "kind": "lives",
+   "words": "Nicobars, Andamans, Moluccas, Ceylon",
+   "fact": "map2"
+  },
+  {
+   "area": "ID-MU",
+   "kind": "lives",
+   "words": "Nicobars, Andamans, Moluccas, Ceylon",
+   "fact": "map2"
+  },
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "Nicobars, Andamans, Moluccas, Ceylon",
+   "fact": "map2"
+  },
+  {
+   "area": "ID-SA",
+   "kind": "lives",
+   "words": "Celebes",
+   "fact": "map3"
+  },
+  {
+   "area": "ID-GO",
+   "kind": "lives",
+   "words": "Celebes",
+   "fact": "map3"
+  },
+  {
+   "area": "ID-ST",
+   "kind": "lives",
+   "words": "Celebes",
+   "fact": "map3"
+  },
+  {
+   "area": "ID-SR",
+   "kind": "lives",
+   "words": "Celebes",
+   "fact": "map3"
+  },
+  {
+   "area": "ID-SN",
+   "kind": "lives",
+   "words": "Celebes",
+   "fact": "map3"
+  },
+  {
+   "area": "ID-SG",
+   "kind": "lives",
+   "words": "Celebes",
+   "fact": "map3"
+  },
+  {
+   "area": "sub-south-eastern-asia",
+   "kind": "lives",
+   "words": "Southeast Asia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Malay",
+   "why": "the Malay Peninsula, the second of the two peninsulas in the book’s words; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "Indo-Chinese countries",
+   "why": "a group of countries that the book does not name one by one; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "Sunda Islands",
+   "why": "a group of islands; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "New Guinea",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

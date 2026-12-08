@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "No stress mark can be seen in 'macrura' in the print, and the words have none.",
+   "words": "Z. macrura."
+  },
+  "s-2": {
+   "same": true,
+   "note": "Names are in capitals and small capitals as type style.",
+   "words": "Carolina Dove. Mourning Dove. Turtle Dove. Wild Dove."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The fraction is a small stacked 1 over 2 in print, given as ½ in the words. Decimal points read as points at the foot of the line.",
+   "words": "Length about 12.50; extent about 18.00; wing 5.75; tail the same, the feathers graduated for ½ its length; culmen 0.60; tarsus 0.80; middle toe and claw 1.00."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length about 12.50"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent about 18.00"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The long dash after 'swarming' stands at a line end. Quotation marks around 'millions' are curly in print, as in the words. The o of 'for' prints pale but reads as o.",
+   "words": "Temperate N. Am., N. to southern British provinces, most widely diffused of its tribe, abundant in most localities, in some swarming — “millions” in Arizona, for example. S. to the West Indies and Panama."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'migra-tory' is divided at a line end. The o in 'together' and in 'compact' prints pale but reads as o.",
+   "words": "Irregularly migratory, imperfectly gregarious; great numbers may be together, but scarcely in compact flocks; breeds throughout its North American range."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Terrestrial rather than arboreal, almost always feeding on the ground; where very numerous, they become familiar, like Blackbirds in the"
+  },
+  "food1-2": {
+   "same": true,
+   "words": "West."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The t of 'the' in 'on the ground' is worn (it looks like a short stroke without its cross-bar) but the word reads as 'the'.",
+   "words": "Nest in trees (usually low down), cactus or bushes, or on the ground or a cliff."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Eggs 2, or only 1, white, equal-ended, averaging 1.12 × 0.82; 2 or even 3 broods in the South."
+  },
+  "voice-1": {
+   "same": true,
+   "words": "During the mating season, where these birds are numerous, their cooing resounds on every hand."
+  }
+ }
+}

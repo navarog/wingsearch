@@ -1,0 +1,25 @@
+{
+ "bird": "Lanius ludovicianus",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf428",
+   "kind": "alt",
+   "text": "An old black-and-white picture of a bird perched on a twig among long pine needles, seen from the side and facing left. It has a hooked bill, a dark band through the eye, a pale throat and belly, a grey back, and dark wings and tail with white marks.",
+   "agrees": true,
+   "remark": "The figure is a grey halftone of a painted bird sitting on the tip of a pine twig among long needles, its left side and back toward the viewer, the head in profile facing left and the long tail slanting down to the lower right. I see the hooked dark bill, a black band from the bill through the eye, a white throat and pale underparts, a grey crown and back, black wings with a small white patch and pale edging, and a dark tail with white outer feathers, so nothing in the line is absent from the picture. It leaves out that the body is turned slightly away so the back shows, that the feet are hidden in the needles and the belly is mostly covered by the wing, the pale rump, the grey toned ground in the lower right corner, the signature there, and the printed caption under the figure, 'Fig. 235. - Loggerhead Shrike.'",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-1-leaf428",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 372, in the upper part of the page. The picture is signed L. A. Fuertes.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 372 beside the running head 'SYSTEMATIC SYNOPSIS. - PASSERES - OSCINES.', and the figure sits in the upper half of the page, below three lines of text and above its caption and the rest of the text. In the lower right quarter of the figure I read a handwritten signature 'L.A.Fuertes.', the initials L, A and F run together and the rest of the surname plain; the other three quarters carry no lettering. The author Coues and the year 1903 cannot be seen on these pictures (the page only cites 'Coues, Key' in its text), so I judged only the page number, the place and the signature.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

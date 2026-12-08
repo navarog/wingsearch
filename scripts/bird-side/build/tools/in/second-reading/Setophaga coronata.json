@@ -1,0 +1,45 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: 'D. corona′ta. (Lat. coronata, crowned; corona, a crown. Fig. 179.) YELLOW-RUMPED WARBLER. YELLOW-CROWNED WARBLER. MYRTLE BIRD.' The vernacular names are in capitals and small capitals (type style), '-rumped' and '-crowned' in small capitals only. The stress mark after 'corona' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe at the same place.",
+   "words": "D. corona'ta. (Lat. coronata, crowned; corona, a crown. Fig. 179.) Yellow-rumped Warbler. Yellow-crowned Warbler. Myrtle Bird."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'Length' ends one line and the figures begin the next; decimal points on the baseline; ranges joined by a short dash.",
+   "words": "Length 5.30–5.75; extent 8.80–9.40"
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "'north-ern' and 'win-ters' are divided at line ends.",
+   "words": "N. Am., but chiefly eastern; Alaska; Washington; California; Arizona; U. S. rarely in summer except along the northern borders, but during the migrations and in winter the most abundant of all Warblers; winters as far N. as New England, and thence through the U. S. to the West Indies, Mexico, and Central America; resident in Jamaica; seen everywhere, but is particularly numerous in shrubbery, along hedge-rows, in flocks, with troops of Sparrows, Titmice, etc."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Decimal points on the baseline; multiplication sign between the measures.",
+   "words": "Breeds from our northern borders northward; nest generally low in evergreens; eggs 4, about 0.75 × 0.55, white with a creamy or slight buff tinge, and with the usual markings of browns, blackish and neutral tints."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "Print reads 'Adult ♂, in spring:' after the small-capital names 'WARBLER. YELLOW-CROWNED WARBLER. MYRTLE BIRD.'; the male sign and the colon are clear.",
+   "words": "Adult ♂, in spring:"
+  },
+  "look2-1": {
+   "same": true,
+   "note": "The first two lines run beside a figure caption on the left, which was not compared.",
+   "words": "but I never saw a specimen without the yellow rump, and at least a trace of the other yellow marks; these points therefore are diagnostic."
+  },
+  "look1-2": {
+   "same": true,
+   "note": "Print reads 'rump, central crown-patch, and sides of breast, sharply yellow, there being thus four definite yellow places' (first line and the word 'four' in italics, type style only); the print goes on with ' ; sides of head black ;' (not compared).",
+   "words": "rump, central crown-patch, and sides of breast, sharply yellow, there being thus four definite yellow places"
+  },
+  "audu-1": {
+   "same": true,
+   "note": "Print reads 'Resembles auduboni, excepting in the follow-' / 'ing points : Throat white.'; 'following' is divided at the line end (one word), 'auduboni' is in italics with a small a, and the colon stands a little apart from 'points' (space width only).",
+   "words": "Resembles auduboni, excepting in the following points: Throat white."
+  }
+ }
+}

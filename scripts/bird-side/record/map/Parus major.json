@@ -56,6 +56,14 @@
    "fact": "map2"
   },
   {
+   "area": "su-SCT",
+   "kind": "all-year",
+   "words": "the greater part of Scotland",
+   "fact": "map5",
+   "why": "“resident and generally distributed in suitable localities”",
+   "why_fact": "map5w"
+  },
+  {
    "area": "sub-central-asia",
    "kind": "lives",
    "words": "Central Asia",
@@ -87,7 +95,7 @@
  "not_drawn": [
   {
    "words": "the greater part of Scotland; but in the northern and western portions of the latter it becomes uncommon; being only a rare visitant to the Isle of Skye, Sutherland, the Orkneys, and, perhaps, the Shetlands",
-   "why": "the book sets apart Skye, Sutherland, the Orkneys and the Shetlands, where the bird is only a rare visitor, and the area Scotland, filled whole, would hold them",
+   "why": "parts and islands of Scotland where the book has the bird uncommon or only a rare visitor; no area of the map’s set has these names, and Scotland is filled whole",
    "fact": "nd1"
   },
   {

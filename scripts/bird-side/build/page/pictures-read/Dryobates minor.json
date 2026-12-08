@@ -1,0 +1,25 @@
+{
+ "bird": "Dryobates minor",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf479",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird clinging to the slanting trunk of a tree, seen from behind, with its head turned to the right. It has a pale cheek and a short pointed bill, and its dark back and folded wings are crossed by pale bars.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of a bird clinging to a trunk that slants up to the left, seen from behind, its head in profile with the bill pointing right; the pale cheek and the short pointed bill are plain to see. The folded wings are dark with several clear pale cross-bars; on the back the barring is less regular than the words suggest: a solid black band lies across the shoulders and below it one broad pale zone broken by rows of dark scaly marks. It leaves out the dark crown and nape, the dark stripe running down the side of the neck, the stiff dark tail pressed against the bark as a prop, the clawed foot gripping the trunk, the tufts of lichen or moss on the trunk and the fine horizontal line shading behind the bird. That the bird is small cannot be measured on the picture itself, and nothing in the figure contradicts it.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf479",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 277, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed page number at the top of the page is 277, beside the running head PICINAE, and the figure stands in the upper part of the page, directly under the running head and above the heading THE LESSER SPOTTED WOODPECKER. I searched all four enlarged quarters and read no name, initials or monogram; the only letter-like marks are a few loose scratchy strokes at the lower left foot of the trunk (bottom of quarter 3), which I could not resolve into any letters and take for grass or litter strokes at the fading edge of the vignette. The author Saunders and the year 1899 cannot be seen on any of these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

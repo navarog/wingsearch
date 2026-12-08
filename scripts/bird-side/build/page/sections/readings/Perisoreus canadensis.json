@@ -1,0 +1,926 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada jays that are bold are known to come up to people for a treat, and to steal from food stores left unguarded.",
+   "key_sha256": "63f9766265ec8023619852363eebb0181d85cfdfffa82e4ef0c4af0ee7d614a9",
+   "note": "The line follows \"bold Canada jays […]\" and adds nothing.",
+   "rests_on": [
+    "wp:Cultural_significance/p2/s2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists “Camp Robber” among its names. It says the bird is noted for hanging about the hunter’s camp, familiar and impudent, to steal provisions.",
+   "key_sha256": "f86b1c4ef0d8df66062ae504f9a9100b788275bee47469123f6b1c35fc094ce2",
+   "note": "Coues's 1903 Key lists \"Camp Robber\" among the names. It also says the bird \"is noted for the familiarity and impudence with which it hangs about the hunter's camp to steal provisions\".",
+   "rests_on": [
+    "H:s",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Being watched by people does not change the way it feeds. And a jay that manages to connect people with food will not forget it.",
+   "key_sha256": "f6524a63ef1278a9344f4c60213fd76253da511f52d9991ece26df4510ba9309",
+   "note": "The line matches \"do not change […]\".",
+   "rests_on": [
+    "wp:Cultural_significance/p2/s3"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typical adult: how long: 25–33 cm",
+   "key_sha256": "8ffb9d43b19799d134865a920ec692419c2cfbf020bef48aa2969fdade227b82",
+   "note": "The ground says \"A typical adult […] ... long\", so the span, unit and label match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: about 45 cm",
+   "key_sha256": "b60863ecce162d89bedee3d5cfcafa2d6818ffef77d7caaa92c91caf5b24dc77",
+   "note": "The ground says \"Its wingspan is […]\", and \"about\" keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 65–70 g",
+   "key_sha256": "a33111cf3ed6c7cf65b1b531fa77de121aa474ef1e0d54a2019be2a4a4c2073a",
+   "note": "The ground says \"It weighs about […]\", so the hedge and span are kept.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is medium grey on the back and lighter grey below. The head is mostly white; nape and hood are dark grey or black, the short beak black, the eyes dark.",
+   "key_sha256": "9914a3af03dc99e2f8056c29c92a7a8d41cd8f69e4f028f14b9c52d55b269c27",
+   "note": "The line matches \"medium grey back […]\" and \"head is mostly […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plumage is thick, which keeps the bird warm in its cold native habitat. Male and female look alike, though males are slightly larger.",
+   "key_sha256": "f45a3b2d498a826a3b4503c0bfce418c944a3cfe103e49a23f1f4c8694317491",
+   "note": "The line matches \"plumage is thick […]\" and \"not sexually dimorphic […]\". \"Look alike\" is a plain rendering of \"not sexually dimorphic\".",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives all year on a territory it keeps, in conifer forest. By far most Canada jays live where lodgepole pine, jack pine, or black, white or Engelmann spruce is strongly present.",
+   "key_sha256": "e939766509e8aaca0dd8e802bd1462bf77f9ca088bf4a201835fe1c9ba53af62",
+   "note": "The line matches \"live year-round […]\" and \"The vast majority ... live where there […]\" the five named trees.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may need two things above all: weather cold enough for stored food to keep, and bark with bendy scales that overlap like shingles, under which food can be wedged in a dry, hidden place.",
+   "key_sha256": "632a8d36c9de764a53ba8767d166b8c45d797ab1432cf1a16b282bba0095ace6",
+   "note": "The line keeps the hedge of \"The key habitat […]\". It matches \"sufficiently cold temperatures […]\" for \"dry, concealed storage locations\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an omnivore. It preys on nestling birds and eggs, on small mammals such as rodents, shrews and young bats, on worms and on arthropods.",
+   "key_sha256": "ef478b305991e5dc73ad7928cb68081f02b76718a584939e6fba0e53b1ee20fb",
+   "note": "Matches \"Canada jays are omnivorous\" and \"arthropods, worms, small […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds, fungi, carrion (animals found dead) and fruits such as chokecherry are eaten too.",
+   "key_sha256": "bc5bbfc7a8aa42c3f24a633e3004800c515c57b3d246a08f466ffb72ffb41458",
+   "note": "Matches \"Carrion, fungi, fruits […]\"; the gloss on carrion only uses plainer words.",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "store1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it hides thousands of bits of food all over its territory for the winter that follows, and finds them again from memory, sometimes months later. This store lets it stay in its forests all year.",
+   "key_sha256": "e244021a38a0f87b2be4ab908ae30e5409ea10759e2172eb5ab84b8e261041d5",
+   "note": "Carried by \"caching thousands of […]\", \"cached throughout their territory\", \"recover them by […]\" and \"remain in boreal […]\".",
+   "rests_on": [
+    "wp:Caching/p1/s1",
+    "wp:Caching/p1/s5",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "store1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each piece is worked in the mouth into a lump coated with sticky saliva, then tucked into a crack in bark, in among conifer needles or under a tuft of lichen.",
+   "key_sha256": "8c0dde8d3cabe5bca398e7eea2ac3869030f97df55d0830dc2fb2a001e9a9114",
+   "note": "Matches \"manipulated in the […]\" and \"stored in bark […]\".",
+   "rests_on": [
+    "wp:Caching/p1/s2",
+    "wp:Caching/p1/s3"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "ae5fc90ba7afce7ea47fb00384d162fe887cd552472e45e641e3ae4ffde41d26",
+   "note": "The ground says \"A clutch consists […] ... eggs\"; the number, span and name all agree.",
+   "rests_on": [
+    "wp:Nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, on average: 18.5 days",
+   "key_sha256": "48ce3b947c9ead96ad120108569d9b62f1692964e5faeaf663453ed762d6e056",
+   "note": "The ground says incubation \"lasts an average […]\"; the figure and the \"on average\" agree.",
+   "rests_on": [
+    "wp:Nesting/p2/s3"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male picks the place, in a mature conifer, and leads the building. The nest is made of brittle dead twigs pulled from trees, strips of bark and lichens.",
+   "key_sha256": "8f712114902955f542387e3d733e8a0f6710bd060a1791b0fb1d491921090535",
+   "note": "Matches \"Male Canada jays […]\" and \"brittle dead twigs […]\".",
+   "rests_on": [
+    "wp:Nesting/p1/s2",
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The forest tent caterpillar’s cocoons fill the gaps in the nest and keep the warmth in. Feathers line the cup.",
+   "key_sha256": "12b1f58f37995895e3c68f2ed09795b76041122e7ad0980310e90001f4c0c2c7",
+   "note": "Matches \"Insulation is provided […]\".",
+   "rests_on": [
+    "wp:Nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually a nest is built on a tree’s south-west side, for the warmth of the sun, and typically 2.4 to 9.1 m up from the ground.",
+   "key_sha256": "07b473dbe921e2a0cfb833c383618a1c30dfe3766fa1a70ea24ec4fe0a12bcae",
+   "note": "Both hedges are kept: \"usually built on […]\".",
+   "rests_on": [
+    "wp:Nesting/p1/s6",
+    "wp:Nesting/p1/s7"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: a large, substantial nest, usually on the bough of a spruce or another conifer, “7 or 8 inches across outside by 4 deep”.",
+   "key_sha256": "7bbfe501b02287fa0be91d80518c4047cfde644043ebd70c53e48ac537aa4b67",
+   "note": "The ground is Coues, Key to North American Birds, 1903: \"Nest usually on the bough of a spruce or other conifer, a large substantial structure ... 7 or 8 inches across outside by 4 deep\"; the year, the kind of source and the quote agree.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are light green-grey with darker spots. They are laid in March, or even in February, while the boreal forest lies deep in snow.",
+   "key_sha256": "5ca299d5a5742738069f9c54aac9878e229c96067f7e6b9a380189e08d6c85e1",
+   "note": "Grounds: \"light green-grey […].\" The line adds nothing.",
+   "rests_on": [
+    "wp:Nesting/p2/s1",
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair stays together for life; a bird whose partner dies takes a new one. A third bird, a young one from the season before, goes with the pair on its territory.",
+   "key_sha256": "77649e07ab121d5c0f283237f19dedd651d09b9d911396f6f5acf65d2b11e354",
+   "note": "Grounds: \"remain together for […]\" and \"accompanied on their […].\"",
+   "rests_on": [
+    "wp:Mating/p1/s2",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When 55 to 65 days have passed, the young have a grown bird’s full measurements. Then they fight among themselves until one, the dominant one, forces its brothers and sisters out of the area where they were born.",
+   "key_sha256": "4082f8ec13bab509ec9a469ac5911cb6a289ceccd7fcb836263b342f40c58054",
+   "note": "Grounds: \"After 55 to […].\" The figure and the sequence match.",
+   "rests_on": [
+    "wp:Fledging/p2/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "mimic",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds it can mimic, at least: 40 species",
+   "key_sha256": "966f7d4210417da837d05f5d31a53326a2a49e37a48c6c433533a2861c0ae280",
+   "note": "Grounds: \"can mimic the […].\" The number, the hedge \"at least\" and the name of the figure match.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may copy the voices of other birds, above all predators. A survey of recordings found that it can mimic domestic cats and red squirrels too.",
+   "key_sha256": "a9c9454e13cddbb356a805ae0a0454cf1d122d509623a185683971657615aa1d",
+   "note": "The line keeps the hedge of \"may mimic other […].\" The survey sentence names \"red squirrels and […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its alarm tells where a predator was spotted: repeated whistles in a row for one in the air, harsh clicks in a row when the threat is on the ground.",
+   "key_sha256": "3d41cddeacb4ce73e52291c0bfc6e4bd7ae0065cbe41b93db1d0ad25390d4744",
+   "note": "Grounds: \"a series of […].\"",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Maine is filled whole for the book’s words. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "294019faa55c026908f485b5a384f4d873165e6fcc074fe9d8e88dc12b181f0a",
+   "note": "The book says \"breeds in Maine and northward\", and the legend fills Maine under Breeds. The map's text lists the undrawn book names (\"Subarctic Am. to the limits of trees; S. into the N. States; N. W. to Alaska; in the U. S.\"), so the line's account of \"About this map\" matches.",
+   "rests_on": [
+    "range",
+    "resident",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range spans the north of North America, between northern Alaska in the west and Newfoundland and Labrador in the east. It is found north as far as the tree line.",
+   "key_sha256": "5fa25626bc8543b9dc39d5d7f5876ec0240028806479f92e28782b92e746ba0c",
+   "note": "Grounds: \"from northern Alaska […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Southward it reaches Utah, Idaho, central Colorado, northern California, the south-west of South Dakota, and parts of Arizona and New Mexico.",
+   "key_sha256": "f93bb7eea568da4685cb6a1c439f8a8db9d712e03d1b4098b54df5eee9704933",
+   "note": "Grounds: \"south to northern […].\" The line's \"parts of\" Arizona and New Mexico is plainer wording of the source's qualifiers, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found as well in the north of Michigan, Wisconsin and Minnesota, in the Adirondacks of New York and in New England.",
+   "key_sha256": "53b388a2dae0ae07fcf3c9e11497ebbfd918c0dcca980a2572feba9b81a04ffe",
+   "note": "Grounds: \"northern reaches of […].\" The line adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: it breeds in Maine and northward, is resident, and is seldom seen south of where it breeds.",
+   "key_sha256": "f0cf1b3eb59b8a6bfe10453e0461154670d5a9143c2fc35435e10faad132a1d0",
+   "note": "The Coues 1903 ground says 'breeds in Maine and northward; resident, and seldom seen south of its breeding range'. The line keeps every part, including 'seldom', and names the right kind of source and year.",
+   "rests_on": [
+    "resident"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its populations are stable. They live across a very large stretch of boreal and subalpine habitat that people occupy only lightly.",
+   "key_sha256": "9710e4da96e56edc018190e1d6b7f7b5dc3802d3f310e423ac646a4c10f4e083",
+   "note": "The ground says 'stable populations over […]'. Leaving out the LC status adds nothing.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People may still affect it significantly by warming the climate. Where its range ends in the south, a study of one shrinking population linked the fall in its breeding success to warmer weather in the autumns before.",
+   "key_sha256": "1491a2a846e55321630fcf31e5cd708bed4ca805f51dff078df1127a6df85753",
+   "note": "The line keeps the hedge of 'Significant human impacts […]'. The study of 'a […]' that 'linked the decline […]' is rendered faithfully.",
+   "rests_on": [
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such warmth may make the stored food spoil, and nesting in late winter depends partly on that food.",
+   "key_sha256": "97e0de425b4d67116c9010f732ec8cdf479b8b071a59787a1fceccc7a9a02612",
+   "note": "The line keeps both hedges, 'may trigger spoilage' and 'success of late […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average life of a territory owner: 8 years",
+   "key_sha256": "03674e332a988cd382c48a030b840995952fed8609aa55485a8a2d098ecbeb80",
+   "note": "The ground says 'The average lifespan […] figure, its unit and its subject all match.",
+   "rests_on": [
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oldest known wild jay, at least: 17 years",
+   "key_sha256": "c9355a0fc1cf679be79a9eb1991a3396cf0096de03a461d680bd03597415e6bd",
+   "note": "The ground says 'the oldest known […]'. The line keeps 'at least' and the number.",
+   "rests_on": [
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have watched Canada jays land on moose to pull off swollen winter ticks and eat them. That was in Algonquin Provincial Park, in April and May.",
+   "key_sha256": "1f31da7397e0ff28580b9467a83b99c1d75f2e444cd3fe4eec58ebcb8f0ed379",
+   "note": "The ground says 'landing on moose ... to remove and […]'. The line matches it in thing, time and place.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one nest researchers found three warm, swollen ticks beside the hatchlings. Too big for hatchlings to eat, the ticks may have worked like “hot water bottles” while the parents were away: that was the guess.",
+   "key_sha256": "5535357640c370961ff1142f782acdeebf0b11a0d9eaa3b3c4611b9ff2d8f609",
+   "note": "The ground speaks of 'three hatchlings, and […]' in one nest. The hot-water-bottle idea is kept as a hypothesis ('may have served', 'it was hypothesized'). Placing the ticks 'beside' the hatchlings is a plain reading of the nest holding both.",
+   "rests_on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two Canada jays were once seen to eat slime mould, in Washington. No one had reported any bird eating slime mould in the field before.",
+   "key_sha256": "a91bcee0aad842c640d9cc747ec408fa7722dde328161ce23316828338baf4e7",
+   "note": "The ground says 'Two Canada jays […] ... Washington' and 'the first report […]'. The line matches both.",
+   "rests_on": [
+    "wp:Feeding/p3/s3",
+    "wp:Feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2016 an internet poll and an expert panel, run by the magazine Canadian Geographic, picked it as Canada’s national bird. The choice is not formally recognised.",
+   "key_sha256": "32268a76ef845771c4f2d4f5969dd38a7ec3bec43ffa223868c51ebd055f1ca2",
+   "note": "The ground says 'In 2016, an […] ... not formally recognized'. The line matches it.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Whisky jack” is a form of the name Wisakedjak, a kindly trickster and hero in the stories of the Cree, the Algonquin and the Menominee.",
+   "key_sha256": "0f69baad96f4c717b56da34d93e79e3d1af071c1d27d416b668a20969630f6cd",
+   "note": "The grounds say \"a variation on […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Cultural_significance/p1/s2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book writes “Wisskachon”, and from it “Whiskey John” and then “Whiskey Jack”.",
+   "key_sha256": "f0f4e55b23463348039233d583f647aef44f6ad0ed6f9c4441ddae90666f64fa",
+   "note": "Coues, Key to North American Birds, 1903, writes \"The 'Wisskachon' (whence 'Whiskey John' and then 'Whiskey Jack')\". The line names the right kind of source and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until 2018 its common name was grey jay. That year the American Ornithological Society changed it to Canada jay.",
+   "key_sha256": "2e105cb6a70c8e32684b41b83c5eba18af8389a99f3dee7382868904d1057d0e",
+   "note": "The grounds say \"In 2018 the […]\". \"Until 2018\" follows from that change.",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The way it behaves around people’s food has inspired nicknames: “gorby”, “moose-bird”, “venison-hawk”, “meat-bird” and “lumberjack” among them.",
+   "key_sha256": "ca9b88a07965fbcd879c50a4170b951f2422026c224f882cdbe074bd19c7ae3e",
+   "note": "The grounds say \"This behaviour has […]'\". That behaviour is approaching humans for treats and stealing food stores. \"Among them\" keeps the \"including\".",
+   "rests_on": [
+    "wp:Cultural_significance/p2/s2",
+    "wp:Cultural_significance/p2/s5"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A rat stands for “small mammals”, cherries for “fruits”.",
+   "key_sha256": "2527eb23023ec803973ec6d243520648a452cbc735e9fb0a715304b244927551",
+   "note": "The page's words \"small mammals\" and \"fruits\" are Wikipedia's. The rat and cherry pictures are both judged \"stand-in\" against those words, which is what the line says.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Subarctic Am. to the limits of trees”, and the map does not draw it: a part of a continent told by its climate, with a limit (“to the limits of trees”); no area of the map’s set has that name.",
+   "key_sha256": "1c7efb81def0d3146d4118e843cfbadec81a84565a04aed7bab53efdab6e61f1",
+   "note": "\"Subarctic Am. to the limits of trees\" names a climatic part of a continent with a limit. No area of the map's set has that name.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. into the N. States”, and the map does not draw it: a direction (“S. into”), and no area of the map’s set is named “the N. States”.",
+   "key_sha256": "a9bfc9e26803d394d7ac2f886ec14a8682ac39f482cae2927edd498d3e5c9ced",
+   "note": "\"S. into the N. States\" is a direction and names no single area of the set.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. W. to Alaska”, and the map does not draw it: a direction and a limit (“N. W. to”): the far end of the range.",
+   "key_sha256": "a70769a34b63cf4f9de912e4a36dfdd51bd4bbf33ffaf76ddb817659fa2652b9",
+   "note": "\"N. W. to Alaska\" is given as a direction and limit of the range. The book's words there do not say the bird lives in Alaska.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the U. S.”, and the map does not draw it: the book names the U. S. here to tell when young birds fly; where it gives the range it takes the bird only “S. into the N. States”, and the one State it names there is Maine.",
+   "key_sha256": "48feff23cdc366607c60c16c4574c375c080e59ce5081d4f0547d18c2d8543cc",
+   "note": "\"Young birds may be found flying early in April in the U. S.\" speaks of timing, not range. The range is \"S. into the N. States\", and the book's State named for breeding is Maine (\"breeds in Maine and northward\").",
+   "rests_on": [
+    "nest3",
+    "range",
+    "resident"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Maine is filled from a book of 1903; Canada, Alaska, Idaho, Utah, Arizona, New Mexico and Colorado for sentences of Wikipedia’s, each whole though a part may be meant. The other States that the lines below name are not drawn.",
+   "key_sha256": "5925b8caf66f18a25f26674849b8a726051262f4bab3697f62dab790fd120059",
+   "note": "The map statement reads \"Lives: Canada, Alaska, Idaho, Utah, Arizona, New Mexico, Colorado. Breeds: Maine\", matching the line. The other States the lines name (California, South Dakota, Minnesota, Wisconsin, Michigan, New York, New England) are not filled.",
+   "rests_on": [
+    "resident",
+    "wp:Cultural_significance/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maine” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds in Maine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3544108e31a52a59058f1509d27777bbfcbe2133c2b916db7a4fb07a2a73b9af",
+   "note": "The book says \"breeds in Maine and northward; resident\", so it names Maine as a place where the bird nests.",
+   "rests_on": [
+    "resident"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "af969b8a16f0e3369e9833b312222e94da20f8cc1d7e453ce19db18d3a1bb4ca",
+   "note": "\"Found throughout Canada\" names Canada as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Cultural_significance/p1/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Alaska”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "d06dde8c664dcab204810fdd134d1eeac00fc686bc351c86bbbd9a00339c0603",
+   "note": "\"The Canada jay's […] ... from northern Alaska\" puts northern Alaska inside the range, so the bird lives there. The sentence covers only the north of Alaska.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Idaho”, “Utah”, “Arizona”, “New Mexico” and “Colorado” are filled and listed under “Lives”, for these words of Wikipedia’s: “Idaho, Utah, east-central Arizona, north-central New Mexico, central Colorado”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "ca921cd82d41c0506d8b38b1752a27892f8be89e89e5ff77d923bdc375ff4299",
+   "note": "\"Range spans ... south to ... Idaho, Utah, east […]\" names these lands as the southern ends of the range, so the range reaches into them. In Arizona, New Mexico and Colorado it covers only parts.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0dbf4dfa1344e0365714f7d4f7b3d3bb6f9fd92f454e7a0bc249427bc688c025",
+   "note": "\"IUCN considers the […]\" gives the same status and no year. The words on global warming are not a status.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "acabb4e28ca3250fecb6d6151bf58d37e875c98ed9248ba14ef940d749e02ea0",
+   "note": "\"classified as least […]\" gives the same status and no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The camp robber",
+   "key_sha256": "2690074efe0f557d60f94389885e0b3ca6fd375ad1ef6a0ce8a45a0e1ad4a905",
+   "note": "The 1903 book lists \"Camp Robber\" among the bird's names and says it \"hangs about the hunter's camp to steal provisions\". Wikipedia says bold jays \"steal from unattended […]\". Both carry the title.",
+   "rests_on": [
+    "wp:Cultural_significance/p2/s2",
+    "H:s",
+    "nest2",
+    "wp:Cultural_significance/p2/s3"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "17a23e1c6cefe9c55a8125c265f60e28ae872f0789f951fa7000833a5e5af0f7",
+   "note": "\"between 25 and […] ... long\" is the bird's length, and the page shows 25–33 cm.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "21cd182cb7f6e8bdf040910991d7fcf3d4c29eae11de3787e7a442d8bd6bd02b",
+   "note": "\"Its wingspan is […]\" matches the row name and the hedged figure \"about 45 cm\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, in a 1903 book",
+   "key_sha256": "cf4783170706c544c37ba51cfb3f4a9bbb405f43ceb204eaa977b5a73f300fd0",
+   "note": "The 1903 book gives \"extent about 16.00\", which is about 40.6 cm with the hedge kept. The grounds do not say outright that \"extent\" means wingspread or that the unit is inches, but that is how the book's measurements read.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e725d49214b2abeb4c01358461ddfffa8b1856b875cad2d8ac8fb79f7ae98bf6",
+   "note": "The title covers what stands under it: length, wingspan and weight ('25–33 cm', 'around 45 cm', 'about 65 to […]'), the 1903 'extent about 16.00', and the plumage and sexes ('medium grey back', 'not sexually dimorphic'). It claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "ext",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food and the winter store",
+   "key_sha256": "5cb8f1f8ae39a0ef964f1f8926091d6764c1c3b8fd121f15eacdd70828d1e1b0",
+   "note": "Under it stand the diet ('omnivorous', prey, 'Carrion, fungi, fruits… seeds') and the caching ('caching thousands of […]', bolus stored in bark crevices). 'Food and the winter store' fits both.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p3/s1",
+    "wp:Caching/p1/s1",
+    "wp:Caching/p1/s5",
+    "wp:lead/p2/s1",
+    "wp:Caching/p1/s2",
+    "wp:Caching/p1/s3"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "46355b6f0ad73717638bd676b30fa11fdb9c3156498f6f25956ee224847625c3",
+   "note": "The quotation is cited as 'Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 501', which is a book of 1903. It gives 'eggs 3–4, rarely 5'.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the label introduces just that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Family life and voice",
+   "key_sha256": "1ceb1fb1f4b57efdf74f00bd3f0f09a315d6bac53c7559b659c356b098c771bd",
+   "note": "Under it stand pairing and young ('Monogamous pairs remain […]', juveniles force siblings out) and vocalizations (mimicry, alarm calls). The title claims no more than these.",
+   "rests_on": [
+    "wp:Mating/p1/s2",
+    "wp:lead/p2/s2",
+    "wp:Fledging/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Perisoreus canadensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "3fc217754438034344a70ed3333a43923ce9bece6dbc47a1b34cfc76b7bf4da6",
+   "note": "Under it stand the IUCN status ('least concern', 'stable populations'), the climate threat, and the lifespan ('average lifespan… eight years', 'at least 17 […]'). The title fits.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s5",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s12"
+   ]
+  }
+ ]
+}

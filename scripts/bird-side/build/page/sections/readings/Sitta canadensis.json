@@ -941,6 +941,103 @@
     "wp:Habitat_and_range/p1/s2",
     "nest1"
    ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "69e2d0f91dc6519af582e51e08f1a1ac2f8e9bc333a0c35d99c9f6251317ed23",
+   "note": "The line reports the owner's ruling for the book's words \"Temperate N. Am.\". Those words stand in the 1903 Coues text, and the line adds nothing about the bird.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "The South of the United States is filled whole for the book’s “S. States”, the Southern States. Its “Temperate N. Am.” is drawn as Canada and the main part of the United States, each whole; its “northern tier of States” is not drawn: “About this map” says why.",
+   "key_sha256": "d2fbdd72387a7ee31c2e6026a69d2e62633420f202204aa31f6afbb31b6d2f5f",
+   "note": "The book's \"winters S. through the S. States\" carries the winter fill of the South of the United States. The legend draws \"Temperate N. Am.\" as Canada and United States (main part), and the map lists \"northern tier of States\" as named in the book but not drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled from a book of 1903, and so is the winter land inside them, the South of the United States. The breeding lands are from one sentence of Wikipedia’s, each filled whole. The west of the United States, where that sentence also has the bird breeding, is not marked as a breeding land; nor is the Midwest. The north of Mexico, named in a line below, is not filled.",
+   "key_sha256": "2a14eeb562d7a66bd1cf4f4af2e75f0cb995360e65797b1e06d7c4a0cec1f61b",
+   "note": "The legend shows Lives (Canada, US main part) and Winters (South) from the 1903 book, and Breeds from the one Wikipedia sentence. Of \"northeastern and western […]\" only the Northeast is drawn, so the West and the Midwest are unmarked, and Mexico is not on the map.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Habitat_and_range/p1/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "41fd92b533eeaa78e2ed34f0ef422c672eefb0404019e0c7992a14b717fbb655",
+   "note": "Judged by the ruling: for the book's \"Temperate N. Am.\" (the bird is found there), Canada is filled whole under Lives. The book means only the temperate part, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a7e47ccb3643f6fc8000ed65c08feea2aa06b3f8084ea8d072392de37f2d629f",
+   "note": "Judged by the ruling: for the book's \"Temperate N. Am.\", the main part of the United States is filled whole under Lives. The book means only part of it, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sitta canadensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "961",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "cee99835542fade773dd755408ca96f66d8823539102065b222b3c5149cf6e33",
+   "note": "The title stands over the bird's range: the book's \"Temperate N. Am.\", the breeding lands, the wintering, residency and irruptions. \"Where it lives\" claims nothing beyond these.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:Habitat_and_range/p1/s1",
+    "wp:Habitat_and_range/p1/s2",
+    "nest1"
+   ]
   }
  ]
 }

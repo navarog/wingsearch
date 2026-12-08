@@ -1,0 +1,42 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: C. crista'ta. (Lat. cristata, crested. Fig. 334.) BLUE JAY. The stress mark after 'crista' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe in the same place (mark present, neither left out nor added). 'Blue Jay' is in capitals and small capitals (type style).",
+   "words": "C. crista'ta. (Lat. cristata, crested. Fig. 334.) Blue Jay."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Apostrophe in Hudson's is a typographic (curly) one in print and in the words.",
+   "words": "Eastern N. Am., especially U. S., but N. to Hudson’s Bay; W. to the central plains; a very abundant resident or half-migratory bird, breeding throughout its range;"
+  },
+  "nest1-2": {
+   "same": true,
+   "words": "a well-known character!"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All figures, multiplication signs and dashes agree. 'shell-markings' is divided at a line end after 'shell-', so the picture cannot show whether the hyphen belongs to the word or only to the line division.",
+   "words": "Nest in trees and bushes, or any odd nook, large and substantial, 7 or 8 inches across outside × 4 or 5 deep, cupped 3 or 4 × 2.50, with twigs outside, inside of mixed materials; eggs in April, May, and June according to locality, 3–6 in number, usually 4 or 5, 1.00–1.20 × 0.80–0.85, drab-colored varying from greenish to buff, irregularly but generally fully spotted and blotched with the usual brown surface spots and purplish shell-markings."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'probably' is divided at a line end (prob-ably).",
+   "words": "The Jay is one of our handsomest birds, of the worst possible reputation; it probably destroys more nests, eggs, and young of other birds than any Shrike or Hawk."
+  },
+  "look-1": {
+   "same": true,
+   "note": "Male sign printed before the colon, as in the words.",
+   "words": "♂: Purplish-blue, below pale purplish-gray, whitening on throat, belly, and crissum."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 11.00–12.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 16.00–17.50"
+  }
+ }
+}

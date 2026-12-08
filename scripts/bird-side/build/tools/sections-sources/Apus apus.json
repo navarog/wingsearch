@@ -1,0 +1,26 @@
+{
+ "bird": "Apus apus",
+ "files": {
+  "sections/wikipedia/Common_swift.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_swift",
+   "fetched": "2026-12-06T15:54:09Z",
+   "bytes": 268472,
+   "sha256": "e4cc3a87869c6a5ddc77be77206daa1447894d90d18ae1538701e66a46f4883f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25377.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25377.json",
+   "fetched": "2026-12-05T02:51:27Z",
+   "bytes": 211342,
+   "sha256": "ab444c0c057f22ca10d9836052dbcc7c611625ac9a439f714448f0c067de1bf2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25377.html": {
+   "url": "https://www.wikidata.org/wiki/Q25377",
+   "fetched": "2026-12-06T15:54:19Z",
+   "bytes": 753499,
+   "sha256": "70e61e3067ca75ac8bb01289cb53821b0d803762ba6a4b3fd493ac5fda47ef5e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

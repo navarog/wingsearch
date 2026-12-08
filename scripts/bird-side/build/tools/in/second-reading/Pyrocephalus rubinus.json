@@ -1,0 +1,62 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "rubi'neus",
+     "picture_has": "rubi′neus",
+     "class": "accent"
+    },
+    {
+     "words_have": "mexica'nus",
+     "picture_has": "mexica′nus",
+     "class": "accent"
+    }
+   ],
+   "note": "Only the form of the two stress marks differs: the print has a slanting stress stroke (like a prime) in each word, the words give a straight upright apostrophe. All letters and points agree; VERMILION FLYCATCHER is in capitals and small capitals.",
+   "words": "P. rubi'neus mexica'nus. (Lat. rubineus, ruby-red.) Vermilion Flycatcher.",
+   "then": "kept: looked at on the cut-out; the two marks are each the book's stress mark, a slanted stroke after the stressed syllable; each is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after 6.00; that lies after the last word given.",
+   "words": "Length about 6.00"
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The line ends bor- with a dividing hyphen (the word runs on as ders in the next cut-out); the end of a figure caption stands at the right of the line and is not compared.",
+   "words": "Valleys of the Rio Grande and Colorado, and N. to the bor"
+  },
+  "habits1-2": {
+   "same": true,
+   "words": "ders of Utah, S. in Lower California and Mexico to Guatemala; common in Arizona on the Gila; a very showy little bird, of the usual flycatcher habits."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Some individuals winter over our border, but most enter there in March and depart in October."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Breeds from late April to early July, and may raise two broods."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Nest in trees or bushes at very variable height, set in a horizontal fork, flat, frail, flimsy, of twigs, plant fibres and down, cobwebs, feathers, fur, hair, etc."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Eggs 3, sometimes only 2, 0.70 × 0.52, pale buff or creamy, boldly spotted and blotched with various dark brown and neutral tints, the markings tending to aggregate at or wreathe around the large end."
+  },
+  "male-1": {
+   "same": true,
+   "words": "Adult ♂: Pure dark brown, including stripe along side of head; wings and tail blackish with slight pale edgings; full globular crest, and all under parts scarlet or vermilion; bill and feet black."
+  },
+  "female-1": {
+   "same": true,
+   "note": "or-/ange divided at a line end in the print.",
+   "words": "♀: Dull brown, including the little-crested crown; below, white, tinged with red, reddish or orange in some places; breast and sides with slight dusky streaks."
+  }
+ }
+}

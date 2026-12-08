@@ -1,0 +1,26 @@
+{
+ "bird": "Prosthemadera novaeseelandiae",
+ "files": {
+  "sections/wikipedia/T%C5%AB%C4%AB.html": {
+   "url": "https://en.wikipedia.org/wiki/T%C5%AB%C4%AB",
+   "fetched": "2026-12-06T17:09:12Z",
+   "bytes": 415833,
+   "sha256": "0ced31ce7e3eace400d8b0020d4c1dd954398e3211d1165467c4fc064288aa5b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q125142.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q125142.json",
+   "fetched": "2026-12-05T03:07:06Z",
+   "bytes": 124655,
+   "sha256": "c9ff3dc7689b1a769af3fa644f59bf8b007cc80ee6c78e1763511d3f6860921c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q125142.html": {
+   "url": "https://www.wikidata.org/wiki/Q125142",
+   "fetched": "2026-12-06T17:09:18Z",
+   "bytes": 454495,
+   "sha256": "e4198ad97d98414126b9d6f94e00cb3b89a740989ef4efb1bc250b2dc8620d1a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

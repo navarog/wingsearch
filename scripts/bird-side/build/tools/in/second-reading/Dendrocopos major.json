@@ -1,0 +1,75 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals 'GREAT SPOTTED WOODPECKER.' (no 'THE' in the print, none in the words); second line in capital and small capitals 'DÉNDROCOPUS MAJOR' with the acute on the E, then '(Linnæus).' with the ligature.",
+   "words": "GREAT SPOTTED WOODPECKER. Déndrocopus major (Linnæus)."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The Great Spotted Woodpecker is often supposed to be rarer than it really is, in consequence of its retiring nature and its habit of confining itself to the higher branches of trees; but nowhere in the British Islands can it be considered abundant."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "It is, however, fairly distributed throughout the wooded portions of England, and though naturally rare in the treeless parts of Cornwall, and scarce in Wales (where it is increasing in Brecon), it is not infrequent in many of the southern and midland counties."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The hyphen in 'south-east' is printed very short and faint (almost a dot), but a mark stands between the two parts.",
+   "words": "North of Durham it becomes rare as a breeding species; and in Scotland, where it formerly nested up to the Moray basin, it has only recently been found breeding in the south-east."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "Colon after 'coast' as in the words.",
+   "words": "Unlike our other Woodpeckers, this species is an irregular migrant from the Continent, and occurs in autumn from the Shetlands and Orkneys southward, especially along the east coast: sometimes in considerable numbers."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "'Færoes' with the ligature.",
+   "words": "This Woodpecker has wandered to the Færoes, and is the only"
+  },
+  "habitat4-2": {
+   "same": true,
+   "note": "'70° N. lat.' with the degree sign and both full stops.",
+   "words": "member of the family which regularly visits Heligoland in autumn; doubtless on its migration from Scandinavia, where it breeds up to 70° N. lat."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In the Canaries our northern form occurs."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nesting-hole, smaller than that made by the preceding species, is generally hacked out in a similar manner; but, according to good authorities, a natural cavity in a dead branch is sometimes prolonged and utilized, and several holes are often cut out before the bird is satisfied."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Both decimal points are raised points ('·98 by ·75 in.'); short dash in '6–7'.",
+   "words": "The 6–7 eggs, laid on the bare wood about the middle of May, are creamy-white in colour, and in shape rather less pyriform than those of the Green Woodpecker: measurements ·98 by ·75 in."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "It has been noticed in captivity that this bird descends by a series of jerks with the tail downwards, but in the wild state the mode of progression is usually diagonally or spirally upwards."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'larvæ' with the ligature; '&c.' with its full stop and no comma before it.",
+   "words": "The food consists of insects and their larvæ, but in autumn the berries of the mountain-ash, nuts, acorns &c. are eaten."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'keek', 'gick' and 'tra' are in italics.",
+   "words": "The note is a sharp keek or gick, and sometimes a low, reiterated tra, but the male often makes a loud vibrating noise by rapidly hammering with his bill on the bark of a tree."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in '9·4'; the print goes on ' ; wing' after 'in.'.",
+   "words": "Length 9·4 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in '5·5'; 'wing' with a small w.",
+   "words": "wing 5·5 in."
+  }
+ }
+}

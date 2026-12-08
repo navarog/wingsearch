@@ -1,0 +1,988 @@
+{
+ "bird": "Alcedo atthis",
+ "slug": "common-kingfisher",
+ "name": "Common Kingfisher",
+ "sources": {
+  "wikipedia": "Common_kingfisher",
+  "wikidata": "Q79915"
+ },
+ "why": [
+  "The lead is the dive: Wikipedia has the bird watch from a perch and drop into the water after fish, and the 1895 book tells the same hunt. It is the thing a child who has met a kingfisher has seen it do.",
+  "Numbers are drawn where the sources give them: the bird beside the fish it takes, the days in the burrow, the length of a territory, the flight from Siberia. The map is the 1895 book’s (Europe, Asia, India) with North Africa from a sentence of Wikipedia’s. Food has no pictures: the build holds none of a fish, which is the main food."
+ ],
+ "hero": {
+  "figure": "blanford1895-leaf136",
+  "alt": "An old black-and-white engraving of a bird’s head, seen from the side and facing right. It has a long, straight, dark bill that ends in a sharp point, a dark crown with fine pale marks and a pale throat.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap35"
+  },
+  "credit": "From Blanford, 1895, p. 123, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The plunge for fish",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The kingfisher fishes by diving. It watches from a perch over the water, bill pointing down. When it spots food it bobs its head to judge the distance, then drops steeply in to seize its prey.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Height of its perch",
+       "stat": {
+        "id": "perch",
+        "fig": "1–2",
+        "unit": "m",
+        "as": "1–2 m",
+        "on": [
+         "wp:Feeding/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Dives no deeper than",
+       "stat": {
+        "id": "depth",
+        "fig": "25",
+        "unit": "cm",
+        "as": "usually no deeper than 25 cm",
+        "on": [
+         "wp:Feeding/p1/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Under water it opens its wings. Its eyes stay open too, shielded by a see-through third eyelid.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Then it comes up beak first and returns to the perch. There it shifts the fish until it grips it near the tail, beats it several times on the perch, and swallows the dead fish head first.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5",
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length",
+       "stat": {
+        "id": "len",
+        "fig": "16",
+        "unit": "cm",
+        "as": "about 16 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wingspan",
+       "stat": {
+        "id": "span",
+        "fig": "25",
+        "unit": "cm",
+        "as": "25 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight",
+       "stat": {
+        "id": "weight",
+        "fig": "34–46",
+        "unit": "g",
+        "as": "34–46 g",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "How long it is"
+       },
+       {
+        "of": "span",
+        "label": "Across the spread wings",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is about the size of a sparrow, with a big head, a short tail and a long bill. Above it is blue, below orange.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "As it flies off, a flash of electric blue runs down its back.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A female looks just like a male but for the lower half of her bill, which is orange-red and tipped with black.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In temperate lands it lives by clear water that flows slowly, be it a stream or a river, and by lakes whose banks are thick with plants.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It is often among bushes and scrub whose branches hang over shallow, open water nearby: there it hunts.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter it is found more on the coast. Then it often feeds along rocky shores, in harbours and in estuaries.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1895 book on the birds of British India found it by streams of all sizes, marshes, tanks, irrigation channels, ditches by the road, flooded paddy-fields and even on the sea-shore: anywhere, in fact, with small fish.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fish are its main food. Typical catches are small roach, trout, sticklebacks and minnows.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1895 book agrees: mainly fish, now and then tadpoles or water-insects.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird itself"
+       },
+       {
+        "label": "The longest fish it takes",
+        "stat": {
+         "id": "fish-max",
+         "fig": "12.5",
+         "unit": "cm",
+         "as": "up to 12.5 cm",
+         "on": [
+          "wp:Feeding/p2/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "The average fish",
+        "other": true,
+        "stat": {
+         "id": "fish-avg",
+         "fig": "2.3",
+         "unit": "cm",
+         "as": "2.3 cm",
+         "on": [
+          "wp:Feeding/p2/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "About 60% of the things it catches are fish. It also takes water insects, such as water beetles and the larvae of dragonflies, and in winter crustaceans, freshwater shrimps among them.",
+      "on": [
+       "wp:Feeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–10",
+        "unit": "eggs",
+        "as": "typically lays two to ten glossy white eggs",
+        "on": [
+         "wp:Breeding/p4/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1895 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size4",
+         "from": "5 to 7 eggs",
+         "to": "5 to 7 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "How long the burrow normally is",
+       "stat": {
+        "id": "burrow",
+        "fig": "60–90",
+        "unit": "cm",
+        "as": "normally 60–90 cm",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Until the eggs hatch",
+        "stat": {
+         "id": "hatch",
+         "fig": "19–20",
+         "unit": "days",
+         "as": "19–20 days",
+         "on": [
+          "wp:Breeding/p4/s4"
+         ]
+        }
+       },
+       {
+        "label": "Chicks then stay, often longer",
+        "other": true,
+        "stat": {
+         "id": "nestling",
+         "fig": "24–25",
+         "unit": "days",
+         "as": "24–25 days",
+         "on": [
+          "wp:Breeding/p4/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Both birds of a pair dig the burrow. They choose a low riverbank with an upright face, at times a quarry or some other cutting. The nest is a wider chamber at the burrow’s far end.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Nothing lines the chamber, but pellets and fish remains soon litter it. An 1895 book found the eggs very often laid on a few fish-bones.",
+      "on": [
+       "wp:Breeding/p3/s3",
+       "size4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white and glossy. By day both parents sit on them; at night only the female does.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A kingfisher is highly territorial. It lives by itself most of the year and roosts alone in thick cover.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1895 book calls these little kingfishers exceedingly pugnacious: very often they are in pairs, and each pair drives away all others of its kind.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When another kingfisher comes into its territory, the two display from perches. Fights may follow: one bird grabs the other by the beak and tries to hold it under the water.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A territory is at least",
+       "stat": {
+        "id": "terr-min",
+        "fig": "1",
+        "unit": "km",
+        "as": "generally at least 1 km",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "The longest territories",
+       "stat": {
+        "id": "terr-max",
+        "fig": "3.5",
+        "unit": "km",
+        "as": "up to 3.5 km",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It has no song. In flight it calls with a short, sharp whistle, two or three times over.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "con-europe",
+       "con-asia"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Throughout Europe and Asia",
+       "to": "Throughout Europe and Asia"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range4",
+       "from": "It breeds in India",
+       "to": "It breeds in India"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "extending to the Malay Archipelago",
+       "to": "extending to the Malay Archipelago"
+      },
+      "why": "a limit (“extending to”): the book says how far the range reaches"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "only wanting in the Himalayas",
+       "to": "only wanting in the Himalayas"
+      },
+      "why": "the book says the bird is wanting there, and the Himalayas are a range of mountains"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe and Asia are filled whole, though the book says the bird is wanting in the Himalayas. India is drawn as “Breeds”, for the book’s words on its breeding there. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range2",
+     "habitat1",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-northern-africa",
+     "kind": "winters",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat_and_distribution/p1/s2",
+      "from": "North Africa"
+     }
+    },
+    {
+     "area": [
+      "MAR",
+      "TUN"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat_and_distribution/p1/s2",
+      "from": "Morocco",
+      "to": "Tunisia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe, Asia and India are filled from a book of 1895. Northern Africa is marked “Winters”, and Morocco and Tunisia “Breeds”, for a sentence of Wikipedia’s. Morocco and Tunisia are both filled whole, though the sentence calls the bird a scarce breeder there and speaks of the coast. That article has the bird mainly south of 60° north; the map fills Europe and Asia whole.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Wikipedia’s article has the bird in North Africa too, beside Asia and Europe, though mostly as a winter visitor there. It places the range mainly south of 60° north.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1",
+       "wp:Habitat_and_distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Where the climate stays mild all year, it stays put. From places whose rivers freeze over in winter it has to leave once breeding is done, and it travels mostly at night.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Habitat_and_distribution/p3/s1",
+       "wp:Habitat_and_distribution/p3/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Some from Siberia must fly at least",
+       "stat": {
+        "id": "mig",
+        "fig": "3,000",
+        "unit": "km",
+        "as": "at least 3,000 km",
+        "on": [
+         "wp:Habitat_and_distribution/p3/s3"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and survival",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Europe alone, by an estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "160,000–320,000",
+        "unit": "birds",
+        "as": "160,000–320,000 individuals",
+        "on": [
+         "wp:Status/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is large and so is its population. How the numbers change worldwide has not been measured, but they appear to be stable.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "River pollution shuts the birds out of many stretches of river that would suit them otherwise.",
+      "on": [
+       "wp:Survival/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Cold and hunger kill most kingfishers, and a hard winter can kill a large share of the birds.",
+      "on": [
+       "wp:Survival/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Just one young bird in four lives to breed the next year, and just one adult in four sees the next breeding season.",
+      "on": [
+       "wp:Survival/p1/s5",
+       "wp:Survival/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A kingfisher has to eat about 60% of its own body weight every day.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In air each of its eyes sees on its own. Under water both eyes work together.",
+      "on": [
+       "wp:Feeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The naturalist William Yarrell reported a country custom: people killed a kingfisher and hung it up by a thread, believing that the way it swung foretold the direction of the wind.",
+      "on": [
+       "wp:Survival/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are river kingfisher and Eurasian kingfisher.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus was the first to describe it, in 1758. He called it Gracula atthis.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1895 book on the birds of British India lists it as Alcedo ispida, the Common Kingfisher.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "In Wikipedia’s article, ispida is the name of one subspecies: A. a. ispida, of western Europe.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1895 book: it perches on a tree or a stump, very often on a reed, or on any post that overlooks the water, and plunges from there after its prey.",
+   "on": [
+    "food1"
+   ],
+   "why": "the lead tells the same hunt from the article; the page ran long"
+  },
+  {
+   "say": "In the tropics it lives in swamps, as in Bangladesh, along creeks among mangroves and by rivers that flow slowly.",
+   "on": [
+    "wp:Habitat_and_distribution/p1/s6"
+   ],
+   "why": "the page ran long; Habitat keeps the temperate lands, the winter coast and the book’s list from India"
+  },
+  {
+   "say": "An 1895 book calls it most common in well-watered country, rather rare in tracts of forest, and rarely if ever seen away from water.",
+   "on": [
+    "habitat2",
+    "food2"
+   ],
+   "why": "the book’s list of waters in Habitat says as much"
+  },
+  {
+   "say": "The smooth newt and other amphibians may be on its menu too, and it has been seen catching lampreys.",
+   "on": [
+    "wp:Feeding/p2/s5",
+    "wp:Feeding/p2/s7"
+   ],
+   "why": "lesser foods; the page ran long"
+  },
+  {
+   "say": "In Central Europe one figure has fish as 97% of the diet, 2 to 10 cm long; a second figure for there is 99.9%.",
+   "on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s6"
+   ],
+   "why": "two shares for one region that do not agree, beside the 60% of all catches; told in the doubts"
+  },
+  {
+   "say": "A pair may raise two broods in a season, sometimes three.",
+   "on": [
+    "wp:Breeding/p4/s7"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "An egg is on average 1.9 cm broad and 2.2 cm long and weighs about 4.3 g; the 1895 book gives its measure as “·8 by ·68”, with no unit in the passage.",
+   "on": [
+    "wp:Breeding/p4/s1",
+    "nest1"
+   ],
+   "why": "small figures of an egg; the clutch and the days are the figures a child wants"
+  },
+  {
+   "say": "An 1895 book has the hole about 2 feet deep and rarely over 2 inches wide, ending in a chamber about 5 inches across.",
+   "on": [
+    "size4"
+   ],
+   "why": "agrees with the article’s 60–90 cm, which stands as the figure"
+  },
+  {
+   "say": "In one or two eggs of most clutches no chick hatches, because the sitting parent cannot cover them all.",
+   "on": [
+    "wp:Breeding/p4/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1895 book speaks of a peculiar whistling cry that it utters frequently.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the article’s line on the whistle says it with more detail"
+  },
+  {
+   "say": "Grown birds have bright red legs and feet. A young bird’s legs are black at first; it is also duller and greener above, and paler below.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ],
+   "why": "the page ran long; the look keeps the colours, the flash and the female’s bill"
+  },
+  {
+   "say": "It must control a stretch of river that suits it, because it has to eat so much.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the fun fact gives the 60%; the territory stands under Behaviour"
+  },
+  {
+   "say": "Most spend the winter in the south of the breeding range. Smaller numbers fly across the Mediterranean to Africa, or cross Malaysia’s mountains into Southeast Asia.",
+   "on": [
+    "wp:Habitat_and_distribution/p3/s2"
+   ],
+   "why": "the page ran long; Range keeps who stays, who leaves and how far some fly"
+  },
+  {
+   "say": "Its sight under water is less sharp than in air, but judging how far off moving prey is matters more than a sharp picture.",
+   "on": [
+    "wp:Feeding/p3/s5"
+   ],
+   "why": "the page ran long; the fun fact keeps the two ways of seeing"
+  },
+  {
+   "say": "Very few live past one breeding season, yet one bird is on record at 21 years.",
+   "on": [
+    "wp:Survival/p1/s7",
+    "wp:Survival/p1/s8"
+   ],
+   "why": "a record; the line on one bird in four says how short most lives are"
+  },
+  {
+   "say": "About four days out of the nest a young bird makes its first dives; it may get waterlogged and drown. Only about half last beyond a week or two.",
+   "on": [
+    "wp:Survival/p1/s1",
+    "wp:Survival/p1/s2"
+   ],
+   "why": "a hard fact for a child of ten, and the survival line covers it"
+  },
+  {
+   "say": "A few times a day it brings up a small greyish pellet: fish bones and whatever else it cannot digest.",
+   "on": [
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "the page ran long; pellets are named under Nesting"
+  },
+  {
+   "say": "Where the most pairs breed the water is clear and of the best quality, so the bird’s presence is a sign of good water.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s2",
+    "wp:Habitat_and_distribution/p2/s3"
+   ],
+   "why": "the page ran long; the line on pollution says the other half of it"
+  },
+  {
+   "say": "In Victorian times it was killed to be stuffed for glass cases and for hats; anglers too persecuted it, which is now largely over.",
+   "on": [
+    "wp:Survival/p3/s1",
+    "wp:Survival/p3/s3"
+   ],
+   "why": "about people of the past; the weather-vane custom is the stranger story"
+  },
+  {
+   "say": "A kingfisher in a waterfall was picked as a possible picture for the front of a new 10-euro note.",
+   "on": [
+    "wp:In_culture/p1/s1"
+   ],
+   "why": "about a banknote that is only planned"
+  },
+  {
+   "say": "There are seven subspecies; they differ in the hue above and in how strong the rufous colour is below, and in size by up to 10%.",
+   "on": [
+    "wp:Geographical_variation/p1/s1"
+   ],
+   "why": "needs “subspecies” explained; Its names keeps to names"
+  },
+  {
+   "say": "The cerulean kingfisher of Indonesia, white below, is its nearest relative.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "about another bird"
+  },
+  {
+   "say": "Alcedo is the Latin word for a kingfisher. Atthis was a young woman of Lesbos, beautiful and a favourite of Sappho.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long, and the line needs Sappho explained to a child of ten"
+  },
+  {
+   "say": "A pair comes together in autumn, yet each of the two holds a territory of its own until spring.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page ran long; the territory’s length is shown from the same sentence"
+  },
+  {
+   "say": "Its flight is fast and straight and usually low over the water; the 1895 book says very swift and straight, generally just above the surface.",
+   "on": [
+    "wp:Description/p2/s1",
+    "habits2"
+   ],
+   "why": "the two sources agree; Behaviour has four tiles"
+  },
+  {
+   "say": "An 1895 book: in India it breeds from January to June, earlier in the south than in the north, and in some parts at other seasons.",
+   "on": [
+    "range4",
+    "range4b"
+   ],
+   "why": "months of one land in the 1890s; the map shows India as “Breeds” for these words"
+  },
+  {
+   "say": "An 1895 book: a smaller race lives throughout South-eastern Asia; the larger, typical one is found within Indian limits only in Sind and Baluchistan.",
+   "on": [
+    "range3"
+   ],
+   "why": "races of the 1890s, hard for a child; the places lie inside the filled Asia"
+  },
+  {
+   "say": "An 1895 book gives its measures as “Length about 7; tail 1·4; wing 2·75 to 3·1; tarsus ·37; bill from gape 1·9.”",
+   "on": [
+    "size3"
+   ],
+   "why": "the passage names no unit, so the page can neither turn it into centimetres nor set it on a ruler; told in the doubts"
+  },
+  {
+   "say": "Feathers are changed bit by bit from July to November; the main flight feathers need 90–100 days.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "moult is a detail for a keener reader"
+  },
+  {
+   "say": "North of the Himalayas, and in Europe and North Africa, no other small blue kingfisher lives.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "a note for telling birds apart; the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives about 16 cm. The 1895 book’s passage says “Length about 7” and names no unit (the book’s rule for its measures is not in the packet), so the page shows no figure of the book’s and converts nothing. Read as inches it would be 17.8 cm, above Wikipedia’s figure.",
+  "The wingspan: Wikipedia’s 25 cm stands. Wikidata’s 25 centimetre (its reference is the British Trust for Ornithology’s BirdFacts) agrees and is not shown a second time; the card prints 26.",
+  "The clutch: Wikipedia has two to ten as typical, the 1895 book 5 to 7; both are shown. Wikidata’s “litter size” of 6.5 (4 to 11) is not shown, though the packet marks it “may be shown”: its only reference is the Russian Wikipedia it was imported from, and a count with a fraction is by its look a mean.",
+  "Wikidata’s “main food source” (bony fishes) is not shown, though the packet marks it “may be shown”: its only reference is a Wikimedia import address (the Czech Wikipedia), which is no source of its own. Fish as the main food is Wikipedia’s and the book’s.",
+  "Wikidata’s only mass is 4.3 gram, marked “birth weight”; the article gives the same number as the weight of an egg. It is not shown; the adult’s weight is Wikipedia’s. Wikidata’s days on the eggs (19.5) name no source and are not shown; the article’s 19–20 days are. The range map image is a file of someone else’s and is not used.",
+  "No statement of Wikidata’s for this bird has a Cornell work as its only reference.",
+  "The size figures stand in the article right after its description of the adult male of western Europe’s subspecies; the page takes them as the article gives them, of “it”.",
+  "The share of fish: the article says about 60% of the food items are fish, and for Central Europe it gives 97% of the diet in one sentence and 99.9% in another. The page shows the first on its face; the two for Central Europe are among the candidates.",
+  "Alone or in pairs: the article says the bird is solitary most of the year; the 1895 book says these kingfishers are very often in pairs. Both stand under Behaviour, each named as its source’s.",
+  "The name: the 1895 book calls the species Alcedo ispida; in the article the species is Alcedo atthis and ispida is the subspecies of western Europe. Both are said under Its names, each as its source’s.",
+  "The map, Europe and Asia: the book’s “Throughout Europe and Asia” fills both continents whole. That takes in the far north, though the article has the bird mainly south of 60° north, and the Himalayas, where the book says the bird is wanting; the lines under the map say both. No sentence names a northern land as one the bird is missing from, so nothing is taken out.",
+  "The map, the Malay Archipelago: the book gives it as the far end of the range (“extending to”), so it is listed as not drawn. Its islands that the map’s set counts to Asia lie inside the filled Asia all the same.",
+  "The map, India: “It breeds in India” fills today’s India as “Breeds”; the India of an 1895 book on British India was larger. Kashmir (where the book says the bird abounds), Sind and Baluchistan, and South-eastern Asia (the book’s place for a smaller race) all lie inside the filled Asia and get no fill of their own: one would change nothing on the map.",
+  "The map, North Africa: added from the article, which the book does not name. The set’s area “Northern Africa” (it also holds Sudan and Western Sahara) is filled as “Winters” for “North Africa” (clause “named”; the sentence says mainly a winter visitor). Morocco and Tunisia are filled as “Breeds” for “coastal Morocco and Tunisia” (clause “part”; the sentence calls the bird a scarce breeding resident there). Not added: Bangladesh (inside the filled Asia), Indonesia (said of another kingfisher), Malaysia (its mountains are crossed on migration), Africa as a whole (smaller numbers that cross the Mediterranean).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s Status section says the same and names no year.",
+  "Food has no row of pictures. The build holds no picture of a fish, and a beetle, a shrimp and a frog alone would make the lesser foods look like the main ones.",
+  "The article gives the bird’s extent of occurrence with the unit km where an area would need km²; the figure is not shown.",
+  "The lead: the dive is taken as what the bird is known for; its colours stand under Size and look.",
+  "The picture: the figure’s record gives no printed page; the credit names p. 123, the page of the caption’s passage, as the one who called the writer said it was read on the page’s picture."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "it says the numbers seem stable and so stay clear of the Red List’s bar for a decline; it states no status and no year"
+  },
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

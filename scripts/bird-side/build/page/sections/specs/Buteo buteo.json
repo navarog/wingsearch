@@ -1,0 +1,917 @@
+{
+ "bird": "Buteo buteo",
+ "slug": "common-buzzard",
+ "name": "Common Buzzard",
+ "sources": {
+  "wikipedia": "Common_buzzard",
+  "wikidata": "Q25385"
+ },
+ "why": [
+  "The lead is the bird’s commonness: the article has it almost certainly the most numerous bird of prey by day in Europe, and an 1899 book was already weighing the word “common” in its name, which then fitted less each year in Britain. Then and now stand side by side.",
+  "Where the sources give numbers they are drawn: Wikipedia’s length beside the male and the female that the book measured, and the weights of the two sexes in Great Britain. The map is the 1899 book’s where it names a land, with four places from Wikipedia; the book’s Cape Verde is not filled, because the article says the buzzards there are counted apart (ruled on 7 Dec 2026), and a line under the map gives the book’s words and how the article sees the buzzards there."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf535",
+  "alt": "An old black-and-white engraving of a bird of prey standing on rough grassy ground, its wings half lifted and its head turned to look back over its shoulder. It has a hooked bill, a streaked breast and a barred tail, and under one foot it holds what looks like a small furry animal.",
+  "credit": "From Saunders, 1899, p. 321, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Common by name",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Almost certainly, Europe has more common buzzards than any other bird of prey that is active by day.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Pairs in Europe, at least, by cautious estimates",
+       "stat": {
+        "id": "pairs",
+        "fig": "700,000",
+        "unit": "pairs",
+        "as": "no fewer than 700,000 pairs",
+        "on": [
+         "wp:Status/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book wrote that in the British Islands the word “common” fitted this bird less and less every year.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "By 2001 Great Britain had 44,000 to 61,000 nesting pairs: by far the most of any bird of prey active by day there.",
+      "on": [
+       "wp:Status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "40–58",
+        "unit": "cm",
+        "as": "between 40 and 58 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "109–140",
+        "unit": "cm",
+        "as": "109–140 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length, in Wikipedia"
+       },
+       {
+        "label": "A male in an 1899 book",
+        "stat": {
+         "id": "lenm",
+         "number": "lenm"
+        }
+       },
+       {
+        "label": "A female in the same book",
+        "other": true,
+        "stat": {
+         "id": "lenf",
+         "number": "lenf"
+        }
+       }
+      ],
+      "note": "The book’s female, at 58.4 cm, is a little longer than the longest length Wikipedia gives."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of males in Great Britain",
+        "stat": {
+         "id": "wm",
+         "fig": "427–1,183",
+         "unit": "g",
+         "as": "427 to 1,183 g",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "Weight of females there",
+        "other": true,
+        "stat": {
+         "id": "wf",
+         "fig": "486–1,370",
+         "unit": "g",
+         "as": "486 to 1,370 g",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its plumage varies greatly from bird to bird. In Europe a buzzard can be anything from mainly white to almost plain blackish brown on top; the typical one is brownish.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p2/s15",
+       "wp:Description/p2/s18"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It generally lives where woods meet open ground: most typically at a forest edge, or in small woods and belts of trees with grassland or farmland beside them.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It may live anywhere from the level of the sea up to 2,000 m, but breeds mostly below 1,000 m.",
+      "on": [
+       "wp:Habitat/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "small mammals",
+        "to": "small mammals"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "reptiles",
+        "to": "reptiles"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Dietary_biology/p1/s2",
+        "from": "amphibians"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, a snake for “reptiles” and a frog for “amphibians”. The first two are an 1899 book’s words; “amphibians” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It can catch a wide range of animals, but mostly it eats small mammals, above all rodents such as voles.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Kinds of animal it is known to take",
+       "stat": {
+        "id": "prey",
+        "fig": "300",
+        "unit": "species",
+        "as": "well over 300 prey species",
+        "on": [
+         "wp:Dietary_biology/p1/s4"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its usual way of hunting is to drop from a perch; the prey is normally caught on the ground.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Dietary_biology/p1/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Reproduction_and_eggs/p1/s6",
+        "from": "2 to 6"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "3–4 eggs",
+         "to": "3–4 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days of sitting on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "33–35",
+        "unit": "days",
+        "as": "33–35 days",
+        "on": [
+         "wp:Reproduction_and_eggs/p2/s9"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says it",
+        "stat": {
+         "id": "incub-book",
+         "word": "nest6",
+         "from": "lasts four weeks",
+         "to": "lasts four weeks"
+        }
+       }
+      },
+      {
+       "kicker": "Age when the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "43–54",
+        "unit": "days",
+        "as": "typically at 43–54 days",
+        "on": [
+         "wp:Development_of_young/p1/s7"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest tends to be a bulky pile of sticks and twigs, often with heather, generally in a tree. An 1899 book says a nest built in the fork of a tree is frequently lined and surrounded with green leaves, which are renewed from time to time.",
+      "on": [
+       "wp:Nests/p1/s1",
+       "wp:Nests/p1/s8",
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Wikipedia’s article calls the eggs white and rather round, sometimes faintly marked in red to brown; an 1899 book has them greyish-white, blotched and streaked with reddish-brown and pale lilac.",
+      "on": [
+       "wp:Reproduction_and_eggs/p2/s4",
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Where buzzards stay all year, one may sit on its perch doing nothing for more than half the day.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1899 book found it sluggish unless pressed by hunger, yet remarkably graceful when it circles in spirals on the wing.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its main call is a “pee-yow” that sounds sad and carries far. An 1899 book wrote of the bird seen circling high in the air and heard uttering its “plaintive mewing cry”.",
+      "on": [
+       "wp:Vocal_behaviour/p1/s3",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sky1",
+      "say": "To hold its territory a buzzard displays in the air. In a “sky-dance” it sweeps up until it starts to stall, dives with wings more or less closed, then shoots up again; it may do this 10 to 20 times in a row.",
+      "on": [
+       "wp:Nesting_territories_and_density/p3/s1",
+       "wp:Nesting_territories_and_density/p3/s10",
+       "wp:Nesting_territories_and_density/p3/s11",
+       "wp:Nesting_territories_and_density/p3/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ENG",
+       "su-WLS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "districts in England",
+       "to": "as well as Wales"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest4",
+       "from": "favourite resorts in Wales",
+       "to": "Scotland"
+      }
+     },
+     {
+      "area": "DEU",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "even from Northern Germany",
+       "to": "Northern Germany"
+      }
+     },
+     {
+      "area": [
+       "su-ESC",
+       "su-PMD"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range3",
+       "from": "Canaries",
+       "to": "Madeira"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "the Azores owe their name",
+       "to": "discovered that group"
+      },
+      "why": "the book tells of the bird’s abundance at the time the Portuguese discovered the islands, not of its own day"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "it used to breed in Norfolk",
+       "to": "other eastern counties"
+      },
+      "why": "the book says the bird used to breed there sixty years before, not that it still did"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest2",
+       "from": "reach its northern",
+       "to": "of the Vistula"
+      },
+      "why": "limits: the book says how far north the bird breeds, and east of what it is seldom found"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "From Poland westward",
+       "to": "throughout Europe"
+      },
+      "why": "a limit and a direction (“from Poland westward”); the book names Europe only for what lies that way"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest4",
+       "from": "the Lake country",
+       "to": "the Lake country"
+      },
+      "why": "the book names a district here, in a list with Wales and Scotland, and not the land it lies in"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "England, Scotland and Germany are filled whole, though the book speaks only of districts in England, of cliffs in Scotland and of Northern Germany. The Cape Verde Islands, where the book has the bird living too, are not filled: the general view today, Wikipedia’s article says, is that the buzzards of those islands are not common buzzards. “About this map” lists what else the book names that is not drawn.",
+    "on": [
+     "voice1",
+     "nest4",
+     "range2",
+     "range3",
+     "wp:Subspecies_and_species_splits/p4/s4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IRL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Ireland"
+     }
+    },
+    {
+     "area": "su-PAZ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Azores"
+     }
+    },
+    {
+     "area": [
+      "su-FXX",
+      "CHE",
+      "CZE",
+      "POL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Status/p2/s2",
+      "from": "France",
+      "to": "Poland"
+     }
+    },
+    {
+     "area": "UGA",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "Uganda"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "A book of 1899 fills England, Wales, Scotland, Germany, the Canary Islands and Madeira. Sentences of Wikipedia’s add Ireland, the Azores, the main part of France, Switzerland, the Czech Republic and Poland, and Uganda for the winter. The rest of Europe, and China, Siberia, Mongolia and South Africa, named below, are not drawn. Nor are the Cape Verde Islands, which the book names beside the Canaries and Madeira: see the third line below.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most of Europe is home to it, Wikipedia’s article says, and its breeding range runs on as far as north-western China, the far west of Siberia and north-western Mongolia. An 1899 book had it seldom found in Russia east of the Baltic Provinces or of the Vistula.",
+      "on": [
+       "wp:lead/p1/s3",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It stays all year in much of its range. Those of the colder north, and the ones breeding in the east of the range, typically go south for the winter, many of them all the way to South Africa.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The steppe buzzard, a subspecies whose whole population migrates far, has made one-way flights of over 13,000 km in a season, from northern Europe to southern Africa.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Migration/p2/s1",
+       "wp:Migration/p2/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The 1899 book has “our Buzzard” living on the Cape Verde Islands. Wikipedia’s article says the general view now is that the buzzards there are not common buzzards.",
+      "on": [
+       "range3",
+       "wp:Subspecies_and_species_splits/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The IUCN has estimated that there are somewhere between 2.1 million and 3.7 million common buzzards, not counting the Himalayan and eastern buzzards.",
+      "on": [
+       "wp:Status/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "From 1975 to 1989, people in England found at least 238 buzzards that had been killed on purpose, most of them by poison.",
+      "on": [
+       "wp:Status/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "An 1899 book says it used to breed in Norfolk and other eastern counties, until “Pheasant-worship” grew and sealed its doom; yet the book found no evidence that the buzzard is destructive to game.",
+      "on": [
+       "range1",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1899 book says the Azores owe their name to this bird, because it abounded there when the Portuguese discovered them.",
+      "on": [
+       "range3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Cases are known of white-tailed eagles bringing up young buzzards beside their own chicks: most likely they carried the nestlings off as prey and then, for reasons nobody knows, did not kill them.",
+      "on": [
+       "wp:Interspecies_predatory_relationships/p4/s5",
+       "wp:Interspecies_predatory_relationships/p4/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A nest that is used again over the years can grow to 1.5 m across or more, and can come to weigh more than 200 kg.",
+      "on": [
+       "wp:Nests/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, gave it its first formal description in 1758, under the name Falco buteo. In Latin, buteo means a buzzard.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book heads its account “The Common Buzzard” and gives the scientific name as Buteo vulgaris.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Birds of this group are usually called buzzards in Europe, Asia and Africa, and hawks in the Americas. In American English “buzzard” sometimes means the turkey vulture, a different bird.",
+      "on": [
+       "wp:Taxonomy/p2/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On average a female is some 2–7% bigger than a male and about 15% heavier.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the two bars of the weights show the difference; the page ran long"
+  },
+  {
+   "say": "Once it is up it soars well and long, but flying level it can look heavy and laboured.",
+   "on": [
+    "wp:Behaviour/p1/s6"
+   ],
+   "why": "the page ran long; the 1899 book’s line on its spirals says as much of its flight"
+  },
+  {
+   "say": "Mostly one sees it soaring, or perched in plain view on a tree top, a bare branch, a post or a pole.",
+   "on": [
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "the page ran long; the line on its long sitting tells more of the bird"
+  },
+  {
+   "say": "In spring from 150,000 to almost 466,000 steppe buzzards have been counted on their way through Israel.",
+   "on": [
+    "wp:Migration/p3/s5"
+   ],
+   "why": "a count of one subspecies at one place; the page ran long"
+  },
+  {
+   "say": "It probably watches molehills in the fields and dives from its perch as soon as a mole shows.",
+   "on": [
+    "wp:Mammals/p4/s2"
+   ],
+   "why": "a “probably” of the article’s; the three fun facts are things that are known"
+  },
+  {
+   "say": "Where wild rabbits are plentiful they matter much as food; in every study of its food from Scotland they were highly important.",
+   "on": [
+    "wp:Mammals/p3/s2",
+    "wp:Mammals/p3/s3"
+   ],
+   "why": "Food has four tiles; no reader has yet held the rabbit’s picture against the word for this page"
+  },
+  {
+   "say": "An 1899 book lists as its ordinary food field-mice, moles and other small mammals, frogs, reptiles, grasshoppers and even earth-worms, and small birds when it can pounce on them unawares.",
+   "on": [
+    "food1"
+   ],
+   "why": "two of the food pictures stand over this passage’s own words; the page ran long"
+  },
+  {
+   "say": "Late in the 1950s, when people caused 50–80% of all buzzard deaths, the life a buzzard could expect was put at 6.3 years.",
+   "on": [
+    "wp:Breeding_success_rates/p2/s9"
+   ],
+   "why": "an estimate of one hard time, not of today; Conservation has four tiles"
+  },
+  {
+   "say": "Some killing of buzzards goes on in England still, though probably a little less than before.",
+   "on": [
+    "wp:Status/p3/s3"
+   ],
+   "why": "the page ran long; the line before it gives the count"
+  },
+  {
+   "say": "Buzzards came back to Ireland some time during the 1950s; by the 1990s there were 26 pairs.",
+   "on": [
+    "wp:Status/p1/s7"
+   ],
+   "why": "the sentence is tangled in its dates and can be read two ways; the map shows Ireland for another sentence"
+  },
+  {
+   "say": "Almost certainly its most serious enemy is the Eurasian eagle-owl, an owl of great size.",
+   "on": [
+    "wp:Interspecies_predatory_relationships/p4/s11",
+    "wp:Interspecies_predatory_relationships/p4/s12"
+   ],
+   "why": "the page ran long; the eagles that rear young buzzards are the stranger story"
+  },
+  {
+   "say": "No buzzards live on the treeless tundra.",
+   "on": [
+    "wp:Habitat/p1/s4"
+   ],
+   "why": "Habitat keeps to two lines: where it lives and how high"
+  },
+  {
+   "say": "It gets on fairly well with farmland, but large towns seem to suit it badly.",
+   "on": [
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A young buzzard generally stands on its own feet when 6 to 8 weeks have passed since it fledged.",
+   "on": [
+    "wp:Development_of_young/p1/s10"
+   ],
+   "why": "Nesting has three figures already"
+  },
+  {
+   "say": "The youngest chick often starves, above all where there are three or more in the nest.",
+   "on": [
+    "wp:Development_of_young/p1/s3"
+   ],
+   "why": "a grim detail; Nesting is full"
+  },
+  {
+   "say": "A pair often has several nests; two to four in one territory is typical.",
+   "on": [
+    "wp:Nests/p1/s13",
+    "wp:Nests/p1/s14"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A nest is commonly as much as 1 to 1.2 m from side to side, and 60 cm deep.",
+   "on": [
+    "wp:Nests/p1/s2"
+   ],
+   "why": "the fun fact gives the size of a nest used for years, which is the more striking"
+  },
+  {
+   "say": "An 1899 book: cliffs are favourite places in Wales, the Lake country and Scotland, and in wooded districts the nest is usually in a tree.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the line on the nest says where it generally is; the map’s legend shows the book’s words for Scotland"
+  },
+  {
+   "say": "An 1899 book: both birds sit, and the sitting usually begins about the middle of April.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the book’s four weeks stand under the figure; the page ran long"
+  },
+  {
+   "say": "DNA tests show it to be fairly close kin of the red-tailed hawk of North America.",
+   "on": [
+    "wp:Taxonomy/p2/s5"
+   ],
+   "why": "Its names has three lines; the hawk is another page’s bird"
+  },
+  {
+   "say": "Across Europe, between 2000 and 2022, very pale and very dark buzzards grew fewer and in-between ones more; why is not known.",
+   "on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ],
+   "why": "the page ran long; the look has one line"
+  },
+  {
+   "say": "The heaviest bird a buzzard is known to have killed was a hen capercaillie of an estimated 1,985 g.",
+   "on": [
+    "wp:Birds/p2/s13"
+   ],
+   "why": "a record by itself; Food has four tiles"
+  },
+  {
+   "say": "In England 96% of buzzards in their first year spent the winter less than 100 km from where they hatched.",
+   "on": [
+    "wp:Migration/p1/s5"
+   ],
+   "why": "one country’s figure; the second line under the map says which buzzards stay and which go"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 40 to 58 cm; the 1899 book measured a male of 21 inches (53.3 cm) and a female of 23 inches (58.4 cm), which lies just above Wikipedia’s span. Wikipedia’s stands as the figure; the book’s two birds stand on the ruler under it, and the note there says that the female is the longer.",
+  "The wingspan: Wikipedia’s 109–140 cm stands alone. Wikidata’s 1.24 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 123. The book’s “wing” of 14·5 and 16 inches is a measure of one wing, not of the spread of both, and is not shown.",
+  "The weight: Wikipedia’s two spans for Great Britain are shown. Wikidata has 790 g for the male and 966.5 g for the female (a paper on body sizes) and 0.925 kg without a sex (the RSPB); all lie inside the spans and are not shown. Wikidata’s 60 g “birth weight” is not shown either; the article has new hatchlings at about 45 g.",
+  "The clutch: Wikipedia’s sentence gives the span as “2 to 6” (after a slip of the pen, “from to”) and names no unit, so it stands in Wikipedia’s own words; the 1899 book says “3–4 eggs”. Both are shown. Wikidata’s “litter size” of 2.8 is no whole number and is not shown.",
+  "Days on the eggs: Wikipedia has 33–35 days, the 1899 book four weeks. Both are shown. Wikidata’s 34 days (its source: the British Trust for Ornithology) agrees with Wikipedia and is not shown.",
+  "The range, east: the 1899 book ends the bird’s range in Russia at the Baltic Provinces and the Vistula and gives the redder buzzards beyond to another bird; the article has the common buzzard breeding as far as Mongolia. The first line under the map gives each as its source’s; the book’s limit is listed in “About this map”.",
+  "The range, Cape Verde: the book says “our Buzzard” inhabits the islands, the article that the buzzards there are now mostly held to be no common buzzards. The map filled Cape Verde for the book at first, as the rule of names asks. By a ruling of 7 Dec 2026 a land is not filled for an old book where the article itself says that the bird of that land is counted apart: Cape Verde is no longer filled, and the line under the legend, the note under the map and the third line say so and say whose statement each is. A “not here” for the article’s sentence was weighed and not made: the sentence is hedged.",
+  "The map, the book’s Europe: “From Poland westward … throughout Europe” is not filled: it is a limit and a direction, and the continent of the map’s set holds Russia, which the book sets apart. So the book’s map has only Germany on the mainland. A fill of Europe for the article’s “most of Europe” was weighed and not made: it would paint over the book’s own fills.",
+  "The map, Wikipedia’s places: Ireland and the Azores (each named as a place of the bird), France, Switzerland, the Czech Republic and Poland (named in one row as lands that each had tens of thousands of pairs in the 1990s), and Uganda (named as a land where the bird is in winter). France is taken as its main part, since the article names Corsica by itself. The row is drawn as “Lives”, not “Breeds”: its sentence counts pairs and does not say “breeding”. The row goes on with Sweden, Belarus and Ukraine, which are not filled, to keep near six areas; nor are the other winter lands of Africa, of which Uganda is the one named outright.",
+  "The map, the British Islands: the book’s sentence opens with “the British Islands” only to say that the bird grows rarer there; England and Wales are filled for the districts it names. Ireland is filled for Wikipedia’s sentence alone. Norfolk is listed as not drawn: the book speaks of sixty years before (and the set’s only “Norfolk” is an island in the Pacific).",
+  "The map, Germany: filled as “Lives” for “Northern Germany”, from which the book has the bird migrating to some extent in the colder months; “the central districts”, where it resides, name no land.",
+  "The long flight: the article’s sentence has the distances of steppe buzzards’ one-way flights “ranged over 13,000 km”; the page reads that as more than 13,000 km. The steppe buzzard is named as a subspecies and not explained further; the 1899 book knew the redder eastern buzzards as another bird.",
+  "The Azores: the 1899 book says the islands owe their name to the bird’s abundance at their discovery; the article says nothing of the name. The fun fact tells it as the book’s statement. The map shows the Azores for Wikipedia’s sentence, not for the book’s, which speaks of the past.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article states no status; its one sentence that names the IUCN gives an estimate of numbers, which the page shows as a line.",
+  "“Killed on purpose” stands for the article’s “persecution”, and “active by day” for its “diurnal”: plainer words for a child of ten.",
+  "The voice: the article writes the main call in two ways, of which the page takes “pee-yow”, and calls it plaintive; the page says “sounds sad”. The book’s “plaintive mewing cry” is quoted beside it; the article also has a cat-like mew.",
+  "The picture: the description says “what looks like a small furry animal” under the bird’s foot; the cut shows it only roughly, and the book names no prey.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s). No statement of the item rests on a work that this site links and never copies.",
+  "The article gives home ranges and densities of pairs with “km” where square kilometres are meant; none of these figures is used.",
+  "After a second reader’s doubts three lines were made narrower: the IUCN’s estimate now says that it leaves out the Himalayan and eastern buzzards; the book’s renewed green leaves are said of a nest built in the fork of a tree, as the book has it; and the Lake country is called a name “in a list with” Wales and Scotland, not a place between them.",
+  "Length: 59 statements and about 1,210 words on the face, of which the sources take some 260 and Range, with its map, legend and four lines, over 300. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s6",
+   "why": "the sentence names the IUCN for an estimate of how many buzzards there are; it states no status and no year"
+  }
+ ]
+}

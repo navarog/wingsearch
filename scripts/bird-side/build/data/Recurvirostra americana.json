@@ -1,0 +1,763 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Recurvirostra americana",
+ "common": "American Avocet",
+ "card": {
+  "id": 3,
+  "common": "American Avocet",
+  "set": "core",
+  "points": 6.0,
+  "wingspan_cm": 79,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "American avocets build their own nests, but they also parasitize other birds' nests.",
+  "power": "When another player takes the “lay eggs” action, lay 1 [egg] on another bird with a [ground] nest.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 270,
+   "page": "790",
+   "lines": [
+    [
+     270,
+     39
+    ],
+    [
+     270,
+     41
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 270,
+     "page": "790",
+     "text_layer": "R. america'na. (Lat. americana, American. Figs. 543, 544.) American Avocet. \" Irish Snipe.\" Beue-stocking.",
+     "text": "R. america'na. (Lat. americana, American. Figs. 543, 544.) American Avocet. “Irish Snipe.” Blue-stocking.",
+     "differences": [
+      {
+       "text_layer": "\" Irish Snipe.\"",
+       "scan": "“Irish Snipe.”"
+      },
+      {
+       "text_layer": "Beue-stocking",
+       "scan": "Blue-stocking"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "R. americana, “American Avocet”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n269/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 270,
+   "page": "790",
+   "lines": [
+    [
+     270,
+     41
+    ],
+    [
+     270,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 270,
+     "page": "790",
+     "text_layer": "Adult J* 9 , iw summer: White, changing gradually to cinnamon or chestnut-brown on neck and head, excepting, usually, the parts about base of bill. Interscapulars and part of scapulars black; wings black, with lining, and part of secondaries and coverts, white. Tail pearl-gray. Iris red (sometimes brown). Legs dull blue (drying blackish), much of the webs flesh-color; bill black, often pale at base below.",
+     "text": "Adult ♂ ♀, in summer: White, changing gradually to cinnamon or chestnut-brown on neck and head, excepting, usually, the parts about base of bill. Interscapulars and part of scapulars black; wings black, with lining, and part of secondaries and coverts, white. Tail pearl-gray. Iris red (sometimes brown). Legs dull blue (drying blackish), much of the webs flesh-color; bill black, often pale at base below.",
+     "differences": [
+      {
+       "text_layer": "Adult J* 9 , iw summer:",
+       "scan": "Adult ♂ ♀, in summer:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n269/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n269/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 270,
+   "page": "790",
+   "lines": [
+    [
+     270,
+     48
+    ],
+    [
+     270,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 270,
+     "page": "790",
+     "text_layer": "Size extremely variable: length 16.00-20.00; extent 28.00-38.00! wing 7.00-9.50; tail 300-4.00; tibiae bare 2.50; tarsus 3.50 or more; middle toe and claw 2.00 or less; bill 3.50, more or less, varying in shape from nearly straight to strongly recurved and hooked.",
+     "text": "Size extremely variable: length 16.00–20.00; extent 28.00–38.00! wing 7.00–9.50; tail 3.00–4.00; tibiæ bare 2.50; tarsus 3.50 or more; middle toe and claw 2.00 or less; bill 3.50, more or less, varying in shape from nearly straight to strongly recurved and hooked.",
+     "differences": [
+      {
+       "text_layer": "300-4.00",
+       "scan": "3.00–4.00"
+      },
+      {
+       "text_layer": "tibiae",
+       "scan": "tibiæ"
+      },
+      {
+       "text_layer": "16.00-20.00",
+       "scan": "16.00–20.00"
+      },
+      {
+       "text_layer": "28.00-38.00",
+       "scan": "28.00–38.00"
+      },
+      {
+       "text_layer": "7.00-9.50",
+       "scan": "7.00–9.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n269/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n269/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 270,
+   "page": "790",
+   "lines": [
+    [
+     270,
+     48
+    ],
+    [
+     270,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 270,
+     "page": "790",
+     "text_layer": "Size extremely variable: length 16.00-20.00",
+     "text": "Size extremely variable: length 16.00–20.00",
+     "differences": [
+      {
+       "text_layer": "16.00-20.00",
+       "scan": "16.00–20.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n269/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n269/mode/1up"
+   ],
+   "label": "Length",
+   "value": "16.00–20.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6–50.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 270,
+   "page": "790",
+   "lines": [
+    [
+     270,
+     48
+    ],
+    [
+     270,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 270,
+     "page": "790",
+     "text_layer": "Size extremely variable: length 16.00-20.00; extent 28.00-38.00",
+     "text": "Size extremely variable: length 16.00–20.00; extent 28.00–38.00",
+     "differences": [
+      {
+       "text_layer": "16.00-20.00",
+       "scan": "16.00–20.00"
+      },
+      {
+       "text_layer": "28.00-38.00",
+       "scan": "28.00–38.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n269/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n269/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "28.00–38.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "71.1–96.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 270,
+   "page": "790",
+   "lines": [
+    [
+     270,
+     51
+    ],
+    [
+     271,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 270,
+     "page": "790",
+     "text_layer": "The bill resembles whalebone, and",
+     "text": "The bill resembles whalebone, and",
+     "differences": []
+    },
+    {
+     "leaf": 271,
+     "page": "791",
+     "text_layer": "is as Hexible as the bones of a woman's corsets; it acquires its full curvature only in old birds, who have poked in the mud with it for years.",
+     "text": "is as flexible as the bones of a woman’s corsets; it acquires its full curvature only in old birds, who have poked in the mud with it for years.",
+     "differences": [
+      {
+       "text_layer": "Hexible",
+       "scan": "flexible"
+      },
+      {
+       "text_layer": "woman's",
+       "scan": "woman’s"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n269/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n269/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 271,
+   "page": "791",
+   "lines": [
+    [
+     271,
+     12
+    ],
+    [
+     271,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 271,
+     "page": "791",
+     "text_layer": "U. S. and British Provinces; N. in the interior to tlie Saskatchewan and Mackenzie River regions; S. in winter from Louisiana, Texas, and southern California to Cuba, Jamaica, and Guatemala; rare now in eastern U. S. and only casual in New England.",
+     "text": "U. S. and British Provinces; N. in the interior to the Saskatchewan and Mackenzie River regions; S. in winter from Louisiana, Texas, and southern California to Cuba, Jamaica, and Guatemala; rare now in eastern U. S. and only casual in New England.",
+     "differences": [
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 271,
+   "page": "791",
+   "lines": [
+    [
+     271,
+     17
+    ],
+    [
+     271,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 271,
+     "page": "791",
+     "text_layer": "Abounding in the West, especially in alkaline regions, as those of the Yellowstone and Milk River, Utah, etc.",
+     "text": "Abounding in the West, especially in alkaline regions, as those of the Yellowstone and Milk River, Utah, etc.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 271,
+   "page": "791",
+   "lines": [
+    [
+     271,
+     20
+    ],
+    [
+     271,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 271,
+     "page": "791",
+     "text_layer": "Its appearance is striking, as might be supposed; its clamor is incessant when breeding-places are invaded.",
+     "text": "Its appearance is striking, as might be supposed; its clamor is incessant when breeding-places are invaded.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 271,
+   "page": "791",
+   "lines": [
+    [
+     271,
+     22
+    ],
+    [
+     271,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 271,
+     "page": "791",
+     "text_layer": "It is not a wary bird, and may easily be approached when wading about in small flocks in the shallow alkaline pools it loves so well.",
+     "text": "It is not a wary bird, and may easily be approached when wading about in small flocks in the shallow alkaline pools it loves so well.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 271,
+   "page": "791",
+   "lines": [
+    [
+     271,
+     24
+    ],
+    [
+     271,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 271,
+     "page": "791",
+     "text_layer": "Feeds by immersing the head and neck for some moments whilst probing about with the curious bill in soft slimy ooze. On getting beyond its depth, it swims with perfect ease, and often alights from on wing in deep water.",
+     "text": "Feeds by immersing the head and neck for some moments whilst probing about with the curious bill in soft slimy ooze. On getting beyond its depth, it swims with perfect ease, and often alights from on wing in deep water.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "migr",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 271,
+   "page": "791",
+   "lines": [
+    [
+     271,
+     27
+    ],
+    [
+     271,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 271,
+     "page": "791",
+     "text_layer": "The bird is migratory, but breeds througliout its regular X. Ain. ,,, range.",
+     "text": "The bird is migratory, but breeds throughout its regular N. Am. range.",
+     "differences": [
+      {
+       "text_layer": "througliout its regular X. Ain. ,,, range.",
+       "scan": "throughout its regular N. Am. range."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 271,
+   "page": "791",
+   "lines": [
+    [
+     271,
+     28
+    ],
+    [
+     271,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 271,
+     "page": "791",
+     "text_layer": "Eggs 3-4, as variable in ,.r size, shape, and markings as the parents; 1.80-2.10 X 1.25-1.45",
+     "text": "Eggs 3–4, as variable in size, shape, and markings as the parents; 1.80–2.10 × 1.25–1.45",
+     "differences": [
+      {
+       "text_layer": "in ,.r size",
+       "scan": "in size"
+      },
+      {
+       "text_layer": "2.10 X 1.25",
+       "scan": "2.10 × 1.25"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      },
+      {
+       "text_layer": "1.80-2.10",
+       "scan": "1.80–2.10"
+      },
+      {
+       "text_layer": "1.25-1.45",
+       "scan": "1.25–1.45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "size1",
+     "len",
+     "ext",
+     "size2",
+     "habitat1",
+     "habitat2",
+     "nest1",
+     "habits1",
+     "food1",
+     "migr",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 271,
+   "parts": [
+    [
+     "Adult ^ <^ ,",
+     "the young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 271,
+   "parts": [
+    [
+     "I have shot scarcely",
+     "Thick-knee ((Edicnemus)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 271,
+   "parts": [
+    [
+     "The bird is migratory,",
+     ",,, range."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 271,
+   "parts": [
+    [
+     "Feet .'l-toed, somipalmate;",
+     "scarcely swim."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 271,
+   "parts": [
+    [
+     "Species few; tlie",
+     "-\\frica; //."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 272,
+   "parts": [
+    [
+     "SYSTEMA TIC SYNOPSIS.",
+     "South America."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look",
+  "size1",
+  "len",
+  "ext",
+  "size2",
+  "habitat1",
+  "habitat2",
+  "nest1",
+  "habits1",
+  "food1",
+  "migr",
+  "nest2"
+ ]
+}

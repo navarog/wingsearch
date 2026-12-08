@@ -1,0 +1,36 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: 'P. (C.) baird′i. (To Prof. S. F. Baird. Fig. 268.) BAIRD'S SPARROW. PRAIRIE SPAR-ROW.' The vernacular names are in capitals and small capitals (type style); 'Sparrow' is divided at the line end. The stress mark after 'baird' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe at the same place. The apostrophe in 'Baird's' is a typographic (curly) one in print, as in the words.",
+   "words": "P. (C.) baird'i. (To Prof. S. F. Baird. Fig. 268.) Baird’s Sparrow. Prairie Sparrow."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Decimal points stand on the baseline in print; the ranges are joined by a short dash as in the words.",
+   "words": "Length 5.10–5.85, averaging 5.67; extent 8.60–9.85, average 9.50"
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Central Plains; N. to the Saskatchewan; E. to Red River of the North; S. to Nebraska; S. to Texas, New Mexico, Arizona, and Chihuahua in migration; W. to Rocky Mts., casually beyond, in Idaho, Oregon, and Washington."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "An interesting Sparrow, long almost unknown till I found it breeding in profusion in Dakota, taking 75 specimens in the summer of 1873."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The 'n' of the first word 'In' at the end of the line is broken at the page edge (looks like 'I' followed by two short strokes); read as 'In'.",
+   "words": "In general habits and appearance in life quite like the Savanna Sparrow; mixing freely with these and Otocorys, Anthus spraguei, and Calcarius ornatus."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Song peculiar, of two or three tinkling syllables and a trill, like zip-zip-zip-zr-r-r-r."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Nest on ground, very hard to find, a slight structure of grasses and weed-stalks, about 4 inches across; eggs 5, 0.80 × 0.60, white, irregularly speckled and blotched with pale and dark reddish-browns, laid in June and July."
+  }
+ }
+}

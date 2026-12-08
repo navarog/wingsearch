@@ -1,0 +1,25 @@
+{
+ "bird": "Anas crecca",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf689",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two ducks at the edge of water, with grass and a leafy bush behind them. The nearer one stands in the shallows and is seen from the side, with a dark band around its eye and a spotted breast; the one behind rests on the bank with its head turned back over its body.",
+   "agrees": true,
+   "remark": "The figure is a frameless black-and-white engraved vignette of two ducks: the nearer one stands side-on, facing right, with both feet in shallow water, a dark band enclosing the eye and running back to the nape, and round dark spots on the breast; the one behind is on the grassy bank with its head turned back and its bill laid into its back feathers, and a leafy bush stands behind it. Everything the line says is there; 'rests' is a fair reading, though the rear bird's eye is open, its legs are hidden by the grass, and it could equally be preening. It leaves out that the near bird faces right and has finely wavy-barred flanks and a pale line edging the eye band, that the rear bird is scaly-mottled all over (the plainer bird of the pair), that small stones lie in the water, and that faint trees are sketched in the background.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf689",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 431, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top right of the page is 431 (the last digit set as a small 1), beside the running head ANATIDAE, and the figure fills the upper part of the page, above the heading THE TEAL and the text. I searched all four quarters and found no name, initials or monogram; the only marks apart from the drawing are three or four tiny curved strokes at the very bottom centre under the water, which read as ripple lines and not as letters. The author Saunders and the year 1899 cannot be seen on these pictures (the page shows only the running head, the heading and the scientific name), so I judged only the page number, the place on the page and the statement about a maker's name.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

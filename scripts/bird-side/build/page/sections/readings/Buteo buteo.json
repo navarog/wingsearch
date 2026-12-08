@@ -1,0 +1,1030 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Buteo buteo",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Almost certainly, Europe has more common buzzards than any other bird of prey that is active by day.",
+   "key_sha256": "df7fa0d784138fbe3433a1e695c5c55fe80d14928dafc36a3bdba9e8127943ba",
+   "note": "\"Almost certainly, it […]\": the hedge is kept, and \"active by day\" renders \"diurnal\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "pairs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs in Europe, at least, by cautious estimates: 700,000 pairs",
+   "key_sha256": "73545d87aa630de9022141b37bc522a33d0a3535393719e42d5edd970393d7af",
+   "note": "\"Conservative estimates put […]\": \"at least\" and \"cautious\" match the hedges, and the number and unit match.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book wrote that in the British Islands the word “common” fitted this bird less and less every year.",
+   "key_sha256": "aeec724d8b89c6b8595722aae11fdbe902ec474469fff24c0f6fd7d9ba93ff16",
+   "note": "\"As regards the British Islands, the epithet 'common' is annually becoming less and less applicable to this species\". The grounds show a book, Saunders's Illustrated Manual of British Birds, dated 1899.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By 2001 Great Britain had 44,000 to 61,000 nesting pairs: by far the most of any bird of prey active by day there.",
+   "key_sha256": "53f943ad964946eefd1a95b46a5371c64a737075c9026e089494c345eaf2f26e",
+   "note": "\"Between 44,000 and […]\": the span, the date and the superlative all match.",
+   "rests_on": [
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 40–58 cm",
+   "key_sha256": "73c1f2ebc635625aea0b8896655cff896e79eeacbb8e646c26e5cf8eaeb8c77d",
+   "note": "\"measures between 40 […] ... in length\": the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 109–140 cm",
+   "key_sha256": "486bc1f765d192943a987ab83376b09c5319ee67805051eb92fcb3d99739cad7",
+   "note": "\"with a 109 […] ... wingspan\": this is the wingspan, not the wing, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "wm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of males in Great Britain: 427–1,183 g",
+   "key_sha256": "8015d9b7fdcdb50020ac32387c1e7b3343e69788f1e3547aac798e204b51ddb1",
+   "note": "\"Buzzards from Great […] ... in males\": the figure is given for males in Great Britain, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "wf",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of females there: 486–1,370 g",
+   "key_sha256": "e73033131b78c4b3813077982a268bfc577173b8a3923a452ede74a8ecb15e50",
+   "note": "\"while females there […]\": the figure is for females in Great Britain, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plumage varies greatly from bird to bird. In Europe a buzzard can be anything from mainly white to almost plain blackish brown on top; the typical one is brownish.",
+   "key_sha256": "e963685bbbe4453c44e68b0b5bfd750d84b187a5d56512cf0b6f1e1e898fd8eb",
+   "note": "\"highly variable in plumage\" and \"Beyond the typical […]\": the line carries these without adding anything.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s15",
+    "wp:Description/p2/s18"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally lives where woods meet open ground: most typically at a forest edge, or in small woods and belts of trees with grassland or farmland beside them.",
+   "key_sha256": "a324f7d8229e9d4b3368c237ebe946d97d356ad573e52c596616e06a6cd9232d",
+   "note": "\"generally inhabits the […]\": the hedges \"generally\" and \"most typically\" are kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may live anywhere from the level of the sea up to 2,000 m, but breeds mostly below 1,000 m.",
+   "key_sha256": "4307a55db93e9aed41767bf5b35a74bd2340c7665298b679a64ce39458dd9af6",
+   "note": "The source says \"may live from […]\" and \"breeding mostly below […]\". The line keeps both hedges.",
+   "rests_on": [
+    "wp:Habitat/p1/s10"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can catch a wide range of animals, but mostly it eats small mammals, above all rodents such as voles.",
+   "key_sha256": "2f05f56bace3fa8280af145bc4ae58cd3d5eafafc2fb090ec9bc3f9969b824e7",
+   "note": "The source says \"can take a […]\". The line matches it.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "prey",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kinds of animal it is known to take: over 300 species",
+   "key_sha256": "1aef9a10f76866bf4fc4372d7315cc02b843806c617883ed2e63a6148726e44e",
+   "note": "The source says \"well over 300 […]\". \"Over 300 species\" says no more than that.",
+   "rests_on": [
+    "wp:Dietary_biology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual way of hunting is to drop from a perch; the prey is normally caught on the ground.",
+   "key_sha256": "c51e6827b21a87a195a0c29697e138a0eb7bc7761d31b89f7d369ff6c65203ed",
+   "note": "The source says \"typically hunts from […] \"normally taken on ground\". The line carries the same hedges.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Dietary_biology/p1/s12"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days of sitting on the eggs: 33–35 days",
+   "key_sha256": "66f5173711a0eba0253faa56e8f5b2af18a2dc8e235210644af0b02638aea9f1",
+   "note": "The source gives \"a total of […]\" of incubating. The number, unit and span all match.",
+   "rests_on": [
+    "wp:Reproduction_and_eggs/p2/s9"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when the young fledge: usually 43–54 days",
+   "key_sha256": "09cfc081eab52c7e96cdc4903d4954cc696faa98a6b9f18d14416ac6ab6833da",
+   "note": "The source says \"Fledging occurs typically […]\". \"Usually\" keeps that hedge.",
+   "rests_on": [
+    "wp:Development_of_young/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The nest tends to be a bulky pile of sticks and twigs, often with heather, generally in a tree. An 1899 book adds that the green leaves lining it are renewed from time to time.",
+   "key_sha256": "7917cb3679f044fa86f289c1570a758b706567a10cd8dd514801e5e876ba094c",
+   "note": "The Wikipedia part matches. The 1899 book says the leaf lining is renewed only of the tree nest in a fork in wooded districts, which \"is frequently\" built that way. The line states it of the nest in general and drops \"frequently\".",
+   "rests_on": [
+    "wp:Nests/p1/s1",
+    "wp:Nests/p1/s8",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls the eggs white and rather round, sometimes faintly marked in red to brown; an 1899 book has them greyish-white, blotched and streaked with reddish-brown and pale lilac.",
+   "key_sha256": "0a5593aa8b9f85c6a7fb6e8e6b36279ee71aa048fc313db7c18dda580151894f",
+   "note": "Wikipedia says \"white in ground […]\". The 1899 book says \"greyish-white, blotched and streaked with reddish-brown and pale lilac\". The line matches both.",
+   "rests_on": [
+    "wp:Reproduction_and_eggs/p2/s4",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where buzzards stay all year, one may sit on its perch doing nothing for more than half the day.",
+   "key_sha256": "c4b55914ec89e907171a5559c6dd4e51aa6b7f173c55d9e012a3187222093b79",
+   "note": "The source says \"In resident populations […]\". The line keeps \"may\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book found it sluggish unless pressed by hunger, yet remarkably graceful when it circles in spirals on the wing.",
+   "key_sha256": "004a6cce2de510c5965fdba7c776ddb6fb7127830b85b74520e12834bf7d0a38",
+   "note": "The 1899 book says \"Unless pressed by hunger, it is sluggish ... when on the wing its spiral gyrations are remarkably graceful\". The line matches.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main call is a “pee-yow” that sounds sad and carries far. An 1899 book wrote of the bird seen circling high in the air and heard uttering its “plaintive mewing cry”.",
+   "key_sha256": "0a621638f98bcf60c80b3c1431dd553c73c2b64f66adaf92f24f4997e3904cc3",
+   "note": "Wikipedia gives \"main call ... a plaintive, far […]\". The 1899 Saunders book has the bird \"seen circling high in the air, and be heard uttering its plaintive mewing cry\".",
+   "rests_on": [
+    "wp:Vocal_behaviour/p1/s3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "sky1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To hold its territory a buzzard displays in the air. In a “sky-dance” it sweeps up until it starts to stall, dives with wings more or less closed, then shoots up again; it may do this 10 to 20 times in a row.",
+   "key_sha256": "a3bd0403305ca32a14d858c61d102badc51fad3297c55556aaf4bb58a8553ed3",
+   "note": "The grounds carry each part: \"maintain their territories […] ... shooting up again\" and \"may be repeated […]\".",
+   "rests_on": [
+    "wp:Nesting_territories_and_density/p3/s1",
+    "wp:Nesting_territories_and_density/p3/s10",
+    "wp:Nesting_territories_and_density/p3/s11",
+    "wp:Nesting_territories_and_density/p3/s12"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "England, Scotland and Germany are filled whole, though the book speaks only of districts in England, of cliffs in Scotland and of Northern Germany. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "3b8dc4d6a0fd24599721e80bc246111b4a0bc0b87e5dd77296d5f058a0708ee2",
+   "note": "The book's words are \"districts in England\", \"Cliffs ... favourite resorts in ... Scotland\" and \"even from Northern Germany\". The map fills England, Scotland and Germany, and its \"Named in the book, not drawn\" list exists as the line says.",
+   "rests_on": [
+    "voice1",
+    "nest4",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of Europe is home to it, Wikipedia’s article says, and its breeding range runs on as far as north-western China, the far west of Siberia and north-western Mongolia. An 1899 book had it seldom found in Russia east of the Baltic Provinces or of the Vistula.",
+   "key_sha256": "679318e2494ef5df1ca5c6a39c0c45cf1a914945f2962d9aa8bc540aee299533",
+   "note": "Wikipedia says \"lives in most […]\". The 1899 book says \"in Russia it is seldom found to the east of the Baltic Provinces or of the Vistula\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays all year in much of its range. Those of the colder north, and the ones breeding in the east of the range, typically go south for the winter, many of them all the way to South Africa.",
+   "key_sha256": "656472c85bb82e9798253ad6d411ae021b78a821efed71f3b6a9117e347ab716",
+   "note": "The grounds say \"Over much of […]\" and \"typically migrate south […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1899 book has “our Buzzard” living on the Cape Verde Islands. Wikipedia’s article says the general view now is that the buzzards there are not common buzzards.",
+   "key_sha256": "4b94c5ad78c8639d4f071f9dc2b0bb17513eced8d91363c3c91f662878cd226f",
+   "note": "The book says \"Our Buzzard, however, inhabits the Cape Verde Islands\". Wikipedia says the Cape Verde buzzards \"are now generally […]\"; the line leaves out the AviList aside, which is allowed.",
+   "rests_on": [
+    "range3",
+    "wp:Subspecies_and_species_splits/p4/s4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The IUCN has estimated that there are somewhere between 2.1 million and 3.7 million common buzzards.",
+   "key_sha256": "e02cab9224bd8f2f61109c541027949c4d5ee3046e28af501b0a58cf8eb6189b",
+   "note": "The sentence counts the common buzzard […])\". The line drops that limit and reads as a count of all common buzzards.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 1975 to 1989, people in England found at least 238 buzzards that had been killed on purpose, most of them by poison.",
+   "key_sha256": "fda6774d67642336d809ef2981f351530ee9175caf4b8fdbad0e221e5a757b3f",
+   "note": "The ground says \"At least 238 […]\".",
+   "rests_on": [
+    "wp:Status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it used to breed in Norfolk and other eastern counties, until “Pheasant-worship” grew and sealed its doom; yet the book found no evidence that the buzzard is destructive to game.",
+   "key_sha256": "7d850226246fb99663b7e9606bc51a687c29492d15255314171b54bdc2f15f80",
+   "note": "The book says \"it used to breed in Norfolk and other eastern counties ... with the increase of Pheasant-worship the doom of the Buzzard was sealed\" and \"There is no evidence that this species is destructive to game\".",
+   "rests_on": [
+    "range1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the Azores owe their name to this bird, because it abounded there when the Portuguese discovered them.",
+   "key_sha256": "8b8c605acff199a6e9cc8d668524d03cff5804811559d53b3a81587225e6b173",
+   "note": "The book says \"the Azores owe their name to its abundance when the Portuguese discovered that group\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cases are known of white-tailed eagles bringing up young buzzards beside their own chicks: most likely they carried the nestlings off as prey and then, for reasons nobody knows, did not kill them.",
+   "key_sha256": "296809caf3093f99bd7da8a95dda182a8113aaa955927c55fac54ca669bf13ee",
+   "note": "Grounds: 'white-tailed eagles […]' and 'most likely cases […]'. The hedge 'most likely' is kept, and 'nobody knows' is a plain rendering of 'unclear reasons'.",
+   "rests_on": [
+    "wp:Interspecies_predatory_relationships/p4/s5",
+    "wp:Interspecies_predatory_relationships/p4/s6"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest that is used again over the years can grow to 1.5 m across or more, and can come to weigh more than 200 kg.",
+   "key_sha256": "e9a191731c0c67845ae9125d323e64c5d5a940f9c2b1ad71f84582ca0c2eb3e1",
+   "note": "Grounds: 'With reuse over […]'. The line matches on both figures and keeps 'can'.",
+   "rests_on": [
+    "wp:Nests/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, gave it its first formal description in 1758, under the name Falco buteo. In Latin, buteo means a buzzard.",
+   "key_sha256": "f6834af16cd5a2f7e54bccaa269f2fd95a7a15c8211bf1f9b75e8bbd2242d125",
+   "note": "Grounds: 'first formal description ... by the Swedish […] ... Falco buteo' and 'buteo is Latin […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Common Buzzard” and gives the scientific name as Buteo vulgaris.",
+   "key_sha256": "59fe3ec98bec48fc446dde076a7cd013dc9c77c41fea832280946ae990537a9d",
+   "note": "Grounds: 'THE COMMON BUZZARD. Búteo vulgáris, Leach.' from Saunders, An Illustrated Manual of British Birds, 1899. The kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of this group are usually called buzzards in Europe, Asia and Africa, and hawks in the Americas. In American English “buzzard” sometimes means the turkey vulture, a different bird.",
+   "key_sha256": "b69cb2469f5dc7c5b3d013f2817dcb2116deff8bad61bec891e43b19178196ca",
+   "note": "Grounds: 'Buteo species of […]' and 'turkey vulture, which […]'. The line keeps both 'usually' and 'sometimes'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s female, at 58.4 cm, is a little longer than the longest length Wikipedia gives.",
+   "key_sha256": "3cbd4a1e0ae43efd38a817471f59e82ae23aa4954c42b45775096656f642ba2e",
+   "note": "The book gives 'female 23 in.', which is 58.4 cm. Wikipedia gives 'between 40 and […]', so the book's female is slightly longer than Wikipedia's longest length.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "lenm",
+    "lenf"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a snake for “reptiles” and a frog for “amphibians”. The first two are an 1899 book’s words; “amphibians” is Wikipedia’s word.",
+   "key_sha256": "8db74509c52fc288c788ca177f60698186123b7a7924e71668a06b2f64e15d54",
+   "note": "The book has 'other small mammals' and 'reptiles'. 'amphibians' comes from Wikipedia's 'reptiles, amphibians'. The icons rat, snake and frog are each held to be stand-ins for their words.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "wp:Dietary_biology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Azores owe their name to its abundance when the Portuguese discovered that group”, and the map does not draw it: the book tells of the bird’s abundance at the time the Portuguese discovered the islands, not of its own day.",
+   "key_sha256": "2e2a8e58e06f5537a8e3989447ed94e65bda0f4d2db45af9964c340f22c2d51b",
+   "note": "The book says 'the Azores owe their name to its abundance when the Portuguese discovered that group'. This is a statement about the time of discovery, not about the bird's presence in the book's own day.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it used to breed in Norfolk and other eastern counties”, and the map does not draw it: the book says the bird used to breed there sixty years before, not that it still did.",
+   "key_sha256": "67518a14b8924cee0f29a3c34a93edcf719bb55ceb24504eafc45486f9b2f5b2",
+   "note": "The book says 'Sixty years ago it used to breed in Norfolk and other eastern counties'. This is past breeding only.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “reach its northern breeding-limit at about lat. 66° in Sweden; while in Russia it is seldom found to the east of the Baltic Provinces or of the Vistula”, and the map does not draw it: limits: the book says how far north the bird breeds, and east of what it is seldom found.",
+   "key_sha256": "8d1ea5be8a543129ce6e129d0fbc390b253c2cf81a37c00d3052a64fa72bfa5d",
+   "note": "The book gives 'northern breeding-limit at about lat. 66° in Sweden' and 'seldom found to the east of the Baltic Provinces or of the Vistula'. These words are limits, not statements that the bird is found in a named area.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From Poland westward, however, the Common Buzzard is generally distributed throughout Europe”, and the map does not draw it: a limit and a direction (“from Poland westward”); the book names Europe only for what lies that way.",
+   "key_sha256": "99d9c607e25f684fba4628a4689baea3113ca0242281f53459904e9f7e62535d",
+   "note": "The book's words are \"From Poland westward, however, the Common Buzzard is generally distributed throughout Europe\". That is a limit and a direction, and Europe is named only for what lies west of Poland, so leaving it undrawn is as the line says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the Lake country”, and the map does not draw it: the book names a district here, between Wales and Scotland, and not the land it lies in.",
+   "key_sha256": "ca5291282fd3cc30d6b37cd195288c919b1f4dd0daddffc345c83bada8e797da",
+   "note": "The book names \"Wales, the Lake country and Scotland\" only as a list. \"Between Wales and Scotland\" may mean the place in that list, but it reads as a statement of geography, which the grounds do not give.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1899 fills England, Wales, Scotland, Germany, Cape Verde, the Canary Islands and Madeira. Sentences of Wikipedia’s add Ireland, the Azores, the main part of France, Switzerland, the Czech Republic and Poland, and Uganda for the winter. The rest of Europe, and China, Siberia, Mongolia and South Africa, named below, are not drawn. Cape Verde is the book’s alone: see the third line below.",
+   "key_sha256": "80c0d10b6d0c5e24bad2b5584886adeec07d6e4990b8834a843c76207baa8ad8",
+   "note": "The map's rule text lists Lives as England, Wales, Scotland, Germany, Cape Verde, Canary Islands, Madeira, Ireland, Azores, France (main part), Switzerland, Czech Republic and Poland, with Uganda under Winters. That matches the split between book and Wikipedia sentences that the note gives. The Wikipedia sentence that Cape Verde buzzards are \"now generally […]\" supports \"the book's alone\".",
+   "rests_on": [
+    "voice1",
+    "nest4",
+    "range2",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status/p2/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p1/s3",
+    "nest2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "range3",
+    "wp:Subspecies_and_species_splits/p4/s4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “districts in England—especially in the west—as well as Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eeb322c075267e57fa6539c676e6cbebcd341a26c12683fc64c6442e3b1935d8",
+   "note": "The book says \"districts in England—especially in the west ... where the bird may still be seen circling\", so the bird is found there. It means only parts of England, which is no fault under the rule.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “districts in England—especially in the west—as well as Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "24841b5d8d19c955154f114e789a6af31900ed56e36d3934d3cdad0480d3b2ea",
+   "note": "The book says \"as well as Wales, where the bird may still be seen circling high in the air\", so the bird is found in Wales.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “favourite resorts in Wales, the Lake country and Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "963f27729931f6c63541e918f8595fbb7ff97a2c2c739b21ae2b2dcc9e8f069d",
+   "note": "The book says cliffs \"are favourite resorts in Wales, the Lake country and Scotland\" for the nest, so the bird is found, and nests, in Scotland. That carries Lives.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “even from Northern Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b7328cf28f73b935a5c5635a8e006ddc9ea5405eb0cbbc9dc890c3c1260aed5f",
+   "note": "The book says \"migrating to some extent even from Northern Germany during the colder months, but residing in the central districts\", so the bird is found in Germany. It means only parts of it, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cape Verde” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits the Cape Verde Islands, Canaries and Madeira”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a38c547bac8bf47ff61e88ac40d2562f191a28083b3694707924089d94b5db64",
+   "note": "The book says \"Our Buzzard, however, inhabits the Cape Verde Islands\", which names the area and says the bird is found there. Wikipedia's later doubt does not change what the book says.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits the Cape Verde Islands, Canaries and Madeira”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a416f37426a5c8d4cb65b6ffdacea896a70ab287b2502d5c21acae7146340e92",
+   "note": "The book says \"inhabits the ... Canaries\", a shorter name for the Canary Islands, and says the bird is found there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits the Cape Verde Islands, Canaries and Madeira”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "75665c5c3625f9e6411d86e25929491b6a7b24afb668c3c56f05c9a18d1f440e",
+   "note": "The book says \"inhabits ... Madeira\", which names the area and says the bird is found there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "570508d681579b956c3648b5f06a5d1f0de4fe3dcbe9316b182745c4aa36bbc5",
+   "note": "\"It is today […]\" names Ireland as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Azores” is filled and listed under “Lives”, for these words of Wikipedia’s: “Azores”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0aebde783a13ac74810e19a712dbc890d3e8ec3ba7b3c054a5ed0b472ad82ec8",
+   "note": "\"found throughout several islands ... including the […]\" names the Azores as a place where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “France (main part)”, “Switzerland”, “Czech Republic” and “Poland” are filled and listed under “Lives”, for these words of Wikipedia’s: “France, Switzerland, Czech Republic, Poland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "593f3397b61a5cd71be4139a5e93945c021f6f97879d51aefcdb4f180dc136f7",
+   "note": "The sentence says France, Switzerland, Czech Republic and Poland \"all numbered pairs […]\" in the 1990s, so the bird lives there. Filling only France's main part covers less than the sentence and is no fault.",
+   "rests_on": [
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uganda” is filled and listed under “Winters”, for these words of Wikipedia’s: “Uganda”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0990fe46b02b91c968ab7e69f182480b22b4bfab7af3dd15045d1a45eb503e4a",
+   "note": "\"In eastern and […] ... Uganda\" carries the Winters fill for Uganda; the hedges in the sentence touch other lands, not Uganda.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d02ba339f0c7ee3de8ec0174b9d382b17a13c5696b0d316e24bc3b70130c2059",
+   "note": "The sentence gives only an IUCN population estimate (\"between 2.1 and […]\"). It states no Red List status and no year for one.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Common by name",
+   "key_sha256": "d49c15db00d85f7ba5bee180c7e415c279535843f588fd31e77c39f9d9a3b57d",
+   "note": "The title plays on the name \"common\". What stands under it shows the bird as \"the most numerous […]\" and quotes the 1899 remark on the word \"common\"; the title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3",
+    "voice1",
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, in Wikipedia",
+   "key_sha256": "2c9b74f8828bd3a3f3fd7c8affe3c3a4c01236559c95888cc945ab9251cbcf3c",
+   "note": "\"measures between 40 […] ... in length\" is Wikipedia's length figure, as the row name says.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male in an 1899 book",
+   "key_sha256": "70e83ab7bb853686a8b71a852bc8f2eb7fbfe53e3bafe2489a4183e341c1d947",
+   "note": "\"Length: male 21 in.\" comes from Saunders' 1899 manual, and 21 in is 53.3 cm.",
+   "rests_on": [
+    "lenm"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female in the same book",
+   "key_sha256": "59c09b3e2c8693f0b619852e70faa1ea2ff15f7190799f690ccdc42e96756090",
+   "note": "\"female 23 in.\" comes from the same 1899 Saunders manual, and 23 in is 58.4 cm.",
+   "rests_on": [
+    "lenf"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "57afcb0ae118190d355b1488b7e4f039d826dc66c85e7fbdafbacb807cc30136",
+   "note": "The rows under the title give length, wingspan, weights and plumage (\"highly variable in plumage\"), which are size and look, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "lenm",
+    "lenf",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s15",
+    "wp:Description/p2/s18"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "53bc5f31796f2b5c0dbd6389357c78c3d4d584306cbd360991f7feda037512cf",
+   "note": "The title 'Eggs in a clutch' matches what stands under it: 'The clutch size […]'.",
+   "rests_on": [
+    "wp:Reproduction_and_eggs/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "3259dcf7055639a5593ea246e5530b23c1c06f105a4dbfca94a88de7701df39a",
+   "note": "The grounds show Saunders, An Illustrated Manual of British Birds, 1899, which is an 1899 book; it gives 'The 3–4 eggs', a clutch figure that fits the heading it stands under.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it",
+   "key_sha256": "b01f3ef84e59dd485a6128c66fbd35cb1319cc37cd3fe180a8988ce2161c45b6",
+   "note": "The grounds show Saunders' 1899 book, which says that incubation 'lasts four weeks'; this fits the heading 'Days of sitting on the eggs'.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', which the label introduces correctly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4f3584dad63d6aacee6b78807c6b461409fbc55dc975a72186dd8a4e71d8a9a9",
+   "note": "Everything under the title is behaviour (perching, sluggish habits, flight displays and sky-dances) or voice (the 'pee-yow' call, the 'plaintive mewing cry'), so the title claims nothing more than its grounds.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4",
+    "habits3",
+    "wp:Vocal_behaviour/p1/s3",
+    "voice1",
+    "wp:Nesting_territories_and_density/p3/s1",
+    "wp:Nesting_territories_and_density/p3/s10",
+    "wp:Nesting_territories_and_density/p3/s11",
+    "wp:Nesting_territories_and_density/p3/s12"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The nest tends to be a bulky pile of sticks and twigs, often with heather, generally in a tree. An 1899 book says a nest built in the fork of a tree is frequently lined and surrounded with green leaves, which are renewed from time to time.",
+   "key_sha256": "d97422ce72d95abbf7b18690be5fd662e7dcc984422750937814d4fbb40c70ed",
+   "note": "The first sentence matches 'bulky nest of […]' and 'Trees are generally used'. The book sentence matches Saunders 1899, 'when placed in a fork, is frequently a deep, bulky structure … lined and surrounded with green leaves, which are renewed from time to time'; leaving out 'in wooded districts' only drops detail.",
+   "rests_on": [
+    "wp:Nests/p1/s1",
+    "wp:Nests/p1/s8",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "con1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The IUCN has estimated that there are somewhere between 2.1 million and 3.7 million common buzzards, not counting the Himalayan and eastern buzzards.",
+   "key_sha256": "4e3d05dea50ec95068f2610427c2b7c54dc30ad7aa8ec8db0c151c872f38dcb6",
+   "note": "The grounds say 'the IUCN estimated […]'. The figures and the hedge are kept, and 'Himalayan and eastern buzzards' plainly means those subspecies.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the Lake country”, and the map does not draw it: the book names a district here, in a list with Wales and Scotland, and not the land it lies in.",
+   "key_sha256": "2df93b2f954357ba78299ca6b744d037d56bcff855a2566f0ecea5ecc4a94dca",
+   "note": "The book's words 'in Wales, the Lake country and Scotland' name the Lake country as a district in a list with Wales and Scotland, and they do not name the land it lies in. So the note's account of why the map does not draw it holds.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The steppe buzzard, a subspecies whose whole population migrates far, has made one-way flights of over 13,000 km in a season, from northern Europe to southern Africa.",
+   "key_sha256": "4510fda133535cb657487b1851c80d19fb22c5287adccae59c42d15f500ebf6b",
+   "note": "The grounds say \"the entire population […]\" and that its one-way flights […] … within a season\". The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s9"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "which",
+   "kind": "say",
+   "round": "911",
+   "verdict": "true",
+   "line": "England, Scotland and Germany are filled whole, though the book speaks only of districts in England, of cliffs in Scotland and of Northern Germany. The Cape Verde Islands, where the book has the bird living too, are not filled: the general view today, Wikipedia’s article says, is that the buzzards of those islands are not common buzzards. “About this map” lists what else the book names that is not drawn.",
+   "key_sha256": "1da81f9c97c1768ceb27c082cddac9741e398d63e3092d4bd93382bb4977a66c",
+   "note": "The book's words name \"districts in England\", \"Cliffs… favourite resorts in… Scotland\" and \"even from Northern Germany\", and say \"inhabits the Cape Verde Islands\". Wikipedia says the Cape Verde buzzards \"are now generally […]\", and the map text has the list \"Named in the book, not drawn\".",
+   "rests_on": [
+    "voice1",
+    "nest4",
+    "range2",
+    "range3",
+    "wp:Subspecies_and_species_splits/p4/s4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "911",
+   "verdict": "true",
+   "line": "A book of 1899 fills England, Wales, Scotland, Germany, the Canary Islands and Madeira. Sentences of Wikipedia’s add Ireland, the Azores, the main part of France, Switzerland, the Czech Republic and Poland, and Uganda for the winter. The rest of Europe, and China, Siberia, Mongolia and South Africa, named below, are not drawn. Nor are the Cape Verde Islands, which the book names beside the Canaries and Madeira: see the third line below.",
+   "key_sha256": "a3dbdfacee2d2f119b8a674f918b9a698614b6ab4df84d161aa14de964d2601d",
+   "note": "The map's own words carry the book's fills (England, Wales, Scotland, Germany, Canary Islands, Madeira), Wikipedia's additions (Ireland, Azores, France main part, Switzerland, Czech Republic, Poland) and Uganda under Winters. China, Siberia, Mongolia and South Africa are named in the lines given and absent from the map, and the third line below is the Cape Verde line.",
+   "rests_on": [
+    "voice1",
+    "nest4",
+    "range2",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status/p2/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p1/s3",
+    "nest2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "range3",
+    "wp:Subspecies_and_species_splits/p4/s4"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "911",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Canaries and Madeira”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "beac55eacb8f0d66fb5b470f36b633e42ed401b5907f7152eb8938428c311e3c",
+   "note": "\"Our Buzzard, however, inhabits the… Canaries\": \"Canaries\" is a shorter name for the Canary Islands, and \"inhabits\" carries Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Buteo buteo",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "911",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Canaries and Madeira”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c1fe560544bcf3af3c627b35edf249c2af6e409b4a5f47b81f6fbf71006dda34",
+   "note": "\"Our Buzzard, however, inhabits the… Madeira\": the book names the area itself and says the bird inhabits it, which carries Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  }
+ ]
+}

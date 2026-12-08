@@ -1,0 +1,26 @@
+{
+ "bird": "Aquila chrysaetos",
+ "files": {
+  "sections/wikipedia/Golden_eagle.html": {
+   "url": "https://en.wikipedia.org/wiki/Golden_eagle",
+   "fetched": "2026-12-06T17:00:42Z",
+   "bytes": 746297,
+   "sha256": "27e1e8d61c8e2aebef7bb8c87223a110772c585f9019bbe019641f0e5627e8fa",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q41181.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q41181.json",
+   "fetched": "2026-12-05T02:41:33Z",
+   "bytes": 240879,
+   "sha256": "0560ed4471c237945494db4aefa4d158206530ffc27bea6006cd0c7cfde6d474",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q41181.html": {
+   "url": "https://www.wikidata.org/wiki/Q41181",
+   "fetched": "2026-12-06T17:01:08Z",
+   "bytes": 890456,
+   "sha256": "d7b63919ac9bc91658058807b3f0467d0352e0114a43af26e6ae5e94c91d4c7a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The four vernacular names are printed in capitals and small capitals (type style). The stress mark of virginia'nus is printed as a straight tick after the a, in the same place as in the words.",
+   "words": "B. virginia'nus. (Lat. virginianus, Virginian. Fig. 433.) Great Horned Owl. Hoot Owl. Cat Owl. American Grand Duke."
+  },
+  "mark-1": {
+   "same": true,
+   "note": "The hyphen of ear-tufts falls at a line end in the print (ear- / tufts). The o of the last word 'so.' has a blot or break in it and looks a little like e or c; its outline is that of an o, but it is not perfectly clear. A small speck stands after 'stature' at the end of the line; it does not look like a punctuation mark.",
+   "words": "Distinguished by large size and conspicuous ear-tufts, our other species of similar stature being tuftless or nearly so."
+  },
+  "size-1": {
+   "same": true,
+   "words": "Length nearly or about 2 feet; extent 4 or 5 feet; wing 14.00–16.00 inches; tail 8.00–10.00"
+  },
+  "extent-1": {
+   "same": true,
+   "words": "extent 4 or 5 feet"
+  },
+  "female-1": {
+   "same": true,
+   "words": "♀ averaging much larger than ♂."
+  },
+  "collar-1": {
+   "same": true,
+   "note": "The hyphen of color-mark falls at a line end in the print (color- / mark.).",
+   "words": "A white collar on throat is the most constant color-mark."
+  },
+  "eye-1": {
+   "same": true,
+   "words": "Bill and claws black; iris yellow; pupil always circular; when fully dilated as large as a finger-ring, contractile to size of a pea."
+  },
+  "power-1": {
+   "same": true,
+   "words": "This powerful bird, only yielding to the Great Gray Owl in linear dimensions, but not in bulk of body, and inferior to none in spirit or prowess, is a common inhabitant of North America at large, representing B. bubo of Europe."
+  },
+  "typical-1": {
+   "same": true,
+   "note": "Cass. is printed in capital and small capitals (type style).",
+   "words": "The typical or ordinary form (atlanticus Cass.) occurs throughout Eastern N. Am., N. to Labrador, W. to the E. edge of the Great Plains."
+  },
+  "nest-1": {
+   "same": true,
+   "note": "'sometimes' is divided at a line end in the print (some- / times).",
+   "words": "It is non-migratory; breeds in all winter and early spring months (sometimes in December, often in January, usually February or March), laying in hollows of trees or rifts of rocks, occasionally on the ground, often in a bulky nest of sticks on the branches of tall trees, then appropriating and renovating that of a Crow, large Hawk, or Eagle."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "Eggs usually 2 or 3, often 4, rarely more, and 2 the most frequent number, likely to hatch ♂ and ♀; they are thick-shelled, granular, unglossy, colorless, subspherical, about 2.15 × 1.90 in size; duration of incubation about three weeks."
+  },
+  "hoot-1": {
+   "same": true,
+   "words": "The young begin to hoot when about 4 months old. If taken early enough from the nest, they may become docile and even affectionate;"
+  },
+  "hoot-2": {
+   "same": true,
+   "words": "but captive adults generally prove intractable."
+  },
+  "food-1": {
+   "same": true,
+   "words": "This Owl preys upon birds and quadrupeds up to the size of domestic fowls and rabbits, and is more destructive to poultry than any Hawk whatever; it often kills more than it can devour, only eating off the heads of its victims."
+  },
+  "day-1": {
+   "same": true,
+   "words": "It is habitually abroad in the daytime, apparently not at all inconvenienced by sunlight."
+  }
+ }
+}

@@ -1,0 +1,1464 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Zosterops lateralis",
+ "common": "Silvereye",
+ "card": {
+  "id": 340,
+  "common": "Silvereye",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": 17,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This bird’s name comes from the ring of white feathers around its eye.",
+  "power": "All players gain 1 [nectar] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 112,
+   "page": "80",
+   "lines": [
+    [
+     112,
+     2
+    ],
+    [
+     112,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "80",
+     "text_layer": "(THE SILVER-EYE,)",
+     "text": "(THE SILVER-EYE.)",
+     "differences": [
+      {
+       "text_layer": "(THE SILVER-EYE,)",
+       "scan": "(THE SILVER-EYE.)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Zosterops lateralis, “The Silver-eye”: the card's bird",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n111/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 112,
+   "page": "80",
+   "lines": [
+    [
+     112,
+     22
+    ],
+    [
+     112,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 112,
+     "page": "80",
+     "text_layer": "Total length 5 inches",
+     "text": "Total length 5 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n111/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n111/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 113,
+   "page": "81",
+   "lines": [
+    [
+     113,
+     8
+    ],
+    [
+     113,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "81",
+     "text_layer": "It appeared on the north side of Cook’s Strait, for the first time within the memory of the oldest native inhabitants, in the winter of 1856.",
+     "text": "It appeared on the north side of Cook’s Strait, for the first time within the memory of the oldest native inhabitants, in the winter of 1856.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 113,
+   "page": "81",
+   "lines": [
+    [
+     113,
+     12
+    ],
+    [
+     113,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "81",
+     "text_layer": "A week later he brought intelligence that large flocks had appeared, and that the “ tau-hou” (stranger) swarmed in the brushwood near the coast; reporting further that they seemed weary after their Journey, and that the natives had caught many of them alive.",
+     "text": "A week later he brought intelligence that large flocks had appeared, and that the “tau-hou” (stranger) swarmed in the brushwood near the coast; reporting further that they seemed weary after their journey, and that the natives had caught many of them alive.",
+     "differences": [
+      {
+       "text_layer": "“ tau-hou”",
+       "scan": "“tau-hou”"
+      },
+      {
+       "text_layer": "their Journey",
+       "scan": "their journey"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 113,
+   "page": "81",
+   "lines": [
+    [
+     113,
+     28
+    ],
+    [
+     113,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 113,
+     "page": "81",
+     "text_layer": "They proclaimed themselves a blessing by preying on and arresting the progress of that noxious aphis known as “ American blight ” (Schizoneura lanigera). ‘They remained with us for three months, and then departed as suddenly as they had come.",
+     "text": "They proclaimed themselves a blessing by preying on and arresting the progress of that noxious aphis known as “American blight” (Schizoneura lanigera). They remained with us for three months, and then departed as suddenly as they had come.",
+     "differences": [
+      {
+       "text_layer": "“ American blight ”",
+       "scan": "“American blight”"
+      },
+      {
+       "text_layer": "‘They remained",
+       "scan": "They remained"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n112/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n112/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 116,
+   "page": "84",
+   "lines": [
+    [
+     116,
+     21
+    ],
+    [
+     116,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 116,
+     "page": "84",
+     "text_layer": "Zosterops dorsalis is found to be identical with Z. lateralis, Latham; and Mr. Gould’s Z. cwrulescens is merely a synonym of the same species.",
+     "text": "Zosterops dorsalis is found to be identical with Z. lateralis, Latham; and Mr. Gould’s Z. cærulescens is merely a synonym of the same species.",
+     "differences": [
+      {
+       "text_layer": "Z. cwrulescens",
+       "scan": "Z. cærulescens"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n115/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n115/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range21",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 116,
+   "page": "84",
+   "lines": [
+    [
+     116,
+     29
+    ],
+    [
+     116,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 116,
+     "page": "84",
+     "text_layer": "By the settlers it has been variously designated as Ring-eye, Wax-eye, White-eye, or Silvereye, in allusion to the beautiful circlet of satiny-white feathers which surrounds the eyes; and quite as commonly the “ Blight-bird,” or ‘“ Winter-migrant.”",
+     "text": "By the settlers it has been variously designated as Ring-eye, Wax-eye, White-eye, or Silver-eye, in allusion to the beautiful circlet of satiny-white feathers which surrounds the eyes; and quite as commonly the “Blight-bird,” or “Winter-migrant.”",
+     "differences": [
+      {
+       "text_layer": "“ Blight-bird,”",
+       "scan": "“Blight-bird,”"
+      },
+      {
+       "text_layer": "‘“ Winter-migrant.”",
+       "scan": "“Winter-migrant.”"
+      },
+      {
+       "text_layer": "Silvereye",
+       "scan": "Silver-eye"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n115/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n115/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 116,
+   "page": "84",
+   "lines": [
+    [
+     116,
+     32
+    ],
+    [
+     116,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 116,
+     "page": "84",
+     "text_layer": "As already stated, it is gregarious, flying and consorting in flocks, except in the breeding-season, when they are to be observed singly or in pairs.",
+     "text": "As already stated, it is gregarious, flying and consorting in flocks, except in the breeding-season, when they are to be observed singly or in pairs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n115/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n115/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 116,
+   "page": "84",
+   "lines": [
+    [
+     116,
+     34
+    ],
+    [
+     116,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 116,
+     "page": "84",
+     "text_layer": "As soon as a flock of them alights on a tree, or clump of brush-wood, they immediately disperse in quest of food; and, on a cautious approach, may be seen prosecuting a very diligent search among the leaves and flowers, and in the crevices of the bark, for the small insects and aphides on which they principally subsist.",
+     "text": "As soon as a flock of them alights on a tree, or clump of brush-wood, they immediately disperse in quest of food; and, on a cautious approach, may be seen prosecuting a very diligent search among the leaves and flowers, and in the crevices of the bark, for the small insects and aphides on which they principally subsist.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n115/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n115/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food8",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 116,
+   "page": "84",
+   "lines": [
+    [
+     116,
+     39
+    ],
+    [
+     116,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 116,
+     "page": "84",
+     "text_layer": "In some I have found the large pulpy scale-insect (Coccus, sp.), of a dull green colour, which is commonly found adhering to the leaves of the ramarama (Myrtus bullata); also small caterpillars, grasshoppers, and coleoptera, and occasionally the small fruity seeds of Rubus australis and other native plants.",
+     "text": "In some I have found the large pulpy scale-insect (Coccus, sp.), of a dull green colour, which is commonly found adhering to the leaves of the ramarama (Myrtus bullata); also small caterpillars, grasshoppers, and coleoptera, and occasionally the small fruity seeds of Rubus australis and other native plants.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n115/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n115/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food9",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 116,
+   "page": "84",
+   "lines": [
+    [
+     116,
+     42
+    ],
+    [
+     117,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 116,
+     "page": "84",
+     "text_layer": "In our orchards and gardens it regales itself freely on",
+     "text": "In our orchards and gardens it regales itself freely on",
+     "differences": []
+    },
+    {
+     "leaf": 117,
+     "page": "85",
+     "text_layer": "plums, cherries, figs, gooseberries, and other soft fruits; but it far more than compensates for this petty pilfering by the wholesale war it carries on against the various species of insects that affect our fruit-trees and vegetables.",
+     "text": "plums, cherries, figs, gooseberries, and other soft fruits; but it far more than compensates for this petty pilfering by the wholesale war it carries on against the various species of insects that affect our fruit-trees and vegetables.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n115/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n115/mode/1up",
+    "https://archive.org/details/historyofbirdsof00bull/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice9",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 117,
+   "page": "85",
+   "lines": [
+    [
+     117,
+     11
+    ],
+    [
+     117,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 117,
+     "page": "85",
+     "text_layer": "This bird emits a soft plaintive cry, repeated at short intervals; but on the wing, and especially when consorting in a flock, it utters a rapid twittering note.",
+     "text": "This bird emits a soft plaintive cry, repeated at short intervals; but on the wing, and especially when consorting in a flock, it utters a rapid twittering note.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n116/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n116/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 118,
+   "page": "86",
+   "lines": [
+    [
+     118,
+     1
+    ],
+    [
+     118,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "86",
+     "text_layer": "Mr. Potts informs me that, in Canterbury, this species begins nesting early in October. In one instance, within his own observation, the birds commenced incubation on October 16, the young were hatched on October 25, and left the nest on November 4.",
+     "text": "Mr. Potts informs me that, in Canterbury, this species begins nesting early in October. In one instance, within his own observation, the birds commenced incubation on October 16, the young were hatched on October 25, and left the nest on November 4.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n117/mode/1up"
+   ],
+   "by": "T. H. Potts, as Buller gives him",
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 118,
+   "page": "86",
+   "lines": [
+    [
+     118,
+     5
+    ],
+    [
+     118,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "86",
+     "text_layer": "The nest is a slight cup-shaped structure, with a rather large cavity for the size of the bird, and is generally found suspended by sidefastenings to hanging vines, or to the slender twigs of Leptospermum, Olearia, and other shrubs, and sometimes to the common fern (Pteris aquilina). 'The eggs are generally three in number (sometimes four), ovoido-conical in form, and of a beautiful uniform pale blue colour.",
+     "text": "The nest is a slight cup-shaped structure, with a rather large cavity for the size of the bird, and is generally found suspended by side-fastenings to hanging vines, or to the slender twigs of Leptospermum, Olearia, and other shrubs, and sometimes to the common fern (Pteris aquilina). The eggs are generally three in number (sometimes four), ovoido-conical in form, and of a beautiful uniform pale blue colour.",
+     "differences": [
+      {
+       "text_layer": "sidefastenings",
+       "scan": "side-fastenings"
+      },
+      {
+       "text_layer": "'The eggs",
+       "scan": "The eggs"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "number1",
+     "range4",
+     "habits1",
+     "name2",
+     "name4",
+     "range21",
+     "nest4",
+     "food6",
+     "food8",
+     "food9",
+     "voice9",
+     "nest7",
+     "nest10"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 112,
+   "parts": [
+    "Rusty-sided Warbler, Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 112,
+   "parts": [
+    "N. Z. Inst. vol. 11. p. 16 (1870)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 112,
+   "parts": [
+    [
+     "Bill dark brown;",
+     "mandible, °5."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 112,
+   "parts": [
+    [
+     "The following is",
+     "membrane yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 112,
+   "parts": [
+    [
+     "But Archdeacon Stock,",
+     "the Blight-bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 112,
+   "parts": [
+    [
+     "THE story of",
+     "years past"
+    ],
+    {
+     "leaf": 113,
+     "p": [
+      "been a fruitful",
+      "natural history."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 113,
+   "parts": [
+    [
+     "Whether it came",
+     "conjecture *."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 113,
+   "parts": [
+    [
+     "The history of",
+     "and suggestive."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 113,
+   "parts": [
+    [
+     "In the early",
+     "from Wellington."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 113,
+   "parts": [
+    [
+     "The native mailman",
+     "other land."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 113,
+   "parts": [
+    [
+     "Simultaneously with this",
+     "noisy twitter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 113,
+   "parts": [
+    [
+     "In the early morning,",
+     "rapid twittering."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 113,
+   "parts": [
+    [
+     "When the flock",
+     "fraternity together."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 113,
+   "parts": [
+    [
+     "The number of",
+     "one time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 113,
+   "parts": [
+    [
+     "During the two",
+     "native habitat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 113,
+   "parts": [
+    [
+     "While exploring there,",
+     "with blight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 113,
+   "parts": [
+    [
+     "He therefore thought",
+     "country.” —Trans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 113,
+   "parts": [
+    "Inst. 1870, vol. iii. p. 79."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 113,
+   "parts": [
+    "M",
+    {
+     "leaf": 114,
+     "p": [
+      "the North Island;",
+      "than before."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 114,
+   "parts": [
+    [
+     "Since the year",
+     "advance northwards."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 114,
+   "parts": [
+    [
+     "On his journey",
+     "year, 1861."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 114,
+   "parts": [
+    [
+     "Captain Hutton reports",
+     "this island.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 114,
+   "parts": [
+    [
+     "That they have",
+     "the ship."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 114,
+   "parts": [
+    [
+     "I arrived in",
+     "the same.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 114,
+   "parts": [
+    [
+     "Mr. Seed, the",
+     "same point."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 114,
+   "parts": [
+    [
+     "When on an official",
+     "the gallery."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 114,
+   "parts": [
+    [
+     "Mr. Seed could",
+     "New Zealand."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 114,
+   "parts": [
+    [
+     "This tendency of",
+     "from Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range12",
+   "leaf": 114,
+   "parts": [
+    [
+     "Now let us ascertain",
+     "South Island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range13",
+   "leaf": 114,
+   "parts": [
+    [
+     "The skin was",
+     "them before.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 115,
+   "parts": [
+    [
+     "On a visit to",
+     "and shrubberies."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range14",
+   "leaf": 115,
+   "parts": [
+    [
+     "The results of",
+     "had come."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 115,
+   "parts": [
+    [
+     "On every hand",
+     "insect pests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 115,
+   "parts": [
+    [
+     "About the middle",
+     "passage northward."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 115,
+   "parts": [
+    [
+     "I first observed",
+     "occasionally resting."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 115,
+   "parts": [
+    [
+     "But that this",
+     "of passage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 115,
+   "parts": [
+    [
+     "Mr. Stack observed",
+     "the town."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range15",
+   "leaf": 115,
+   "parts": [
+    [
+     "At this season",
+     "further north."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range16",
+   "leaf": 115,
+   "parts": [
+    [
+     "In the following",
+     "every year."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range17",
+   "leaf": 115,
+   "parts": [
+    [
+     "Mr. Buchanan, of",
+     "further north."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 115,
+   "parts": [
+    [
+     "Howell says that",
+     "smaller flocks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 115,
+   "parts": [
+    [
+     "On my way back",
+     "New-Zealand birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 115,
+   "parts": [
+    [
+     "At Campbell Town",
+     "the season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range18",
+   "leaf": 115,
+   "parts": [
+    [
+     "They appear to",
+     "be scarce.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits8",
+   "leaf": 115,
+   "parts": [
+    [
+     "Mr. James P.",
+     "than ever."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 115,
+   "parts": [
+    [
+     "I confess I do",
+     "of the M 2"
+    ],
+    {
+     "leaf": 116,
+     "p": [
+      "bird itself, may",
+      "the bush."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 116,
+   "parts": [
+    [
+     "In the selection",
+     "its young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 116,
+   "parts": [
+    [
+     "In the summer",
+     "the sea-shore."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range19",
+   "leaf": 116,
+   "parts": [
+    [
+     "To the philosophical",
+     "recorded it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range20",
+   "leaf": 116,
+   "parts": [
+    [
+     "A notice thereof",
+     "considerable interest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 116,
+   "parts": [
+    [
+     "It is also called",
+     "periodical occurrence."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits9",
+   "leaf": 116,
+   "parts": [
+    [
+     "I have frequently",
+     "much interest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 116,
+   "parts": [
+    [
+     "I have opened",
+     "their larve."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 117,
+   "parts": [
+    [
+     "It feeds on that",
+     "insectivorous bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 117,
+   "parts": [
+    [
+     "Surely, m return",
+     "and cherish!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 117,
+   "parts": [
+    [
+     "During the breeding-season",
+     "his partner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice10",
+   "leaf": 117,
+   "parts": [
+    [
+     "This song is",
+     "much softer."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 117,
+   "parts": [
+    [
+     "If shot at and",
+     "has passed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 117,
+   "parts": [
+    [
+     "Frequent attempts have",
+     "many weeks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits10",
+   "leaf": 117,
+   "parts": [
+    [
+     "They were interesting",
+     "the quills."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 117,
+   "parts": [
+    [
+     "The birds were",
+     "their food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits11",
+   "leaf": 117,
+   "parts": [
+    [
+     "On the first",
+     "completely bare!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 118,
+   "parts": [
+    [
+     "Mr. Potts informs",
+     "in October."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 118,
+   "parts": [
+    "In the North Island the breeding-season is somewhat later."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 118,
+   "parts": [
+    [
+     "As late as the",
+     "fresh eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 118,
+   "parts": [
+    [
+     "Nests of this",
+     "are composed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 118,
+   "parts": [
+    [
+     "Of three specimens",
+     "long horse-hair."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 118,
+   "parts": [
+    [
+     "A specimen which",
+     "soft feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 118,
+   "parts": [
+    [
+     "Sometimes the nest",
+     "dry grass."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "number1",
+  "range4",
+  "habits1",
+  "name2",
+  "name4",
+  "range21",
+  "nest4",
+  "food6",
+  "food8",
+  "food9",
+  "voice9",
+  "nest7",
+  "nest10"
+ ]
+}

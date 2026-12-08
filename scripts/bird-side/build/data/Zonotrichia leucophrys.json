@@ -1,0 +1,507 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Zonotrichia leucophrys",
+ "common": "White-Crowned Sparrow",
+ "card": {
+  "id": 246,
+  "common": "White-Crowned Sparrow",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 25,
+  "egg_limit": 5.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These sparrows like shrubby areas in many habitats, from tundra to desert.",
+  "power": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 495,
+   "page": "439",
+   "lines": [
+    [
+     495,
+     7
+    ],
+    [
+     495,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "439",
+     "text_layer": "Z. leuco'phrys. (Gr. Xeu/cos, leucos, white; 6(i>pvs, ophrus, eyebrow. Fig. 294.) AVhite- BUOWED Crown Sparrow.",
+     "text": "Z. leuco'phrys. (Gr. λευκός, leucos, white; ὀφρύς, ophrus, eyebrow. Fig. 294.) White-browed Crown Sparrow.",
+     "differences": [
+      {
+       "text_layer": "Xeu/cos",
+       "scan": "λευκός"
+      },
+      {
+       "text_layer": "6(i>pvs",
+       "scan": "ὀφρύς"
+      },
+      {
+       "text_layer": "AVhite- BUOWED",
+       "scan": "White-browed"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Z. leucophrys, “White-browed Crown Sparrow”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 495,
+   "page": "439",
+   "lines": [
+    [
+     495,
+     34
+    ],
+    [
+     495,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "439",
+     "text_layer": "N. Am., esj)ecially eastern and rather northerly; W. in the Rocky Mts., where mixed with intermedia; California; Greenland; Cape St. Lucas; S. in winter in Mexico.",
+     "text": "N. Am., especially eastern and rather northerly; W. in the Rocky Mts., where mixed with intermedia; California; Greenland; Cape St. Lucas; S. in winter in Mexico.",
+     "differences": [
+      {
+       "text_layer": "esj)ecially",
+       "scan": "especially"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 495,
+   "page": "439",
+   "lines": [
+    [
+     495,
+     36
+    ],
+    [
+     495,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "439",
+     "text_layer": "Not nearly so abundant in the U. S. as albicoUis, but common in many sections in winter and during migrations.",
+     "text": "Not nearly so abundant in the U. S. as albicollis, but common in many sections in winter and during migrations.",
+     "differences": [
+      {
+       "text_layer": "albicoUis",
+       "scan": "albicollis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 495,
+   "page": "439",
+   "lines": [
+    [
+     495,
+     37
+    ],
+    [
+     495,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "439",
+     "text_layer": "Breeds occasionally in northern New England, and plentifully in Labrador, where it is one of the commonest Sparrows; also, in the Rocky Mountains, and the Sierras Nevadas.",
+     "text": "Breeds occasionally in northern New England, and plentifully in Labrador, where it is one of the commonest Sparrows; also, in the Rocky Mountains, and the Sierras Nevadas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 495,
+   "page": "439",
+   "lines": [
+    [
+     495,
+     39
+    ],
+    [
+     495,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "439",
+     "text_layer": "Nesting same as tliat of alhicollis, and eggs indistinguishable.",
+     "text": "Nesting same as that of albicollis, and eggs indistinguishable.",
+     "differences": [
+      {
+       "text_layer": "tliat",
+       "scan": "that"
+      },
+      {
+       "text_layer": "alhicollis",
+       "scan": "albicollis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "crown",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 495,
+   "page": "439",
+   "lines": [
+    [
+     495,
+     8
+    ],
+    [
+     495,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "439",
+     "text_layer": "Adult $ 9: Crown pure white, enclosing on either side a broad black stripe that meets its fellow on forehead and descends lores to level tif evos, and bounded by another narrow black stripe that starts behind eye and curves around side of hind head, nearly meeting its fellow on nape; edge of under eyelid white. Or, we may say, crown black, enclosing a median white stripe and two lateral white stripes, all confluent on hind head.",
+     "text": "Adult ♂ ♀: Crown pure white, enclosing on either side a broad black stripe that meets its fellow on forehead and descends lores to level of eyes, and bounded by another narrow black stripe that starts behind eye and curves around side of hind head, nearly meeting its fellow on nape; edge of under eyelid white. Or, we may say, crown black, enclosing a median white stripe and two lateral white stripes, all confluent on hind head.",
+     "differences": [
+      {
+       "text_layer": "$ 9:",
+       "scan": "♂ ♀:"
+      },
+      {
+       "text_layer": "tif evos",
+       "scan": "of eyes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 495,
+   "page": "439",
+   "lines": [
+    [
+     495,
+     28
+    ],
+    [
+     495,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "439",
+     "text_layer": "Length G.25-7.00",
+     "text": "Length 6.25–7.00",
+     "differences": [
+      {
+       "text_layer": "G.25",
+       "scan": "6.25"
+      },
+      {
+       "text_layer": "6.25-7.00",
+       "scan": "6.25–7.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6.25–7.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.9–17.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 495,
+   "page": "439",
+   "lines": [
+    [
+     495,
+     28
+    ],
+    [
+     495,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 495,
+     "page": "439",
+     "text_layer": "extent 9.20-J0.20",
+     "text": "extent 9.20–10.20",
+     "differences": [
+      {
+       "text_layer": "J0.20",
+       "scan": "10.20"
+      },
+      {
+       "text_layer": "9.20-10.20",
+       "scan": "9.20–10.20"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "9.20–10.20",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "23.4–25.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "habitat1",
+     "nest1",
+     "crown",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 495,
+   "parts": [
+    "(Lat. intermedia, intermediate, in the middle.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 495,
+   "parts": [
+    [
+     "Rocky Mts. to",
+     "nee NuTT.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 495,
+   "parts": [
+    [
+     "Pacific coast Fio.",
+     "pard del."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 495,
+   "parts": [
+    "(Shep-",
+    {
+     "leaf": 496,
+     "p": [
+      "SYSTEMA TIC S",
+      "CouES, 1872."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 495,
+   "parts": [
+    [
+     "Length G.25-7.00; extent",
+     "— 9.50—3.10."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "habitat1",
+  "nest1",
+  "crown",
+  "len",
+  "ext"
+ ]
+}

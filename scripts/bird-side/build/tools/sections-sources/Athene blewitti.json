@@ -1,0 +1,26 @@
+{
+ "bird": "Athene blewitti",
+ "files": {
+  "sections/wikipedia/Forest_owlet.html": {
+   "url": "https://en.wikipedia.org/wiki/Forest_owlet",
+   "fetched": "2026-12-06T15:50:25Z",
+   "bytes": 182547,
+   "sha256": "0e5f92ed736890c24268227f10c65ed99de795d42619cca8db67491a591e4a7e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q62566317.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q62566317.json",
+   "fetched": "2026-12-05T05:24:34Z",
+   "bytes": 71411,
+   "sha256": "9411cb65c39cd624dbe0cad4148018ee28d57f947d03669f310da36336c36f18",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q62566317.html": {
+   "url": "https://www.wikidata.org/wiki/Q62566317",
+   "fetched": "2026-12-06T15:50:35Z",
+   "bytes": 293108,
+   "sha256": "7b52fe4e62b5c5e182794391c9e3c711a8cf99521f58b2d227aa5d9d63c7a8f2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,1032 @@
+{
+ "bird": "Ammodramus savannarum",
+ "slug": "grasshopper-sparrow",
+ "name": "Grasshopper Sparrow",
+ "sources": {
+  "wikipedia": "Grasshopper_sparrow",
+  "wikidata": "Q1588210"
+ },
+ "why": [
+  "The lead is the song: the article and the 1903 book both say the bird is named for a sound like a grasshopper’s, and the article writes the song out, so the page’s one block of Wikipedia’s words is spent there. The page has no picture: the packet names no figure of the book for it.",
+  "The article is rich in numbers, and they are drawn: the length against the spread wings, where Wikipedia and the 1903 book do not agree, and the share of males that came back to breed in four states, east against west. The second song and the bird’s restless moving stand under Behaviour and voice. The map is the 1903 book’s; the lines under it tell where the article says more."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A song like a grasshopper’s",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This sparrow has its name from the male’s main song: a series of short chips, then a high trill. The sound is like a grasshopper’s.",
+      "on": [
+       "wp:lead/p1/s7",
+       "wp:Primary_song/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Notes that open the main song",
+       "stat": {
+        "id": "notes",
+        "fig": "1–4",
+        "unit": "notes",
+        "as": "one to four introductory notes",
+        "on": [
+         "wp:Primary_song/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Kinds of song it sings",
+       "stat": {
+        "id": "types",
+        "fig": "2",
+        "unit": "types",
+        "as": "two distinct song types",
+        "on": [
+         "wp:lead/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "wp": {
+      "id": "songwords",
+      "wpq": "wp:Primary_song/p1/s1",
+      "from": "'tup zeeee'",
+      "to": "'tip tup zeee'"
+     },
+     "lead_in": "The main song, as Wikipedia writes it"
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book hears “a peculiar chirring note, like the stridulation of a grasshopper”. For it the writer named the bird’s group the “Grasshopper Sparrows”.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10–14",
+        "unit": "cm",
+        "as": "10–14 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "17.5",
+        "unit": "cm",
+        "as": "about 17.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "A 1903 book’s “extent”:",
+        "stat": {
+         "id": "span-book",
+         "number": "ext"
+        }
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "13.8–28.4",
+        "unit": "g",
+        "as": "13.8 to 28.4 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "of": "span-book",
+        "label": "“Extent” in a 1903 book",
+        "other": true
+       }
+      ],
+      "note": "Wikipedia’s wingspan and the 1903 book’s “extent” do not agree: the book’s figure is the larger."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male cannot be told from a female by its feathers. Grown birds are streaked above in white, black, grey and brown; the breast is light brown, the belly white, the tail short.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A white ring circles the eye in a light brown face. Down the middle of the dark brown crown runs a narrow light stripe.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "At the crook of the underwing, grown birds have feathers of bright yellow.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "A 1903 book, which also names the bird the Yellow-winged Sparrow, has the “edge of wing conspicuously yellow” in grown birds.",
+      "on": [
+       "yellow",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in open fields and prairie grassland. In the heart of its range it depends on large stretches of grassland, and there it keeps away from trees and shrubs.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It looks for prairie that is a patchwork: dead grass in clumps, or other plants, to hide its nest in, and barer ground, where it finds its food.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Where its range is wetter, it prefers fields burned every 2 to 3 years, which holds back trees and shrubs. It also seeks out land that bison or cattle graze moderately.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "A 1903 book found it “abundant in rank herbage of old fields”, yet seen less often than it would be if it did not “hide so persistently”.",
+      "on": [
+       "habitat5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s5",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p1/s5",
+        "from": "grasshoppers"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:lead/p1/s5",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It finds its food on barer ground: insects, grasshoppers above all, and also spiders and seeds.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The young in the nest are fed, above all, prey roughly 15 to 40 mm long. Small beetles, spiders and grasshoppers are chosen by preference.",
+      "on": [
+       "wp:Breeding/p5/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "typically lay between 4–5 eggs",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest",
+         "from": "eggs 4–5, sometimes only 3",
+         "to": "eggs 4–5, sometimes only 3"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "10–12",
+        "unit": "days",
+        "as": "10 to 12 days",
+        "on": [
+         "wp:Breeding/p5/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the nestlings fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "6–9",
+        "unit": "days",
+        "as": "6–9 days",
+        "on": [
+         "wp:Breeding/p5/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest in a couple of days. It sits on the ground, dome-shaped, with a small opening at the side, and is typically very well hidden among grasses and other plants.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: a nest of grasses, “rather large for the size of the bird, and often somewhat domed or arched over”.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are smooth, oval and cream-white, with reddish-brown speckles that crowd towards the larger end. The female sits on them.",
+      "on": [
+       "wp:Breeding/p5/s2",
+       "wp:Breeding/p5/s3",
+       "wp:Breeding/p5/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cow1",
+      "say": "Brown-headed cowbirds lay their eggs in other birds’ nests, and this sparrow is one of their common hosts. In the populations surveyed, cowbirds had laid in 2% to 65% of nests.",
+      "on": [
+       "wp:Breeding/p7/s1",
+       "wp:Breeding/p7/s5"
+      ]
+     },
+     "more": {
+      "id": "cow1b",
+      "say": "At least one young bird fledges from only 30% to 50% of nests.",
+      "on": [
+       "wp:Breeding/p9/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "This species moves around a lot. Besides migrating every year, single birds often move on between one breeding attempt and the next, or between breeding seasons.",
+      "on": [
+       "wp:lead/p1/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Adult males returning: Maryland",
+        "stat": {
+         "id": "back-md",
+         "fig": "70",
+         "unit": "%",
+         "as": "over 70%",
+         "on": [
+          "wp:Dispersal/p2/s4"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Adult males returning: California",
+        "stat": {
+         "id": "back-ca",
+         "fig": "20",
+         "unit": "%",
+         "as": "20%",
+         "on": [
+          "wp:Dispersal/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "Adult males returning: Montana",
+        "stat": {
+         "id": "back-mt",
+         "fig": "8.9",
+         "unit": "%",
+         "as": "8.9%",
+         "on": [
+          "wp:Dispersal/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "Adult males returning: Nebraska",
+        "stat": {
+         "id": "back-ne",
+         "fig": "0",
+         "unit": "%",
+         "as": "0%",
+         "on": [
+          "wp:Dispersal/p2/s5"
+         ]
+        }
+       }
+      ],
+      "note": "The share of adult males that came back to breed in a later year. It is far higher in the east of the breeding range."
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In spring a male picks a territory and defends it; after that a female joins him.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The other song is called the alternate, warble or sustained song. Males sing it in the breeding season, to form a bond with a mate and to keep it. It sounds more musical than the main song, and is usually sung from a fixed perch or in flight.",
+      "on": [
+       "wp:Alternate_song/p1/s1",
+       "wp:Alternate_song/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat4",
+       "from": "Eastern U. S. and southern Canada",
+       "to": "Eastern U. S. and southern Canada"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habitat4",
+       "from": "breeds throughout its range",
+       "to": "breeds throughout its range"
+      }
+     },
+     {
+      "area": [
+       "sub-caribbean",
+       "sub-central-america"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "habitat4",
+       "from": "extends in winter to some of the West India Islands",
+       "to": "Central America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat4",
+       "from": "W. to the Plains",
+       "to": "W. to the Plains"
+      },
+      "why": "a direction and a limit (“W. to”), and plains are no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat4",
+       "from": "resident in the Southern States",
+       "to": "resident in the Southern States"
+      },
+      "why": "a group of states that the map’s set does not have under that name; the United States is already filled, as “Breeds”"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States, Canada and the Caribbean are each filled whole, though the book says “Eastern”, “southern” and “some of”. The book writes of one form of the bird, passerinus.",
+    "on": [
+     "habitat4",
+     "H:s"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1903. Mexico, Central America and the Caribbean are winter lands there; the first line below has the bird breed in them too. The Andes, named in that line, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Central America and the Caribbean, in Mexico, in the United States and in the south of Canada. A small population lives in the Andes, in Ecuador and Colombia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Birds breeding over most of the eastern United States and in southern Canada fly up to several thousand kilometres each year, to winter in the Caribbean and by the Gulf of Mexico. Those of the Caribbean and Central America do not migrate, as far as is known.",
+      "on": [
+       "wp:Migration/p1/s2",
+       "wp:Migration/p1/s6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far individuals migrated, on average (roughly)",
+       "stat": {
+        "id": "mig1",
+        "fig": "2,500",
+        "unit": "km",
+        "as": "an average of ~2,500 km",
+        "on": [
+         "wp:Migration/p2/s3"
+        ]
+       },
+       "whose": "In roughly 30 days."
+      },
+      {
+       "kicker": "Travelled in one day of migration",
+       "stat": {
+        "id": "mig2",
+        "fig": "82",
+        "unit": "km",
+        "as": "about 82 km/day",
+        "on": [
+         "wp:Migration/p2/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An estimate for 2016 put the world’s grasshopper sparrows at around 31 million. Their numbers are falling steeply all over the range, even in the heart of the breeding range.",
+      "on": [
+       "wp:Current_status/p1/s1",
+       "wp:lead/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The leading cause is tied to lost habitat and to how land is managed: above all, grassland turned into intensive farmland, and shrubs and trees moving in.",
+      "on": [
+       "wp:Current_status/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Estimated fall in numbers, 1970 to 2014",
+       "stat": {
+        "id": "fall",
+        "fig": "68",
+        "unit": "%",
+        "as": "a 68% decrease",
+        "on": [
+         "wp:Current_status/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "fl1",
+      "say": "One subspecies, the Florida grasshopper sparrow, is highly endangered. In 2017 it was down to 15 breeding pairs, its lowest count ever; for 2022 a population of 120 was reported.",
+      "on": [
+       "wp:lead/p1/s10",
+       "wp:Current_status/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sparrows reared in captivity showed that this bird comes ready to learn two different songs, but must hear songs typical of its species to sing one that sounds normal.",
+      "on": [
+       "wp:Song_learning/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Even ants have been seen eating this sparrow’s eggs and nestlings. So have opossums, hogs, armadillos, skunks, rats and snakes.",
+      "on": [
+       "wp:Breeding/p9/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In the central United States these birds are quick to find newly opened habitat, and playing the song of their own species can draw them to a site.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Ray, an English parson and naturalist, described the bird in 1713 from a specimen taken in Jamaica. Hans Sloane described it again in 1725, with a picture. Both called it the “Savanna bird”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1789 Johann Friedrich Gmelin put it among the finches, as Fringilla savannarum. Today its genus is Ammodramus, shared with two more American sparrows.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book explains savannarum as Latin for “of savannas”. One of the English names it gives is Quail Sparrow; it finds in the bird “a curious resemblance to a miniature Quail”.",
+      "on": [
+       "H:s",
+       "quail"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On average it weighs 17 g.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the span of weights is shown; the page was at sixty statements"
+  },
+  {
+   "say": "A 1903 book gives the length as 4.80 to 5.25 inches, which is 12.2 to 13.3 cm.",
+   "on": [
+    "len"
+   ],
+   "why": "it lies inside Wikipedia’s span and adds nothing to it; told in the doubts"
+  },
+  {
+   "say": "Above the lores there is a patch of yellow to amber; the 1903 book has a yellow spot there and a buffy yellow line over the eye.",
+   "on": [
+    "wp:Description/p1/s4",
+    "yellow"
+   ],
+   "why": "“lores” would need explaining, and no source in hand explains the word"
+  },
+  {
+   "say": "A young bird moults into the grown bird’s feathers a few months after it fledges.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; Size and look has four tiles"
+  },
+  {
+   "say": "Now and then it turns up in fields of crops, and grassland that has been reclaimed it settles readily.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the page ran long; Habitat keeps what the bird needs"
+  },
+  {
+   "say": "Territories can lie in clusters, with wide stretches of fitting habitat left empty between them; why is not understood.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "an open question told in hard words; not for a child of ten"
+  },
+  {
+   "say": "Farther south a pair may raise 2 to 4 broods in a season; farther north the shorter summer leaves time for 1 or 2 attempts.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the second figure is counted in attempts, for which the generator has no unit, so the two cannot share a ruler; Nesting is full"
+  },
+  {
+   "say": "Pairs are socially monogamous, yet in Kansas 48.5% of nests held a young bird fathered outside the pair.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "needs more explaining than a line can carry for a child of ten"
+  },
+  {
+   "say": "One study saw helpers that were not the parents tend broods and feed the young.",
+   "on": [
+    "wp:Breeding/p5/s6"
+   ],
+   "why": "weighed as a fun fact; the sentence itself adds that this seems not to be widespread"
+  },
+  {
+   "say": "During the first few days after hatching it is mainly the mother who feeds the young; in the later half of their time in the nest both parents do.",
+   "on": [
+    "wp:Breeding/p5/s5"
+   ],
+   "why": "the page ran long; Nesting is full"
+  },
+  {
+   "say": "Cowbirds can harm a host by taking out eggs or nestlings or wrecking nests, yet they need not lower a nest’s chance of fledging young.",
+   "on": [
+    "wp:Breeding/p7/s2",
+    "wp:Breeding/p7/s3"
+   ],
+   "why": "said of cowbirds and their hosts in general; the page keeps the share of nests they lay in"
+  },
+  {
+   "say": "Predators are the reason the majority of nests fail; rain that floods the nest, trampling by livestock or people, and parents that give up are other causes.",
+   "on": [
+    "wp:Breeding/p9/s2",
+    "wp:Breeding/p9/s4"
+   ],
+   "why": "the page ran long; the share of nests that succeed is shown, and the predators stand among the fun facts"
+  },
+  {
+   "say": "In Florida, snakes that people brought in, pythons, boas and anacondas of nine kinds, may eat these sparrows at some stage of their growth.",
+   "on": [
+    "wp:Breeding/p10/s1"
+   ],
+   "why": "a hedged sentence (“may”) and a list of nine snakes; the fun fact on what eats the eggs is the surer one"
+  },
+  {
+   "say": "The yearly fall was about 2.59% from 1970 to 2014; a report of 2022 gives 2.13% a year over the long term and 3.48% a year more lately.",
+   "on": [
+    "wp:Current_status/p1/s2",
+    "wp:Current_status/p1/s3"
+   ],
+   "why": "on a ruler of shares, which ends at 100, the three bars would be too short to tell apart; the fall of 68% says it in one figure"
+  },
+  {
+   "say": "A wildlife service of the United States does not count the species among its birds of conservation concern for the whole country.",
+   "on": [
+    "wp:Current_status/p1/s5"
+   ],
+   "why": "one country’s list, and a listing that is not made; the sentence is named in status_read"
+  },
+  {
+   "say": "The Florida subspecies is classed as endangered by a body the sentence names only by four letters.",
+   "on": [
+    "wp:Current_status/p1/s6"
+   ],
+   "why": "a listing of one subspecies, not of the species; the page says “highly endangered” after the article’s opening and names this sentence in status_read"
+  },
+  {
+   "say": "Males usually go north in spring one or two weeks ahead of the females; tracking tags show that males stay where they breed from April until October.",
+   "on": [
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s2"
+   ],
+   "why": "the page ran long; Range keeps the two figures of the journey"
+  },
+  {
+   "say": "Birds of the West winter from Texas across to California, and farther south in Mexico’s northern and central grasslands; one form of Arizona and New Mexico migrates only in part.",
+   "on": [
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5"
+   ],
+   "why": "three forms with their Latin names; Range tells the eastern birds and those that stay"
+  },
+  {
+   "say": "In Oklahoma it is among the birds found dead most often after flying into windows, though it is rarely noticed there on migration.",
+   "on": [
+    "wp:Migration/p2/s8"
+   ],
+   "why": "weighed as a fun fact; a sad one, and three others were chosen"
+  },
+  {
+   "say": "In Maryland the average fledgling was caught again only 346 metres from its nest, 33 days after fledging; the farthest had gone 1.6 kilometres.",
+   "on": [
+    "wp:Dispersal/p1/s2",
+    "wp:Dispersal/p1/s3"
+   ],
+   "why": "the page ran long; the ruler of returning males tells the bird’s moving"
+  },
+  {
+   "say": "In north-eastern Kansas birds were found holding new territories, or nesting, as far as 8.9 km from where they had been earlier in the same season.",
+   "on": [
+    "wp:Dispersal/p2/s6",
+    "wp:Dispersal/p2/s7"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "At one site in Connecticut more than half of the adult males came back to breed.",
+   "on": [
+    "wp:Dispersal/p2/s4"
+   ],
+   "why": "the sentence writes the hedge as a sign (“>”), which the generator does not know as one; Maryland stands for the east on the ruler"
+  },
+  {
+   "say": "Because of its moves it has been called semi-nomadic: it uses fitting habitat wherever it turns up.",
+   "on": [
+    "wp:Dispersal/p2/s2"
+   ],
+   "why": "the page ran long; the first line of Behaviour says that it moves a lot"
+  },
+  {
+   "say": "The main song serves to defend a territory and to advertise; males use it mainly from the middle of April to the middle of August, and unpaired birds sing nothing else.",
+   "on": [
+    "wp:Primary_song/p1/s3",
+    "wp:Primary_song/p1/s4",
+    "wp:Primary_song/p1/s5"
+   ],
+   "why": "the page ran long; the lead has the song itself"
+  },
+  {
+   "say": "Birds sing from a stalk of grass or of another plant, a pole, a fence post or a low shrub.",
+   "on": [
+    "wp:Primary_song/p1/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A song is a run of short notes that lasts 5 to 15 seconds, and the whole run may come two to four times over.",
+   "on": [
+    "wp:Alternate_song/p1/s3"
+   ],
+   "why": "dropped after a reader’s doubt: the sentence says only “the song”, and by itself does not show that it means the second song"
+  },
+  {
+   "say": "Male and female each have a trill of their own, which the article writes out, and both sexes give a chip as an alarm.",
+   "on": [
+    "wp:Male_trill/p1/s1",
+    "wp:Female_trill/p1/s1",
+    "wp:Call/chip/p1/s1"
+   ],
+   "why": "a page shows one block of Wikipedia’s own words, and it is spent on the main song"
+  },
+  {
+   "say": "They can learn from recorded songs but lean towards songs like those of live tutors.",
+   "on": [
+    "wp:Song_learning/p1/s2"
+   ],
+   "why": "the fun fact on song learning says the main thing"
+  },
+  {
+   "say": "Twelve subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "a bare count; the forms themselves stand in a list of the article, which a page does not cite"
+  },
+  {
+   "say": "William Swainson set up the genus Ammodramus in 1827.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "Its names has three long lines already"
+  },
+  {
+   "say": "Heavy grazing with burning every year, fires kept out so that woody plants spread, and haying in the breeding season all harm it; winter grasslands in the Chihuahuan region are being lost too.",
+   "on": [
+    "wp:Habitat_management/p1/s2",
+    "wp:Habitat_management/p1/s3"
+   ],
+   "why": "the page ran long; Conservation keeps the leading cause"
+  },
+  {
+   "say": "A 1903 book calls the eggs crystal white, flecked with reddish-brown, and gives their size as 0.72 by 0.60.",
+   "on": [
+    "nest"
+   ],
+   "why": "the colours agree with the article’s line; the size has no unit in the passage"
+  },
+  {
+   "say": "A 1903 book has the bird resident in the Southern States and elsewhere a migrant and summer visitant.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "the words stand in the box “About this map” as a place that is not drawn; the article’s line says which birds migrate"
+  },
+  {
+   "say": "Wikidata says the bird is active by day, and has a range map image.",
+   "on": [
+    "wd:P9566",
+    "wd:P181"
+   ],
+   "why": "the first names its source only by an item number, and tells a child nothing new; the second names no source and is a file of someone else’s"
+  },
+  {
+   "say": "The game card prints a wingspan of 20 cm, the habitat grassland, and invertebrates and seeds as food.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "of the card only the nest is shown on a page"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: Wikipedia gives about 17.5 cm; the 1903 book’s “extent” is 8.00 to 8.50 inches, which is 20.3 to 21.6 cm, said of the form passerinus; the game card prints 20. The two sources cannot be ranked from what is in hand. Wikipedia’s figure stands on the face, the book’s right under it and on the ruler, and a line under the ruler says they do not agree. The row is named by the book’s own word, “extent”, because the passage does not say what it measures; in this book it is the measure across the spread wings.",
+  "The length: Wikipedia gives 10 to 14 cm; the 1903 book’s 4.80 to 5.25 inches (12.2 to 13.3 cm) lies inside that span and is not shown.",
+  "The clutch: Wikipedia has typically 4 to 5 eggs, the 1903 book “4–5, sometimes only 3”. They agree; both are shown.",
+  "The book’s account is of one form, which its heading names passerinus; every passage carries that mark, and the box behind an “i” says so. The page tells the book’s facts as the book’s. The line under the map’s legend names the form.",
+  "The map, the United States and Canada: the book’s “Eastern U. S. and southern Canada” fills the main part of the United States and Canada, each whole, as the first layout’s maps do for like words of the same book. “Breeds” rests on the book’s words that it breeds throughout its range.",
+  "The map, the winter lands: the book’s words are that the bird “extends in winter to” some of the West India Islands, Mexico, and even Central America. The page reads this as a list of lands where the bird is in winter, not as a limit. The Caribbean is filled whole though the book says “some of”; “Central America” is the set’s area of that name, which holds Mexico, and the book names Mexico beside it.",
+  "The map, not drawn: “W. to the Plains” is a limit. “The Southern States” is not drawn: the map’s set has a region called “South (United States of America)”, but not under the book’s name, and its edges need not be those the book meant in 1903; the first layout left “the Middle and Northern States” undrawn in the same way (the Bobolink). So the map shows no land as “All year”, though the book has the bird resident in the South.",
+  "The map against the article: the article has the bird breed in Mexico, Central America and the Caribbean, and has the birds of the Caribbean and Central America stay all year; on the map these are the book’s winter lands. The generator does not let a sentence paint over a fill of the book’s, so the difference is told in the line under the map. No place of the map rests on Wikipedia: Colombia and Ecuador hold a small cut-off population, which the rule does not fill; Texas and California are named as ends of one form’s winter range, Arizona and New Mexico in parts for another form, all inside the book’s fill; Florida stands only in a subspecies’ name; Jamaica is where the first specimen came from.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says Least Concern too and names no year. Three more sentences use the word endangered, of the Florida subspecies (twice) and of the small population in the Andes; each is named in status_read. The listing of the Florida subspecies is not set beside the status as a second line: it is a listing of one subspecies, by a body the sentence names only by letters, not of the species.",
+  "The songs: the opening of the article counts two song types, and the page shows that figure; farther down the article also describes a trill of the male, a trill of the female and a chip call. The page does not try to settle how these are counted.",
+  "The name: the article says the bird is named for its song; the 1903 book’s writer says he gave the name “Grasshopper Sparrows” to the bird’s subgeneric group for its chirring note. The page tells both.",
+  "The journey: the article writes the day’s travel as “km/day”, a unit the generator does not have; the figure is shown in km under a name that says “in one day”, and the box behind its “i” keeps the article’s own writing. The 30 days stand in a small line under the 2,500 km and not as a figure: the generator takes the “over” before them for the hedge “more than”.",
+  "The sentence on why nests fail can be read two ways (most nests fail, and predators are why; or, of the nests that fail, most are lost to predators). It is not on the page; the share of nests that succeed is.",
+  "First described: the sentences give Ray, 1713, and Gmelin’s name of 1789; the article’s box credits the name to Gmelin, 1789. The page tells the sentences.",
+  "The picture: the book’s heading points to a figure (“Fig. 272”), but the packet names no figure for this bird, so the page has none.",
+  "Food pictures: the pair of the cricket picture and the word “grasshoppers” is new and waits for the reader of pictures; “insects” under the beetle and “seeds” under the grain were read before.",
+  "Not used from Wikidata: the range map image (no source, and a file of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "After the first round of second readings two lines were mended. The line on the second song lost the song’s length (5 to 15 seconds): its sentence says only “the song”, and a reader could not tell from it which song is meant; the fact stands among the candidates. The line under the map’s legend lost a sentence saying that Central America is drawn with Mexico: the legend names the area only as Central America. On the map that area does hold Mexico, which the book names beside it.",
+  "Length: 60 statements and about 1,270 words on the face, above the guide’s aim; the map with its legend and its lines, three rows of figures and two rulers take a large share. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Current_status/p1/s5",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Current_status/p1/s6",
+   "why": "a listing of one subspecies, the Florida grasshopper sparrow, by a body the sentence names only by letters; not a Red List status of the species"
+  },
+  {
+   "on": "wp:lead/p1/s10",
+   "why": "calls one subspecies, the Florida grasshopper sparrow, highly endangered; names no list and no year, and does not speak of the species"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p1/s2",
+   "why": "calls a small population in the Andes endangered; names no list and no year, and does not speak of the species as a whole"
+  }
+ ]
+}

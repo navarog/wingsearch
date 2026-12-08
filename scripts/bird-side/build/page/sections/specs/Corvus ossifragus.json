@@ -1,0 +1,702 @@
+{
+ "bird": "Corvus ossifragus",
+ "slug": "fish-crow",
+ "name": "Fish Crow",
+ "sources": {
+  "wikipedia": "Fish_crow",
+  "wikidata": "Q1420315"
+ },
+ "why": [
+  "The lead is the voice: the article says that eye alone seldom tells this crow from the American crow and that the voice differs most, and the 1903 book says in its few words that the voice is different. The birders’ trick with the question stands there, its ending as a block of Wikipedia’s.",
+  "The book’s account is short and the page has no picture, so the numbers are drawn: the length against the spread wings, and the weights of the two sexes with Wikidata’s weight at birth. The book’s range of 1903 stands in lines beside today’s; the map is filled from sentences alone, because the book gives ends of a range and names no area can take."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Told by its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "By eye, a fish crow is extremely hard to tell from an American crow, and people often get it wrong. What sets it apart most is its voice.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book, setting it beside the common crow: decidedly smaller, the voice different, the habits not the same.",
+      "on": [
+       "voice1",
+       "nest1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "“Caw caw” is the call an American crow gives most often. A fish crow’s commonest call is “nyuh unh” instead, a nasal sound.",
+      "on": [
+       "wp:Description/p4/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "People have also written the fish crow’s call as “ark-ark-ark”, through the nose, or as a begging “waw-waw”.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Where the two crows share their range, birders often tell them apart with a memory trick: ask the bird whether it is an American crow.",
+      "on": [
+       "wp:Description/p4/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "trick",
+      "wpq": "wp:Description/p4/s4",
+      "from": "If he says 'no'",
+      "to": "he is a fish crow"
+     },
+     "lead_in": "The answer, as Wikipedia writes it"
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "36–40",
+         "unit": "cm",
+         "as": "36–40 centimetres",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "others": [
+          {
+           "id": "len-book",
+           "number": "len"
+          }
+         ]
+        }
+       },
+       {
+        "label": "Its wings spread, about",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "90",
+         "unit": "cm",
+         "as": "90 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Adult males, on average",
+        "stat": {
+         "id": "wt-m",
+         "fig": "280–320",
+         "unit": "g",
+         "as": "280–320 grams",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Adult females, on average",
+        "stat": {
+         "id": "wt-f",
+         "fig": "247–293",
+         "unit": "g",
+         "as": "247–293 grams",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Weight at birth, by Wikidata",
+        "other": true,
+        "stat": {
+         "id": "wt-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "The first two rows are Wikipedia’s figures; the third is Wikidata’s."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Next to an American crow it is the smaller bird, with smoother, silkier feathers and usually a somewhat slimmer bill.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Bill and feet tend to be more slender, and the upper bill may end in a small, sharp hook.",
+      "on": [
+       "wp:Description/p3/s3",
+       "wp:Description/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Above, its black feathers shine blue or blue-green; below, the black is tinted more greenish. Its eyes are dark brown.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The fish crow is linked with wetlands. It is a regular on beaches and marshes of the coast, at lakes and marshes inland, along rivers and their banks, and on the land right next to all of these.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book sums the bird up in three words: common, maritime (of the sea) and piscivorous (fish-eating).",
+      "on": [
+       "maritime"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "crabs"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "shrimps"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "grains"
+       }
+      }
+     ],
+     "tiles_note": "The three words are Wikipedia’s. Fish, which the same sentence names, has no picture here."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an omnivore. Fish are on its list: stranded ones, and live ones if the moment favours catching them. So are small crustaceans and other invertebrates (animals without a backbone).",
+      "on": [
+       "wp:Diet/p1/s2",
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Peanuts, grains and fruits from many trees are eaten too, as are small reptiles, birds’ eggs and nestlings and, where there are any, people’s scraps.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "The ground and shallow water are where it mainly takes its food.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "Usually, four or five eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "Eggs usually 4 or 5",
+         "to": "Eggs usually 4 or 5"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It usually builds its nest high in a tree. Often other fish crows’ nests stand in trees nearby, making up small, loose colonies.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The birds are not strictly colonial, yet nests can stand within 100 yards of one another, above all where trees to nest in are scarce, as in marshes.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Where the nest goes depends on the trees there are: near the top of an evergreen, a deciduous tree, a palm or a mangrove.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "Every time they try to breed, fish crows build a fresh nest.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale blue-green with olive-brown blotches.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book says nest and eggs cannot be told for certain from the common crow’s, though they average smaller, and that the eggs are laid from February through May.",
+      "on": [
+       "nest1",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it calls, a fish crow tends to hunch up and fluff out the feathers of its throat.",
+      "on": [
+       "wp:Description/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It differs from the American crow in more than size: fish crows, for one thing, look as if they had shorter legs when they walk.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States is filled whole, though the sentence has the bird only on the eastern seaboard and along the Gulf of Mexico. Canada is filled whole too; the sentence puts its breeding birds there along Lake Ontario.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "United States"
+     }
+    },
+    {
+     "area": "CAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Canada"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from two sentences of Wikipedia’s, each land whole. The Bahamas, where a line below has the bird as a vagrant, are not drawn. Nothing is filled from the 1903 book named below.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "From Maine down to Key West it lives along the east coast of the United States, and then westward on the Gulf of Mexico’s northern shore.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The Bahamas have it on record as a vagrant, with populations on islands such as Abaco and Grand Bahama.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is found quite some way inland too, along many river systems. From the early 1900s on, it has widened its range by following rivers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Canada is new ground: fish crows have moved in quickly since 2012, and populations breed along Lake Ontario.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book gave its range as the South Atlantic and Gulf States, from Louisiana to southern New England, and called it rare or casual beyond Long Island.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "By the 1903 book it stayed all year from New Jersey southward, and was in the lower Hudson and Connecticut valleys in summer only.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It appears to stand up to West Nile virus somewhat better than the American crow does.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Survival rate reported, fish crows",
+       "stat": {
+        "id": "surv",
+        "fig": "45",
+        "unit": "%",
+        "as": "up to 45%",
+        "on": [
+         "wp:Conservation/p1/s2"
+        ],
+        "q": "up to"
+       },
+       "whose": "For American crows the rate reported is near zero."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A fish crow pair has been reported bringing up a young blue jay over several weeks.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Fish crows are known to rob herons’ nests, and to nest inside heron colonies as well.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It plucks food out of shallow water with its feet, hovering as it does so.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Names and relatives",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The scientific name is Latin. Corvus means “raven”; ossifragus means “bone-breaker”, from frangere, “to break”, and os or ossis, “bone”.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s2",
+       "wp:Taxonomy_and_etymology/p1/s3",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book adds that as a noun the Latin word also meant the ossifrage, osprey or sea-eagle: the Fish Hawk.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Alexander Wilson, a Scottish ornithologist, gave the bird its scientific name in 1812, in volume five of his American Ornithology.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The English name is Wilson’s as well: he put it down to the crow’s diet from the water, which local fishermen had described to him.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book lists the bird as the Southeastern Fish Crow.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam5",
+      "say": "DNA suggests its nearest relatives are the Jamaican crow and the Hispaniolan palm crow.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "One more call, a single one, is written “cahrrr”.",
+   "on": [
+    "wp:Description/p4/s5"
+   ],
+   "why": "the lead writes out three calls already; a fourth adds little"
+  },
+  {
+   "say": "The differences often show only when the two crows stand next to each other, or call.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the first line of the lead says as much"
+  },
+  {
+   "say": "The article calls it a medium-large bird.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the two rulers give the size in numbers"
+  },
+  {
+   "say": "Wilson set it apart from the “great seaside crow” of John Bartram by its small size.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s5"
+   ],
+   "why": "the sentence is hard to follow (which crow is small beside which), and no source in hand says what Bartram’s crow was"
+  },
+  {
+   "say": "With the Jamaican crow and the Hispaniolan palm crow it makes up one branch of the crows, a Nearctic clade; how it stands to the other crows is poorly understood so far.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p2/s1"
+   ],
+   "why": "“clade” and “Nearctic” are hard words for a child of ten; the line on its nearest relatives keeps the gist"
+  },
+  {
+   "say": "The Sinaloa crow and the Tamaulipas crow, once counted among its subspecies, are species of their own today.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p2/s2"
+   ],
+   "why": "needs “subspecies” explained; cut when the page passed 60 statements"
+  },
+  {
+   "say": "Along many river systems it is found quite some way inland.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "stood under Habitat as a line of its own; it is now the first half of the Range’s line on the rivers, which rests on the same sentence"
+  },
+  {
+   "say": "A 1903 book gives the eggs’ average size as 1.45 × 1.05, with no unit.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a measure without a unit (the book’s habit is inches); the page shows the clutch and the months of laying"
+  },
+  {
+   "say": "Wikidata gives an adult male 299.9 g and an adult female 270.2 g.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "each lies inside the span the article gives for its sex; the ruler shows the article’s spans, and two more statements would take the page past 60"
+  },
+  {
+   "say": "The game card prints a wingspan of 91 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "a page shows only the nest from the card; the article’s figure, about 90 cm, is on the ruler"
+  },
+  {
+   "say": "Fruits could have a picture of cherries, small reptiles one of a snake.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "both would be stand-ins, and each word under a picture is one of the few of Wikipedia’s the page may show; they are named in the second line of Food"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives 36–40 cm, the 1903 book 14.00–16.00 inches, which is 35.6–40.6 cm. They agree; the article’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: the article writes the hedge before a figure in inches and puts the metric figure in brackets after it, so the words the figure is read in (“90 cm”) cannot hold the hedge. The hedge is kept in the row’s name (“Its wings spread, about”), which the second reader holds against the sentence. The card prints 91.",
+  "The weights: the article gives a span for each sex and calls it an average adult weight; the rows are named “on average” for that. Wikidata’s adult figures (male 299.9 g, female 270.2 g, from a paper on avian body sizes) lie inside the spans and are not shown. Wikidata’s third mass, 14.1 g, is marked “birth weight”; it is shown as a row of the same ruler, named as Wikidata’s, in Wikidata’s own word (for a bird it must mean the weight at hatching, which the item does not say).",
+  "The clutch: the article and the 1903 book both say usually four or five. Both are shown.",
+  "The range then and now: the 1903 book ends the range at southern New England and calls the bird rare or casual beyond Long Island; the article has it north to Maine, inland by way of the rivers (from the early 1900s on) and in Canada since 2012. Both stand in the Range, each named for its source.",
+  "The Bahamas: one sentence calls the bird a vagrant there and in the same breath speaks of populations on two islands. The small line says both, as the sentence does. The land is not filled (a hedge), and the line under the map says so.",
+  "The map, the book: by the rule of names nothing of the book’s is filled. “Louisiana to southern New England” gives the two ends of a stretch, “resident from New Jersey southward” a limit with a direction, “beyond Long Island” a place where the bird is rare or casual, the valleys are rivers’ (the Connecticut meant is the river’s valley, not the state, which is an area of the set), and “South Atlantic and Gulf States” is no area’s name. A first spec listed all five in “About this map” as named and not drawn. The guide gives a bird whose book names no land of the set no `map`, and the checker refuses a box “About this map” that speaks of a book where no book fills a place; the builder took the list out after the first proof run. The lines rng3 and rng3b tell the book’s range. Louisiana and New Jersey are areas of the set and lie inside what the article’s sentence fills.",
+  "The map, Wikipedia: the main part of the United States as “Lives” (clause “part”: the sentence says its eastern seaboard) and Canada as “Lives” (clause “named”: the sentence says the crows have spread into Canada, and adds where the breeding birds are). Each is filled whole by the rule of the named lands, which is far more land than the bird has: the line under the legend says so. Canada is drawn as “Lives” and not as “Breeds”, so that the map does not seem to say the bird breeds in Canada alone. Not added: Maine (an end of the range, inside the fill), the Bahamas (a vagrant), Key West, Lake Ontario and the Gulf of Mexico (no areas of the set).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its section Conservation has two sentences, both on West Nile virus.",
+  "West Nile virus: the sentence with the figure does not itself name the virus; the one before it does. The figure’s name says only what its sentence says, and the line above it names the virus.",
+  "The name ossifragus: the article and the 1903 book agree on the Latin (bone-breaking; os, frangere). Only the book says the word was also the name of the osprey or sea-eagle; it is told as the book’s.",
+  "The lead: the voice is taken as what the bird is known for, because the article says the eye seldom tells it from the American crow. The fish in its name stands under Food, Habitat and the names.",
+  "“Behaviour” has two tiles only: what else the bird does (the hovering, the raids on herons’ nests, the blue jay) reads better as fun facts.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 60 statements and about 1,100 words on the face, above the guide’s aim; the map with its legend and its lines, and two rulers, take many of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

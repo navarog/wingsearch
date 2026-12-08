@@ -1,0 +1,940 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sylvia borin",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This warbler is plain to look at: brown above, dull white below. Its song is rich and tuneful, like that of its closest relative, the blackcap.",
+   "key_sha256": "9cc4e1acc095bba9386eefc461bf0e10782718c9286a0563e6fd72c9230869b7",
+   "note": "The grounds say \"brown upperparts and […]\" and \"rich melodic song […]\"; the line restates both.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has no marks that set it apart, so it can be mistaken for a number of other warblers without streaks.",
+   "key_sha256": "d5e9806bd213abb228f8584af0984a0d578b60e21f7ebc2b87ac1cd1e40a9ada",
+   "note": "The grounds say \"lack of distinguishing features … can be confused […]\"; the line restates this plainly.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male usually sings from thick cover: a rich, musical warble, usually in bursts a few seconds long, though sometimes for longer.",
+   "key_sha256": "b1846f9fb116d7489be51a13ec0b1d0305ccefd45fea31e78519a673e8a9b924",
+   "note": "Both hedges are kept: \"usually delivered by […]\" and \"usually delivered in […]\".",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 14 cm",
+   "key_sha256": "3035e665d50856ea02b112a980b18155e4f944044b919be60f6d23d20fb9fd22",
+   "note": "The grounds say \"The garden warbler […]\"; the number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "wing",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of one wing: 7.6–8.4 cm",
+   "key_sha256": "7974053a8d6bdeaca198071cbe9151cd474c99a0c4e9aa115abee22441886ec6",
+   "note": "The grounds give \"a 7.6–8.4 […]\", which is the length of the wing, not the wingspan; the label matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: usually 16–22 g",
+   "key_sha256": "4afbe51f839f290c30474559e1129cb6b67dd4c99b0f5eae36d54b92cb8d730b",
+   "note": "The grounds say \"The weight is […]\"; the line's \"usually\" keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "fat",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Getting ready to migrate: up to 35.5 g",
+   "key_sha256": "0b52a35c2523d3b5058174d19c809d1feb7200e39dcb17b10c8116324ffb30b4",
+   "note": "The grounds say \"can be up […]\"; the line has the same figure and the same \"up to\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name misleads. This warbler is no garden bird, and it rarely settles in gardens.",
+   "key_sha256": "3a1bd028bd6224e61f3cb6fa7066fee501a688fc44243b11373fbc662595fd24",
+   "note": "The grounds say \"Despite its name […]\" and \"gardens are rarely occupied\"; the line restates both.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open places with thick bushes, such as thickets and the edges of woods. It prefers shady spots with undergrowth, and woods beside a river or a reed bed.",
+   "key_sha256": "7f5a4801846c0982c1c237e5cd1a50eaef317a96ef3642f87930897ad497c8fb",
+   "note": "The grounds say \"open areas with […]\" and \"Shady areas and […]\". The line joins shade and undergrowth into one phrase, a harmless simplification.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other Sylvia warbler of Europe breeds so far north or so high up. It manages because it can live among birch, alder and willow.",
+   "key_sha256": "a3f0ee6e30cb6f230fbd42b923f841179914e5919095114944a5c147a7a03d5c",
+   "note": "The grounds say \"A tolerance of […]\"; the line restates this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it breeds it eats mainly insects, and also other small creatures without backbones, such as spiders.",
+   "key_sha256": "1bc3a60fd77d02aba0fb47644db4abedd86e49193086ef58f52d10161822271f",
+   "note": "The ground says it 'feeds mainly on […]'. The line keeps 'mainly' and the example of spiders.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After nesting it switches to a diet of fruit, a change controlled by its genes. It still eats insects while it fattens up before migrating: fruit and insects together add weight faster than either alone.",
+   "key_sha256": "c709d02c928c3960ae515a7143bec62a80e83ce6f0c932008179e8ebe79546ca",
+   "note": "The ground has 'genetically controlled switch […]' and 'gain weight more […]'. The line says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes soft fruit best, berries among them. For birds getting ready to migrate, figs are especially important.",
+   "key_sha256": "618e11959b45cf913c19cf037481842c65b24f63ad4027678d23dfdf8306ffe5",
+   "note": "The ground says 'Berries and other […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "7bee3c92a991c776e38fdc31aab5c457c67af0035ca567034f59cd191f483111",
+   "note": "The ground says 'typically four or […]'. The line's 'usually 4–5 eggs' keeps both the hedge and the span.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 11–12 days",
+   "key_sha256": "e3facd3e9f08a29203e637b0da5d7896a26edf57571fbc0b50af52228278c3e2",
+   "note": "The ground says 'incubated for 11 […]'. The line matches the number and the unit.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days in the nest: about 10 days",
+   "key_sha256": "9bb92147cf67d579877353f5de3b46c70cf966bae07c1dcbdb45bf475fcb8d9a",
+   "note": "The ground says they 'fledge about […]… leaving the nest', which supports about 10 days in the nest. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: usually whitish or buff, blotched with brown, purple and grey. A clutch can be as small as two eggs or as big as six.",
+   "key_sha256": "3c1c67ab8058875183db61af09d13986c1582a30c72cc4ff6d940b66ac6ccc88",
+   "note": "The ground has 'usually whitish or […]' and 'range two to six'. The line matches, including the hedge.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Twigs, moss and dry grass make the cup of the nest; its soft lining is hair or finer bits of plants. It is hidden among plants, normally 0.3 to 1.2 metres above the ground.",
+   "key_sha256": "cde3c29ea516849b6196f03ddefae04e412e731d9dec5f371f154080a382f056",
+   "note": "The grounds have 'cup of dry […]', 'concealed in vegetation' and 'normally between 0.3 […]'. The line matches all three, keeping 'normally'.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it generally in low brambles, shrubs and ferns, sometimes among peas or in a garden’s gooseberry bushes.",
+   "key_sha256": "f2e53dc1fac6087b60272eb8790df3b1cc8a95dc44d333eb8b09f7540e2ec4ca",
+   "note": "Saunders' 1899 Manual says the nest 'is generally placed in low brambles, shrubs and ferns; sometimes among peas or in gooseberry-bushes in a garden'. The book, the year and the hedges ('generally', 'sometimes') are right; the line's 'it' should be read as the nest.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "par1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, though only the female does so at night. The chicks hatch naked, with eyes closed, and both parents feed them.",
+   "key_sha256": "dbe9af338aa768db619a03cc547e2f9ead3b25a51ed045fe598aa293a4b9ad6e",
+   "note": "The grounds have 'incubated… by both adults […]' and 'hatching naked and […]'. The line matches both.",
+   "rests_on": [
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A garden warbler’s territory never overlaps a blackcap’s, though both birds live alike in the same woods: the two are aggressive to each other.",
+   "key_sha256": "12ac7e6b8d5cfbf6611969ff3827d5b3b78f591e79686d7a92cfb1364c9b0980",
+   "note": "Grounds: \"identical habits in […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To an 1899 book it seemed unable to bear a rival: often scarce where the Blackcap abounds, and common where that bird is scarce.",
+   "key_sha256": "409c8f82d2d7823a10e94cfdbc2baeb9f1be02471ce98ae9d88a5105332535cf",
+   "note": "Grounds: \"it appears to be intolerant of rivalry, for it is often scarce in those districts where the Blackcap abounds, and common where that bird is scarce\" (Saunders, 1899). The hedges \"appears\" and \"often\" are kept as \"seemed\" and \"often\", and the source and year are right.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call heard most often is “kek-kek”, a sharp sound. An alarmed bird repeats it fast.",
+   "key_sha256": "8114f053eea0b61595d7df2f7c5007b63b361acd0f775e5a5bffd03bb1c7a2de",
+   "note": "Grounds: \"The most frequent call ... is a sharp […].\" The line matches.",
+   "rests_on": [
+    "wp:Voice/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "call1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the alarm note as a harsh “teck”, like two small pebbles knocked together.",
+   "key_sha256": "3ce5b42c8c042bd31ad85ca34fb1ff5676e9f7a5ce157ec611cc491bc9cd56b7",
+   "note": "Grounds: \"the alarm-note being a harsh teck, resembling the sound made by knocking two small pebbles together\" (Saunders, 1899). The line matches.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "mig1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Sahara is crossed by night. In the daytime the birds rest in suitable shade, without moving and without feeding.",
+   "key_sha256": "aaeb95e952b274b832b830e7624120777b42b169648f52778e96f92ee9fd5122",
+   "note": "Grounds: \"they fly at […]\". The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "England, the main part of Spain, the main part of Norway, Finland and Russia in Europe are each filled whole, though the book means a part of each. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "73c619fa6255b797fdf86183cf65fcbbe4780e9cfb73dcbda065fda9b8e0108b",
+   "note": "The book says \"greater part of England\", \"common in Southern Spain\" and \"south of 70° N. in Norway and about 65° N. in Finland and Russia ... found breeding\", so each area is meant only in part, as the line says. The places named but not drawn stand in the map's list.",
+   "rests_on": [
+    "voice1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range covers most of Europe and runs east across temperate Asia as far as Siberia’s Yenisei River.",
+   "key_sha256": "c0d4a9242bbbbaf6ee01bcb3dd2ba91de4cc586f08acb6122d38200d0902f855",
+   "note": "Grounds: \"breeds in most […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To an 1899 book its range seemed to end in the east at the Caspian and the Ural Mountains, though possibly it might reach Omsk in Siberia.",
+   "key_sha256": "dee96a841b6c4ac3a94af49765c408050111615402108d3215ad5663a271aa39",
+   "note": "Grounds: \"Eastward its range appears to be bounded by the Caspian and the Ural Mountains; but possibly it may extend as far as Omsk\" (Saunders, 1899). The hedges are kept.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every garden warbler migrates. Winter is spent in Africa south of the Sahara, and South Africa is the farthest south they go.",
+   "key_sha256": "f1111536a8c4cef3e4280ffb0db20f7996b767cf6148db3f3b7bf67a7e347b15",
+   "note": "Grounds: \"All populations are […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimated 17 to 31 million pairs breed in Europe. With the birds that breed in Asia, there are from 54 million to 124 million garden warblers in all.",
+   "key_sha256": "2be08c45c2112bbe2fbebb83dc3781ab1d5da0001dc5eff250f482c9f9b2a757",
+   "note": "Grounds: \"population in Europe […]\" and \"Allowing for birds […]\". The figures and the hedge \"estimated\" are kept.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "pred1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Domestic cats and Eurasian sparrowhawks are the main hunters of this warbler.",
+   "key_sha256": "cb9a11a9fd1c5962af7a78c8fbd2ebeb19a6c92a9d5cf2162cc12ef6b77fe0b5",
+   "note": "The grounds say \"The main predators […].\" Changing the order loses nothing.",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "pred1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A brood parasite, the common cuckoo, has the garden warbler among its hosts. The blackcap is used far less, because it often rejects the cuckoo’s eggs.",
+   "key_sha256": "606242acc7e27df1fb37a3e6f8debb7e70da28064a8d1a1c98587f2abf3bb044",
+   "note": "The grounds say the garden warbler […]\". They say the blackcap has […]\", and the line keeps \"often\".",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s4",
+    "wp:Predators_and_parasites/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A typical life: 2 years",
+   "key_sha256": "fb45065ac170b98034e532d6c198d9bb5a10baa38cc7b0ea242bd66058f66ed7",
+   "note": "The grounds say \"The typical lifespan […].\"",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "captive",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest in captivity: up to 24 years",
+   "key_sha256": "908d103cb4f7777fa3c75af5d591b17c5f9872027954db86562e3490a164f563",
+   "note": "The grounds say \"Much greater ages […].\" The line keeps the hedge \"up to\" and the captive setting.",
+   "rests_on": [
+    "wp:Breeding/p5/s5"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its journey a garden warbler can burn more than body fat. It can also use up to 19% of the muscles of its breast and legs, and 39% of its gut.",
+   "key_sha256": "875759661d3782fd65e2a8839db4e58fc5e373ee084859e1c6cc84cd7c4b2c75",
+   "note": "The grounds say they \"can metabolise […]\". The figures, \"up to\" and \"can\" are all kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male builds several simple “cock’s nests” and shows them to his mate. Only rarely does she finish one; usually she starts afresh.",
+   "key_sha256": "2d686cd02bdf6341e2470a033b78dd19a1fb0285403960e67619633ce656a191",
+   "note": "The grounds say \"a number of […]\". The line matches this.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Aristotle held that a garden warbler in the end turned into a blackcap. It stands in his book History of Animals.",
+   "key_sha256": "f7158d8067af1907a75221b99a2b34e7f558ac4e68802f3d8b25f25a3868baff",
+   "note": "The grounds say \"In his History […].\"",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Italian it is the beccafico, “fig pecker”; a Portuguese name for it, felosa-das-figueiras, means “fig-tree warbler”. Both come from its taste for figs.",
+   "key_sha256": "ac55aab09508f4ca60f8e037545f8d7812a8fc017059c022cd906c628cefad6c",
+   "note": "The grounds say \"This predilection gives […])\", and the sentence before stresses figs. \"Taste for figs\" is a fair plain reading.",
+   "rests_on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Borin, the second half of its scientific name, comes from what the bird was called around Genoa in Italy. That name goes back to bos, Latin for ox: this warbler was thought to keep company with oxen.",
+   "key_sha256": "1b55368e559c1fa2dab884e15c7a0bf7ba5e70518ee0b760ca9b9bd2505d0526",
+   "note": "The grounds say \"The specific borin […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Old names for it include haychat, strawsmear and small straw; such names often come from what it builds its nest of. The commonest English folk name was “pettychaps”.",
+   "key_sha256": "2157b4a382d7e251eabb19e8c4434632e54039157ab93ba1e17fe355c3847396",
+   "note": "The grounds say \"strawsmear, small straw […]'\". The line keeps \"often\".",
+   "rests_on": [
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a word of Wikipedia’s; “berries” is an 1899 book’s word.",
+   "key_sha256": "bb81f760907794302f66648a0a303ac2f00b7cf1d8a8bd83e22d07722a365c18",
+   "note": "The page shows “insects” from Wikipedia (“feeds mainly on insects”) with a beetle picture that the reader judged a stand-in. “Berries” is Saunders 1899 (“peas, fruit of all kinds and berries, are largely consumed”).",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “only a wanderer to the Færoes”, and the map does not draw it: the book calls the bird only a wanderer there.",
+   "key_sha256": "c5b7d84931148083486433278c5f32e8d18ebf4ed097fb23b40c28b488ccb8b0",
+   "note": "The book says “The Garden-Warbler is only a wanderer to the Færoes”. A straggler place is not filled.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “through Europe down to the shores of the Mediterranean”, and the map does not draw it: the book gives the continent with limits, by lines of latitude in the north and “down to” a sea in the south, and names lands of it where the bird is not known to breed.",
+   "key_sha256": "7165f82dd23be43b399fef7f02b0f58b296c031483c7366230f970287a461a64",
+   "note": "The book bounds Europe by “south of 70° N. in Norway and about 65° N. in Finland and Russia” and “down to the shores of the Mediterranean”. It names Sicily and Greece where the bird is “not known to breed”.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “is not known to breed in Sicily or Greece”, and the map does not draw it: the book says the bird is not known to breed in either.",
+   "key_sha256": "c3f62de155b079edabf1f02dcf693e1d164a953b7c3cb7a6abf017a1a1dcce54",
+   "note": "The book says “is not known to breed in Sicily or Greece”.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “yet it does so in Palestine”, and the map does not draw it: the book names it by itself, after ending the range in Europe at the shores of the Mediterranean and after two lands where the bird is not known to breed: a breeding place apart from the rest.",
+   "key_sha256": "e31612779c704f1af15e04c3e75d2c86bc51158c32498bcfd0d3679d7e5ca4be",
+   "note": "The book says “yet it does so in Palestine”, i.e. it breeds there. Palestine is named after the Mediterranean limit and after Sicily and Greece.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “passing through Asia Minor and Northern Africa, is found in winter down to Cape Colony”, and the map does not draw it: the first two are lands the book has it pass through on migration; the third is a limit (“down to”): how far south it is found in winter.",
+   "key_sha256": "260a4928e6be209812ee8f9ef642d83249229ba4e14c47a5a5286e90128c259a",
+   "note": "The book says “passing through Asia Minor and Northern Africa, is found in winter down to Cape Colony”. That is passage on migration and a southern limit.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “bounded by the Caspian and the Ural Mountains; but possibly it may extend as far as Omsk, on the Irtisch, in Siberia”, and the map does not draw it: limits to the east: a sea, a range of mountains, and a place in Siberia that the book gives only as possible (“possibly it may extend as far as”).",
+   "key_sha256": "f865f94720744f26f303aaaa19585e30b42a204cf7bd19473dfbbced74e3c057",
+   "note": "The book says “appears to be bounded by the Caspian and the Ural Mountains; but possibly it may extend as far as Omsk”. These are limits, the last one hedged.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Germany and Ireland, which sentences of Wikipedia’s add. Most of Europe is breeding ground, as the first line below says, yet only these lands are filled. Africa, where it spends the winter, is not drawn.",
+   "key_sha256": "0adb80431159df5918607b9f700341b77559747b85f2aabe48fa381ce2d1e820",
+   "note": "The map lists England, Spain, Norway, Finland and Russia from Saunders 1899, and Germany (“first eggs are […] southern Germany”) and Ireland (“in Ireland it […]”) from Wikipedia. The page line says “breeding range covers most of Europe”, and the map's extent of 72° N to 32° N leaves out sub-Saharan Africa.",
+   "rests_on": [
+    "voice1",
+    "nest2",
+    "nest2",
+    "wp:Breeding/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "One bird in Sweden reached an age of ten years plus two months.",
+   "key_sha256": "6f32b8e721731df2540ac70ec000b0cf435d01a0dc69c06219aae04cfd272449",
+   "note": "Wikipedia says “a bird in […]”.",
+   "rests_on": [
+    "wp:Breeding/p5/s4",
+    "wp:Breeding/p5/s5"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally distributed over the greater part of England”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e125548148bf523953d704743287956995bd2b31baa809feb79ac231a3820f86",
+   "note": "The book says “generally distributed over the greater part of England”, so the bird is found there and England can be listed under Lives. The book means only the greater part of England, which is no fault under the rule.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in Southern Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dd1b178716d39744996e5b7a883e164729f2a13e2576f4208ca60d6afd28b0bf",
+   "note": "The book says the bird is \"common in Southern Spain\", which means it is found there and fits \"Lives\". The book means only the south of Spain; under the rule that is no fault.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “south of 70° N. in Norway and about 65° N. in Finland and Russia, it is found breeding”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e2a5b8b69bb56fd1e5da785b6630619b26c3508ac2b085560e937726fc600a89",
+   "note": "The book says \"south of 70° N. in Norway … it is found breeding\", which names Norway as a breeding land. The latitude marks the part of Norway meant, not a mere limit; the book means only part of the area, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Finland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “south of 70° N. in Norway and about 65° N. in Finland and Russia, it is found breeding”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4df8fc038de379dbfaedfebd4e89affa136b5231c0d7aef7f1700410865ab7af",
+   "note": "The book says that \"about 65° N. in Finland … it is found breeding\", which names Finland as a breeding land. It means only the part south of about 65° N, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “south of 70° N. in Norway and about 65° N. in Finland and Russia, it is found breeding”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e3f096a9aa175ba5c90924518e236334e7b680ceea6fa3ea942f1e52ef12eb87",
+   "note": "The book says \"about 65° N. in … Russia, it is found breeding through Europe\", so it speaks of breeding in European Russia, south of about 65° N. It means only part of the area, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Germany”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a73e2d07368b5456fc0e94f53da15b52508b1059e25894c4669a1c101cf6085e",
+   "note": "\"The first eggs […]\" states that the bird nests in a part of Germany. This carries \"Breeds\" under the part clause.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2a04aefe58ff678368ae8f72983ab3b3393d3e99c6dcf5abca520d079ae6e157",
+   "note": "\"In Ireland it […]\" names Ireland, without a hedge, as a place where the bird stays. This carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c5c27b8a23766f81b9e0e9d43b4213b0b312eb707bd60e6ca5dcac0e65193e09",
+   "note": "The sentence says \"classed as least […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9cedf5cf0dd4b45c9da655d411727a25c2e9e662014e8de1d3f9880e68b60195",
+   "note": "The sentence says \"classified by the […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Plain feathers, a rich song",
+   "key_sha256": "41217ffa62d6d553dd7f350797bd7ac769e2c394a5f52f8d44e3339f8b674e94",
+   "note": "The grounds say \"It is a plain … warbler\" and \"The garden warbler's […]\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "2072878526451e91fa2939695d9203c7ee40942937542c3738c2f8de90a8aa46",
+   "note": "The figure under the label is Wikidata's \"wingspan: 22 centimetre\". \"Wings spread\" is a plain name for wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "bdb4cc18ba001e963c0a0283a582f5800c0df3e5a9619648413fc692f77a9608",
+   "note": "The 22 cm wingspan is given by Wikidata's item Q202478 ('wingspan: 22 centimetre'), so 'Wikidata's figure' is right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "a9a359bed3d4c37ec3d87fa089cbdb7f7c6310c676094fd1693b351ab812464e",
+   "note": "The sentence says 'The garden warbler […]', so the 14 cm is its length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One wing",
+   "key_sha256": "79eca171530b43cba3c97156a6bcd88790d2e7a5998219c828ed8d44308e12e3",
+   "note": "The 7.6–8.4 cm is the sentence's 'wing length', which is one wing, not the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both wings, spread",
+   "key_sha256": "f76565dfa1dd50be70391be414b23f2f73a5db1ccdfea6e1c2130b484dccf6dd",
+   "note": "The 22 cm is Wikidata's 'wingspan', which is both wings spread.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual weight",
+   "key_sha256": "38ffd473e3687def6a84caf95738b9398a1de85b2461c004c30019a9c4564b42",
+   "note": "The source says 'typically 16–22 g', and 'usual weight' keeps that hedge. The heavier pre-migration weights are left out, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "063c0586b4d5646d97f7f28a8cef40a57b651e254ae5565e5e1105968a3d4dec",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, which is a book of 1899, and it says 'Incubation lasts 13 days'.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', which the line introduces correctly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "e683fc9a55add3e7e8ffa5f39ac772e7e9842f86bff293737a512271b19a9675",
+   "note": "Under the title stand the IUCN status (Least Concern), population figures, predators and cuckoo parasitism, and lifespans (2 years typical, up to 24 years in captivity). 'Conservation and life span' claims nothing beyond these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Predators_and_parasites/p1/s1",
+    "wp:Predators_and_parasites/p1/s4",
+    "wp:Predators_and_parasites/p1/s5",
+    "wp:Breeding/p5/s4",
+    "wp:Breeding/p5/s5"
+   ]
+  },
+  {
+   "bird": "Sylvia borin",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Germany and Ireland, which sentences of Wikipedia’s add. Germany is filled whole, though its sentence speaks of the south of Germany. Most of Europe is breeding ground, as the first line below says, yet only these lands are filled. Africa, where it spends the winter, is not drawn.",
+   "key_sha256": "9fe9bf7145999487b631f09c630ac4afb77fe9ceabcfb67b166a577c2e20ab7a",
+   "note": "The map lists England, Spain, Norway, Finland and Russia from Saunders 1899. Germany ('late April in […]') and Ireland ('in Ireland it […]') come from Wikipedia sentences, so Germany filled whole on a southern-Germany sentence is correctly flagged. 'Breeds in most […]' carry the rest, and the picture stops at 32° N, so Africa is not drawn.",
+   "rests_on": [
+    "voice1",
+    "nest2",
+    "nest2",
+    "wp:Breeding/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

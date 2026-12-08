@@ -1,0 +1,95 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two centred lines. First line in capitals: 'THE COOT.' Second line: 'FÚLICA ÁTRA,' set in a capital F followed by small capitals (type style), with an acute accent on the U and on the first A of ATRA, then 'Linnæus.' in ordinary type with the ligature æ. Compared as 'Fúlica átra, Linnæus.'",
+   "words": "THE COOT. Fúlica átra, Linnæus."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The Coot is found upon most of the large ponds, lakes and sluggish rivers throughout the British Islands."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "As a rule it is resident, remaining throughout the winter even in the Hebrides and Orkneys; though chiefly a summer-visitor to the Shetlands."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The print has the ligature æ in 'Færoes', as in the words.",
+   "words": "This species is a tolerably regular visitor to the Færoes, and wanders to the south-west of Iceland, while a solitary example has even reached Greenland."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Not certain: the mark after 'Norway' is weakly printed; it looks like a comma with a short tail and could be taken for a full stop (the next word 'under' begins with a small letter). All else is clear: '70°' in old-style figures with a degree sign, then 'N.' and a semicolon. A small reddish speck under the n of 'nests' is a stain on the paper, not print.",
+   "words": "On the coast of Norway, under the influence of the Gulf Stream, the Coot has been found up to lat. 70° N.; while it nests in the southern districts of that country and of Sweden, as well as along the shores of the Baltic, as far as"
+  },
+  "nest2-2": {
+   "same": true,
+   "words": "St. Petersburg."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "Southward it is generally distributed over Europe down to the Mediterranean, where, owing to the arrival of migrants from the north, its numbers in winter are sometimes enormous."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "The line begins with 'throughout Africa ;' before 'in winter'; not compared.",
+   "words": "in winter, however, our bird visits the Azores, Madeira, and the Canaries, swarms upon the waters of North Africa and Egypt, and reaches the Blue Nile."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "A speck stands after 'far' in 'as far south' (a blemish, not a mark of punctuation), and the l of 'plains' is slightly blotted; read as given.",
+   "words": "Eastward it can be traced across temperate Asia to China and Japan, and it nests, sparingly, as far south as Kashmir and the plains of Northern India; while in the cold season multitudes are found on the lakes of Sind, as well as in Burma."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "The range of this species extends to Java; while its representative in North America differs chiefly in having a large amount of white on the under tail-coverts."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'foundations' is divided at the line end (founda-tions), counted as one word.",
+   "words": "The nests are strong and compact structures of dry flags, and are usually raised from six to twelve inches above the water on foundations of reeds or tufts of rushes, some of them being so firm as to support the weight of a man seated when up to the knees in water; they are, I believe, often utilized in Spain by the Marsh-Harrier."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "'7–10' has a dash longer than the hyphen of 'stone-colour' (an en rule), as in the words; the mark after 'brown' is a colon; the decimal point in 1·5 is a raised point.",
+   "words": "The eggs, 7–10 in number, are stone-colour, minutely speckled with dark brown: measurements 2 by 1·5 in."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The young, which are often hatched early in April, leave the nest after three or four days and follow their parents."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "In winter, when Coots are in large flocks, they protect themselves against birds of prey by throwing up water with their feet; while they are at all times remarkably wary, for which reason their company is much sought by water-fowl, as they give the alarm by day, when many of the latter are asleep."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "The flight of the Coot is powerful when fairly on the wing, the legs being stretched out behind like those of a Heron; while a wounded bird will scratch like a cat."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists of aquatic insects, worms, slugs, weeds and other vegetable substances."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The print has a long dash between 'white' and 'whence', and single curly quotation marks round 'Coot' only (Bald ‘Coot’), followed by a semicolon, as in the words.",
+   "words": "The adult has the beak of a pale flesh-colour; the naked patch on the forehead pure white—whence the name Bald ‘Coot’; irides crimson; plumage sooty-black below and dark slate-grey above, with a narrow white bar across the wing; legs, toes and webs dark green."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Old-style figures; the decimal point in 8·5 is a raised point.",
+   "words": "Length 15 in.; wing 8·5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 15 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "The decimal point in 8·5 is a raised point.",
+   "words": "wing 8·5 in."
+  }
+ }
+}

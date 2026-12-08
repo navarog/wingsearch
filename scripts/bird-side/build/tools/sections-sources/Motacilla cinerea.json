@@ -1,0 +1,26 @@
+{
+ "bird": "Motacilla cinerea",
+ "files": {
+  "sections/wikipedia/Grey_wagtail.html": {
+   "url": "https://en.wikipedia.org/wiki/Grey_wagtail",
+   "fetched": "2026-12-06T16:58:27Z",
+   "bytes": 211745,
+   "sha256": "df97343381bcc976713705a338fb57a296bf0848fa71f4362743d474e70983fb",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q201316.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q201316.json",
+   "fetched": "2026-12-05T05:24:54Z",
+   "bytes": 198498,
+   "sha256": "23e49d3464bf10a3955109dcfeca00448143b14256261a78606e67a1d91dc903",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q201316.html": {
+   "url": "https://www.wikidata.org/wiki/Q201316",
+   "fetched": "2026-12-06T16:58:53Z",
+   "bytes": 704980,
+   "sha256": "bdd72acfee205328d5021c35b1f571893231b5cf11ae3d677723c1273a74ea6d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

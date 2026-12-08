@@ -1,0 +1,944 @@
+{
+ "bird": "Anas platyrhynchos",
+ "slug": "mallard",
+ "name": "Mallard",
+ "sources": {
+  "wikipedia": "Mallard",
+  "wikidata": "Q25348"
+ },
+ "why": [
+  "The lead is the tame duck: the article makes the mallard the chief forebear of nearly every farm breed, and the 1903 book calls it the original of the barnyard duck. Both sources carry it, and a child knows the farm duck before the wild one.",
+  "The packet sets no picture, so the page opens with its lead alone. Where the sources give numbers they are drawn: length against spread wings, and the share of animal food of a male against that of a laying female. The map is the 1903 book’s for North America; Australia and New Zealand are added from sentences of the article. The Old World is not drawn: the book’s only word for it is a half of the globe, and the one sentence of the article that a statement may rest on names lands there only as the ends of the range. The line under the map says so."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The duck behind the farm duck",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Most breeds of tame duck come from this one wild bird. The mallard is their main ancestor.",
+      "on": [
+       "wp:lead/p4/s3",
+       "wp:Domestication/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book calls it the well-known original of the barnyard duck, and says it is kept tame nearly everywhere.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Ducks were first tamed in Southeast Asia, 4,000 years ago at the least. The Romans farmed them too, in Europe.",
+      "on": [
+       "wp:Domestication/p2/s5",
+       "wp:Domestication/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "50–65",
+        "unit": "cm",
+        "as": "50–65 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "81–98",
+        "unit": "cm",
+        "as": "81–98 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "0.7–1.6",
+        "unit": "kg",
+        "as": "0.7–1.6 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A breeding male cannot be mistaken: his head is a glossy bottle-green, and a white collar parts head and neck from a brown breast tinged with purple. His belly is pale grey.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is mostly mottled brown: each feather goes sharply from buff to a very dark brown. Most female dabbling ducks are coloured this way.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Male and female both have a patch on the wing called the speculum: purple-blue feathers that shimmer, edged with white. It stands out in flight and at rest, but the feathers are shed for a time in the yearly summer moult.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in wetlands of fresh water and of salt water: lakes, rivers, estuaries, small ponds and parks, and also shallow inlets and the sea where the coast is still in sight.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Depth of water it prefers",
+       "stat": {
+        "id": "depth",
+        "fig": "0.9",
+        "unit": "m",
+        "as": "less than 0.9 metres",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s3"
+        ],
+        "q": "under"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It adapts very easily. In towns it can live and even do well, and where it lives it is a common sight in city parks, on lakes and on ponds.",
+      "on": [
+       "wp:lead/p5/s2",
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both plants and animals, and is very flexible in what it chooses to eat. Most of what it eats seems to come from a long list: insects, crustaceans and other arthropods, gastropods, worms, the droppings of other birds, roots and tubers, and many kinds of seeds and other plant matter.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Animal food of males, breeding season",
+        "stat": {
+         "id": "animal-m",
+         "fig": "37.6",
+         "unit": "%",
+         "as": "37.6% animal matter",
+         "on": [
+          "wp:Feeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Animal food of laying females",
+        "other": true,
+        "stat": {
+         "id": "animal-f",
+         "fig": "71.9",
+         "unit": "%",
+         "as": "71.9% animal matter",
+         "on": [
+          "wp:Feeding/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Shares of the food eaten in the breeding season, as recorded. What was not animal matter was plant matter."
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its usual way of feeding is to dabble for plant food, or to graze.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "8–13",
+        "unit": "eggs",
+        "as": "8–13 creamy white to greenish-buff eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "usually 6–10",
+         "to": "usually 6–10"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "27–28",
+        "unit": "days",
+        "as": "27–28 days",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days from hatching to flying",
+       "stat": {
+        "id": "fledge",
+        "fig": "50–60",
+        "unit": "days",
+        "as": "50–60 days",
+        "on": [
+         "wp:Description/p4/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs have no spots; their colour runs from a creamy white to a greenish buff. The female lays one every second day.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is usually on the ground, hidden among plants, where the female’s speckled feathers make her hard to see.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: the nest is on the ground, of trash and feathers; the eggs are smooth, and yellowish-drab or some such dingy colour.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A duckling can swim from the moment it hatches. It keeps close to its mother, for warmth and protection, and to learn where and how to look for food.",
+      "on": [
+       "wp:Breeding/p3/s5",
+       "wp:Breeding/p3/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A noisy bird. The deep quack that people think of as the sound of a duck is the female’s.",
+      "on": [
+       "wp:Vocal_behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "She will often give a run of 2 to 10 quacks, loud at first and then softer and softer.",
+      "on": [
+       "wp:Vocal_behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "The male’s quack sounds much the same, but deeper and quieter.",
+      "on": [
+       "wp:Vocal_behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Outside the breeding season it is very sociable and gathers in large flocks, which are called “sordes”.",
+      "on": [
+       "wp:Feeding/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "Wild in abundance nearly throughout North America",
+       "to": "Wild in abundance nearly throughout North America"
+      }
+     },
+     {
+      "area": "USA",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "breeding in much of U. S.",
+       "to": "breeding in much of U. S."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Northern Hemisphere",
+       "to": "Northern Hemisphere"
+      },
+      "why": "the book gives a half of the globe here and names no land in it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "uncommon in New England, and not known to breed",
+       "to": "uncommon in New England, and not known to breed"
+      },
+      "why": "the book calls the bird uncommon there and says it is not known to breed"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole, though the book says “nearly throughout”. The United States is filled whole as “Breeds”, though the book says “much of” it; New England lies inside that fill, where the book did not know the bird to breed. The book’s “Northern Hemisphere” is not drawn.",
+    "on": [
+     "nest1",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AUS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Australia"
+     }
+    },
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Breeding/p4/s2",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America and the United States are filled from a book of 1903; Australia and New Zealand for sentences of Wikipedia’s, Australia whole though its sentence names the south-east and the south-west. Iceland, Morocco, Britain, Scandinavia, Japan, South Korea and Siberia, named in a line below, are not drawn, nor is any other land of Europe, Asia or Africa. Of the lands the bird was taken to, only Australia and New Zealand are drawn. No land is marked for the winter.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rngp",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The mallard is spread widely over both the northern and the southern half of the world, and lives in many climates, from subtropical regions up to the tundra of the Arctic.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book: wild in plenty over nearly all of North America, but uncommon in New England, where it was not known to breed.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngp",
+      "say": "Across the Palearctic its range reaches parts of Morocco, Iceland and the south of Greenland in the west, Britain and Scandinavia in the north, and goes on to Japan, South Korea and Siberia. In North America it runs from Mexico up to central and southern Alaska, and to the Hawaiian Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "In the north of its breeding range it is strongly migratory, and spends the winter farther south.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People have taken it to other lands as well: Argentina, Australia, Brazil, Colombia, Chile, the Falkland Islands, New Zealand, Peru, South Africa and Uruguay.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "It has stood on the Red List as least concern since 1998.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "There are very many mallards: over 17 million grown birds, by an estimate as of 2025. But their number is going down.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Unlike many waterfowl, the mallard has gained from the changes people have made to the world. In some regions it is now counted an invasive species.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "It is among the birds that waterfowl hunters shoot most often, because there are so many of it.",
+      "on": [
+       "wp:Hunting/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sleep with one eye open was first shown in mallards: one half of the brain stays aware and the other half sleeps. It is a way to avoid predators.",
+      "on": [
+       "wp:Predators_and_threats/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Mallards have something like a local accent. A study in England found city mallards in London much louder than country mallards in Cornwall.",
+      "on": [
+       "wp:Vocal_behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Out in the wild it has bred with over 40 other species; in captivity, with a further 20.",
+      "on": [
+       "wp:Taxonomy_and_evolutionary_history/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A 1903 book lists such crosses with the Pintail, the Shoveller, the Gadwall and other ducks, “and even with the Merganser!”",
+      "on": [
+       "cross"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Mallard” at first meant any wild drake, and is sometimes still used that way. The word is traced to Old French, to malart or mallart, “wild drake”, but its true origin is not clear.",
+      "on": [
+       "wp:Taxonomy_and_evolutionary_history/p2/s1",
+       "wp:Taxonomy_and_evolutionary_history/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book takes “mallard” to be the same word as “male”. Wikipedia’s article says that “masle” (male) has been proposed as one influence on the word.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy_and_evolutionary_history/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Linnaeus described it in 1758 and gave it two scientific names: Anas boschas and Anas platyrhynchos. Until 1906 Anas boschas was generally preferred; then platyrhynchos was found to stand on an earlier page, which gave it priority.",
+      "on": [
+       "wp:Taxonomy_and_evolutionary_history/p1/s1",
+       "wp:Taxonomy_and_evolutionary_history/p1/s2",
+       "wp:Taxonomy_and_evolutionary_history/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book heads its account “A. bos'cas”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book lists more names: Common Wild Duck, Stock Duck, “English” Duck, “French” Duck; Green-head for the male; Gray Duck and Gray Mallard for the female.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Only a few breeds, those of the Muscovy duck, do not come from the mallard.",
+   "on": [
+    "wp:Domestication/p2/s2"
+   ],
+   "why": "the lead says “most breeds”; the exception would need a second kind of duck explained"
+  },
+  {
+   "say": "The bill measures between 4.4 and 6.1 cm.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "a third row for the ruler of the size; the page stood at its limit of statements"
+  },
+  {
+   "say": "The male’s bill is yellowish-orange with a black tip; the 1903 book has it greenish-yellow, and the feet orange-red.",
+   "on": [
+    "wp:Description/p2/s3",
+    "male"
+   ],
+   "why": "left out for length; the small difference of the two sources is told in the doubts"
+  },
+  {
+   "say": "A 1903 book: the drake has a tuft of curly feathers on his tail, and in one of his moults he looks like the duck.",
+   "on": [
+    "size"
+   ],
+   "why": "the article tells of the curled tail feather and of the plain summer dress too; Size and look has its four tiles"
+  },
+  {
+   "say": "A new duckling is yellow on its face and underside; its back is black.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "Size and look has its four tiles"
+  },
+  {
+   "say": "Water deeper than a few metres is avoided; water with plants growing in it draws the bird.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the figure of the depth it prefers says the main thing"
+  },
+  {
+   "say": "As a rule plants are the larger part of its food, above all on autumn migration and in winter.",
+   "on": [
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "the page ran long; the ruler shows the shares in the breeding season"
+  },
+  {
+   "say": "A female that was not laying ate 37.0% animal matter, about what a male ate.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "a third row of the ruler; two rows show the contrast"
+  },
+  {
+   "say": "It is reported to eat fish, frogs and other amphibians as well, carcasses included.",
+   "on": [
+    "wp:Feeding/p2/s1"
+   ],
+   "why": "the page ran long; reports, not its usual food"
+  },
+  {
+   "say": "In 2017 a flock in Romania was watched hunting the fledglings of small migrant birds that came down on the water.",
+   "on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "one observation, and Food has its four tiles"
+  },
+  {
+   "say": "An egg is about 58 mm long and 32 mm wide.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "the 1903 book gives another measure, with no unit in its passage (see the doubts); neither is shown"
+  },
+  {
+   "say": "Females have also nested in tree hollows, in boathouses, on balconies and in roof gardens; the young may then find it hard to follow her to water.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "weighed for the fun facts; the three chosen are things no other page will say"
+  },
+  {
+   "say": "A hen with a brood does not usually put up with stray ducklings, and drives them off violently.",
+   "on": [
+    "wp:Breeding/p3/s7"
+   ],
+   "why": "harsh for a child’s page, and Nesting is full"
+  },
+  {
+   "say": "North of the equator mallards usually pair up in October and November; once the female has laid, the male leaves and joins other males.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; Behaviour keeps the voice and the flocks"
+  },
+  {
+   "say": "At take-off the wings give a faint whistle.",
+   "on": [
+    "wp:Vocal_behaviour/p2/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A female on eggs or with young quacks in a shorter way, which draws her young strongly; she hisses when nest or young are threatened.",
+   "on": [
+    "wp:Vocal_behaviour/p2/s1",
+    "wp:Vocal_behaviour/p2/s2",
+    "wp:Vocal_behaviour/p2/s4"
+   ],
+   "why": "the page ran long; the quack has two lines already"
+  },
+  {
+   "say": "In the breeding season both sexes can turn aggressive and charge at rivals; the males fight more.",
+   "on": [
+    "wp:Breeding/p5/s3",
+    "wp:Breeding/p5/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A mallard is adult at fourteen months; it lives three years on average, and can reach twenty.",
+   "on": [
+    "wp:Description/p4/s9"
+   ],
+   "why": "the article writes the ages in words, so they cannot stand as figures on a ruler; left out for length"
+  },
+  {
+   "say": "It breeds all over the temperate and subtropical parts of Eurasia, of North Africa and of North America.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the checker of the pages does not find that sentence in the pinned bytes as plain words (the reader of the article drops a pronunciation in brackets from it), so no statement may rest on it; no other sentence says where the bird breeds"
+  },
+  {
+   "say": "Its North American birds winter as far south as northern Mexico and the south of the United States; from September to May it also strays regularly into the Caribbean and Central America.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the page ran long; the line before it says that northern birds winter farther south"
+  },
+  {
+   "say": "New Zealand and Australia count it an invasive species; the Pacific black duck has it for a rival there.",
+   "on": [
+    "wp:Invasiveness/p2/s1"
+   ],
+   "why": "the page ran long; Conservation says that some regions count it invasive"
+  },
+  {
+   "say": "Feral mallards set free outside their native lands sometimes breed with the native waterfowl there, which makes problems.",
+   "on": [
+    "wp:Status_and_conservation/p2/s5"
+   ],
+   "why": "hybrids and gene pools are hard for a child of ten; the fun fact says with how many species it has bred"
+  },
+  {
+   "say": "Hunting might bring its numbers down at some times and in some places.",
+   "on": [
+    "wp:Hunting/p1/s3"
+   ],
+   "why": "the page ran long; the hunting has one line"
+  },
+  {
+   "say": "Of wild hunters, red foxes and the larger or faster birds of prey take the most grown mallards.",
+   "on": [
+    "wp:Predators_and_threats/p1/s2"
+   ],
+   "why": "the page ran long; no part for predators"
+  },
+  {
+   "say": "Hot summers with low water raise the risk of botulism, and an outbreak can kill many mallards at once.",
+   "on": [
+    "wp:Predators_and_threats/p3/s1",
+    "wp:Predators_and_threats/p3/s2"
+   ],
+   "why": "the page ran long; Conservation has its four tiles"
+  },
+  {
+   "say": "One mallard, if not more, was hit by an aircraft at cruising height, 6,400 m up.",
+   "on": [
+    "wp:Mallard–vehicle_collisions/p2/s1"
+   ],
+   "why": "weighed for the fun facts; a record of one bird"
+  },
+  {
+   "say": "In 2019, in Wisconsin, two common loons were seen bringing up a duckling of the mallard for some weeks.",
+   "on": [
+    "wp:Predators_and_threats/p2/s6"
+   ],
+   "why": "tells more of the loons than of the mallard"
+  },
+  {
+   "say": "A drake that reached Niue in 2018 was named Trevor, and called the loneliest duck in the world.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:In_culture/p3/s1"
+   ],
+   "why": "one bird, and a story about people"
+  },
+  {
+   "say": "It can cross with 63 other species.",
+   "on": [
+    "wp:Invasiveness/p1/s4"
+   ],
+   "why": "another count than the fun fact’s 40 and 20, from another sentence (see the doubts)"
+  },
+  {
+   "say": "Anas is Latin for “duck”; platyrhynchos comes from Ancient Greek and means “broad-billed”.",
+   "on": [
+    "wp:Taxonomy_and_evolutionary_history/p1/s4"
+   ],
+   "why": "Its names ran long; the bill is not shown as a figure either"
+  },
+  {
+   "say": "A 1903 book tells of an odd duck nearly as large as a goose, taken now and then on the Atlantic coast: part Mallard, and believed part Muscovy.",
+   "on": [
+    "range2"
+   ],
+   "why": "about a hybrid, not about the Mallard"
+  },
+  {
+   "say": "The mallard of Greenland is larger than those farther south, and its bill is smaller.",
+   "on": [
+    "wp:Description/p7/s2",
+    "wp:Description/p7/s4"
+   ],
+   "why": "needs two rules of biology explained"
+  },
+  {
+   "say": "A 1903 book: “Weight 2 or 3 pounds.”",
+   "on": [
+    "size"
+   ],
+   "why": "stands inside a passage that is no number of the data; the article’s weight in kilograms is shown"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article’s 50–65 cm stands on the face. The 1903 book’s 22.00–24.00 inches (55.9–61.0 cm) lies inside it and is behind the “i”.",
+  "The wingspan: the article’s 81–98 cm stands alone. The book’s extent of 32.00–36.00 inches (81.3–91.4 cm) and Wikidata’s 0.88 metre (its source: a paper on the flight speeds of birds) both lie inside it; the card prints 89. None of the three is shown beside it: the page stood at its limit of statements.",
+  "The weight: the article’s 0.7–1.6 kg is shown. The book’s “2 or 3 pounds” stands in a passage that is no number of the data; it is among the candidates.",
+  "The clutch: the article has 8–13, the 1903 book “usually 6–10”. Both are shown, the book’s under the article’s.",
+  "The eggs’ colour: from creamy white to a greenish buff in the article, yellowish-drab or some dingy colour in the 1903 book. Each is shown as its source’s.",
+  "The eggs’ size: the article gives about 58 mm by 32 mm; the book’s passage has “2.35 × 1.65” with no unit (its other measures on that page are inches, which would make a much wider egg than the article’s). Neither is shown: the book’s figure has no unit of its own, and a page may not show one of two that disagree without the other.",
+  "The word “mallard”: the 1903 book says outright that it is the same word as “male”; the article calls the true origin unclear and has “masle” as one proposed influence. Both are shown under Its names, each named as its source’s.",
+  "The older scientific name: the article spells it Anas boschas, the 1903 book A. bos'cas (with a mark of stress). Each spelling is shown as its source’s.",
+  "How many species it crosses with: one sentence of the article has over 40 in the wild and 20 more in captivity, another has 63 in all. The first is a fun fact; the second is among the candidates, not shown.",
+  "Wikidata’s “diel cycle: diurnality” is not shown, though the packet marks it as showable: its only reference is an item number (Q38715521) for which the pinned item page has no words, so the page could not say what the source is, and it may be one of the sites this page links and never copies. The range map image has no source and is a file of someone else’s.",
+  "The area of the range in the article (over 65,000,000, with the unit written as kilometres and square miles in brackets) is not shown: the unit as written is not one of area.",
+  "The map, from the book: North America is filled whole as “Lives” for “nearly throughout North America”; in the map’s set that continent holds Greenland, the Caribbean islands and Central America, where the article has the bird only as a stray between September and May. The United States is filled whole as “Breeds” for “breeding in much of U. S.”; New England lies inside it, where the book did not know the bird to breed. New England is listed as not drawn: the set has its six states and a wider “Northeast”, but no area of that name, and the reason given on the page is the book’s own (uncommon, not known to breed). “Northern Hemisphere” is not drawn, so the book puts nothing on the map outside North America. Not listed at all: “farther north” and “farther northeast” (directions with no land named) and the Atlantic coast of the passage on a hybrid duck.",
+  "The map, from Wikipedia: Australia (the sentence names its south-east and its south-west; clause “part”, filled whole) and New Zealand (named outright in the sentence on its nesting there; clause “named”) are filled as “Lives”. The legend quotes only the name “Australia”: the longer words would be a row of more than four of Wikipedia’s.",
+  "The map, the Old World: a first form filled Europe and Asia as “Breeds” for the word “Eurasia” in the article’s first sentence, and Morocco as “Lives”; a second reader read both true (round 601). The checker of the pages then refused every statement that rests on that first sentence: the reader of the article drops a pronunciation in brackets from it, and the sentence is not found in the pinned bytes as plain words. No other sentence names Europe or Asia as a place of the bird. The one that names lands there (Iceland, Morocco, Britain, Scandinavia, Siberia, Japan, South Korea) gives them as the ends of the range across the Palearctic; an end is filled only where it joins the other fills, and without Europe and Asia each would stand apart. So the Old World is not drawn at all, Morocco was taken out again, and the line under the map says so. A reader who looks only at the map sees too little of the range: the line on the Palearctic stands right under it.",
+  "Where it breeds: the only sentence that says so (the temperate and subtropical parts of three lands) is the article’s first, which no statement may rest on. The page says where the bird is found, from two other sentences, and says of no land but the book’s United States that it breeds there.",
+  "The map, not added: Iceland (an end of the range; only the sea lies between it and the filled Greenland, but it would be the single land drawn on that side and would look like the whole of the range there); Greenland, Alaska, Mexico and the Hawaiian Islands (inside the book’s fills already); the eight other lands of the sentence on introductions (named only as lands the bird was taken to, which the rule treats as cut-off populations); Niue (one stray drake); Romania, the United Kingdom, Florida, Wisconsin and the Primorsky Krai (named in passing).",
+  "The status: Wikidata’s least concern is of the Red List’s edition 2021.3. One sentence of the article says the bird has had that rating since 1998: shown beside it. The sentence of the opening states the same status and no year.",
+  "The lead: the tame duck is taken as what the bird is known for, since both sources say it. The quack and the drake’s green head, which a child may know better, stand under Behaviour and voice and under Size and look.",
+  "The food pictures: “insects” and “seeds” are pairs of picture and word that readers of pictures have already held. Gastropods, crustaceans and worms have no picture that was read, and are said in the line.",
+  "The food line: a first wording said “not at all choosy” and gave a part of the article’s list; a second reader doubted both (round 601). The line now keeps the article’s “very flexible” and gives the whole list, the droppings of other birds included; “gastropods” stays the article’s word, since the sources do not say which animals are meant.",
+  "The ruler of the food: the row of the males names the breeding season since a second reader doubted the row without it (round 601); the row of the laying females was read true as it stood, and the line under the ruler names the season for both.",
+  "The speculum: a first wording left out that the feathers are shed for a time in the summer moult; a second reader doubted it (round 601), and the line now says so. One sentence of the article calls the patch purple-blue for both sexes, another allows black, purple or blue; the page follows the first.",
+  "The first fun fact: the article adds that birds in general are thought to sleep so; the page says only that it was first shown in mallards.",
+  "Length: 58 statements and about 1,270 words on the face, above the guide’s aim; the map with its legend, the line under the legend and the line under the map takes some 200 of them, and the line on the range across the Palearctic is long because the map does not show that range. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p5/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

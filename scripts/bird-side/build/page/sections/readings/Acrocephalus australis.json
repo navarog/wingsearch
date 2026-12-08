@@ -1,0 +1,892 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is varied and loud. It is described as a sweet, tuneful warble that has rich, flute-like notes and also hard notes with a metallic sound.",
+   "key_sha256": "70a76573cb84ad33ccf9a2c45af11a2dadee07f210e71a0b23da311425be6f46",
+   "note": "The line matches \"sweet melodious warble […]\" and \"loud and varied\".",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After a gap of 3 to 5 seconds a pattern of sounds comes again, in varied combinations. Sets of such short sequences make up the song.",
+   "key_sha256": "cb9583eb0fbb2cbd2f939c762af5301a7bceef7b6f85099420b75cba406ebde0",
+   "note": "The line matches \"sets of short […]\".",
+   "rests_on": [
+    "wp:Song/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says its song is still louder and more melodious than that of any European bird of its genus but one.",
+   "key_sha256": "4d91aafbe816194eff185f545d60ded5bd7bb0ae4a53290c90f838836bc2c5ed",
+   "note": "The source is Gould's 1865 Handbook: \"a still louder and more melodious song than any of them [its European congeners], except the Calamoherpe turdoides\". That exception is one bird, so \"but one\" holds.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All through the breeding season males sing a great deal. One can be seen perched on the reeds as he sings, his front crown feathers raised and his throat feathers puffed out.",
+   "key_sha256": "0f84b9b3b110f705a737cc51c4d5ab0fdf0c0828b67b36a316ff13bff22578ee",
+   "note": "The line matches \"use song extensively […]\".",
+   "rests_on": [
+    "wp:Courtship_and_breeding_behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is believed that the song tells females and other males how fit a male is, and plays a part in setting up and defending a breeding territory.",
+   "key_sha256": "6ba807c0608d206ec831a3a3afb3aac0bb171912c4842fed35194f0a9dcdd0f2",
+   "note": "The line keeps the hedge \"is believed\". The grounds say \"advertise a male's […]\" and \"role in establishing […]\".",
+   "rests_on": [
+    "wp:Song/p1/s3",
+    "wp:Courtship_and_breeding_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 15–18 cm",
+   "key_sha256": "6434d0bbab9c7b807116c2b7f6771676edaf6c982af4b9e42a9dd4ceafeaa622",
+   "note": "\"appears long (15 […])\" gives the bird's length. Number, unit and span all match.",
+   "rests_on": [
+    "wp:Description_and_field_identification/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 17–23 mm",
+   "key_sha256": "51bf52b4d730e46a514e23c29b778810eacb6fbd4d5a31c9228dc2a943097fd9",
+   "note": "\"The beak is […])\" matches the figure.",
+   "rests_on": [
+    "wp:Description_and_field_identification/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: 51–71 mm",
+   "key_sha256": "650e8c7a73861fa7dd5b6e0283da0f945e5605cccab72e672ef7caf13cdc957c",
+   "note": "\"the tail measurers […]\" matches the figure.",
+   "rests_on": [
+    "wp:Description_and_field_identification/p1/s7"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks long, slim and plain. Its feathers are a drab brown that changes as they wear.",
+   "key_sha256": "26076c33a23003e079429089fd59db47b4368955d0c5078c13a33b629b1c360e",
+   "note": "The line matches \"appears long..., slender and plain […]\".",
+   "rests_on": [
+    "wp:Description_and_field_identification/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fresh feathers are russet brown from crown to back. Chin and throat are white; underparts and belly are a duller reddish brown than the back.",
+   "key_sha256": "ddd59801ae51d6bd46b095fd19e8dcd0a2b104eedf2600b398fe24dfea7fb902",
+   "note": "The line matches \"In fresh plumage... russet brown plumage […]\", \"white plumage... on the throat […]\" and \"underparts and belly […]\".",
+   "rests_on": [
+    "wp:Description_and_field_identification/p1/s6",
+    "wp:Description_and_field_identification/p1/s7"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in wetlands of many kinds, natural ones and ones made by people. Their water may be fresh, brackish or salt.",
+   "key_sha256": "0a360878600129885c44d67b090445499e32b562874f07b12e83ef186df21dc7",
+   "note": "The grounds say \"a wide range […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both in the breeding season and outside it, the bird frequents dense, upright plants such as reeds, reedmace and rushes.",
+   "key_sha256": "2ce6d9700358e98a05fbf52503d76093a65b6896aa1f1a73c52b867c1a5502e7",
+   "note": "The grounds say \"Dense vegetation with […]\". The line matches.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often seen perched sideways, halfway up a reed stem.",
+   "key_sha256": "a09015b99e2fb9be11893cdcd40e4f203fd233ba264e8e81c3246e69e6933b3c",
+   "note": "The grounds say \"often observed perched […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Occasionally it is seen in shrubland and riverside woods around bodies of water, where it can be watched looking for food.",
+   "key_sha256": "e83f428a43229c7e42b20e5b0f05f5094dd6a3176419a51d54e08fec512aa96a",
+   "note": "The grounds say \"occasionally observed in […]\". The line keeps the hedge, and \"riverside woods\" is a plain word for riparian woodlands.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "feed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects and spiders are its food, with molluscs and seeds occasionally. It looks for them in dense plants, mainly by itself and sometimes in a pair.",
+   "key_sha256": "7a0b4fcb0086ea90e1632d96cb4840424f85954af8ecd1d10cf14d220f64f511",
+   "note": "The grounds say \"forages mainly individually […]\". All the hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "efa23d935ee7866620f14db01a397a6ab017a0ff923de0d9d50905f6c15740de",
+   "note": "The grounds say \"clutch size is […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 13–15 days",
+   "key_sha256": "6f788202add9d73269359f4fa35ff614724d31f1e270e9bdd91f94fd85d6e47a",
+   "note": "The grounds say \"Incubation is carried […]\". The figure matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "n-nest",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A deep cup of plants, some dead and some fresh, makes the nest. It is usually held up by reed stems, fresh or dead, 30 to 200 cm above the ground or the water.",
+   "key_sha256": "7c933a2c228e3e25243503c3d8b51d8242cf9ee32c0b4c502890d913e0f7374d",
+   "note": "The grounds say \"a deep cup ... made from dead […]\". The line keeps \"usually\" and the span.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "n-nestb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has the nest hung from two or three reeds and made of the soft skins of reeds and of dried rushes.",
+   "key_sha256": "249637542e38d80aa8fd0e4566fba26e376ead6a74c5f104683dce535e166d0c",
+   "note": "The grounds are Gould's Handbook to the Birds of Australia, 1865: \"suspended from two or three reeds ... composed of the soft skins of reeds and dried rushes\". The book, the year and the content are right, and the line only leaves out the height.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "nestw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, across: 6.4–9 cm",
+   "key_sha256": "c997c5706f631b552cc191fd35b616823247e657da3f52e221482bbfd6cab531",
+   "note": "The grounds say \"6.4 – 9 cm diameter\" of the nest. The figure matches, and \"across\" means diameter.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "nesth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, in height: 7–18.5 cm",
+   "key_sha256": "7effd89dea49a2c462b66bf7409fcb53d48ee9eb8c332ab293a231475834181c",
+   "note": "The sentence gives the nest as \"7 – 18.5 cm height\", and the line gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "n-eggs",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book describes the eggs as greyish white, thickly marked all over with blotches of yellowish brown, umber brown and bluish grey.",
+   "key_sha256": "cd4cf2a3d6bfab503e363d5f8c7e7141f8619dafa4c7c47181923a3bab7abca6",
+   "note": "Gould's 1865 Handbook says \"of a greyish white, thickly marked all over with irregular blotches and markings of yellowish brown, umber brown, and bluish grey\". The line only leaves words out.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male and a female form a pair for one breeding season. Together they build the nest, the female doing more of the work, and feed the chicks.",
+   "key_sha256": "2d2bc68e008e3ca6a427f4473e783c485342059a05ab16f0aa366f5617e46a5b",
+   "note": "The grounds say \"socially monogamous seasonal […]\" and \"Both males and […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "pair1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the seasons that follow, the same two typically do not pair again.",
+   "key_sha256": "8a4557178fc82dfab4334c0f1b393d5244abedb7cf78b1a8ae5b962eb733bb18",
+   "note": "The grounds say \"The same male […]\", and the line keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "nestling",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks fed in nest: 10–13 days",
+   "key_sha256": "6561b8a111c6b46126d7e6312321003ad401ceaee6f70089be58a490d69f312d",
+   "note": "The grounds say chicks \"are fed ... in the nest […]\"; the figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "fledged",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fed until aged: over 28 days",
+   "key_sha256": "efc1b8da9044a602fabeff9d1a23e8375c5efd5228d5927f3d565cdb0c260b7d",
+   "note": "The grounds say parents feed fledglings \"until they are […]\", which matches \"over 28 days\".",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South-eastern Australia has its breeding season from October to December. That of southern Australia begins in September and likewise ends in December.",
+   "key_sha256": "b90ad7f61951f9b82b3810a36b3a2a7fc14181889c09023d8878a155e04d67d1",
+   "note": "The grounds say \"October to December […]\", as the line does.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "season1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it rather a late breeder, which scarcely ever begins before November.",
+   "key_sha256": "ebd8038b223c99d6c94ca1df7c650a895aa94cd43e71f1acaeb118b0d7c8c48e",
+   "note": "Gould's 1865 book says \"rather a late breeder, scarcely ever beginning this natural duty before the month of November\".",
+   "rests_on": [
+    "late"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "arrive",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males come first. From July to August on they arrive where they will breed, ahead of the females, and set up a breeding territory.",
+   "key_sha256": "ce1d1e7bc828ed75225bc584b82e7eb03b3e7979341c9a430efaf0ec37f25408",
+   "note": "The grounds say \"Males arrive at […]\" and arrive \"before females to […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Courtship_and_breeding_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "South Australia and New South Wales are filled whole, though the 1865 book speaks of the sides of their rivers and lagoons. Tasmania is filled with the rest of Australia for a word of Wikipedia’s, though the book says the bird does not live there. The rivers north of Liverpool Plains that the book names are not drawn.",
+   "key_sha256": "d657e521eb55a618353cf498cff7f318017294060fd1dd52d313b93b769d177a",
+   "note": "The parts about South Australia, New South Wales (\"sedgy sides of rivers and lagoons\") and the undrawn rivers north of Liverpool Plains match the grounds. But the grounds show only \"Lives: Australia\" on a picture cut at 41° S; they do not show that Tasmania is filled, so \"Tasmania is filled\" is not plainly carried.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other bird of the genus Acrocephalus is native to Australia. Papua New Guinea, and islands near it, are other places where this one has been observed.",
+   "key_sha256": "5ed0ee3ef7fd3fbcd7ed84af498cb665a5806cf88b29e200d43c9ce600f592f5",
+   "note": "The grounds say it 'is the only […]' and 'has also been […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates with the seasons. It goes to the south-west and south-east of Australia to breed, and spends the winter throughout the east and north of the country.",
+   "key_sha256": "9149daeed101f8d7ff4900a99bdf61b049f0b20c8eb9b10cf3935ec7a5207773",
+   "note": "The grounds say it 'migrates seasonally' and 'migrates to Southwest […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it strictly migratory in South Australia and New South Wales, where it arrived in September and left again before winter began.",
+   "key_sha256": "ebfecdcf16f636744c70541b4156cb329f561c58a180c3d4008553a67c4d44de",
+   "note": "Gould's Handbook, 1865, says it is in 'South Australia and New South Wales' and that 'in all these localities it is strictly migratory, arriving in September, and departing again before the commencement of winter'. The line leaves out the rivers north of Liverpool Plains, which is not a fault.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird can be harmed by losing the places that suit it: when waters, or the reeds growing round them, are drained, cleared or burnt.",
+   "key_sha256": "6f3e60a60ffbea6f9f996947be1893d00ce110ae3c830d9893cd65840cd1134a",
+   "note": "The grounds say it is 'vulnerable to […]'.",
+   "rests_on": [
+    "wp:Threats_and_human_interaction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Climate change is shifting the dates on which migratory birds of south-east Australia arrive at their breeding grounds and leave them. How far this affects the Australian reed warbler itself is unknown.",
+   "key_sha256": "1f00e509f62c26d10b5905c500a3f33cd0e1547acc7cc3967fd183cf1d7b2ed7",
+   "note": "The grounds say 'Migratory birds in […]' and the effect 'specifically on Australian […]'.",
+   "rests_on": [
+    "wp:Threats_and_human_interaction/p1/s2",
+    "wp:Threats_and_human_interaction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "succ",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting success: 58%",
+   "key_sha256": "52695eb5011a6470c8cfca33f8db99e2b0465ac38309e6a1f36a1be239cd2b02",
+   "note": "The grounds say they 'have a nesting […]%'.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While courting, a male builds something like a nest that is not fit for eggs and chicks: it lacks the strength and the shape. He makes it before breeding begins.",
+   "key_sha256": "d3e0f448341bd5b15e371bc548b75e79566314c879136fd4e8507cad2ed78f1c",
+   "note": "The grounds say 'males build a […]' that 'lack the strength […]'.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_behaviour/p1/s4",
+    "wp:Courtship_and_breeding_behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is thought to come from the choosing of a mate, and of a breeding territory, at the time when pairs form.",
+   "key_sha256": "f848b7027d773e33b4a3c60720db07331f18f5f785733e1c8d1f9bc9202f99dc",
+   "note": "The grounds say it 'is believed to […]'. The line's 'thought to' keeps that hedge.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look the same. An 1865 book says they are so exactly alike that one must dissect a bird to tell which it is.",
+   "key_sha256": "1fdfbb68713ed7e05f279ad173233c04e2418cbc966474321904aa46e7b5ce88",
+   "note": "The grounds say 'Sexes are monomorphic', and Gould, 1865, says 'so precisely alike that dissection must be resorted to to distinguish them'.",
+   "rests_on": [
+    "wp:Description_and_field_identification/p1/s5",
+    "sexes"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Acrocephalus, the name of its genus, can be translated from Greek as “topmost head”. It points to the peaked crown that the reed warblers of this genus have.",
+   "key_sha256": "ec37dc315fae4e45f1e59559a5915c76dd5e01d3415e0d463a841e7dfdf0a0ff",
+   "note": "The grounds say the name 'refers to the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australis, the second word of its scientific name, means “southern” in Latin. It stands for Australia, where the species has its range.",
+   "key_sha256": "a3d4602aafa288d51b803b3a5fd0d410376b32971083a89e2f4a032c55381a00",
+   "note": "The ground says \"The species name […].\" The line says only this.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the west of its range the bird has another name, “Koordjikotji”, said core'chee'caw'chee. It is the name in the Aboriginal language local to Perth and its surroundings.",
+   "key_sha256": "f507f5c0f4b5f030f1cd5ac06da612048de7eee55cebbb68ddc41ff2cea51226",
+   "note": "The line matches \"In its western range … also known as […].\"",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account with the scientific name Calamoherpe australis and the English name Reed-Warbler.",
+   "key_sha256": "7fa43a51f0d34b52b371ddbdc18a5fa9fa180cb1a66875da4dcbc26a21546e41",
+   "note": "The heading reads \"Sp. 246. CALAMOHERPE AUSTRALIS, Gould. Reed-Warbler.\" It comes from Gould's Handbook, 1865, so the line names the right book and year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Australian reed warbler”, the revision of 13 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1258056, as it stood on 1 December 2026: no mass. Gould, 1865, vol. 1, p. 402: none.",
+   "key_sha256": "fb4102dfa64c02bc9b42f05434bcf655a5e10ec1ca9a5ca5fff4777c03f310be",
+   "note": "No weight appears in the article's sentences, box, lists or captions. The Wikidata statements have no P2067 mass, and the book passages give none."
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Australian reed warbler”, the revision of 13 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1258056, as it stood on 1 December 2026: no wingspan. Gould, 1865, vol. 1, p. 402: none.",
+   "key_sha256": "6b955d632107930e84fa2f6371440f3b24851ae765dd37d9ab8f9ca1f877952d",
+   "note": "The article gives length, bill, tail and nest sizes but no wingspan. Wikidata has no P2050, and the book passages give none."
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, an 1865 book’s word. “Seeds” is Wikipedia’s word; the article says the bird eats them occasionally.",
+   "key_sha256": "a2caf56292e55e9429fd82f6f4cc2b045f46ed5633985f52752231497fae0088",
+   "note": "Gould says \"The food consists of insects of various kinds.\" Wikipedia says the bird forages \"occasionally\" on \"molluscs and seeds\", which keeps the hedge.",
+   "rests_on": [
+    "food1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs. Both parents feed the chicks, in the nest and after they have left it.",
+   "key_sha256": "fbcd44775daa5f62b623b1e05bb95a713a6b6cb92e76479f5a5978577a9fba8f",
+   "note": "\"Incubation is carried […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s10",
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the banks of the rivers to the northward of Liverpool Plains”, and the map does not draw it: the book names rivers, and says where they lie only by a direction from a plain.",
+   "key_sha256": "9be37b39af66bed4525fc70c420fe6c323ffc6fbc8a29b3fff1c1237b17f4891",
+   "note": "The book's words are \"on the banks of the rivers to the northward of Liverpool Plains\". These name rivers placed only by a direction from a plain, and the map lists them as named, not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1865, but for Australia as a whole, which a sentence of Wikipedia’s adds. Papua New Guinea, where the first line below says the bird has been observed, is not filled.",
+   "key_sha256": "4f7d26555277504625d2e2d4c0a3db4e3d635816d73a2c9384ff53a6a47eace8",
+   "note": "The map fills South Australia and New South Wales from Gould's \"both in South Australia and New South Wales\". It fills Australia from Wikipedia's \"only Acrocephalus species […]\". Papua New Guinea (\"It has also […]\") is not among the fills.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Predators at the nest are the main cause when nests are lost.",
+   "key_sha256": "84395abfe0c72b983ade7500fb0bb5541c1d72c68f1d26e85f5557a9d9ebf7ff",
+   "note": "The ground says \"nest predation is […]\". The line restates this without adding anything.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “South Australia and New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bee7d9adc77fab1ac5893c321c8d528f009bcd81d12ae5cf809deb72274aca1e",
+   "note": "Gould says the bird is 'universally dispersed among the sedgy sides of rivers and lagoons, both in South Australia and New South Wales', so it is found there, which carries Lives. He calls it 'strictly migratory' there, which does not go against Lives.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “South Australia and New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0d7773726e3233a8e307e9d9ae1a41d57c0a51b56cc7b4f287681a2ab0e9a4b0",
+   "note": "The same words, 'both in South Australia and New South Wales', say the bird is found in New South Wales. The 'Liverpool Plains' passage is also in that colony.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "79c36a1ea842e055e7711ffe50ff401106ecd07a4f7d8e652e7fc221169bb31b",
+   "note": "'the only Acrocephalus […]' names Australia as the bird's native land, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The loud singer in the reeds",
+   "key_sha256": "919c8036e4446fd9c359fd3a8706141de0f3aad90cef210fe64944dad62c872b",
+   "note": "'song is loud […]', and males are seen 'singing from a […]', so 'loud singer in the reeds' is carried.",
+   "rests_on": [
+    "wp:Song/p1/s1",
+    "wp:Song/p1/s2",
+    "voice2",
+    "wp:Courtship_and_breeding_behaviour/p1/s3",
+    "wp:Song/p1/s3",
+    "wp:Courtship_and_breeding_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill",
+   "key_sha256": "d4de718175921a4962576b8935802b3cb904038178115e762c80d1a99780f532",
+   "note": "'The beak is […])': the figure is the bill's.",
+   "rests_on": [
+    "wp:Description_and_field_identification/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail",
+   "key_sha256": "14e4210cc7977804a7ce59a6d5c28e421d3aae059bed19fb2547e47a3515894f",
+   "note": "'the tail measurers […] figure is the tail's.",
+   "rests_on": [
+    "wp:Description_and_field_identification/p1/s7"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ce652bb16f9f21be2e9a5bb3c7d3c60f244478a30bbb4b3c2e90f8b9707a4876",
+   "note": "Under this title stand the length (15–18 cm), the bill and tail figures, and the plumage descriptions, which are all size and look.",
+   "rests_on": [
+    "wp:Description_and_field_identification/p1/s1",
+    "wp:Description_and_field_identification/p1/s3",
+    "wp:Description_and_field_identification/p1/s7",
+    "wp:Description_and_field_identification/p1/s1",
+    "wp:Description_and_field_identification/p1/s6",
+    "wp:Description_and_field_identification/p1/s7"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "2764af35307371cba06d838dba2d89b915e63804fdeb6148e1cb04f65aacbb3c",
+   "note": "The quotation 'four in number' is from Gould's Handbook to the Birds of Australia, 1865, which is a book of that year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs sat on",
+   "key_sha256": "4a7d39efd8998973c051c3f9169bad223f1b7e9e63ba1836dba195139b095da7",
+   "note": "'Incubation is carried […]': 'Eggs sat on' names the incubation time and claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs and young",
+   "key_sha256": "7f49c7593fadd1f53e8195cff88e3f9f881f495ba43dbd034850354381bd1f85",
+   "note": "The part under the title is about pairing ('socially monogamous seasonal […]') and young ('Chicks are fed […]… 10–13 days… more than 28 […]'). The breeding-season and male-arrival lines are breeding matters that fit beside it, and the title claims nothing the grounds do not say.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s7",
+    "late",
+    "wp:Breeding/p1/s6",
+    "wp:Courtship_and_breeding_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "South Australia and New South Wales are filled whole, though the 1865 book speaks of the sides of their rivers and lagoons. Australia as a whole is filled for a word of Wikipedia’s. The rivers north of Liverpool Plains that the book names are not drawn.",
+   "key_sha256": "8de0ef5651ab276699e3b17e120f49ecdd273102b14a164d6a2b8d8068533cc5",
+   "note": "The legend and map grounds show South Australia and New South Wales filled for the book's words and Australia filled for Wikipedia's word \"native to Australia\". They also list \"the banks of the rivers to the northward of Liverpool Plains\" as named but not drawn. Gould's Handbook is dated 1865 and speaks of the \"sedgy sides of rivers and lagoons\", so the line describes the map correctly.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The same book says the bird does not live in Tasmania.",
+   "key_sha256": "f91aff73134500681bbf4bdabedfd12b2615cd83e56d15d64bc77525ae9f47e6",
+   "note": "Gould (1865) says \"This bird does not inhabit Tasmania\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The fills are from a book of 1865, but for Australia as a whole, which a sentence of Wikipedia’s adds. Papua New Guinea, where the first line below says the bird has been observed, is not filled. The map does not tell the breeding lands from the winter lands of the second line.",
+   "key_sha256": "ff82539489e9e87e121f73764050aecab0c8026781e88b9d37e5b06b60c3a61a",
+   "note": "The map fills only South Australia and New South Wales, from Gould's 1865 Handbook, and Australia, from the sentence 'the only Acrocephalus […]'. Papua New Guinea ('also been observed […]') is not among the filled lands, and every fill is 'Lives', so the map does not set apart the breeding and overwintering grounds of the migration sentence.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Acrocephalus australis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The fills are from a book of 1865, but for Australia as a whole, which a sentence of Wikipedia’s adds. Tasmania lies inside that fill, though the book has the bird not living there. Papua New Guinea, where the first line below says the bird has been observed, is not filled. The map does not tell the breeding lands from the winter lands of the second line.",
+   "key_sha256": "98314148e1c81d2e75c93e4514138a66c7ca016876624afd850733c348bed2cf",
+   "note": "The map's rule gives 'Lives: South Australia, New South Wales, Australia'. The first two come from Gould 1865, and 'Australia' comes from Wikipedia's 'only Acrocephalus species […]'. Australia as a whole takes in Tasmania, which Gould says the bird 'does not inhabit'. Papua New Guinea ('also been observed […]') is not among the fills, and the map uses only 'Lives', so it does not set apart the breeding and winter grounds of the migration sentence.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "habitat1"
+   ]
+  }
+ ]
+}

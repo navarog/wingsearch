@@ -1,0 +1,1216 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male little bustard puts on a showy display: he stamps his feet and leaps into the air.",
+   "key_sha256": "f37d0bdf6c7849dcc72ee7ac2056914798606e697e15d7b8dc5eaecc704be507",
+   "note": "Grounds: 'the male little […].' Leaving out 'Like other bustards' is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1899 book watched it. In April the male picks a spot about three feet across and spends several hours a day on it, his head and neck thrown back, his wings partly spread and his tail up.",
+   "key_sha256": "da0fae947cca2eb1cc5eca546849cf6cd4b3f8dbf0b4ccc0cde91a15fd92707b",
+   "note": "The details match: 'in April… selects a spot about three feet in diameter… several hours each day… head and neck thrown back, wings somewhat extended, and tail erect.' The 1899 manual is correctly named, but 'An 1899 book watched it' can be read as first-hand observation, which the grounds do not show; they only describe.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He cries “prut, prut”, the book says; at the end of each call he jumps up, and he strikes the ground in a peculiar way as he comes down.",
+   "key_sha256": "921d26c19396fe1e46423b64b5aaef03772bd1b8fdf04a7634c52c03431f35bf",
+   "note": "Grounds: 'pouring forth his peculiar cry of prut, prut… jumping up at the conclusion of each call, and striking the ground in a peculiar manner on his descent.'",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female usually make no sound. The male, though, has a call that stands out: “prrt”, like someone blowing a raspberry.",
+   "key_sha256": "eeb0e77d8c4b6ef9833b9459cecae3511ae80f9e91e8f7d59c909ce8334f9422",
+   "note": "Grounds: 'Both sexes are […].' The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 42–45 cm",
+   "key_sha256": "fee543711b7e914c3e467014e386aec90e405d4f7655476e15324fe12c1500a2",
+   "note": "Grounds: '42–45 cm […].'",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 90–110 cm",
+   "key_sha256": "6b7eab60400a9e390844f1af148eaf4e96583eadf98f00912162bd2bdeee91d0",
+   "note": "Grounds: 'a 90–110 […].'",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 830 g",
+   "key_sha256": "faaa03a7bd9bc9d152e05b022ea494f08aef4f80e125f039092e97ff9d40f265",
+   "note": "Grounds: 'a weight of […])', with no hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In breeding dress the male is brown on top and white underneath. His head is grey and his neck black, edged with white at the top and at the bottom.",
+   "key_sha256": "9d320c7746264a858f3caed98039dbd23082980c772976060069282d51d6b1a0",
+   "note": "Grounds: 'The breeding male […].'",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female has no such bold neck pattern, nor has the male outside the breeding season. Young birds look like females.",
+   "key_sha256": "7ef625e883ed9d4f40be478b1cf3a5b61913a7a519562f2907cc420a0aaccae7",
+   "note": "Grounds: 'The female and […] 'Immature bustards resemble females.'",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in open grassland and on farmed land that is left undisturbed, where the plants stand tall enough to hide it.",
+   "key_sha256": "4dfb683a259023c616f823905f4524abdd2b75b5c436f43edd509b1283ed0024",
+   "note": "Grounds: 'open grassland and […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "An 1899 book found it very common on broken or rolling ground in the Spanish Peninsula, and on the undulating plains that stretch across France.",
+   "key_sha256": "890a145a854102b1aedf5414940c30c9e40a12994a526f19c89b06aba704b939",
+   "note": "The book says 'very common' only of the Spanish Peninsula. Of France it says only that the bird 'has greatly increased of late years on the undulating plains which stretch across France from Marne to La Vendée', so the line carries 'very common' over to France.",
+   "rests_on": [
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an omnivore: its food comes from plants and from animals alike.",
+   "key_sha256": "acd6bfbd6fdcb162dcf4282aa3b397296084c4ae3451a826488f426f92766766",
+   "note": "'Omnivorous, taking seeds […]': seeds are plant food and the rest are animals. 'Alike' is read as 'both', not as equal shares.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has a longer list: herbs, grain, insects, slugs, small snails, frogs, field-mice and more.",
+   "key_sha256": "261ac1ac24c4e457c47fc8e4f32cc4fdbf0a685c59a45e3389318ca7386233da",
+   "note": "The 1899 book lists 'herbs, grain, insects, slugs, small snails, frogs, field-mice &c.', and the line's 'and more' matches the '&c.'",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "e6fbfce8d3ea6d156e9db96637d49e095c8442e6b38ed173047c187a51a99c46",
+   "note": "'Females lay 3 […]' matches 3–5 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the nest slightly made, of dry grass, and set on the ground among plants high enough to hide the bird.",
+   "key_sha256": "212c67b65a65d20df5719b4fcb1d5b21c5c60529a6f31f8df7f4ff67a8278ae6",
+   "note": "'The nest, slightly made of dry grass, is placed on the ground, among herbage sufficiently high to conceal the bird' (1899).",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book describes the eggs as very glossy, olive-brown or pale green, clouded with darker patches, and often “beautifully zoned with rufous”.",
+   "key_sha256": "28f05ab86fc80089e86720bfe78356fde2dc525665f928e193d50f0c934b89bb",
+   "note": "'of a very glossy olive-brown or pale green, clouded with darker patches, and often beautifully zoned with rufous'. The hedge 'often' is kept.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "nest3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first clutch is laid about the end of May, the book says, and a second often follows in the later part of July.",
+   "key_sha256": "07039c752599dba2746b4399d937e91f24294d277274b682bef7d7870e169338",
+   "note": "'The first clutch is laid about the end of May, a second being frequently produced in the latter part of July'. The line keeps 'about', and 'often' fairly renders 'frequently'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its walk is slow and stately. A bird that is disturbed tends to run off instead of flying.",
+   "key_sha256": "4471427db76e480d18d62f6a4ca3c0651b66629f2565020c8c357df7304b81a3",
+   "note": "'It has a […]'. The line keeps 'tends to'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sociable bird that keeps company with its own kind, most of all in winter.",
+   "key_sha256": "bf7bb6e97948f1223ade21acf6fa279257cf2162d0c7ad06c4a13b4494694940",
+   "note": "'It is gregarious […]'. 'Most of all in winter' matches 'especially'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the males fight over the females. Yet while the hens sit on their eggs the males do not gather in flocks; each is to be found near a hen.",
+   "key_sha256": "0f3cef602eca7507e5af093826423c463124eaf824b86582ba471cfd6ba92824",
+   "note": "'Conflicts take place for the females, but instead of uniting in flocks whilst the latter are incubating, each male is to be found in the vicinity of a hen' (1899).",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book, each land is filled whole though the book says less: France for its plains, the mainland of Italy though the bird only visits the north, the part of Russia in Europe for “Southern Russia”, India for its north-west, Egypt though the bird is rare there. “The Spanish Peninsula” is drawn as the main parts of Spain and Portugal; of Africa north of the Sahara, the lands the book names. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "1a535c6006324dd5a247659864cf60ef60797dd6f8451cd48eba6c3efb02d688",
+   "note": "The legend fills France, Italy (main part), Russia (in Europe), India and Egypt for book words that cover less: 'plains … across France', 'to the north of Italy it is only a visitor', 'Southern Russia', 'North-western India', 'rare in Egypt'. The 'not drawn' list holds the Danube, Balkan, Turkestan/Pamir and British Islands words, as the line says.",
+   "rests_on": [
+    "habitat1",
+    "range3",
+    "range4",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding lands are Southern Europe and the western and central parts of Asia.",
+   "key_sha256": "21573ae2aa0395c2d96de12b4f56603a24beae051b1ac1a4261f1907a98d6f99",
+   "note": "'It breeds in […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds furthest south in Europe mostly stay all year; other populations move further south for the winter.",
+   "key_sha256": "4e319bdd5d039eecc01e92d20ecdfa03c4f9c37881831aad754470ef599c532f",
+   "note": "'mainly resident' is kept as 'mostly stay all year', and 'other populations migrate […]' is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once it bred in more places, and now and then as far north as Poland. A population of central Europe, which bred in Hungary’s grassland, died out several decades ago.",
+   "key_sha256": "a57c73f4b40104d89a324ab5ee5a58148b1db9a77b9e7dc8e017dcfffaf5b29f",
+   "note": "'used to breed […] … north to Poland occasionally' and 'once breeding in […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "France has breeding birds, yet Great Britain sees one very rarely, as a vagrant.",
+   "key_sha256": "e57259a3069128008afeea5527a8dcab213a83e4a4dbde4a4e23851ffcbd48d5",
+   "note": "'only a very […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book called it never more than a wanderer to the British Islands, first noticed there in 1751.",
+   "key_sha256": "a1e9d352bac728d01128df2117a5e6e49325be1d225c38105b5fe76919193815",
+   "note": "Saunders 1899: 'never more than a wanderer to the British Islands … its presence was first noticed in 1751'.",
+   "rests_on": [
+    "wanderer"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are going down all across its range, because it is losing its habitat.",
+   "key_sha256": "ba6c29746cd9e38ad6b9700b20dc078840dcb6ef1add2533947f1ac9d28d4d8b",
+   "note": "'declining due to […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1899 a book could still write that it had greatly increased of late years on the plains across France.",
+   "key_sha256": "ba93cbdbee57be5d18b55f4008278249c5d7a0bf7380ae5e7a19971c44217f18",
+   "note": "Saunders 1899: 'it has greatly increased of late years on the undulating plains which stretch across France'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In December 2013 Cypriot newspapers reported that a little bustard had been found dead in the Buffer Zone of the United Nations. Poachers, hunting there against the law, had shot it.",
+   "key_sha256": "39da283728f4416d03804f8054022f35d6ee1d13bb0a917158571ebc4c622174",
+   "note": "'On 20 December […]' and 'shot by poachers […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cyprus sees this bird very rarely: before that, the last official record there was of December 1979.",
+   "key_sha256": "1388399aaaf94622966aaeec694db955589298e16cc8a5be8bb90612e95a2318",
+   "note": "'a very rare […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Little bustards travel in the dark: tracking of males showed that they migrate at night.",
+   "key_sha256": "1785923d905533b1e6b6735965ac5639f7ae591b6e87b8569b92651ac11426e4",
+   "note": "The grounds say \"Tracking of male […]\". The opening clause \"Little bustards travel in the dark\" can be read as true of all little bustards, while the grounds carry it only for the tracked males.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the way they stop often, in croplands with irrigation and without.",
+   "key_sha256": "a84dc6ca7df7d23160fccd1fa3168dd706e2576dbadd2a9ee24d449c10bac1df",
+   "note": "The grounds say they \"make frequent stopovers […]\", which the line follows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book knew it to cross the lofty Pamir plateau on migration, bound for winter quarters in north-western India.",
+   "key_sha256": "884ed9b418f74c43fe6df46bd9489baaf49985e40f203d5e4733d0f0a36c37ae",
+   "note": "Saunders 1899 says \"on migration it is known to cross the lofty Pamir plateau on the way to its winter-quarters in North-western India\". The source kind and year match.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Algeria and Tunisia, the same book says, it was well known as the “Poule de Carthage”.",
+   "key_sha256": "c33ec40d3f873a725d2c538c4fe42f24105e217fd675b4e04f1be41f27ed4950",
+   "note": "The same 1899 book says it is \"well known in Algeria and Tunisia by the name of 'Poule de Carthage'\".",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758. He grouped it with the rest of the bustards, under the name Otis tetrax.",
+   "key_sha256": "c50ff49f1e4fa7f76b650229599be2d8e313539332bc2c82deb0fa9446aaa56c",
+   "note": "The grounds say it was \"formally described […]\". They also say \"He placed it […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book still uses that name: its account is headed “Otis tétrax, Linnæus”.",
+   "key_sha256": "212864bbf3cb53d36318121f32ed3ad752ed02244682a1015f42926a5b483b57",
+   "note": "The 1899 book's account is headed \"THE LITTLE BUSTARD. Otis tétrax, Linnæus.\", so it does use that name.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it has a genus to itself, Tetrax, which Thomas Forster introduced in 1817. No other bird belongs to it.",
+   "key_sha256": "87139ac11872c140adcc404d1217f0a61c8f3ebd6fb02a974ca070209f1d501d",
+   "note": "The grounds say it is \"now placed […]\" and is \"the only member […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tetrax is a Latin word for a gamebird; which gamebird, nobody has identified.",
+   "key_sha256": "e6fea7d3dc833ea2a28c07d45b71afc7456cfe29543ad87074460a6df7dcd69e",
+   "note": "The grounds say tetrax \"is the […]\"; the line restates this in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1899 book explains the French name, Canepetière, by the male’s cry of “prut, prut”.",
+   "key_sha256": "ac8a6cc9a58800282f8015203368c8d06e5965307fbcfc497a70602c6475bca8",
+   "note": "The 1899 book gives \"his peculiar cry of prut, prut (whence the French name Canepetière)\", said of the male.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s weight for the bird. The second is Wikidata’s “birth weight”.",
+   "key_sha256": "9f1b66d0fac78a0953dc0b816343a8d4bbc3a887ba316979628c31af497157f9",
+   "note": "The first row, \"How heavy: 830 g\", matches Wikipedia's \"a weight of […]\". The second row is Wikidata's \"mass: 41 gram\" with the role \"birth weight\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a rat for “rodents” and a snake for “reptiles”. The four words are Wikipedia’s.",
+   "key_sha256": "187fa6f546888b42928cd1d9de8cc2280eecdb8582cee0a47567112c2706a5fb",
+   "note": "The sentence 'taking seeds, insects […]' gives the four words, and the grounds show a beetle, a rat and a snake as stand-ins under 'insects', 'rodents' and 'reptiles'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “along the valley of the Danube, as well as in the Balkan Peninsula”, and the map does not draw it: the valley of a river, and a peninsula that many lands share, with no settled edge; no area of the map’s set has either name.",
+   "key_sha256": "10e4090f4f7cb12f2457967c0bbbf289502ad1c4e9969ee0a67140db34ddbc8c",
+   "note": "The book's 'along the valley of the Danube, as well as in the Balkan Peninsula' names a river valley and a peninsula that many lands share, so leaving them undrawn fits the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Eastward it extends to Turkestan, and on migration it is known to cross the lofty Pamir plateau”, and the map does not draw it: a direction with a limit (“eastward … to”), and a high plateau that the bird crosses on migration; no area of the map’s set has either name.",
+   "key_sha256": "279850ca4b46b1b33aa381c29e71f8d4ece537ffd2d8a1584294e872a5b3ef5b",
+   "note": "'Eastward it extends to Turkestan' is a direction with a limit, and the Pamir is only crossed 'on migration', so neither is filled under the rule. The grounds do not list the map's set, so the claim that no area has either name is judged only on what they show.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “never more than a wanderer to the British Islands”, and the map does not draw it: the book has the bird there only as a wanderer, which the page takes for a straggler.",
+   "key_sha256": "a54f60785727e020133f5e49985f8cb8cb2bbcf7b29e78a6eb22b0adb96c0a6c",
+   "note": "'never more than a wanderer to the British Islands' has the bird there only as a straggler, which the rule does not fill.",
+   "rests_on": [
+    "wanderer"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for Central Asia, which is marked “Breeds” for a sentence of Wikipedia’s. That sentence, on which the first line below rests, names Southern Europe and Western Asia too: these are not filled as areas of their own, only the lands in them that the book names. Hungary, Poland and Great Britain, in the other lines, are not drawn.",
+   "key_sha256": "f115e0d68c4d14837a6cc62186aef565fb1a875bb63f30db2a4d545c3daf4564",
+   "note": "The map lists only Central Asia under 'Breeds', which rests on 'It breeds in […]'. Hungary, Poland and Great Britain appear nowhere on the map, and the other filled lands match the book's lines.",
+   "rests_on": [
+    "habitat1",
+    "range3",
+    "range3",
+    "range3",
+    "name1",
+    "name1",
+    "habitat1",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it has greatly increased of late years on the undulating plains which stretch across France from Marne to La Vendée”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0666840c635af6e74d68328bf1bbd1cfe30df595731024cf80fe660f21265aba",
+   "note": "The book has the bird 'on the undulating plains which stretch across France from Marne to La Vendée', arriving in spring and leaving in September, so it is found in France. The book means only a part of France, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Spanish Peninsula it is very common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "87ad309744c9ab358b8ce235bac6de32b8320a78e4c610b29fa5ce59430c79ce",
+   "note": "'In the Spanish Peninsula it is very common' names a peninsula shared by more than one land, not Spain by its own name. It is unclear whether this counts as a name of the area under the rule, although Spain lies wholly within it.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Spanish Peninsula it is very common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a740cbc76a591a984c2b015ee1cd4dcc7a3e79b96279a254cac93bfe09bd8c55",
+   "note": "'Spanish Peninsula' does not name Portugal by its name or by an older or shorter name of the same land. Like the Balkan Peninsula, it is a peninsula that several lands share.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “to the north of Italy it is only a visitor, though resident in the south as well as Sicily and Sardinia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "25290ebcf391265959ad9a44d041045e18f7407f7a645d9a680a23a64b97686a",
+   "note": "The book says 'to the north of Italy it is only a visitor, though resident in the south', so the bird is found in Italy. It means only a part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sicily” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “to the north of Italy it is only a visitor, though resident in the south as well as Sicily and Sardinia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ada09e63fbf0de54277efb24c2e0794ef33286d086a3f277da23d166464108dd",
+   "note": "The book says the bird is 'resident in the south as well as Sicily', so it is found in Sicily.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sardinia” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “to the north of Italy it is only a visitor, though resident in the south as well as Sicily and Sardinia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d17a2478cd6b64976610634b7464a70adfa1596e89b9fcd605aaad790ce789cb",
+   "note": "The book says \"resident in the south as well as Sicily and Sardinia\". That puts the bird in Sardinia, so \"Lives\" holds.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Turkey, Greece, and Southern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "69f3f4688d264d603975399fa52446dbdcc32ca89aa002e5126282c3a0cfc7d3",
+   "note": "The book says \"tolerably plentiful ... in the Balkan Peninsula, Turkey\", so the bird is found there. In 1899 \"Turkey\" may have meant a different extent of land, but the name is the area's own.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greece” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Turkey, Greece, and Southern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "29e53f0512a5af555ec233a581c957a2d180cf584982810bc6115c986b86c693",
+   "note": "The book says \"tolerably plentiful ... in ... Greece\", so the bird is found there and \"Lives\" holds.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Turkey, Greece, and Southern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "269b599e60c9563f606d27c13c1cdd7da158f55cad4a37b7e37e4accdac9e17d",
+   "note": "The book says \"tolerably plentiful ... in ... Southern Russia\". It means only the south of European Russia, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Algeria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Africa north of the Sahara it is abundant, being well known in Algeria and Tunisia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3de94c186074a98937371cdcba74601ca44653859f30cb3f04a1aaa5cf3eaaca",
+   "note": "The book says \"abundant, being well known in Algeria\", so the bird is found there.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tunisia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Africa north of the Sahara it is abundant, being well known in Algeria and Tunisia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fb2436ae246534d48df898877dd8ca3d07b4535827330dd30578784fb12941b0",
+   "note": "The book says \"abundant, being well known in Algeria and Tunisia\", so the bird is found there.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rare in Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b2ac4ce5ec4b6cfcaa805a4fc54441c6bd450ed51679fe6aacb497e72bf62dbe",
+   "note": "The book says only \"it is, however, rare in Egypt\". It is unclear whether \"rare\" means a settled presence or something near the straggler case that the rule does not fill.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “chiefly a winter-visitor to Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4fdcc18f62a5c110cfe7dac0bf2481461b1b97714339beae7d00b1391dade689",
+   "note": "The book says \"chiefly a winter-visitor to Germany\". That says it spends the winter there, which is what \"Winters\" claims, though \"chiefly\" shows it is not only that.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “its winter-quarters in North-western India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c23b946f13f2d435ceb0dea6630f0a1ff0bc13d2fb94487be75224f6f79865e6",
+   "note": "The book says \"its winter-quarters in North-western India\". That is a wintering place in part of India, which the rule allows.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Central Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6da7a70aa02e5b0ccf3ce45cff66464b2e09b7a5f447b37ee78946182f8e6ba4",
+   "note": "The sentence says \"It breeds in ... Western and […]\" with no hedge, so \"Breeds\" holds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The stamp and the leap",
+   "key_sha256": "5e53c35096f44bbcdc43b0ff859504b9380d066aec0e4c043f64bd3eb196d41c",
+   "note": "Wikipedia gives \"foot stamping and […]\", and the 1899 book gives \"jumping up\" and \"striking the ground\", so the title claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "size1",
+    "size1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "52b531eb1197fb89213bddbb8d720f86f33cb9b5730af31148c7411d76ab3f8c",
+   "note": "\"42–45 cm […]\" is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "0e73c4d3c0d3f5e5c8800f72bdc9e9d597adbef2a34c87643168c65e3236d512",
+   "note": "\"90–110 cm […]\" is the spread of the wings, not the wing alone.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "50d574c2580d0d26c0b536c7a122906a6d9e0274660d1f84c69a6cdeaed6fd61",
+   "note": "\"a weight of […]\" is how heavy the bird is.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, on Wikidata",
+   "key_sha256": "c1012cd7fc3f5080a00f0d8b3c1ef2278c62a78b46a2faa514539af96cad78aa",
+   "note": "Wikidata gives \"mass: 41 gram\" with the role \"birth weight\", which fits \"At birth, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5ee1aa7e370aeccaf736de736994f1e7631657004c678b61e86733e89ef32839",
+   "note": "Under the title stand the length, wingspan and weights, and the plumage lines (\"brown above and […]...\", \"Immature bustards resemble females\"), which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "fe778d3279358d59d782f5b31c354964468befb118fbd15446dc746099280f93",
+   "note": "The ground is Howard Saunders, An Illustrated Manual of British Birds, 1899, which says \"the eggs, 3–4 in number\"; that is a book of 1899.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book describes it. In April the male picks a spot about three feet across and spends several hours a day on it, his head and neck thrown back, his wings partly spread and his tail up.",
+   "key_sha256": "b4901dd8983b6a10025090061844bdaef25330d8438e5fd91880798f19ef3f49",
+   "note": "The 1899 book says the male, in April, \"selects a spot about three feet in diameter, on which he passes several hours each day, with head and neck thrown back, wings somewhat extended, and tail erect\". The line keeps all of this, including the hedge \"about\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book found it very common on broken or rolling ground in the Spanish Peninsula. In France the book places it on undulating plains that stretch across the country.",
+   "key_sha256": "5a8f6cb03b77b05964f608df8ef84afc1acb404730f959d35ddb4356d6e227cb",
+   "note": "The book says \"In the Spanish Peninsula it is very common on broken or rolling ground\" and speaks of \"the undulating plains which stretch across France from Marne to La Vendée\". The line drops the \"increased\" and the place limits, which is only leaving things out.",
+   "rests_on": [
+    "range3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the book, each land is filled whole though the book says less: France for its plains, the mainland of Italy though the bird only visits the north, the part of Russia in Europe for “Southern Russia”, India for its north-west. Of Africa north of the Sahara, Algeria and Tunisia are drawn, which the book names. “About this map” lists what the book names that is not drawn, the Spanish Peninsula and Egypt among them.",
+   "key_sha256": "5bf72687ac586cbcddb8c604a59d2f23a65adbb6b3e1ddc5fab6bef290b81809",
+   "note": "The map lists \"France (main part), Italy (main part)… Russia (in Europe), Algeria, Tunisia… India\". It also lists \"rare in Egypt\" and \"Spanish Peninsula\" among the lands named but not drawn. All of this matches the book's words as quoted.",
+   "rests_on": [
+    "habitat1",
+    "range3",
+    "range4",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Tracking has shown that male little bustards migrate at night.",
+   "key_sha256": "d8539703496cc55761bfd5a4e96a9e7d7ed400d0495723b19fbd43f9ffc57898",
+   "note": "The source says \"Tracking of male […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the way those males stop often, in croplands with irrigation and without.",
+   "key_sha256": "97b8454d62d51dd88ed7a2d5c8dee2d397567cd8047034090e46f88b4e557e01",
+   "note": "The source says the males \"make frequent stopovers […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “In the Spanish Peninsula it is very common”, and the map does not draw it: a peninsula that two lands share; the book names neither land by its own name, and no area of the map’s set has the peninsula’s name.",
+   "key_sha256": "107952f34ee173bc09ceaf9cdb10a31705f3214e1e7de851250ddd27aebb6aca",
+   "note": "The book says \"In the Spanish Peninsula it is very common\", and the map's list puts this among the places named but not drawn. That two lands share the peninsula is the page's own explanation of why it is not drawn, not a claim about the bird.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “rare in Egypt”, and the map does not draw it: the book says only that the bird is rare there; the page takes that as too little to fill a land, as with a straggler.",
+   "key_sha256": "113d5d9e7660133828629dcb3fd9f44c15d3955c59eefa6331fd406210f73d32",
+   "note": "The book says \"it is, however, rare in Egypt\", and Egypt is not among the filled lands.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for Central Asia, which is marked “Breeds” for a sentence of Wikipedia’s. That sentence, on which the first line below rests, names Southern Europe and Western Asia too: these are not filled as areas of their own, only the lands in them that the book names. Spain and Portugal stay plain: the book names their peninsula, not the two lands. Hungary, Poland and Great Britain, in the other lines, are not drawn.",
+   "key_sha256": "eec2da3fee8dd8e69ec7320b805c827b84dd68b1aa7f46a051c5354930401b47",
+   "note": "Only Central Asia is filled from Wikipedia's \"It breeds in […]\". Hungary, Poland, Great Britain, Spain and Portugal are absent from the map's lists, as the note says.",
+   "rests_on": [
+    "habitat1",
+    "range3",
+    "range3",
+    "name1",
+    "habitat1",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The stamp and the leap",
+   "key_sha256": "d5fa30a4b3b012f3fcef37074bfcdf36dbbc74e8f3882dcae35f1203674980c9",
+   "note": "Wikipedia says the male has \"a flamboyant […]\", and the book has him \"jumping up at the conclusion of each call\". The title claims nothing beyond this.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "size1",
+    "size1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "which",
+   "kind": "say",
+   "round": "616",
+   "verdict": "doubt",
+   "line": "For the book, each land is filled whole though the book says less: France for its plains, the mainland of Italy though the bird only visits the north, the part of Russia in Europe for “Southern Russia”, India for its north-west. For “the Spanish Peninsula” the main parts of Spain and Portugal are filled, the two lands that share it. Of Africa north of the Sahara, Algeria and Tunisia are drawn, which the book names; “About this map” lists what the book names that is not drawn, Egypt among them.",
+   "key_sha256": "88269920c26bb720487476c83c6c28863f84a64f2943ad2d828f0125805ab119",
+   "note": "The France, Italy ('to the north of Italy it is only a visitor, though resident in the south'), Southern Russia, North-western India, Algeria/Tunisia and 'rare in Egypt' parts match the grounds and the map list. The grounds do not say that Spain and Portugal are 'the two lands that share' the Spanish Peninsula, and that 'only' two is more than they carry.",
+   "rests_on": [
+    "habitat1",
+    "range3",
+    "range4",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "616",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for Central Asia, which is marked “Breeds” for a sentence of Wikipedia’s. That sentence, on which the first line below rests, names Southern Europe and Western Asia too: these are not filled as areas of their own, only the lands in them that the book names. Hungary, Poland and Great Britain, in the other lines, are not drawn.",
+   "key_sha256": "b2cbeb663615fa65cf816755a2b07706f790535c6fb9e868b4f973b572504eae",
+   "note": "The map list has Central Asia alone under Breeds, for 'It breeds in […]'. Every other filled land comes from the 1899 book, and Hungary, Poland and Great Britain are not among the filled areas.",
+   "rests_on": [
+    "range3",
+    "habitat1",
+    "range3",
+    "range3",
+    "name1",
+    "habitat1",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "616",
+   "verdict": "doubt",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Spanish Peninsula it is very common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "87ad309744c9ab358b8ce235bac6de32b8320a78e4c610b29fa5ce59430c79ce",
+   "note": "The book's words 'In the Spanish Peninsula it is very common' name the peninsula, not Spain. That name covers more than this area (Portugal as well), so it is unclear whether it counts as an older or shorter name of the same land.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "616",
+   "verdict": "doubt",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Spanish Peninsula it is very common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a740cbc76a591a984c2b015ee1cd4dcc7a3e79b96279a254cac93bfe09bd8c55",
+   "note": "The book never names Portugal. 'In the Spanish Peninsula it is very common' speaks of a peninsula that holds Portugal, but the name is not Portugal's own, older or shorter, so the rule's 'name of the area' is not plainly met.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “the Spanish Peninsula” the main parts of Spain and Portugal are filled",
+   "key_sha256": "90616b7265dfaeeff3d126351e1332bacd321f3dde2a29313c4831c338b77cc1",
+   "note": "The line only reports the owner's ruling. The book's words it applies to, \"In the Spanish Peninsula it is very common\", do stand in the ground.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "For the book, each land is filled whole though the book says less: France for its plains, the mainland of Italy though the bird only visits the north, the part of Russia in Europe for “Southern Russia”, India for its north-west, Egypt though the book calls the bird rare there. For “the Spanish Peninsula” the main parts of Spain and Portugal are filled. Of Africa north of the Sahara, Algeria, Tunisia and Egypt are drawn, which the book names. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "1de9d74a8ad6ee910c7aab3da7fc354d4e519d198410a4bda6cb12c511d2cb8a",
+   "note": "The legend fills France, Italy (main part), Russia (in Europe), India and Egypt whole, for words that cover less: \"plains … from Marne to La Vendée\", \"north of Italy … only a visitor\", \"Southern Russia\", \"North-western India\" and \"rare in Egypt\". It also fills Algeria, Tunisia and Egypt, and lists the Danube, the Balkan Peninsula, Turkestan/Pamir and the British Islands as named but not drawn, as the line says.",
+   "rests_on": [
+    "habitat1",
+    "range3",
+    "range4",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for Central Asia, which is marked “Breeds” for a sentence of Wikipedia’s. That sentence, on which the first line below rests, names Southern Europe and Western Asia too: these are not filled as areas of their own, only the lands in them that the book names. Hungary, Poland and Great Britain, in the other lines, are not drawn.",
+   "key_sha256": "d3b4f4ca91fa4c11fc2c77946a9f22738ecb4527b6d061018fe0380537ae3514",
+   "note": "Only Central Asia is marked Breeds, for \"It breeds in […]\", and Southern Europe and Western Asia are not drawn as areas of their own. Hungary, Poland and Great Britain do not appear among the drawn areas.",
+   "rests_on": [
+    "habitat1",
+    "range3",
+    "range3",
+    "range3",
+    "name1",
+    "name1",
+    "habitat1",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Spanish Peninsula it is very common”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “the Spanish Peninsula” the main parts of Spain and Portugal are filled. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "09d270ec2ebfca6b18832af260de86b035df824e7afb68a8af1b2100594a8710",
+   "note": "The book says \"In the Spanish Peninsula it is very common\", which supports Lives, and the owner's ruling maps this name to the main part of Spain. The book means the whole peninsula, not Spain alone.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Spanish Peninsula it is very common”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “the Spanish Peninsula” the main parts of Spain and Portugal are filled. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "511001ab63e7300b17afaf9a4714fe9f540f6e385d491836116f13a2991dffb4",
+   "note": "The book says \"In the Spanish Peninsula it is very common\", which supports Lives, and the owner's ruling maps this name to the main part of Portugal as well.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tetrax tetrax",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is, however, rare in Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "08c33207d3b5e2dbee523508822345ca60ab0b1aba450c8bdcac09cbc3773129",
+   "note": "\"it is, however, rare in Egypt\" says the bird is found there, though rarely. That is not missing and not called a straggler, so Lives holds under the rule. The whole of Egypt is filled for a rare presence.",
+   "rests_on": [
+    "name1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "bird": "Curruca undata",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "all-year",
+   "words": "more generally distributed in England",
+   "fact": "map1",
+   "why": "“it may be described as a resident species in the south”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "It is found throughout France in suitable localities",
+   "fact": "map2"
+  },
+  {
+   "area": "su-PRX",
+   "kind": "lives",
+   "words": "in many parts of Portugal and Spain it is common",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "in many parts of Portugal and Spain it is common",
+   "fact": "map3"
+  },
+  {
+   "area": "MAR",
+   "kind": "all-year",
+   "words": "In Morocco and Algeria it is also resident",
+   "fact": "map4"
+  },
+  {
+   "area": "DZA",
+   "kind": "all-year",
+   "words": "In Morocco and Algeria it is also resident",
+   "fact": "map4"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "Italy",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "Wales",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "nearly all the southern counties from Cornwall to Kent inclusive, especially in Hampshire (and the Isle of Wight), Surrey and Sussex; sparingly in the valley of the Thames, and perhaps in some of the Midland counties; while it has been observed in Cambridgeshire and undoubtedly nests in Suffolk and Norfolk",
+   "why": "counties, an island and the valley of a river: the map’s set has no area of any of these names",
+   "fact": "nd1"
+  },
+  {
+   "words": "from the foot of the Western Pyrenees eastward",
+   "why": "a direction from the foot of a range of mountains; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the orange-gardens of Murcia, while it nests in the sierras of the south",
+   "why": "the gardens of one place and ranges of mountains: no area of the map’s set has these names",
+   "fact": "nd3"
+  },
+  {
+   "words": "it has been recorded from Lower Egypt and Palestine; but in Europe its eastern range is hardly known to extend beyond Italy and Sicily, the bird seldom reaching Malta",
+   "why": "Lower Egypt and Palestine are named only for records, which the page takes for stragglers; Italy and Sicily are named as a limit, how far east in Europe the range is known to go; Malta the bird seldom reaches",
+   "fact": "nd4"
+  }
+ ]
+}

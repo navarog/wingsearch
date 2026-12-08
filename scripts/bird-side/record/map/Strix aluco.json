@@ -1,0 +1,144 @@
+{
+ "bird": "Strix aluco",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "tolerably abundant in England and Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "tolerably abundant in England and Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "In the south of Scotland it is well-known",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "In Norway it is numerous up to the Trondhjemsfjord, above which it becomes rare; but in Sweden its northern range is less extensive, though the bird is common in the southern parts of that country",
+   "fact": "map3"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "In Norway it is numerous up to the Trondhjemsfjord, above which it becomes rare; but in Sweden its northern range is less extensive, though the bird is common in the southern parts of that country",
+   "fact": "map3"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "in Russia it is generally distributed",
+   "fact": "map4"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "almost confined to the higher wooded districts in the Spanish Peninsula and Italy",
+   "fact": "map5"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "almost confined to the higher wooded districts in the Spanish Peninsula",
+   "fact": "map7"
+  },
+  {
+   "area": "su-PRX",
+   "kind": "lives",
+   "words": "almost confined to the higher wooded districts in the Spanish Peninsula",
+   "fact": "map7"
+  },
+  {
+   "area": "TUR",
+   "kind": "breeds",
+   "words": "Asia Minor it is known to breed in small numbers",
+   "fact": "map6"
+  },
+  {
+   "area": "BEL",
+   "kind": "lives",
+   "words": "Belgium, the Netherlands, Norway and Ukraine",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "lives",
+   "words": "Belgium, the Netherlands, Norway and Ukraine",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-UKR",
+   "kind": "lives",
+   "words": "Belgium, the Netherlands, Norway and Ukraine",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FIN",
+   "kind": "lives",
+   "words": "Finland, Estonia, Italy and Albania",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "EST",
+   "kind": "lives",
+   "words": "Finland, Estonia, Italy and Albania",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ALB",
+   "kind": "lives",
+   "words": "Finland, Estonia, Italy and Albania",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Moray basin, and has extended its range on the mainland to Caithness and Sutherland; in the west, it occurs in Skye and several of the Inner Hebrides",
+   "why": "places in Scotland that the map’s set does not have as areas of their own; Scotland is filled whole",
+   "fact": "nd1"
+  },
+  {
+   "words": "In Ireland its presence has not yet been authenticated",
+   "why": "the book says it had not yet been proved that the bird is found there",
+   "fact": "nd2"
+  },
+  {
+   "words": "as far as the western slopes of the Ural Mountains, but on the east side it is scarce, and is as yet unknown in Siberia",
+   "why": "a limit (“as far as”) told by a range of mountains; beyond it the book has the bird scarce, and in Siberia not yet known",
+   "fact": "nd3"
+  },
+  {
+   "words": "Throughout temperate Europe",
+   "why": "a part of a continent, told by its climate; no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "it has not yet been obtained in Corsica or Sardinia",
+   "why": "the book says the bird had not yet been found on either island",
+   "fact": "nd5"
+  },
+  {
+   "words": "In North Africa",
+   "why": "a part of a continent, told by a direction; the book names no land of it one by one",
+   "fact": "nd7"
+  },
+  {
+   "words": "among the cedars of Lebanon",
+   "why": "one district, its cedar woods, where one traveller met the bird; a land named for one district is not filled",
+   "fact": "nd6"
+  }
+ ]
+}

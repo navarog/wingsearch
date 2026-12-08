@@ -1,0 +1,26 @@
+{
+ "bird": "Perisoreus canadensis",
+ "files": {
+  "sections/wikipedia/Canada_jay.html": {
+   "url": "https://en.wikipedia.org/wiki/Canada_jay",
+   "fetched": "2026-12-06T15:48:26Z",
+   "bytes": 532470,
+   "sha256": "8cbb133d4628e55a756a5eb5a2f6e3ccde7519226ac9a86115d901b2d9e7706b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q80858.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q80858.json",
+   "fetched": "2026-12-05T05:43:26Z",
+   "bytes": 136941,
+   "sha256": "81068993cc204c585ad2f6b03856d4cd9eb7e2d02de53ba5fc5e66ef3833539f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q80858.html": {
+   "url": "https://www.wikidata.org/wiki/Q80858",
+   "fetched": "2026-12-06T15:48:36Z",
+   "bytes": 507491,
+   "sha256": "c7273586c560ac52ff89f61ed798a152c32016df594c56af8a2d406b5ca230f7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,644 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Picus viridis",
+ "common": "Eurasian Green Woodpecker",
+ "card": {
+  "id": 110,
+  "common": "Eurasian Green Woodpecker",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 48,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "Unlike other woodpeckers, this bird feeds mainly on the ground.",
+  "power": "This bird counts double toward the end-of-round goal, if it qualifies for the goal.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 473,
+   "page": "273",
+   "lines": [
+    [
+     473,
+     3
+    ],
+    [
+     473,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 473,
+     "page": "273",
+     "text_layer": "THE GREEN WOODPECKER. Gecinus viridis (Linnffius).",
+     "text": "THE GREEN WOODPECKER. Gécinus víridis (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Gecinus viridis (Linnffius)",
+       "scan": "Gécinus víridis (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Green Woodpecker”, Gecinus viridis (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n472/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 473,
+   "page": "273",
+   "lines": [
+    [
+     473,
+     5
+    ],
+    [
+     473,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 473,
+     "page": "273",
+     "text_layer": "This largest and best known of our British Woodpeckers occurs in most of the wooded districts of England as far north as Lancashire and Yorkshire; beyond which it becomes rare, being only occasionally found breeding in Durham, Northumberland, Westmoreland or Cumberland.",
+     "text": "This largest and best known of our British Woodpeckers occurs in most of the wooded districts of England as far north as Lancashire and Yorkshire; beyond which it becomes rare, being only occasionally found breeding in Durham, Northumberland, Westmoreland or Cumberland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n472/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n472/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 473,
+   "page": "273",
+   "lines": [
+    [
+     473,
+     12
+    ],
+    [
+     473,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 473,
+     "page": "273",
+     "text_layer": "In Ireland — where all the Woodpeckers are uncommon — this species has only twice been obtained up to 1898.",
+     "text": "In Ireland—where all the Woodpeckers are uncommon—this species has only twice been obtained up to 1898.",
+     "differences": [
+      {
+       "text_layer": "Ireland — where all the Woodpeckers are uncommon — this",
+       "scan": "Ireland—where all the Woodpeckers are uncommon—this"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n472/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n472/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 473,
+   "page": "273",
+   "lines": [
+    [
+     473,
+     18
+    ],
+    [
+     473,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 473,
+     "page": "273",
+     "text_layer": "In Wales it is abundant in Pembrokeshire, and fairly numerous further north.",
+     "text": "In Wales it is abundant in Pembrokeshire, and fairly numerous further north.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n472/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n472/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 473,
+   "page": "273",
+   "lines": [
+    [
+     473,
+     20
+    ],
+    [
+     474,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 473,
+     "page": "273",
+     "text_layer": "In Norway the Green Woodpecker breeds up to about 63° N. lat.:",
+     "text": "In Norway the Green Woodpecker breeds up to about 63° N. lat.;",
+     "differences": [
+      {
+       "text_layer": "lat.:",
+       "scan": "lat.;"
+      }
+     ]
+    },
+    {
+     "leaf": 474,
+     "page": "274",
+     "text_layer": "but in Sweden and in the islands of the Baltic it does not range so far north; in Russia, it is very rare about St. Petersburg and is uncommon in the forests of the central provinces, though it reaches the Urals.",
+     "text": "but in Sweden and in the islands of the Baltic it does not range so far north; in Russia, it is very rare about St. Petersburg and is uncommon in the forests of the central provinces, though it reaches the Urals.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n472/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n472/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 474,
+   "page": "274",
+   "lines": [
+    [
+     474,
+     4
+    ],
+    [
+     474,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "274",
+     "text_layer": "In Denmark it is scarce, and in Heligoland it has only once been taken; but southward it is generally distributed throughout most of Europe down to Turkey, as well as in the Caucasus, Asia Minor and North Persia; it is, however, very local in Greece, unknown in Sardinia and Corsica, and rare in Sicily, though common on the mainland of Italy.",
+     "text": "In Denmark it is scarce, and in Heligoland it has only once been taken; but southward it is generally distributed throughout most of Europe down to Turkey, as well as in the Caucasus, Asia Minor and North Persia; it is, however, very local in Greece, unknown in Sardinia and Corsica, and rare in Sicily, though common on the mainland of Italy.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 474,
+   "page": "274",
+   "lines": [
+    [
+     474,
+     15
+    ],
+    [
+     474,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "274",
+     "text_layer": "Early in April an old abode is occasionally utilized, but usually a new circular hole is hewn in a trunk or branch of some tree whose wood is not necessarily decayed; the excavation running horizontally till the heart is reached, and then turning downwards for a short distance, when it is enlarged to form a suitable receptacle for the 5-7 pure glossy white eggs, slightly pyriform in shape: measurements i \"3 by \"88 in.",
+     "text": "Early in April an old abode is occasionally utilized, but usually a new circular hole is hewn in a trunk or branch of some tree whose wood is not necessarily decayed; the excavation running horizontally till the heart is reached, and then turning downwards for a short distance, when it is enlarged to form a suitable receptacle for the 5–7 pure glossy white eggs, slightly pyriform in shape: measurements 1·3 by ·88 in.",
+     "differences": [
+      {
+       "text_layer": "i \"3 by \"88 in",
+       "scan": "1·3 by ·88 in"
+      },
+      {
+       "text_layer": "5-7",
+       "scan": "5–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 474,
+   "page": "274",
+   "lines": [
+    [
+     474,
+     21
+    ],
+    [
+     474,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "274",
+     "text_layer": "The discarded chips of wood are rarely removed from below, and often serve to indicate the position of the nest.",
+     "text": "The discarded chips of wood are rarely removed from below, and often serve to indicate the position of the nest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 474,
+   "page": "274",
+   "lines": [
+    [
+     474,
+     23
+    ],
+    [
+     474,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "274",
+     "text_layer": "The note most frequently heard is the loud laughing pleu, pleu, pleu, popularly supposed to foretell rain, for which reason \" Rainbird \" is a common name in some parts, as well as \"Yaffle\" and \" Woodwale.\"",
+     "text": "The note most frequently heard is the loud laughing pleu, pleu, pleu, popularly supposed to foretell rain, for which reason “Rainbird” is a common name in some parts, as well as “Yaffle” and “Woodwale.”",
+     "differences": [
+      {
+       "text_layer": "\" Rainbird \"",
+       "scan": "“Rainbird”"
+      },
+      {
+       "text_layer": "\"Yaffle\" and \" Woodwale.\"",
+       "scan": "“Yaffle” and “Woodwale.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 474,
+   "page": "274",
+   "lines": [
+    [
+     474,
+     26
+    ],
+    [
+     474,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "274",
+     "text_layer": "In search of timber-haunting beetles, spiders and other insects, this ^^'oodpecker may be seen climbing obliquely up some trunk or branch with short jerking movements, assisted by the stiff-pointed feathers of the tail, until, on arriving at the top, it passes with dipping flight to some other tree; it also feeds to a great extent on ants in summer, and on other ground-insects during the great part of the year, while it has been said to eat nuts and acorns.",
+     "text": "In search of timber-haunting beetles, spiders and other insects, this Woodpecker may be seen climbing obliquely up some trunk or branch with short jerking movements, assisted by the stiff-pointed feathers of the tail, until, on arriving at the top, it passes with dipping flight to some other tree; it also feeds to a great extent on ants in summer, and on other ground-insects during the great part of the year, while it has been said to eat nuts and acorns.",
+     "differences": [
+      {
+       "text_layer": "^^'oodpecker",
+       "scan": "Woodpecker"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 474,
+   "page": "274",
+   "lines": [
+    [
+     474,
+     37
+    ],
+    [
+     474,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "274",
+     "text_layer": "Length 12-5 in.",
+     "text": "Length 12·5 in.",
+     "differences": [
+      {
+       "text_layer": "12-5",
+       "scan": "12·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up"
+   ],
+   "label": "Length",
+   "value": "12·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "31.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 474,
+   "page": "274",
+   "lines": [
+    [
+     474,
+     37
+    ],
+    [
+     474,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "274",
+     "text_layer": "wing 6-4 in.",
+     "text": "wing 6·4 in.",
+     "differences": [
+      {
+       "text_layer": "6-4",
+       "scan": "6·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n473/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "6·4",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "16.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "habitat1",
+     "range1",
+     "habitat3",
+     "range2",
+     "nest2",
+     "nest3",
+     "voice1",
+     "food1",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat2",
+   "leaf": 473,
+   "parts": [
+    [
+     "Even in England",
+     "woodlands (Rodd)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 474,
+   "parts": [
+    [
+     "It is abundant",
+     "has none)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 474,
+   "parts": [
+    "Length 12-5 in.; wing 6-4 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "habitat1",
+  "range1",
+  "habitat3",
+  "range2",
+  "nest2",
+  "nest3",
+  "voice1",
+  "food1",
+  "number1",
+  "number2"
+ ]
+}

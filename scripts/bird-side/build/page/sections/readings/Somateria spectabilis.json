@@ -1,0 +1,960 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male king eider has an orange knob above his bill, shaped rather like a crown. That knob is why the bird is called “king”.",
+   "key_sha256": "3847c5c815fb00d9608e64a04fbccd33219cf5c14f6f9a50d53b1537fdfaaf7d",
+   "note": "The grounds say \"called 'king' because […]\", and the line gives exactly this.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His feathers of many colours also make one think of a king’s robes.",
+   "key_sha256": "b5513e73866df07f635e7cc0c4eb8a624106e125877b7d2e0e827cb264e5b0ed",
+   "note": "The grounds say \"the male's multicoloured […]\", which the line says in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that in the breeding season the grown male’s bill grows huge lumps, rounded or squarish, that bulge high out of its line.",
+   "key_sha256": "753955f49e6c04996577ea580e71fcea392a4604e4e481f1cfd896c28e4593e2",
+   "note": "Coues 1903 says \"In adult ♂, in breeding season, the bill develops immense rounded or squarish lateral frontal processes, bulging high out of line with rest of bill\". \"Huge lumps\" is a plainer word for these processes.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says the lumps are soft and held up by a fatty mass, and that in winter they shrink and flatten.",
+   "key_sha256": "2f881e1a09f549190bcd9e7698ec012b1ca181a96edf44011cad35c9d3201f9d",
+   "note": "Coues says the processes \"are soft\", rest on \"a mass of fatty substance upon which they are supported\", and \"shrink and become more depressed in winter\". \"Flatten\" is a fair plainer word for \"become more depressed\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is mostly black, with a white breast tinged with buff and a head of many colours. Neck, nape and head are pale bluish grey, with pale green on the cheek.",
+   "key_sha256": "f96c2956831b1c98f58a110772e1683985961c2b98464d9b2854b92c7ddf0ec6",
+   "note": "The grounds give \"mostly black body […]\" and \"cheek is pale green\", all as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the article’s description the bill is red, its nail white and its large knob yellow. A 1903 book calls the bill reddish-orange.",
+   "key_sha256": "be6b3067705c85d0af84a6d56daebe57a4f659c835b334023e701d843538e398",
+   "note": "The article says the bill \"is red with […]\". Coues 1903 says \"Bill reddish-orange\".",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "bill"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says a female can hardly be told from other female eiders by her feathers, but is readily recognised by her bill.",
+   "key_sha256": "c9bbf335eeb6117b67994fde49572fd575e343f672d82026cfe847d90162c175",
+   "note": "Coues 1903 says \"Hardly distinguishable from other ♀ Eiders in plumage, but readily recognized by the bill\", which the line follows closely.",
+   "rests_on": [
+    "female"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 50–70 cm",
+   "key_sha256": "c9fd74108907b93a8c999727ac0c5611a74b907eecb5f96b7d3a1fa021125728",
+   "note": "The sentence says \"measuring 50–70 […]\"; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 86–102 cm",
+   "key_sha256": "02ea0889cb34f121217580b03d93b47da478d547a9017da6319cc9f37c9255f1",
+   "note": "The sentence says \"a wingspan of […]\"; the figure is the wingspan, as named.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight, on average: 1.668 kg",
+   "key_sha256": "f152093400ff1029d869ba26444e43ec8ef4dd81215f4b48837c6e53bc999361",
+   "note": "The sentence says \"a mean weight […]\"; this is the male's figure and the hedge \"on average\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight, on average: 1.567 kg",
+   "key_sha256": "51e6b8179504cc8a17e3ba7c7739890af1dedd1dda3ece1c10f53970cb2fd060",
+   "note": "The source gives \"a mean weight of ... 1.567 kg (3.45 […]\", so the figure, the unit and \"on average\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is warm brown all over, with head and neck a little paler. Now and then she is called a “queen eider” in everyday talk.",
+   "key_sha256": "a35b6e25790a230210d9f2b46b0bc8439e3b3dd6aa7718e791d4ca679649c3af",
+   "note": "The source says \"a warm brown […]\" and \"occasionally colloquially referred […]'\". \"Now and then\" keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "look-e",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the drake, the male, moults into an “eclipse” plumage that is in a general way like that of the duck, the female.",
+   "key_sha256": "8aa93bdaea0b561769dce907f461d7d8435993971608442a8e5f66ba023ae9b3",
+   "note": "Coues 1903 says \"the drake moults to an 'eclipse' plumage which in a general way is like that of the duck\". The source kind and year match. Leaving out \"As usual\" is only an omission.",
+   "rests_on": [
+    "eclipse"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "King eiders pass most of the year at sea, close to coasts in the far north.",
+   "key_sha256": "59bc4d327116e114c0f2b44f4eda3ffe8107090c59de3f27695bc1345c3c05db",
+   "note": "The source says \"spend most of […]\". \"At sea, close to coasts in the far north\" is a plainer rendering that keeps \"most\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They migrate to the Arctic tundra and breed there in June and July, on tundra of many kinds.",
+   "key_sha256": "4514cf50c97c677a9fb21e666720c8c78675522f6006487f2c1b9b39d87a5980",
+   "note": "The sources say \"migrate to Arctic […]\" and \"using a variety […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it a thoroughly maritime bird, much attached to its Arctic waters and sometimes found far out at sea.",
+   "key_sha256": "37505aa4fb57836c9fa1b41937715f5b042c62f8204dd12d3edf80902efa291f",
+   "note": "Coues 1903 says \"a thoroughly maritime bird, sometimes found far at sea, and much attached to its Arctic waters\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food: starfish, sea anemones, sea urchins and mollusks, as well as crustaceans such as king crabs.",
+   "key_sha256": "835bab903068f9ee12ac7191e1bf7a2275f858dc8dd178f7e86952a84edcfba3",
+   "note": "The line has the same list as the source: \"mollusks, crustaceans like […]\". Only the order differs.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At sea, where it spends a large part of the year, it dives for animals without backbones that live on the sea bed.",
+   "key_sha256": "87a6fe0ed18151f96117262a0990089168dcd67b569efe17213ea5d9b1634ee8",
+   "note": "The source says \"For much of […].\" Animals without backbones on the sea bed is a fair plain rendering of benthic invertebrates.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it feeds more on lakes and ponds of fresh water. There it dabbles, eating mainly small invertebrates plucked off the top of the water.",
+   "key_sha256": "80c7f49c38154dc7f3b3daa94d9055b90bbb4e2f74c36803fbc89a5bb9f5becb",
+   "note": "The source says \"does more of […]\". \"Mainly\" keeps \"primarily\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–7 eggs",
+   "key_sha256": "14824185288d60a9bbe2ac722e6bf5d082917e9ecbec3af0eb5ade2d5dfc165e",
+   "note": "The source says \"She lays a […]\", and the span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "clutch-lead",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch Another sentence of the article:: 4–7 eggs",
+   "key_sha256": "b1734f1ca4b149e3ad5c4c7e8a679722b2776ffbe70eefb622e023ecefb0c0c0",
+   "note": "\"four to seven eggs\" gives 4–7 eggs, and the name fits the sentence. The label carries a stray \"Another sentence of the article::\", which is a layout fault, not a claim; the other sentence's 2–7 is set apart as another sentence.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 22–23 days",
+   "key_sha256": "425916178bb577c19a9cd3ea935bdcf927be9f304917d8fc360d1c7c91f96d9b",
+   "note": "\"incubates for 22 […]\" matches 22–23 days.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female makes the nest, which is usually near water: a scrape in the ground. She lines it with plants and with down feathers off her own body.",
+   "key_sha256": "3731712854e90bab7882d2e04371c898eb99b7b475e8e6f682b8153a3d478084",
+   "note": "\"builds a scrape […]\" and \"lines it with […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs.",
+   "key_sha256": "3112c893c26a8e3fa10febc73fe09cf00805a4d3e94dd7bde050567f1d9ee944",
+   "note": "\"which she alone incubates\" carries \"Only the female sits on the eggs\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book counts about 6 eggs, dull greenish-gray, smaller than other eiders’ and laid mostly in July.",
+   "key_sha256": "a697e15552fd5243b61d85d3b71ea35acf53830cae39427438f1e770b2e30afa",
+   "note": "Coues 1903 says \"eggs about 6\", \"smaller than those of other Eiders\", \"color dull greenish-gray\" and \"laid mostly in July\". The source kind and year are right, and the hedges \"about\" and \"mostly\" are kept.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the birds can gather in large flocks on coastal waters that suit them.",
+   "key_sha256": "d3ba34a9852446677b27594e44654bbfdece9a6aebdde91ab8019651650cb44c",
+   "note": "\"Wintering birds can […]\". The hedge \"can\" is kept.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some winter flocks number more than: 100,000 birds",
+   "key_sha256": "180fe1e6a2cc455ff0807ffee84f22be53c21ffd2abb22f9a33f5b9fa178918a",
+   "note": "\"some flocks exceeding […]\" carries \"Some winter flocks number more than: 100,000 birds\".",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male sings a trembling coo, like a dove’s. It has been written down as “hoo-hoo-hooo” or “croo-croo-croo”.",
+   "key_sha256": "b06d4d0b7704df9be69bf193a9c7ee2e3b44e680bb09823131c9b5493b2a047f",
+   "note": "\"quavering, dove-like […]\".",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female makes several kinds of low sound: growls, grunts and clucks.",
+   "key_sha256": "8c2ae1c7e0dca6cee9cde5e0b5fb798881ba1daab1a116d981380738e0779d2b",
+   "note": "\"a variety of […]\" gives several kinds of low sound.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The five lands under “Breeds” are filled whole, though the sentence speaks only of their Arctic coast, and Norway’s main part for its north. Canada’s east is “Winters”, the rest of Canada “Breeds”.",
+   "key_sha256": "6d5162976cf9ec6c082e0b62a91a6345e2a1ceb40a06f00170e2445bc5ede0d5",
+   "note": "The map lists Canada whole under Breeds and \"Eastern Canada (Canada)\" under Winters. The grounds do not show that the rest of Canada alone is filled as Breeds. The line also says the five Breeds lands are \"filled whole\", which sits against its own split of Canada. The Arctic-coast and northern-Norway remarks are right.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s2",
+    "wp:Habitat_and_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The king eider lives all round the pole, throughout the Arctic. Its breeding grounds are the Arctic coasts of Russia, Svalbard, Greenland, Canada and Alaska.",
+   "key_sha256": "e21d03c529506b83929085a3053eb1ccb4f44e2bb719d4f07d936e77e77a0eff",
+   "note": "The grounds say 'circumpolar, found throughout […]' and 'breeds on the […]'. The line keeps both and lists the same lands in another order.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s1",
+    "wp:Habitat_and_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It winters at sea in arctic and subarctic waters, above all in the Bering Sea, off northern Norway, off eastern Canada and off Greenland’s west coast.",
+   "key_sha256": "bae3748e1fed8bff14074d90e90f0d5d32d5df51b9355496092cc977017b2163",
+   "note": "The grounds say 'winters in arctic […]'. 'Above all' stands for 'most notably' and names the same four places.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also turns up every year off Scotland, off Kamchatka and off the north-eastern United States.",
+   "key_sha256": "0737816c5f16018bb9c7577e90aa1f1bc9f4841c0e1efa6f148f7aa33628bd10",
+   "note": "The grounds say 'also occurs annually […]'. 'Turns up every year' renders 'occurs annually'.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s5"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it going south in winter in great numbers to the Aleutian Islands and beyond, on the Pacific side. On the Atlantic side it reaches New York rarely but regularly, and Georgia only as an exception.",
+   "key_sha256": "18156d3cf837516703bcb7deeed40c35cc8db138b2dadfbe7d94307670ee410f",
+   "note": "Coues 1903 says 'S. in winter on the Pacific side in great numbers to the Aleutian Islands and beyond' and 'on the Atlantic side S. rarely but regularly to New York, exceptionally to Georgia'. The line matches this, and the source kind and year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that birds found far south are mostly stray young ones.",
+   "key_sha256": "b1933d8e87bf5ba791c3cc27948ffa22a0df96627eca29d1c6bad9084c16df48",
+   "note": "Coues 1903 says 'individuals found far south are mostly stray young ones'. The line keeps the hedge 'mostly'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The king eider’s population is large and its range vast; that is why it is listed as of least concern.",
+   "key_sha256": "6620e5923d83327bc90bda2f2e4586e44a5991d0d6c26378775fd0d040c4ff93",
+   "note": "The grounds say 'Due to its […] IUCN'. The line keeps the reason and leaves out the IUCN's name, which is allowed.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs and young have many predators, among them the Arctic fox, the parasitic jaeger, the common raven and the glaucous gull.",
+   "key_sha256": "7a918de8a8e67d5ab629a4694f2431f69ec32e1c8dcee07c3fa2150be26c1972",
+   "note": "The grounds say 'As eggs and […]'. The line gives the same four and keeps 'among them' for 'including'.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p2/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring, fresh meat regularly comes from the king eider, which is called qengallek in Yup’ik.",
+   "key_sha256": "5f2fab45f38ac033469a4f053c54d97387edc1772782a9de4fde494ab7ffa16c",
+   "note": "The grounds say 'qengallek ... in Yup'ik, is […]'. The line only rephrases this.",
+   "rests_on": [
+    "wp:Traditional_uses/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Late in April their migration begins to pass the Yukon–Kuskokwim Delta, and great numbers of them are hunted.",
+   "key_sha256": "b0b8eac00353518c25c3d0c93374ef5d771fee4ab58ab2dd09a6edc38ef2981f",
+   "note": "The grounds say 'begin their migration […]'. The line matches.",
+   "rests_on": [
+    "wp:Traditional_uses/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "life",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female holds the age record for king eiders: at least 18 years and 11 months.",
+   "key_sha256": "8ad9621dfd83aa92844335136ee00bd833ab97b5c158a9885b0a2a5c65355a14",
+   "note": "The grounds say 'The oldest known […]'. The line keeps the figure and 'at least'.",
+   "rests_on": [
+    "wp:Longevity/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "life-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1940, already an adult, she got her ring south of Gambell in Alaska; in 1958 she was shot at Utqiagvik, also in Alaska.",
+   "key_sha256": "90ba109ea43e5318d45acbeb9b67065ccbd51bc7a1da026190a686baa6f517ee",
+   "note": "The ground says \"ringed (banded) as […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Longevity/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A single bird’s weight can change a great deal with the seasons: it may be as low as 0.9 kg at one time and as high as 2.2 kg at another.",
+   "key_sha256": "4e14790c8c8fd80d652d380fef62852a9adf211b376f5b185f10be3c66c59313",
+   "note": "The ground says \"An individual bird's […]\"; the line keeps the figures and the hedge \"may\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In May king eiders go past Point Barrow, in the north of Alaska: several hundred thousand of them, on the way to breeding grounds in Canada and Alaska.",
+   "key_sha256": "be991d0c84794cb116b46dd0963813466012a45f4306278da057c7596721ef2b",
+   "note": "The ground says \"In May, several […]\"; the line matches.",
+   "rests_on": [
+    "wp:Traditional_uses/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The females bring up the young together.",
+   "key_sha256": "35706210ed5487e4fee83b42f8d4e3caf5e884261d9d1d2677994d5502430fb1",
+   "note": "\"The young are […]\" is rendered plainly as \"bring up the young together\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are greyish brown. A young male needs three years to get his full adult feathers.",
+   "key_sha256": "d3ceabfb3731a9873c106b303e903f5430fe5a51b1463983491c21dafbdaa731",
+   "note": "The grounds say \"Juvenile birds are […]\" and young males take \"three years to […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“King eider” was translated directly from the bird’s name in Icelandic.",
+   "key_sha256": "48772dec70b3ae326b3fc5734f82dc020c7c4d1c620361c80e7d0882b5d894c3",
+   "note": "The ground says \"king eider, is […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Eider” is a Swedish, German or Dutch word that goes back to Icelandic, and through it to Old Norse.",
+   "key_sha256": "8d51914c61a4ddea5dad44e2ea59c912c74869ab47620cf15f7a7969ca1a0836",
+   "note": "The ground says \"a Dutch, German […]\"; the line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spectabilis, the second word of its scientific name, is Latin for “worth seeing”, “remarkable” or “showy”: the grown male’s feathers are handsome.",
+   "key_sha256": "e3fc630db01e158c967689802e2e0069f1dca552c146831583a117f7d67cc74f",
+   "note": "The ground says \"Latin for 'showy […]\"; the line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book renders the Latin word as “conspicuous, spectacular”.",
+   "key_sha256": "aec6046cacc227df265a093a98b5f7f647921c0a8b6499722b2119ab8540ccd2",
+   "note": "Coues, Key to North American Birds, 1903, gives \"Lat. spectabilis, conspicuous, spectacular\"; the line names the right kind of source and year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Somateria, its genus, joins the Greek words for “body” and “wool”: a “woolly body”, for the eider’s famously soft, thick down.",
+   "key_sha256": "460fbe4856a089e010263e505b93627539fcfa66c3521190ec902084f51244d4",
+   "note": "The ground says sōma \"body\" and erion \"wool\", \"wooly body\", \"a reference to […]\"; the line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus first described the bird in 1758 and put it with the other ducks in the genus Anas. In 1819 it was moved to Somateria, with the other large eiders, by William Elford Leach.",
+   "key_sha256": "adfc0f152b8f8ca1eaf8a1e163a64894fcd731d00ef8fa7a7f2ef0a4987cb5a5",
+   "note": "The grounds say Linnaeus in 1758 \"assigned it to […]\". They also say Leach in 1819 \"moved it and […]\"; the line says nothing more.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s1",
+    "wp:Taxonomy_and_etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans” and a crab for “king crabs”. Both words are Wikipedia’s.",
+   "key_sha256": "d4422ca6a5df5a549e25cf29765496a4728a714f563136d320859764e8d14315",
+   "note": "Both \"crustaceans\" and \"king crabs\" stand in the sentence \"crustaceans like king […] the pictures are a shrimp and a crab as the note says.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Greenland is drawn as “Breeds” alone, though birds also winter off its west coast. The Bering Sea, named in the second line below, has no fill. Scotland, the north-east of the United States, New York and Georgia, named in the lines after it, are not filled.",
+   "key_sha256": "ecceef595abacba45952f3a15ac8a22eda8f77940a899eb0a8e1c8ff04a5b7b0",
+   "note": "The map's breeding list has Greenland and its winter list does not, though the sentence names \"the west coast […]\" in winter. The Bering Sea (second line), Scotland and the north-eastern United States (third line), and New York and Georgia (fourth line) are not among the filled areas. Leaving out Kamchatka is no fault.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s2",
+    "wp:Habitat_and_range/p1/s3",
+    "wp:Habitat_and_range/p1/s3",
+    "wp:Habitat_and_range/p1/s1",
+    "wp:Habitat_and_range/p1/s2",
+    "wp:Habitat_and_range/p1/s3",
+    "wp:Habitat_and_range/p1/s5",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Alaska”, “Canada”, “Greenland”, “Svalbard” and “Russia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska, Canada, Greenland, Svalbard and Russia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f4d8a0902b994b81ef581978f1daee23deff3e8b193e4debf29742443ea52005",
+   "note": "\"It breeds on […]\" names a part (the Arctic coast) of each land as a breeding place, so the part rule fills each land whole.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Eastern Canada (Canada)” is filled and listed under “Winters”, for these words of Wikipedia’s: “eastern Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4adac21ae9aa7983468deed6b604ca3291ff2820dc1c83e94645fd1e026a1316",
+   "note": "\"It winters in […] ... eastern Canada\" names eastern Canada as a wintering place with no hedge. The sentence means the waters off it, but it names the area itself.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” is filled and listed under “Winters”, for these words of Wikipedia’s: “northern Norway”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "81f1739aa143854026fa11dc4e84921ea4b7ca4adb03be6abe1e6bab711cef17",
+   "note": "\"It winters ... most notably in ... northern Norway\" names a part of Norway as a wintering place, so the part rule fills the main area.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e26215f24f6686b91984ecd349ec3eb14fcab3d5c82e71dec8fca04f758752a8",
+   "note": "The sentence says the bird \"is listed as […]\". That is the same status, and the sentence gives no year.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A knob like a crown",
+   "key_sha256": "a14151c2e7b274d3f3ad6a3540d93d698b760b0b52490657580eef6e11943109",
+   "note": "The grounds say the bird is called \"king […]\", so the title fits the part on what the bird is known for.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s4",
+    "wp:Taxonomy_and_etymology/p2/s4",
+    "nest1",
+    "nest1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "bill",
+    "female"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "bf29c5a29c950b9278b96aa88ef1ef355844a9b30eab32a31284f2584ec299cf",
+   "note": "The sentence says \"measuring 50–70 […]\", and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "677f666a4b8dcded86570a7f1f1fe3282a816a83c7e579e00bef08a71ba88ab5",
+   "note": "The sentence says \"with a wingspan […]\", so \"Its wings, spread\" names the wingspan rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "882f3ba761ccb665b33f78026743d8bceb0ce11bb48e95979ea7cd019f088e96",
+   "note": "The title stands over the length (50–70 cm), wingspan (86–102 cm), mean weights and plumage of the female and of the eclipse drake. All of these are size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "eclipse"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "a2bf40187d74294133f56b6d8600e9ed6a8e0201b35f8cad95db839fe5c07881",
+   "note": "Wikidata gives 'mass: 73 gram' with the role 'birth weight', so the name 'Weight at birth' says just what the statement says.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "7a20ee85961432cb5d6f34466b5006a7709a6d12f2117e249581b2787df65c08",
+   "note": "The 73 g figure comes from Wikidata's item Q207846, so the line 'Wikidata's figure.' is right.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which matches the words before it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flocks and voice",
+   "key_sha256": "c2ce2f96c57567bebe27d9577d4d27b83e4de43ccdc6ed8a152ffac6d39473de",
+   "note": "The title stands over the wintering flocks ('large flocks', 'exceeding 100,000 birds') and the male's and female's calls. Both flocks and voice are what stand under it.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s4",
+    "wp:Habitat_and_range/p1/s4",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "6a480fd06639de99d282bc7fce39885b4cb143f1423c672ca55129c9a9a88065",
+   "note": "The title stands over the IUCN 'least concern' status, the predators, the hunting and the oldest known bird ('at least 18 […]'). These fit conservation and life span, and the title claims no more than they say.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_and_threats/p1/s1",
+    "wp:Conservation_and_threats/p2/s1",
+    "wp:Traditional_uses/p1/s1",
+    "wp:Traditional_uses/p1/s2",
+    "wp:Longevity/p1/s1",
+    "wp:Longevity/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "false",
+   "line": "The sentences speak only of the Arctic coast of Russia, Svalbard, Greenland, Canada and Alaska, and of northern Norway. The map fills the lands themselves, Norway as its main part. Canada is listed under “Breeds”, and its east under “Winters” as well.",
+   "key_sha256": "1a4351ab9a5e8e10f670fb438fe539f026bf68d88101a9abecfc369d3790c6c7",
+   "note": "The line says the sentences speak 'only' of the Arctic coast of those lands and northern Norway, but the winter sentence also names 'the Bering Sea […]' and 'eastern Canada'. The 'only' is not carried. The rest (Canada under Breeds, Eastern Canada and Norway's main part under Winters) matches the map's legend.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s2",
+    "wp:Habitat_and_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Of Russia, Svalbard, Greenland, Canada and Alaska the breeding sentence names the Arctic coast, and of Norway the winter sentence names the north. The map fills these lands themselves, Norway as its main part. Canada is listed under “Breeds”, and its east under “Winters” as well.",
+   "key_sha256": "3e5350f81b82a89e4a41af9f7adb72a1b653f94e5a85219813a4444252653551",
+   "note": "The breeding sentence says \"on the Arctic […]\", and the winter sentence says \"northern Norway\" and \"eastern Canada\". The legend fills Alaska, Canada, Greenland […] under Breeds and \"Eastern Canada (Canada)\" and \"Norway (main part)\" under Winters, as the line says.",
+   "rests_on": [
+    "wp:Habitat_and_range/p1/s2",
+    "wp:Habitat_and_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans” and a crab for “king crabs”. Both words are Wikipedia’s.",
+   "key_sha256": "c26e38cb1007cc94a22b9e0b3839852502b4085d153fca9835bb4bbd4ed8651b",
+   "note": "Both \"crustaceans\" and \"king crabs\" appear in the sentence \"It feeds on […]...\". The readings describe the pictures as a shrimp and a crab, which the line rightly offers only as what stands for each word.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Somateria spectabilis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "King eiders pass most of the year at sea, close to coasts in the far north.",
+   "key_sha256": "1e315fed674ed2ccb0dabad139bddf2a18df67b4090a606d9941985b2f3b45d6",
+   "note": "The line rests on \"spend most of […]\", which keeps the hedge \"most of the year\". \"Far north\" is carried by \"high latitudes\" together with \"found throughout the Arctic\", and \"at sea, close to coasts\" is a plain wording of \"coastal marine\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_range/p1/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,843 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Buteo buteo",
+ "common": "Common Buzzard",
+ "card": {
+  "id": 78,
+  "common": "Common Buzzard",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 123,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": true,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Male buzzards make a spectacular breeding display, flying high then spiraling down over and over.",
+  "power": "Instead of paying any costs, you may play this bird on top of another bird on your player mat. Discard any eggs and food from that bird. It becomes a tucked card.",
+  "color": "white",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 535,
+   "page": "321",
+   "lines": [
+    [
+     535,
+     1
+    ],
+    [
+     535,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 535,
+     "page": "321",
+     "text_layer": "THE COMMON BUZZARD. BuTEO VULGARIS, Leach.",
+     "text": "THE COMMON BUZZARD. Búteo vulgáris, Leach.",
+     "differences": [
+      {
+       "text_layer": "BuTEO VULGARIS, Leach",
+       "scan": "Búteo vulgáris, Leach"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Common Buzzard”, Buteo vulgaris, Leach",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n534/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 535,
+   "page": "321",
+   "lines": [
+    [
+     535,
+     3
+    ],
+    [
+     535,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 535,
+     "page": "321",
+     "text_layer": "As regards the British Islands, the epithet ' common ' is annually becoming less and less applicable to this species; but there are districts in England — especially in the west — as well as Wales, where the bird may still be seen circling high in the air, and be heard uttering its plaintive mewing cry.",
+     "text": "As regards the British Islands, the epithet ‘common’ is annually becoming less and less applicable to this species; but there are districts in England—especially in the west—as well as Wales, where the bird may still be seen circling high in the air, and be heard uttering its plaintive mewing cry.",
+     "differences": [
+      {
+       "text_layer": "' common '",
+       "scan": "‘common’"
+      },
+      {
+       "text_layer": "England — especially in the west — as",
+       "scan": "England—especially in the west—as"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n534/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n534/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 535,
+   "page": "321",
+   "lines": [
+    [
+     535,
+     7
+    ],
+    [
+     535,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 535,
+     "page": "321",
+     "text_layer": "Sixty years ago it used to breed in Norfolk and other eastern counties abounding with Partridges and ground-game, without being considered incompatible with their existence; but with the increase of Pheasant-worship the doom of the Buzzard was sealed.",
+     "text": "Sixty years ago it used to breed in Norfolk and other eastern counties abounding with Partridges and ground-game, without being considered incompatible with their existence; but with the increase of Pheasant-worship the doom of the Buzzard was sealed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n534/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n534/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 535,
+   "page": "321",
+   "lines": [
+    [
+     535,
+     16
+    ],
+    [
+     535,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 535,
+     "page": "321",
+     "text_layer": "The Common Buzzard appears to reach its northern breeding-limit at about lat. 66° in Sweden; while in Russia it is seldom found to the east of the Baltic Provinces or of the Vistula, beyond which its place is taken by the more rufous African Buzzard {B. deserioriun of many authors); and Dr. Menzbier thinks that where the two forms or species meet they interbreed.",
+     "text": "The Common Buzzard appears to reach its northern breeding-limit at about lat. 66° in Sweden; while in Russia it is seldom found to the east of the Baltic Provinces or of the Vistula, beyond which its place is taken by the more rufous African Buzzard (B. desertorum of many authors); and Dr. Menzbier thinks that where the two forms or species meet they interbreed.",
+     "differences": [
+      {
+       "text_layer": "{B. deserioriun",
+       "scan": "(B. desertorum"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n534/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n534/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 535,
+   "page": "321",
+   "lines": [
+    [
+     535,
+     21
+    ],
+    [
+     536,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 535,
+     "page": "321",
+     "text_layer": "From Poland westward, however, the Common Buzzard is generally distributed throughout Europe;",
+     "text": "From Poland westward, however, the Common Buzzard is generally distributed throughout Europe;",
+     "differences": []
+    },
+    {
+     "leaf": 536,
+     "page": "322",
+     "text_layer": "migrating to some extent even from Northern Germany during the colder months, but residing in the central districts.",
+     "text": "migrating to some extent even from Northern Germany during the colder months, but residing in the central districts.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n534/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n534/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 536,
+   "page": "322",
+   "lines": [
+    [
+     536,
+     7
+    ],
+    [
+     536,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "322",
+     "text_layer": "Our Buzzard, however, inhabits the Cape Verde Islands, Canaries and Madeira, while the Azores owe their name to its abundance when the Portuguese discovered that group.",
+     "text": "Our Buzzard, however, inhabits the Cape Verde Islands, Canaries and Madeira, while the Azores owe their name to its abundance when the Portuguese discovered that group.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 536,
+   "page": "322",
+   "lines": [
+    [
+     536,
+     10
+    ],
+    [
+     536,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "322",
+     "text_layer": "Cliffs, especially those covered with ivy or scrub, are favourite resorts in Wales, the Lake country and Scotland; but in wooded districts the nest is usually built in a tree, and, when placed in a fork, is frequently a deep, bulky structure of sticks, with a slight cavity on the top, lined and surrounded with green leaves, which are renewed from time to time.",
+     "text": "Cliffs, especially those covered with ivy or scrub, are favourite resorts in Wales, the Lake country and Scotland; but in wooded districts the nest is usually built in a tree, and, when placed in a fork, is frequently a deep, bulky structure of sticks, with a slight cavity on the top, lined and surrounded with green leaves, which are renewed from time to time.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 536,
+   "page": "322",
+   "lines": [
+    [
+     536,
+     15
+    ],
+    [
+     536,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "322",
+     "text_layer": "The 3-4 eggs are greyish-white, blotched and streaked with reddish-brown and pale lilac; measurements 2*25 by 175 in.",
+     "text": "The 3–4 eggs are greyish-white, blotched and streaked with reddish-brown and pale lilac; measurements 2·25 by 1·75 in.",
+     "differences": [
+      {
+       "text_layer": "2*25 by 175",
+       "scan": "2·25 by 1·75"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 536,
+   "page": "322",
+   "lines": [
+    [
+     536,
+     17
+    ],
+    [
+     536,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "322",
+     "text_layer": "Both birds take part in incubation, which usually begins about the middle of April and lasts four weeks.",
+     "text": "Both birds take part in incubation, which usually begins about the middle of April and lasts four weeks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 536,
+   "page": "322",
+   "lines": [
+    [
+     536,
+     19
+    ],
+    [
+     536,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "322",
+     "text_layer": "There is no evidence that this species is destructive to game, its ordinary food consisting of field-mice, moles and other small mammals, frogs, reptiles, grasshoppers, and even earth-worms; but it takes small birds when it can pounce upon them unawares.",
+     "text": "There is no evidence that this species is destructive to game, its ordinary food consisting of field-mice, moles and other small mammals, frogs, reptiles, grasshoppers, and even earth-worms; but it takes small birds when it can pounce upon them unawares.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 536,
+   "page": "322",
+   "lines": [
+    [
+     536,
+     22
+    ],
+    [
+     536,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "322",
+     "text_layer": "Unless pressed by hunger, it is sluggish in its habits, though when on the wing its spiral gyrations are remarkably graceful.",
+     "text": "Unless pressed by hunger, it is sluggish in its habits, though when on the wing its spiral gyrations are remarkably graceful.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 536,
+   "page": "322",
+   "lines": [
+    [
+     536,
+     28
+    ],
+    [
+     536,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "322",
+     "text_layer": "Length: male 21 in., wing i4'5 in.; female 23 in., wing 16 in.",
+     "text": "Length: male 21 in., wing 14·5 in.; female 23 in., wing 16 in.",
+     "differences": [
+      {
+       "text_layer": "i4'5",
+       "scan": "14·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenm",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 536,
+   "page": "322",
+   "lines": [
+    [
+     536,
+     28
+    ],
+    [
+     536,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "322",
+     "text_layer": "Length: male 21 in.",
+     "text": "Length: male 21 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "21",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "53.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenf",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 536,
+   "page": "322",
+   "lines": [
+    [
+     536,
+     28
+    ],
+    [
+     536,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "322",
+     "text_layer": "Length: male 21 in., wing i4'5 in.; female 23 in.",
+     "text": "Length: male 21 in., wing 14·5 in.; female 23 in.",
+     "differences": [
+      {
+       "text_layer": "i4'5",
+       "scan": "14·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "23",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "58.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wingm",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 536,
+   "page": "322",
+   "lines": [
+    [
+     536,
+     28
+    ],
+    [
+     536,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "322",
+     "text_layer": "male 21 in., wing i4'5 in.",
+     "text": "male 21 in., wing 14·5 in.",
+     "differences": [
+      {
+       "text_layer": "i4'5",
+       "scan": "14·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "14·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "36.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wingf",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 536,
+   "page": "322",
+   "lines": [
+    [
+     536,
+     29
+    ],
+    [
+     536,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 536,
+     "page": "322",
+     "text_layer": "female 23 in., wing 16 in.",
+     "text": "female 23 in., wing 16 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n535/mode/1up"
+   ],
+   "label": "Wing, female",
+   "value": "16",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range1",
+     "nest2",
+     "range2",
+     "range3",
+     "nest4",
+     "nest5",
+     "nest6",
+     "food1",
+     "habits3",
+     "size1",
+     "lenm",
+     "lenf",
+     "wingm",
+     "wingf"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 535,
+   "parts": [
+    [
+     "In Scotland it",
+     "the Shetlands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 535,
+   "parts": [
+    [
+     "In Ireland it",
+     "to spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 536,
+   "parts": [
+    [
+     "Small flocks pass",
+     "and July."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 536,
+   "parts": [
+    [
+     "In the south",
+     "B. desertoriim."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 536,
+   "parts": [
+    "wing 16 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range1",
+  "nest2",
+  "range2",
+  "range3",
+  "nest4",
+  "nest5",
+  "nest6",
+  "food1",
+  "habits3",
+  "size1",
+  "lenm",
+  "lenf",
+  "wingm",
+  "wingf"
+ ]
+}

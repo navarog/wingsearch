@@ -1,0 +1,69 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three separate lines in the print: (KEA PARROT.) in capitals at the right, a rule, the line 'Nestor notabilis, Gould, P. Z. S. 1856, p. 94.', and 'Native names.' in italics at the right; the words give them in this order.",
+   "words": "(KEA PARROT.) Nestor notabilis, Gould, P. Z. S. 1856, p. 94. Native names."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Curly double quotation marks in the print, as in the words.",
+   "words": "“Kea” of the Maoris; “Mountain-Parrot” of the colonists."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "It inhabits the slopes of the Southern Alps, and is driven down to the plains only during severe winters; but those who have visited its alpine haunts report it to be comparatively common."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "At the heads of all the principal rivers in the Canterbury Province it may generally be seen, soaring aloft among the rocks, or foraging amongst the close stunted alpine vegetation."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Amongst holes and fissures in almost inaccessible rocks, in a region often shrouded with dense mists or driving sleet, where the north-west wind rages at times with terrific violence, here the Green Parrot may be observed,"
+  },
+  "nest1-2": {
+   "same": true,
+   "words": "entering or leaving crevices in the rocks, or soaring with motionless wings from peak to peak, far above the screaming Kaka or the chattering Parrakeet."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "At early dawn its peculiar note is heard, very like the mewing of a cat."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "Though in some of the more secluded gullies it may be noticed throughout the day, it really appears to wake up into activity at dusk, being, to a certain extent, nocturnal in its habits."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "In the moonlight nights of winter, numbers have been observed on the ground feeding."
+  },
+  "food5-1": {
+   "same": true,
+   "note": "'pitch-pine' is divided 'pitch-' / 'pine' at a line end, so this picture alone cannot show whether the hyphen belongs to the word.",
+   "words": "Under the effects of such a change, that cuts off the supply of food, the Kea gradually descends the gullies, where a certain amount of shelter has encouraged the growth of the kowhai that yields its supply of hard bitter seeds, the beautiful Pittosporums with their small hard seeds packed in clusters, and the black-berried Aristotelia; these and numerous other shrubs or trees, such as the pitch-pine and totara, furnish the means of life to the Parrot."
+  },
+  "food11-1": {
+   "same": true,
+   "words": "The difference in the case of the Kea is that, in its wild and natural state, it readily feeds on raw meat, and seems to prefer that to its proper vegetable diet."
+  },
+  "habitat12-1": {
+   "same": true,
+   "words": "Dr. Hector found these birds rather plentiful in the snow-mountains of the Otago Province, and so tame that it was easy to knock them over with a stone or other missile."
+  },
+  "voice6-1": {
+   "same": true,
+   "note": "The scan is small. The mark after 'scream' is tiny: it reads as a comma, but a semicolon cannot be ruled out for certain.",
+   "words": "In addition to the mewing cry noticed by Mr. Potts, the Kea utters a short whistle, a chuckle, and a suppressed scream, scarcely distinguishable from the notes of the Kaka (Nestor meridionalis)."
+  },
+  "habitat13-1": {
+   "same": true,
+   "words": "My brother, Mr. John Buller, during his residence in the back Mackenzie country, obtained, at various times, no less than eight live specimens for me; but in every instance they managed to escape, either by eating their way out of the wooden cage, or in some other, unaccountable manner, before reaching their destination."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Nothing is known of the breeding-habits of this species, although, judging from its general economy, it may be safely inferred that it nests in the crevices and crannies of the rocks in its wild alpine haunts."
+  }
+ }
+}

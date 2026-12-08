@@ -425,13 +425,23 @@
    "map": {
     "fills": [
      {
-      "area": "con-north-america",
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
       "kind": "lives",
       "word": {
        "id": "map1",
        "word": "range",
        "from": "Entire temperate North America",
        "to": "Entire temperate North America"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "a ruling of the map’s owner (7 Dec 2026): for a book’s temperate North America, Canada and the main part of the United States are filled, each whole",
+       "on": [
+        "range"
+       ]
       }
      },
      {
@@ -457,7 +467,7 @@
        "from": "even to Alaska",
        "to": "even to Alaska"
       },
-      "why": "a limit (“even to”): the book says how far the range reaches, so these words fill nothing. Alaska lies inside North America, which is filled whole for other words of the book"
+      "why": "a limit (“even to”): the book says how far the range reaches, so these words fill nothing, and Alaska is not drawn"
      },
      {
       "word": {
@@ -466,7 +476,7 @@
        "from": "sometimes Greenland",
        "to": "sometimes Greenland"
       },
-      "why": "the book has the bird there only sometimes, so these words fill nothing. Greenland lies inside North America, which is filled whole for other words of the book"
+      "why": "the book has the bird there only sometimes, so these words fill nothing, and Greenland is not drawn"
      },
      {
       "word": {
@@ -481,7 +491,7 @@
    },
    "which": {
     "id": "which",
-    "say": "North America is filled whole for the book’s “Entire temperate North America”. That is more land than the book means: the continent is coloured also where it is not temperate, and the book’s “sometimes Greenland” gets no fill of its own. The West Indies are drawn as the Caribbean. The book’s “resident in the South” is not drawn: it does not say which lands are meant.",
+    "say": "Canada and the main part of the United States are filled whole for the book’s “Entire temperate North America”. Alaska, which the book gives as an end of the range, and Greenland, where it has the bird only sometimes, are not drawn. The West Indies are drawn as the Caribbean. The book’s “resident in the South” is not drawn: it does not say which lands are meant.",
     "on": [
      "range"
     ]
@@ -882,7 +892,7 @@
   "The spot on the shield: one sentence of the article calls it red, another has a spot of reddish brown there as a rule; the page says usually reddish-brown. A later paragraph of the article says the spot (the callus) is not counted a part of the shield; the page does not go into that. The 1903 book speaks of reddish-black marks near the end of the bill and at the base of the frontal plate.",
   "The book says “frontal plate”, the article “frontal shield”; the page keeps each source’s word. That the plate swells for the breeding season the book gives as hearsay (“it is said”); the page says so.",
   "The chick: the book has black down striped with bright orange-red and a vermilion bill tipped black; the article has orange-tipped plumes on the front half of the body. Both stand in the first fun fact, each as its source’s.",
-  "The map, North America: the book says “Entire temperate North America”. By the rule of names a part of a continent that is named by the continent fills the continent whole; only “interior North America” has a ruling, and a writer adds none. So the continent of the map’s set is filled, from Greenland to Panama: more than the book means. Greenland (the book: “sometimes”) and Alaska (“even to”) get no fill of their own and are listed as named and not drawn, yet both are coloured as parts of the continent. The line under the legend says that the words on Greenland get no fill of their own; that the land lies inside the filled continent stands in the box “About this map”. A first wording of that line said outright that Greenland is filled; a second reader could not settle it from the legend, which lists Greenland as not drawn.",
+  "The map, North America: the book says “Entire temperate North America”. By the rule of names a part of a continent that is named by the continent fills the continent whole; only “interior North America” has a ruling, and a writer adds none. So the continent of the map’s set is filled, from Greenland to Panama: more than the book means. Greenland (the book: “sometimes”) and Alaska (“even to”) get no fill of their own and are listed as named and not drawn, yet both are coloured as parts of the continent. The line under the legend says that the words on Greenland get no fill of their own; that the land lies inside the filled continent stands in the box “About this map”. A first wording of that line said outright that Greenland is filled; a second reader could not settle it from the legend, which lists Greenland as not drawn. Second pass of 7 Dec 2026 (the three rulings of that day): the owner ruled that “Temperate N. Am.” is drawn as Canada and the United States, and the book’s “Entire temperate North America” is the same region written out. The continent is no longer filled whole: Canada and the main part of the United States are, as “Lives”; the fill names the ruling as its ground, as the generator lets a fill do, and that ground is handed to the second reader. Greenland and Alaska are plain now, and the reasons given for not drawing them say so. Mexico, Central America and the Caribbean keep the book’s own fill.",
   "The map, the South: a first form drew “resident in the South” as “All year” on the southern states of the United States. A second reader doubted it: after Mexico, Central America and the West Indies, “the South” may be the south of the whole range. The words are now listed as named and not drawn, and the line under the legend says so; the third Range line still gives the book’s words.",
   "The map, Wikipedia’s places: Mexico is marked “All year” for the sentence of the opening that has the bird there year-round (clause “named”); the Caribbean is marked “All year” for the sentence on the coots resident there, which were once split off as the Caribbean coot (clause “named”). Not added: the Pacific and south-western United States (the set has no area of that name, and the United States filled whole as “All year” would say too much); Panama as a winter land (an end of the winter range; told in a line); Quebec and British Columbia (each named for its south only, as an end of a range or as a winter land, and one province marked alone would mislead); the north of South America (an end; a whole continent filled for its northern edge would say too much); Greenland and Iceland (stray birds).",
   "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. Two sentences of the article state the same status and no year; both are named in status_read.",

@@ -1,0 +1,82 @@
+{
+ "bird": "Lophodytes cucullatus",
+ "fills": [
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "In winter it reaches Mexico, Cuba and the Bermudas",
+   "fact": "map1"
+  },
+  {
+   "area": "CUB",
+   "kind": "winters",
+   "words": "In winter it reaches Mexico, Cuba and the Bermudas",
+   "fact": "map1"
+  },
+  {
+   "area": "BMU",
+   "kind": "winters",
+   "words": "In winter it reaches Mexico, Cuba and the Bermudas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-NC",
+   "kind": "breeds",
+   "words": "it is abundant in the Carolinas",
+   "fact": "map2",
+   "why": "“which form its southern breeding-limit”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "US-SC",
+   "kind": "breeds",
+   "words": "it is abundant in the Carolinas",
+   "fact": "map2",
+   "why": "“which form its southern breeding-limit”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "US-WA",
+   "kind": "all-year",
+   "words": "Washington state",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "all-year",
+   "words": "southern British Columbia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ID",
+   "kind": "all-year",
+   "words": "northern Idaho",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "up to the St. Lawrence on the east and Alaska on the west",
+   "why": "a limit (“up to”): the book says how far north the bird is found; the St. Lawrence is a river, and Alaska is named only as the end in the west",
+   "fact": "nd1"
+  },
+  {
+   "words": "this North American species",
+   "why": "the book calls the species North American in passing, in a sentence about British records; it does not say there in which lands of the continent the bird is found",
+   "fact": "nd2"
+  },
+  {
+   "words": "in British waters",
+   "why": "the book says in the same sentence that the records it can rely on there are very few: at most a straggler",
+   "fact": "nd3"
+  },
+  {
+   "words": "on the Continent, nor, so far as I can discover, in Greenland",
+   "why": "the book knows of no proven record on the mainland of Europe nor, so far as its writer could find out, in Greenland; a land without a proven record is not filled",
+   "fact": "nd4"
+  }
+ ]
+}
