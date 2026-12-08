@@ -1,4 +1,5 @@
 import { test as base, expect, Page, Request } from '@playwright/test'
+import { ownServerAnswered, watchOwnServer } from './own-server'
 
 // Every site ships a Google Analytics tag with the real property id, and a local build would
 // send real hits. Every context blocks these hosts, and every test fails if a request to one
@@ -38,7 +39,9 @@ const fetched = (url: string) => /^(https?|wss?):/.test(url)
  * `page` here is the stock page plus a guard that fails the test, after it has run, on any of:
  * an uncaught exception; a console error from the site's own code; a request for one of the
  * site's own files that failed or came back 4xx/5xx; a request to an analytics host that
- * was not blocked; a request to any other host at all.
+ * was not blocked; a request to any other host at all. Before it looks at what went wrong in the page it
+ * fails on a file that the tests' own server did not answer for when a handler of the test asked it
+ * (own-server.ts): that is no fault of the site's, and what went wrong in the page may have come of it.
  *
  * The site serves everything it shows, its fonts included. The requests that may leave it are
  * the analytics tag's after a visitor accepts, and, from the published site alone, the count
@@ -46,7 +49,7 @@ const fetched = (url: string) => /^(https?|wss?):/.test(url)
  * Google Fonts, the counter or any other server, and a page that asks one fails its test.
  */
 export const test = base.extend<{ guard: SiteGuard }>({
-  guard: [async ({ context, page, baseURL }, use) => {
+  guard: [async ({ context, page, baseURL }, use, testInfo) => {
     const origin = new URL(baseURL).origin
     const own = (url: string) => url.startsWith(origin)
     const problems: string[] = []
@@ -55,6 +58,8 @@ export const test = base.extend<{ guard: SiteGuard }>({
     const leaked: string[] = []
     const otherHosts: string[] = []
 
+    // From here to the look at the test's end, a file the tests' own server does not answer for fails this test.
+    watchOwnServer(testInfo)
     await context.route(url => fetched(url.href) && !own(url.href), route => route.abort('blockedbyclient'))
     context.on('request', (request: Request) => {
       const url = request.url()
@@ -97,6 +102,7 @@ export const test = base.extend<{ guard: SiteGuard }>({
 
     expect(leaked, 'requests to another host that were not blocked').toEqual([])
     expect(otherHosts, 'requests to a host that is neither the site nor Google Analytics (the counter\'s host among them)').toEqual([])
+    ownServerAnswered(testInfo)
     expect(problems, 'errors while the page was open').toEqual([])
   }, { auto: true }],
 })

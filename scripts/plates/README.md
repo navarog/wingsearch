@@ -68,7 +68,9 @@ that the copy the record quotes came from. The records of three of the books had
 once before and were asked for again, and the picture of one leaf, the Orange-Breasted Bunting's,
 had been asked for the day before under another address of the same page, which the table does
 not have; every other file was fetched once. Finding the books took
-other requests, which are not in the table.
+other requests, which are not in the table. Two more files of the Archive came into the table on
+8 December 2026, for a plate that is a file of Wikimedia Commons: the Archive's page of one volume
+and the text of that volume's scan ("Who drew the Southern Rough-Winged Swallow's plate", below).
 
 ## What a plate needs
 
@@ -120,7 +122,10 @@ quotes its words:
 
 The words are on the plate's own file page, or on the fetched page whose address is under `in`: a
 person's page, for a year of death the file page does not state, a book's page or, for one
-name, the page that Wikispecies has for the card's species. `died` has an
+name, the page that Wikispecies has for the card's species. For one file of Wikimedia Commons
+(card 681) a book's page is the Internet Archive's own page of the volume that the file page links
+as its source, and the text of that volume's scan as that page links it
+(`https://archive.org/stream/<item>` and `…/<item>_djvu.txt`). `died` has an
 entry for every person the source names as an artist. The credit prints a title in its own
 capitals and a date in its own form ("1827–1838" for "between 1827 and 1838"); it adds nothing the
 words do not say. Where a page's date is the bracket of a catalogue and not the year of the
@@ -378,7 +383,13 @@ plate (card 692) has John Gould in its Artist field and says in its Description 
 illustration is by Edward Lear. The review now credits Lear and counts both, and
 `test/plates.test.mjs` fails on a record whose own quotes name a maker of the picture, with life
 dates, who is not counted. That test reads what a record quotes and nothing else; a page that names
-an illustrator in words no record quotes is still for a reader to find. `evidence.names` says how
+an illustrator in words no record quotes is still for a reader to find. So is a page that names
+no illustrator at all where its book has one, which no test can see: the page of the Southern
+Rough-Winged Swallow's plate (card 681) names nobody but the author of its book. Who drew the
+plate was read on the Internet Archive's page of the volume that the file page links, and the
+plate's leaf has his initials, as a machine read them ("Who drew the Southern Rough-Winged
+Swallow's plate", below): the review credits the one who drew it and counts both.
+`evidence.names` says how
 the names are accounted for:
 
 - `"one"`: the source names exactly one artist, the one the credit prints (`pageSays.artist` is
@@ -1780,7 +1791,7 @@ two are held back.
 | Willow Tit (445) | held back. The plate shows two kinds of tit, and its page says which is which: "On top: Coal tit [Periparus ater (Linnaeus, 1758)]; below: Willow tit". The plate itself prints one title over both figures, "PARUS PALUSTRIS.", and no word at either (read on the scan, which no script reads), so nothing printed names a figure as the card's bird; and the scan ends through the lower figure's tail and the tip of its nearer wing. An edit after the cut takes a figure out of such a plate only where the plate's own words name it and the scan has it whole, so none was made. The file's rendition is the file itself, fetched on 5 December |
 | Amazon Kingfisher (599) | in the pack, edited after the cut. The page names John Gerrard Keulemans with his life dates as the one artist and gives no work and no year, so the credit says "before 1912", the year he died. It also notes that the site the file was taken from claims a copyright, and that this does not apply because the author died more than 70 years ago; the record keeps that note. The plate prints no name; the two birds were read as one kind, the male and the female. The file's rendition is the file itself, fetched on 5 December |
 | Jabiru (639) | in the pack, edited after the cut. The file's name and its Description call the bird *Mycteria americana*, an older name; the page files it under the category "Jabiru mycteria (illustrations)", which the record quotes for the card's scientific name, and the print itself is lettered "Le Jabiru, de Cayenne" (read on the scan, which no script reads). A slip with another print is pasted on the sheet beside the plate; nothing of it is in the picture |
-| Southern Rough-Winged Swallow (681) | in the pack, edited after the cut. The page's Author field names Richard Bowdler Sharpe, with his life dates, and nobody else; the credit and the ground follow the page, which does not say who drew the book's plates, and no other page was fetched for it. The plate prints no words; the four swallows were read as one kind, old and young |
+| Southern Rough-Winged Swallow (681) | in the pack, edited after the cut. The page's Author field names Richard Bowdler Sharpe, with his life dates, and nobody else, and the page does not say who drew the book's plates. The file shows no lettering (the scan ends inside the print); the four swallows were read as one kind, old and young. Who drew the plate was read at the Internet Archive on 8 December 2026 ("Who drew the Southern Rough-Winged Swallow's plate", below): the credit names Claude W. Wyatt, and the ground counts him and Sharpe |
 | Sungrebe (690) | in the pack, edited after the cut. The bird stands on a bank with both feet drawn: it is not a swimming bird. The page gives the print's date as "between 1700 and 1880", which is a catalogue's bracket, so the credit says "before 1804", the year its artist died |
 
 **The files that were cut later, for an edit.** The same search found files whose plain cut was
@@ -1824,6 +1835,47 @@ Its credit names Charles Reuben Ryley, the one of the six who drew this plate, a
 name him. The Least Seedsnipe's page names the book's author, René-Primevère Lesson;
 the plate prints "Prêtre pinx." and "Guyard sculp.", surnames that no fetched page states, so its
 credit is the page's: the author, the book and the year.
+
+### Who drew the Southern Rough-Winged Swallow's plate
+
+The file page of the Southern Rough-Winged Swallow's plate (card 681) names Richard Bowdler Sharpe
+in its Author field and nobody else, and the plate came into the pack with his name where a credit
+names the artist. The page's Source field links the book at the Internet Archive,
+`https://archive.org/stream/monographofhirun02sha` (leaf n257 of the second volume, which holds
+the plates). On 8 December 2026 that address was asked for, and then one address that the page it
+gave names, the text of the volume's scan: each once, in the way the leaves of the books were
+fetched. Both are `book` rows of `fetched.tsv`, and the record quotes them.
+
+- **The Archive's page of the volume.** The Archive answers the first address by sending the
+  reader on to its page of the item (`/details/monographofhirun02sha?view=theater`); the row has
+  the address that was asked for, which has no query. The page names the people of the book,
+  "Sharpe, Richard Bowdler, 1847-1909", "Wyatt, Claude W. (Claude Wilmott), 1842-1900" and
+  "Mintern Bros., printer of plates", and one line of its description is "Plates illustrated by
+  C.W. Wyatt and printed by Mintern Bros".
+- **The text of the scan** is what a machine read on the leaves. The volume's list of plates has
+  the plate as "126. 9 ruficollis." under "125. Stelgidopteryx serripennis.". The caption
+  "STELGIDOPTERYX RUFICOLLIS." stands in the text once, with "C.WLW. del" before it and "Mintern
+  Eros. imp." after it. Of the 72 lines of the text that hold the word "del", 58 begin with the
+  initials C.W.W., with or without their stops; the other 14 are those initials less well read
+  ("C.W_W del", "WW. del") or the word alone, and none holds another name. 67 lines name Mintern
+  Bros.
+
+So the book's own leaf, as far as a machine's reading shows it, letters the plate with the
+initials of the one who drew it and with the firm that printed it, and the Archive's page says
+whose initials they are and when he died. The credit names Claude W. Wyatt: the Archive's
+spelling of his name, turned the way the pack writes a name. `credit` in `decisions.json` says
+why, and the record's `evidence.names` is `"review"`. The ground is `artist`, as it was. It counts
+Wyatt (1900, quoted from the Archive's page) and Sharpe (1909, quoted from the file page), because
+the file page names Sharpe in the field that the ground accounts for; Sharpe died last, so the
+credit's line about the ground names him and his year. A record has no place for the author of a
+book beside its artist, so that line is where Sharpe is still named. Mintern Bros. printed the
+plates and are not counted, as no printer is.
+
+What was not read: the picture of the leaf, so the lettering is quoted as the machine read it and
+nobody has looked at it; the volume's title page beyond the machine's reading of it, in which the
+two lines of names are not legible and nothing is said of the plates; and the first volume, which
+holds the book's text. Nothing was cut again: the picture, its two masks and its edit are the
+files they were.
 
 ## The American Bittern's wider scan
 

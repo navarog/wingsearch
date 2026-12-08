@@ -7,6 +7,7 @@ import { WORDS } from '../src/app/daily/daily-words'
 import { leave, visitor } from './analytics-stand-in'
 import { TODAY, ZONE, answerOf, birdNamed, guessBox, helpSheet, openDaily, reveal, rows, stored, wrongGuesses } from './daily'
 import { test, expect } from './fixtures'
+import { fromOwnServer } from './own-server'
 
 // Birdle in another language. Its sentences are rows of the translation sheets that no language
 // has yet, so in German they are shown in English, and each says so of itself (`lang="en"
@@ -43,7 +44,8 @@ const SENTENCES = [...strings(SHELL_WORDS), ...strings(WORDS)]
  */
 const germanWith = (context: BrowserContext, rows: { [text: string]: string } = {}) =>
   context.route('**/assets/data/i18n/de.json', async route => {
-    const response = await route.fetch()
+    const response = await fromOwnServer(route)
+    if (!response) return
     const file = await response.json()
     // With them the name of the cross of a card's page, which a guessed bird's card has in its bar.
     for (const text of [...SENTENCES, 'Close']) file.other[text] = { Translated: null }
