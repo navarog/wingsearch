@@ -3045,7 +3045,7 @@ and a visitor who does not read English had to open the filters to find the sele
   A browser test cannot provide a token, and the build has no door for a list: a door would be a way for an address or a stored value to change the site's languages.
   So `e2e/made-up-languages.ts` answers the request for the site's script with the script as the build made it but for the one list in it, and a test fails where the list is not found exactly once.
 - **No flag is shipped.**
-  The pictures the select showed (`src/assets/icons/i18n/`) are still in the repository, for the eleven languages that had one.
+  The pictures the select showed (`src/assets/icons/i18n/`) are still in the repository, one for each of the twelve languages the select listed.
   `angular.json` leaves the folder out of both of its copies of `src/assets`, and `test/languages.test.mjs` fails on a file of the site that names one and on a copy that would ship them.
   A language that joins the list needs no flag.
 - **Analytics hears what it heard**: the language as `site_language`, for a visitor who accepted, as the select told it (`AnalyticsService.setLanguage`).
