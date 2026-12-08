@@ -793,6 +793,8 @@ a card without a plate,
 whose page asks the pack for nothing;
 the place given up when the credits cannot be fetched,
 and the next page asking again;
+the place given up in sight when the credits fail once the page is shown,
+which from 1200px takes the sheet from three columns to two;
 nothing in the page moving when the credit and the boxes arrive after the page is drawn,
 at six widths,
 with the cookie question answered and unanswered,
@@ -805,6 +807,8 @@ every line of its credit,
 the link to its scan and "Plate credits" taking a press at the middle,
 the link and the button then pressed,
 and no cookie written;
+a bird that faces neither way,
+whose card has no beak icon unless the plates are chosen while its credit speaks of one;
 and in every other language of the site the longest credit of a plate that was edited after the cut and of one whose painted scene was left out,
 in the language's words,
 with nothing wider than the plate's column,
@@ -1195,7 +1199,14 @@ are about a visit without a connection:
 the worker fetches the fonts of the first screen and of a card's dialog by itself and after one visit has kept every font the page loaded;
 and after one visit the first screen,
 the open filter panel and a card opened from the list come back with every picture and no failed request,
-which they also do when the worker has only what it fetched by itself (then without the birds' own pictures, and with nothing broken in their place).
+which they also do when the worker has only what it fetched by itself (then without the birds' own pictures, and with nothing broken in their place);
+and the page of a bird that has a historical plate,
+for a visitor who chose nothing:
+the page of a bird without a plate where the worker has neither the credits nor the boxes,
+the page as with a connection where a visit has read it down to its plate,
+and the plate's frame,
+empty,
+over its credit for a bird whose picture the worker does not have.
 In CI they run in a job of their own,
 `browser-tests`,
 on the site the build job built,
@@ -3270,6 +3281,12 @@ A bonus card keeps its dialog.
   measured on 8 Dec 2026.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
+    A file that fails at once, as it does without a connection, takes the place away before the page is shown.
+    One that fails once the page is shown takes it away in sight:
+    from 1200px the sheet goes from three columns to two,
+    and the card and the text beside it grow wider under the reader (at 1280px the card from 330 to 380px and the text's column from 496 to 640px);
+    below 1200px nothing above the plate moves.
+    A visitor who had chosen the plates always had that, and every visitor has it now: the place cannot be kept for a credit that never comes, and the page does not wait for the file.
     `app-page-plate` holds the picture's place,
     a frame of the shape of what the plate shows (next point),
     and puts the `<img>` in only when the credit is there and that place comes into view:
@@ -4407,7 +4424,12 @@ the list of expansions with one switched off,
 a bonus card,
 a bird's page with the credit under its plate,
 and the line about another beak on the page of a bird that has one.
-Nothing else is held by it: not the rules question page, and not what the historical plates add for a visitor who chose them (their note, the list of credits).
+Nothing else is held by it:
+not the rules question page,
+not the note of the historical plates' pack,
+which a visitor who chooses the plates is shown,
+and not the list of plate credits,
+which the page of every bird that has a plate opens.
 The credit under the plate of the bird's page it opens is text of that page for every visitor, and is held with it.
 The bird side of a bird's page is held to the same line by its own spec, `e2e/bird-side.spec.ts`, with every box behind a small "i" opened.
 `e2e/contrast.ts` is the measure: for every text, its colour and each ground under it, at the strength the elements above give them.
@@ -5204,6 +5226,25 @@ The links to eBird and Wikipedia under an opened card are not drawn unless a car
 `assets/data/species/<language>.json`,
 is fetched on first use,
 and they lead to other sites).
+**Every visitor's worker keeps the plate of a bird's page as the page is read** (see "A bird's page"):
+the file of credits and the file of boxes once a page with a plate has asked for them,
+and a plate's picture once its place has come into view.
+So without a connection the page of a bird that has a plate is one of three pages.
+Where the worker has neither file, the two requests fail at once, the place is given up before the page is shown, and the page is the page of a bird without a plate.
+Where it has the files and the bird's picture, the page is what it is with a connection.
+Where it has the files and not the picture,
+which for a visitor who chose nothing is every bird with a plate whose page was not read down to the plate,
+the plate's frame stands empty over the plate's whole credit:
+the worker answers the picture with 504 (a screen that is given the larger picture asks for that first, gives it up and asks for the card's),
+the `<img>` stays in the frame without a picture,
+and nothing is drawn in its place.
+On a phone 390px wide that is an empty frame of 358 by 545px for the Alpine Swift, and at 1280px one of 270 by 411px.
+It is left as it is,
+as a place of the "Fan art" part whose picture did not arrive keeps its credit;
+whether the place should be given up then is for the site's owner to rule,
+and giving it up would move the page in sight from 1200px,
+as a file of credits that fails late does.
+Until 8 December 2026 only a visitor who had chosen the plates could meet these pages; now every visitor can.
 `/card/<id>` opens as it does with a connection: the worker answers the address from its `index.html`.
 So does `/birdle`, and the puzzle is played to its end: its code is one of the scripts the worker fetches by itself.
 The picture of a bird beside a guess is an `<img>`, which hides itself when it does not arrive (`pictureLost` in the row).
@@ -5843,6 +5884,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   beside the eggs (`.beak.printed`; both icons, struck through, for a bird that faces neither way),
   in the grid and on the card of the bird's page,
   and the credit under the page's plate says so in words.
+  **That sentence of the credit was written for a visitor who has chosen the plates, and the page's plate is shown to every visitor.**
+  The card of a visitor who has not chosen them shows no plate, so it has the beak icon a card on its page always had, under the eggs, and that icon is drawn for a beak that faces left, right or both.
+  On the pages of 22 birds that have a plate the card then draws no beak icon (counted on 8 Dec 2026:
+  the 21 whose beak faces neither way,
+  and the Great Crested Grebe,
+  whose `LL` that icon's function does not know),
+  and the credit's "The beak icon shows the printed direction." speaks of an icon that is not there;
+  the direction is under the fold "The card in words".
+  The sentence is a row of the translators' sheets and was left as it is: what it should say is for the site's owner to rule.
+  `e2e/display-and-plate.spec.ts` holds what the page does meanwhile.
   It is not under the eggs,
   where the beak icon of a card on its page goes when it shows no plate:
   a bird with five or six eggs fills that column,

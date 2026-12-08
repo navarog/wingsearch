@@ -206,7 +206,8 @@ the open filter panel and a card opened from the list must come back with no fai
 no picture without a width of its own (which is what the browser draws as a broken picture),
 no font that failed to load,
 and the birds of the first screen answered by the worker.
-With the panel open the tiles are below the screen, so the test scrolls to the first one before it clicks, as a visitor has to.
+The card that is opened is the first bird of the list that has no historical plate: the page of a bird that has one asks for more, and has tests of its own (below).
+With the panel open the tiles are below the screen, so the test scrolls to that one before it clicks, as a visitor has to.
 On the desktop screen that is far enough down for the list to make its next 18 cards ready, below the screen.
 No visit has shown those, so requests for their birds are the one kind that may fail there (the second test is about what such a card looks like).
 The scroll is a step of its own because a click alone scrolls too,
@@ -233,9 +234,42 @@ in the first test those of cards the visit did not show,
 in the second all of them.
 A cut connection is checked, not assumed: a file the worker does not keep is asked for and must not arrive.
 
-The third test is the daily puzzle with that same worker,
-one that has only what it fetched by itself:
-without a connection `/birdle` must be answered by the worker with status 200,
+Two tests are about the page of a bird that has a historical plate,
+which shows the plate to every visitor and asks for the file of credits,
+the file of boxes and,
+when the plate's place comes into view,
+the plate's picture.
+The worker fetches none of the three by itself, so what such a page is without a connection follows what the visitor has read.
+The visitor of both tests has chosen nothing for the cards, and each finds its birds on the first screen of the list by the credits file, so neither stands on a bird's name.
+After a visit to the list alone,
+the page of a bird that has a plate must ask for the two files,
+get neither,
+and be the page of a bird without a plate:
+no place for one,
+two columns at 1280px,
+no picture of the pack asked for and no picture broken.
+After a visit that read one bird's page down to its plate,
+that page must be what it was with a connection:
+the same lines of credit and the same picture,
+which on the phone's screen is the plate's larger one.
+The page of a second bird,
+which the visit did not read,
+must have that plate's own credit under a frame that is empty:
+the worker answers the page with 504 for the picture (on the phone for the larger one first, which the page gives up, and then for the card's),
+the `<img>` has no picture and keeps its words for a screen reader,
+and inside its border the frame is one colour,
+read from a screenshot,
+so nothing stands in the picture's place.
+That last page is pinned as it is today, and whether the place should be given up then is an open question.
+These two tests name more requests that may fail than the others do:
+the two files in the first,
+and in the second the plates' pictures,
+because the worker asks the network for a plate's picture before it looks at what it keeps,
+and that request of its own fails for either bird.
+What the page itself is answered for a picture is read from its responses.
+
+The next test is the daily puzzle with a worker that has only what it fetched by itself,
+and without a connection `/birdle` must be answered by the worker with status 200,
 the tab must have the puzzle's title (the worker answers with the list's page, whose title is the list's),
 and a game is played to its end.
 The pictures of the two guessed birds cannot arrive, and each must then not be drawn at all.
@@ -975,7 +1009,12 @@ of the Fan Art Pack's (while the site has that filter; hidden, the switch and it
 and of an expansion's name.
 
 What it does not judge.
-The tests hold only the views they open: not the rules question page, and not what the historical plates add for a visitor who chose them (their note, the list of credits).
+The tests hold only the views they open:
+not the rules question page,
+not the note of the historical plates' pack,
+which a visitor who chooses the plates is shown,
+and not the list of plate credits,
+which the page of every bird that has a plate opens.
 The bird's page they open is the Osprey's, which has a plate: the lines of the credit under it are read with the page, each on the sheet's paper.
 The reader cannot work out a ground that is a picture, so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden): the cookie question.
 On a bird's page the test opens the folds, and the power in words, the last row under "The card in words", is on plain paper and is read like any other text.
@@ -1264,6 +1303,11 @@ The page of Abbott's Booby and of a hummingbird card without a plate must have n
 With the file of credits answered with a 404 the Greater Roadrunner's page must be the page of a bird without a plate,
 with no picture of the pack asked for,
 and the next page must ask for the file again and show its plate.
+With the request for the credits failing only once the page is shown,
+the page must first have the plate's place without a credit and then give it up:
+at 1280px the sheet goes from three columns to two and the card and the text beside it grow wider,
+and on a phone everything above the plate stays where it was.
+That move is in sight, and the test pins it as what the page does today: the place cannot be kept for a credit that never comes.
 Nothing may move when the credit arrives late.
 At 390,
 900,
@@ -1302,6 +1346,16 @@ a press on the plate must change nothing;
 the link is then pressed and must open the scan's page in a tab of its own that cannot reach the page it came from,
 and the button is pressed and must open the list of credits with that bird's row;
 the question must still be there at the end and no cookie may have been written.
+One test is about the sentence that ends a bird's credit, "The beak icon shows the printed direction."
+It opens the build's first bird with a plate that faces one way and the first that faces neither way,
+for a visitor who chose nothing:
+the card of the first has its beak icon under the eggs,
+the card of the second has none,
+both credits say the sentence,
+and the second page says the direction under its fold,
+in words for a screen reader.
+With the plates chosen the second bird's card must print both icons, struck through, under its picture.
+The credit speaks of an icon that such a page does not draw: that is known, the sentence is a row of the translators' sheets, and the test pins what the page does until the site's owner has ruled.
 The link leaves the site,
 so that test opens a browser profile of its own in which every address of another host is answered by the test,
 as the licence's link is followed in `plates-licence.spec.ts`:

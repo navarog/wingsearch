@@ -262,6 +262,64 @@ test('when the credits cannot be fetched the plate\'s place is given up, for a v
     expect(guard.requests.filter(url => CREDITS.test(url)).length).toBe(2)
   })
 
+// Known, and left as it is. Offline, or with a server that refuses, the file fails at once and the
+// place is gone before the page is shown: that is the test above. A file that fails once the page
+// is shown takes the place away in sight. From 1200px, where the plate has a column of its own,
+// the sheet then goes from three columns to two and the card and the text beside it grow wider
+// under the reader (at 1280px the card from 330 to 380px, the text's column from 496 to 640px).
+// Below 1200px the plate is the last part of this page, and nothing above it moves. The place
+// cannot be kept for a credit that never comes, and the page does not wait for the file. A visitor
+// who chose the plates always had this; now every visitor has it.
+test('when the credits fail once the page is shown, the plate\'s place is given up in sight, for a visitor who chose nothing',
+  async ({ page, context, baseURL, guard, isMobile }) => {
+    expect(WITH_THE_PART.some(card => card.id === ROADRUNNER.id), 'this page ends with its plate below 1200px').toBe(false)
+    await returning(context, baseURL)
+    guard.mayFail.push(CREDITS)
+    let fail: (() => void) | undefined
+    await page.route(CREDITS, async route => {
+      await new Promise<void>(done => fail = done)
+      await route.abort('failed')
+    })
+    /** How many columns the sheet has, how wide the card and the text beside it are, and where every part but the plate begins. */
+    const look = () => sheet(page).evaluate(paper => {
+      const top = paper.getBoundingClientRect().top
+      const wide = (part: string) => Math.round(paper.querySelector(part).getBoundingClientRect().width)
+      return {
+        columns: getComputedStyle(paper).gridTemplateColumns.trim().split(/\s+/).length,
+        card: wide('.card-content'),
+        text: wide('.head'),
+        parts: [...paper.children].filter(part => !part.matches('app-page-plate'))
+          .map(part => [part.tagName.toLowerCase() + '.' + part.className.replace(/\s*with-plate\b/, ''),
+            Math.round(part.getBoundingClientRect().top - top)]),
+      }
+    })
+    await page.goto(`card/${ROADRUNNER.id}`)
+    // The page is shown, with the plate's place in it and no credit yet.
+    await shown(page, ROADRUNNER.id, false)
+    await expect(frameOf(page)).toHaveCount(1)
+    await expect(credit(page)).toBeEmpty()
+    await expect.poll(() => !!fail, 'the page has asked for the credits').toBe(true)
+    await twoFrames(page)
+    const before = await look()
+
+    fail()
+    await expect(pagePlate(page)).toHaveCount(0)
+    await expect(page.locator('.card-page.with-plate')).toHaveCount(0)
+    await twoFrames(page)
+    const after = await look()
+    if (isMobile) {
+      // One column, with the plate at its end: what stood above the plate stands where it stood, as wide as it was.
+      expect({ ...after, columns: 0 }, 'the page without the place of its plate').toEqual({ ...before, columns: 0 })
+    } else {
+      expect([before.columns, after.columns], 'the columns of the sheet, before the failure and after it').toEqual([3, 2])
+      expect(after.card, 'the card is wider once the plate\'s column is gone').toBeGreaterThan(before.card)
+      expect(after.text, 'and so is the text beside it').toBeGreaterThan(before.text)
+    }
+    await page.locator('.card-page').evaluate(el => el.scrollTo(0, el.scrollHeight))
+    await page.waitForLoadState('networkidle')
+    expect(guard.requests.filter(url => PICTURE.test(url)), 'pictures of the pack asked for without a credit').toEqual([])
+  })
+
 // ---- nothing moves ----
 
 // The file of credits and the file of boxes are fetched when the first plate is shown, so on a
@@ -403,6 +461,49 @@ for (const [nth, card] of WITH_THE_PART.filter((_, n) => n % 6 === 0).entries())
     expect(before.apart && after.apart, `${at}: the plate, its credit and the part stand clear of each other`).toBe(true)
   })
 }
+
+// ---- the beak icon the credit speaks of ----
+
+// Known, and for the site's owner to rule. The credit of a bird's plate ends with "The plate may
+// face the other way than the printed card. The beak icon shows the printed direction." The
+// sentence was written for a visitor who has chosen the plates: their card prints the direction
+// under the picture for every bird, both icons struck through for a bird that faces neither way.
+// The card of every other visitor has the beak icon a card on its page always had, under the eggs,
+// and that one is drawn for a beak that faces left, right or both and not for one that faces
+// neither way. So on the page of such a bird the credit speaks of an icon the page does not draw;
+// the direction is under the fold "The card in words" there. The sentence is a row of the
+// translators' sheets and stays as it is until the owner has ruled. This holds what the page does
+// meanwhile, on the build's first bird of each kind that has a plate.
+const BEAKS: { id: number, 'Beak direction': string }[] = data('master.json').filter((card: { id: number }) => CREDITS_OF[card.id])
+const FACES_NEITHER_WAY = BEAKS.find(card => card['Beak direction'] === 'N')
+const FACES_ONE_WAY = BEAKS.find(card => ['L', 'R'].includes(card['Beak direction']))
+
+test('a bird that faces neither way has no beak icon on the card of its page unless the plates are chosen, and its credit speaks of one',
+  async ({ page, context, baseURL }) => {
+    const beak = sheet(page).locator('.card-content .beak')
+    await returning(context, baseURL)
+    // A bird that faces one way: the card has its beak icon under the eggs, and the credit's sentence is about it.
+    await page.goto(`card/${FACES_ONE_WAY.id}`)
+    await shown(page, FACES_ONE_WAY.id)
+    await expect(credit(page).locator('.note')).toHaveText(BEAK_NOTE)
+    await expect(beak.locator('img')).toHaveCount(1)
+    await expect(beak).not.toHaveClass(/printed/)
+
+    // A bird that faces neither way: the same sentence, and no icon on the card.
+    await page.goto(`card/${FACES_NEITHER_WAY.id}`)
+    await shown(page, FACES_NEITHER_WAY.id)
+    await expect(credit(page).locator('.note')).toHaveText(BEAK_NOTE)
+    await expect(beak.locator('img')).toHaveCount(0)
+    // The page does say the direction: under the fold, as two faint symbols and in words for a screen reader.
+    await expect(sheet(page).locator('app-card-tiles .visually-hidden', { hasText: 'Beak direction' })).toHaveText('Beak direction: Neither')
+
+    // With the plates chosen the card prints the direction under its picture for this bird too: both icons, struck through.
+    await returning(context, baseURL, { assetPack: 'plates' })
+    await page.goto(`card/${FACES_NEITHER_WAY.id}`)
+    await shown(page, FACES_NEITHER_WAY.id)
+    await expect(credit(page).locator('.note')).toHaveText(BEAK_NOTE)
+    await expect(sheet(page).locator('.card-content .beak.printed.neither img')).toHaveCount(2)
+  })
 
 // ---- a first visit ----
 

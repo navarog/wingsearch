@@ -11,9 +11,10 @@ import { QUESTION, SAYS } from './count-lines'
 // off. (The Fan Art Pack's switch is drawn only while the site has that filter,
 // src/app/store/fan-art-filter.ts: it is read here when it is there, and must not be there otherwise.) These tests read what the browser painted, on the views named in their titles, and fail on any
 // text of the page's own that is under its line. Each runs at 1280x800 and at 390x844. A view they
-// do not open is not held: the rules question page and what the historical plates add for a visitor
-// who chose them (their note, the list of credits), for two. The credit under the plate of a bird's
-// page is text of that page for every visitor, and is read with it.
+// do not open is not held: the rules question page, the note of the historical plates' pack, which
+// a visitor who chooses the plates is shown, and the list of plate credits, which the page of every
+// bird that has a plate opens, for three. The credit under the plate of a bird's page is text of
+// that page for every visitor, and is read with it.
 //
 // Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
 // picture. One place on a picture is held all the same, by the pixels under its letters: the cookie
