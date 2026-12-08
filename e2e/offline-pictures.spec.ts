@@ -271,11 +271,13 @@ test(BY_ITSELF, async ({ page, context, guard, baseURL }) => {
 const CREDITS = /\/assets\/data\/plates\.json$/
 const BOXES = /\/assets\/data\/plate-boxes\.json$/
 const PLATE_PICTURE = /\/assets\/cards\/birds-plates\/(?:large\/)?\d+\.webp$/
-/** What a page asks for besides its plate and may not get: the cards' own pictures, which the worker has of the birds a visit has shown, and three more. */
+/** What a page asks for besides its plate and may not get: the cards' own pictures, which the worker has of the birds a visit has shown, and four more. */
 const BESIDE_THE_PLATE = [
   /\/assets\/cards\/birds\/\d+\.webp$/, /\/assets\/data\/species\/en\.json$/, /\/assets\/data\/community-art\.json$/,
   // The part about the bird, on the birds that have one: the worker asks the network for its files first, as for a plate's picture.
   /\/assets\/(?:data\/)?bird-side\//,
+  // The map of recorded sightings: the list of the birds that have one, which a card's page asks for, and a bird's own file.
+  /\/assets\/data\/bird-sightings\//,
   // The fan drawing of the "Fan art" part, on the birds that have one: it is asked for when its place comes near.
   /\/assets\/cards\/birds-robbie\/\d+\.webp$/,
 ]

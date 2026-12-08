@@ -162,13 +162,17 @@
     // a view is exactly as wide with them as without. They hang from the top of the views, at the middle
     // of the map on a screen that has the map beside its words: a switch can make the frame taller or
     // lower, and the arrow that was pressed stays under the pointer.
+    //
+    // An arrow is as wide as the narrowest margin the sheet has from that width on, 34px, at every
+    // width: the sheet's margin is 34 or 44px by the window's width and by whether the page has a plate
+    // (`.sheet` in bird-card-detail.component.scss), and an arrow made for the wider one stood 10px out
+    // of the sheet where the margin is the narrower.
     .map-frame .mf-arrow {
         display: none;
     }
 
     @media (min-width: 761px) {
         .map-frame .mf-arrow {
-            // The margin of the page's sheet (`.sheet` in bird-card-detail.component.scss).
             --mf-margin: 34px;
             position: absolute;
             top: 233px;
@@ -210,12 +214,6 @@
             border-color: var(--ink);
             background: var(--ink);
             color: var(--paper);
-        }
-    }
-
-    @media (min-width: 1200px) {
-        .map-frame .mf-arrow {
-            --mf-margin: 44px;
         }
     }
 

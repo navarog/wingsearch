@@ -298,14 +298,20 @@ test('the range view in the frame is the markup of the bird’s own file, and th
 
 // ---- the arrows ----
 
-test('on a wide screen an arrow stands at either side of the frame, in the sheet’s margin, and both go round the two views', async ({
+// The sheet's margin is not one number: it is narrower between 761 and 1199px, and up to 1423px on a page that
+// has a plate, which is every page of a bird with one. So a bird with a plate and one without, at four widths.
+const PLATES: Record<string, unknown> = JSON.parse(repo('src/assets/data/plates.json')).plates
+const WITH_ARROWS = [BOTH.find(bird => bird.id in PLATES), BOTH.find(bird => !(bird.id in PLATES))]
+for (const bird of WITH_ARROWS) test(`on a wide screen an arrow stands at either side of the frame, in the sheet’s margin, and both go round the two views (${bird.name}, ${
+  bird.id in PLATES ? 'whose page has a plate' : 'whose page has no plate'})`, async ({
   page, context, baseURL, isMobile,
 }) => {
   test.skip(isMobile, 'a phone has no arrows: the next test')
-  const bird = BOTH[0]
   await visitor(context, baseURL)
   await serveMadeUp(context)
-  for (const width of [1280, 1000, 761]) {
+  await open(page, bird.id)
+  expect(await page.locator('.card-page app-page-plate').count(), 'the page’s plate').toBe(bird.id in PLATES ? 1 : 0)
+  for (const width of [1440, 1280, 1000, 761]) {
     await page.setViewportSize({ width, height: 800 })
     await open(page, bird.id)
     await toFrame(page)
@@ -758,7 +764,6 @@ test('nothing moves when the lands of the world arrive after the frame is drawn,
 test('with the historical plates chosen, nothing under the plate moves when its credit arrives after the frame is drawn', async ({
   page, context, baseURL,
 }) => {
-  const PLATES: Record<string, unknown> = JSON.parse(repo('src/assets/data/plates.json')).plates
   const bird = BOTH.find(both => both.id in PLATES)
   test.skip(!bird, 'none of the made-up birds with both views has a plate in this pack')
   await visitor(context, baseURL, { assetPack: 'plates' })
@@ -812,7 +817,16 @@ test('the part waits for the map of sightings, so the frame is there when the pa
   await expect(frame(page)).toBeAttached()
   expect(await state(page)).toEqual(SEEN_ON(bird))
   const after = await places(page)
-  expect(Object.keys(before).filter(name => before[name].join() !== after[name]?.join()), 'what was drawn and is at another place').toEqual([])
+  // Under 1200px a plate stands above the part, and the page holds the room of the plate's credit under it once
+  // the part is there (see `e2e/bird-side.spec.ts`): the plate with its credit may end later, and nothing else.
+  const narrow = page.viewportSize().width < 1200
+  const elsewhere = Object.keys(before).filter(name => {
+    const [was, is] = [before[name], after[name]]
+    if (!is) return true
+    if (narrow && name.startsWith('app-page-plate')) return was.slice(0, 3).join() !== is.slice(0, 3).join() || is[3] < was[3]
+    return was.join() !== is.join()
+  })
+  expect(elsewhere, 'what was drawn and is at another place').toEqual([])
   expect(await page.locator('.card-page .sheet').evaluate(sheet => sheet.lastElementChild.localName)).toBe('app-bird-side')
 })
 

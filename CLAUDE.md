@@ -1127,7 +1127,8 @@ the chips saying which view is on,
 the map of either view at one place,
 and nothing but what stands under the Range section moving at a switch;
 the range view being the markup of the bird's own file;
-the arrows in the sheet's margin at three widths;
+the arrows in the sheet's margin at four widths,
+on a bird whose page has a plate and on one whose page has none;
 that the arrows' signs and the chips' words are drawn by a face the site serves;
 a finger that goes sideways and one that scrolls the page;
 the keyboard and what a screen reader is told;

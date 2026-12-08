@@ -2400,8 +2400,11 @@ that a switch makes the Range section as tall as the view that is on and moves w
 that every small "i" of the range view is there and opens its box,
 and that the page is the same again after a switch there and back;
 that the range view's markup is the bird's file's and the part around the frame the part of today;
-the arrows at 1280,
-1000 and 761px (in the sheet's margin, beside the views and not over them, going round);
+the arrows at 1440,
+1280,
+1000 and 761px,
+on a bird whose page has a plate and on one whose page has none,
+because the sheet's margin differs with both (in the sheet's margin, beside the views and not over them, going round);
 which face draws the arrows' signs and the chips' words;
 on a phone no arrow,
 a finger that goes sideways turning the frame and one that goes up or down scrolling the page (the touches are the browser's own, sent through its debugging interface);
