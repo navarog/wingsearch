@@ -369,19 +369,23 @@
    "map": {
     "fills": [
      {
-      "area": "su-USB",
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
       "kind": "breeds",
       "word": {
        "id": "map1",
        "word": "range1",
-       "from": "chiefly U. S.",
-       "to": "chiefly U. S."
+       "from": "Temperate N. Am., but chiefly U. S.",
+       "to": "Temperate N. Am., but chiefly U. S."
       },
       "why": {
        "id": "map1w",
-       "quote": "range1",
-       "from": "breeds throughout its range",
-       "to": "breeds throughout its range"
+       "say": "the book says “breeds throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+       "on": [
+        "range1"
+       ]
       }
      },
      {
@@ -423,15 +427,6 @@
     "not_drawn": [
      {
       "word": {
-       "id": "nd1",
-       "word": "range1",
-       "from": "Temperate N. Am.",
-       "to": "Temperate N. Am."
-      },
-      "why": "a part of a continent, told by its climate; no area of the map’s set has that name"
-     },
-     {
-      "word": {
        "id": "nd2",
        "word": "range1",
        "from": "to Rocky Mts.",
@@ -470,7 +465,7 @@
    },
    "which": {
     "id": "which",
-    "say": "The main part of the United States is filled whole, though the book says “chiefly” and “to Rocky Mts.”. The Caribbean is filled whole for “some of the West Indies”. For “Central Am.” the seven lands from Guatemala and Belize to Panama are filled, each whole; South America is filled whole, though the book takes the winter range only “to Bolivia”.",
+    "say": "Canada and the main part of the United States are filled whole for the book’s “Temperate N. Am.”, though the book says “chiefly U. S.” and “to Rocky Mts.”. The Caribbean is filled whole for “some of the West Indies”. For “Central Am.” the seven lands from Guatemala and Belize to Panama are filled, each whole; South America is filled whole, though the book takes the winter range only “to Bolivia”.",
     "on": [
      "range1"
     ]
@@ -488,7 +483,7 @@
     }
    ],
    "map_note": {
-    "text": "The fills are from a book of 1903, but for British Columbia, which a sentence of Wikipedia’s adds. The first line below has the bird breeding across North America; of Canada the map fills British Columbia alone. The Caribbean is filled as a winter land for the book’s words; that line does not name it.",
+    "text": "The fills are from a book of 1903, but for British Columbia, which a sentence of Wikipedia’s adds. The book’s fills are Canada and the main part of the United States as breeding lands, the Caribbean and the lands to the south as winter lands; British Columbia, a part of Canada, is a breeding land by both. A line below, from Wikipedia, has the bird breeding across North America and names no land of the Caribbean.",
     "of": [
      "map1",
      "map2",
@@ -692,8 +687,8 @@
   "The clutch: the article gives none. The 1903 book’s own words stand as the figure. Wikidata’s “litter size” is 3.9, by its look a mean; it is not shown.",
   "The crown: the article calls the patch red and seldom seen; the 1903 book writes of a flaming spot and of a fiery pompon. Both are on the page, each as its source’s.",
   "Where it winters: the article’s opening names Central and South America, another of its sentences South America alone; the 1903 book adds the southern border of the United States and some of the West Indies, and ends the winter range at Bolivia. The lines keep to the article; the map is the book’s.",
-  "The map, the United States: the book’s first words name the temperate part of North America, for which the map’s set has no area and no ruling names lands, so nothing is filled for them (a request is written). The main part of the United States is filled as “Breeds” for the book’s next words, which name it with “chiefly” and a limit at the Rocky Mountains; the legend’s word rests on the book’s statement that the bird breeds through all its range. The book also has it wintering on the southern border, which is not drawn.",
-  "The map, Canada: the book takes the bird north in the interior to Saskatchewan and the Athabascan regions, which is a limit and not filled. British Columbia is filled as “Breeds” for a sentence of the article on nests in the south of that province (clause “part”); the “may” of that sentence is said of the kind of nesting place, not of the bird being there. The book calls the bird rare or casual on the Pacific slope, so the two sources differ on the far west. The rest of Canada stays plain, though the article has the breeding range across North America: by the rule of names those words would fill the continent from Greenland to Panama.",
+  "The map, the United States: the book’s first words name the temperate part of North America, for which the map’s set has no area. On 7 Dec 2026 the owner ruled that the words are drawn as Canada and the United States. A first fill for them, without a ground, was read false for Canada in round 951 (the words hold no name of it) and taken out; in the second pass of that day the fill names the ruling as its ground, as the generator lets a fill do, and that ground is handed to the second reader. Canada and the main part of the United States are filled as “Breeds”; the legend’s word rests on the book’s statement that the bird breeds through all its range. The book says “chiefly U. S.” and gives a limit at the Rocky Mountains; it also has the bird wintering on the southern border, which is not drawn.",
+  "The map, Canada: filled whole as “Breeds” for the book’s “Temperate N. Am.”, by the ruling of 7 Dec 2026, though the book takes the bird north in the interior only to Saskatchewan and the Athabascan regions (a limit, listed as not drawn) and calls it rare or casual on the Pacific slope. Until that day only British Columbia was filled, for a sentence of the article on nests in the south of that province; that fill stands beside the book’s, as the half had it: in the map’s set British Columbia is a path of its own, drawn over Canada’s, and the generator refuses a sentence’s fill only where the book’s fill already paints every one of its paths with the same word. (The first round of changes of 7 Dec 2026 had taken the fill out, a choice of the builder’s and not the generator’s doing; the second round of changes put it back, so that no statement of the article leaves the page and the page differs from the half’s in the map’s part alone.) The article has the breeding range across North America.",
   "The map, the winter lands: the map’s own area called Central America takes in Mexico, which the book does not name; a second reader doubted that fill, so the seven lands from Guatemala and Belize to Panama are filled instead, each whole, and Mexico stays plain, though the book has the bird wintering on the southern border and beyond. South America is filled whole for the book’s short name of the continent, though the book ends the range at Bolivia. The Caribbean is filled whole for the West Indies, of which the book says “some”.",
   "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence on a status, on threats or on numbers.",
   "The lead: boldness against bigger birds is taken as what the bird is known for; both sources dwell on it. “Mobbing” is the article’s word and is kept, though a child may not know it: the sources do not explain it.",

@@ -1,0 +1,26 @@
+{
+ "bird": "Calidris canutus",
+ "files": {
+  "sections/wikipedia/Red_knot.html": {
+   "url": "https://en.wikipedia.org/wiki/Red_knot",
+   "fetched": "2026-12-06T15:54:56Z",
+   "bytes": 390059,
+   "sha256": "ef3dc9d44823f3d1621db7c994380eccdc94ba32cffe3856470033469d47b875",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27124.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27124.json",
+   "fetched": "2026-12-05T02:56:07Z",
+   "bytes": 215437,
+   "sha256": "c977c1271c800ff3774f0c8e1f1a31bc9b4d75a175094492f58c519c140766e4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27124.html": {
+   "url": "https://www.wikidata.org/wiki/Q27124",
+   "fetched": "2026-12-06T15:55:06Z",
+   "bytes": 790446,
+   "sha256": "3d63440afef177b291bcfcf19f9df07a26e6a4310cbf8fae5150731e7b651b32",
+   "licence": "CC0 1.0"
+  }
+ }
+}

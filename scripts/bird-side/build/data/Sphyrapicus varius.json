@@ -1,0 +1,818 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sphyrapicus varius",
+ "common": "Yellow-Bellied Sapsucker",
+ "card": {
+  "id": 257,
+  "common": "Yellow-Bellied Sapsucker",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 41,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Sapsuckers drill rows of holes in trees, then they lap up the sap and the insects it attracts.",
+  "power": "Gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 71,
+   "page": "591",
+   "lines": [
+    [
+     71,
+     4
+    ],
+    [
+     71,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "591",
+     "text_layer": "S. va'rius. (Lat. varius, variegated. Fig. 404.) Yellow-bellied AVoodpecker. Red- THKOATED Sapsucker. Squealer.",
+     "text": "S. va'rius. (Lat. varius, variegated. Fig. 404.) Yellow-bellied Woodpecker. Red-throated Sapsucker. Squealer.",
+     "differences": [
+      {
+       "text_layer": "AVoodpecker",
+       "scan": "Woodpecker"
+      },
+      {
+       "text_layer": "Red- THKOATED",
+       "scan": "Red-throated"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. varius, “Yellow-bellied Woodpecker”, “Red-throated Sapsucker”, “Squealer”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "coues1903-2",
+   "leaf": 70,
+   "page": "590",
+   "lines": [
+    [
+     70,
+     25
+    ],
+    [
+     70,
+     26
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 70,
+     "page": "590",
+     "text_layer": "SPHYROPI'CUS.",
+     "text": "SPHYROPI'CUS.",
+     "differences": []
+    },
+    {
+     "leaf": 70,
+     "page": "590",
+     "text_layer": "Sap-sucking Woodpeckers.",
+     "text": "Sap-sucking Woodpeckers.",
+     "differences": []
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Sphyropicus (so the book spells Sphyrapicus), “Sap-sucking Woodpeckers”: the genus of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n69/mode/1up",
+   "of": "of the genus Sphyropicus, as the book spells it (its “Sap-sucking Woodpeckers”), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "g_tongue",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 70,
+   "page": "590",
+   "lines": [
+    [
+     70,
+     33
+    ],
+    [
+     70,
+     34
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 70,
+     "page": "590",
+     "text_layer": "Tongue scarcely extensile; tip obtuse, brushy; hyoid bones short.",
+     "text": "Tongue scarcely extensile; tip obtuse, brushy; hyoid bones short.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n69/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n69/mode/1up"
+   ],
+   "of": "of the genus Sphyropicus, as the book spells it (its “Sap-sucking Woodpeckers”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_food",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 70,
+   "page": "590",
+   "lines": [
+    [
+     70,
+     34
+    ],
+    [
+     70,
+     36
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 70,
+     "page": "590",
+     "text_layer": "Birds of this remarkable genus feed much upon fruits, as well as insects, and also upon sap and soft inner bark (cambium); they injure fruit-trees by stripping off the bark, sometimes in large areas, instead of simply boring holes.",
+     "text": "Birds of this remarkable genus feed much upon fruits, as well as insects, and also upon sap and soft inner bark (cambium); they injure fruit-trees by stripping off the bark, sometimes in large areas, instead of simply boring holes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n69/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n69/mode/1up"
+   ],
+   "of": "of the genus Sphyropicus, as the book spells it (its “Sap-sucking Woodpeckers”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_name",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 70,
+   "page": "590",
+   "lines": [
+    [
+     70,
+     37
+    ],
+    [
+     70,
+     37
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 70,
+     "page": "590",
+     "text_layer": "Of the several small species commonly called \" sapsuckers,\" they alone deserve the name.",
+     "text": "Of the several small species commonly called “sapsuckers,” they alone deserve the name.",
+     "differences": [
+      {
+       "text_layer": "\" sapsuckers,\"",
+       "scan": "“sapsuckers,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n69/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n69/mode/1up"
+   ],
+   "of": "of the genus Sphyropicus, as the book spells it (its “Sap-sucking Woodpeckers”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 71,
+   "page": "591",
+   "lines": [
+    [
+     71,
+     5
+    ],
+    [
+     71,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "591",
+     "text_layer": "Crowu crimsdu, bordered all arouud witli black; chin, throat, and breast black, enclosing a large crimi^ou patch on the former (in (J; in 9 this patch white)",
+     "text": "Crown crimson, bordered all around with black; chin, throat, and breast black, enclosing a large crimson patch on the former (in ♂; in ♀ this patch white)",
+     "differences": [
+      {
+       "text_layer": "Crowu crimsdu",
+       "scan": "Crown crimson"
+      },
+      {
+       "text_layer": "arouud witli",
+       "scan": "around with"
+      },
+      {
+       "text_layer": "crimi^ou",
+       "scan": "crimson"
+      },
+      {
+       "text_layer": "(in (J; in 9 this",
+       "scan": "(in ♂; in ♀ this"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "yellow",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 71,
+   "page": "591",
+   "lines": [
+    [
+     71,
+     24
+    ],
+    [
+     71,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "591",
+     "text_layer": "in any plumage the bird is recognized by its yellotcness, diflercnt from what is seeu iu any other eastern species, and broad white wing-bar",
+     "text": "in any plumage the bird is recognized by its yellowness, different from what is seen in any other eastern species, and broad white wing-bar",
+     "differences": [
+      {
+       "text_layer": "yellotcness",
+       "scan": "yellowness"
+      },
+      {
+       "text_layer": "diflercnt",
+       "scan": "different"
+      },
+      {
+       "text_layer": "seeu iu",
+       "scan": "seen in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 71,
+   "page": "591",
+   "lines": [
+    [
+     71,
+     26
+    ],
+    [
+     71,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "591",
+     "text_layer": "Length 8.25-8.75; extent 15.00- IG.OO; wing 4.80-5.20; tail 3.25.",
+     "text": "Length 8.25–8.75; extent 15.00–16.00; wing 4.80–5.20; tail 3.25.",
+     "differences": [
+      {
+       "text_layer": "15.00- IG.OO",
+       "scan": "15.00–16.00"
+      },
+      {
+       "text_layer": "8.25-8.75",
+       "scan": "8.25–8.75"
+      },
+      {
+       "text_layer": "4.80-5.20",
+       "scan": "4.80–5.20"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "length",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 71,
+   "page": "591",
+   "lines": [
+    [
+     71,
+     26
+    ],
+    [
+     71,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "591",
+     "text_layer": "Length 8.25-8.75",
+     "text": "Length 8.25–8.75",
+     "differences": [
+      {
+       "text_layer": "8.25-8.75",
+       "scan": "8.25–8.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up"
+   ],
+   "label": "Length",
+   "value": "8.25–8.75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.0–22.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extent",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 71,
+   "page": "591",
+   "lines": [
+    [
+     71,
+     26
+    ],
+    [
+     71,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "591",
+     "text_layer": "extent 15.00- IG.OO",
+     "text": "extent 15.00–16.00",
+     "differences": [
+      {
+       "text_layer": "15.00- IG.OO",
+       "scan": "15.00–16.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "15.00–16.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "38.1–40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 71,
+   "page": "591",
+   "lines": [
+    [
+     71,
+     27
+    ],
+    [
+     71,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "591",
+     "text_layer": "Eastern X. Am., common in most U. S. localities, as either summer resident or migratory; in the interior X. to Gl^ or farther, X. W. to the borders of British Columbia; in the U. S. west to the Dakotas, Xebraska, Kansas, Indian Territory, and Texas; S. in winter from Virginia to Central Am. and the West Indies: accidental in Greenland.",
+     "text": "Eastern N. Am., common in most U. S. localities, as either summer resident or migratory; in the interior N. to 61° or farther, N. W. to the borders of British Columbia; in the U. S. west to the Dakotas, Nebraska, Kansas, Indian Territory, and Texas; S. in winter from Virginia to Central Am. and the West Indies; accidental in Greenland.",
+     "differences": [
+      {
+       "text_layer": "Eastern X. Am.",
+       "scan": "Eastern N. Am."
+      },
+      {
+       "text_layer": "interior X. to Gl^ or farther, X. W.",
+       "scan": "interior N. to 61° or farther, N. W."
+      },
+      {
+       "text_layer": "Xebraska",
+       "scan": "Nebraska"
+      },
+      {
+       "text_layer": "West Indies: accidental",
+       "scan": "West Indies; accidental"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 71,
+   "page": "591",
+   "lines": [
+    [
+     71,
+     30
+    ],
+    [
+     71,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "591",
+     "text_layer": "The Sapsucker breeds throughout the greater part of its X. Am. range, S. in the mountains of Xortii Carolina and Tennessee; eggs 5-7, about 0.87 X 0.07, varying at least 0.10 in length; they are mostly laid late in May and early in June.",
+     "text": "The Sapsucker breeds throughout the greater part of its N. Am. range, S. in the mountains of North Carolina and Tennessee; eggs 5–7, about 0.87 × 0.67, varying at least 0.10 in length; they are mostly laid late in May and early in June.",
+     "differences": [
+      {
+       "text_layer": "its X. Am. range",
+       "scan": "its N. Am. range"
+      },
+      {
+       "text_layer": "Xortii",
+       "scan": "North"
+      },
+      {
+       "text_layer": "0.87 X 0.07",
+       "scan": "0.87 × 0.67"
+      },
+      {
+       "text_layer": "5-7",
+       "scan": "5–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tongue",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 71,
+   "page": "591",
+   "lines": [
+    [
+     71,
+     33
+    ],
+    [
+     71,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "591",
+     "text_layer": "The hyoid bones are the sliortest of those of any X. Am. species; the tongue is protrusible only about ^ inch beyond bill.",
+     "text": "The hyoid bones are the shortest of those of any N. Am. species; the tongue is protrusible only about ⅓ inch beyond bill.",
+     "differences": [
+      {
+       "text_layer": "sliortest",
+       "scan": "shortest"
+      },
+      {
+       "text_layer": "any X. Am.",
+       "scan": "any N. Am."
+      },
+      {
+       "text_layer": "about ^ inch",
+       "scan": "about ⅓ inch"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "true",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 71,
+   "page": "591",
+   "lines": [
+    [
+     71,
+     34
+    ],
+    [
+     71,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "591",
+     "text_layer": "This is the true Sajisucker, which injures the orchardist, and brings the beneficial species of Dri/ohates into disrepute.",
+     "text": "This is the true Sapsucker, which injures the orchardist, and brings the beneficial species of Dryobates into disrepute.",
+     "differences": [
+      {
+       "text_layer": "Sajisucker",
+       "scan": "Sapsucker"
+      },
+      {
+       "text_layer": "Dri/ohates",
+       "scan": "Dryobates"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "g_tongue",
+     "g_food",
+     "g_name",
+     "look",
+     "yellow",
+     "size",
+     "length",
+     "extent",
+     "range",
+     "nest",
+     "tongue",
+     "true"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 71,
+   "parts": [
+    "Bill brownish; feet greenish-plumbeous; iris brown."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 71,
+   "parts": [
+    [
+     "(Lat. »»c/io/i'.s, pertaining",
+     "not classic.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form nuchalis"
+  },
+  {
+   "item": "range2",
+   "leaf": 71,
+   "parts": [
+    [
+     "Rocky Mt. region,",
+     "southern California."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form nuchalis"
+  },
+  {
+   "item": "nest2",
+   "leaf": 71,
+   "parts": [
+    [
+     "The general habits,",
+     "<S'. varius."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it stands under the heading of the form nuchalis"
+  },
+  {
+   "item": "cap404",
+   "leaf": 71,
+   "parts": [
+    [
+     "Fig. 404. —",
+     "del. E. C.)"
+    ]
+   ],
+   "why": "the caption of a figure that the page does not show: the cut stands beside the lines of the page, and the look for a place of a cut finds none"
+  }
+ ],
+ "uses": [
+  "g_tongue",
+  "g_food",
+  "g_name",
+  "look",
+  "yellow",
+  "size",
+  "length",
+  "extent",
+  "range",
+  "nest",
+  "tongue",
+  "true"
+ ]
+}

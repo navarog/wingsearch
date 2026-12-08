@@ -1,0 +1,89 @@
+{
+ "bird": "Passerina ciris",
+ "fills": [
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "winters in Mexico, C. Am., Cuba",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "winters in Mexico, C. Am., Cuba",
+   "fact": "map1"
+  },
+  {
+   "area": "CUB",
+   "kind": "winters",
+   "words": "winters in Mexico, C. Am., Cuba",
+   "fact": "map1"
+  },
+  {
+   "area": "US-OK",
+   "kind": "lives",
+   "words": "Oklahoma, Arkansas, Louisiana",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AR",
+   "kind": "lives",
+   "words": "Oklahoma, Arkansas, Louisiana",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-LA",
+   "kind": "lives",
+   "words": "Oklahoma, Arkansas, Louisiana",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "southern and eastern Texas",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-FL",
+   "kind": "lives",
+   "words": "northern Florida",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-GA",
+   "kind": "lives",
+   "words": "coastal Georgia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-SC",
+   "kind": "lives",
+   "words": "South Carolina",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "South Atlantic and Gulf States",
+   "why": "the names of two groups of states; no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "up the coast to Carolina, and in the interior to Illinois and Kansas",
+   "why": "limits (“up the coast to”, “in the interior to”): the book says how far the bird goes, not that it fills those lands",
+   "fact": "nd2"
+  },
+  {
+   "words": "accidental in Mass.",
+   "why": "the book calls the bird accidental there: a straggler, not a bird of the place",
+   "fact": "nd3"
+  }
+ ]
+}

@@ -1,0 +1,890 @@
+{
+ "bird": "Spatula clypeata",
+ "slug": "northern-shoveler",
+ "name": "Northern Shoveler",
+ "sources": {
+  "wikipedia": "Northern_shoveler",
+  "wikidata": "Q28106731"
+ },
+ "why": [
+  "The lead is the bill: the article calls the bird unmistakable for it and tells how it sieves food out of the water, the bird has its name from it, and the 1899 book knows it as the Spoon-bill or Broad-bill.",
+  "The packet sets no figure of the book, so the page opens with its lead. Numbers are drawn where the sources give them: the length against the spread wings, an egg’s length against its width. The map is the 1899 book’s (Great Britain, Asia, the winter lands), with four places from Wikipedia’s sentences; Canada, Alaska and most of mainland Europe could not be drawn."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A bill like a sieve",
+   "tiles": [
+    {
+     "line": {
+      "id": "bill1",
+      "say": "This bird cannot be mistaken in the Northern Hemisphere: its bill is big and shaped like a spatula.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "bill2",
+      "say": "The bill is wide and flat. Along its edge sit lamellae: small parts shaped like combs, which work like sieves. They let the duck skim crustaceans and plankton off the top of the water.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill3",
+      "say": "To feed, it dabbles for plant food. Often it swings its bill from one side to the other and strains food out of the water with it.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill4",
+      "say": "In shovelers the sieve is more specialised, and that puts them ahead of other dabbling ducks: through most of the year they need not compete with them for food.",
+      "on": [
+       "wp:Behaviour/p1/s3",
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "44–52",
+        "unit": "cm",
+        "as": "44–52 cm",
+        "on": [
+         "wp:Description/p3/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "70–84",
+        "unit": "cm",
+        "as": "70–84 cm",
+        "on": [
+         "wp:Description/p3/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "500–800",
+        "unit": "g",
+        "as": "500–800 g",
+        "on": [
+         "wp:Description/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The breeding drake, the male, has a dark green head with a sheen; in poor light or from far off it looks black. His breast is white, his belly and flanks are chestnut, and his bill is very dark grey or black.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is mottled brown and dull, with plumage like a female mallard’s. Her long, broad bill easily tells her apart.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open wetlands are its home: wet grasslands, for example, or marshes with some plants rising out of the water.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its favourite places are marshes with a muddy bottom that are rich in invertebrates, animals without a backbone.",
+      "on": [
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "small crustaceans",
+        "to": "small crustaceans"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. A shrimp is shown for “small crustaceans”. Both are an 1899 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It uses its highly specialised bill to look for water animals without a backbone (aquatic invertebrates), and it dabbles for plant food.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2",
+      "say": "An 1899 book lists its food: grasses, worms, slugs, snails, water insects and other insects, and small crustaceans.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Behaviour/p2/s3",
+        "from": "typically lay about nine eggs"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest6",
+         "from": "8–14 in number",
+         "to": "8–14 in number"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An egg’s length",
+        "stat": {
+         "id": "egg-len",
+         "fig": "4.6–5.7",
+         "unit": "cm",
+         "as": "4.6–5.7 cm",
+         "on": [
+          "wp:Behaviour/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "An egg’s width",
+        "other": true,
+        "stat": {
+         "id": "egg-wid",
+         "fig": "3.3–3.9",
+         "unit": "cm",
+         "as": "3.3–3.9 cm",
+         "on": [
+          "wp:Behaviour/p2/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest: a shallow dip in the ground, which the bird lines with plants and down. For nesting it prefers grassy places at a distance from open water.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: usually on dry ground, made of fine grass, with a lining of down the female plucks from her own body once she has begun to sit. The eggs are pale greenish-buff.",
+      "on": [
+       "nest5",
+       "nest6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Drakes are very territorial in the breeding season. They defend their territories and their mates against rival males.",
+      "on": [
+       "wp:Behaviour/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Away from the breeding season it is less sociable than some of the dabbling ducks: its flocks tend to be small.",
+      "on": [
+       "wp:Habitat_and_distribution/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is a fairly quiet bird. The male gives a clunking call; the female’s quack is like a mallard’s.",
+      "on": [
+       "wp:Behaviour/p3/s1",
+       "wp:Behaviour/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "voice2",
+      "say": "An 1899 book writes its note at pairing time as “took, took” and calls the bird comparatively silent at other times.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ENG",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "rarer in Wales",
+       "to": "on the west side of England"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "nest1",
+       "from": "It nests regularly",
+       "to": "It nests regularly"
+      }
+     },
+     {
+      "area": "su-WLS",
+      "kind": "lives",
+      "word": {
+       "id": "map1b",
+       "word": "nest1",
+       "from": "rarer in Wales",
+       "to": "rarer in Wales"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "In Scotland it nests",
+       "to": "In Scotland it nests"
+      }
+     },
+     {
+      "area": "con-asia",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "Across Asia south of 68° it is found",
+       "to": "Across Asia south of 68° it is found"
+      }
+     },
+     {
+      "area": [
+       "IND",
+       "CHN",
+       "JPN",
+       "AUS"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "visiting India, China, Japan",
+       "to": "during cold weather"
+      }
+     },
+     {
+      "area": "EGY",
+      "kind": "winters",
+      "word": {
+       "id": "map5",
+       "word": "range1",
+       "from": "In the cold season",
+       "to": "abundant in Egypt"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest4",
+       "from": "from Denmark, the Baltic, and even Archangel",
+       "to": "from Denmark, the Baltic, and even Archangel"
+      },
+      "why": "by the page’s rule a limit is not filled, and these names are limits: the northern edge of the nesting range"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest4",
+       "from": "it nests down to the African side of the Mediterranean",
+       "to": "it nests down to the African side of the Mediterranean"
+      },
+      "why": "by the page’s rule a limit is not filled: these words give the southern end of the nesting range (“down to”), and the side of a sea is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "Nubia",
+       "to": "Cape Colony"
+      },
+      "why": "Nubia is no area of the map’s set; of Abyssinia the book only passes on what is said (“it is even said”); and Cape Colony is a limit (“its migrations extend to”)"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "the Malay Archipelago",
+       "to": "the Malay Archipelago"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range2",
+       "from": "and even the Gilbert Islands",
+       "to": "and even the Gilbert Islands"
+      },
+      "why": "a ruling of the map’s owner (7 Dec 2026): a far land that only an old book names is not filled, and the book’s words stay as a line under the map. The book names these islands with “and even”, at the end of the lands the bird visits in cold weather"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "in America",
+       "to": "as far south as Panamá"
+      },
+      "why": "“America” is no one area of the map’s set; Alaska and Texas are the two ends of a stretch (“from … to”), and Panamá is a limit (“as far south as”)"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "England, Wales, Scotland and Asia are each filled whole. The book says less: it names counties, calls the bird almost unknown in the Outer islands of Scotland, and places it in Asia “south of 68°”. The Gilbert Islands, which the book names last among the lands the bird visits in cold weather, are not drawn.",
+    "on": [
+     "nest1",
+     "nest2",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IRL",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat_and_distribution/p2/s5",
+      "from": "Ireland"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat_and_distribution/p1/s2",
+      "from": "the United States"
+     }
+    },
+    {
+     "area": "sub-southern-europe",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "southern Europe"
+     }
+    },
+    {
+     "area": [
+      "sub-central-america",
+      "sub-caribbean"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Central America",
+      "to": "the Caribbean"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899, but for the places marked “Wikipedia”. Australia is filled for the book, which has the bird visit it in cold weather; the last line below calls it a rare vagrant there. The lines below name more land than is drawn: the rest of western North America, northern South America, and of Europe all but Great Britain, Ireland and the south.",
+    "of": [
+     "map1",
+     "map1b",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Large parts of Eurasia are breeding country for it. So are the west of North America and, in the United States, the country around the Great Lakes.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Winter finds it in the south and west of Europe, in the Caribbean and Central America, in the north of South America, on the Indian subcontinent, in Southeast Asia, Japan and the Malay Archipelago.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Habitat_and_distribution/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It migrates strongly, and mostly winters to the south of where it breeds.",
+      "on": [
+       "wp:Habitat_and_distribution/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Australia sees it as a rare vagrant.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and numbers",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Among the ducks of North America only the mallard and the blue-winged teal are more numerous overall.",
+      "on": [
+       "wp:Habitat_and_distribution/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Since the 1960s their numbers have been healthy, and in recent years they have grown, to over 5 million birds (2015). The most likely reason: good conditions where the birds breed, migrate and winter.",
+      "on": [
+       "wp:Habitat_and_distribution/p3/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Great Britain’s breeding pairs",
+       "stat": {
+        "id": "gbpairs",
+        "fig": "1,300–1,450",
+        "unit": "pairs",
+        "as": "around 1,300-1,450 pairs",
+        "on": [
+         "wp:Habitat_and_distribution/p2/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An 1899 book on British birds says that ever more shovelers stayed to breed once the Act for the Preservation of Wild Fowl had passed in 1876.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Shovelers that winter on the Indian subcontinent cross the Himalayas, a hard journey. Often they stop to rest in wetlands a little south of the mountains, then fly on south to warmer lands.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Drakes court with elaborate displays, in the air as well as on the water. Not uncommonly, a single hen may have a dozen males or more chasing her.",
+      "on": [
+       "wp:Behaviour/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Outside the breeding season the drake wears a plumage called eclipse and looks like the female, but he keeps his pale blue forewing.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name comes from its bill.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, first described it formally in 1758 and named it Anas clypeata.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It was later moved to the genus Spatula: in Latin that word means a spoon, or a spatula. The word clypeata comes from the Latin for “shield-bearing”.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book heads its account “The Shoveler” and says the bird is sometimes called the “Spoon-bill” or “Broad-bill”.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Rarely a bird weighs only 300 g; the heaviest reach 1,000 g.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the main span stands as the figure; a ruler of three weights would have cost the part its second line on the look of the bird"
+  },
+  {
+   "say": "Male and female both have bright orange-red legs.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "Size and look has its four tiles"
+  },
+  {
+   "say": "In flight the male shows pale blue feathers on the forewing, with a white border between them and the green speculum; the female has a grey forewing.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s2"
+   ],
+   "why": "“speculum” would need explaining; the fun fact on the eclipse plumage names the pale blue forewing"
+  },
+  {
+   "say": "Early in autumn each side of the male’s face carries a crescent of white.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long; the eclipse plumage is the better fact about the drake that changes"
+  },
+  {
+   "say": "The female’s bill is grey with a tinge of orange.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a detail; the line on the female keeps to what tells her apart"
+  },
+  {
+   "say": "Shovelers look stocky, yet they are nimble fliers.",
+   "on": [
+    "wp:Behaviour/p2/s7"
+   ],
+   "why": "the page ran long; Behaviour keeps the territory, the flocks and the voice"
+  },
+  {
+   "say": "AEWA, an agreement on conserving the migratory waterbirds of Africa and Eurasia, applies to this bird.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "the name of a treaty says little to a child of ten; Conservation has its four tiles"
+  },
+  {
+   "say": "Great Britain knows it better as a winter visitor than as a breeding bird; England’s south and east have more of them, Scotland and England’s west far fewer.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s4"
+   ],
+   "why": "the page ran long; the pairs of Great Britain stand as a figure under Conservation"
+  },
+  {
+   "say": "It breeds over most of Ireland; its numbers there are very hard to judge, and surveys of 2017 and 2018 suggest it is commoner there than was thought.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s5",
+    "wp:Habitat_and_distribution/p2/s6"
+   ],
+   "why": "the page ran long; Ireland is on the map as a breeding land"
+  },
+  {
+   "say": "In winter the breeding birds of Britain and Ireland may move south, and birds from the continent and from Iceland come in.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In North America it nests from Hudson Bay’s southern edge westward, and southward down to the Great Lakes and on west to Oregon, Nevada and Colorado.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "a list of places; the first line under the map says the same more shortly"
+  },
+  {
+   "say": "In North America its winter range is bounded by a line through Washington, Idaho, New Mexico and Kentucky, and reaches up the east coast to Massachusetts.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s3"
+   ],
+   "why": "a line across a continent is hard to follow without a map that draws it"
+  },
+  {
+   "say": "Now and then a stray bird has been reported from as far away as South Africa and New Zealand.",
+   "on": [
+    "wp:Habitat_and_distribution/p3/s2"
+   ],
+   "why": "stray birds are no part of the range; the line under the map says it of Australia, where the map’s fill is the book’s"
+  },
+  {
+   "say": "A study of DNA published in 2009 led to the old genus Anas being split in four; Spatula, the genus this bird went to, had first been proposed by Friedrich Boie in 1822.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "needs “genus” and more explained; not for a child of ten"
+  },
+  {
+   "say": "Fossil bones of a duck much like it were found in Turkey; how those birds were related to today’s shoveler is not clear.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "of a duck much like it, not surely of this species"
+  },
+  {
+   "say": "An 1899 book calls its flesh well-flavoured.",
+   "on": [
+    "food1"
+   ],
+   "why": "about the table, not about the living bird"
+  },
+  {
+   "say": "An 1899 book: the eggs measure 2 by 1·4 inches.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the article’s two spans stand on the ruler; the book’s one measure lies inside both"
+  },
+  {
+   "say": "An 1899 book: among heather, rank plants or tufts of sedge.",
+   "on": [
+    "nest5"
+   ],
+   "why": "cut from the book’s line on the nest when the page ran long"
+  },
+  {
+   "say": "An 1899 book lists the counties of England and Scotland where it nested, with its main breeding haunts between the Forth and the Tay.",
+   "on": [
+    "nest1",
+    "nest2"
+   ],
+   "why": "a list of counties as they stood in 1899; the map shows England, Wales and Scotland"
+  },
+  {
+   "say": "In Australia a stray northern shoveler may be most difficult to tell from the Australasian shoveler that lives there.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "about telling two species apart in a land where this one is only a vagrant"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 44–52 cm; the 1899 book’s 20 inches are 50.8 cm and lie inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The book’s “wing 9·5 in.” (24.1 cm) is by its size the folded wing, which the passage does not say; it is not shown, for a reader would take it for the spread wings (70–84 cm in the article; the card prints 76).",
+  "The weight: beside 500–800 g the same sentence gives a rare low of 300 g and a high of 1,000 g. Only the main span is shown; the two ends are among the candidates.",
+  "The clutch: the article has hens typically laying about nine eggs, the 1899 book 8–14. Both are shown. A first form showed the figure as “about 9 eggs”; a second reader doubted it for the lost “typically”, so the clutch now stands in the article’s own five words, marked as Wikipedia’s.",
+  "The eggs: the article’s spans (4.6–5.7 cm by 3.3–3.9 cm) stand on a ruler; the book’s “2 by 1·4 in.” (about 5.1 by 3.6 cm) lies inside both and is not shown.",
+  "The reader tool cuts the article’s sentence on length, wingspan and weight together with the next one, on the legs (no cut after “1,000 g.”); both are cited as one place.",
+  "The article’s sentence on courtship has “maypursue” for “may pursue”; the page reads it as the two words.",
+  "The 5 million birds of 2015: the sentence follows one about the ducks of North America and does not itself say of which lands the count is. The page says it of the bird’s numbers and names no land. It could not stand as a figure: the generator reads “5 million” as the number 5 (a request is written).",
+  "The map, Great Britain: England is filled as “Breeds” for the book’s words on the west side of England; the passage begins with the counties where it nests regularly. Wales was first filled as “Breeds” by the same words; a second reader doubted that “rarer in Wales” says nesting, so Wales is “Lives”. Scotland is “Breeds” for “In Scotland it nests”. The book’s first passage calls the bird chiefly a cold-weather visitor to its country; the map shows the nesting.",
+  "The map, Asia: the book’s “Across Asia south of 68°” names the continent, which is filled whole as “Lives” (the set’s Asia holds Russia in Asia, whose far north lies beyond 68°). On the Tree Sparrow’s page of the first layout like words of the same book (“the greater part of Asia” south of a line of latitude) were not drawn; here the rule of names is followed as the second reader of a book’s place is given it.",
+  "The map, the winter lands of the book: India, China, Japan, Australia and Kiribati (the book’s Gilbert Islands) for one row of names “during cold weather”; Egypt for “abundant in Egypt” in the cold season. The Malay Archipelago of the same row is no area of the set.",
+  "The map, Australia: the 1899 book has the bird visit Australia in cold weather; the article calls it a rare vagrant there. A first form left the land plain (“not here”) for the article’s sentence, as Iceland is on the European Robin’s page; a second reader doubted that a rare vagrant is a bird that is missing. So the book’s fill stands (“Winters”), the article’s word is said in the last line under the map, and the line under the legend names the difference. The two sources disagree and both are shown.",
+  "The map, the Canaries: the book says some birds visit them. They are not filled for the book’s words: the set’s Southern Europe, filled as a winter land for the article’s “southern Europe”, holds them, and the generator lets no fill of Wikipedia’s cover a whole fill of the book’s. On the map the islands are a winter land either way.",
+  "The map, not drawn for the book: its nesting range on the mainland of Europe is told by limits (from Denmark, the Baltic and Archangel down to the African side of the Mediterranean); Nubia is no area; of Abyssinia the book only passes on what is said; Cape Colony and Panamá are ends of the range; “America … from Alaska to Texas” names no one area and two ends (a request is written).",
+  "The map, the four places from the article: Ireland as “Breeds” (most of it; clause “part”); the main part of the United States as “Breeds” for its Great Lakes region (clause “part”; the main part and not the whole land, since the region lies there); Southern Europe, Central America and the Caribbean as “Winters” (areas of the set under those names). The set’s Central America is drawn without Mexico; Southern Europe holds the Atlantic islands of Spain and Portugal too.",
+  "The map, not added from the article: Colorado, Nevada and Oregon (ends of the breeding range that would stand apart from every other fill); the states that bound the winter range, and Massachusetts (limits); Canada and Alaska (not named: the sentence speaks of Hudson Bay); South America (a part of a continent); Europe’s north and west (parts of a continent); Southeast Asia and the Indian subcontinent (inside the book’s Asia; the set has no area under the second name); South Africa and New Zealand (vagrants); Turkey (fossil bones); Iceland (named only as where winter birds come from). So the map shows the United States as a breeding land though birds also winter in its south, and shows no breeding land in Canada.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The lead: the bill is taken as what the bird is known for; the drake’s colours stand under Size and look.",
+  "The food pictures: the shrimp under the book’s “small crustaceans” is a new pair, not yet read by a reader of pictures (the same picture was held a stand-in for “minute crustaceans”). The line under the pictures says only that a shrimp is shown.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 59 statements and about 1,140 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 290 of them, for the book’s words in the legend are long. The cuts made for length are among the candidates.",
+  "The article’s first sentence (lead, paragraph 1, sentence 1) carries no line: the checker does not find it in the pinned bytes as plain words, because the pronunciation stands inside it. A first spec rested two lines on it; the builder took its part out of both after the first proof run. So the lead no longer calls the duck common and widespread, and Its names no longer says that it is often called just the shoveler; the 1899 book’s heading “The Shoveler” is still there.",
+  "The map, the second pass (7 Dec 2026): the book divides the word “southward” between two pages (“south-” ends one, “ward,” begins the next), and the build joins the two parts with the hyphen. The page showed the joined words among the places not drawn. The builder now lists the words before the divided word and the words after it as two entries, so that the page shows no word the book does not print; both reasons were read again. The passage itself is unchanged.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. The Gilbert Islands (Kiribati) are no longer filled (map ruling 2): an 1899 book alone names them, far from every land the article names; the book’s words stay under the map. Australia stays filled: the article names it, for a rare vagrant; that is put to the owner."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

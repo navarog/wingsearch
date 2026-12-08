@@ -1,0 +1,392 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Myiarchus crinitus",
+ "common": "Great Crested Flycatcher",
+ "card": {
+  "id": 133,
+  "common": "Great Crested Flycatcher",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 33,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These birds avoid competition by focusing on insects high up in trees.",
+  "power": "Gain 1 [invertebrate] from the birdfeeder, if available.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 574,
+   "page": "518",
+   "lines": [
+    [
+     574,
+     36
+    ],
+    [
+     574,
+     37
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 574,
+     "page": "518",
+     "text_layer": "M. criui'tus. (Lat. crinitus, haired, i. e. crested; crinis, hair. Fig. 348.) Great Crested Flycatcher.",
+     "text": "M. crini'tus. (Lat. crinitus, haired, i. e. crested; crinis, hair. Fig. 348.) Great Crested Flycatcher.",
+     "differences": [
+      {
+       "text_layer": "criui'tus",
+       "scan": "crini'tus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "M. crinitus, “Great Crested Flycatcher”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n571/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "crini'tus",
+        "picture_has": "crini′tus",
+        "class": "accent"
+       }
+      ],
+      "note": "Only the form of the stress mark differs: the print has a slanting stress stroke (like a prime) after the second i, the words give a straight upright apostrophe. All letters, points and the figure 348 agree; GREAT CRESTED FLYCATCHER is in capitals and small capitals and runs over a line end.",
+      "words": "M. crini'tus. (Lat. crinitus, haired, i. e. crested; crinis, hair. Fig. 348.) Great Crested Flycatcher.",
+      "then": "kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 575,
+   "page": "519",
+   "lines": [
+    [
+     575,
+     2
+    ],
+    [
+     575,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 575,
+     "page": "519",
+     "text_layer": "Large: length 8.00-9.00; extent about 1.3.00",
+     "text": "Large: length 8.00–9.00; extent about 13.00",
+     "differences": [
+      {
+       "text_layer": "1.3.00",
+       "scan": "13.00"
+      },
+      {
+       "text_layer": "8.00-9.00",
+       "scan": "8.00–9.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n572/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n572/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 575,
+   "page": "519",
+   "lines": [
+    [
+     575,
+     4
+    ],
+    [
+     575,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 575,
+     "page": "519",
+     "text_layer": "Eastern U. S. and adjoining portions of Canada, west to Manitoba, Minnesota, Iowa, Missouri, Kansas, Nebraska, Arkansas, and about half of Texas; S. to Mexico, Central Am., and U. S. of Colombia in winter.",
+     "text": "Eastern U. S. and adjoining portions of Canada, west to Manitoba, Minnesota, Iowa, Missouri, Kansas, Nebraska, Arkansas, and about half of Texas; S. to Mexico, Central Am., and U. S. of Colombia in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n572/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n572/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 575,
+   "page": "519",
+   "lines": [
+    [
+     575,
+     7
+    ],
+    [
+     575,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 575,
+     "page": "519",
+     "text_layer": "Migratory, chiefly iu April-May, and Aug.-Sept.; breeds throughout its N. Am. range; winters chiefly extralimital, but a few remain on our extreme southern border.",
+     "text": "Migratory, chiefly in April–May, and Aug.–Sept.; breeds throughout its N. Am. range; winters chiefly extralimital, but a few remain on our extreme southern border.",
+     "differences": [
+      {
+       "text_layer": "iu April-May",
+       "scan": "in April–May"
+      },
+      {
+       "text_layer": "Aug.-Sept.",
+       "scan": "Aug.–Sept."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n572/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n572/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 575,
+   "page": "519",
+   "lines": [
+    [
+     575,
+     9
+    ],
+    [
+     575,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 575,
+     "page": "519",
+     "text_layer": "An abundant bird, locally and irregularly distributed in woodland, of loud harsh voice and <luarrelsome disposition, noted for its habitual use of castoff snake-skins in the structure of its nest.",
+     "text": "An abundant bird, locally and irregularly distributed in woodland, of loud harsh voice and quarrelsome disposition, noted for its habitual use of cast-off snake-skins in the structure of its nest.",
+     "differences": [
+      {
+       "text_layer": "<luarrelsome",
+       "scan": "quarrelsome"
+      },
+      {
+       "text_layer": "castoff",
+       "scan": "cast-off"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n572/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n572/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 575,
+   "page": "519",
+   "lines": [
+    [
+     575,
+     12
+    ],
+    [
+     575,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 575,
+     "page": "519",
+     "text_layer": "Nest iu hollows of trees and simihir retreats, which are filled with trash of the most miscellaneous description, sometimes accumulated in astonishing bulk; eggs unique (outside this genus) in pattern: ground color buff or rich creamy, heavily overlaid with numberless markings of purplishchestnut, or purplish-chocolate, and others paler, sharp and scratchy, mostly lengthwise, but especially at the butt tangled up; size about 0.87 X 0.67 on an average, ranging from 0.80 X 0.60 to 0.95 X 0.70; number 4-8, usually 5 or 6; laid in May and Juue.",
+     "text": "Nest in hollows of trees and similar retreats, which are filled with trash of the most miscellaneous description, sometimes accumulated in astonishing bulk; eggs unique (outside this genus) in pattern: ground color buff or rich creamy, heavily overlaid with numberless markings of purplish-chestnut, or purplish-chocolate, and others paler, sharp and scratchy, mostly lengthwise, but especially at the butt tangled up; size about 0.87 × 0.67 on an average, ranging from 0.80 × 0.60 to 0.95 × 0.70; number 4–8, usually 5 or 6; laid in May and June.",
+     "differences": [
+      {
+       "text_layer": "Nest iu",
+       "scan": "Nest in"
+      },
+      {
+       "text_layer": "simihir",
+       "scan": "similar"
+      },
+      {
+       "text_layer": "purplishchestnut",
+       "scan": "purplish-chestnut"
+      },
+      {
+       "text_layer": "0.87 X 0.67",
+       "scan": "0.87 × 0.67"
+      },
+      {
+       "text_layer": "0.80 X 0.60 to 0.95 X 0.70",
+       "scan": "0.80 × 0.60 to 0.95 × 0.70"
+      },
+      {
+       "text_layer": "Juue",
+       "scan": "June"
+      },
+      {
+       "text_layer": "4-8",
+       "scan": "4–8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n572/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n572/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "range1",
+     "range2",
+     "nest1",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 574,
+   "parts": [
+    [
+     "Other diagnostic points",
+     "outer webs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "cap348",
+   "leaf": 575,
+   "parts": [
+    [
+     "Fig. 348. — Great Crested Flycatclier,",
+     "Nichols sc.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "range1",
+  "range2",
+  "nest1",
+  "nest2"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Chalcophaps indica",
+ "files": {
+  "sections/wikipedia/Common_emerald_dove.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_emerald_dove",
+   "fetched": "2026-12-06T15:50:04Z",
+   "bytes": 186901,
+   "sha256": "50c9888e722c125e385194c8ec999532972bb3a4bcb13c9ce16136512835b1a0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q795565.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q795565.json",
+   "fetched": "2026-12-05T03:13:57Z",
+   "bytes": 152671,
+   "sha256": "eeec0be1f14ef9b468b1770f4ce485b583100f71ecedd98792b805e15375a802",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q795565.html": {
+   "url": "https://www.wikidata.org/wiki/Q795565",
+   "fetched": "2026-12-06T15:50:14Z",
+   "bytes": 538843,
+   "sha256": "7043481e1848cc171fe95fbc71883621734c3d9eb1c474de502158a38bfb49ad",
+   "licence": "CC0 1.0"
+  }
+ }
+}

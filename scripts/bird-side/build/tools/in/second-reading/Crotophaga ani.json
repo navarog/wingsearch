@@ -1,0 +1,76 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The vernacular names are printed in capitals and small capitals (type style); Tick-bird has a small-capital b after the hyphen. The stress mark of a'ni is printed as a straight tick, in the same place as in the words.",
+   "words": "C. a'ni. (The Brazilian name. Fig. 415.) Ani. Black Witch. Tick-bird. Savanna Blackbird."
+  },
+  "g-1": {
+   "same": true,
+   "note": "Printed in capitals with the stress mark, as in the words.",
+   "words": "CROTO'PHAGA."
+  },
+  "g-2": {
+   "same": true,
+   "words": "kroton, a bug;"
+  },
+  "g-3": {
+   "same": true,
+   "words": "phagos, eating."
+  },
+  "g-4": {
+   "same": true,
+   "note": "Printed in capitals and small capitals (type style).",
+   "words": "Anis."
+  },
+  "g_look-1": {
+   "same": true,
+   "words": "Plumage uniform (black), lustrous; feathers of head and neck lengthened, lanceolate, distinct, with scale-like margins; face naked."
+  },
+  "g_ground-1": {
+   "same": true,
+   "words": "Terrestrial. Nest in trees and bushes."
+  },
+  "g_nest-1": {
+   "same": true,
+   "words": "According to the concurrent testimony of various independent observers, the cuculine irregularity of nesting is expressed in a very curious manner, in the case of C. ani at least; several birds forming a sort of colony of Communists uniting to build a large nest to be used in common."
+  },
+  "g_eggs-1": {
+   "same": true,
+   "words": "The indefinitely numerous eggs are greenish-blue, overlaid with a white chalky substance, easily rubbed off when fresh."
+  },
+  "bill-1": {
+   "same": true,
+   "words": "Bill smooth or with a few transverse wrinkles; culmen regularly curved."
+  },
+  "look-1": {
+   "same": true,
+   "words": "Adult ♂ ♀: Black, with violet and steel-blue reflections, duller below; lanceolate feathers of head and neck with bronze borders. Iris brown."
+  },
+  "size-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "size-2": {
+   "same": true,
+   "words": "Length 13.00–15.00; wing 6.00; tail 8.00; tarsus 1.50."
+  },
+  "length-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "length-2": {
+   "same": true,
+   "words": "Length 13.00–15.00"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "Eggs very variable in size and shape, about 1.35 × 1.00."
+  },
+  "range-1": {
+   "same": true,
+   "words": "Tropical America; West Indies; Florida and Louisiana; accidental near Philadelphia."
+  }
+ }
+}

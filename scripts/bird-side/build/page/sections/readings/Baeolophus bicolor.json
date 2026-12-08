@@ -1,0 +1,839 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small songbird is a regular guest at bird feeders. Each time it comes, it takes one seed.",
+   "key_sha256": "95f0ac8e973d7dbbf454ebb377e89288ee79b90f9ba1247b1cf9a65fd4cf42ea",
+   "note": "The grounds say \"small songbird\", \"a regular visitor […]\" and \"take one seed […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual way: from a hiding place it looks the feeder over, flies in for a seed, and goes back under cover to eat it.",
+   "key_sha256": "0d122dd8d7c88b1a9690e9b43eb59ba74418bcf1191141f779e09da301788754",
+   "note": "\"Normal pattern is […]\" carries the line; \"hiding place\" is a plain word for \"cover\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Caching, which is hiding food away for later, is also very common.",
+   "key_sha256": "d3c8622d53bb2026863eeb6df107bcec2e406eae808c6260a0de4fcfbbc70def",
+   "note": "The ground says \"caching is also […]\". The gloss \"hiding food away for later\" only explains the word and adds no claim about the bird.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In fall and winter it hoards food. The seeds from a feeder are stored no farther than 130 feet from it.",
+   "key_sha256": "d0a657bfafb382cdb3ff25c2c78ff9049ad70f8ee218dd17c4b20eb5f9d2934d",
+   "note": "The grounds say \"During the fall […]\". The line keeps these as two separate claims and does not tie the 130 feet to the season.",
+   "rests_on": [
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small bird, gray above and white in front, with rust-coloured flanks. Its head carries a tufted gray crest, and its forehead is black.",
+   "key_sha256": "2d8267bb9c09000ea88c11b66f62708ba74c5c1a693aeda5f4e0ff199cfa249d",
+   "note": "\"Small bird ... white front and […]\" and \"black forehead and […]\" match the line.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the sides of the head and all the under parts are dull whitish, with a wash of chestnut-brown on the sides; a black frontlet sits at the base of the crest.",
+   "key_sha256": "fd7fc9cc6c1a83eae53eeab7f8801caeb43119f13f9b9f7a4182c862f02a1c8c",
+   "note": "The citation is Coues, Key to North American Birds, 1903, a book, so \"A 1903 book\" is right. The line follows its words: \"Sides of head and entire under parts dull whitish, washed with chestnut-brown on sides. A black frontlet at base of crest.\"",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has far less black on its forehead, so that it may be mistaken for an oak titmouse. But the two kinds do not live in the same regions.",
+   "key_sha256": "3e630fad30862e24cc688a3d5b86190a3cf8b5237747c2fcd90ab0861faa4f27",
+   "note": "\"Greatly diminished\" becomes \"far less\", the hedge \"may be confused\" is kept as \"may be mistaken\", and \"ranges do not overlap\" becomes \"do not live in the same regions\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females tend to be smaller than males.",
+   "key_sha256": "39ce72beff20af2f5fed3327d826076eefb4e59bf6e2d0f150c1275bbd3c40ad",
+   "note": "\"Males tend to […]\" means the same as the line, and the hedge \"tend\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives two measures of the bird, its length and its extent, and names no unit beside them.",
+   "key_sha256": "bbc4dfb826da8ee486ab739325d974b3b4dd534da1ac0077a210834c4d1ca1c9",
+   "note": "The 1903 Coues citation gives \"Length 6.00–6.50; extent 9.75–10.75\" with no unit printed, as the line says.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counted over a whole year, insects make up nearly two-thirds of what it eats.",
+   "key_sha256": "48b2a22fda26324c1029b642565e3ca20a8e8ad1fefcac14712c6518475187e7",
+   "note": "\"Annually, nearly two […]\" carries the line, and the hedge \"nearly\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer, caterpillars are a large share of its food, and an essential one.",
+   "key_sha256": "93379150b4848415e5136a18e9d1d2595f98a82e020c27f6b008619bd3bd57d1",
+   "note": "The grounds say caterpillars \"constitute a […]\" and are \"an essential […]\". \"A large share\" is a plain wording of \"a major part\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It picks its food off the ground and off the branches of trees. It often eats small fruits, seeds, nuts and berries of many kinds, as well as insects and other invertebrates.",
+   "key_sha256": "8333d2207c4cfed00146cd7b8ee83ca58c581651f552dd42347007fcb59a6967",
+   "note": "The grounds say it \"gathers food from […]\". The hedge \"frequently\" is kept as \"often\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of nuts and seeds, it likes sunflower seeds above all. It eats peanuts and suet too.",
+   "key_sha256": "2eeaebf874a85be13821edd5449832ead7344d20a8d3f2ca2a98142b33e7be43",
+   "note": "The grounds say it \"primarily prefers sunflower […]\". \"Above all\" fairly renders \"primarily prefers\".",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, on average: 5–7 eggs",
+   "key_sha256": "cc9760825444348926d3f89e18eca63f48b4f619c141666e6dda200f12692c1d",
+   "note": "The grounds say \"Average clutch size […]\". The number, the span and the \"average\" all match.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 12–14 days",
+   "key_sha256": "01015686d37e1509fc304deef5e26861f5b4605672f0361e562253e68dabef7e",
+   "note": "The grounds say \"an incubation period […]\". The span and unit match.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "nestling",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days as nestlings: 15–16 days",
+   "key_sha256": "3c2fc017ac74fef9c3b872afdeacbc101a95fe399b40fedcc6f04b4588a29087",
+   "note": "The grounds say \"remain nestlings for […]\". The span and unit match.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "nest-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is in a tree hole: a natural hollow, a nest box made by people, or sometimes an old nest of a woodpecker’s.",
+   "key_sha256": "06c3d0267e4b802e32c3ff7fce020edb81744a232f7d543578753ed79747cb29",
+   "note": "The grounds say \"nest in a […]\". The \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white or cream in colour, spotted brownish or purplish, and less than 2.5 centimetres long.",
+   "key_sha256": "532a858b543e27e7c4e4ef0ad919dbc045d258b87ad5c28840c545b8a3ce9d1d",
+   "note": "The grounds say \"under 1 inch […]\". The colours and the measure match.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a whistle that people usually put into words as “peter-peter-peter”. There are about 20 notable ways in which the song can change.",
+   "key_sha256": "ac1da41e838dd45bc741ff25a1b95398b380b84f9a44ed9cd056b26ff597f2c4",
+   "note": "The grounds say the song is \"usually described […]\" and \"can vary in […]\". Both hedges, \"usually\" and \"about\", are kept.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "song-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it a hardy, sprightly bird, fond of repeating its loud, ringing “peto, peto”.",
+   "key_sha256": "c6c2cf49daecce8bde2ca7db90b7e513876c1002c5ebf0ed58234859a80f46d6",
+   "note": "The source is Coues, Key to North American Birds, 1903, so it is a book of 1903. It says \"a hardy, sprightly bird, fond of reiterating its loud ringing 'peto, peto'\", and \"repeating\" is a plain wording of \"reiterating\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It uses its voice a great deal, and it reacts when it hears other birds sounding agitated.",
+   "key_sha256": "347f6c5e4f2960a0046d1f0d0ddaad7688180af6675f3912a247bac992a630f5",
+   "note": "'vocally active and […]' carries both halves of the line.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "flock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It readily gathers in small flocks. When they look for food, these flocks often keep company with other passerine birds, chickadees among them.",
+   "key_sha256": "3e447780064a7afed80f0578237f057403f7e6aff569700bf8c82d64e1061a6f",
+   "note": "'readily forms small flocks ... which often associate […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "fam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young often remain with father and mother in winter, and even after their first year of life. Many birds do not.",
+   "key_sha256": "fb884321ad9ee6edd4f3fa64d4726aedddde5d15972843f435ac45fe7c9934f2",
+   "note": "'Unlike many birds […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "fam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes one of last year’s young helps its parents to bring up the young of the year after.",
+   "key_sha256": "03a1586f1ae708eed16e87431a549aeb165f9b3838a376399cb8336ae6a37a3d",
+   "note": "'Sometimes, a bird […]' matches the line, hedge included.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s4"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii. “All year” is drawn because the book calls the bird resident. New England, which the book names as a northern limit that the bird scarcely reaches, is not drawn as a place of its own.",
+   "key_sha256": "647183a70ba483511ac543eee6db334728a019a3772dc8d8c3c40a0f4ef64709",
+   "note": "The legend and map grounds show 'All year: Eastern U. S.' drawn as 'United States (main part)', the book's 'resident', and 'Named in the book, not drawn: scarcely N. to New England'. The line reports the map as the grounds give it, though filling the whole main US for 'Eastern U. S.' itself goes beyond the book.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to the east of North America, and it does not migrate.",
+   "key_sha256": "ff98759882238284ce69df28ea6d80e26f1510281b6d57c3199a817c326b42cf",
+   "note": "'native to eastern […]' and 'it is nonmigratory'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its first home was the basins of the Ohio and Mississippi rivers. Bird feeders, among other causes, have made it spread: it now holds more ground in the United States and reaches into Canada, in Ontario and Quebec.",
+   "key_sha256": "f0033958a6168b50a3ecb9343e660630307313e4eaf75ab88104eb71818011b4",
+   "note": "'originally native to […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range has been growing northward, in the 20th century’s second half and on into the 21st.",
+   "key_sha256": "4868a1214d0409d6094eb504b5a462eb370e796026767edb895a3bae324e498a",
+   "note": "'During the second […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its habitat: woods, deciduous or mixed, and also shrubland, parks and gardens.",
+   "key_sha256": "50e1252a61fdf9345cc642050f031d17f95b0300e722d828e163dcc2797379fc",
+   "note": "'deciduous and mixed […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it abundant in woodland and shrubbery.",
+   "key_sha256": "7986890a670940b9dd593dd3fe4b58385ed70ce045b81cede776ab7dbf27dfe8",
+   "note": "Coues, Key to North American Birds, 1903: 'abundant in woodland and shrubbery'. The source is a book and the year is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Assessed for the Red List since 1988, it has every time been put in Least Concern, or in the rank equal to it.",
+   "key_sha256": "da4df86bc4594e9d79909359da196768a333b0c53f8aabac384a678b547e504e",
+   "note": "The line matches \"Since 1988 ... assessed for the […].\"",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 1966 until 2015 its numbers all through the north-east of the United States went up by over 1.5% a year.",
+   "key_sha256": "f9600ce9cce7cfb678f39d63bfda7f026428074056f92fc630eb7c38aa3fafee",
+   "note": "The line matches \"From 1966 to 2015 ... increased by more […]\"; span, figure and place are kept.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate puts the breeding birds of today at around 8 million.",
+   "key_sha256": "ec90d1c198947100579daa79991ee044968a7fcfdc0fbb197ce62190f0653bf2",
+   "note": "The hedges are kept: \"is estimated to […]\" for \"The current breeding population\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its life span: about 2.1 years",
+   "key_sha256": "580e9d1a4d1e4df8f0014526a82e403faacc9eeae68576c58f61d0177f21cc1a",
+   "note": "\"Roughly 2.1 years\" is given as \"about 2.1 years\", and it is said of the lifespan.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can live: over 10 years",
+   "key_sha256": "6d522ef67b737b0724dc5af8e2513bd3504bde5f96ecf2cad990178a24439f0f",
+   "note": "The line matches \"it can live […]\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To line its nest with something soft, it sometimes plucks hair from a living mammal.",
+   "key_sha256": "2d26284d0f949c7be2fb8e4fbae08d11ee66e90d68e3ba6b858afcf0c5168a2e",
+   "note": "The line matches \"They line the […]\"; the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The habit has a name of its own: kleptotrichy.",
+   "key_sha256": "d3924413ff75aaa9a03855c0ea4c731211310470e0a8adfa94f87f2e495b1a3e",
+   "note": "The line matches \"a behavior known […]\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If it finds the cast-off skin of a snake, it may work pieces of it into its nest.",
+   "key_sha256": "0c8a5ed045058e52c3378b134e783d46e3bbe176bd822ccd06fd2aa10e789863",
+   "note": "The line matches \"If they find […]\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small flock of tufted titmice has names of its own: a troupe, or a banditry.",
+   "key_sha256": "a081fbde5ed306b4d505eec53d3a1f69ed8269dfface33a71d2d4e7652781111",
+   "note": "The line matches \"small flocks, known […]\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tits and chickadees are its family, the Paridae.",
+   "key_sha256": "97df05c24c87ea7d8d814e44c75a18442b757fe09036359c9878564fa2d8854b",
+   "note": "The line matches \"belongs to the […])\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the middle and south of Texas southward lives the black-crested titmouse. It was first counted as a subspecies of this bird; now it is held to be a species apart, Baeolophus atricristatus.",
+   "key_sha256": "0405c4a2b38d6dd7c49af8a3ea30630ad9d675bfe0f5a178da3b2b6351780d11",
+   "note": "The grounds say \"found from central […]\". The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tufted and black-crested titmice now and then breed with each other, but only in a very narrow zone, owing to differences in their genes.",
+   "key_sha256": "473e3ab89a0de783245e65d15a28d0dfba6e76f70233edc475a98e8eadf1a76a",
+   "note": "\"Now and then\" keeps the hedge of \"occasionally hybridizes\". \"Only in a very narrow zone, owing to differences in their genes\" follows \"the hybridization range […]\".",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p3/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s heading names the bird “Tufted Titmouse. Peto.” and explains bicolor from Latin: bis, twice; color, color.",
+   "key_sha256": "dfd6c281ae9ad2aed3f9d01922490b15f30c53059bf9a88a5f9f45d8a02bce88",
+   "note": "The 1903 Coues passage begins \"L. bi'color. (Lat. bis, twice; color, color. Fig. 128.) Tufted Titmouse. Peto.\" It reads as the species heading. The kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the bird’s weight as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Tufted titmouse”, the revision of 18 November 2026: a list under the heading “Description” has a line for the weight; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q738534, as it stood on 15 November 2026: its one mass is marked as a birth weight, and is shown as that under Nesting. Coues, 1903, vol. 1, p. 268: none.",
+   "key_sha256": "111ddc9e368585a17d98557f11f1f7b264b12a7721c4a5f59a0f005b371cf14c",
+   "note": "The article has \"Weight: 18–26 g\" only in the list under Description, and no sentence gives a weight. Wikidata's P2067 is 1.9 gram marked birth weight. The Coues passages give no weight."
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "nf-wingspan",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: its wingspan as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Tufted titmouse”, the revision of 18 November 2026: a list under the heading “Description” has a line for the wingspan; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q738534, as it stood on 15 November 2026: no wingspan. Coues, 1903, vol. 1, p. 268: an “extent” without a unit, shown under Size and look in the book’s own words.",
+   "key_sha256": "614d87abcd526ac3cada79dfccddf31772d2c7c4855bd1f0014257c41cf64590",
+   "note": "The article has \"Wingspan: 20–26 cm\" only in the list under Description, and no sentence gives one. Wikidata has no P2050. Coues gives \"extent 9.75–10.75\" with no unit."
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The four words are Wikipedia’s.",
+   "key_sha256": "0524238029f5739cdd3a136a38f02b79019c87b213796c2bddddbc5380011115",
+   "note": "The beetle picture is marked a stand-in for \"insects\". \"Insects\", \"caterpillars\", \"seeds\" and \"berries\" all stand in the Wikipedia sentences given.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2",
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “scarcely N. to New England”, and the map does not draw it: a limit (“N. to”): the book says how far north it goes, and that it hardly goes so far; and no area of the map’s set has that name.",
+   "key_sha256": "1a7a6c9dbfa0786cba00ec4ce6e840c4fe10151544abc22b36f7cfc31daa7f53",
+   "note": "\"Scarcely N. to New England\" is a northward limit with a hedge. New England is not an area of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “rather southerly”, and the map does not draw it: a direction, not a land.",
+   "key_sha256": "385a12150ab1d5facfa10e84a15e8502a2a1fffaa1731ee313bf2cb208424451",
+   "note": "\"Rather southerly\" is a direction and qualifier, not a land.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States, without Alaska and Hawaii, are filled from a 1903 book, whole though the book says “Eastern”. Ontario and Quebec are filled, each whole, for a sentence of Wikipedia’s. That is more land than the first line below names: the east of North America.",
+   "key_sha256": "d544101d9b2d2b7245e0814a7393c82a5ca6591595e9c1fc14b402fcbef346c8",
+   "note": "The map fills \"United States (main part)\" from \"Eastern U. S.\" in the book. It fills Ontario and Québec from \"stretching into Ontario […]\". This is more land than \"eastern North America\".",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Eastern U. S.”. The legend’s word rests on: “resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e423e77938755bed79d7bf8b91004fee865773609e5e8f045f0ed78cdb8fc6bf",
+   "note": "\"Eastern U. S.\" names the United States and the book says the bird is found there. \"Resident\" carries All year. The book means only the eastern part, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ontario”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ec7e88c2d593a74d9c2b2f459872379bda8047671bbff53e869fd25567b917cd",
+   "note": "The sentence says the bird has come to occupy a […]\", which names Ontario as a place where it lives, without a hedge. It may hold only part of the province.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Québec” is filled and listed under “Lives”, for these words of Wikipedia’s: “Quebec”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2a9d9b086c8129c6f5130c998f26de05d4698a9204774482051c704b686f9bde",
+   "note": "The same words, \"stretching into Ontario […]\", name Quebec as a place where the bird now lives, without a hedge. It may hold only part of the province.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One seed at a time",
+   "key_sha256": "d0b0fb54089cb58f4184035ddfd94a4b3507f068fe0b9b9980f745025895864a",
+   "note": "\"they take one […]\" carries the title \"One seed at a time\", and the lines under it are about its visits to feeders and its caching.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:Diet/p1/s5",
+    "wp:Behavior_and_ecology/p1/s4",
+    "wp:Behavior_and_ecology/p1/s4",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f5af71ee93afd82038abd534cd279a563620c0aef65deb0fb330ada41b0772aa",
+   "note": "The lines under the title give its plumage (white front, gray upper body, rust-colored flanks, black forehead, crest), that males are larger, and Coues' length and extent, so they cover both size and look.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "look1",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "d98ef6f80f93e44b14eb9313396968b290f9142f50111a5dbf57b3e583980807",
+   "note": "The quoted words \"eggs 6 or 8\" come from Elliott Coues, Key to North American Birds, 1903, which is a book of that year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "b96cc83a2c314c62b6a243d6293b0565134f7c4672809b5095405c553d1bd717",
+   "note": "Wikidata gives \"mass: 1.9 gram\" with the role \"birth weight\", which matches the title \"Weight at birth\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "ea6e3c73e1c360f6e9c40a6e591728676eb10c0a08229cc804da719fdd7d9db7",
+   "note": "The 1.9 g figure is stated in Wikidata's item Q738534, so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is what stands under the words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voice and company",
+   "key_sha256": "f35e4030488c726a9b12c27318828ec8cb0800bb2b074b6b0c9bb40af8442a83",
+   "note": "The lines under the title cover its song and calls (voice) and its flocks, its mixed foraging groups and its family bonds (company).",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "voice1",
+    "wp:Behavior_and_ecology/p2/s1",
+    "wp:Behavior_and_ecology/p2/s2",
+    "wp:Breeding_and_nesting/p2/s3",
+    "wp:Breeding_and_nesting/p2/s4"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "1b1586497b06a72571bd5982eb2570bb728bbd755f439b0d415e2f593051f9b4",
+   "note": "Everything under the title is about range and habitat: \"native to eastern […]\", \"Ontario and Quebec\", \"Eastern U. S.\", \"resident\" and \"deciduous and mixed woods\". The title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Baeolophus bicolor",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "57dbb3d6189e47cc5cd072dd04bb1edd1efda73b4747c08be3e426506fb3d80a",
+   "note": "The title fits what stands under it: the Red List status (Least Concern, assessed since 1988), population numbers and trend, and life span (roughly 2.1 years, can live more than 10 years). It claims nothing beyond those grounds.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Breeding_and_nesting/p2/s1",
+    "wp:Breeding_and_nesting/p2/s1"
+   ]
+  }
+ ]
+}

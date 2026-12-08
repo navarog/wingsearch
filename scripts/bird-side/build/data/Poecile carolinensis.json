@@ -1,0 +1,302 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Poecile carolinensis",
+ "common": "Carolina Chickadee",
+ "card": {
+  "id": 62,
+  "common": "Carolina Chickadee",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 20,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Chickadees hide seeds and can remember thousands of hiding places.",
+  "power": "Cache 1 [seed] from the supply on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     14
+    ],
+    [
+     327,
+     14
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "P. carolinen'sis. (Lat. of Carolina.) CAROLINA Chickadee.",
+     "text": "P. carolinen'sis. (Lat. of Carolina.) Carolina Chickadee.",
+     "differences": [
+      {
+       "text_layer": "CAROLINA Chickadee",
+       "scan": "Carolina Chickadee"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. carolinensis, “Carolina Chickadee”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "carolinen'sis (straight upright apostrophe as stress mark)",
+        "picture_has": "carolinen′sis (slanting stress mark, a prime-like stroke after the syllable)",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark stands at the same place as in the words; only its form differs (print: slanting stroke like a prime; words: straight apostrophe). Everything else agrees. The English name is set in capitals and small capitals (large C, C), which agrees with the capitals of the words.",
+      "words": "P. carolinen'sis. (Lat. of Carolina.) Carolina Chickadee.",
+      "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     18
+    ],
+    [
+     327,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "Nesting like 7^. atricapiUus; eggs similar, rather smaller.",
+     "text": "Nesting like P. atricapillus; eggs similar, rather smaller.",
+     "differences": [
+      {
+       "text_layer": "7^. atricapiUus",
+       "scan": "P. atricapillus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "smaller",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     14
+    ],
+    [
+     327,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "Averaging smaller than P. atricapillus, with relatively as well as absolutely shorter tail, which is rather shorter than wings; wings and tail very little edged with whitish.",
+     "text": "Averaging smaller than P. atricapillus, with relatively as well as absolutely shorter tail, which is rather shorter than wings; wings and tail very little edged with whitish.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     17
+    ],
+    [
+     327,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "Length about 4.50",
+     "text": "Length about 4.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+   ],
+   "label": "Length",
+   "value": "4.50",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "11.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     17
+    ],
+    [
+     327,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "S.Atlantic and Gulf States; X. to New Jersey, Illinois, and Missouri.",
+     "text": "S. Atlantic and Gulf States; N. to New Jersey, Illinois, and Missouri.",
+     "differences": [
+      {
+       "text_layer": "S.Atlantic",
+       "scan": "S. Atlantic"
+      },
+      {
+       "text_layer": "X. to",
+       "scan": "N. to"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "smaller",
+     "len",
+     "range"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 327,
+   "parts": [
+    [
+     "Length about 4.50;",
+     "and Missouri."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "smaller",
+  "len",
+  "range"
+ ]
+}

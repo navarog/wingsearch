@@ -1,0 +1,1098 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Picus viridis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ants are this woodpecker’s main food. Much of the time it is down on the ground looking for them, and, unlike other woodpeckers, it does not drum on trees often.",
+   "key_sha256": "bce166a43fda91236b11adfd7dfa3e314be66f89b2b41565639054fae7fba035",
+   "note": "Grounds: 'The main food ... is ants', 'spends much of […]'. The line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "tongue",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of its tongue: 10 cm",
+   "key_sha256": "3331bf2f3ee429e60398475793efc7b692f2a1d57c6a713adb30659971ab2ac2",
+   "note": "Grounds: 'tongue is long […])'. The number, unit and thing measured all match.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tongue is long, and has to lie curled round the skull. It has no barbs; fluid from enlarged salivary glands makes it sticky.",
+   "key_sha256": "2f10549012080aa8a40cb58fea7c0815733e98de1fe72e40a9a6150c0075c1ef",
+   "note": "Grounds: 'has to be […]' and 'lacks the barbs ... but is made […]'. Leaving out the named comparison species is not a fault.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s2",
+    "wp:Food_and_feeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At an ants’ nest it probes the soil and licks up larvae and grown ants alike.",
+   "key_sha256": "246a4900d17c19288f6945f5319631aadafe11531160d484ca1ccea3dc8f7061",
+   "note": "Grounds: 'At ant nests […].'",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 30–36 cm",
+   "key_sha256": "df869d2a8f4c0701731f84c4b3afc0359a48f657e8dbc4a8544c4ca8ae51378e",
+   "note": "Grounds: 'measures 30–36 cm ... in length'. The figure is the length, not the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 45–51 cm",
+   "key_sha256": "f2edec53e1bac61c269a73491f301f9ee0159bc1523672d664eb6551498d2434",
+   "note": "Grounds: 'a 45–51 cm ... wingspan'. The figure is correctly named as the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a large woodpecker, green above and a pale yellowish green below. The rump is yellow; the crown and the nape (the back of the neck) are red.",
+   "key_sha256": "f4e697677d0e2a08f0a7a8411265a18a206c5dc5261d612d123cbc5a53b90931",
+   "note": "Grounds: 'large green woodpecker' and 'green above and […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both sexes have a black “moustache” stripe. In the male its centre is red; in the female it is black right through.",
+   "key_sha256": "ef62f02c19ca495324f7117310e82365526b95383e5f3a17f3ed9e2b6e4fdf17",
+   "note": "Grounds: 'a black moustache' and 'the moustachial stripe […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It must have two things: old deciduous trees to nest in and, nearby, ground with plenty of ants to feed on.",
+   "key_sha256": "c1328783806f4b199f7787bf3a68f101a76119ac4bb680d3ed049fb135ee1b40",
+   "note": "Grounds: 'A combination of […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually finds these in half-open country with small woods and hedges, old trees standing here and there, the edges of forests, and forests on floodplains.",
+   "key_sha256": "a5b474f92331cf0a2a58ad94ae3240d1b6e232172b55e4492ebca1ab78d552e1",
+   "note": "Grounds: 'usually found in […]'. The line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Places that suit it for finding food include lawns and orchards, plantations, heaths and grassland.",
+   "key_sha256": "8e8e2c442e343a96197199e4ebbcd4e7eac2fe73e4695aafdea0bee13fc80fb9",
+   "note": "The source says \"Suitable habitats for […].\" The line gives the same list in another order and keeps \"include\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ants it mainly eats belong to two groups (genera), Lasius and Formica. Occasionally it takes small reptiles and other insects as well.",
+   "key_sha256": "7d74c425c0ad611de0051213da8e864ba0b2175b18494377bacb5e884073929e",
+   "note": "The source says \"The main food ... is ants of […]\" and \"other insects and […].\" The line keeps both \"main\" and \"occasionally\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "dig",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far one bird dug: 85 cm",
+   "key_sha256": "8a1a9f397ad4d1ffa5ac099c79df822573242107a11010b26567b051c4041ebc",
+   "note": "The source says \"one bird was […].\" The figure, the unit and the single bird all match.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has it climb trunks and branches after timber beetles, spiders and other insects, and feed to a great extent on ants in summer.",
+   "key_sha256": "cbc386e18bb34d0bcce9c438f65ed6a6d4618b1c4d234224f8188c0a1d354ad7",
+   "note": "Saunders 1899 says it \"may be seen climbing obliquely up some trunk or branch\" \"in search of timber-haunting beetles, spiders and other insects\" and \"feeds to a great extent on ants in summer.\" \"May be seen\" describes watching the bird, not doubt about the habit, so the line holds. The book and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "6c693af92b992150c82556e25a9820e94f48413fb197bd03104b5cccc0f796e1",
+   "note": "The source says \"a single brood […].\" The line's 4–6 matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 19–20 days",
+   "key_sha256": "5e1d0af42eb8c650582fb7348cf854446514b073f67f82ec8a4e9f1121d3b3fe",
+   "note": "The source says \"they are incubated […].\" The span matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the chicks fledge: 21–24 days",
+   "key_sha256": "c7d61bfc81cd3083cc66bcf49b49d68f61a67da82113e7a451b6082b9815c905",
+   "note": "The source says the chicks \"fledge after 21 […].\" The span matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a hole dug in a tree; the wood may be sound or rotten. The male does most of the digging, which takes 15 to 30 days.",
+   "key_sha256": "554cd1ca218525c88151c1092239011d337a62255ed27088c13c838776f3cb27",
+   "note": "The sources say \"A nest hole […].\" The line keeps \"may\" and \"mostly\".",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of its tree holes serve as nests for over 10 years, though the pair using one is not necessarily the same.",
+   "key_sha256": "934fc4bb3d4eeab262a9f74660a1bd0e713270ee26b1253cc33e15d946afba99",
+   "note": "The source says \"Some tree holes […].\" The line keeps both \"some\" and \"not necessarily\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the chips of wood are rarely taken away from below, and often show where the nest is.",
+   "key_sha256": "f4d0b08f5638cf8fcaee32daee2f6b61e46fe82b13cc7a099d73eadc59d41e70",
+   "note": "Saunders 1899 says \"The discarded chips of wood are rarely removed from below, and often serve to indicate the position of the nest.\" The line keeps \"rarely\" and \"often\", and the book and year match.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. An egg measures 31 mm by 23 mm and weighs 8.9 g.",
+   "key_sha256": "f29d1bbddffebb82fd662236384818747c56306ee1e7af174c8318254004cd77",
+   "note": "The grounds say \"white eggs, measuring […] ... and weighing 8.9 g ... each\", and the line says just that.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is shy and wary, and people hear it more often than they see it. It usually gives itself away by its loud calls, which are known as yaffling.",
+   "key_sha256": "8e7d00cfb0be10b20f292cf369fdc2385766b16f91e2f2938841dbda88805a14",
+   "note": "The grounds say \"shy and wary\", \"more often heard […]\" and \"usually draws attention […]\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is 10 to 18 loud “klü” sounds in a row. Near the end the sounds come a little faster and sink a little in pitch.",
+   "key_sha256": "f99d37a2be50471571d3bfbf2d12a6352400ba6acfcab35fadc66d053bfebbb6",
+   "note": "The grounds say \"a loud series […]\"; the line keeps the figures and the hedges.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight goes up and down: three or four wingbeats, then a short glide with the wings held against the body.",
+   "key_sha256": "b35f34d204e64d5f2674f173d244d16327cd874797d0f4723bd6cc3ab542e8ab",
+   "note": "The grounds say \"undulating, with 3 […]\"; \"up and down\" and \"held against the body\" are plainer words for the same.",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Each land is filled whole, though the book’s words beside it often say less. Russia is drawn in Europe only, as the book has the bird reach the Urals. “Asia Minor” is drawn as Turkey and “North Persia” as Iran; Sardinia and Corsica are left plain.",
+   "key_sha256": "fe344896d623858c941d19f0e610fd7fa3dd6b69d9c8b987b699a292b55e8705",
+   "note": "\"Each land is filled whole\" sits uneasily with the legend's \"Norway (main part)\", \"Italy (main part)\" and \"France (main part)\". Also, France, Germany, Croatia, Romania and Bulgaria rest on Wikipedia's words, not \"the book's words beside it\". The lines on Russia (\"reaches the Urals\"), Turkey, Iran, Sardinia and Corsica match the grounds.",
+   "rests_on": [
+    "nest1",
+    "range1",
+    "habitat3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over much of Europe it stays all year, and it is found in western Asia too. More than 75% of its range lies in Europe.",
+   "key_sha256": "89ab92a453dbefbb3206b6ee92a56d76ec70d9e8d6352cfb51755ed65609668d",
+   "note": "The grounds say \"resident across much […]\" and \"More than 75 […] ... is in Europe\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is highly sedentary. From one breeding season to the next a bird rarely moves farther than about 500 m.",
+   "key_sha256": "10a1f889acf1459ce921283e34214d5a27dff02054301deb42b76bab8ad90463",
+   "note": "The grounds say \"highly sedentary and […]\"; \"rarely\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it is missing from Ireland, Greenland, the Macaronesian Islands and some parts of the north and east. In Spain and Portugal a similar bird, the Iberian green woodpecker, takes its place.",
+   "key_sha256": "6de331f64e5f21933ba2763e6684b13d9023ded48930a547fb8184bbaba948aa",
+   "note": "The grounds say \"absent from some […]\" and \"in Spain and […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over half of the green woodpeckers of Europe are thought to live in France and Germany. Bulgaria, Romania, Croatia, Russia, Sweden and the United Kingdom also have substantial numbers.",
+   "key_sha256": "aebb39e57085f166d477ba4872635ad01773a78487840a57ccfb62c244edc769",
+   "note": "The grounds say \"Over half of […]\" the same six lands; the hedge \"is thought\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are roughly 920,000 to 2.9 million of these birds, and their numbers appear to be stable.",
+   "key_sha256": "452f190081bbc5d44ca3e72158ea615ed0f645f28910a3c3278f4675770c5ee5",
+   "note": "The grounds say \"a population in […]\" and \"Populations appear to […]\"; \"roughly\" keeps the hedge \"in the region of\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Deep snow that lies for a long time makes it hard for the bird to feed and can kill many. After that the numbers may need ten years to recover.",
+   "key_sha256": "fb7e4db292e43256e62d5b2a736d3f6a718ac1c421dcfa895de51543a3c71a40",
+   "note": "Matches 'Heavy, prolonged snow […]'. The 'can' and 'may' hedges are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one nest studied in Romania, the seven chicks ate an estimated 1.5 million pupae and ants before they left.",
+   "key_sha256": "a0c2609c4e92e2f9863ca96de66c0d7df9ea85b549083c46e79b4800ec887464",
+   "note": "Grounds give 'A study of […]' and 'The seven chicks […]'. The line also keeps 'estimated'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its droppings are long, shaped like tubes, and often made up wholly of what is left of ants.",
+   "key_sha256": "d69c98294ea195d27e3a6f902c0d51933625689b4cdbf06d8e82a552be2b9ab4",
+   "note": "Matches 'elongated, cylindrical droppings […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its beak is relatively weak. The bird pecks with it only where the wood is soft.",
+   "key_sha256": "d4722c3d3fbc90a3971a5d345e6f5aa46b06abdcd992384ef4264ea3440927ee",
+   "note": "Matches 'The beak is […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it the yaffle, one of many English folk names that tell of its laughing call. Jack Eikle, yappingale, yaffingale and laughing Betsey are others.",
+   "key_sha256": "2905a645554728a43a52114a2b757c642e29b325c60661f0843c8862c620725f",
+   "note": "Grounds say 'also known as […] that 'Yaffle' was 'among […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names, such as wet bird, weather cock and rain-bird, point to its supposed power to bring on rain.",
+   "key_sha256": "18f21a3ba7fe316d075ef5c5c958a5fc9d36c1700c2fd11db339e20d26d896ef",
+   "note": "Matches 'Other names, including […]'.",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes its commonest note as a loud laughing “pleu, pleu, pleu”, popularly supposed to foretell rain; hence “Rainbird”, a common name in some parts, like “Yaffle” and “Woodwale”.",
+   "key_sha256": "f898c045e07763e5d0f34b909b3dee30966c1b37ee257dbbf35aafff138bf9fb",
+   "note": "The 1899 Saunders manual says 'The note most frequently heard is the loud laughing pleu, pleu, pleu, popularly supposed to foretell rain', with 'Rainbird' a common name in some parts 'as well as Yaffle and Woodwale'. 'Commonest note' is a fair plain rendering of 'most frequently heard'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Latin: picus means “woodpecker” and viridis “green”. Carl Linnaeus, a Swedish naturalist, described the bird under that name in 1758.",
+   "key_sha256": "c7ef4ef8a5992d36bd897931524e9b2991d9c9bdac4821ea6d1f5664968ff525",
+   "note": "Grounds say 'formally described by […]'. They also give the Latin picus 'woodpecker' and viridis 'green'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”, an 1899 book’s word; “ants” is Wikipedia’s.",
+   "key_sha256": "6009352d1341c28d5178f328184b52db1e1035226b6b1ca075bfb35f497d8833",
+   "note": "'beetles' comes from the 1899 Saunders text ('timber-haunting beetles') and its picture is judged a stand-in, a scarab. 'ants' comes from Wikipedia ('The main food… is ants').",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ants’ nests can be found under snow; one bird was seen to dig this far to get to one.",
+   "key_sha256": "8a7d048fc60716f9ab38b04510ed71ca63554686536d2401db983981300f2de8",
+   "note": "Matches 'Ant nests can […]'. The figure beside the note is 'How far one bird dug: 85 cm'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Food_and_feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Ireland—where all the Woodpeckers are uncommon—this species has only twice been obtained up to 1898”, and the map does not draw it: the book knew of only two birds ever got there, which the page takes for a straggler.",
+   "key_sha256": "fe98927b23b4427bda523dbe2eea2577e8d9e59a6346a9e80ea9ae99c7794873",
+   "note": "The book says \"this species has only twice been obtained up to 1898\" in Ireland. Two records up to that year can fairly be called a straggler and left undrawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “generally distributed throughout most of Europe down to Turkey”, and the map does not draw it: a part of a continent, told with a limit (“down to”); the book sets several lands of Europe apart, so the lands it names one by one are drawn and not the continent.",
+   "key_sha256": "50bfd40fabb9b8445a37137c16791aabfcd267e2a0e7a2c1ff420c46b4f21c18",
+   "note": "\"throughout most of Europe down to Turkey\" is a part of a continent told with a limit. The book does set lands apart: \"very local in Greece, unknown in Sardinia and Corsica, and rare in Sicily\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the Caucasus”, and the map does not draw it: a range of mountains and the country about it; no area of the map’s set has that name.",
+   "key_sha256": "1c058c0ccb6ee53e73724be27dad32e8fc9fd525d48ceedbe260922067919641",
+   "note": "\"in the Caucasus\" names a mountain region, and the map's areas, as given, include none by that name.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the five lands marked “Wikipedia”. The lines below say more than the map: only lands that a source names one by one are filled, not the rest of Europe. Of the United Kingdom, England and Wales are filled; of Russia, the part in Europe.",
+   "key_sha256": "7c20f0474f34ced3544604d3640773a247793ff9de0c2550a936f5c520fd4f3a",
+   "note": "The Lives list matches the book's lands plus France, Germany, Croatia, Romania and Bulgaria, which are the five from Wikipedia's \"Over half of […]…\". For the UK only England and Wales are filled, and for Russia only the part in Europe, as the line says.",
+   "rests_on": [
+    "nest1",
+    "range1",
+    "habitat3",
+    "habitat3",
+    "habitat3",
+    "range2",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “occurs in most of the wooded districts of England as far north as Lancashire and Yorkshire”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "71a9e36138eb1b8a6da625b75ff9e3336f262c30b408a7f24386265a846ae1cb",
+   "note": "\"occurs in most of the wooded districts of England\" says the bird is found in England. Only the northern part is limited (\"as far north as Lancashire and Yorkshire\"), which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Wales it is abundant in Pembrokeshire”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8eb442eae7ffc2f710f2946a943b08db9a2640484961106cfb8b72591d61fd9b",
+   "note": "\"In Wales it is abundant in Pembrokeshire, and fairly numerous further north\" says the bird is found in Wales. The book means a part, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Norway the Green Woodpecker breeds up to about 63° N. lat.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1f774046da9f11d216e0bef0f98fe70ec93031886868d08ce5c24f677541ee60",
+   "note": "\"In Norway the Green Woodpecker breeds up to about 63° N. lat.\" says it nests, and so is found, in Norway, which carries Lives. Only the southern part is meant, which the rule allows.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Sweden and in the islands of the Baltic it does not range so far north”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3ca8e8c8ef76694e949ec5739de6dbadb99fd8627230dffcf0241966d8c71dc5",
+   "note": "\"in Sweden … it does not range so far north\" only implies that the bird is in Sweden. The quoted words are themselves a limit, which the rule does not fill.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b4875862a18b110dc020d335fa4cbc35acbe3384365ff17ea015422123c9cb85",
+   "note": "The book says \"very rare about St. Petersburg\", \"uncommon in the forests of the central provinces\" and \"reaches the Urals\". So it is found in European Russia; only a part is meant.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Denmark it is scarce, and in Heligoland it has only once been taken”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eec877a8d8606af7dcbabce1ccd1e8245c20176fc12b58b4f2ac52a35faff728",
+   "note": "\"In Denmark it is scarce\" says the bird is found there, though scarce. That is not a straggler or an absence.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Asia Minor and North Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fe054cb06cb6576a4e21aed4fe43ad8be9af3f7adff820384727b3859c4c59f0",
+   "note": "\"as well as in ... Asia Minor\" says the bird is found there. Asia Minor is an older name for Anatolia, the Asian part of Turkey, so the book means only part of the area, which the rule allows. \"Down to Turkey\" is only a limit and does not carry the fill.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Asia Minor and North Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "42f573223b89861cee7e305ee06f58ec7cd7201fff68259655c426e04951279b",
+   "note": "\"North Persia\" uses an older name for Iran and says the bird is found there. It means only the north of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greece” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very local in Greece, unknown in Sardinia and Corsica, and rare in Sicily, though common on the mainland of Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6c302d57aea1d6e095b96c0385e8a2d421552bd54909a235109a0864875b797e",
+   "note": "\"very local in Greece\" still says the bird is found there, though only locally. That fits \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sicily” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very local in Greece, unknown in Sardinia and Corsica, and rare in Sicily, though common on the mainland of Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "67f043055504939d308f807586dc9d67e47e34777f80822508b6ad3bfe2c99f3",
+   "note": "\"rare in Sicily\" says the bird is present but scarce. It is not called a straggler or missing, so \"Lives\" holds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very local in Greece, unknown in Sardinia and Corsica, and rare in Sicily, though common on the mainland of Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f8bbf1c1c568d2ee532f1d44ce895e2a578c01353f85db5444f038909d104202",
+   "note": "\"common on the mainland of Italy\" names the main part of Italy as a place where the bird is found.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “France (main part)” and “Germany” are filled and listed under “Lives”, for these words of Wikipedia’s: “France and Germany”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "456a16fee7e7ddef3e3611d0759b9ca9f910feea44a0595e56539b3da1a8e26a",
+   "note": "\"Over half of […]\" names both lands as places of the bird. The hedge \"thought\" bears on the share, not on the bird being there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Croatia”, “Romania” and “Bulgaria” are filled and listed under “Lives”, for these words of Wikipedia’s: “Croatia, Romania and Bulgaria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "55044b24a8a1aa55f297ec01285893ffe935c7af70b268c82b8948e68be8372a",
+   "note": "\"substantial numbers also in ... Croatia, Romania and Bulgaria\" names these lands as places where the bird lives, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "72bd507eb1028ad5cefcb5237b5551acc3cc8eca72df9b62bfbac45ab2464e24",
+   "note": "The sentence says \"considered of Least Concern\". That is the same status as Wikidata's, and the sentence gives no year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The woodpecker that eats ants",
+   "key_sha256": "df9aaba0d2835253d624886917dbae1330e7beb1d99b8946c884d97ebb1da8db",
+   "note": "\"The main food […]\" carries the title. The title does not say the bird eats only ants.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p3/s2",
+    "wp:Food_and_feeding/p3/s2",
+    "wp:Food_and_feeding/p3/s3",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "355741bd00d1455b2dbaa032d13a431690376d38ec535b2f764fb8379939e76a",
+   "note": "The words introduce Wikidata's statement \"wingspan: 41 centimetre\", which is the figure shown. They claim nothing more.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "5e0eef996328efeb6a3fcbb66353007e6357f0042372ec7f0f36f58a29738782",
+   "note": "Wikidata gives 'mass: 193 gram' with role 'adult weight', so 'How heavy' fits the figure.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, for an adult.",
+   "key_sha256": "c6279450d466ca7b2cbde8c01778a7edd7a685a12c775bfe41e121db684a0f31",
+   "note": "The figure is Wikidata's, and it is marked 'object of statement has role: adult weight'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "f2b707b5091b5383f966b7da4539ee6b9284700c77ff138ce799ffeadcde6d0a",
+   "note": "The article says it 'measures 30–36 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "dafe42578bc12b7bdcb913e0aa195c235bc04715ebec4a06339923d59c312656",
+   "note": "The article gives 'a 45–51 […]', which is the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tongue",
+   "key_sha256": "85c329f4df7f2aa82ec1d957842d0972da94327a3412e5e0c759a22521848482",
+   "note": "The article says 'the green woodpecker's […])'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "da05e2d3e60ace53fb8b29c5d20dfc8c222f39aaf5ce2b49ab8bc26cc73016d0",
+   "note": "The part holds lengths, wingspans and mass ('size') and the plumage description ('look'), and the title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wd:P2067:2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "f25a15d2b2e3ff376e2c3fe51139238b2583e20b6356f1f57f1147e3eacc41f3",
+   "note": "The source is Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 274: a book of 1899 that gives '5–7 pure glossy white eggs'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call in flight, as Wikipedia writes it",
+   "key_sha256": "e2c3da42402ab0c008f2a1071101a6ee8a7696a95f17ed2bc726702d70d31d52",
+   "note": "Wikipedia's words 'often gives a […]' are a call given in flight. The quote keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f4dc4619660eef536fcf6a84a7ddeb39d716240c582f7e3e35031175b6fca289",
+   "note": "The part covers behaviour (\"shy and wary\", the undulating flight of \"3–4 wingbeats […]\") and voice (\"loud calls known […]\", \"kyü-kyü-kyück\", the song of \"10–18 […]\"). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the book, each area the legend names is filled whole, though the book’s words beside it often say less; of Norway and of Italy that area is the main part. Russia is drawn in Europe only, as the book has the bird reach the Urals. “Asia Minor” is drawn as Turkey and “North Persia” as Iran; Sardinia and Corsica are left plain.",
+   "key_sha256": "86eb4e2fdf46b64c7985414f629dc1bac3f73612d80dac2d90c1776c28fb8aa0",
+   "note": "The legend draws Norway and Italy as \"main part\", Russia \"(in Europe)\" beside the book's \"though it reaches the Urals\", and \"Asia Minor and North Persia\" as Turkey and Iran. Sardinia and Corsica (\"unknown in Sardinia and Corsica\") are in no filled area.",
+   "rests_on": [
+    "nest1",
+    "range1",
+    "habitat3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “in Sweden and in the islands of the Baltic it does not range so far north”, and the map does not draw it: a limit: the book says only that the bird does not range so far north there as in Norway; the islands of the Baltic have no area in the map’s set.",
+   "key_sha256": "a3ca5f14b69ec0eb844276d88133a11800d29fe917f8bb0c42f2e569281b50f1",
+   "note": "The book's \"in Sweden and in the islands of the Baltic it does not range so far north\" is only a limit set against Norway, so not drawing it is right. But the grounds do not give the map's set of areas, so the claim that the Baltic islands have no area in it cannot be checked.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for six lands named in a sentence of Wikipedia’s. The lines below say more than the map: only lands that a source names one by one are filled, not the rest of Europe. Of the United Kingdom, England and Wales are filled; of Russia, the part in Europe.",
+   "key_sha256": "0c5992f9c6411f7de398138fa8d5e42928df720e5cfe2462eb561625a34f92a8",
+   "note": "The map lists France, Germany, Sweden, Croatia, Romania and Bulgaria from Wikipedia's sentence (six lands) and the rest from the 1899 book. England and Wales stand for the United Kingdom, Russia is drawn \"(in Europe)\", and \"much of Europe\" is not filled.",
+   "rests_on": [
+    "nest1",
+    "range1",
+    "habitat3",
+    "habitat3",
+    "range2",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “France (main part)”, “Germany”, “Sweden”, “Croatia”, “Romania” and “Bulgaria” are filled and listed under “Lives”, for these words of Wikipedia’s: “France and Germany, with substantial numbers also in United Kingdom, Sweden, Russia, Croatia, Romania and Bulgaria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8c240132f7b0982c1a7252c7a456ff9538c4cd74cefef818651699eb826e1235",
+   "note": "\"Over half of […] ... Sweden, ... Croatia, Romania and Bulgaria\" names each land as holding the bird. The hedge \"is thought\" bears on the share, not on its presence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “in Sweden and in the islands of the Baltic it does not range so far north”, and the map does not draw it: a limit: the book says only that the bird does not range so far north there as in Norway.",
+   "key_sha256": "9ed7ae7dbf80743c7521ddc7662d43c9871f957172cbcbd120daf6bad2b57109",
+   "note": "The book says \"In Norway the Green Woodpecker breeds up to about 63° N. lat.; but in Sweden and in the islands of the Baltic it does not range so far north\". The note's reading, that this is only a limit compared with Norway, matches those words.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "For the book, each area the legend names is filled whole, though the book’s words beside it often say less; of Norway, of Denmark and of Italy that area is the main part. Russia is drawn in Europe only, as the book has the bird reach the Urals. “Asia Minor” is drawn as Turkey and “North Persia” as Iran; Sardinia and Corsica are left plain.",
+   "key_sha256": "735a8fb1aa7b48526f0b4e289d62a5c90482392835685c0b24f7e7787f9e35ee",
+   "note": "The legend shows Norway, Denmark and Italy as \"(main part)\" and Russia as \"(in Europe)\", and the book says the bird \"reaches the Urals\". \"Asia Minor and North Persia\" are drawn as Turkey and Iran, and Sardinia and Corsica (\"unknown\") are not among the filled areas.",
+   "rests_on": [
+    "nest1",
+    "range1",
+    "habitat3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for six lands named in a sentence of Wikipedia’s. The lines below say more than the map: only lands that a source names one by one are filled, not the rest of Europe. Of the United Kingdom, England and Wales are filled; of Russia, the part in Europe.",
+   "key_sha256": "ccce4527808620711506c5f46bb9640307eceb563b203f0b23b7a5bc2f7e19a6",
+   "note": "The map's Wikipedia-sourced fills are six: France, Germany, Sweden, Croatia, Romania and Bulgaria; the rest come from the 1899 book. The map lists England, Wales and Russia (in Europe), and the lines \"Over much of Europe it stays all year\" do say more than the named fills.",
+   "rests_on": [
+    "nest1",
+    "range1",
+    "habitat3",
+    "habitat3",
+    "range2",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picus viridis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Denmark it is scarce, and in Heligoland it has only once been taken”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "91fc772728d80c452a2bae0a9920435c9bf3c5d9868b7cc4a845bc03dd486d2b",
+   "note": "\"In Denmark it is scarce\" says the bird is found there, though scarce, which carries Lives. Heligoland, where it was \"only once taken\", is a separate place and not part of Denmark; the main-part area is fine under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  }
+ ]
+}

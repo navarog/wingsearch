@@ -1,0 +1,26 @@
+{
+ "bird": "Tachymarptis melba",
+ "files": {
+  "sections/wikipedia/Alpine_swift.html": {
+   "url": "https://en.wikipedia.org/wiki/Alpine_swift",
+   "fetched": "2026-12-06T16:56:22Z",
+   "bytes": 238870,
+   "sha256": "11a8991a3ac4a0d7a7af5bbbe9a1e438c27fdb73e96896f9d457de443d3018c0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q321267.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q321267.json",
+   "fetched": "2026-12-05T05:41:38Z",
+   "bytes": 157373,
+   "sha256": "4bdaff1cea489a75754ff8850f86e0f47ace238e431056855ac586ff0f661ea4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q321267.html": {
+   "url": "https://www.wikidata.org/wiki/Q321267",
+   "fetched": "2026-12-06T16:56:38Z",
+   "bytes": 547963,
+   "sha256": "c7c6864494e95e974a190e60320d568576c7b57709ec0e6a54d0fb1d2753a212",
+   "licence": "CC0 1.0"
+  }
+ }
+}

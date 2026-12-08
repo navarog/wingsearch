@@ -1,0 +1,44 @@
+{
+ "bird": "Gyps indicus",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "Throughout the greater part of the Peninsula of India",
+   "fact": "map1"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "southwest Pakistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Bangladesh",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Nepal",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "south of the Indo-Gangetic plain",
+   "why": "a limit told by a direction (“south of”), and no area of the map’s set is that plain",
+   "fact": "nd1"
+  },
+  {
+   "words": "not in Sind nor in Ceylon",
+   "why": "the book says the bird is missing from both",
+   "fact": "nd2"
+  }
+ ]
+}

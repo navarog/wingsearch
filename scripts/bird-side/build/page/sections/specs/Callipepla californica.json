@@ -1,0 +1,818 @@
+{
+ "bird": "Callipepla californica",
+ "slug": "california-quail",
+ "name": "California Quail",
+ "sources": {
+  "wikipedia": "California_quail",
+  "wikidata": "Q830385"
+ },
+ "why": [
+  "The lead is the topknot: the article opens its description with the curving crest, and the 1903 book gives “Top-knot Quail” as a name the Californians used. The book has no figure of the bird on its leaves, so the page opens with the lead and a ruler of the bird’s length and spread wings, where the book’s length stands beside Wikipedia’s.",
+  "The article is strongest on the calls, the flocks and the nest, so Behaviour and voice carries a block of the calls as the article writes them, and Nesting shows the clutch from both sources. The map is the 1903 book’s alone: the lands of introduction that the article lists are cut off from the range and are told in a line, not drawn."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The topknot",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It wears a curving crest, also called a plume or a topknot. The male’s is longer than the female’s.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "24–27",
+         "unit": "cm",
+         "as": "typically measures 24–27 cm",
+         "on": [
+          "wp:Description/p2/s4"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "Length in a 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "label": "Its wings spread, typically",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "32–37",
+         "unit": "cm",
+         "as": "32–37 cm",
+         "on": [
+          "wp:Description/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "The two sources do not give quite the same length; both are shown."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a small bird that lives on the ground, one of the family of New World quails. Its home is much of the west of North America.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book says the Californians called it the Valley Quail or the Top-knot Quail.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy, typically",
+       "stat": {
+        "id": "weight",
+        "fig": "140–230",
+        "unit": "g",
+        "as": "140–230 g",
+        "on": [
+         "wp:Description/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male is grey and brown. His face is black, with white stripes around its edge.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A female is a plainer brown, and her face has no stripes.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Gambel’s quail is its nearest relative. That bird’s crest is longer and its head brighter, and it has no scaly look, as the California quail has.",
+      "on": [
+       "wp:Related_species/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "It is about 1 to 2 million years since the two parted into separate species.",
+      "on": [
+       "wp:Related_species/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in places with shrubs and in open woodland, in the west of North America.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "At the edges of towns and cities it gets on well.",
+      "on": [
+       "wp:Behavior_and_population/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Because it long lived in deserts, it can adapt to a short rise in its body temperature: as much as four degrees centigrade over the levels it normally tolerates.",
+      "on": [
+       "wp:Behavior_and_population/p7/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior_and_population/p3/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior_and_population/p3/s3",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behavior_and_population/p3/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are Wikipedia’s. Leaves, a main food too, have no picture."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is mainly seeds and leaves. It also eats some insects and berries; the berries of the toyon are one common food.",
+      "on": [
+       "wp:Behavior_and_population/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food on the ground, and it often scratches at the soil.",
+      "on": [
+       "wp:Behavior_and_population/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "12–16",
+        "unit": "eggs",
+        "as": "usually lays 12–16 eggs",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size2",
+         "from": "eggs 10–20",
+         "to": "eggs 10–20"
+        }
+       }
+      },
+      {
+       "kicker": "An egg’s length",
+       "stat": {
+        "id": "egg-len",
+        "fig": "3.2",
+        "unit": "cm",
+        "as": "3.2 cm",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "An egg’s width",
+       "stat": {
+        "id": "egg-wid",
+        "fig": "2.5",
+        "unit": "cm",
+        "as": "2.5 cm",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it makes a shallow scrape on the ground and lines it with plants, under a shrub or some other cover.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book says the nest is normally on the ground, and only as an exception in a bush or even in a tree.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book describes the eggs as creamy or buff, well marked all over with small round spots and larger blotches of golden brown, chestnut and drab.",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "tries",
+      "say": "In the breeding months, from spring into late summer, a quail will probably make as many as three attempts at nesting.",
+      "on": [
+       "wp:Breeding/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "male1",
+      "say": "The male often helps to sit on the eggs before they hatch, also when the female cannot help.",
+      "on": [
+       "wp:Breeding/p7/s3"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "The young keep a bond with their parents from the time they emerge until they can breed themselves.",
+      "on": [
+       "wp:Breeding/p6/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A very sociable bird: in autumn and winter it usually gathers in “coveys” and in flocks of 40.",
+      "on": [
+       "wp:Behavior_and_population/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When startled, the birds burst into a short, rapid flight. This is called “flushing”.",
+      "on": [
+       "wp:Behavior_and_population/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "When they have the choice, though, they normally get away on foot.",
+      "on": [
+       "wp:Behavior_and_population/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "This quail has 11 separate calls, and they serve different situations.",
+      "on": [
+       "wp:Behavior_and_population/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "call1b",
+      "say": "One of them, “Mo-mo-mo”, is a parent’s call to chicks that have scattered.",
+      "on": [
+       "wp:Behavior_and_population/p2/s7"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "calls",
+      "wpq": "wp:Behavior_and_population/p2/s4",
+      "from": "Cu-ca-cow",
+      "to": "Tu-tu (food call)"
+     },
+     "lead_in": "Calls for gathering and for keeping in touch, as Wikipedia writes them"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-CA",
+       "US-OR",
+       "US-WA",
+       "CA-BC"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Lower portions of California",
+       "to": "British Columbia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "S. to Monterey",
+       "to": "S. to Monterey"
+      },
+      "why": "a limit (“S. to”): the book says how far south the bird goes, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "the Pacific coast region",
+       "to": "the Pacific coast region"
+      },
+      "why": "a stretch of coast, told by its sea; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "California, Oregon, Washington and British Columbia are each filled whole, though the book speaks only of their lower portions. Monterey and the Pacific coast region, which the book names too, are not drawn.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The four fills are from a book of 1903. Of the lands of introduction that a line below lists, only British Columbia is filled. The south-west of the United States, named in the first line below, is not drawn as a land of its own.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng5"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "At first it was found mainly in the south-west of the United States.",
+      "on": [
+       "wp:Behavior_and_population/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Its ancestral range is vast: a little over 1,300 miles from its north end to its south, and 300 miles across from west to east.",
+      "on": [
+       "wp:Behavior_and_population/p6/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng5",
+      "say": "It has been introduced to other areas. Among them are British Columbia, Hawaii, Chile, Peru, Argentina, Brazil, Uruguay, South Africa and New Zealand, and in Australia the islands King Island and Norfolk Island.",
+      "on": [
+       "wp:Behavior_and_population/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "rng5b",
+      "say": "A 1903 book says its range to the north was, in part at least, due to introduction.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a resident: it stays all year round where it lives.",
+      "on": [
+       "wp:Behavior_and_population/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Today it is mainly found scattered across North America, in the lands with a more temperate climate.",
+      "on": [
+       "wp:Behavior_and_population/p6/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It has long been hunted. For that reason it is now less common than before the 1970s.",
+      "on": [
+       "wp:Behavior_and_population/p5/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A 1903 book called it abundant in the region of the Pacific coast.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In some areas it is declining as the number of people grows.",
+      "on": [
+       "wp:Behavior_and_population/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "San Francisco once had plenty of these quail. By 2017 a single one was left in the city.",
+      "on": [
+       "wp:State_bird/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Local birders named him Ishi, for the last person known to belong to the Yahi, a Native American tribe of California.",
+      "on": [
+       "wp:State_bird/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A California quail can survive without water for any length of time, if most of what it eats is juicy.",
+      "on": [
+       "wp:Behavior_and_population/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Eating dried seeds all the time, though, may make it lose weight.",
+      "on": [
+       "wp:Behavior_and_population/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "About 12,000 years ago, Native Americans probably brought quail to the island of Santa Catalina.",
+      "on": [
+       "wp:State_bird/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "When the pairs have formed, there are often males left over without a mate. That is why they call a loud “cow”.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are the California valley quail and, shorter, the valley quail.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book names it the Californian Partridge, and explains its Latin name as “Californian”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An older scientific name for it was Lophortyx californicus californicus. After 1973 the American Ornithologists’ Union changed the name to Callipepla californica.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It became California’s state bird in 1931.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article calls it the member of its family best adapted to temperate lands.",
+   "on": [
+    "wp:Behavior_and_population/p1/s3"
+   ],
+   "why": "hard to say plainly, and it sits oddly beside the two sentences on the desert"
+  },
+  {
+   "say": "The article says the bird cannot do without the warmth and dryness of its native desert.",
+   "on": [
+    "wp:Behavior_and_population/p7/s2"
+   ],
+   "why": "at odds with the sentences on temperate climates and on shrubs and open woods; Habitat keeps the line on body heat"
+  },
+  {
+   "say": "A figure of 1.1 to 1.4 days for each egg.",
+   "on": [
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "the sentence does not say what the days measure; a figure without a plain name is not shown"
+  },
+  {
+   "say": "In dry years there may be no breeding at all, as in other birds of its genus.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "the sentence ties dry years to temperate zones in a way that cannot be said plainly without adding to it"
+  },
+  {
+   "say": "A second brood in one year may happen once or twice in ten years, in very good summers, in the wild or in captivity.",
+   "on": [
+    "wp:Breeding/p7/s1"
+   ],
+   "why": "Nesting is full; the three nesting attempts are the more telling line"
+  },
+  {
+   "say": "The male takes a large part in raising the young.",
+   "on": [
+    "wp:Breeding/p7/s2"
+   ],
+   "why": "the page passed 60 statements; the line on the male and the eggs says the like"
+  },
+  {
+   "say": "It is grown up within its first year and gets its adult feathers early.",
+   "on": [
+    "wp:Breeding/p6/s3"
+   ],
+   "why": "the page passed 60 statements"
+  },
+  {
+   "say": "In March it can turn hostile while pairs form; at the start of May the pairs show, and there may be fights until they are settled.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "Behaviour is full; the unmated males among the fun facts tell of the pairing"
+  },
+  {
+   "say": "The alarm calls and the calls of fighting and mating, each with its written name.",
+   "on": [
+    "wp:Behavior_and_population/p2/s5",
+    "wp:Behavior_and_population/p2/s6"
+   ],
+   "why": "one block of the article’s own words is the most a page shows; the gathering calls were chosen"
+  },
+  {
+   "say": "New World quails call to hold territory, which Old World quails do not.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "said of the family, not of this species"
+  },
+  {
+   "say": "The article says “cow” calls are common in other species of the genus and names the grey partridge as one.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "about other birds, and the example looks wrong; not for this page"
+  },
+  {
+   "say": "Seven subspecies are recognised.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "needs “subspecies” explained; Its names has four tiles already"
+  },
+  {
+   "say": "Gambel’s quail has a crest of 6.4 cm and lives further south.",
+   "on": [
+    "wp:Related_species/p1/s1"
+   ],
+   "why": "a figure of another bird; no source in hand gives the length of this bird’s crest"
+  },
+  {
+   "say": "The split from Gambel’s quail fell in the Late Pliocene or the Early Pleistocene.",
+   "on": [
+    "wp:Related_species/p1/s2"
+   ],
+   "why": "the names of the ages are hard for a child of ten; the line keeps the years"
+  },
+  {
+   "say": "A 1903 book: wing 4.25, tail 3.75, tarsus 1.25.",
+   "on": [
+    "size1"
+   ],
+   "why": "measures of parts whose unit the passage does not name; the length is shown, as the book’s number"
+  },
+  {
+   "say": "A 1903 book: the eggs are about 1.25 by 1.00, from 1.20 to 1.40 long.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit; the egg’s length and width are shown from the article, in centimetres"
+  },
+  {
+   "say": "A 1903 book calls it a fine species, distinct from the bird it names gambeli but the same in habits and manners, and says it replaces that bird to the west.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the book’s “gambeli” would have to be explained from outside the passage"
+  },
+  {
+   "say": "The wide range has led to distinct local forms, adapted to different habitats.",
+   "on": [
+    "wp:Behavior_and_population/p6/s4"
+   ],
+   "why": "“eco-types” is a hard word, and the sentence gives no example"
+  },
+  {
+   "say": "Its families hold together in firm groups.",
+   "on": [
+    "wp:Breeding/p6/s1"
+   ],
+   "why": "the line on the young and their parents says it with more to see"
+  },
+  {
+   "say": "In a flock the birds keep up their bonds and protect one another.",
+   "on": [
+    "wp:Behavior_and_population/p1/s2"
+   ],
+   "why": "the page passed 60 statements; the line on the flocks stands"
+  },
+  {
+   "say": "Sometimes it is seen feeding by the side of a road.",
+   "on": [
+    "wp:Behavior_and_population/p3/s2"
+   ],
+   "why": "the page passed 60 statements"
+  },
+  {
+   "say": "Across California its numbers have gone up and down a great deal.",
+   "on": [
+    "wp:State_bird/p2/s1"
+   ],
+   "why": "the page passed 60 statements; San Francisco is the case a child remembers"
+  },
+  {
+   "say": "The quail of Santa Catalina differ very little in their genes from those of the mainland.",
+   "on": [
+    "wp:State_bird/p2/s4"
+   ],
+   "why": "the page passed 60 statements; the fun fact keeps the 12,000 years"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 24–27 cm with “typically”, the 1903 book 10 to 11 inches, which is 25.4–27.9 cm. The two spans overlap and are not the same; both stand on the ruler of the lead, each row named for its source.",
+  "The hedge “typically” stands in the article before the first of three figures (length, wingspan, weight). It is taken into the length’s own words; for the wingspan and the weight it stands too far off, so the names over those two figures carry it.",
+  "The clutch: Wikipedia has usually 12–16 eggs, the 1903 book “eggs 10–20”. Both are shown, the book’s under Wikipedia’s.",
+  "The card prints a wingspan of 36, which lies inside Wikipedia’s 32–37 cm; of the card only the nest type is shown.",
+  "The map: the 1903 book’s words fill California, Oregon, Washington and British Columbia, each whole, as “Lives”; the book speaks of their lower portions. “S. to Monterey” is read as the southern limit, and “N., in part at least, due to introduction” as a remark on the northern part of the range: it is told in a line under the map and is not a place of its own.",
+  "The map and the article: the article puts the first range mainly in the south-western United States and lists lands of introduction. No place is added from it. The United States as a whole would be far more than the sentence says (“mainly”, a part, and of the past); Hawaii, New Zealand, South Africa, Norfolk Island and the five countries of South America that the sentence names are populations cut off from the range, which the rule of the named lands does not fill; King Island is no area of the map’s set. British Columbia is filled already, for the book.",
+  "The book and the article agree that the bird came to the north at least partly by introduction; the article names British Columbia for it, the book says “N.” and no more.",
+  "The status: Wikidata’s Least Concern, from the Red List’s edition 2021.3. No sentence of the article speaks of a status.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The flocks: the article’s sentence sets the flocks of 40 and the word “coveys” side by side with “and”; the line keeps both as they stand and does not say that one is the other.",
+  "The article’s opening says “formally known as” before the older scientific name, where the Description says “former”. The page follows the Description: an older name, changed after 1973.",
+  "The book’s heading abbreviates the genus as “L.”; the page does not expand it, since the passages in hand do not spell it out.",
+  "The lead: the topknot is taken as what the bird is known for. Being California’s state bird stands under Its names, and the flocks under Behaviour and voice.",
+  "The old range in miles (1,300 by 300) is told in a line as the article gives it; a figure on a ruler must be metric, and the page does not convert Wikipedia’s numbers.",
+  "The body heat: the article’s words about levels of toleration are kept close to the source, because it is not clear what exactly is tolerated."
+ ]
+}

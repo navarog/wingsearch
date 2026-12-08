@@ -1,0 +1,502 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aix sponsa",
+ "common": "Wood Duck",
+ "card": {
+  "id": 255,
+  "common": "Wood Duck",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 76,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "seed": 2,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Wood ducks nest in tree cavities in wooded areas.",
+  "power": "Draw 2 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 390,
+   "page": "910",
+   "lines": [
+    [
+     390,
+     22
+    ],
+    [
+     390,
+     23
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 390,
+     "page": "910",
+     "text_layer": "A. spon'sa. (Lat. sponsa, betrothed: i. e., as if in wedding dress. Fig. 636.) Wood Duck. Summer Duck. \"The Bride.\"",
+     "text": "A. spon'sa. (Lat. sponsa, betrothed: i. e., as if in wedding dress. Fig. 636.) Wood Duck. Summer Duck. “The Bride.”",
+     "differences": [
+      {
+       "text_layer": "\"The Bride.\"",
+       "scan": "“The Bride.”"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. sponsa, “Wood Duck”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n389/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “spon” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "spon'sa",
+        "picture_has": "spon′sa",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark after 'spon' is printed as a slanting accent stroke (like a prime, ′); the words put a straight typewriter apostrophe (U+0027) in that place. The mark is there in both and at the same place; only its form differs. All else agrees: the print has a space before the colon after 'betrothed' (spacing only), curly double quotation marks round THE BRIDE as in the words, and WOOD DUCK. SUMMER DUCK. THE BRIDE. in capitals and small capitals (type style).",
+      "words": "A. spon'sa. (Lat. sponsa, betrothed: i. e., as if in wedding dress. Fig. 636.) Wood Duck. Summer Duck. “The Bride.”",
+      "then": "kept: the mark after “spon” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 390,
+   "page": "910",
+   "lines": [
+    [
+     390,
+     51
+    ],
+    [
+     391,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 390,
+     "page": "910",
+     "text_layer": "Temperate North America, but especially U. S., breeding nearly throughout its range, wintering",
+     "text": "Temperate North America, but especially U. S., breeding nearly throughout its range, wintering",
+     "differences": []
+    },
+    {
+     "leaf": 391,
+     "page": "911",
+     "text_layer": "chiefly in the South; Cuba; casually in Europe.",
+     "text": "chiefly in the South; Cuba; casually in Europe.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n389/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n389/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 391,
+   "page": "911",
+   "lines": [
+    [
+     391,
+     2
+    ],
+    [
+     391,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "911",
+     "text_layer": "This exquisite bird is commonly dispersed in wooded portions of the country near water; it nests usually in hollows of trees, whence the young scramble and drop out, or are transported in the bill of the parent.",
+     "text": "This exquisite bird is commonly dispersed in wooded portions of the country near water; it nests usually in hollows of trees, whence the young scramble and drop out, or are transported in the bill of the parent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 391,
+   "page": "911",
+   "lines": [
+    [
+     391,
+     4
+    ],
+    [
+     391,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "911",
+     "text_layer": "Eggs about 12, but very variable in number (8-15), of pale bufl\" or creamy color and the usual smooth shell and elliptical shape, about 2.00 X 1.50.",
+     "text": "Eggs about 12, but very variable in number (8–15), of pale buff or creamy color and the usual smooth shell and elliptical shape, about 2.00 × 1.50.",
+     "differences": [
+      {
+       "text_layer": "bufl\"",
+       "scan": "buff"
+      },
+      {
+       "text_layer": "2.00 X 1.50",
+       "scan": "2.00 × 1.50"
+      },
+      {
+       "text_layer": "8-15",
+       "scan": "8–15"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 391,
+   "page": "911",
+   "lines": [
+    [
+     391,
+     8
+    ],
+    [
+     391,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "911",
+     "text_layer": "The pernicious s])ring shooting of tlie bird on its breeding grounds has made it rare in many ))laces where it was once common.",
+     "text": "The pernicious spring shooting of the bird on its breeding grounds has made it rare in many places where it was once common.",
+     "differences": [
+      {
+       "text_layer": "s])ring",
+       "scan": "spring"
+      },
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      },
+      {
+       "text_layer": "))laces",
+       "scan": "places"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 390,
+   "page": "910",
+   "lines": [
+    [
+     390,
+     49
+    ],
+    [
+     390,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 390,
+     "page": "910",
+     "text_layer": "Length 18.00-20.00",
+     "text": "Length 18.00–20.00",
+     "differences": [
+      {
+       "text_layer": "18.00-20.00",
+       "scan": "18.00–20.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n389/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n389/mode/1up"
+   ],
+   "label": "Length",
+   "value": "18.00–20.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "45.7–50.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 390,
+   "page": "910",
+   "lines": [
+    [
+     390,
+     49
+    ],
+    [
+     390,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 390,
+     "page": "910",
+     "text_layer": "e.xtent about 28.00",
+     "text": "extent about 28.00",
+     "differences": [
+      {
+       "text_layer": "e.xtent",
+       "scan": "extent"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n389/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n389/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "28.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "71.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hybrid",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 391,
+   "page": "911",
+   "lines": [
+    [
+     391,
+     6
+    ],
+    [
+     391,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 391,
+     "page": "911",
+     "text_layer": "In confinement or semi-domestication, as the bird is often kept for its beauty, it hybridizes freely with various other species, some of a different subfamily.",
+     "text": "In confinement or semi-domestication, as the bird is often kept for its beauty, it hybridizes freely with various other species, some of a different subfamily.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "nest2",
+     "nest3",
+     "nest4",
+     "len",
+     "ext",
+     "hybrid"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 390,
+   "parts": [
+    [
+     "Adult <J: Bill",
+     "black claws."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 390,
+   "parts": [
+    "Bill dusky; feet yellowish-dusky."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 390,
+   "parts": [
+    [
+     "Length 18.00-20.00; e.xtent",
+     "claw 2.00."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 390,
+   "parts": [
+    "G36. — Wood Duck, (From Teuney, after Audubon.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 391,
+   "parts": [
+    "911 chiefly in the South; Cuba; casually in Europe."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "nest2",
+  "nest3",
+  "nest4",
+  "len",
+  "ext",
+  "hybrid"
+ ]
+}

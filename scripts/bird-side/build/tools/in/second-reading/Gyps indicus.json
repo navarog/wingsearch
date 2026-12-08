@@ -1,0 +1,39 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Not certain: coarse black-and-white scan. The fourth figure of the number is damaged: it has the open top and upright of a 4 but its foot is crossed by a flat stroke, so it looks like '±'; I take it for 4 but cannot read it for certain. In the italic name the d of 'Indian' and of 'billed' is broken (looks like 'cl'), the i of 'billed' has no dot and the V of 'Vulture' is broken at the left; they read as given. The cut-out ends directly after 'Vulture', so it does not show whether a full stop follows.",
+   "words": "1194. Gyps indicus. The Indian Long-billed Vulture"
+  },
+  "names-1": {
+   "same": true,
+   "note": "The i of 'Gidh' shows no dot (lost in the scan, no accent visible); the i of 'Gidad' has a plain dot. A space stands before the semicolon in the print.",
+   "words": "Gidh, H.; Gidad, Maha-dho, Mahr."
+  },
+  "look-1": {
+   "same": true,
+   "note": "A small speck stands before 'of back' at the start of the third line (not a letter). The i of the last 'white' has lost its dot; it reads as i.",
+   "words": "Coloration. Adult. Short brownish-white hair-like feathers thinly sprinkled all round the head and on the nape; upper half of back and sides of neck, and all the front, with small tufts of white down scattered over them; ruff disintegrated, soft and white"
+  },
+  "soft-1": {
+   "same": true,
+   "words": "Bill and cere pale greenish, yellowish horny on culmen; irides brown; bare skin of head and face dusky ashy leaden; legs and feet the same; claws creamy horny (Hume)."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points in 3·75, 3·9 and 2·8 are raised in the print, as given. 'with-/out' is divided at a line end; one word.",
+   "words": "Length about 38; tail 11; wing 23; tarsus 3·75; mid-toe without claw 3·9; bill from gape 2·8."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Print has the long dash after 'plain', as given.",
+   "words": "Throughout the greater part of the Peninsula of India, south of the Indo-Gangetic plain—not in Sind nor in Ceylon."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Decimal points in 3·61 and 2·72 are raised in the print, as given. The comma after 'egg' stands at the very edge of the cut-out and is slightly malformed, but reads as a comma. The i of 'sometimes' has lost its dot.",
+   "words": "The Long-billed Vulture breeds from December to February in colonies on precipitous cliffs, laying a single egg, greenish white, generally unspotted, sometimes spotted or blotched with reddish brown, and measuring about 3·61 by 2·72."
+  }
+ }
+}

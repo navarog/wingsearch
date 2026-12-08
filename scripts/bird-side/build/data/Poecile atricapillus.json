@@ -1,0 +1,429 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Poecile atricapillus",
+ "common": "Black-Capped Chickadee",
+ "card": {
+  "id": 473,
+  "common": "Black-Capped Chickadee",
+  "set": "promoCA",
+  "points": 3.0,
+  "wingspan_cm": 19,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Black-capped chickadees are inquisitive and often associate with warblers and other migrants.",
+  "power": "Play a bird from the tray. Pay its normal food and egg cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 326,
+   "page": "270",
+   "lines": [
+    [
+     326,
+     33
+    ],
+    [
+     326,
+     34
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "270",
+     "text_layer": "P. atricapil'lus. (Lat. (iter, black; capillus, hair. Fig. 130.) Black-capped Titmouse. Common Chickadee.",
+     "text": "P. atricapil'lus. (Lat. ater, black; capillus, hair. Fig. 130.) Black-capped Titmouse. Common Chickadee.",
+     "differences": [
+      {
+       "text_layer": "(iter",
+       "scan": "ater"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. atricapillus, “Black-capped Titmouse”, “Common Chickadee”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged, the stroke between “Black” and “capped” is about as long as a small capital, longer than the hyphens of other headings; it joins the two halves of one compound word and is read as the hyphen of the small-capital type; that reading is not certain",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Black-capped Titmouse.",
+        "picture_has": "BLACK–CAPPED TITMOUSE.",
+        "class": "punctuation"
+       }
+      ],
+      "note": "The mark joining BLACK and CAPPED is a thin stroke about as long as one of the small capitals, longer than the hyphens of the other headings in this set (MOOSE-BIRD, GREEN-CRESTED, BLACK-AND-WHITE); it looks like a short dash (en) and not a hyphen. Not quite certain: it could be a long hyphen of the small-capital fount. All else agrees: P. atricapil'lus. (Lat. ater, black; capillus, hair. Fig. 130.) ... COMMON CHICKADEE., names in capitals and small capitals, the c of 'capped' a small capital. The stress mark after 'atricapil' is a short upright-to-slanted stroke in print, a straight apostrophe in the words.",
+      "words": "P. atricapil'lus. (Lat. ater, black; capillus, hair. Fig. 130.) Black-capped Titmouse. Common Chickadee.",
+      "then": "kept: enlarged, the stroke between “Black” and “capped” is about as long as a small capital, longer than the hyphens of other headings; it joins the two halves of one compound word and is read as the hyphen of the small-capital type; that reading is not certain"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 326,
+   "page": "270",
+   "lines": [
+    [
+     326,
+     42
+    ],
+    [
+     326,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "270",
+     "text_layer": "Extremes: Length 4.75-5.50 y extent 7.50-8.50; wing and tail 2.35-2.65; tarsus 0.65- 0.75.",
+     "text": "Extremes: Length 4.75–5.50; extent 7.50–8.50; wing and tail 2.35–2.65; tarsus 0.65–0.75.",
+     "differences": [
+      {
+       "text_layer": "5.50 y extent",
+       "scan": "5.50; extent"
+      },
+      {
+       "text_layer": "0.65- 0.75",
+       "scan": "0.65-0.75"
+      },
+      {
+       "text_layer": "4.75-5.50",
+       "scan": "4.75–5.50"
+      },
+      {
+       "text_layer": "7.50-8.50",
+       "scan": "7.50–8.50"
+      },
+      {
+       "text_layer": "2.35-2.65",
+       "scan": "2.35–2.65"
+      },
+      {
+       "text_layer": "0.65-0.75.",
+       "scan": "0.65–0.75."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 326,
+   "page": "270",
+   "lines": [
+    [
+     326,
+     44
+    ],
+    [
+     326,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "270",
+     "text_layer": "Eastern N. Am., from the Middle States north- M-ard, very abundant, well-known by its familiar habits and peculiar notes.",
+     "text": "Eastern N. Am., from the Middle States northward, very abundant, well-known by its familiar habits and peculiar notes.",
+     "differences": [
+      {
+       "text_layer": "north- M-ard",
+       "scan": "northward"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 326,
+   "page": "270",
+   "lines": [
+    [
+     326,
+     46
+    ],
+    [
+     326,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "270",
+     "text_layer": "Nest in holes of trees, stumps, or fences, natural or excavated by the bird, made of grasses, mosses, hair, fur, feathers, etc; eggs 6-S, 0.58 X 0.47, white, fully sprinkled with reddish-brown dots and spots.",
+     "text": "Nest in holes of trees, stumps, or fences, natural or excavated by the bird, made of grasses, mosses, hair, fur, feathers, etc.; eggs 6–8, 0.58 × 0.47, white, fully sprinkled with reddish-brown dots and spots.",
+     "differences": [
+      {
+       "text_layer": "etc; eggs 6-S",
+       "scan": "etc.; eggs 6-8"
+      },
+      {
+       "text_layer": "0.58 X 0.47",
+       "scan": "0.58 × 0.47"
+      },
+      {
+       "text_layer": "6-8",
+       "scan": "6–8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 326,
+   "page": "270",
+   "lines": [
+    [
+     326,
+     34
+    ],
+    [
+     326,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "270",
+     "text_layer": "9 i adult: Crown and nape, with chin and throat, black, separated by white sides of *^\"^ -^ the head.",
+     "text": "♀, adult: Crown and nape, with chin and throat, black, separated by white sides of the head.",
+     "differences": [
+      {
+       "text_layer": "9 i adult:",
+       "scan": "♀, adult:"
+      },
+      {
+       "text_layer": "of *^\"^ -^ the",
+       "scan": "of the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 326,
+   "page": "270",
+   "lines": [
+    [
+     326,
+     41
+    ],
+    [
+     326,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "270",
+     "text_layer": "Length 5.25",
+     "text": "Length 5.25",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up"
+   ],
+   "label": "Length, average",
+   "value": "5.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "13.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 326,
+   "page": "270",
+   "lines": [
+    [
+     326,
+     41
+    ],
+    [
+     326,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "270",
+     "text_layer": "extent 8.00",
+     "text": "extent 8.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n323/mode/1up"
+   ],
+   "label": "Extent, average",
+   "value": "8.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "voice1",
+     "nest1",
+     "cap",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 326,
+   "parts": [
+    [
+     "Average dimensions: Length",
+     "tarsus 0.70."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "voice1",
+  "nest1",
+  "cap",
+  "len",
+  "ext"
+ ]
+}

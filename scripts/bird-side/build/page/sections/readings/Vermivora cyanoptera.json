@@ -1,0 +1,936 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the habitats of golden-winged and blue-winged warblers overlap, the two species can breed with each other freely. That makes hybrids of two types, each with a name of its own: Brewster’s warbler and Lawrence’s warbler.",
+   "key_sha256": "db7e8a402ebec42d571d84c472185b58da4c610fce979cf4620d076a9c343ff5",
+   "note": "\"can also hybridize […]\" carries the line; the order of the names does not matter.",
+   "rests_on": [
+    "wp:Hybridization_with_golden-winged_warbler/p3/s2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "alike",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How alike the two species’ genes are: 99.97%",
+   "key_sha256": "cc14924b59f32fd4356e39b74fd40beeb74860fd17e7e899bb84f9a6392ea06a",
+   "note": "\"the two species […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Hybridization_with_golden-winged_warbler/p2/s5"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two are sister species, as molecular studies confirm. They parted about one and a half million years ago.",
+   "key_sha256": "331f900d03024506a1c618647f692ccda79fa6a79837dc820e1e4dc81563c84b",
+   "note": "\"molecular studies confirm that ... are sister species […]\"; \"about\" keeps the source's hedge \"sometime around\".",
+   "rests_on": [
+    "wp:Hybridization_with_golden-winged_warbler/p2/s4"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mainly they differ in their looks and in the tones of their songs.",
+   "key_sha256": "37077c7af4c970c52c9b176c362be6ad659e3ea91667a997da702e1fef4f9e06",
+   "note": "\"their main differences […]\"; \"Mainly\" keeps the sense of \"main\".",
+   "rests_on": [
+    "wp:Hybridization_with_golden-winged_warbler/p2/s5"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The more common hybrid is Brewster’s warbler. It is gray on top; underneath, a male is whitish and a female yellow. Lawrence’s warbler is rarer.",
+   "key_sha256": "531d15425a6c148a298d077c43173840370471eae102fc50d0054a6eff549c21",
+   "note": "\"The more common ... Brewster's warbler is […]\" and \"The rarer recessive […]\" carry the line.",
+   "rests_on": [
+    "wp:Hybridization_with_golden-winged_warbler/p4/s2",
+    "wp:Hybridization_with_golden-winged_warbler/p4/s4"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11.4–12.7 cm",
+   "key_sha256": "9f40e84d7767e59e80692b28139d66db5ebcb64236e69396646203ed0be4ce14",
+   "note": "\"at 11.4–12.7 […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 17–19.5 cm",
+   "key_sha256": "a461f52937357a97227ffb3d8446889056bced1d6f8e7e39828adf82afa6e6b7",
+   "note": "\"with a wingspan […]\" matches; \"Wings spread\" names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 8.5 g",
+   "key_sha256": "fc182a050111a36ed98918a91f93cf978499927703c5b2e5051b41d89cbced46",
+   "note": "\"weighing 8.5 g […])\" matches the figure and its name.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male in breeding plumage is bright yellow on the head, the breast and the underparts, with no streaks below. He has a thin black line through the eyes, and his bluish-gray wings carry two white bars.",
+   "key_sha256": "335de5330ee0530fe0852893eb13f133eb3f773718d22a3aa890a03d72229e9b",
+   "note": "\"bright yellow head […]\" and \"bluish-gray color […] male\" carry the line; leaving out \"light\" is a plain omission.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the adult male’s upper parts yellow-olive, turning slaty-blue on the wings and tail.",
+   "key_sha256": "c974962814c549c32a94800c0d8044613dd0384906f7552bb684c78fd6b6424a",
+   "note": "The grounds show Coues, Key to North American Birds, 1903: \"Adult ♂: ... upper parts yellow-olive, becoming slaty-blue on wings and tail\". The line names the right kind of source and year.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is duller all over, with less yellow on her crown. Her eye line is much fainter: it looks mostly light and grey, where the male’s is black.",
+   "key_sha256": "0bf8d89f6781ca173c374408d8223c645eeeea20cc9541fbfe75f9101430c892",
+   "note": "Matches 'duller overall with […]' and 'much less prominent […].'",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are olive green; their wings are much like the adults’. Their bill is pinkish, and their wing bars can hardly be seen.",
+   "key_sha256": "be6e18dd23e38fc27c7ac01324a128b8f94121e557cd7406abffbc6e0c2ee360",
+   "note": "Matches 'olive green with […]' and 'a pinkish bill […]'. Leaving out 'smaller' is no fault.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open, scrubby places.",
+   "key_sha256": "a7880f4fa7dacf59e60edbdd6982fe3cbf213945d0ba8a67d6f089243e6cb9a3",
+   "note": "Matches 'The breeding habitat […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly found in fields that people have abandoned, where shrubs and trees grow, with tall deciduous trees along the border.",
+   "key_sha256": "d65677090434a0ceb5799d224a8db01d80561c8e67d736e37bb4edf887e7700c",
+   "note": "Matches 'mostly found in […]'. The hedge 'mostly' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is generally found on higher ground, in places with a high percentage of grass cover and canopy cover.",
+   "key_sha256": "439efea2fb568564625e739daca7eafd1d151b329ca9ef9862ccf7f6708850f9",
+   "note": "Matches 'generally found in […]'. 'Higher ground' is a plainer word for higher elevation, and the hedge 'generally' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is insects and spiders.",
+   "key_sha256": "2ca813d0334756719b748ea8056080794a7ccba391906ad4020cce953030c2b2",
+   "note": "Matches 'Diet consists of […].'",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it feeds on insects that it finds on plants of various kinds, walnut trees, apple trees and water hemlock among them.",
+   "key_sha256": "977a72a0e253867ae432520c5bb98a6bfbaae30110a7375f64ab5aac0ee346de",
+   "note": "Matches 'primarily feed on […]'. 'Mostly' keeps the hedge 'primarily'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes an adult hangs upside down while it picks at leaves and probes them, and gathers insect larvae for its young.",
+   "key_sha256": "8fc37fbfb2b0e3ba6e80868d6a50c725796bae33ff6a8c94acbfd5c79d2945af",
+   "note": "Matches 'Adults sometimes hang […]'. The hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–7 eggs",
+   "key_sha256": "07a70abf2119529664df4b9219b38858155f5066df9084e0089d31cc379e79b5",
+   "note": "'laying four to […]' gives 4–7 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the females sit on the eggs: 10–11 days",
+   "key_sha256": "fe0145e2dcc5b5313d65d7998d18579a8bf73a9dae6fed9eb31ecd53987ae0b0",
+   "note": "'The females incubate […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young fledge: 8–10 days",
+   "key_sha256": "9a02baf45e660273541406cc7c0b21410b7faa46865440c40c23eea16ce302d3",
+   "note": "The ground says \"fledge in 8 […]\"; the figure, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a cup. It sits low in a bush or on the ground.",
+   "key_sha256": "fb28d2ab7c0c93e08cd69da2f1af42dd8cbf504d681f22bbce29a87334c6f305",
+   "note": "The ground says \"nest on the […] … in a cup nest\"; the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the nest on the ground.",
+   "key_sha256": "f323c26a11c05aadc7f0490f00d49179b0c2c8e5e2061367a77c9be19a9407cc",
+   "note": "Coues, Key to North American Birds, 1903, says \"Nest on the ground\"; the kind of source and the year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs: white, sprinkled with reddish-brown and blackish dots, most of them near the large end. They are laid late in May and early in June.",
+   "key_sha256": "4b0cba26365d58a421ac3734cc1ae2b415dbff9b3ff7d1b42143c62df4861973",
+   "note": "\"white, sprinkled with reddish-brown and blackish dots chiefly abounding near the large end, laid late in May and early in June\" carries the line; \"most of them\" fairly renders \"chiefly abounding\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings a string of buzzing notes, and its call is one sharp “chip”.",
+   "key_sha256": "7d83b96e577ae92e56a936ab3aaa7700cdcf605a80b00012cf537f6d88aa6cef",
+   "note": "\"The song is […]\" and \"The call is […]\" carry the line; \"one sharp chip\" says no more than \"a sharp chip\".",
+   "rests_on": [
+    "wp:Description/p6/s1",
+    "wp:Description/p6/s2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "sing1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These warblers speak to one another by singing. One song is for fighting (a descending “bee-buzz”); there are others for nesting and for breeding.",
+   "key_sha256": "461ce50242f614ad9cb4ff68395c0c720cb2348e3f7ca80f482b49e99fcfc987",
+   "note": "\"communicate with others […]\" and \"songs for fighting […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "arr1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the breeding season comes, the males reach the place first and wait there for a possible mate. The females usually follow a week later.",
+   "key_sha256": "e3db0b0484fb6187a14815e7323df2f35e80a522ea8958fc60dce6746bb68150",
+   "note": "\"males arrive first … wait for their […]\" and \"Usually, the females […]\" carry the line, and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "arr1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While they wait for mates, the males sing without stopping.",
+   "key_sha256": "db3576054d36586955471fdaf4cd52775f409fd150b9974833d1a3d5933b6dba",
+   "note": "\"While waiting for […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the females have come, there is less singing, and the tune may possibly change until a partner is found.",
+   "key_sha256": "964d173925c8cea70e821375a11022b891830217e9dbc96b2c4fc59d36202e68",
+   "note": "\"the singing decreases […]\" matches the line, and the hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii, as “Breeds”, since the book has it breeding in most of its range. Mexico and the rest of Central America are filled whole as “Winters”. The states the book names as its northern and western limits are not drawn as places of their own.",
+   "key_sha256": "7182fa7753fa162e7653a9683f9b3be8b982d9656f6e2d165a9f307829be3cd8",
+   "note": "The legend and the map show only \"Winters: Central America\" and do not show Mexico as filled, so the line's claim that Mexico is filled whole as \"Winters\" is not carried. The rest (\"United States (main part)\" as Breeds, and the northern and western limits \"Named in the book, not drawn\") matches the grounds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant. It breeds in the east of North America, in the eastern United States as well as southern Ontario, and spends the winter in the south of Central America.",
+   "key_sha256": "8ca431626cceda82315f11358cb00bd922c56df9219fd835905942d5c40457e3",
+   "note": "The line matches 'breeds in eastern […] 'migratory'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it winter in Mexico and Central America.",
+   "key_sha256": "6268b1078cf8377ff59e428ca4193eeec451d64a36c4d86c266abc3037802ab5",
+   "note": "Coues 1903 says 'wintering extralimital in Mexico and Central America'. The source is a book and the year is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding range begins in the west in east-central Nebraska. Northward it reaches southern Ontario, Michigan, Wisconsin and southern Minnesota; eastward, New England.",
+   "key_sha256": "4f8d55d74570a0f8981fafa23bd506f5b0cbcd7a1b2000e6e00ce8fe361d9d40",
+   "note": "The sentence gives 'from east-central […]'. Leaving out central New York, Vermont and New Hampshire is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is fairly common.",
+   "key_sha256": "0c04089d276323421ac6365c37792381d733a492f929fc70f597b5cd1fcee6a5",
+   "note": "The sentence says 'a fairly common […]', and the line keeps 'fairly'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it common.",
+   "key_sha256": "a92459591602a0ea60808767ee7e74980e57d924c346134d8ff92944332ead31",
+   "note": "Coues 1903 says 'common, migratory'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range is spreading northward. There it is taking over from the golden-winged warbler, a very close relative.",
+   "key_sha256": "db9cac279de3c4c2a59576cd6a7496e2b01f3ef3c721cddb63b6d9d503fa4f53",
+   "note": "The line matches 'breeding range is […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One example is central New York State: in the 1980s blue-winged warblers increased greatly there, while golden-winged warblers declined.",
+   "key_sha256": "e1a1c5e23a1ebb04f02a2a80539fa6dd8b86f39444769ec08ac925661bc735b2",
+   "note": "The grounds say 'central New York state' and 'In the 1980 […]'. 'Increased greatly' is a fair rendering of 'significantly increased'.",
+   "rests_on": [
+    "wp:Hybridization_with_golden-winged_warbler/p2/s2",
+    "wp:Hybridization_with_golden-winged_warbler/p2/s3"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Originally the golden-winged warbler bred nearer the Atlantic coast, and the blue-winged evolved in the continent’s interior. In recent years the habitats of both have changed drastically, through spreading towns, the felling of forests and other causes.",
+   "key_sha256": "6931c09c4169a65ef8710553c01154b36eb688592312e8de760f3c16feb5ae77",
+   "note": "The line matches 'evolved on the […]' and 'bred closer to […]', and 'drastically changed due […]'.",
+   "rests_on": [
+    "wp:Hybridization_with_golden-winged_warbler/p1/s2",
+    "wp:Hybridization_with_golden-winged_warbler/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "According to new studies, the two kinds are able to live side by side in the habitat they have chosen.",
+   "key_sha256": "9660a3a6f1a40fd60108a734612cdfb0970c1ddb8243dd95b43f281fefb4a6c9",
+   "note": "The line matches 'New studies also […]'.",
+   "rests_on": [
+    "wp:Hybridization_with_golden-winged_warbler/p3/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One blue-winged warbler has wandered to Ireland. In western Europe the bird is a very rare stray.",
+   "key_sha256": "68eee2deab3cc73fccc06dc7ae7d2763274c42bedb00e3acec1dcd6c23343e86",
+   "note": "The line matches 'a very rare […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Vermivora, its genus name, is built from two Latin pieces: vermis, “worm”, and -vorus, “-eating”.",
+   "key_sha256": "3276dd85b6337680f8e97dc591b4d7bfc6345605635f96e7148e510b80028a58",
+   "note": "The grounds say: \"combines Latin vermis […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s10"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once blue-winged warblers have mated, their song abruptly gets shorter.",
+   "key_sha256": "da347253d5b8bc4b4806f6a9137b11ca5096ef6b0bf153d5799243f95f8de6d2",
+   "note": "The grounds say: \"After mating, the […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, the Swedish naturalist, gave it a scientific name in 1766: Certhia pinus. He went by the “pine-creeper” that two English naturalists had described and drawn: Mark Catesby (1731) and George Edwards (1760).",
+   "key_sha256": "f9ed926cd8cdaf23e09a92657bcefea54841e7cc61b15618604036ca338c6a2a",
+   "note": "The grounds give the 1766 Systema Naturae name \"Certhia pinus\" and say it was based on the \"pine-creeper\" of the English naturalists Catesby (1731) and Edwards (1760).",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What Edwards’s etching showed, though, was a blue-winged warbler. The name of Linnaeus therefore covered two birds: this one and the pine warbler.",
+   "key_sha256": "78c6083ac713bfb734fdcfa8eb628e63ea7fbf0fac719f088edcf58f73418523",
+   "note": "The grounds say: \"Edwards' etching actually […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its present name, Vermivora cyanoptera, was proposed as a replacement in 2009 by James L. Reveal and Storrs L. Olson. Other ornithologists have accepted it.",
+   "key_sha256": "6f2004fc8bb6c45a573b3dbc28085e6f068718866ffad86f6292e6abf936232b",
+   "note": "The grounds say: \"In 2009 Storrs […]\" and \"accepted by other ornithologists\". The line only changes the order of the two names.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bluish-gray wings gave the bird its English name. They stand out against the bright yellow of the male’s body.",
+   "key_sha256": "140bbe553e82100701c70273e3aad447329c3c06052862ec8c27c4facb7edfc8",
+   "note": "The grounds say the name \"refers to the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Blue-winged Yellow Warbler. It names the species pinus and explains that as Latin for a pine-tree.",
+   "key_sha256": "200d7e24c5db146b6194e68883d85f34c873a76ec102327f546cb01dba00580c",
+   "note": "Coues's Key, 1903, gives \"H. pi'nus. (Lat. pinus, a pine-tree.) Blue-winged Yellow Warbler\", which fits a 1903 book.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "627fbdd04d069f56e91bb4e0b07c22ff61dd19376db3f981655589b027972033",
+   "note": "The beetle picture is judged a \"stand-in\" for \"insects\". Both food words, \"insects\" and \"insect larvae\", stand in Wikipedia sentences.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Massachusetts and Minnesota”, and the map does not draw it: limits (“N. to”): the book says how far north it goes, not that it fills those lands.",
+   "key_sha256": "e64529be45c6b11b90f47ada5b58bc37563d512f85eaa7ce72e18b79bc2659c6",
+   "note": "The book's \"N. to Massachusetts and Minnesota\" is a northern limit of \"Eastern U. S.\", not a statement that the bird fills those states.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. to Kansas, Indian Territory, and Texas”, and the map does not draw it: limits (“W. to”): the book says how far west it goes, not that it fills those lands.",
+   "key_sha256": "08ca4ac57a854a552d396f0f0bdecb6b2e05bd796bab2990b508d32badb99d21",
+   "note": "The book's \"W. to Kansas, Indian Territory, and Texas\" is a western limit, not a statement that the bird fills those lands.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii), Mexico and the rest of Central America are filled from a 1903 book, each land whole; Ontario is filled whole for a sentence of Wikipedia’s. That is more land than the first line below names: it has the bird breed in the east alone, and winter only in the south of Central America.",
+   "key_sha256": "9f2a06f36f0fbf091c79f331f549d4572122232a4783c6a182c1c392fbdd6a99",
+   "note": "The map rule gives Breeds: United States (main part), Ontario and Winters: Central America, which holds Mexico. That rests on Coues 1903 ('Eastern U. S.', 'wintering extralimital in Mexico and Central America') and Wikipedia's 'southern Ontario'. This is more than the first line, which has 'breeds in the east of North America' and 'winters in the south of Central America'.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S.”. The legend’s word rests on: “breeding in most of range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "99ebfd9940639dc9a9dfb338cac4d51fbec2848adc964269ff463d59edc52b34",
+   "note": "The book names 'Eastern U. S.' as the range and says 'breeding in most of range'. The book means only the eastern part of the main US, which the rule allows. The 'most' hedge does not stand against the Breeds fill.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Winters”, for these words of the book: “wintering extralimital in Mexico and Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "639e74bd336f2c34a5b0005560230596709a5031afd184f8b635b1350c79e36e",
+   "note": "The book says 'wintering extralimital in Mexico and Central America', which names both lands the area holds. 'Extralimital' means only that these lie outside the book's region; the book still says the bird winters there.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Ontario”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ced22fc3bf4b4cda74e4986bdef84ebf7e3e76382e64a372d1a03946e43a1745",
+   "note": "The sentence says 'It breeds ... in southern Ontario'. That is a part of Ontario, which the named clause lets fill the land whole under Breeds.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f571820cf397f7b1fc3bc4af135096247afaef8535de55226277e80022fc818d",
+   "note": "The sentence speaks of the genus and says only that Bachman's warbler 'is believed to […]'. That is another bird, and the sentence states no Red List status or year for the blue […].",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blue wings meet golden wings",
+   "key_sha256": "40ad68af96d6f31aa99bf2f29afed0786ced7736e1ceebead24065b6032d7272",
+   "note": "The title stands over lines on the blue-winged […] the golden-winged warbler: their hybrids where 'their habitats overlap', their 99.97% genetic likeness and their being sister species. It claims nothing beyond these.",
+   "rests_on": [
+    "wp:Hybridization_with_golden-winged_warbler/p3/s2",
+    "wp:Hybridization_with_golden-winged_warbler/p2/s5",
+    "wp:Hybridization_with_golden-winged_warbler/p2/s4",
+    "wp:Hybridization_with_golden-winged_warbler/p2/s5",
+    "wp:Hybridization_with_golden-winged_warbler/p4/s2",
+    "wp:Hybridization_with_golden-winged_warbler/p4/s4"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "dc52ca0a2ca0a38d2e5aa7a2cd66112f393941764b22a3b53980689f214e51c3",
+   "note": "The figure 11.4–12.7 cm is the bird's length: '11.4–12.7 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "51c42258eaa9a9d3f1da78a1618858c5ef914d68e389dd3accbc97d727342cb4",
+   "note": "The figure 17–19.5 cm is the wingspan: 'with a wingspan […]', which the row's name 'wings, spread' fits.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f9f2d60d3eedefe181209114649a7f29f2c3121f609735075ec8dbc46e465431",
+   "note": "The part holds the length, the wingspan, the weight and the plumage of male, female and young, all from the grounds. 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Taxonomy/p2/s1",
+    "look1",
+    "wp:Description/p2/s1",
+    "wp:Description/p4/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "f5f2bb942033408355b544f7692fcc1c8c6e6c7d6a846a077b2e2db33ec6cde1",
+   "note": "The quotation is from Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 312, which is a book of 1903.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The card prints \"nest: bowl\", so the words \"On the game card, the nest is:\" stand truly over \"bowl\" and claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c1dc1891ee017070a02c865c4151b41ce71186fea552b82be70b252c199d80ad",
+   "note": "Under the title stand the song (\"a series of […]\"), the call (\"a sharp chip\"), communication \"via singing\" and the males arriving first and singing \"continuously\". These are all voice or behaviour, so the title claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Description/p6/s1",
+    "wp:Description/p6/s2",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii, as “Breeds”, since the book has it breeding in most of its range. Mexico and Central America are filled whole as “Winters”. The states the book names as its northern and western limits are not drawn as places of their own.",
+   "key_sha256": "875d6524373aa2aaea9b54d656cdc24e47eb9d122891358b5c9430df0b4b19e3",
+   "note": "The line describes the legend correctly: Breeds is the United States (main part), Winters is Mexico and Central America, and the limits are not drawn. But its reason, \"since the book has it breeding in most of its range\", does not carry filling the whole country, because the book's range is only \"Eastern U. S.\", W. to Kansas, Indian Territory and Texas.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii), Mexico and Central America are filled from a 1903 book, each land whole; Ontario is filled whole for a sentence of Wikipedia’s. That is more land than the first line below names: it has the bird breed in the east alone, and winter only in the south of Central America.",
+   "key_sha256": "d20dc984b148eb1b6d9bee899a12db67b355459978dac6b54652245f4e98f0e9",
+   "note": "The grounds show the 1903 book filling the United States, Mexico and Central America, and Wikipedia's \"southern Ontario\" filling Ontario. The first line has it breed in the \"eastern United […] \"southern Ontario\" and winter in \"southern […]\", so the filled land is more than it names.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “wintering extralimital in Mexico and Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c927955ae658a34f9c5e266f932d4b84ca4a9d60cb05d573ba8301ef588e6056",
+   "note": "The book's words \"wintering extralimital in Mexico and Central America\" name Mexico as a place where the bird spends the winter, which fits the legend's \"Winters\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii. “Breeds” is drawn because the book has it breeding in most of its range. Mexico and Central America are filled whole as “Winters”; the states the book names as its northern and western limits are not drawn as places of their own.",
+   "key_sha256": "088940e1ba82f89ca6ff131257026439ceb3e4946efe39c00b8c59a4b3dd9ebc",
+   "note": "The grounds carry the rest: the map has \"Breeds: United States (main part)\", \"Winters: Mexico, Central America\", and \"Named in the book, not drawn: N. to Massachusetts and Minnesota; W. to Kansas, Indian Territory, and Texas\", and the book says \"breeding in most of range\". But the line calls the named limits \"the states\", and one of them is \"Indian Territory\", which the grounds do not show as a state.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii. “Breeds” is drawn because the book has it breeding in most of its range. Mexico and Central America are filled whole as “Winters”; the places the book names as its northern and western limits are not drawn as places of their own.",
+   "key_sha256": "a406333623bab60d9fb2f4bb8b41bad1eb94c4d4d209043d53c6447b41ffb5dd",
+   "note": "The line matches the grounds: the book says “Eastern U. S.” and “breeding in most of range, wintering extralimital in Mexico and Central America”, and the map shows “United States (main part)” as Breeds, Mexico and Central America as Winters, and lists “N. to Massachusetts and Minnesota; W. to Kansas, Indian Territory, and Texas” as not drawn. The line itself states that the map fills more than the book's “Eastern”, so it claims nothing beyond the grounds; leaving out the Ontario fill is only an omission.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vermivora cyanoptera",
+   "fact": "span-inches",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Another sentence of the article gives a lower wingspan, in inches alone: around 5.9 inches.",
+   "key_sha256": "c4b488cba7bfb439ba79d49d884f94331693daa1fe5a3f0aace67b5c74743055",
+   "note": "The grounds say \"with a wingspan […]\", given in inches only and with the hedge \"around\" kept. That figure is lower than the other sentence's \"17–19.5 cm […])\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s1"
+   ]
+  }
+ ]
+}

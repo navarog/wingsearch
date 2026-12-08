@@ -1,0 +1,52 @@
+{
+ "bird": "Cathartes aura",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "British provinces",
+   "fact": "map2"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "S. through Central and S. Am.",
+   "fact": "map3"
+  },
+  {
+   "area": "US-region-south",
+   "kind": "all-year",
+   "words": "southern United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "S. through Central",
+   "why": "the book means Central America, named as a whole; it names no land of that region one by one",
+   "fact": "nd4"
+  },
+  {
+   "words": "N. in Saskatchewan to about 55°",
+   "why": "a limit (“N. … to about 55°”): how far north the book has the bird; Saskatchewan lies inside Canada, which is filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "resident N. to about 40° on the Atlantic side, and a few degrees farther on Pacific coast",
+   "why": "limits told by a latitude and by two coasts; no area of the map’s set has these names",
+   "fact": "nd2"
+  },
+  {
+   "words": "casual in New England",
+   "why": "the book has it there only casually, as a straggler; no area of the map’s set has that name, and the land lies inside the filled United States",
+   "fact": "nd3"
+  }
+ ]
+}

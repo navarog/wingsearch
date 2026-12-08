@@ -1,0 +1,890 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Most breeds of tame duck come from this one wild bird. The mallard is their main ancestor.",
+   "key_sha256": "8c81b77253174b43ca62a6c1e6971b9ee98fecf8d5ac3213a46615e2f1165d27",
+   "note": "The grounds say 'the main ancestor […]'. The line keeps 'most' and 'main'.",
+   "rests_on": [
+    "wp:lead/p4/s3",
+    "wp:Domestication/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book calls it the well-known original of the barnyard duck, and says it is kept tame nearly everywhere.",
+   "key_sha256": "7862007c0eeb350db2758c497cace8b3b7696148beb3ec06d01a4b8f5be30665",
+   "note": "Coues, Key to North American Birds, 1903, says 'nearly everywhere domesticated, being the well-known original of the barnyard Duck'. The kind of source, the year and the hedge 'nearly' all match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Ducks were first tamed in Southeast Asia, 4,000 years ago at the least. The Romans farmed them too, in Europe.",
+   "key_sha256": "3f9eff351d1229f68441b8e550ed92d09d3ef19b49513097895703c08063aa70",
+   "note": "The grounds say 'first domesticated in […]' and 'also farmed by […]'. The line keeps 'at least' as 'at the least' and adds nothing.",
+   "rests_on": [
+    "wp:Domestication/p2/s5",
+    "wp:Domestication/p2/s6"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "len",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "How long: 50–65 cm",
+   "key_sha256": "0333509961b193b1fd86d4fa9bca8839ac1b19f1ad61ee9647ca93da9111cfdb",
+   "note": "The sentence says 'It is 50 […]'. The number, unit and span match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "span",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Wings spread: 81–98 cm",
+   "key_sha256": "81d9387a3c7ca5a3b68f91af1ff6382f7c17ba9c01a8c4092501fbe0924fbbef",
+   "note": "The sentence says 'has a wingspan […]'. The figure is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "How heavy: 0.7–1.6 kg",
+   "key_sha256": "530fce4ba35d27e21e033e3152abe8bec6bba6d6c8f4b08ba5250957d71de02d",
+   "note": "The sentence says 'it weighs 0.7 […]'. The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "look1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A breeding male cannot be mistaken: his head is a glossy bottle-green, and a white collar parts head and neck from a brown breast tinged with purple. His belly is pale grey.",
+   "key_sha256": "376c4cd314b310fa685279e14487877d86e5ebd17e212e2c7b13eab8caaeaa4a",
+   "note": "The line follows 'The breeding male […].' It leaves out the wings, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "look2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The female is mostly mottled brown: each feather goes sharply from buff to a very dark brown. Most female dabbling ducks are coloured this way.",
+   "key_sha256": "fb4898af2b45fb2a521e4be07c4921a6ba680ededee3d45e89f08a730ffe355b",
+   "note": "The line follows 'predominantly mottled, with […]'. 'Mostly' keeps 'predominantly', and 'most' is kept.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Male and female both have a patch on the wing called the speculum: purple-blue feathers that shimmer, edged with white. It stands out in flight and at rest, but the feathers are shed for a time in the yearly summer moult.",
+   "key_sha256": "c3ac50d497cc6d2535761252906e3627f4e525393c1bf4dfe035c52f35caa302",
+   "note": "The line follows 'Both male and […].'",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It lives in wetlands of fresh water and of salt water: lakes, rivers, estuaries, small ponds and parks, and also shallow inlets and the sea where the coast is still in sight.",
+   "key_sha256": "a5cdfaa09d77ac20f0d2860845c9ebe84da5f2636ccba00d490845385f913f2a",
+   "note": "The line follows 'found in both […].' It adds no place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Depth of water it prefers: under 0.9 m",
+   "key_sha256": "0830da95f70d2e2a31a1a0c84fc8c04565f5cc24bd39797aed8e65d9ac172fca",
+   "note": "\"Water depths of […]\" matches \"under 0.9 m\" as the preferred depth.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "It adapts very easily. In towns it can live and even do well, and it is a common sight in city parks, on lakes and on ponds.",
+   "key_sha256": "38945f82a01432d4b7e4c7a8ae07ed56508691896371730edb4242818429c032",
+   "note": "\"very adaptable\" and \"able to live […]\" are carried. But the line drops \"in the regions […]\", so \"a common sight in city parks, on lakes and on ponds\" can be read as holding everywhere.",
+   "rests_on": [
+    "wp:lead/p5/s2",
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It eats both plants and animals, and is very flexible in what it chooses to eat. Most of what it eats seems to come from a long list: insects, crustaceans and other arthropods, gastropods, worms, the droppings of other birds, roots and tubers, and many kinds of seeds and other plant matter.",
+   "key_sha256": "7e3576e83bdedc53d472204f8282aa16b5b703b33fe50c91650fb3603c8c525f",
+   "note": "\"omnivorous and very […]\" and \"The majority of […] …\" are kept, with the hedge \"seems\". The listed items all appear in the source.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "animal-m",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Animal food of males, breeding season: 37.6%",
+   "key_sha256": "de5a1dd16cc621252653d71bb1bb129a0acb7d0b02cd77977cdfb2c20b49d8e6",
+   "note": "\"During the breeding […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "animal-f",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Animal food of laying females: 71.9%",
+   "key_sha256": "db7f5e7fd4623d3f4deec2eeab64a5668b060ef28bc162f442ed82e4a3716551",
+   "note": "\"laying females ate […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "food2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its usual way of feeding is to dabble for plant food, or to graze.",
+   "key_sha256": "200ff24c6a598575ad5d3cbb8cd3111c6d34bd2dc9cdcb4995a674b82df8f15f",
+   "note": "\"The mallard usually […]\" is kept, with \"usually\" rendered as \"usual way\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 8–13 eggs",
+   "key_sha256": "21f0c32655880171e3af23921785fc6af225f91db6dac8de996b6ea141e24028",
+   "note": "\"Egg clutches number […]\" matches the figure.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Days on the eggs: 27–28 days",
+   "key_sha256": "89f421d0bf1a83610ecf51ca0fb9862eb9eb2e1dd8ba980df4c6724f0307f752",
+   "note": "\"Incubation takes 27 […]\" matches \"Days on the eggs: 27–28 days\".",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Days from hatching to flying: 50–60 days",
+   "key_sha256": "ee60133940b9a60d99c04693843b8e107f5c71efff31cb8a8ae0b54b4b8bbff0",
+   "note": "\"The duckling is […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p4/s5"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The eggs have no spots; their colour runs from a creamy white to a greenish buff. The female lays one every second day.",
+   "key_sha256": "957e197e4e0aeb71eea793858d0a523b77f5298fae7b5ba3abbac0d050a5a1be",
+   "note": "\"creamy white to […]\" and \"laid on alternate days\" carry both sentences of the line.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The nest is usually on the ground, hidden among plants, where the female’s speckled feathers make her hard to see.",
+   "key_sha256": "654b10d942e654f5cd0ca95feb9afec9977ef271bb7b769f1d4c27bd1935af1b",
+   "note": "\"Typically on the […]\" carries the line, and \"usually\" keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book: the nest is on the ground, of trash and feathers; the eggs are smooth, and yellowish-drab or some such dingy colour.",
+   "key_sha256": "ba3feb9016a0721aab3a9e3f2880d802090aeff6326a62b15213a3deeb266552",
+   "note": "The ground is Coues, Key to North American Birds, 1903: \"Nest on ground, of trash and feathers; eggs … smooth, yellowish-drab or some similar dingy color\". Leaving out the egg count and size is no fault.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "young1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A duckling can swim from the moment it hatches. It keeps close to its mother, for warmth and protection, and to learn where and how to look for food.",
+   "key_sha256": "8a316dc56459290bb71b8fadb221cb574c84711732548bd3935037c3b614ac19",
+   "note": "\"Fully capable of […]\" and \"stay near the […]\" carry the line. Leaving out \"habitat\" is no fault.",
+   "rests_on": [
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A noisy bird. The deep quack that people think of as the sound of a duck is the female’s.",
+   "key_sha256": "48aa45d3d4bc425ac1e157b31da255c00dc79b5e5382f2dba132cbd8876168d6",
+   "note": "\"A noisy species […]\" is restated in plainer words.",
+   "rests_on": [
+    "wp:Vocal_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "She will often give a run of 2 to 10 quacks, loud at first and then softer and softer.",
+   "key_sha256": "3998ee87b14f21a4d1f0623ea77a1c1e7d15cedbd0717d09eb0ede68a028288a",
+   "note": "\"Will often call […]\": the hedge \"often\" and the span 2–10 are both kept.",
+   "rests_on": [
+    "wp:Vocal_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The male’s quack sounds much the same, but deeper and quieter.",
+   "key_sha256": "ec2c5690d5a497d0fbb3f11769a648e8379dcbdeab4bc23c6ba42dc739ad6d88",
+   "note": "\"Phonetically similar to […]\" carries \"much the same, but deeper and quieter\".",
+   "rests_on": [
+    "wp:Vocal_behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Outside the breeding season it is very sociable and gathers in large flocks, which are called “sordes”.",
+   "key_sha256": "8bc041de19f716afc467c05b7d7d970e975c0acb32abab9f5085fd10b4f61f72",
+   "note": "\"Highly gregarious outside […]'\" carries the line.",
+   "rests_on": [
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "North America is filled whole, though the book says “nearly throughout”. The United States is filled whole as “Breeds”, though the book says “much of” it; New England lies inside that fill, where the book did not know the bird to breed. The book’s “Northern Hemisphere” is not drawn.",
+   "key_sha256": "dfc575e6c3a47d49fe940ccb4fb09110d5612960b52a5fb7c75bb8f5a02585ae",
+   "note": "The legend and map grounds show North America filled as Lives against the book's \"nearly throughout\", the United States filled as Breeds against \"much of U. S.\", and the Northern Hemisphere not drawn. The book's \"uncommon in New England, and not known to breed\" matches the line's remark on New England.",
+   "rests_on": [
+    "nest1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The mallard is spread widely over both the northern and the southern half of the world, and lives in many climates, from subtropical regions up to the tundra of the Arctic.",
+   "key_sha256": "c7820850b74e1f0aac90f3ec3a9901011df77f24777d07121037af2851fe17c8",
+   "note": "\"Widely distributed across […]\" and \"a wide range […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book: wild in plenty over nearly all of North America, but uncommon in New England, where it was not known to breed.",
+   "key_sha256": "bd64a4985b899ff46f321c3907bb2e19081ad5061be8c84117615d1f58e61124",
+   "note": "The ground is Coues, 1903: \"Wild in abundance nearly throughout North America … uncommon in New England, and not known to breed\". The hedge \"nearly\" is kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "rngp",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Across the Palearctic its range reaches parts of Morocco, Iceland and the south of Greenland in the west, Britain and Scandinavia in the north, and goes on to Japan, South Korea and Siberia. In North America it runs from Mexico up to central and southern Alaska, and to the Hawaiian Islands.",
+   "key_sha256": "fbf0417f64157d3f82c46b746ec4c88b61b43326b1353ac953ec14ae7e9f7b80",
+   "note": "The grounds say the range runs 'from southern and […]' and 'across the Palearctic […]'. The line only rearranges these.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "In the north of its breeding range it is strongly migratory, and spends the winter farther south.",
+   "key_sha256": "f7bea3f6f7538f37c66f7b4a43c1cfa22ce6bb874d4ecaad5c5ac81d14dd2b95",
+   "note": "This matches 'strongly migratory in […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "People have taken it to other lands as well: Argentina, Australia, Brazil, Colombia, Chile, the Falkland Islands, New Zealand, Peru, South Africa and Uruguay.",
+   "key_sha256": "29af9582df6f5e653129bcd33d1efc94b51709dfd3dde8a51c7e650ef5e6ff66",
+   "note": "The ten lands listed are the same ten under 'It has been […] …'. Only the order differs.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It has stood on the Red List as least concern since 1998.",
+   "key_sha256": "82956842f318e215729de0bec28431712bc48b9f37df8f5e4e1d54b82d7d18bf",
+   "note": "This matches 'Since 1998, the […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "con1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "There are very many mallards: over 17 million grown birds, by an estimate as of 2025. But their number is going down.",
+   "key_sha256": "f92e14b7a7ed12f7fe4601f9106fc10b9d527d058f4fee24b8e2cb4656d1f278",
+   "note": "The grounds say 'very large population […]'. The line keeps the estimate hedge, the year and the decrease.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "con2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Unlike many waterfowl, the mallard has gained from the changes people have made to the world. In some regions it is now counted an invasive species.",
+   "key_sha256": "92fef3fe269226598a41d1ab536a332e22304c8b60cc0236557fd29871818c09",
+   "note": "This matches 'have benefited from […]' and 'now considered an […]'. 'In some regions' is kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "con3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It is among the birds that waterfowl hunters shoot most often, because there are so many of it.",
+   "key_sha256": "796d62f2bdf3f469b40642c5817e072f585c533321216fc118b1da382780ad88",
+   "note": "The grounds say 'one of the […]'. 'Among the birds … shoot most often' keeps the 'one of' hedge.",
+   "rests_on": [
+    "wp:Hunting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Sleep with one eye open was first shown in mallards: one half of the brain stays aware and the other half sleeps. It is a way to avoid predators.",
+   "key_sha256": "1c48f6e7db264a613aa5ef838d89ae77db79524fa6548ddbdb029f601c33e8db",
+   "note": "This matches 'predation-avoidance behaviour […] … first demonstrated in mallards'. The line leaves out that it is believed widespread among birds, which is allowed.",
+   "rests_on": [
+    "wp:Predators_and_threats/p4/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Mallards have something like a local accent. A study in England found city mallards in London much louder than country mallards in Cornwall.",
+   "key_sha256": "cb9342a3169d2ac0728411584c34cee686deb05e30ab2aa1e880415a9408bab8",
+   "note": "The grounds give research by Middlesex University […]' and say 'something akin to […] London mallards 'much louder' than rural Cornwall ones.",
+   "rests_on": [
+    "wp:Vocal_behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Out in the wild it has bred with over 40 other species; in captivity, with a further 20.",
+   "key_sha256": "80cf54f7cafab324b7afe7b489c53ea8d441c2df5b9b52552df892af052cc6ef",
+   "note": "This matches 'hybridised with more […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_evolutionary_history/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book lists such crosses with the Pintail, the Shoveller, the Gadwall and other ducks, “and even with the Merganser!”",
+   "key_sha256": "3e95dacc2745457d690ac9ce328e2c613aad84089fe089a0ba4ca0df48150c22",
+   "note": "Coues 1903 lists Pintail, Shoveller, Gadwall, Dusky Duck and Green-winged Teal, \"and even with the Merganser!\"; leaving some out under \"other ducks\" is not a fault.",
+   "rests_on": [
+    "cross"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "“Mallard” at first meant any wild drake, and is sometimes still used that way. It came from Old French, where malart or mallart meant “wild drake”; where that word came from is unclear.",
+   "key_sha256": "0d76c121f801204788e1df067d74545e102313244db5294e120cde00f4a724c6",
+   "note": "The source says the name was \"derived from […]\". There the doubt likely falls on mallard's own derivation, while the line states the French origin as fact and moves the doubt to the French word.",
+   "rests_on": [
+    "wp:Taxonomy_and_evolutionary_history/p2/s1",
+    "wp:Taxonomy_and_evolutionary_history/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book takes “mallard” to be the same word as “male”. Wikipedia’s article says that “masle” (male) has been proposed as one influence on the word.",
+   "key_sha256": "e47cd5d59aefb6cb8990252afe53900a90fb024c630e0df8b0dd59070c7e1011",
+   "note": "Coues: \"'mallard' being same word as male\"; Wikipedia: \"Masle (male) has […].\"",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy_and_evolutionary_history/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Linnaeus described it in 1758 and gave it two scientific names: Anas boschas and Anas platyrhynchos. Until 1906 Anas boschas was generally preferred; then platyrhynchos was found to stand on an earlier page, which gave it priority.",
+   "key_sha256": "36761c7b137d73a75c097d29c0b3b1124c3511c26745f131ae7d3b3440b3a1ad",
+   "note": "Linnaeus 1758 gave \"two binomial names […] platyrhynchos was found to have priority \"as it […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_evolutionary_history/p1/s1",
+    "wp:Taxonomy_and_evolutionary_history/p1/s2",
+    "wp:Taxonomy_and_evolutionary_history/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book heads its account “A. bos'cas”.",
+   "key_sha256": "072c9c2fbc517380df06f6ba5aa2684df284090b4a6d669caa880121a140b7e7",
+   "note": "The book's account begins \"A. bos'cas.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book lists more names: Common Wild Duck, Stock Duck, “English” Duck, “French” Duck; Green-head for the male; Gray Duck and Gray Mallard for the female.",
+   "key_sha256": "c50a93ffd7caff789f39486ae0a313883838cb3e5a19a3eb1d58e392b9e244db",
+   "note": "The book lists \"Common Wild Duck and Drake … Stock Duck. 'English' Duck. 'French' Duck. Gray Duck (♀). Gray Mallard (♀). Green-head (♂).\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "8a34331346d65b16c98f7e49c48f2d2c3f315b81e110baec1d80c3d33dd737cb",
+   "note": "Wikipedia's diet sentence has \"insects (including beetles …)\", so both words are its own, and the picture is a beetle.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "Shares of the food eaten in the breeding season, as recorded. What was not animal matter was plant matter.",
+   "key_sha256": "de818cff33cdb8d53e900bfaeab236f6d8fb5cda124102435b13fa308c0129e2",
+   "note": "The breeding-season figures were \"recorded\": males 37.6% animal and 62.4% plant matter, laying females 71.9% animal and 28.1% plant. In each case the rest is plant matter.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “Northern Hemisphere”, and the map does not draw it: the book gives a half of the globe here and names no land in it.",
+   "key_sha256": "67c60e6d47b3f7006c1a691e2d5eaea7b052e99f2da580d497caf271e98242c2",
+   "note": "The book gives only \"Northern Hemisphere; nearly everywhere domesticated\", which is half the globe and names no land.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “uncommon in New England, and not known to breed”, and the map does not draw it: the book calls the bird uncommon there and says it is not known to breed.",
+   "key_sha256": "29c42096c4dbff163e11fbeee992d6c7113c840228e36483b9ba92b433adcf9c",
+   "note": "The book says \"uncommon in New England, and not known to breed\", which the note restates.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "North America and the United States are filled from a book of 1903; Australia and New Zealand for sentences of Wikipedia’s, Australia whole though its sentence names the south-east and the south-west. Iceland, Morocco, Britain, Scandinavia, Japan, South Korea and Siberia, named in a line below, are not drawn, nor is any other land of Europe, Asia or Africa. Of the lands the bird was taken to, only Australia and New Zealand are drawn. No land is marked for the winter.",
+   "key_sha256": "09099fa9c1b7584551588a08440ec5aacdaeebc06864a2acb6d3755b06f85dbc",
+   "note": "The map lists Lives: North America, Australia, New Zealand and Breeds: United States, all from the 1903 book or the cited sentences. Australia's sentence says \"south-eastern and […] no Palearctic, African or other introduced land (Argentina, South Africa, Falklands and so on) is filled, nor any winter land.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Breeding/p4/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “Wild in abundance nearly throughout North America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9b106e7a030f86570ff5dff8761f78369ad024f092065b298241e42fae2424ae",
+   "note": "The book says \"Wild in abundance nearly throughout North America\", which names the area and says the bird is found there. \"Nearly\" means a part, which the rule lets fill the whole.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding in much of U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f5cffccc5aea0f7e5fe6abae910cfbbf6c16e671f8516f6591cac02d71a8b399",
+   "note": "The book says \"breeding in much of U. S.\", which names the land and says the bird nests there. Only a part is meant, and New England is set apart as \"not known to breed\"; under the rule a part fills the whole.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b290a3a4643d301b137c35fcdf3ff97c6ccf04aa5c98729f27d200c1b31ce251",
+   "note": "The sentence says it \"ranges to […]\", so the bird is found there. Only parts are named, and the clause of the rule fills the land whole for a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ec5ed4a0da339fb328fd114e54c3dec01d92dbf5546b50016596011d6e2fdd74",
+   "note": "The sentence says \"In New Zealand […]...\", which states the bird lives (and nests) there, with no hedge.",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "611",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ecd6bb71a550ff90a252f6a2f42bb5a71c5f627fc602e6ec27660d77d7fae445",
+   "note": "The sentence states only \"least concern by […]\", with no year. \"Invasive species in […]\" is not a Red List status.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "The duck behind the farm duck",
+   "key_sha256": "8be09de464ec94d6bc1313e933eef4eb7cc037c9b42d96925995ca276b56bc84",
+   "note": "This rests on \"the main ancestor […] \"the well-known original of the barnyard Duck\".",
+   "rests_on": [
+    "wp:lead/p4/s3",
+    "wp:Domestication/p2/s2",
+    "range1",
+    "wp:Domestication/p2/s5",
+    "wp:Domestication/p2/s6"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "87b97e9cd5609006f353f07db2a51e1d035ecb07a9093dd1aec902646f1c9c60",
+   "note": "This rests on \"It is 50 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "9bfcd8434519bd671c7af4d069354945cfd81c23c6ffa87c851872a092a3d8e5",
+   "note": "This rests on \"has a wingspan […]\", which is the wingspan and not a single wing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6ad9ef4a16a3ecf9a3647f46cd9fa4fe4bb4c24f063b4a8a459940acc0eb188f",
+   "note": "The part gives length, wingspan and weight, and the plumage of male, female and speculum, which fits \"Size and look\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "wp:lead/p2/s1",
+    "wp:Description/p3/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "df0d3ce6ae9fc04adbd6fb65a13cc1983213e29d3c4c55b65593037179cf60b4",
+   "note": "The ground is a book, Elliott Coues, Key to North American Birds, vol. 2, 1903, and it says \"eggs usually 6–10\", which matches the figure the label stands over.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label introduces only that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "79c954a1e27db82410fcf146b62ca59c06a9ed2b8f5e5bf90c1731bcfcff40c9",
+   "note": "Under the title stand lines on the calls (the female's quack, her run of 2–10 quacks, the male's deeper and quieter quack) and on behaviour (\"highly gregarious outside […]\", flocks called \"sordes\"). \"Behaviour and voice\" claims no more than these.",
+   "rests_on": [
+    "wp:Vocal_behaviour/p1/s1",
+    "wp:Vocal_behaviour/p1/s2",
+    "wp:Vocal_behaviour/p1/s3",
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "It adapts very easily. In towns it can live and even do well, and where it lives it is a common sight in city parks, on lakes and on ponds.",
+   "key_sha256": "7c0a9f0ffdcc3d10bfaef2c7861a9d4c4a8978988e80733bb9848275fc849e0b",
+   "note": "The line matches \"very adaptable species […]\" and \"a common sight […]\". The list keeps the source's own ambiguity about whether \"urban\" covers the lakes and ponds.",
+   "rests_on": [
+    "wp:lead/p5/s2",
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas platyrhynchos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "“Mallard” at first meant any wild drake, and is sometimes still used that way. The word is traced to Old French, to malart or mallart, “wild drake”, but its true origin is not clear.",
+   "key_sha256": "f545952c76cd712596c05c13f112e52bc987b2bff03388a6b69032bb1b896db2",
+   "note": "The line matches \"originally referred to […]\" and \"derived from the […]\". \"Traced to\" keeps the hedge.",
+   "rests_on": [
+    "wp:Taxonomy_and_evolutionary_history/p2/s1",
+    "wp:Taxonomy_and_evolutionary_history/p2/s2"
+   ]
+  }
+ ]
+}

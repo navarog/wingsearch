@@ -1,0 +1,26 @@
+{
+ "bird": "Rallus limicola",
+ "files": {
+  "sections/wikipedia/Virginia_rail.html": {
+   "url": "https://en.wikipedia.org/wiki/Virginia_rail",
+   "fetched": "2026-12-06T17:01:13Z",
+   "bytes": 146101,
+   "sha256": "5535930748752d55217c7a3598b3612d21972c92a6a9605a5336d607e30eec46",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q747837.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q747837.json",
+   "fetched": "2026-12-05T05:52:54Z",
+   "bytes": 136552,
+   "sha256": "50b25fc074422c20c722db51af94b3d7fc568b2efb6b8616c88e6dab32c7ef98",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q747837.html": {
+   "url": "https://www.wikidata.org/wiki/Q747837",
+   "fetched": "2026-12-06T17:01:39Z",
+   "bytes": 499037,
+   "sha256": "fff80d9f1d0df33f3b540bb1ccf067dcede5038fba90350e60ca241d2f39ff8b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

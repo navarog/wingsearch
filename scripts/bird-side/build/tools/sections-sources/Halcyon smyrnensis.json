@@ -1,0 +1,26 @@
+{
+ "bird": "Halcyon smyrnensis",
+ "files": {
+  "sections/wikipedia/White-throated_kingfisher.html": {
+   "url": "https://en.wikipedia.org/wiki/White-throated_kingfisher",
+   "fetched": "2026-12-06T15:48:31Z",
+   "bytes": 329215,
+   "sha256": "e44597983b2ce5516b245c196d374fe08c2d6a9e045bd41ff4cf6d774c1eeb42",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q735158.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q735158.json",
+   "fetched": "2026-12-06T15:48:51Z",
+   "bytes": 161222,
+   "sha256": "58f04f7672c1ffa1d56c97438b6ced1524b7cbf603e6b917f937720e2ee70c61",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q735158.html": {
+   "url": "https://www.wikidata.org/wiki/Q735158",
+   "fetched": "2026-12-06T15:48:41Z",
+   "bytes": 555901,
+   "sha256": "edf237b5716605cb23885163d0089c6ed8bf82212d855316b4a2c20c7c045fdc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

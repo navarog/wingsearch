@@ -1,0 +1,77 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "THE PHEASANT. is printed in capitals, as in the words. The scientific name is printed in capitals and small capitals (type style) with both acute accents (Phasiánus cólchicus); Linnæus has the æ ligature.",
+   "words": "THE PHEASANT. Phasiánus cólchicus (Linnæus)."
+  },
+  "intro-1": {
+   "same": true,
+   "words": "There is evidence that the Pheasant had become naturalized in the south of England before the Norman invasion, though there is no mention of its existence in Scotland until 1594, or in Ireland till 1589."
+  },
+  "now-1": {
+   "same": true,
+   "words": "At the present day, however, it is generally distributed throughout the United Kingdom, and it has even been acclimatized in some of the Outer Hebrides."
+  },
+  "name-1": {
+   "same": true,
+   "words": "The Pheasant owes its generic and specific names to its traditional introduction from the banks of the Colchian Phasis—the modern Rion—which enters the Black Sea near Poti; and there the pure breed is still to be found. Westward, it inhabits portions of Asia Minor, Turkey, Greece, Albania and Roumelia, but it may be doubted whether it is indigenous to the northward of the Balkans, though it is found wild in Corsica."
+  },
+  "europe-1": {
+   "same": true,
+   "words": "Under greater or less protection it is met with in nearly every country of Europe, up to the southern districts of Sweden and Norway."
+  },
+  "east-1": {
+   "same": true,
+   "words": "Eastward, its range extends along the southern shores of the Caspian about as far as Astrabad, beyond which a desert cuts it off from the various species which inhabit Afghanistan, Turkestan, Mongolia, and China."
+  },
+  "crow-1": {
+   "same": true,
+   "words": "The short crow of the males may be heard in March, when fighting takes place for the possession of the hens, which, as a rule, begin to lay in April."
+  },
+  "eggs-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "exceptionally squirrels' dreys",
+     "picture_has": "exceptionally squirrels’ dreys",
+     "class": "quotes"
+    }
+   ],
+   "note": "The print has a curly apostrophe after squirrels; the words have a straight one. Everything else agrees: the decimal points of 1·85 and 1·45 are raised points in the print and in the words, and the dash of 10–14 agrees.",
+   "words": "From 10–14 eggs, measuring about 1·85 by 1·45 in., of an olive-brown or sometimes a pale blue colour, are deposited in a slight nest on the ground; but exceptionally squirrels' dreys and former habitations of other birds in trees are selected.",
+   "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "All the words given stand in the picture, from From on the first line to selected. with its full stop, and agree letter for letter and mark for mark. The figures are old-style (the 1 has the form of a small capital I), which is type style. Both decimal marks, in 1·85 and 1·45, stand raised above the line and not on it, as the words have them; they are very small in the cut-out and I read them as raised points, but cannot say for certain that their shape is a round point and not a small tailed mark. The dash in 10–14 is a little longer than the hyphen of olive-brown, so I read it as the short dash the words have. The apostrophe after squirrels is curly in the print and curly in the words.",
+    "words": "From 10–14 eggs, measuring about 1·85 by 1·45 in., of an olive-brown or sometimes a pale blue colour, are deposited in a slight nest on the ground; but exceptionally squirrels’ dreys and former habitations of other birds in trees are selected."
+   }
+  },
+  "incubation-1": {
+   "same": true,
+   "words": "Incubation lasts 23 days."
+  },
+  "hens-1": {
+   "same": true,
+   "words": "Several hens will sometimes sit amicably on the same nest, as they will do with Partridges and domestic fowls; while in a few instances cock-birds have been seen incubating as well as rearing the brood."
+  },
+  "food-1": {
+   "same": true,
+   "note": "larvæ has the æ ligature in the print and in the words.",
+   "words": "The natural food consists of grain, berries, acorns and other vegetable matter, snails, and an enormous number of wire-worms and injurious insects; ants and their larvæ forming the chief sustenance of the young."
+  },
+  "cover-1": {
+   "same": true,
+   "words": "Water and cover are indispensable, though trees are not absolutely essential, for Pheasants do not constantly roost in them during the summer."
+  },
+  "flight-1": {
+   "same": true,
+   "words": "When well on the wing their pace is tremendous, and they have been seen to fly nearly four miles at a stretch; they also swim with considerable facility."
+  },
+  "weight-1": {
+   "same": true,
+   "words": "The average weight of an old cock-bird is from 3–3½ lbs., and of a hen about 2½ lbs."
+  }
+ }
+}

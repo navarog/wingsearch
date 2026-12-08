@@ -1,0 +1,102 @@
+{
+ "bird": "Dendrocopos major",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "fairly distributed throughout the wooded portions of England",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "scarce in Wales",
+   "fact": "map2"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "in Scotland, where it formerly nested up to the Moray basin, it has only recently been found breeding in the south-east",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "lives",
+   "words": "In the Canaries our northern form occurs",
+   "fact": "map4"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "Scandinavia, where it breeds",
+   "fact": "map5",
+   "why": "the book says “where it breeds”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Scandinavia, where it breeds",
+   "fact": "map5",
+   "why": "the book says “where it breeds”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "Ireland and Northern Ireland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "lives",
+   "words": "Ireland and Northern Ireland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MAR",
+   "kind": "lives",
+   "words": "Morocco",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DZA",
+   "kind": "lives",
+   "words": "Algeria and Tunisia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUN",
+   "kind": "lives",
+   "words": "Algeria and Tunisia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "nowhere in the British Islands can it be considered abundant",
+   "why": "“the British Islands” is no one area of the map’s set, for the name holds several lands together",
+   "fact": "nd1"
+  },
+  {
+   "words": "has wandered to the Færoes",
+   "why": "the book says the bird has wandered there, which the page takes for a straggler",
+   "fact": "nd2"
+  },
+  {
+   "words": "up to 70° N. lat.",
+   "why": "a limit (“up to”): how far north in Scandinavia the book has the bird breed",
+   "fact": "nd3"
+  },
+  {
+   "words": "regularly visits Heligoland in autumn",
+   "why": "the book has the bird there as a regular visitor in autumn, doubtless on its migration: a place it passes through, not one where it stays",
+   "fact": "nd4"
+  }
+ ]
+}

@@ -1,0 +1,1154 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other owl is mostly white. The snowy owl is, and it is one of the biggest owls of all.",
+   "key_sha256": "aeffb929d634740b9c7980239422a37a4a0957692e76b9af4241b5a3b6429cf2",
+   "note": "The source says \"One of the […]\" and \"the only owl […]\", and the line says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male tends to be the purer white; a female tends to carry more flecks of dark brown.",
+   "key_sha256": "bd42ea2c55cb48957e3b512f8d6f166ecaef6f5777d37a74bda9234251dda7a5",
+   "note": "The line keeps both of the source's \"tend to\" hedges: \"Males tend to […]\" and \"females tend to […]\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most owls sleep by day and hunt by night. This one is often up and about in daylight, above all in summer.",
+   "key_sha256": "37fa6d27d23de078054c1e878698b6b38b0d588b80f9cfaea2e2f5f1e7b15dd8",
+   "note": "The line follows the source, keeping its hedges: \"often active during […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length: 52.5–64 cm",
+   "key_sha256": "8bf3ba5f323b836573dd43ff66fd43f04176650fdc8bff93d75c8ee292cbb92e",
+   "note": "The span 52.5–64 cm in total length is the sentence's own (\"have been known […]\"). The separate reported maximum of 70.7 cm is marked as needing verification, and leaving it out is no fault.",
+   "rests_on": [
+    "wp:Size/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length: 54–71 cm",
+   "key_sha256": "bc914872b3f3a358b281cc471c3bc1d49c4c3bf85efadf2edb5e66deb3e98b54",
+   "note": "The span 54–71 cm is the sentence's own (\"total length has […]\"). The unverified maximum of 76.7 cm is fairly left out.",
+   "rests_on": [
+    "wp:Size/p3/s3"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "span-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s wings, spread: 116–165.6 cm",
+   "key_sha256": "b3c8707d6790b8900acad9ce8d540ff9fbb71157f75a4bbf82074a6823ca9b08",
+   "note": "The figures match, but the sentence hedges with \"males may range […]\", and the line drops the \"may\".",
+   "rests_on": [
+    "wp:Size/p3/s2"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "span-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s wings, spread, as reported: 146–183 cm",
+   "key_sha256": "314d3bbd7e952a0f0b4bbd29b6eb4e30b59d6bcb3fafbf4c9c26a7e449207a42",
+   "note": "The figures match, and \"as reported\" keeps the source's hedge: \"Female wingspans have […]\".",
+   "rests_on": [
+    "wp:Size/p4/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Males, on average: 1,636 g",
+   "key_sha256": "6dd20cd08146363bd0d97783a22be2ff67739facd3dfcb243792ae1909ac96f5",
+   "note": "1,636 g is the male average of one pooled dataset \"at […]\", and the sentence sets it against other body mass studies. The line gives it as the male average in general, without that limit.",
+   "rests_on": [
+    "wp:Size/p4/s6"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Females, on average: 2,109 g",
+   "key_sha256": "c9a5fa4d2d46a30cc8d7c65b38f68a2401277736af04fce3fad3473f272fd68d",
+   "note": "2,109 g is the female average of one pooled dataset at six North American wintering sites. The line gives it as the female average in general, without that limit.",
+   "rests_on": [
+    "wp:Size/p4/s6"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eyes bright yellow, claws black. Thick white feathers cover the toes: the longest toe feathers known on any owl, 33.3 mm on average.",
+   "key_sha256": "05646d20ba872bc160a2728a07bfa0e127f35f0cb86c10c0ae6439b7e6faf083",
+   "note": "Each part has a ground: \"bright yellow eyes\"; \"extremely thickly feathered […]\"; and the toe feathers […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p6/s1",
+    "wp:Description/p6/s2"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Out in the open it can often look like a lump of snow, or like a pale rock.",
+   "key_sha256": "4bd7a60de0e9eb66a7c76a4b54989fb7debbef204929eadec98f36648afd3634",
+   "note": "The source says \"Often when seen […]\". The line keeps the \"often\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the open Arctic tundra, where it often prefers ground that rises a little: ridges, knolls, hummocks.",
+   "key_sha256": "686148d7b0143ba2b5bfebbbe5347f8c497c7a36ad7d203aabb7a996e6458f77",
+   "note": "\"best known inhabitants […]\" and \"Often the species […]\" carry the line, hedge included.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When not breeding it may live in almost any open country: coasts, lake shores, moors, steppes, prairies. Open land made by people, often farm fields, is used perhaps even more.",
+   "key_sha256": "e3d887a9827c4a7cb3da5c13b7e228f0bd9efaa83f4a6f8affd478cd2d5d6ebe",
+   "note": "\"may occupy nearly […]\", the listed coasts, lakeshores, moorlands, steppes and prairies, and \"Manmade open sites […] ... often agricultural fields\" carry every part of the line with its hedges.",
+   "rests_on": [
+    "wp:Habitat/p1/s8",
+    "wp:Habitat/p2/s2",
+    "wp:Habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mainly hunts mammals, lemmings most of all: it often lives off them. Voles and mice are sometimes frequent in its food too.",
+   "key_sha256": "ed1e55e4b8c7234d034c398ff6901f8551acef98316e78b4eb0a547ad2a78ecf",
+   "note": "\"primarily a hunter […]\" and \"Sometimes ... voles and mice […]\" carry the line.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s1",
+    "wp:Prey_spectrum/p1/s2",
+    "wp:Prey_spectrum/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It commonly takes birds too: ducks, ptarmigan and northern seabirds may be regular prey. Fish, crustaceans or beetles are reported only now and then.",
+   "key_sha256": "3d446a18a6e8d6e44e6666e8f6cf8daffcd3839d1716a2fc64d74fd7d62cb68f",
+   "note": "\"Birds are commonly taken ... may regularly include ... northern seabirds, ptarmigan […]\" and \"Sometimes infrequent consumption of ... beetles, crustaceans and occasionally ... fish is reported\" carry the line.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s5",
+    "wp:Prey_spectrum/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book names Arctic hares, grouse, little auks and carrion as food too, and calls the owl an expert catcher of fish.",
+   "key_sha256": "c349bfcd6eba9eb0691d5f1c69f8056d4acbd9ab76e86ec81268ccf1c3e4eeba",
+   "note": "Saunders 1899 names \"Arctic hares\", \"Grouse\", \"Little Auks\" and says \"carrion is also eaten, and the bird is an expert catcher of fish\". The book and year match.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: about 5–11 eggs",
+   "key_sha256": "d6c73ad3b1622dd1ac00e6d27fe7fa2faf7b5150d105fca4a739409e670d3a0a",
+   "note": "The sentence says \"often from about […]\". The figure keeps \"about\" but drops \"often\", so it reads as the usual range for every clutch.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "clutch-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The most eggs on record, in extreme cases: up to 15–16 eggs",
+   "key_sha256": "7586d88eed0491fd075cb320baf26de4160e0f16786ec77ce906a03e712155ad",
+   "note": "\"with up to […]\" matches the figure, its hedge and its name.",
+   "rests_on": [
+    "wp:Eggs/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female scrapes a shallow, roundish bowl in the ground with her claws, which takes about three days. The nest usually lies on a windswept rise of open tundra.",
+   "key_sha256": "2b255fbf59cce71b44829ec8ed6ea268bf2f368c90821a605e94208c9e25f1cc",
+   "note": "\"take about three […]\" and \"usually a shallow […]\" carry the line.",
+   "rests_on": [
+    "wp:Nest_sites/p2/s4",
+    "wp:Nest_sites/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the eggs lie on bare ground or in a mere hollow scraped in the reindeer-moss, and 10 have been found together.",
+   "key_sha256": "336b43ba39536f2ad97d55bc01c7e5f7e7543916c3f3eb1394cfdfc3d7a628e3",
+   "note": "Saunders 1899: \"deposits its eggs on the bare ground or in a mere hollow scraped in the reindeer-moss\" and \"10 of which have been found together\". The book and year match.",
+   "rests_on": [
+    "nest3",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pure, glossy white, normally laid two days apart. The female alone sits on them, while her mate feeds her.",
+   "key_sha256": "f1cfa4b583ab3b346166a4e9438487ab21b1b219c4cc74e610bebd61be5db47a",
+   "note": "The grounds say \"pure, glossy white\", \"Laying intervals are […]\" and \"by female alone […]\". The line keeps each of these and the hedge \"normally\".",
+   "rests_on": [
+    "wp:Eggs/p1/s8",
+    "wp:Eggs/p2/s3",
+    "wp:Eggs/p2/s7"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally hunts from a rise, or now and then from a perch, sitting rather low and still for a long spell. It is thought to find prey usually by sight and movement.",
+   "key_sha256": "b204e426daf59fa5a7d5d5155ecdcda8ba3780ec71d8e94eb4d4acce62cbd527",
+   "note": "The grounds give \"generally use a […]\" and \"It is thought ... prey is usually […]\". The \"may\" in the source hedges only the likeness to buzzards, which the line leaves out.",
+   "rests_on": [
+    "wp:Hunting_techniques/p2/s5",
+    "wp:Hunting_techniques/p2/s7",
+    "wp:Hunting_techniques/p2/s3"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nomad, it rarely nests in the same place from one year to the next, or keeps the same mate. When prey is lacking it often does not breed at all.",
+   "key_sha256": "a03d64741b4942145d1c9f05758a191818a16f0aa5cb80ea65a3f05d73002eca",
+   "note": "The ground says \"rarely breeding at […]\". The line keeps \"rarely\" and \"often\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People near the nest usually get a mild answer, but at times they are dive-bombed with force. Run-ins with angry parents are said to be truly dangerous.",
+   "key_sha256": "8fa128f08441852d191b1cfd67aac0aafcfd6382593aae37950a98580744cc65",
+   "note": "The grounds say \"The usual response ... is mild\", \"At times, humans […]\" and \"said to be […]'\". The line keeps these with their hedges.",
+   "rests_on": [
+    "wp:Parental_behavior/p2/s2",
+    "wp:Parental_behavior/p2/s3",
+    "wp:Parental_behavior/p2/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main call is a string of rough notes, normally 2 to 6, in a rhythm like a dog’s barking. The owl is vocal largely in the breeding season only.",
+   "key_sha256": "acac6eb36ed5fcd7c0109d598ef3bc01892472cc00103c4da3c10420988b5612",
+   "note": "The grounds say \"normally contains 2–6 ... rough notes similar […]\" and \"largely only vocal […]\". The line keeps both hedges.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s3",
+    "wp:Vocalizations/p4/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives the cry as a loud and repeated krau-au.",
+   "key_sha256": "249831cbaab865cf644e15d254cef29649dee60d0119487808c938d2120bf4d6",
+   "note": "The ground is Saunders, An Illustrated Manual of British Birds, 1899, which says \"The cry is a loud and repeated krau-au.\" The line names the right kind of source and the right year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scotland is filled whole for its mainland, Russia’s part in Europe for the book’s “Russia”, its part in Asia for “Siberia”. “About this map” lists what else the book names.",
+   "key_sha256": "3251753f06741ae6d3360e486a3c74942a4ce13406f1647d1ddc21af111ed859",
+   "note": "The legend fills Scotland from \"on the mainland of Scotland\", Russia (in Europe) from \"In Russia it inhabits the tundras\" and Russia (in Asia) from \"across Siberia\". The not-drawn list names the other lands of the book: Færoes, Iceland, Franz Josef Land, Novaya Zemlya, Vaigatch, Kola, Scandinavia and Turkestan. The book's other names are seas, parts of areas already filled, or the single stray at Mardán.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It nests on Arctic tundra, in the far north of Alaska and of Northern Canada and across the far north of Europe and Siberia.",
+   "key_sha256": "d04307abb302e45d4ce2bbe016b8434713c6bc39ef6e963c482fa1e239bbea3b",
+   "note": "The ground says \"northernmost stretches of […]\". The line's \"across the far north of Europe and Siberia\" can be read as nesting all through that span, which the source does not say.",
+   "rests_on": [
+    "wp:Breeding_range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter many leave the dark Arctic for lands further south, though many quite often stay in the Arctic. Much of southern Canada has them fairly steadily in winter.",
+   "key_sha256": "bd5f016c45899c3ce0370d487e25aaf40dc9cd32449655ed243b7706924258de",
+   "note": "The grounds say \"many snowy owls […]\" and \"broadly and with […]\". The line renders these fairly.",
+   "rests_on": [
+    "wp:Regular_wintering_range/p1/s1",
+    "wp:Regular_wintering_range/p1/s3",
+    "wp:Regular_wintering_range/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some years the owls come further south than their usual range, in large numbers: an irruption. About 90% of those seen in irruption years between 1991 and 2016 whose age could be told were young.",
+   "key_sha256": "d293d2d90c6fe96da5df6da373325f239167afb290bddd7027cf2c6e4e37ac65",
+   "note": "The grounds say \"irruptions occurring further […]\", \"in large numbers\" and \"About 90% ... from 1991 to […]\". The line keeps the figure, the span and the hedge \"About\".",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Irruptive_range/p1/s2",
+    "wp:Migration/p5/s11"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The British Isles know it as a rare winter visitor, in Shetland, the Cairngorms and the Outer Hebrides. From 1967 to 1975 some bred on Fetlar, a remote Shetland island.",
+   "key_sha256": "9f67636466c6c493aed4d60ce44bef084e23c6c7d20b288a7332c609fff71a71",
+   "note": "The grounds say \"rare winter visitor […]\" and \"Between 1967 and […]\". The line keeps both.",
+   "rests_on": [
+    "wp:Breeding_range/p2/s2",
+    "wp:Breeding_range/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN moved it up to Vulnerable in 2017, for its small, fast-falling population. In Europe it is classed as Least Concern, an assessment not brought up to date since 18 December 2020.",
+   "key_sha256": "887abe2df3b8045ccfe50c67740cd9210e0535fd2613f4b43f35dcc0a49167f8",
+   "note": "The grounds say \"uplisted in 2017 […]\" because of the \"small and […]\". In Europe it is \"classed as ‘Least Concern’\" and \"hasn’t been updated […]\".",
+   "rests_on": [
+    "wp:Status/p5/s1",
+    "wp:Status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "pop-then",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The world’s snowy owls, as once estimated: over 200,000 birds",
+   "key_sha256": "65ba616dc21dac117215f27dd7e2e003da851355bfc299d9d68e53ece2bb525a",
+   "note": "The sentence says the population \"was once […]\". The figure, its hedge and its name match.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "pop-now",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "By data of the 2010s and 2020s: probably fewer than: 100,000 birds",
+   "key_sha256": "0b3f1ada1badf174ccbf9ee47140b7fccc8978cd35f7f759e123d0519ad2d3d1",
+   "note": "The sentence says \"2010s–2020 […]\". The hedge, the number and the period are kept.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The owl is declining steeply, data of the 2020s suggest. Nobody understands the causes well; probably foremost are many tangled changes in its surroundings that often go together with global warming.",
+   "key_sha256": "6351d8c0f4887d3376e6b710cb03d0bb9ba8c29bed15fc384ec3b893583c8e46",
+   "note": "The grounds say \"2020s data […]\" and \"causes are not […]\". They also say \"numerous, complex environmental […]\". The line keeps these hedges.",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been recorded where the cold went down to minus 62.5 degrees Celsius, and showed no clear discomfort.",
+   "key_sha256": "7ea7a31fbe91c658c68f03fafbb1ca71762a4859bc67ee9ab4c779743d8aab05",
+   "note": "The grounds say it was \"recorded in temperatures […]\".",
+   "rests_on": [
+    "wp:Behavior/p2/s7"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it can plunge into snow at least 20 cm deep to catch the prey underneath.",
+   "key_sha256": "4252c1e9d19c179b40620f4306b2a9b6e882fa93347572bdecabe042e2278d62",
+   "note": "The grounds say \"In winter, snowy […]\".",
+   "rests_on": [
+    "wp:Hunting_techniques/p3/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A snowy owl once landed on a steamship’s rigging more than 800 km from the nearest land: in February 1886, at the rim of the Grand Banks off Newfoundland.",
+   "key_sha256": "27d3c357599ca29038f152be24912b4ca5801f5207eee9799c113bd8178d2af0",
+   "note": "The grounds say \"In February 1886 […] ... from the nearest land\".",
+   "rests_on": [
+    "wp:Regular_wintering_range/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells of a flock that perched on a ship’s spars and rode from Labrador half way to Ireland.",
+   "key_sha256": "8318220c0083dff747b4f735c0e56749c0a810f685f4f0c55db864d7637f7c98",
+   "note": "The grounds say \"a flock, perched on the spars of a vessel, has voyaged from Labrador half way to Ireland\". The source is Saunders, An Illustrated Manual of British Birds, 1899, so the book and year are right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it the polar, the Arctic or the white owl.",
+   "key_sha256": "b6956127b349f07056cb4e0f83818a27603f5bcde151f537eee37e9c26bc82fa",
+   "note": "The grounds say \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it Nyctea scandiaca. As late as the 21st century it was counted as the single member of that genus; DNA then showed it to be very close kin of the horned owls, genus Bubo.",
+   "key_sha256": "54a6f05077b0078793c895c221dd61970d02e7f406c29ab2bc407edd4d92d889",
+   "note": "The book's heading is \"Nýctea scándiaca (Linnæus)\", 1899. Wikipedia's \"Into the 21 […]\" and \"mtDNA cytochrome b […]\" carry the line, which does not claim the genus question is settled.",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "On both counts the females reach the higher figures.",
+   "key_sha256": "a57ffca31f5a00a8000e7ce4f7c47f319d0ca9fab0d90b9b1cfcf90551b1b823",
+   "note": "For length, females reach 71 cm against the males' 64 cm. For wingspan, females reach 183 cm (\"reportedly\", kept on the page as \"as reported\") against the males' 165.6 cm.",
+   "rests_on": [
+    "wp:Size/p3/s1",
+    "wp:Size/p3/s3",
+    "wp:Size/p3/s2",
+    "wp:Size/p4/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 995 males and 1,189 females, weighed where they winter in North America.",
+   "key_sha256": "f021e9d33f1c07ee925d8126605ee2121973b58318646ac33973dfde772da592",
+   "note": "The sentence gives \"a massive pooled […]\" with 995 males and 1,189 females, so the counts and place match.",
+   "rests_on": [
+    "wp:Size/p4/s6",
+    "wp:Size/p4/s6"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”, a word of an 1899 book; “waterfowl” is Wikipedia’s word.",
+   "key_sha256": "0c7891a42906f4e3d23694b940d371006288f615f69a1cc39b747804426e1649",
+   "note": "\"rodents\" stands in the 1899 book's \"lemmings and other rodents\", and \"waterfowl\" in Wikipedia's \"large waterfowl like king ... and common eider\". The rat picture is held as a stand-in for \"rodents\".",
+   "rests_on": [
+    "food2",
+    "wp:Summer_diet/p7/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “To the Færoes and Iceland the Snowy Owl is only a straggler”, and the map does not draw it: the book calls it only a straggler there.",
+   "key_sha256": "108344f1581fb6ee9af745af9d39633a9f1ee70763511b4816d92c44659e5109",
+   "note": "The book says \"To the Færoes and Iceland the Snowy Owl is only a straggler\", so not drawing it matches the book's words.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Franz Josef Land, Novaya Zemlya, Vaigatch, and the Kola Peninsula”, and the map does not draw it: islands of the Arctic and a peninsula, which the book lists after Spitsbergen.",
+   "key_sha256": "c6210e01004543369fdb045d7047ba889fffeecd6d934c2c3a705fdb762afb9a",
+   "note": "The book does list these \"from Spitsbergen, Franz Josef Land, Novaya Zemlya, Vaigatch, and the Kola Peninsula\". But nothing in the grounds says the first three are islands of the Arctic or the last a peninsula beyond its name, so that gloss rests on outside knowledge.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the fells of Scandinavia”, and the map does not draw it: the book names the fells of a wide region here, and no single land in it.",
+   "key_sha256": "cff9c6d0528ebf50afe65167e919d4e1678194141cc6c205a8269d457b294bab",
+   "note": "The words \"on the fells of Scandinavia\" name a region and no single land, as the note says.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “in winter it regularly visits Turkestan”, and the map does not draw it: the book names a wide region of Asia by an old name here, and no single land in it.",
+   "key_sha256": "8e13b417c115cd07b851d36ae2b75c44a1c0d07ec65924358b06a277af2f2b20",
+   "note": "The book says \"in winter it regularly visits Turkestan\" within a sentence on Asia. That it is \"a wide region\" known \"by an old name\" is not shown by the grounds.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Alaska, Canada and Greenland, which sentences of Wikipedia’s add. Siberia keeps the book’s “Lives”, though the first line below has the owl nesting in its far north. Scotland is filled for the book’s words; the small line below knows the owl in the British Isles only as a rare winter visitor today.",
+   "key_sha256": "83257ed3bb358791370137766ff852e2dbdd743224eb1673cdbd73931502b921",
+   "note": "The map's Alaska, Northern Canada, Canada and Greenland fills rest on Wikipedia sentences, and the others rest on the 1899 book. The page line \"far north of Europe and Siberia\" comes from \"Euro-Siberian region\", Scotland rests on \"mainland of Scotland, is by no means unusual\", and Wikipedia gives the British Isles status as \"a rare winter visitor\".",
+   "rests_on": [
+    "nest1",
+    "range6",
+    "range4",
+    "range4",
+    "range1",
+    "wp:Breeding_range/p1/s4",
+    "wp:Regular_wintering_range/p2/s2",
+    "wp:Breeding_range/p1/s4",
+    "wp:Regular_wintering_range/p1/s1",
+    "wp:Regular_wintering_range/p1/s3",
+    "wp:Regular_wintering_range/p2/s2",
+    "wp:Breeding_range/p2/s2",
+    "wp:Breeding_range/p2/s1",
+    "wp:Breeding_range/p2/s5"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Russia it inhabits the tundras, nesting”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b91a6b43eb392474c0aa70e211f7d7e0daeac30a36e39f1bd2a4fee645696a99",
+   "note": "The book's \"In Russia it inhabits the tundras, nesting down to the Governments of St. Petersburg, Livonia, and even Orenburg\" names Russia and says the bird nests there, which carries \"Breeds\". The book means only the tundra part, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is found across Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3f0ec1ca3bf4976b5b7a80a8bb43f599c2398ebc6fbde398232170bd700c322c",
+   "note": "\"In Asia, it is found across Siberia to Kamchatka\" says the bird is found there. In 1899 'Siberia' was the usual name for Asian Russia, and the words reach to Kamchatka. Under the rule, a part fills the whole area.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Svalbard” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “is only absent for a few months in winter from Spitsbergen”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f150786aa2eaa7a118a06af8c2796d25d7ad05c818a2feafbc7089375924c2cf",
+   "note": "\"only absent for a few months in winter from Spitsbergen\" means the bird is there for most of the year, which carries 'Lives'. Spitsbergen is the older name for Svalbard.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jan Mayen” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “it is resident on Jan Mayen”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "99dea7bed5586f6152d34e5c71f251359b804a0a006c704b14b8ea87ad0d506f",
+   "note": "\"it is resident on Jan Mayen\" says it stays the whole year, which carries 'All year'.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “on the mainland of Scotland, is by no means unusual”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "26bd9d8ce64e31e13ab8c075dc321a85dd588b53da101fc17e4ffa9f5184a47f",
+   "note": "\"its occurrence ... on the mainland of Scotland, is by no means unusual\" speaks of occasional occurrences, in a passage about cold-season visits. It is unclear whether this is more than straggling, so it may not carry 'Lives'. Shetland and Orkney, where it is an \"almost annual visitor in the cold season\", lie in Scotland but are named only as winter visits.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Alaska” and “Northern Canada (Canada)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska, Northern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4b7e9c573b49527ad9101c99d923d11f85cb73f6a6887ad7cdb43557c2020118",
+   "note": "\"Snowy owls nest […]\" carries 'Breeds' for both areas. Under the ruling, a part fills the whole.",
+   "rests_on": [
+    "wp:Breeding_range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b0e619629d050cb92f6d22997307aecc30ce6b25b43a95b9cad4911ef394a8a8",
+   "note": "\"do so broadly […]\" carries 'Winters'. Under the ruling, a part fills Canada whole.",
+   "rests_on": [
+    "wp:Regular_wintering_range/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Greenland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d44653055d259384eb832317325868e1595e6ebdd9e4c27f2a2da73850ce70c5",
+   "note": "\"They range in […])\" says the bird lives there. Under the ruling, a part fills Greenland whole.",
+   "rests_on": [
+    "wp:Breeding_range/p2/s5"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e17c8bf6421b62ea5bd1e930f169c7362f1f2c8b23d1c6436d091ff8f4e0c8fe",
+   "note": "The sentence speaks of the Swedish Species Information Centre's national Red List for Sweden, which is not an IUCN Red List status.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e824dbf5a13789144c2883e630bb1a723f87bb961fa2ab798996f16166a49ae1",
+   "note": "The sentence gives only an IUCN population estimate (\"roughly 200,000–290,000 individuals\") and states no Red List status or year.",
+   "rests_on": [
+    "wp:Status/p4/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4b1f79081295067e2bf04e4aff524b9f1e0169c4f9380d56447605ddc2b7fe65",
+   "note": "\"listed in Appendix […] ... CITES\" is a trade listing, not an IUCN Red List status.",
+   "rests_on": [
+    "wp:Status/p5/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white owl",
+   "key_sha256": "f93560193e77fc8b79cc08686b18cf9cc02ef33f91af9d0efcbe22b1b089f997",
+   "note": "The source says it is \"the […]\", which carries the title \"The white owl\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b2a4b4561daf9d244ed7b1801046fda951c3b513e323761ff7162d621d8cdbbd",
+   "note": "What stands under the title is lengths, wingspans, masses and plumage details: eyes \"bright yellow\", claws \"black\", toe feathers. That is size and look.",
+   "rests_on": [
+    "wp:Size/p3/s1",
+    "wp:Size/p3/s3",
+    "wp:Size/p3/s2",
+    "wp:Size/p4/s1",
+    "wp:Size/p4/s6",
+    "wp:Size/p4/s6",
+    "wp:Description/p1/s6",
+    "wp:Description/p6/s1",
+    "wp:Description/p6/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often, Wikipedia’s article says.",
+   "key_sha256": "0d56d50d9fd7708778f26304b8f8dd15427c876a23cebf212d1ec6cc2b78db5b",
+   "note": "The source says the clutch is \"often from about […]\", so the hedge \"Often\" is the article's own.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "147fba9b587e1bd719174b4bf7fe2264d0badbd4294b9cd6a20d1a396be1bf11",
+   "note": "What stands under it is hunting style, nomadic breeding, nest defence and calls, all behaviour or voice.",
+   "rests_on": [
+    "wp:Hunting_techniques/p2/s5",
+    "wp:Hunting_techniques/p2/s7",
+    "wp:Hunting_techniques/p2/s3",
+    "wp:lead/p3/s1",
+    "wp:Parental_behavior/p2/s2",
+    "wp:Parental_behavior/p2/s3",
+    "wp:Parental_behavior/p2/s4",
+    "wp:Vocalizations/p1/s3",
+    "wp:Vocalizations/p4/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "span-m",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male’s wings, spread, may range: 116–165.6 cm",
+   "key_sha256": "72879a1c5871cf17886b8cd6ce5f5543713ea69035ac6d83bb9eb08c6fecc2fe",
+   "note": "The sentence reads \"males may range […]\" in wingspan. The line keeps the number, the unit, the span and the hedge \"may\".",
+   "rests_on": [
+    "wp:Size/p3/s2"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "995 males wintering in North America, on average: 1,636 g",
+   "key_sha256": "c776595280f175b1e13d47e83b7e03dda3ee4c7b9ee195b188c215eb68f3ae7a",
+   "note": "\"a massive pooled […]\". The count, the place, the season and the mean all match.",
+   "rests_on": [
+    "wp:Size/p4/s6"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "1,189 females wintering in North America, on average: 2,109 g",
+   "key_sha256": "be5a09441acd638d7f81f4f00ac99d8756e9d77461a8e2f3a6b05fa6dee31e8e",
+   "note": "\"1,189 females were […]\" in the same wintering dataset in North America. The count, the mean and the unit all match.",
+   "rests_on": [
+    "wp:Size/p4/s6"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Russia’s part in Europe is filled whole for the book’s “Russia”, its part in Asia for “Siberia”. “About this map” lists places that the book names and the map does not draw.",
+   "key_sha256": "2a150b322d0b34718437a60b9de42b394e571dca868a4e6e570430a65163dedb",
+   "note": "The legend fills Russia (in Europe) as Breeds for the book's \"In Russia it inhabits the tundras, nesting\" and Russia (in Asia) as Lives for \"it is found across Siberia\". The map also lists the places named in the book that it does not draw, as the line says.",
+   "rests_on": [
+    "nest1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It nests on Arctic tundra, in the northernmost parts of Northern Canada, of Alaska and of the Euro-Siberian region.",
+   "key_sha256": "6a7a44f89b5e3d3fdcf3c66f0c6b7412351ae045434fc7b8284c88cf3dd568ab",
+   "note": "\"Snowy owls nest […].\" The line only changes the order of the places.",
+   "rests_on": [
+    "wp:Breeding_range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "On both counts the females reach the higher figures.",
+   "key_sha256": "cc5fcf24c7e94c886a7de342a479548db4cbab7dac9e83bfb2dfe73253901120",
+   "note": "For length, females run 54–71 cm against males' 52.5–64 cm. For wingspan, females run 146–183 cm against males' 116–165.6 cm, so females reach the higher figures on both counts.",
+   "rests_on": [
+    "wp:Size/p3/s1",
+    "wp:Size/p3/s3",
+    "wp:Size/p3/s2",
+    "wp:Size/p4/s1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "From 995 males and 1,189 females, weighed where they winter in North America.",
+   "key_sha256": "9ee4d21658ba4d811484de84c01e4e5b3a95363121c8471d88d3b0b8fa7824d1",
+   "note": "\"a massive pooled […] ... while 1,189 females\". The counts and the wintering sites in […] are as the line gives them.",
+   "rests_on": [
+    "wp:Size/p4/s6",
+    "wp:Size/p4/s6"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “to which, as well as to the Orkneys, it is now known to be an almost annual visitor in the cold season, especially after northerly gales; while its occurrence in the Outer and the Inner Hebrides, as well as on the mainland of Scotland, is by no means unusual”, and the map does not draw it: the book speaks of visits in the cold season and of occurrences there, no more.",
+   "key_sha256": "78b9cbca313abe29572bd2941ab44fbcfeac5b0f1ed7b406b6cf371822d5b790",
+   "note": "The book calls it \"an almost annual visitor in the cold season\" to Shetland and the Orkneys, and says its occurrence in the Hebrides and on the mainland of Scotland \"is by no means unusual\". The note's summary, visits in the cold season and occurrences, claims no more than that.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Alaska, Canada and Greenland, which sentences of Wikipedia’s add. Siberia keeps the book’s “Lives”, though the first line below has the owl nesting in the northernmost parts of the Euro-Siberian region. The British Isles, where the small line below has a rare winter visitor, are not filled.",
+   "key_sha256": "457b94937547a60da11fbf55f91828bceb07122a0be1877a5f17fa4883f17c92",
+   "note": "The map fills Russia, Svalbard and Jan Mayen from the 1899 book, and Alaska, Canada and Greenland from Wikipedia's sentences; Siberia stays \"Lives\" against the line that has it nesting in the northernmost parts of the Euro-Siberian region. The British Isles, called \"a rare winter visitor\" in the line below, are not filled; leaving out the Fetlar breeding is no fault.",
+   "rests_on": [
+    "nest1",
+    "range6",
+    "range4",
+    "range4",
+    "wp:Breeding_range/p1/s4",
+    "wp:Regular_wintering_range/p2/s2",
+    "wp:Breeding_range/p1/s4",
+    "wp:Regular_wintering_range/p1/s1",
+    "wp:Regular_wintering_range/p1/s3",
+    "wp:Regular_wintering_range/p2/s2",
+    "wp:Breeding_range/p2/s2",
+    "wp:Breeding_range/p2/s1",
+    "wp:Breeding_range/p2/s5"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "7f2d9f1390b6d3094333dd5cf57e94939dc1359514e72927113a2cd319336302",
+   "note": "The label stands over \"often from about […]\", taken from \"lays a very […]\". The label claims no more than that the figure is a number of eggs in a clutch.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Alaska, Canada and Greenland, which sentences of Wikipedia’s add. Each of these is filled whole, though its sentence says less: the far north of Alaska and of Northern Canada for nesting, the south of Canada for the winter, the north of Greenland. Siberia keeps the book’s “Lives”, though the first line below has the owl nesting in the northernmost parts of the Euro-Siberian region. The British Isles, where the small line below has a rare winter visitor, are not filled.",
+   "key_sha256": "7ec69fe8ee26ce470efc78ab5b064085a35ed2a2b09de55358c9c40f9eabd0e9",
+   "note": "The map fills Alaska and Northern Canada as Breeds, Canada as Winters and Greenland as Lives; the Wikipedia sentences behind them are narrower ('northernmost stretches of […]', 'much of southern Canada', 'northern Greenland (mostly […])'), as the note says. Russia (in Asia) stays 'Lives' from the 1899 book ('found across Siberia'), and no British area is filled, which fits 'a rare winter visitor'.",
+   "rests_on": [
+    "nest1",
+    "range6",
+    "range4",
+    "range4",
+    "wp:Breeding_range/p1/s4",
+    "wp:Regular_wintering_range/p2/s2",
+    "wp:Breeding_range/p1/s4",
+    "wp:Regular_wintering_range/p1/s1",
+    "wp:Regular_wintering_range/p1/s3",
+    "wp:Regular_wintering_range/p2/s2",
+    "wp:Breeding_range/p2/s2",
+    "wp:Breeding_range/p2/s1",
+    "wp:Breeding_range/p2/s5"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "which",
+   "kind": "say",
+   "round": "911",
+   "verdict": "true",
+   "line": "Russia’s part in Europe is filled whole for the book’s “Russia”, its part in Asia for “Siberia”. For “Scandinavia” Norway’s main part and Sweden are filled, each whole, though the book speaks of the fells there. “About this map” lists places that the book names and the map does not draw.",
+   "key_sha256": "0ec312b0a073eec579e5a69a958c34100eb745e82e6f41360612cef192015ed6",
+   "note": "The legend fills Russia (in Europe) for \"In Russia it inhabits the tundras, nesting\", Russia (in Asia) for \"it is found across Siberia\", and Norway (main part) and Sweden for \"on the fells of Scandinavia\". The map's text lists \"Named in the book, not drawn\" places (Færoes, Iceland, Orkneys, Hebrides, Scotland), though the heading \"About this map\" itself is not shown in the grounds.",
+   "rests_on": [
+    "nest1",
+    "range6",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "911",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Alaska, Canada and Greenland, which sentences of Wikipedia’s add. Each of these is filled whole, though its sentence says less: the far north of Alaska and of Northern Canada for nesting, the south of Canada for the winter, the north of Greenland. Siberia keeps the book’s “Lives”, though the first line below has the owl nesting in the northernmost parts of the Euro-Siberian region. The British Isles, where the small line below has a rare winter visitor, are not filled.",
+   "key_sha256": "7d7a835b9d936518a5b3182f45758941bb9c1bed112e17c896b8eda212f0f41e",
+   "note": "The legend gives only Alaska, Northern Canada, Canada and Greenland from Wikipedia's words, and the sentences say \"northernmost stretches of […]\", \"much of southern Canada\" and \"northern Greenland\". The page line says \"It nests ... in the northernmost parts of ... the Euro-Siberian region\" and the British Isles are \"a rare winter visitor\"; the map's lists do not fill them.",
+   "rests_on": [
+    "nest1",
+    "range6",
+    "range4",
+    "range4",
+    "food1",
+    "wp:Breeding_range/p1/s4",
+    "wp:Regular_wintering_range/p2/s2",
+    "wp:Breeding_range/p1/s4",
+    "wp:Regular_wintering_range/p1/s1",
+    "wp:Regular_wintering_range/p1/s3",
+    "wp:Regular_wintering_range/p2/s2",
+    "wp:Breeding_range/p2/s2",
+    "wp:Breeding_range/p2/s1",
+    "wp:Breeding_range/p2/s5"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "911",
+   "verdict": "doubt",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “on the fells of Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "caa6bbff9c88f4572cd215c732adbc162a6d72f07461a3ba63308581fe8cd7c7",
+   "note": "The book does say the bird is there (\"on the fells of Scandinavia it follows the lemmings\"). But \"Scandinavia\" is a wider region taking in Sweden as well, not Norway's own, older or shorter name, so it is unclear the rule's naming test is met; the book also speaks only of the fells.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Bubo scandiacus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "911",
+   "verdict": "doubt",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “on the fells of Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "32e07ade419d7b7a132f9ad1368642ef15c46528f3c7414e9c79cce6ecbee6ea",
+   "note": "The book does say the bird is there (\"on the fells of Scandinavia it follows the lemmings\"). But \"Scandinavia\" is a region spanning Norway and Sweden, not a name meaning Sweden itself, so the naming test is doubtful; the words also cover only the fells, a part of Sweden.",
+   "rests_on": [
+    "food1"
+   ]
+  }
+ ]
+}

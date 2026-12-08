@@ -1,0 +1,48 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: 'O. alpes′tris. (Lat. alpestris, alpine. Figs. 339, 340.) HORNED LARK. SHORE LARK.' The vernacular names are in capitals and small capitals (type style). The stress mark after 'alpes' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe at the same place. The points after 'O' and after 'Figs' and '340' are faint but present.",
+   "words": "O. alpes'tris. (Lat. alpestris, alpine. Figs. 339, 340.) Horned Lark. Shore Lark."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "The male sign stands after 'Length of'; decimal points on the baseline; ranges joined by a short dash.",
+   "words": "Length of ♂ 7.00–7.50; extent 13.00–14.00"
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'fre-quently' is divided at the line end. The print has a dash, not a multiplication sign, in '0.95-0.70', as the words have.",
+   "words": "Nesting of this species, or some of its subspecies, begins very early in April, or even in March, sometimes before the snow is gone, and frequently other broods are reared through the summer; nest of grasses, etc., sunken in the ground; eggs 3–5, 0.90–1.05 × 0.60–0.75, usually about 0.95–0.70, very variable in tone, but always profusely and heavily marked with brownish-gray or dark stone-gray upon a grayish or greenish-white ground; in some cases the whole surface nearly uniform."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'Hemi-sphere', 'abun-dantly' and 'Green-land' are divided at line ends; the apostrophe in 'Hudson's' is a curly one in print as in the words. The text runs beside an engraving on its last four lines.",
+   "words": "Northern Hemisphere at large; the typical form, identical with alpestris of Europe, etc., breeds beyond the U. S. in easterly parts of British America, as the region about Hudson’s Bay, and abundantly in Labrador; also Greenland; common in flocks in the E. U. S. in winter S. to the Carolinas and Illinois, or about lat. 35°"
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The mark after 'distinct' is small and faint; it looks like a comma with a very short tail and could be taken for a full stop. Read as a comma, not certain.",
+   "words": "A large, distinct, shield-shaped black area on breast."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "Curly double quotation marks around 'horn,' in print as in the words (a space follows the opening mark in print); the comma stands inside the closing mark.",
+   "words": "bar across front of vertex, thence extended along sides of crown, and produced into a tuft or “horn,” black"
+  },
+  "cap340-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "nat. size. (Ad. nat. del. E. C.)",
+     "picture_has": "nat. [the first line ends here at the right edge of the cut-out] / nat. del. E. C.)",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The cut-out shows only the left part of the two caption lines: 'FIG. 340. — Shore Lark, nat.' and 'nat. del. E. C.)'. The words 'size. (Ad.' are not in the picture, so they could not be compared. What is there agrees with the words ('FIG.' is in capitals and small capitals, type style; the point after 'FIG' is faint).",
+   "words": "Fig. 340. — Shore Lark, nat. size. (Ad. nat. del. E. C.)",
+   "then": "the cut-out given to the second reading missed words of the caption; the caption was taken out of the bird's passages and stands on no page"
+  }
+ }
+}

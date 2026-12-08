@@ -1,0 +1,961 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This cuckoo is a traveller. It breeds in New Zealand and nowhere else, and is there for spring and summer; the winter it passes on islands of the Pacific.",
+   "key_sha256": "a501e900a16383ff0d1ef255fbb62727d07df395fc5f6bfc7a39c8b8af7abdd3",
+   "note": "Grounds: 'a migratory bird […].' The line carries all of this and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "oneway",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One way, on average: about 2,500–3,500 km",
+   "key_sha256": "9bbbdb92ac2284c96c47add35816ec2044f010c70296b16f745b52f8a2e5af2d",
+   "note": "Grounds: 'average one-way journey … is around 2500 […]'. The span, unit and hedge ('about' for 'around') match, and so does the name 'One way, on average'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "winterwide",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Winter range, end to end: nearly 11,000 km",
+   "key_sha256": "77d340d57cc441b11eeff827bea7839d4f6e3a93e4b708c76ee4dbb5ea03d64f",
+   "note": "Grounds: 'spread of its […]'. 'Nearly' keeps 'almost', and 'end to end' fits the stretch from Palau to Pitcairn.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book on New Zealand’s birds calls it a native of the warm South Pacific islands, a summer visitor that breeds in the country.",
+   "key_sha256": "df62a8d2086dc4898f475d0bde7594fdb926b87049c90150f7e8f6350e709332",
+   "note": "Buller's A History of the Birds of New Zealand, 1873, says 'a native of the warm islands of the South Pacific, visits our country in the summer and breeds with us'. The source kind, the year and the content all match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Māori believed that planting time for kūmara (sweet potato) had come when the cuckoos arrived, and harvest time when they left.",
+   "key_sha256": "63474ca610ccd4ceac26f9da31d58796af5dca46bbec74e25dbfd4d8f9c3f79e",
+   "note": "Grounds: 'arrival of long […].' The line matches.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 40–42 cm",
+   "key_sha256": "8e7f8b441ee16a1a3627531622e2a2c99a25c87ae940aa6de40ab0e3b45872c8",
+   "note": "Grounds: 'approximately 40–42 […]'. 'About' keeps 'approximately', and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: about 47–52 cm",
+   "key_sha256": "8ddcf9668957b0dd79f698c5141cf8173439e2c88fabeb33af32345e107b2ab7",
+   "note": "Grounds: 'a wingspan of […]'. The figure is the wingspan, with the same hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 120 g",
+   "key_sha256": "49d39c3f4530ef91fe10a5e2981217931bd8e51ca196aaa473323665618bdf4f",
+   "note": "Grounds: 'weighs about 120 grams'. The number, unit and hedge match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings are pointed and broad, and its long tail has a softly rounded tip. The beak is stout and short, with a slight hook at the tip.",
+   "key_sha256": "a18c70bd35e2866eefe380b69b9835a8d8b8019a1d4eb43d4e5f3bda99989719",
+   "note": "Grounds: 'broad pointed wings […]' and 'beak is short […]'. The line restates these faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "tail",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long is the tail? An 1873 book measured 9·75 inches of tail on a bird 16·5 inches long: more than half of it.",
+   "key_sha256": "ae84b27bcb4a02d22f44dfe837726765c5301d0d4369f0fdaefd9b2cefdcfaf9",
+   "note": "Buller's 1873 book gives 'Total length 16·5 inches … tail 9·75'. Since 9.75 is more than half of 16.5 (8.25), 'more than half' is carried, and the source kind and year are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, it is brown with brown bars; below, white with dark streaks. Males and females have similar features.",
+   "key_sha256": "3b7a0f596c06119bdc692056ab18e7dc9450abb0550466194f7bed1ad75d3364",
+   "note": "The grounds say 'brown barring to […]' and 'Both males and […].' The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand its main home is native forest, and there above all the canopy.",
+   "key_sha256": "87341970efb45f5d174512b23afed238fd1a61baef5ed6e8936504bac844d805",
+   "note": "'live mainly in […]' is kept as 'main home' and 'above all the canopy'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pine plantations, scrub, farmed land and gardens in the suburbs are homes too.",
+   "key_sha256": "21f5af482c94626ee4e62a04a64cc542de2e558dd62eddabcb71787f837eda58",
+   "note": "The ground's 'exotic pine plantations […]' is rendered plainly. Dropping 'exotic' is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes forest best, on the mainland and on islands near the shore or farther out. In mountains it is more often on ridges with plants on them than in valleys.",
+   "key_sha256": "e63b3fe998398c3bcf435a29cdfb2f257ff20bd3abf66e77e94c3a0984c9d7bd",
+   "note": "'prefers to live […]' and 'more often on […]' are carried. Leaving out 'from sea level' is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its homes on the islands of the Pacific are coconut plantations, gardens and forest of the lowlands.",
+   "key_sha256": "dcce571336139d0f5a661f8485d1aea5a9e15738f2e58b8d8320be8faf40fb34",
+   "note": "'In the Pacific […]' matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are most of what it eats. An 1873 book names lizards and large insects as its main diet.",
+   "key_sha256": "b3380d056f91afef6d45eaed0795f813337274c9c4a821935ad7d5baeb2aff7e",
+   "note": "'mostly eats insects' is kept as 'most of what it eats'. Buller's 1873 book says 'Lizards and large insects form its principal diet', which the line names correctly.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other birds are on its list too: their eggs and nestlings, and grown birds up to the size of sparrows, thrushes and New Zealand bellbirds. So are lizards. Now and then it eats seeds and fruit.",
+   "key_sha256": "050c41491583f9aa8d5cdd43e5c663ec4c8b58266ae1d36e2c14f9f14ea24864",
+   "note": "'adult birds as […]' is carried, as is 'occasionally eats fruit […]' as 'now and then'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1873 writer cut cuckoos open and found plenty of remains in their stomachs: a large night beetle, the stinking bug Kekereru, the large bush cicada, spiders and caterpillars.",
+   "key_sha256": "f0942d904a6caaf8446f9b103ebbe35bbda425c4e07caa14670b88a2845f0d6b",
+   "note": "'I have found their remains in abundance in the stomachs of specimens I have dissected' supports the line. The listed items are among Buller's 1873 list; Deinacridae and Phasmidae are only left out.",
+   "rests_on": [
+    "insects"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This cuckoo builds no nest of its own, and it does not bring up its young.",
+   "key_sha256": "cc5f2b39778c0a501a6ad6da80931cedfa672fa803ae9539b87140ef9b5bf128",
+   "note": "'Cuckoos do not […].' The article uses 'the cuckoos' for this species elsewhere, so 'This cuckoo' is carried.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name for such a bird is brood parasite: the eggs go into nests of other kinds of birds, and those birds raise the chicks.",
+   "key_sha256": "76c49032bcf704a41d48ecfc274d9f8399b41504f310ee8bf732be7540eb3246",
+   "note": "'It is a […]' matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "hosts",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article names the hosts: mostly whiteheads on the North Island, and brown creepers and yellowheads on the South Island.",
+   "key_sha256": "b301a275274ec392656d49eef53f4522ad8ac5712d9bed1efbf808a2a1c683d2",
+   "note": "The source says the eggs go to \"Mohoua species mostly – whiteheads … in the North […] … and brown creepers … in the South Island\". The line keeps the hedge \"mostly\" over the whole list.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "hosts2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also lays in the nests of robins and tomtits, and one case is reported of it laying in the nest of a New Zealand fantail.",
+   "key_sha256": "cdbb6b14ed59d4ce6de381d6a1a58adfdced741b61f595aac58bf1e39032327c",
+   "note": "The line matches \"also lay in […] …, tomtits …, and one reported […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "bookhost",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an 1873 book the Grey Warbler brings up the young cuckoos. The book adds that very little was known then of how this cuckoo breeds.",
+   "key_sha256": "f85b5ee72db1675d39d3f9c8bb2f15a72556385ffe9dbd8e0229deedd33af9ab",
+   "note": "Buller 1873 says \"the task of rearing its young is entrusted to the Grey Warbler\" and \"Very little is at present known of the breeding-habits of this species\". The book and year are right.",
+   "rests_on": [
+    "voice1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "hatch",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cuckoo’s eggs hatch first, before the host’s own. Then the young cuckoos throw the host’s eggs out.",
+   "key_sha256": "ac80280db95f63f999d6706aa8c8c6ef944061d9d2ffa4dab44855a32332512e",
+   "note": "The line matches \"The eggs hatch […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People sometimes call it the “screamer”. Its sound is a shrill whistle, intense and loud.",
+   "key_sha256": "19521ada65ba6faa74683cbb0dcc235a5461eac40ca4e90f540cae316056c031",
+   "note": "The line matches \"a loud and […]'\", and keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: its long, shrill cry at night is generally the first sign that it has arrived in the country.",
+   "key_sha256": "e8b51c2a165ad887d288dae0089dbf099d0906d4c524c4a7a210ecbf6ecc25cd",
+   "note": "The line keeps the hedge in \"its long, shrill cry at night is generally the first intimation we get that it has arrived in the land\" (Buller 1873).",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "night1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food mainly at night. It does so in shrubs or in the tops of trees, and hardly ever on the ground.",
+   "key_sha256": "2104a61321a5522233a33bc343cf3720a65fcb663772fbef46527e9100f0e0cb",
+   "note": "The line matches \"Foraging is mainly […]\" and \"hardly ever forage […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "day1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: in the cool early morning it goes to low bushes and underwood. Once the sun is up it hides in the top branches of a kahikatea or another tall tree till sunset.",
+   "key_sha256": "6bf2e3b425b97d290bbbb184979630dd04f7f5734a105c79b5de8c57e7106286",
+   "note": "The line matches \"during the cool hours of the morning … resorts to the low underwood and brushes\" and \"as soon as the sun is up … top branches of a kahikatea or other lofty tree, where he remains closely concealed till sunset\".",
+   "rests_on": [
+    "voice4",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "tui",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says the Tui never leaves it in peace: when a cuckoo shows itself, the Tui chases it from tree to tree and right out of the woods.",
+   "key_sha256": "79ab9b541ab36b8ab9f5b0cd47727de9d150992f1db1d2dacc408ae7ea5dd3da",
+   "note": "The line matches \"an object of constant persecution to the Tui\" and \"The instant one of these birds shows itself, the Tui commences its pursuit, chasing it from tree to tree, and fairly driving it out of the woods\".",
+   "rests_on": [
+    "nest1",
+    "chase"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand is filled whole. Tonga is filled for the book’s “Friendly” islands, an older name of it. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "42c08679c2b9f4605e6b3015e7c7792ca4a204f43a5eecfe701dedab7b76659a",
+   "note": "The legend fills New Zealand under Breeds and Tonga under the book's \"Friendly … groups of islands\". The map's text lists as not drawn \"the Society; the Marquesas; … Australia or Tasmania\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand is the one land where it breeds; Wikidata lists the bird as endemic to it. It comes in early October, and February or March is when it leaves, sometimes April, and now and then later still.",
+   "key_sha256": "9347522680317fce0984dd179693bf6dec063295da2f5cae504ef12ddd5127a7",
+   "note": "Grounds: \"breeds only in […]\" and Wikidata \"endemic to: New Zealand\". The line keeps the times and their hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wd:P183"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has it arriving about the second week of October and gone by the end of February.",
+   "key_sha256": "7c3b414a9d4a2829c19ddaa74e58c1e642805d79c172ff7c03c3269fc9520726",
+   "note": "Buller 1873: \"begins to arrive about the second week in October\" and \"disappearing altogether by the end of February\". The line keeps the hedge \"about\".",
+   "rests_on": [
+    "arrive",
+    "plentiful"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its winter islands are spread over the whole width of the southern Pacific: Palau lies at the western end, Pitcairn Island at the other.",
+   "key_sha256": "dc190d8046acc2111b8927a958f4284450cfc7020417470c7888c2cb0eab8bdb",
+   "note": "Grounds: \"islands right across […]\" and \"from Palau in […]\". Leaving out the 11,000 km figure is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s5"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three groups of subtropical islands lie part of the way to the tropical Pacific: the Lord Howe group, the Norfolk group and the Kermadecs. There it is found all year.",
+   "key_sha256": "5a761e2ab22f54f2b5adeefdcb610f344c58ca343914565b1049a43e5f012d74",
+   "note": "Grounds: \"found year-round […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand the bird is a species at risk; it is very uncommon.",
+   "key_sha256": "8e4b773f220601c9e24d5f8277d563238dd30bff823c51a53d33737a312b92d6",
+   "note": "Grounds: \"an at risk […]\".",
+   "rests_on": [
+    "wp:Predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rats and stoats are among the animals that prey on it.",
+   "key_sha256": "0cdf8a6d2232eee2b0b9462f5c9ec1f03c308dde1added4d8bd7d56d4cf745af",
+   "note": "Grounds: \"Predators include rats […]\". \"Among\" keeps the \"include\".",
+   "rests_on": [
+    "wp:Predators/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1873 a book called it comparatively common in the southern part of the North Island and all through the wooded parts of the South Island.",
+   "key_sha256": "92aa99401abf8f754dca533401555ff6fc29594ac04c9d64bbfc135e3785867a",
+   "note": "Buller 1873: \"In the southern portion of the North Island, and throughout the wooded parts of the South Island, it is comparatively common\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Māori have Polynesian ancestors, and the routes this cuckoo flies in spring almost certainly helped to guide them to New Zealand.",
+   "key_sha256": "1a6b99e9b077a706a3501f09d8de73eeac016a674785a4991eae0bdbbf78db5f",
+   "note": "Grounds: \"would almost certainly […]\", \"In spring\". The line keeps the hedge \"almost certainly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s7"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young cuckoo can copy the calls of the chicks of its host.",
+   "key_sha256": "5a18113402b58b3656334171644ae52110c8c1935b8ef8c411a712f6e4d4eda2",
+   "note": "Grounds: \"chicks are able […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To the writer of an 1873 book the cuckoo seemed a sort of natural ventriloquist: its cry, made a few yards from the listener, sounds as if it came from far away, so the bird is not easy to find.",
+   "key_sha256": "913413b32267dd0198dcb6e530d36f5d4744d777d732d623f62073049ccae4af",
+   "note": "Buller 1873: \"not easy to find the bird, inasmuch as the sound, though produced within a few yards of the listener, has the effect … of one coming from a remote distance\" and \"appears … to be endowed with a sort of natural ventriloquism\". \"Seemed\" keeps the \"appears\".",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls the bird the long-tailed koel. It lists other names too: koekoeā (in Māori), screamer, screecher, home owl, sparrow hawk, and long-tailed cuckoo, with or without “Pacific” in front.",
+   "key_sha256": "54e5491e5ce29597695d389f091cc015e1d064304a8956defb6d1d1dc8f78f35",
+   "note": "The lead sentence gives 'long-tailed koel' and 'also known as […]'. Every name in the line is there.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account Eudynamis taitensis, the Long-tailed Cuckoo. As native names it gives Koekoea, Kawekawea and Koheperoa.",
+   "key_sha256": "4bcf2f73ea5140cc41a35d2939968add6527fac365260b3a4d45e5424e10460b",
+   "note": "Buller 1873, p. 73 heads the account 'EUDYNAMIS TAITENSIS. (LONG-TAILED CUCKOO.)' and gives as native names 'Koekoea, Kawekawea, and Koheperoa'.",
+   "rests_on": [
+    "H:s",
+    "native"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article says it was once placed with the true koels, Eudynamys, and is no part of that genus.",
+   "key_sha256": "f578ba526a9cd8dea4885544e4fe02c41b0a6df123de1ea8d6968c49ec8649cb",
+   "note": "The article says 'it is not […]', which carries 'once placed'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most of the lands where it winters, people call it kārewarewa, an indigenous name, or some local form of that word.",
+   "key_sha256": "faf6c7d05d1a22816a0ea2e6969be1a3aaae8d147a801bdf7ce8e79a3d36a6f2",
+   "note": "The article says 'Over most of […])'. The hedge 'most' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s6"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Read for it: Wikipedia, “Long-tailed koel”, the revision of 10 May 2026: no sentence, list or box gives a number of eggs. Wikidata, item Q1269217, as it stood on 4 December 2026: the two statements read (the status and “endemic to”) give none. Buller, 1873, pp. 73–75: the passages in hand give none; the book says very little was known of how the bird breeds.",
+   "key_sha256": "ecfd6cc0897ce921a09a05a622d31d84031ccd211f4ddf26a89e2c6639d6cece",
+   "note": "No sentence, list or box of the article gives a number of eggs, and the two Wikidata statements (status, endemic to) give none. Buller's passages give none and say 'Very little is at present known of the breeding-habits of this species'."
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The one-way journey leads to Polynesia, starting in New Zealand.",
+   "key_sha256": "e3d3a54c580835d21e23a14bc939b22a842fd96b8ca6da0f575c0e4e08d2c20f",
+   "note": "The ground reads 'average one-way […]', so the line's start and end match it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s5"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s length lies inside the article’s span; the book’s wingspan lies a little above the article’s.",
+   "key_sha256": "e086a8020a90396b7cf33e0800c76a29d339934cbb3438114f3b87db73a1f5a4",
+   "note": "16·5 inches is 41.9 cm, which lies inside 'approximately 40–42 cm'. 'Extent of wings 21' is 53.3 cm, just above 'approximately 47–52 cm'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “large insects”. Both words are an 1873 book’s.",
+   "key_sha256": "e9789bdac1158eb2428d3fe7b458dae6cbb5f9de27fcd5254f7e482f92c57f80",
+   "note": "Both 'large insects' and 'caterpillars' are Buller's words (1873, p. 75). The beetle picture is held against its word as a 'stand-in', which fits 'stands for'.",
+   "rests_on": [
+    "food4",
+    "insects"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the Society”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "0288c3f2967a9c69a112a4da5bd0b0d95b217717cc6c23a0ac664b2093017740",
+   "note": "The book does name 'the Society' groups of islands. But the grounds do not give the map's set of area names, so 'no area of the map's set has that name' cannot be checked; the islands may fall inside an area of the set under another name.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the Marquesas”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "935f5fe25f8b1ba0104cc6151e1a86651e3972f7661d84b01888cb92bf9dc571",
+   "note": "The book does name 'the Marquesas'. But the grounds do not give the map's set of area names, so 'no area of the map's set has that name' cannot be checked; the islands may fall inside an area of the set under another name.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “no mention of its occurrence in any part of Australia or Tasmania”, and the map does not draw it: the book says the bird is not recorded there.",
+   "key_sha256": "1473d4c69fa101d1a02615716a15426d2430b6e513cd1e36505f2915e901a010",
+   "note": "The book says only that Finsch and Hartlaub's work has \"no mention of its occurrence in any part of Australia or Tasmania\". The line's \"the book says the bird is not recorded there\" can be read more widely, as no record at all.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1873, which names no season for Samoa, Tonga and Fiji. Norfolk Island is added for a sentence of Wikipedia’s. Palau, Pitcairn Island, the Kermadecs and the Lord Howe group, named in the lines below, are not drawn.",
+   "key_sha256": "8715549fbe628801d6339197e2f4aefd91dc8519bd45ed36788f2d1438e4fb8e",
+   "note": "The book says only \"record the occurrence\" for Samoa, the Friendly and Fiji groups, with no season. Norfolk rests on \"found year-round […] map's All year row lists only Norfolk, so Palau, Pitcairn, the Kermadecs and Lord Howe are not drawn.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s5",
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it migrates to New Zealand”. The legend’s word rests on: “visits our country in the summer and breeds with us”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9f652d24a8a095fbe1248734d9baf2fc62e650fc006e5c1d16bba45e66c2b764",
+   "note": "\"it migrates to New Zealand\" and \"visits our country in the summer and breeds with us\", in a History of the Birds of New Zealand, carry Breeds for New Zealand.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Samoa” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the occurrence of this species in Samoa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "135c2996393fa969c4d333c766b971d9eae830cc4dce67031619cd01389145a7",
+   "note": "\"record the occurrence of this species in Samoa\" names Samoa as a place where the bird is found, which carries Lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tonga” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Friendly, the Society, the Marquesas, and the Fiji groups of islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3e7f484207a00a244f68b354ed0565a804f646986eda646a19be26a4e3834baf",
+   "note": "\"the Friendly … groups of islands\" is the older name of Tonga, and the bird's occurrence is recorded there, which carries Lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Fiji” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Friendly, the Society, the Marquesas, and the Fiji groups of islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bbababef4cba75975aa805d877d8457ea75e1787aa525ec3ccc31ff8581ad7a3",
+   "note": "\"the Fiji groups of islands\" is among the places where its occurrence is recorded, which carries Lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norfolk Island” is filled and listed under “All year”, for these words of Wikipedia’s: “Norfolk Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5c9ecd38fe219892aa0bf0bb857c80067348bff85f7a6c22b571dc36462f6d75",
+   "note": "\"It is found […] Norfolk Island group\" is unhedged and carries All year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long Pacific journey",
+   "key_sha256": "d33ed9aab3e86939b98df824c1496c41494274ebd3b5f8167662f1924b5d49c5",
+   "note": "\"It is a […]\", with a one-way journey of \"around 2500–3500 kilometres\", carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s5",
+    "voice1",
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7509edd46512d266cae51f42500df5fbef9a29e832a40672f3515f294dd91fa6",
+   "note": "\"approximately 40–42 […]\" is a length, as the row's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in an 1873 book",
+   "key_sha256": "a804bfd34e93ded3f12250c04870035d3419eb27e1795ee33059118933188cac",
+   "note": "\"Total length 16·5 inches\" is from Buller's 1873 book, and 41.9 cm is the same length in metric.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "78924f88b136cd4818065e59fbf8fe40944ac8514427643e103af68d757b1f71",
+   "note": "The row stands over \"a wingspan of […]\". \"Its wings, spread\" names a wingspan and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, 1873 book",
+   "key_sha256": "baeb5fcb4c71d04891dcc8a3380e8910c68b4276870a097c18c2480a32e2bed4",
+   "note": "\"extent of wings 21\" in Buller's 1873 book stands under it; 21 inches is 53.3 cm. The row name gives the right kind of source and year and the right measure.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0063013ad9ea202529275e9a5e5d93dd3d04cbd7e3e5d12d020b2801c5852223",
+   "note": "Under the title stand length, wingspan, weight, Buller's 1873 measures, and the wings, tail, beak, plumage and sexes alike. \"Size and look\" covers all of these and claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "ext",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The words introduce what the card prints, \"nest: none\". They add nothing to it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5228c703af6733f848cadb4c990defc79fbf3d33ebd11086bc91b8f0fd69b554",
+   "note": "Under the title stand the call (\"shrill whistle\", \"screamer\", the cry at night) and behaviour (foraging mainly at night, hiding by day, being chased by the Tui). \"Behaviour and voice\" fits these and claims no more.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "voice2",
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2",
+    "voice4",
+    "food2",
+    "nest1",
+    "chase"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "New Zealand is filled whole. Tonga is filled for the book’s “Friendly” islands, an older name of it. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "b13c0ba2f351dc306eafe6034829ec48a484e900bd8b2870aa42aa90e1e2e3c4",
+   "note": "The map record shows New Zealand filled (Breeds) and Tonga filled for “the Friendly … groups of islands”, the older name of the same land. “Named in the book, not drawn: the Society, the Marquesas; … Australia or Tasmania” bears out the last sentence. The line does not repeat the legend's Breeds for “it migrates to New Zealand”, which the book's words do not say.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “the Society, the Marquesas”, and the map does not draw it: the book names them only as groups of islands; the map’s set has no area called by either name.",
+   "key_sha256": "593c2cd7f08aaac1bdafab0115a9d14f974ba994dce13737d69ac5b1cfae987d",
+   "note": "The book does name “the Society, the Marquesas … groups of islands”. But the map's fixed set of area names is not among the grounds, so it cannot be checked that no area is called by either name.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “no mention of its occurrence in any part of Australia or Tasmania”, and the map does not draw it: the book says that the work it cites makes no mention of the bird there.",
+   "key_sha256": "e3eac537bc6fe2e4a9846cd5cc3d5dbdd2fc8f9473d7b4d5c6b9f5fbf3407bf5",
+   "note": "Buller writes, after citing Finsch and Hartlaub, “there is no mention of its occurrence in any part of Australia or Tasmania”. This matches the line's reading that the cited work does not mention the bird there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1873, which names no season for Samoa, Tonga and Fiji. Norfolk Island is added for a sentence of Wikipedia’s. Palau, Pitcairn Island, the Kermadecs and the Lord Howe group, named in the lines below, are not drawn.",
+   "key_sha256": "2277889cb939bc85f83c461d2bdab70fe5c9cc7f146d252c64b4f317db42bb35",
+   "note": "Buller's 1873 book gives Samoa, the Friendly and the Fiji groups with no season. Norfolk Island comes from Wikipedia's “found year-round […] Norfolk Island group”. The map record lists only Samoa, Tonga, Fiji, New Zealand and Norfolk Island, so Palau, Pitcairn, the Kermadecs and Lord Howe are not drawn.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s5",
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Urodynamis taitensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “the Society, the Marquesas”, and the map does not draw it: these are two of the groups of islands that the book lists.",
+   "key_sha256": "015ac6c9d2ff0e2f4a80942e0b7c2d2dcb9c1b8308935b2b39e1defda98c2d83",
+   "note": "The book lists \"the Friendly, the Society, the Marquesas, and the Fiji groups of islands\", so the Society and the Marquesas are indeed two of the island groups it names. That the map does not draw them is about the page itself, which the grounds take as given.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

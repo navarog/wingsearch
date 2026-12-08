@@ -1,0 +1,43 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: Z. leuco'phrys. (Gr. λευκός, leucos, white; ὀφρύς, ophrus, eyebrow. Fig. 294.) WHITE-BROWED CROWN SPARROW. Name in capitals and small capitals (type style), the b of 'browed' a small capital; 'White-browed' is divided at the line end after 'WHITE-', so the picture cannot show whether the hyphen belongs to the word. The stress mark after 'leuco' is a slanted prime-like stroke in print, a straight apostrophe in the words. Uncertain: the Greek marks are only a few dots high. The letters of both Greek words agree; over the omicron of λευκός stands one slanting stroke that looks like an acute; over the omicron of ὀφρύς stands one small curved mark that looks like a smooth breathing; over the upsilon stands one slanting stroke that looks like an acute. Whether the breathing is smooth or rough, and whether the strokes are acute or grave, cannot be read for certain at this size; not vouched for.",
+   "words": "Z. leuco'phrys. (Gr. λευκός, leucos, white; ὀφρύς, ophrus, eyebrow. Fig. 294.) White-browed Crown Sparrow."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'intermedia' is in italics (its semicolon too); 'California' is divided at a line end (Cali-fornia). All five semicolons present.",
+   "words": "N. Am., especially eastern and rather northerly; W. in the Rocky Mts., where mixed with intermedia; California; Greenland; Cape St. Lucas; S. in winter in Mexico."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'albicollis' is in italics. The n of the second 'in' ('sections in winter') is broken at the top but reads as n.",
+   "words": "Not nearly so abundant in the U. S. as albicollis, but common in many sections in winter and during migrations."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Comma after 'also' present; 'Sierras Nevadas' as in the words.",
+   "words": "Breeds occasionally in northern New England, and plentifully in Labrador, where it is one of the commonest Sparrows; also, in the Rocky Mountains, and the Sierras Nevadas."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'albicollis' is in italics.",
+   "words": "Nesting same as that of albicollis, and eggs indistinguishable."
+  },
+  "crown-1": {
+   "same": true,
+   "note": "Both sex signs before the colon; 'fellow' is divided at a line end the second time (fel-low); 'Or,' begins with a capital after the full stop. Uncertain: the n of 'and' in 'behind eye and curves' is closed at the foot and looks like a u ('aud'); read as n but not vouched for.",
+   "words": "Adult ♂ ♀: Crown pure white, enclosing on either side a broad black stripe that meets its fellow on forehead and descends lores to level of eyes, and bounded by another narrow black stripe that starts behind eye and curves around side of hind head, nearly meeting its fellow on nape; edge of under eyelid white. Or, we may say, crown black, enclosing a median white stripe and two lateral white stripes, all confluent on hind head."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 6.25–7.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 9.20–10.20"
+  }
+ }
+}

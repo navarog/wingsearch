@@ -506,7 +506,7 @@
     },
     {
      "area": [
-      "DNK",
+      "su-DNK",
       "su-NLD"
      ],
      "kind": "winters",
@@ -530,7 +530,7 @@
     }
    ],
    "map_note": {
-    "text": "England, Wales, Scotland, Japan and China are filled from an 1899 book, the other lands for sentences of Wikipedia’s; each land is filled whole. Not filled: Korea, and the British Isles beyond England, Wales and Scotland. Alaska shows as a breeding land only.",
+    "text": "England, Wales, Scotland, Japan and China are filled from an 1899 book, the other lands for sentences of Wikipedia’s; each land is filled whole; for the United States, for the Netherlands and for Denmark that is the main part. Not filled: Korea, and the British Isles beyond England, Wales and Scotland. Alaska shows as a breeding land only.",
     "of": [
      "map1",
      "map3",
@@ -926,7 +926,7 @@
   "The map, Britain: England and Wales are listed under “Winters” for the book’s “in severe winters”. Scotland was first listed with them, for the same stretch of the book, which goes on to Scotland with “while”; a second reader doubted that the season is said of Scotland, so Scotland now stands under “Lives” for its own words, and the line under the legend says why. The book very likely means the winter there too.",
   "The map, China: the book’s “China” fills the area People’s Republic of China, the set’s whole land, as the rule asks where a book names no far part by itself. Japan likewise is the whole country.",
   "The map, the north: the book tells the summer range of Bewick’s Swan by a degree, a sea, the mouth of the Petchora, the Yenesei and the Lena, and says the bird was not got in Kamchatka. None of it can be drawn by the rule of names; the four stretches stand in “About this map”.",
-  "The map, Wikipedia’s places: six lands for four sentences. Alaska and Canada are “Breeds” (clause “part”: the sentence has their coastal plains). Russia is “Breeds” (clause “part”: the sentence has the east of Russia; the fuller sentence on the breeding range names Siberia and the Kola Peninsula, and the set has no area of either name). Denmark and the Netherlands are “Winters” (clause “named”; the Netherlands’ main part, so that its Caribbean islands stay plain). The United States without Alaska and Hawaii is “Winters” (clause “part”: the sentence has its Atlantic coast).",
+  "The map, Wikipedia’s places: six lands for four sentences. Alaska and Canada are “Breeds” (clause “part”: the sentence has their coastal plains). Russia is “Breeds” (clause “part”: the sentence has the east of Russia; the fuller sentence on the breeding range names Siberia and the Kola Peninsula, and the set has no area of either name). Denmark and the Netherlands are “Winters” (clause “named”; the Netherlands’ main part, so that its Caribbean islands stay plain; Denmark’s main part too since the second pass of 7 Dec 2026, by the owner’s ruling of that day that a land of Europe is drawn as its main part where the source speaks of the bird in Europe, so that Bornholm, which the set has apart, is no longer filled). The United States without Alaska and Hawaii is “Winters” (clause “part”: the sentence has its Atlantic coast).",
   "The map, the United States: the sentences name single states too (Maryland, North Carolina, California, Utah, Texas, Florida), but each as an end of a range that would stand apart from the other fills, or with “some”. None is filled singly. The whole main part is painted for one coast, which overstates the winter range much as Canada’s fill overstates the breeding range; the line under the map says each land is filled whole.",
   "Not added to the map: Korea (the name covers two areas of the set), Iran (a few birds only), Guangdong and Taiwan (an end of the range, the second with “occasionally”), Mexico (an end, and its north only), Mongolia (passed on migration), Ireland and Northern Ireland (the sentence has the British Isles as one name; England, Wales and Scotland are the book’s).",
   "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s one sentence on it says the IUCN does not count the bird as threatened and names no year.",

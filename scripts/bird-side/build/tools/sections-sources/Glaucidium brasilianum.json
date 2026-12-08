@@ -1,0 +1,26 @@
+{
+ "bird": "Glaucidium brasilianum",
+ "files": {
+  "sections/wikipedia/Ferruginous_pygmy_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Ferruginous_pygmy_owl",
+   "fetched": "2026-12-06T17:04:05Z",
+   "bytes": 162175,
+   "sha256": "46314422e81ff2e4013ee3b0c7bc31259abb0bbb80b930b050ef93b0c35bc009",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q518608.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q518608.json",
+   "fetched": "2026-12-05T05:31:26Z",
+   "bytes": 140938,
+   "sha256": "fd65032ffe18eb3864a55215bf48b2c788503a164eac4a63618275c31ba359c8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q518608.html": {
+   "url": "https://www.wikidata.org/wiki/Q518608",
+   "fetched": "2026-12-06T17:04:20Z",
+   "bytes": 508906,
+   "sha256": "536dbe268eacc9efec14c12266f543f34402fd8982fd4904e6fa5875f06c542d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals 'THE GREEN WOODPECKER.'; second line in capital and small capitals 'GÉCINUS VÍRIDIS' with the acute on the E and on the first I, then '(Linnæus).' with the ligature.",
+   "words": "THE GREEN WOODPECKER. Gécinus víridis (Linnæus)."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'best known' is two words without a hyphen in the print; no comma after 'Westmoreland'.",
+   "words": "This largest and best known of our British Woodpeckers occurs in most of the wooded districts of England as far north as Lancashire and Yorkshire; beyond which it becomes rare, being only occasionally found breeding in Durham, Northumberland, Westmoreland or Cumberland."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Long dashes on both sides of 'where all the Woodpeckers are uncommon'; 'Woodpeckers' divided at the line end.",
+   "words": "In Ireland—where all the Woodpeckers are uncommon—this species has only twice been obtained up to 1898."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In Wales it is abundant in Pembrokeshire, and fairly numerous further north."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "'63° N. lat. ;' with the degree sign, both full stops and the semicolon.",
+   "words": "In Norway the Green Woodpecker breeds up to about 63° N. lat.;"
+  },
+  "habitat3-2": {
+   "same": true,
+   "note": "Comma after 'Russia' and full stop after 'St' are in the print.",
+   "words": "but in Sweden and in the islands of the Baltic it does not range so far north; in Russia, it is very rare about St. Petersburg and is uncommon in the forests of the central provinces, though it reaches the Urals."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'throughout' is divided at the line end (through-/out).",
+   "words": "In Denmark it is scarce, and in Heligoland it has only once been taken; but southward it is generally distributed throughout most of Europe down to Turkey, as well as in the Caucasus, Asia Minor and North Persia; it is, however, very local in Greece, unknown in Sardinia and Corsica, and rare in Sicily, though common on the mainland of Italy."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Raised points in '1·3 by ·88 in.'; short dash in '5–7'; 'utilized' with z.",
+   "words": "Early in April an old abode is occasionally utilized, but usually a new circular hole is hewn in a trunk or branch of some tree whose wood is not necessarily decayed; the excavation running horizontally till the heart is reached, and then turning downwards for a short distance, when it is enlarged to form a suitable receptacle for the 5–7 pure glossy white eggs, slightly pyriform in shape: measurements 1·3 by ·88 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The discarded chips of wood are rarely removed from below, and often serve to indicate the position of the nest."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The print has curly double quotation marks round 'Rainbird', 'Yaffle' and 'Woodwale', set with a thin space inside them; the full stop stands before the last closing mark ('Woodwale.”'), as in the words. 'pleu, pleu, pleu' is in italics.",
+   "words": "The note most frequently heard is the loud laughing pleu, pleu, pleu, popularly supposed to foretell rain, for which reason “Rainbird” is a common name in some parts, as well as “Yaffle” and “Woodwale.”"
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print reads 'during the great part of the year' (not 'greater'), as the words have it.",
+   "words": "In search of timber-haunting beetles, spiders and other insects, this Woodpecker may be seen climbing obliquely up some trunk or branch with short jerking movements, assisted by the stiff-pointed feathers of the tail, until, on arriving at the top, it passes with dipping flight to some other tree; it also feeds to a great extent on ants in summer, and on other ground-insects during the great part of the year, while it has been said to eat nuts and acorns."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in '12·5'; the print goes on ' ; wing' after 'in.'.",
+   "words": "Length 12·5 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in '6·4'; 'wing' with a small w.",
+   "words": "wing 6·4 in."
+  }
+ }
+}

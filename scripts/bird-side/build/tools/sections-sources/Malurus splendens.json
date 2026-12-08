@@ -1,0 +1,26 @@
+{
+ "bird": "Malurus splendens",
+ "files": {
+  "sections/wikipedia/Splendid_fairywren.html": {
+   "url": "https://en.wikipedia.org/wiki/Splendid_fairywren",
+   "fetched": "2026-12-06T15:48:10Z",
+   "bytes": 304283,
+   "sha256": "3df9f336899d7c8acdc7721904661d07b3a67c7664b3a3322ec4274f4e1342b7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q850528.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q850528.json",
+   "fetched": "2026-12-05T03:06:35Z",
+   "bytes": 121591,
+   "sha256": "2ff11f20b1112bf36ac1f61553c93da7801f4aa5fdaa682a60164139d7dbfade",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q850528.html": {
+   "url": "https://www.wikidata.org/wiki/Q850528",
+   "fetched": "2026-12-06T15:48:20Z",
+   "bytes": 434943,
+   "sha256": "95cb1b7c84154c9b46f57a15da40603b1cbc77a26d5151548a7d7fa8a6892fd8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

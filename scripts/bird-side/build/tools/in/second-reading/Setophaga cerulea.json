@@ -1,0 +1,43 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: 'D. ra′ra. (Lat. rarus, rare. Fig. 178.) CERULEAN WARBLER. AZURE WARBLER.' The vernacular names are in capitals and small capitals (type style). The stress mark after the first 'ra' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe at the same place.",
+   "words": "D. ra'ra. (Lat. rarus, rare. Fig. 178.) Cerulean Warbler. Azure Warbler."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Decimal points on the baseline; range joined by a short dash. A figure caption stands to the right on the same line and was not compared.",
+   "words": "Length 4.00–4.50; wing 2.66; tail 2.00 or less."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'East-ern' is divided at the line end.",
+   "words": "Eastern U. S. to the bordering British Provinces, rarely N. to New England, and apparently not common anywhere E. of the Alleghanies; W. ordinarily to the Plains, sometimes to the Rocky Mts. in the latitude of Colorado; in winter S. through Mexico, Central America, and much of"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "S. America; rare in Cuba."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Breeding range chiefly Mississippi Valley at large from middle districts northward."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'red-dish-brown' is divided at the line end after 'red'; decimal points on the baseline; multiplication sign between the measures; '20-50' joined by a short dash.",
+   "words": "Nest small and neat, well cupped, placed in fork of a bough 20–50 feet from the ground, preferably in woods of deciduous trees, and composed of the usual materials; eggs 4, 0.66 × 0.47, creamy-white or with a faint greenish tinge, heavily blotched with reddish-brown, especially about the larger end."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The male sign stands after 'Adult'; 'sky-blue' is in italics (type style).",
+   "words": "Adult ♂: Entire upper parts sky-blue, the middle of the back streaked with black; the crown usually richer and also with dark markings."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "Curly double quotation marks around 'warm' in print as in the words (set off by spaces in print).",
+   "words": "When in full dress this is a perfect little beauty, there being something peculiarly tasteful and artistic in the simple contrast of snowy-white with delicate azure-blue, without any “warm” color."
+  }
+ }
+}

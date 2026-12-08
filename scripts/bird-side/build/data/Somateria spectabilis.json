@@ -1,0 +1,631 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Somateria spectabilis",
+ "common": "King Eider",
+ "card": {
+  "id": 485,
+  "common": "King Eider",
+  "set": "promoCA",
+  "points": 3.0,
+  "wingspan_cm": 94,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The feeding strategies of these large, brightly colored, high-latitude ducks vary by season.",
+  "power": "If you have fewer than 4 [wild] in your supply, gain 1 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 421,
+   "page": "941",
+   "lines": [
+    [
+     421,
+     14
+    ],
+    [
+     421,
+     14
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "941",
+     "text_layer": "S. (E.) specta'bilis. (Lat. spectabilis, conspicuous, spectacular. F'ig. 6G0.) King Eider.",
+     "text": "S. (E.) specta'bilis. (Lat. spectabilis, conspicuous, spectacular. Fig. 660.) King Eider.",
+     "differences": [
+      {
+       "text_layer": "F'ig. 6G0.",
+       "scan": "Fig. 660."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. (E.) spectabilis, “King Eider”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “specta” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "specta'bilis",
+        "picture_has": "specta′bilis",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark after 'specta' is printed as a slanting accent stroke (like a prime, ′); the words put a straight typewriter apostrophe (U+0027) in that place. The mark is there in both and at the same place; only its form differs. All else agrees; KING EIDER. is in capitals and small capitals (type style).",
+      "words": "S. (E.) specta'bilis. (Lat. spectabilis, conspicuous, spectacular. Fig. 660.) King Eider.",
+      "then": "kept: the mark after “specta” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 421,
+   "page": "941",
+   "lines": [
+    [
+     421,
+     16
+    ],
+    [
+     421,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "941",
+     "text_layer": "In adult $, in breeding season, the bill develops immense rounded or squarish lateral frontal processes, bulging high out of line with rest of bill; these processes are soft, and moreover depend for their prominence upon development of a mass of fatty substance upon which they are supported; they shrink and become more depressed in winter, when the general formation of the parts is not very different from that of other Eiders.",
+     "text": "In adult ♂, in breeding season, the bill develops immense rounded or squarish lateral frontal processes, bulging high out of line with rest of bill; these processes are soft, and moreover depend for their prominence upon development of a mass of fatty substance upon which they are supported; they shrink and become more depressed in winter, when the general formation of the parts is not very different from that of other Eiders.",
+     "differences": [
+      {
+       "text_layer": "adult $,",
+       "scan": "adult ♂,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 421,
+   "page": "941",
+   "lines": [
+    [
+     421,
+     51
+    ],
+    [
+     422,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "941",
+     "text_layer": "This beautiful Eider is cinumpolar, ahoimdiiiL' at various points along the shores of the",
+     "text": "This beautiful Eider is circumpolar, abounding at various points along the shores of the",
+     "differences": [
+      {
+       "text_layer": "cinumpolar, ahoimdiiiL' at",
+       "scan": "circumpolar, abounding at"
+      }
+     ]
+    },
+    {
+     "leaf": 422,
+     "page": "942",
+     "text_layer": "Arctic Ocean, thence S. in winter on the Pacific side in great numbers to the Aleutian Islands and beyond, tliongh rare on the Alaskan coast of Bering's Sea; on the Atlantic side S. rarely but regularly to New York, exceptionally to Georgia, and in the interior to the Great Lakes, though it is a thoroughly maritime bird, sometimes found far at sea, and much attached to its Arctic waters; individuals found far south are mostly stray young ones.",
+     "text": "Arctic Ocean, thence S. in winter on the Pacific side in great numbers to the Aleutian Islands and beyond, though rare on the Alaskan coast of Bering’s Sea; on the Atlantic side S. rarely but regularly to New York, exceptionally to Georgia, and in the interior to the Great Lakes, though it is a thoroughly maritime bird, sometimes found far at sea, and much attached to its Arctic waters; individuals found far south are mostly stray young ones.",
+     "differences": [
+      {
+       "text_layer": "tliongh",
+       "scan": "though"
+      },
+      {
+       "text_layer": "Bering's",
+       "scan": "Bering’s"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n421/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 422,
+   "page": "942",
+   "lines": [
+    [
+     422,
+     5
+    ],
+    [
+     422,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "942",
+     "text_layer": "Breeds north from Labrador; eggs about 6, their variation in number not well ascertained; smaller than those of other Eiders, commonly 2.75 X 1-80 or less, down to 2.45 X 1.70; color dull greenish-gray; laid mostly in July.",
+     "text": "Breeds north from Labrador; eggs about 6, their variation in number not well ascertained; smaller than those of other Eiders, commonly 2.75 × 1.80 or less, down to 2.45 × 1.70; color dull greenish-gray; laid mostly in July.",
+     "differences": [
+      {
+       "text_layer": "2.75 X 1-80",
+       "scan": "2.75 × 1.80"
+      },
+      {
+       "text_layer": "2.45 X 1.70",
+       "scan": "2.45 × 1.70"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n421/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 421,
+   "page": "941",
+   "lines": [
+    [
+     421,
+     45
+    ],
+    [
+     421,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "941",
+     "text_layer": "Length about 22.00",
+     "text": "Length about 22.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up"
+   ],
+   "label": "Length",
+   "value": "22.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "55.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "male",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 421,
+   "page": "941",
+   "lines": [
+    [
+     421,
+     39
+    ],
+    [
+     421,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "941",
+     "text_layer": "Adult (J: Black; neck and fore part of body, most of tlie wing-coverts and lining of wings, and spot on each side of rump, white; white of lircast tinged with creamy-brown; curly inner secondaries black (white in other Pjders).",
+     "text": "Adult ♂: Black; neck and fore part of body, most of the wing-coverts and lining of wings, and spot on each side of rump, white; white of breast tinged with creamy-brown; curly inner secondaries black (white in other Eiders).",
+     "differences": [
+      {
+       "text_layer": "Adult (J:",
+       "scan": "Adult ♂:"
+      },
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      },
+      {
+       "text_layer": "lircast",
+       "scan": "breast"
+      },
+      {
+       "text_layer": "Pjders",
+       "scan": "Eiders"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "head",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 421,
+   "page": "941",
+   "lines": [
+    [
+     421,
+     42
+    ],
+    [
+     421,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "941",
+     "text_layer": "Top of iiead and nape beautiful jirarl-gray; sides of head washed with sea-irreen; eyelids and spot below eye black; processes of hill frameil about with glossy black.",
+     "text": "Top of head and nape beautiful pearl-gray; sides of head washed with sea-green; eyelids and spot below eye black; processes of bill framed about with glossy black.",
+     "differences": [
+      {
+       "text_layer": "iiead",
+       "scan": "head"
+      },
+      {
+       "text_layer": "jirarl-gray",
+       "scan": "pearl-gray"
+      },
+      {
+       "text_layer": "sea-irreen",
+       "scan": "sea-green"
+      },
+      {
+       "text_layer": "of hill frameil",
+       "scan": "of bill framed"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bill",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 421,
+   "page": "941",
+   "lines": [
+    [
+     421,
+     44
+    ],
+    [
+     421,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "941",
+     "text_layer": "Bill reddish-orange; feet reddened, with dusky webs, iris yellow.",
+     "text": "Bill reddish-orange; feet reddened, with dusky webs; iris yellow.",
+     "differences": [
+      {
+       "text_layer": "webs, iris",
+       "scan": "webs; iris"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 421,
+   "page": "941",
+   "lines": [
+    [
+     421,
+     47
+    ],
+    [
+     421,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "941",
+     "text_layer": "Aiiiilt 9: Hardly distinguishable from other 9 Eiders in plumage, hut readily recognized by the bill, as ab<n-e said.",
+     "text": "Adult ♀: Hardly distinguishable from other ♀ Eiders in plumage, but readily recognized by the bill, as above said.",
+     "differences": [
+      {
+       "text_layer": "Aiiiilt 9:",
+       "scan": "Adult ♀:"
+      },
+      {
+       "text_layer": "other 9 Eiders",
+       "scan": "other ♀ Eiders"
+      },
+      {
+       "text_layer": "hut readily",
+       "scan": "but readily"
+      },
+      {
+       "text_layer": "ab<n-e",
+       "scan": "above"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eclipse",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 421,
+   "page": "941",
+   "lines": [
+    [
+     421,
+     50
+    ],
+    [
+     421,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "941",
+     "text_layer": "As usual, the drake moults to an \"eelipse\" |)lumaiie which in a general way is like that of the duck.",
+     "text": "As usual, the drake moults to an “eclipse” plumage which in a general way is like that of the duck.",
+     "differences": [
+      {
+       "text_layer": "\"eelipse\" |)lumaiie",
+       "scan": "“eclipse” plumage"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n420/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "habitat1",
+     "nest2",
+     "len",
+     "male",
+     "head",
+     "bill",
+     "female",
+     "eclipse"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 421,
+   "parts": [
+    [
+     "Bill reddish-orange; feet",
+     "iris yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 421,
+   "parts": [
+    [
+     "Length about 22.00;",
+     "aliout l.fiO."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 421,
+   "parts": [
+    [
+     "Aiiiilt 9: Hardly",
+     "as in ^."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 422,
+   "parts": [
+    [
+     "Arctic Ocean, thence",
+     "young ones."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "habitat1",
+  "nest2",
+  "len",
+  "male",
+  "head",
+  "bill",
+  "female",
+  "eclipse"
+ ]
+}

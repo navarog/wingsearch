@@ -1,0 +1,415 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ammodramus bairdii",
+ "common": "Baird's Sparrow",
+ "card": {
+  "id": 19,
+  "common": "Baird's Sparrow",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 23,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Spencer Fullerton Baird was the first curator of the Smithsonian.",
+  "power": "Lay 1 [egg] on any bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 459,
+   "page": "403",
+   "lines": [
+    [
+     459,
+     43
+    ],
+    [
+     459,
+     44
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 459,
+     "page": "403",
+     "text_layer": "P. (C.) baird'i. (To Prof. S. F. Baird. Fig. 268.) Baird's Sparrow. Prairie Sparrow.",
+     "text": "P. (C.) baird'i. (To Prof. S. F. Baird. Fig. 268.) Baird’s Sparrow. Prairie Sparrow.",
+     "differences": [
+      {
+       "text_layer": "Baird's",
+       "scan": "Baird’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. (C.) bairdi, “Baird’s Sparrow”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n456/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 460,
+   "page": "404",
+   "lines": [
+    [
+     460,
+     9
+    ],
+    [
+     460,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 460,
+     "page": "404",
+     "text_layer": "Length 5.10-5.85, averaging 5.67; extent 8.60-9.85, average 9..50",
+     "text": "Length 5.10–5.85, averaging 5.67; extent 8.60–9.85, average 9.50",
+     "differences": [
+      {
+       "text_layer": "9..50",
+       "scan": "9.50"
+      },
+      {
+       "text_layer": "5.10-5.85",
+       "scan": "5.10–5.85"
+      },
+      {
+       "text_layer": "8.60-9.85",
+       "scan": "8.60–9.85"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n457/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n457/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 460,
+   "page": "404",
+   "lines": [
+    [
+     460,
+     31
+    ],
+    [
+     460,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 460,
+     "page": "404",
+     "text_layer": "Central Plains; N. to the Saskatchewan; E. to Red River of the North; S. to Nebraska; S. to Texas, New Mexico, Arizona, and Chihuahua in migration; W. to Rocky Mts., casually beyond, in Idaho, Oregon, and Washington.",
+     "text": "Central Plains; N. to the Saskatchewan; E. to Red River of the North; S. to Nebraska; S. to Texas, New Mexico, Arizona, and Chihuahua in migration; W. to Rocky Mts., casually beyond, in Idaho, Oregon, and Washington.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n457/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n457/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 460,
+   "page": "404",
+   "lines": [
+    [
+     460,
+     33
+    ],
+    [
+     460,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 460,
+     "page": "404",
+     "text_layer": "An interesting Sparrow, long almost unknown till I found it breeding in profusion in Dakota, taking 75 specimens in the summer of 1873.",
+     "text": "An interesting Sparrow, long almost unknown till I found it breeding in profusion in Dakota, taking 75 specimens in the summer of 1873.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n457/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n457/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 460,
+   "page": "404",
+   "lines": [
+    [
+     460,
+     34
+    ],
+    [
+     460,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 460,
+     "page": "404",
+     "text_layer": "Tn general habits and appearance in life quite like the Savanna Sparrow; mixing freely with these and Otocorys, Anthus spraguei, and Calearius ornatus.",
+     "text": "In general habits and appearance in life quite like the Savanna Sparrow; mixing freely with these and Otocorys, Anthus spraguei, and Calcarius ornatus.",
+     "differences": [
+      {
+       "text_layer": "Tn general",
+       "scan": "In general"
+      },
+      {
+       "text_layer": "Calearius",
+       "scan": "Calcarius"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n457/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n457/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 460,
+   "page": "404",
+   "lines": [
+    [
+     460,
+     36
+    ],
+    [
+     460,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 460,
+     "page": "404",
+     "text_layer": "Song peculiar, of two or three tinkling syllables and a trill, like zip-zip-zip-zr-r-r-r.",
+     "text": "Song peculiar, of two or three tinkling syllables and a trill, like zip-zip-zip-zr-r-r-r.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n457/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n457/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 460,
+   "page": "404",
+   "lines": [
+    [
+     460,
+     37
+    ],
+    [
+     460,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 460,
+     "page": "404",
+     "text_layer": "Nest on ground, very hard to find, a slight structure of grasses and weed-stalks, about 4 inches across; eggs 5, 0.80 X 0.60, white, irregularly speckled and blotched wdth pale and dark reddish-browns, laid in June and July.",
+     "text": "Nest on ground, very hard to find, a slight structure of grasses and weed-stalks, about 4 inches across; eggs 5, 0.80 × 0.60, white, irregularly speckled and blotched with pale and dark reddish-browns, laid in June and July.",
+     "differences": [
+      {
+       "text_layer": "0.80 X 0.60",
+       "scan": "0.80 × 0.60"
+      },
+      {
+       "text_layer": "wdth",
+       "scan": "with"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n457/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n457/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "habitat2",
+     "nest3",
+     "habits1",
+     "voice1",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 459,
+   "parts": [
+    [
+     "Adult ^ 9? \"*",
+     "Savanna S[iarr()\\v."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 460,
+   "parts": [
+    [
+     "Bay and whitish",
+     "central fields."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 460,
+   "parts": [
+    [
+     "When just from",
+     "pinkish-rusty shade."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "cap268",
+   "leaf": 460,
+   "parts": [
+    [
+     "Fig. 268. — Baird's Savanna Sparrow,",
+     "Nichols sc.)"
+    ]
+   ],
+   "why": "not kept after the reading on the picture"
+  }
+ ],
+ "uses": [
+  "size1",
+  "habitat2",
+  "nest3",
+  "habits1",
+  "voice1",
+  "size2"
+ ]
+}

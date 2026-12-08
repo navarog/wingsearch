@@ -1,0 +1,710 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aquila chrysaetos",
+ "common": "Golden Eagle",
+ "card": {
+  "id": 129,
+  "common": "Golden Eagle",
+  "set": "core",
+  "points": 8.0,
+  "wingspan_cm": 201,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Golden eagles mostly eat rabbit-sized prey but can go after livestock and birds.",
+  "power": "Look at a [card] from the deck. If less than 100cm, tuck it behind this bird. If not, discard it.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 543,
+   "page": "327",
+   "lines": [
+    [
+     543,
+     2
+    ],
+    [
+     543,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 543,
+     "page": "327",
+     "text_layer": "THE GOLDEN EAGLE. Aquila chrysaetus (Linnceus).",
+     "text": "THE GOLDEN EAGLE. Aquila chrysáëtus (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Aquila chrysaetus (Linnceus)",
+       "scan": "Aquila chrysáëtus (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Golden Eagle”, Aquila chrysaëtus (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n542/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 544,
+   "page": "328",
+   "lines": [
+    [
+     544,
+     1
+    ],
+    [
+     544,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 544,
+     "page": "328",
+     "text_layer": "Its present breedingplaces are confined to the Highlands and to the islands off the western coast, where, owing to the protection afforded by many of the proprietors of deer-forests, its numbers have, to some extent, recovered from the destructiveness of grouse-preservers.",
+     "text": "Its present breeding-places are confined to the Highlands and to the islands off the western coast, where, owing to the protection afforded by many of the proprietors of deer-forests, its numbers have, to some extent, recovered from the destructiveness of grouse-preservers.",
+     "differences": [
+      {
+       "text_layer": "breedingplaces",
+       "scan": "breeding-places"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 544,
+   "page": "328",
+   "lines": [
+    [
+     544,
+     5
+    ],
+    [
+     544,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 544,
+     "page": "328",
+     "text_layer": "It no longer, however, nests in the Orkneys, and has never been known to do so in the Shetlands.",
+     "text": "It no longer, however, nests in the Orkneys, and has never been known to do so in the Shetlands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 544,
+   "page": "328",
+   "lines": [
+    [
+     544,
+     7
+    ],
+    [
+     544,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 544,
+     "page": "328",
+     "text_layer": "In Ireland a few pairs remain in the north and west, but their years are numbered.",
+     "text": "In Ireland a few pairs remain in the north and west, but their years are numbered.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 544,
+   "page": "328",
+   "lines": [
+    [
+     544,
+     9
+    ],
+    [
+     544,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 544,
+     "page": "328",
+     "text_layer": "The Golden Eagle inhabits the mountains as well as some of the forests of Europe, from Lapland to the Mediterranean; North Africa; Asia, as far east as the Amur and Southern Japan, and southward to the Himalayas; and also America north of lat. 35°; but it is unknown in Iceland or Greenland.",
+     "text": "The Golden Eagle inhabits the mountains as well as some of the forests of Europe, from Lapland to the Mediterranean; North Africa; Asia, as far east as the Amur and Southern Japan, and southward to the Himalayas; and also America north of lat. 35°; but it is unknown in Iceland or Greenland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 544,
+   "page": "328",
+   "lines": [
+    [
+     544,
+     18
+    ],
+    [
+     544,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 544,
+     "page": "328",
+     "text_layer": "The maximum of size appears to be attained in the lofty ranges of Central Asia and the Himalayas, but some American birds are very large.",
+     "text": "The maximum of size appears to be attained in the lofty ranges of Central Asia and the Himalayas, but some American birds are very large.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 544,
+   "page": "328",
+   "lines": [
+    [
+     544,
+     22
+    ],
+    [
+     544,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 544,
+     "page": "328",
+     "text_layer": "The nest — placed on the ledge of a crag in mountainous regions, but often in a tree, and occasionally on the ground — is usually a large platform of sticks, lined with softer materials and the fresh tufts of Liizula sylvatica.",
+     "text": "The nest—placed on the ledge of a crag in mountainous regions, but often in a tree, and occasionally on the ground—is usually a large platform of sticks, lined with softer materials and the fresh tufts of Luzula sylvatica.",
+     "differences": [
+      {
+       "text_layer": "The nest — placed",
+       "scan": "The nest—placed"
+      },
+      {
+       "text_layer": "ground — is",
+       "scan": "ground—is"
+      },
+      {
+       "text_layer": "Liizula",
+       "scan": "Luzula"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 544,
+   "page": "328",
+   "lines": [
+    [
+     544,
+     25
+    ],
+    [
+     544,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 544,
+     "page": "328",
+     "text_layer": "The eggs, laid early in April, are 2 and sometimes 3 in number, while an exceptional instance of 4 was recorded by the late Sir J. ^^^ P. Campbell-Orde.",
+     "text": "The eggs, laid early in April, are 2 and sometimes 3 in number, while an exceptional instance of 4 was recorded by the late Sir J. W. P. Campbell-Orde.",
+     "differences": [
+      {
+       "text_layer": "J. ^^^ P.",
+       "scan": "J. W. P."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 544,
+   "page": "328",
+   "lines": [
+    [
+     544,
+     31
+    ],
+    [
+     544,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 544,
+     "page": "328",
+     "text_layer": "In Scotland the \"Black Eagle,\" as it is called (and some equivalent of that name prevails wherever the bird is known), feeds to a great extent upon mountain-hares, while on the Continent it eats marmots and similar animals; it also takes grouse and other birds, lambs, occasionally fawns and the ' calves ' of red deer, and, when pressed by hunger, it does not refuse carrion.",
+     "text": "In Scotland the “Black Eagle,” as it is called (and some equivalent of that name prevails wherever the bird is known), feeds to a great extent upon mountain-hares, while on the Continent it eats marmots and similar animals; it also takes grouse and other birds, lambs, occasionally fawns and the ‘calves’ of red deer, and, when pressed by hunger, it does not refuse carrion.",
+     "differences": [
+      {
+       "text_layer": "\"Black Eagle,\"",
+       "scan": "“Black Eagle,”"
+      },
+      {
+       "text_layer": "' calves '",
+       "scan": "‘calves’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 544,
+   "page": "328",
+   "lines": [
+    [
+     544,
+     36
+    ],
+    [
+     544,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 544,
+     "page": "328",
+     "text_layer": "Its note is a shrill squeal, ending in an abrupt bark.",
+     "text": "Its note is a shrill squeal, ending in an abrupt bark.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 544,
+   "page": "328",
+   "lines": [
+    [
+     544,
+     41
+    ],
+    [
+     544,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 544,
+     "page": "328",
+     "text_layer": "Length 32-36 in.; wing 24-27 in.; the female being decidedly larger than the male.",
+     "text": "Length 32–36 in.; wing 24–27 in.; the female being decidedly larger than the male.",
+     "differences": [
+      {
+       "text_layer": "32-36",
+       "scan": "32–36"
+      },
+      {
+       "text_layer": "24-27",
+       "scan": "24–27"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 544,
+   "page": "328",
+   "lines": [
+    [
+     544,
+     41
+    ],
+    [
+     544,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 544,
+     "page": "328",
+     "text_layer": "Length 32-36 in.",
+     "text": "Length 32–36 in.",
+     "differences": [
+      {
+       "text_layer": "32-36",
+       "scan": "32–36"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up"
+   ],
+   "label": "Length",
+   "value": "32–36",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "81.3–91.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 544,
+   "page": "328",
+   "lines": [
+    [
+     544,
+     42
+    ],
+    [
+     544,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 544,
+     "page": "328",
+     "text_layer": "wing 24-27 in.",
+     "text": "wing 24–27 in.",
+     "differences": [
+      {
+       "text_layer": "24-27",
+       "scan": "24–27"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n543/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "24–27",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "61.0–68.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "nest1",
+     "habits1",
+     "habitat2",
+     "range4",
+     "nest2",
+     "nest3",
+     "food1",
+     "voice2",
+     "size1",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 543,
+   "parts": [
+    [
+     "As regards England,",
+     "of immaturity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 543,
+   "parts": [
+    [
+     "At long intervals",
+     "Lake district."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 544,
+   "parts": [
+    "at best, a rare visitor in the cold season."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 544,
+   "parts": [
+    [
+     "Over this vast",
+     "the tail."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 544,
+   "parts": [
+    [
+     "Some are dull",
+     "by 2'3 in."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "nest1",
+  "habits1",
+  "habitat2",
+  "range4",
+  "nest2",
+  "nest3",
+  "food1",
+  "voice2",
+  "size1",
+  "number1",
+  "number2"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Crotophaga ani",
+ "files": {
+  "sections/wikipedia/Smooth-billed_ani.html": {
+   "url": "https://en.wikipedia.org/wiki/Smooth-billed_ani",
+   "fetched": "2026-12-06T15:53:32Z",
+   "bytes": 164242,
+   "sha256": "06f7f8bf99e3e72cb78ac022271444865f9fe2dc75ea6b846ea4675f4ecfd712",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q256046.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q256046.json",
+   "fetched": "2026-12-05T05:35:32Z",
+   "bytes": 140484,
+   "sha256": "209eb29ad297837776df9b7f38e60d89aa301643e9c201f92716209aa713ac12",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q256046.html": {
+   "url": "https://www.wikidata.org/wiki/Q256046",
+   "fetched": "2026-12-06T15:53:43Z",
+   "bytes": 510783,
+   "sha256": "9e086215b46c90a0be8abc925c2b0e633e1f4797eea3ad10ed467fd2df8e6b14",
+   "licence": "CC0 1.0"
+  }
+ }
+}

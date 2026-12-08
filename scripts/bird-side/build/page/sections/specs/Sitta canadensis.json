@@ -368,6 +368,26 @@
    "map": {
     "fills": [
      {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "Temperate N. Am.",
+       "to": "Temperate N. Am."
+      },
+      "why": {
+       "id": "map2w",
+       "say": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+       "on": [
+        "nest1"
+       ]
+      }
+     },
+     {
       "area": "US-region-south",
       "kind": "winters",
       "word": {
@@ -381,15 +401,6 @@
     "not_drawn": [
      {
       "word": {
-       "id": "nd1",
-       "word": "nest1",
-       "from": "Temperate N. Am.",
-       "to": "Temperate N. Am."
-      },
-      "why": "a part of a continent, told by its climate; no area of the map’s set has that name"
-     },
-     {
-      "word": {
        "id": "nd2",
        "word": "nest1",
        "from": "breeding from the northern tier of States northward",
@@ -401,7 +412,7 @@
    },
    "which": {
     "id": "which",
-    "say": "The South of the United States is filled whole for the book’s “S. States”, the Southern States. Its “Temperate N. Am.” and its “northern tier of States” are not drawn: “About this map” says why.",
+    "say": "The South of the United States is filled whole for the book’s “S. States”, the Southern States. Its “Temperate N. Am.” is drawn as Canada and the main part of the United States, each whole; its “northern tier of States” is not drawn: “About this map” says why.",
     "on": [
      "nest1"
     ]
@@ -439,8 +450,9 @@
     }
    ],
    "map_note": {
-    "text": "The winter land, the South of the United States, is from a book of 1903. The breeding lands are from one sentence of Wikipedia’s, each filled whole. The west of the United States, where that sentence also has the bird breeding, is not filled; nor is the Midwest, nor the north of Mexico, named in a line below.",
+    "text": "Canada and the main part of the United States are filled from a book of 1903, and so is the winter land inside them, the South of the United States. The breeding lands are from one sentence of Wikipedia’s, each filled whole. The west of the United States, where that sentence also has the bird breeding, is not marked as a breeding land; nor is the Midwest. The north of Mexico, named in a line below, is not filled.",
     "of": [
+     "map2",
      "map1",
      "mapw1",
      "mapw2",
@@ -783,10 +795,10 @@
  "doubts": [
   "The picture: the packet names two cuts of the book. The one on p. 277 (leaf 333) shows a head with a dark cap and a plain white face, no stripe at the eye; it stands on the page where the account of the nuthatch before this one ends, and it is not used. The one on p. 278 (leaf 334) has the white eyebrow and the black band through the eye, and the caption proved for this bird (“Fig. 138. — Canada Nuthatch”) stands on that page: it is the hero. I opened both files to tell them apart.",
   "The picture’s maker: the caption says “Ad. nat. del. E. C.”. The credit gives those words, reads them as “drawn from nature by E. C.” and says only that the letters match Elliott Coues’s initials; the figure’s record names Coues as its maker.",
-  "The map, “Temperate N. Am.”: by the rule of names the book’s words hold the continent’s name, and the whole of North America would be filled, from Greenland to Panama, for a bird of northern forests. The first layout filled Canada and the main United States for the same words of the same book (Red-winged Blackbird), and a ruling does the same for “interior North America”; no ruling lists “Temperate N. Am.”, and a writer adds none. The page lists the words as not drawn (a part of a continent, as “North-western Africa” is on the European Robin’s page) and a request for a ruling is written.",
+  "The map, “Temperate N. Am.”: by the rule of names the book’s words hold the continent’s name, and the whole of North America would be filled, from Greenland to Panama, for a bird of northern forests. The first layout filled Canada and the main United States for the same words of the same book (Red-winged Blackbird), and a ruling does the same for “interior North America”; no ruling lists “Temperate N. Am.”, and a writer adds none. The page lists the words as not drawn (a part of a continent, as “North-western Africa” is on the European Robin’s page) and a request for a ruling is written. Second pass of 7 Dec 2026 (the three rulings of that day): the owner ruled that “Temperate N. Am.” is drawn as Canada and the United States. Canada and the main part of the United States are filled as “Lives” for the words; the fill names the ruling as its ground, as the generator lets a fill do, and that ground is handed to the second reader. The words are no longer listed as not drawn. Canada shows the “Breeds” of the article’s sentence, which the generator paints inside the book’s fill, and the South the book’s “Winters”.",
   "The map, “the S. States”: read as the Southern States and filled as the map’s area “South (United States of America)”, kind Winters. That is a judgment: the area’s name is not the book’s name letter for letter, and “S. through” also tells a direction.",
   "The map, Wikipedia’s places: Canada and Alaska are named outright in the opening’s sentence on breeding. The same sentence names the north-east and the west of the United States. The whole country cannot be filled for it: the book’s winter fill lies inside the country, and the generator refuses a sentence’s fill that covers a book’s. So the page fills the smallest area named that the set has: the group of states called Northeast. The Midwest stays plain: no sentence and no words of the book name it, though the book’s “northern tier of States” must reach into it.",
-  "The map, the west of the United States: not filled, though the sentence names it. The set’s only area for it, “West (United States of America)”, holds Alaska, which the sentence names apart, and Hawaii, where no source places the bird. The page was first built with that area filled, and its reader passed the place; but a line under the map that said Hawaii was filled with it was doubted, because no ground shows what the area holds. A map whose line cannot say what it fills should not fill it: the West was taken out, and the line under the map says that the west is not filled. A request is written.",
+  "The map, the west of the United States: not filled, though the sentence names it. The set’s only area for it, “West (United States of America)”, holds Alaska, which the sentence names apart, and Hawaii, where no source places the bird. The page was first built with that area filled, and its reader passed the place; but a line under the map that said Hawaii was filled with it was doubted, because no ground shows what the area holds. A map whose line cannot say what it fills should not fill it: the West was taken out, and the line under the map says that the west is not filled. A request is written. Second pass of 7 Dec 2026 (the three rulings of that day): the west now lies inside the book’s fill of the main part of the United States and shows “Lives”; it is still not marked as a breeding land, and the line under the map says so.",
   "The map, not added: Mexico and its states Nuevo León, Baja California and Sinaloa (rare winter visitors: a hedge), Isla Guadalupe and Isla Socorro (no area of the set; one gone, one a stray), England (one stray bird), the eastern United States of the sentence on the spreading range (a part of the country, and the country cannot be filled over the book’s South).",
   "The length: Wikipedia gives 4.5 in (11 cm); the 1903 book gives a male 4.50–4.75 inches, 11.4–12.1 cm. Wikipedia’s inch figure is the book’s lower end, and 11 cm is a rounding down of it. Both are shown on one ruler.",
   "The wingspan: Wikipedia gives 8.5 in (22 cm); the book’s “extent” of a male is 8.00–8.50 inches, 20.3–21.6 cm; the game card prints 23 cm. Wikipedia’s and the book’s are shown; “extent” is taken as the spread of the wings, as on the other pages made from this book.",

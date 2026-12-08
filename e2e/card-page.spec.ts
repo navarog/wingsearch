@@ -1165,23 +1165,28 @@ test('a click beside the sheet leaves the card, and a selection dragged across t
 
 test('the headings of a card\'s page come in order and none is empty', async ({ page }) => {
   await open(page, VULTURE)
-  const headings = await dialog(page).locator('h1, h2, h3, h4, h5, h6').evaluateAll(els => els.map(el => ({
+  // A page can go on with the part about the bird itself, as this bird's does. That part's headings are its
+  // own, and e2e/bird-side.spec.ts holds them: here they are held to the order and to saying something, and
+  // the page's parts are counted without them, whether the part has arrived or not.
+  const all = await dialog(page).locator('h1, h2, h3, h4, h5, h6').evaluateAll(els => els.map(el => ({
     level: Number(el.tagName[1]),
     // A heading may be written in the game's symbols, each of which has its name as a text.
     text: (el.textContent + ' ' + [...el.querySelectorAll('img')].map(img => img.alt).join(' ')).trim(),
+    ofTheBird: !!el.closest('app-bird-side'),
   })))
+  const headings = all.filter(heading => !heading.ofTheBird).map(({ level, text }) => ({ level, text }))
   expect(headings[0]).toEqual({ level: 1, text: VULTURE.name })
-  expect(headings.filter(heading => heading.level === 1)).toHaveLength(1)
-  expect(headings.filter(heading => !heading.text), 'headings without a text').toEqual([])
-  headings.slice(1).forEach((heading, i) =>
-    expect(heading.level - headings[i].level, `"${heading.text}" after "${headings[i].text}"`).toBeLessThanOrEqual(1))
+  expect(all.filter(heading => heading.level === 1)).toHaveLength(1)
+  expect(all.filter(heading => !heading.text), 'headings without a text').toEqual([])
+  all.slice(1).forEach((heading, i) =>
+    expect(heading.level - all[i].level, `"${heading.text}" after "${all[i].text}"`).toBeLessThanOrEqual(1))
   const parts = headings.filter(heading => heading.level === 2).map(heading => heading.text.replace(/\s+/g, ' '))
   expect(parts).toEqual(['Appendix entry', 'Compatible bonus cards (Best point value)', 'Official rulings', 'Additional related rulings',
     'Fan art'])
-  // The fan art is the last heading: the bird has a card in the Fan Art Pack, of which the site has
-  // no picture, and the part has no heading for it.
+  // The fan art is the last heading of the page's own: the bird has a card in the Fan Art Pack, of which
+  // the site has no picture, and the part has no heading for it.
   expect(headings.at(-1)).toEqual({ level: 2, text: 'Fan art' })
-  expect(headings.map(heading => heading.text)).not.toContain('Fan Art Pack')
+  expect(all.map(heading => heading.text)).not.toContain('Fan Art Pack')
 })
 
 test('a card reached from a ruling of another is drawn anew: its own eggs, its own numbers', async ({ page }) => {

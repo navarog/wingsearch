@@ -1,0 +1,480 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Colluricincla harmonica",
+ "common": "Grey Shrikethrush",
+ "card": {
+  "id": 292,
+  "common": "Grey Shrikethrush",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 26,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This bird is neither a shrike nor a thrush, but it is a predatory bird with a beautiful song",
+  "power": "Reset the birdfeeder and gain all [rodent], if there are any. You may cache any or all of them on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 234,
+   "page": "220",
+   "lines": [
+    [
+     234,
+     10
+    ],
+    [
+     234,
+     11
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 234,
+     "page": "220",
+     "text_layer": "Sp. 123. COLLURICINCLA HARMONICA. Harmonious SHrikeE-THRUSH.",
+     "text": "Sp. 123. COLLURICINCLA HARMONICA. Harmonious Shrike-Thrush.",
+     "differences": [
+      {
+       "text_layer": "Harmonious SHrikeE-THRUSH.",
+       "scan": "Harmonious Shrike-Thrush."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Harmonious Shrike-Thrush”, Colluricincla harmonica",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n233/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the headings of the same book’s other birds in this build are.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 234,
+   "page": "220",
+   "lines": [
+    [
+     234,
+     26
+    ],
+    [
+     234,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 234,
+     "page": "220",
+     "text_layer": "The Colluricincla harmonica is an inhabitant of New South Wales and South Australia, and is one of the oldest-known of the Australian birds, having been described in Latham’s ‘Index Ornithologicus,’ figured in White’s ‘ Voyage,’ and included in the works of all subsequent writers.",
+     "text": "The Colluricincla harmonica is an inhabitant of New South Wales and South Australia, and is one of the oldest-known of the Australian birds, having been described in Latham’s ‘Index Ornithologicus,’ figured in White’s ‘Voyage,’ and included in the works of all subsequent writers.",
+     "differences": [
+      {
+       "text_layer": "‘ Voyage,’",
+       "scan": "‘Voyage,’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n233/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 234,
+   "page": "220",
+   "lines": [
+    [
+     234,
+     31
+    ],
+    [
+     235,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 234,
+     "page": "220",
+     "text_layer": "So generally is it dispersed over the countries of which it is a native, that there are few localities in which it is not to be found, the brushes near the coast, as well as the plains of the interior, being equally frequented by it; it is a very active",
+     "text": "So generally is it dispersed over the countries of which it is a native, that there are few localities in which it is not to be found, the brushes near the coast, as well as the plains of the interior, being equally frequented by it; it is a very active",
+     "differences": []
+    },
+    {
+     "leaf": 235,
+     "page": "221",
+     "text_layer": "bird, living much among the branches, and feeding upon insects of various kinds, caterpillars, and their larye.",
+     "text": "bird, living much among the branches, and feeding upon insects of various kinds, caterpillars, and their larvæ.",
+     "differences": [
+      {
+       "text_layer": "larye",
+       "scan": "larvæ"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n233/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n233/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 235,
+   "page": "221",
+   "lines": [
+    [
+     235,
+     3
+    ],
+    [
+     235,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "221",
+     "text_layer": "The term harmonica applied to this species is very appropriate; for although it does not give utterance to any continued song, it frequently pours forth a number of powerful swelling notes, louder but less varied than those of the Song- Thrush of Europe; and it is somewhat singular that these notes are emitted while in the act of feeding, and while engaged in search of its insect food.",
+     "text": "The term harmonica applied to this species is very appropriate; for although it does not give utterance to any continued song, it frequently pours forth a number of powerful swelling notes, louder but less varied than those of the Song-Thrush of Europe; and it is somewhat singular that these notes are emitted while in the act of feeding, and while engaged in search of its insect food.",
+     "differences": [
+      {
+       "text_layer": "Song- Thrush",
+       "scan": "Song-Thrush"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 235,
+   "page": "221",
+   "lines": [
+    [
+     235,
+     10
+    ],
+    [
+     235,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "221",
+     "text_layer": "The site of the nest is very varied: sometimes a hollow in the upright bole of a small tree is chosen; at others the ledge of a decayed branch, or a rock, or any similar situation.",
+     "text": "The site of the nest is very varied: sometimes a hollow in the upright bole of a small tree is chosen; at others the ledge of a decayed branch, or a rock, or any similar situation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 235,
+   "page": "221",
+   "lines": [
+    [
+     235,
+     12
+    ],
+    [
+     235,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "221",
+     "text_layer": "The nest is a cup-shaped and somewhat slight structure, externally composed of the outer and ner bark of trees, and leaves, and lined with fibrous roots; I have occasionally seen wool intermingled with the outer materials.",
+     "text": "The nest is a cup-shaped and somewhat slight structure, externally composed of the outer and inner bark of trees, and leaves, and lined with fibrous roots; I have occasionally seen wool intermingled with the outer materials.",
+     "differences": [
+      {
+       "text_layer": "and ner bark",
+       "scan": "and inner bark"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 235,
+   "page": "221",
+   "lines": [
+    [
+     235,
+     16
+    ],
+    [
+     235,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "221",
+     "text_layer": "The eggs, which are three i number, and one inch and two lines long by ten lines broad, are of a beautiful pearly white, thinly sprinkled with large blotches of light chestnut-brown and dull bluish grey, the latter colour appearing as if beneath the surface of the shell.",
+     "text": "The eggs, which are three in number, and one inch and two lines long by ten lines broad, are of a beautiful pearly white, thinly sprinkled with large blotches of light chestnut-brown and dull bluish grey, the latter colour appearing as if beneath the surface of the shell.",
+     "differences": [
+      {
+       "text_layer": "three i number",
+       "scan": "three in number"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 235,
+   "page": "221",
+   "lines": [
+    [
+     235,
+     21
+    ],
+    [
+     235,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "221",
+     "text_layer": "In one instance I found a nest of eggs which were brownish white instead of pearly white.",
+     "text": "In one instance I found a nest of eggs which were brownish white instead of pearly white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 235,
+   "page": "221",
+   "lines": [
+    [
+     235,
+     23
+    ],
+    [
+     235,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 235,
+     "page": "221",
+     "text_layer": "The sexes are very nearly alike, the only difference being that the female has the bill browner and an indication of a white stripe over the eye.",
+     "text": "The sexes are very nearly alike, the only difference being that the female has the bill browner and an indication of a white stripe over the eye.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n234/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "food1",
+     "food2",
+     "nest1",
+     "nest2",
+     "size1",
+     "nest3",
+     "sexes"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 234,
+   "parts": [
+    [
+     "Colluricincla harmonica, Gould,",
+     "ii. pl. 74."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 235,
+   "parts": [
+    [
+     "Head brownish grey,",
+     "greenish grey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "food1",
+  "food2",
+  "nest1",
+  "nest2",
+  "size1",
+  "nest3",
+  "sexes"
+ ]
+}

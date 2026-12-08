@@ -1,0 +1,789 @@
+{
+ "bird": "Halcyon smyrnensis",
+ "slug": "white-throated-kingfisher",
+ "name": "White-Throated Kingfisher",
+ "sources": {
+  "wikipedia": "White-throated_kingfisher",
+  "wikidata": "Q735158"
+ },
+ "why": [
+  "Both sources begin with what sets this kingfisher apart from others: the article meets it far from water, living on many kinds of prey, and the 1895 book says it only rarely plunges for a fish. So the lead is the kingfisher away from water. The packet names no figure of the book, so the page has no picture.",
+  "Where the article gives numbers they are shown: the bird drawn against the tunnel it nests in, under Nesting, with the clutch and the days to hatching and to fledging. Habitat was thin and stands with Range under “Where it lives”. The map is the 1895 book’s (India, Myanmar, Sri Lanka, Iran), with China added for a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A kingfisher often far from water",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This kingfisher can often be met far from any water. There it eats prey of many kinds: crabs, small rodents, amphibians, small reptiles, even birds.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1895 book says its habits are very different from those of two other Indian kingfishers: it does catch fish by plunging after them, but only occasionally, and rarely.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "By the 1895 book it lives chiefly on insects and small lizards, and sometimes on mice or land-crabs.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In south Asia people see it often: it sits out in the open inside its territory, on a wire or some other exposed perch.",
+      "on": [
+       "wp:Feeding_and_diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length of the bird",
+       "stat": {
+        "id": "len",
+        "fig": "27–28",
+        "unit": "cm",
+        "as": "27–28 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird’s back, tail and wings are bright blue. Head, shoulders and flanks are chestnut, and so is the lower belly; the breast and throat are white.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Male and female look alike. A young bird looks like a grown one, only duller.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill1",
+      "say": "The big bill is bright red, and so are the legs.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "When it flies, large patches of white show on its blue and black wings.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "It flies fast and straight, and its short, rounded wings whirr.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding_and_diet/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding_and_diet/p1/s2",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:lead/p1/s3",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:lead/p1/s3",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a rat for “rodents”, a frog for “amphibians” and a snake for “reptiles”. The four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "What it hunts is mainly this: big crustaceans, earthworms, insects, lizards, snakes, rodents, frogs and fish.",
+      "on": [
+       "wp:Feeding_and_diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The young get mostly invertebrates to eat: animals without a backbone.",
+      "on": [
+       "wp:Feeding_and_diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–7",
+        "unit": "eggs",
+        "as": "4–7 round white eggs is typical",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1895 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "4 to 7 white rounded eggs",
+         "to": "4 to 7 white rounded eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Eggs: time to hatch",
+       "stat": {
+        "id": "hatch",
+        "fig": "20–22",
+        "unit": "days",
+        "as": "20–22 days",
+        "on": [
+         "wp:Breeding/p1/s11"
+        ]
+       }
+      },
+      {
+       "kicker": "Chicks: time to fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "19",
+        "unit": "days",
+        "as": "19 days",
+        "on": [
+         "wp:Breeding/p1/s11"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird’s own length"
+       },
+       {
+        "label": "Length of a nest tunnel",
+        "other": true,
+        "stat": {
+         "id": "tunnel",
+         "fig": "50",
+         "unit": "cm",
+         "as": "50 cm long",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "The article also notes one nest whose tunnel was 3 feet long."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a tunnel dug in a bank of earth. To begin, both birds fly into a suitable wall of mud, until there is a dent that gives them a hold to perch on. Then they perch and dig on with their bills.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1895 book finds the burrow generally in the bank of a stream or tank, sometimes in a well or on a cliff.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1895 book has the white, rounded eggs lie in a chamber at the end of the burrow.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Breeding starts as the monsoon sets in. The 1895 book has it breed from March to July.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the breeding season it calls loudly in the morning from a perch that stands out, such as a wire or the top of a building in a town.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "disp1",
+      "say": "In its courtship display it flicks its wings stiffly open for one or two seconds, so that the white “mirrors” on the wings show.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "disp1b",
+      "say": "It also lifts its bill high and shows its white throat and front.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The female’s call of invitation is fast and long drawn out, and written “kit-kit-kit”.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1895 book tells of a screaming cry, given almost always in flight.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "IND",
+       "MMR",
+       "LKA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "dist",
+       "from": "Throughout India, Burma, and Ceylon",
+       "to": "Throughout India, Burma, and Ceylon"
+      }
+     },
+     {
+      "area": "IRN",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "Persia",
+       "to": "Persia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "dist",
+       "from": "except in the Himalayas",
+       "to": "except in the Himalayas"
+      },
+      "why": "a range of mountains, where the book has the bird only up to a moderate height in the west; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "the Malay Peninsula, Cochin China",
+       "to": "the Malay Peninsula, Cochin China"
+      },
+      "why": "no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "to Southern China",
+       "to": "to Southern China"
+      },
+      "why": "a limit (“to”): the book says how far the range runs that way"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "Baluchistan",
+       "to": "Baluchistan"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "to Asia Minor and Cyprus",
+       "to": "to Asia Minor and Cyprus"
+      },
+      "why": "a limit (“to”): the book says how far west the range runs"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled whole, though the 1895 book leaves out the Himalayas but for a moderate height in the west. Burma is drawn as Myanmar, Ceylon as Sri Lanka and Persia as Iran. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "dist",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CHN",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "China"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "India, Myanmar, Sri Lanka and Iran are filled from a book of 1895. China is added for a sentence of Wikipedia’s, which names it as an end of the range. The Sinai and Indonesia, named in the first line below, are not drawn; nor is the Indian subcontinent as a whole.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found widely in Asia. Its range starts at the Sinai, runs eastward across the Indian subcontinent, and reaches China and Indonesia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Over much of that range it stays all year, though some populations may move short distances.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a common bird of many kinds of country, mostly open land on the plains where there are wires, trees or other things to perch on.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It has also been seen in the Himalayas at 7500 feet. An 1895 book says it enters those mountains only up to a moderate height, towards the west.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "dist"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The bird is spread widely, and its populations are under no threat.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Its range is growing.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People of the 1800s hunted these birds: the bright feathers went onto hats as decoration.",
+      "on": [
+       "wp:Mortality/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "At night, lights have sometimes been seen to draw these birds in, most of all in the monsoon season, which suggests that the species is partly migratory.",
+      "on": [
+       "wp:Movements/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Of captive birds it is noted that they bathe regularly, yet rarely drink water.",
+      "on": [
+       "wp:Feeding_and_diet/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Nest tunnels have been recorded in a haystack, too.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "An 1895 book adds that in Cachar one observer described this bird as building a rough nest of moss among rocks or large stones.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the white-breasted kingfisher. An 1895 book heads its account “The White-breasted Kingfisher”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described it formally for the first time in 1758, under the name Alcedo smyrnensis.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Smyrnensis is a word made from Smyrna, the name of a city that is İzmir today and lies in Turkey.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Linnaeus cited a book of 1738 by Eleazar Albin, which described the “Smirna Kingfisher” and showed it on a plate. The bird Albin had was kept in alcohol. William Sherard, a botanist, had collected it; he was Britain’s Consul at Smyrna from 1703 to 1716.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Local names include kilkila in Hindi, vichuli in Tamil, ponman in Malayalam and pilihuduwa in Sinhalese.",
+      "on": [
+       "wp:Taxonomy/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Its genus, Halcyon, was introduced in 1821 by William Swainson. In Greek mythology Halcyon is a bird’s name, generally linked with the kingfisher.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Taxonomy/p3/s3",
+   "why": "it tells who split the Philippine bird off as a species of its own, and when; it states no status of this bird"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p2/s1",
+   "why": "it says the populations are under no threat, which agrees with Wikidata’s Least Concern; it names no category and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Reports tell of small birds caught too: sparrows, munias, an Indian white-eye, a red-wattled lapwing’s chick.",
+   "on": [
+    "wp:Feeding_and_diet/p1/s3"
+   ],
+   "why": "cut for length; the lead says that it takes even birds"
+  },
+  {
+   "say": "An 1895 book has the bill dark red with brownish margins, the iris brown and the legs coral-red.",
+   "on": [
+    "bill"
+   ],
+   "why": "a shade apart from the article’s bright red, which stands; the difference is told in the doubts"
+  },
+  {
+   "say": "An 1895 book: chin, throat and the middle of the breast white; the rest of the head, the neck and the lower plumage deep chestnut or chocolate-brown.",
+   "on": [
+    "col"
+   ],
+   "why": "agrees with the article’s colours, which the line on the look tells; said once"
+  },
+  {
+   "say": "An 1895 book gives the length as about 11, the tail as 3·3 and the wing as 4·7.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage names no unit, and the book’s measures are no figures of the data; the article’s length stands on the ruler"
+  },
+  {
+   "say": "An 1895 book: the eggs measure 1·13 by 1·03 on an average.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the passage names no unit, and two numbers in one measure cannot stand as a figure"
+  },
+  {
+   "say": "An 1895 book calls it a common Indian bird.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s line under Where it lives says it is common; said once"
+  },
+  {
+   "say": "In the mangroves of the Sundarbans a density of 4.58 birds, on average, has been noted.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the sentence gives the density by the kilometre, a length and no area, so the figure cannot be drawn or named truly"
+  },
+  {
+   "say": "Wikidata gives a litter size of 5.3.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count"
+  },
+  {
+   "say": "Once a dead bird turned up with the beak stuck fast in a tree’s wood; an accident in a fast chase after prey has been suggested.",
+   "on": [
+    "wp:Mortality/p1/s2"
+   ],
+   "why": "a sad end told as a guess; the three fun facts are things the living bird does"
+  },
+  {
+   "say": "A healthy bird has few predators, with its powerful bill and fast flight. Rare cases are known of a jungle crow and of a black kite preying on one; the victims may have been sick or injured.",
+   "on": [
+    "wp:Mortality/p1/s1"
+   ],
+   "why": "cut for length; Behaviour and voice keeps the calls and the display"
+  },
+  {
+   "say": "A male sits on a high post in his territory that is easy to see, and calls early in the morning.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "cut for length; the line on the loud morning calls says nearly the same"
+  },
+  {
+   "say": "It may flick its tail as well.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the sentence does not say clearly when; the wing display stands"
+  },
+  {
+   "say": "Some parasites are on record for it, and now and then an albino bird.",
+   "on": [
+    "wp:Mortality/p1/s3",
+    "wp:Description/p2/s8"
+   ],
+   "why": "neither sentence says more than that; too little for a line"
+  },
+  {
+   "say": "Five subspecies are recognised; they differ a little in size and in the shade of blue and of brown.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "The brown-breasted kingfisher of the Philippines, once counted with this bird, is now usually held to be a species of its own.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p2/s4"
+   ],
+   "why": "about another bird; it matters here only for the map, and the doubts say so"
+  },
+  {
+   "say": "The Andaman Islands’ race is the larger one, and darker brown below.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "a detail of one subspecies; the Andamans lie inside the filled India"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “White-throated kingfisher”, the revision of 18 November 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q735158, as it stood on 5 December 2026: no mass. Blanford, 1895, pp. 132–133, in the passages held for this page: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “White-throated kingfisher”, the revision of 18 November 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q735158, as it stood on 5 December 2026: no wingspan. Blanford, 1895, pp. 132–133, in the passages held for this page: the only measure of a wing is “wing 4·7”; no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. The lead has no ruler: its facts carry no figure. The one ruler, the bird against its nest tunnel, stands under Nesting: a second reader doubted the title of Size and look over a tunnel’s length.",
+  "The lead: living away from water and on land prey is taken as what the bird is known for; both sources begin there. The loud morning calls from wires and roofs stand under Behaviour and voice.",
+  "Fish: the article counts fish among what it mainly hunts; the 1895 book says it catches fish by plunging only occasionally, and rarely. Both are shown, the book’s in the lead and the article’s under Food. The build has no picture of a fish.",
+  "The clutch: the article has 4–7 as typical, the 1895 book 4 to 7; both are shown and agree. Wikidata’s litter size is 5.3, no whole number, and is not shown.",
+  "The length: the article’s 27–28 cm stands. The 1895 book has about 11 and names no unit in the passage; if inches are meant, that is about 28 cm and agrees. The book’s measures are not shown.",
+  "The bill and legs: bright red in the article; in the 1895 book the bill is dark red with brownish margins and the legs coral-red. The article’s stands; the book’s is among the candidates.",
+  "When it breeds: the article says at the start of the monsoon, the 1895 book from March to July. Both stand in one small line under Nesting and are not weighed against each other.",
+  "The nest: the article has a tunnel of 50 cm in an earth bank (one of 3 feet noted, told under the ruler in feet, as the article has it); the book a burrow generally in the bank of a stream or tank, with a chamber at its end. Both are shown.",
+  "The white on the wings: the article speaks of white patches seen in flight and, for the display, of white wing mirrors. The page takes the two for the same marks but keeps each sentence’s own word.",
+  "The 7500 ft of the Himalayas stay in feet in a small line: a figure on a page is metric only, and the page does not reckon one from the other.",
+  "The density in the Sundarbans is not shown: its unit in the article is a length, which cannot be right for a count of birds on an area.",
+  "The map, the book’s fills: India, Myanmar (the book’s Burma) and Sri Lanka (its Ceylon) for one row of names, and Iran for its Persia, through which the book lets the range run westwards. India is filled whole, though the book leaves out most of the Himalayas. In the map’s set Jammu and Kashmir is an area of its own and stays unfilled.",
+  "The map, not drawn from the book: the Himalayas; the Malay Peninsula and Cochin China (no area has either name); Southern China, Asia Minor and Cyprus (each after a “to”, so a limit by the rule of names); Baluchistan (no area has the name).",
+  "The map, China: filled as “Lives” for the article’s opening sentence, which names it as the eastern end of the range (clause “end”); it joins the filled India and Myanmar by land. The whole land is filled, though the book speaks of the south only.",
+  "The map, not filled from the article: Indonesia, the other end named with China, would stand apart from the other fills (Thailand and Malaysia between are not filled, no sentence names them); the Sinai is no area of the set; the Indian subcontinent and south Asia are regions and not single lands (the set’s area for Southern Asia holds lands the sentences may not mean); the Philippines belong to a bird now usually counted as another species; Turkey is named only for the city behind the name. So Pakistan, Bangladesh and Nepal stay plain, and the line under the map says that only India and Sri Lanka are drawn of the subcontinent.",
+  "The article’s list of subspecies names more lands (Turkey, Egypt, Iraq, Bhutan, Taiwan among them). It is a list, not a sentence; a page cites sentences alone, so nothing is filled for it.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article states a status; its box, which a page does not cite, has the same one. Two sentences are named in status_read: one on the split of the Philippine bird, one that says the populations are under no threat.",
+  "Wingspan and weight: neither the article, the item nor the book’s passages give one; the card prints a wingspan of 42 cm. Two notes say what was read.",
+  "Food pictures: four pairs of picture and word, all read before for other pages, all stand-ins; the note under them says so. Crabs, lizards, frogs and fish are told in lines: the pairs were not read, or the build has no picture.",
+  "Local names: the article’s list has names in other scripts; the page tells four that the article writes in Latin letters.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s)."
+ ]
+}

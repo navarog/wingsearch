@@ -1,0 +1,26 @@
+{
+ "bird": "Chrysococcyx xanthorhynchus",
+ "files": {
+  "sections/wikipedia/Violet_cuckoo.html": {
+   "url": "https://en.wikipedia.org/wiki/Violet_cuckoo",
+   "fetched": "2026-12-06T15:50:46Z",
+   "bytes": 118925,
+   "sha256": "b21c173016260d2a84426fdeb00d20bfa4c7d6ec9cd43f2c645ff9f7b231f85e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q470370.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q470370.json",
+   "fetched": "2026-12-05T05:28:46Z",
+   "bytes": 120805,
+   "sha256": "cfd095e8dfadc77b48576a7b3a9010dfd1e21e2553c37678e9cd08f753fc4d17",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q470370.html": {
+   "url": "https://www.wikidata.org/wiki/Q470370",
+   "fetched": "2026-12-06T15:50:56Z",
+   "bytes": 426996,
+   "sha256": "a82b995ac85c55244d1b554074a79578a2e1a8889168cabe7a9c87192577669b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

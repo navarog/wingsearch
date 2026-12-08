@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Dot of i missing in 'Kingfisher' in the scan; the italic 'breasted' is worn but legible.",
+   "words": "1044. Halcyon smyrnensis. The White-breasted Kingfisher."
+  },
+  "col-1": {
+   "same": true,
+   "note": "chocolate- stands at a line end and brown begins the next line, so the hyphen cannot be told from a line-division hyphen.",
+   "words": "Coloration. Chin, throat, and middle of breast white, all the rest of head, neck, and lower plumage deep chestnut or chocolate-brown"
+  },
+  "bill-1": {
+   "same": true,
+   "note": "coral- stands at a line end and red begins the next line. Dots of i missing in Bill and iris.",
+   "words": "Bill dark red, the margins brownish; iris brown; legs coral-red (Oates)."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "As printed, the mark after ·65 shows two points like a colon (it may be a semicolon whose tail did not print; cannot say), and between 2 and 8 there is a gap with no point visible. The words give the same, ':' and '2 8'. Raised points in 3·3, 4·7, ·65.",
+   "words": "Length about 11; tail 3·3; wing 4·7; tarsus ·65: bill from gape 2 8."
+  },
+  "dist-1": {
+   "same": true,
+   "words": "Throughout India, Burma, and Ceylon, except in the Himalayas, into which this species only penetrates up to a moderate elevation to the westward."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Dots of i missing in India, China, Asia; stems are there.",
+   "words": "Outside of India it ranges throughout the Malay Peninsula, Cochin China, &c., to Southern China, and westwards through Persia and Baluchistan to Asia Minor and Cyprus."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Dots of i missing in This, ispida, its, it, insects, lizards, mice; stems are there.",
+   "words": "This, like Alcedo ispida and Ceryle varia, is a common Indian bird, but its habits are very different from those of the other two Kingfishers, for though it occasionally, but rarely, catches fish by plunging after them, it lives chiefly on insects and small lizards, and sometimes on mice or land-crabs."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Dot of i missing in 'flight'.",
+   "words": "screaming cry, almost always uttered during flight."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The f of 'from' at the start of the second line is worn and looks like a t. Dots of i missing in laying, white, in, which.",
+   "words": "It breeds from March to July, laying 4 to 7 white rounded eggs in a chamber at the end of the usual burrow, which is generally made in the bank of a stream or tank, sometimes in a well, or on a cliff."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Dots of i missing in described and building; the ss of 'moss' is worn but legible.",
+   "words": "In Cachar, however, Mr. E. C. Steuart Baker has described this bird as building a roughly constructed nest of moss amongst rocks or large stones."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Raised points in 1·13 and 1·03.",
+   "words": "The eggs measure on an average 1·13 by 1·03."
+  }
+ }
+}

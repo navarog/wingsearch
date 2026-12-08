@@ -1,0 +1,85 @@
+{
+ "bird": "Circus aeruginosus",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "throughout India, Ceylon, and Burma",
+   "fact": "map1",
+   "why": "“from September or sometimes earlier, till April or May”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "LKA",
+   "kind": "winters",
+   "words": "throughout India, Ceylon, and Burma",
+   "fact": "map1",
+   "why": "“from September or sometimes earlier, till April or May”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MMR",
+   "kind": "winters",
+   "words": "throughout India, Ceylon, and Burma",
+   "fact": "map1",
+   "why": "“from September or sometimes earlier, till April or May”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MAR",
+   "kind": "all-year",
+   "words": "Morocco, Algeria, and Tunisia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DZA",
+   "kind": "all-year",
+   "words": "Morocco, Algeria, and Tunisia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUN",
+   "kind": "all-year",
+   "words": "Morocco, Algeria, and Tunisia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Turkey, Iraq, and Iran",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRQ",
+   "kind": "lives",
+   "words": "Turkey, Iraq, and Iran",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Turkey, Iraq, and Iran",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the greater part of Asia, Europe, and Africa",
+   "why": "the book gives three continents here by their greater part alone, and names no land in them",
+   "fact": "nd1"
+  }
+ ]
+}

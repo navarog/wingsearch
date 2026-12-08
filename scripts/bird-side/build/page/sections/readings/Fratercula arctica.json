@@ -1,0 +1,1249 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Fratercula arctica",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its big, colourful bill, striking look and waddling walk have earned the puffin nicknames such as “sea parrot” and “clown of the sea”.",
+   "key_sha256": "5e0a641c9f8285ea7f751ff279616301e0107523d62d80fde5ee6074b3324372",
+   "note": "The grounds say \"striking appearance, large […]'\". The line leaves out behaviour, which is allowed.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "bill2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a single dive it can take several small fish: its grooved, muscular tongue keeps the first ones in the beak while it goes on catching. Notches like a saw’s along the beak’s edges, pointing inwards, help to keep the row in place.",
+   "key_sha256": "f8b9ba4b25475af64ae81979e311ea7e522756add8de22a86a8c95a4221be81e",
+   "note": "The grounds say \"catch several small […]\", and the fish \"are also retained […]\". The line matches both.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s2",
+    "wp:Food_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "bill2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the parents carry small fishes crosswise in the bill, as many as eight at a time.",
+   "key_sha256": "269903181aa298fecafbde5d99d62c42ef3ecc0bab025282a4f642790ee2f1a2",
+   "note": "The 1899 Saunders manual says \"small fishes, carried transversely in the bills of their parents—as many as eight at a time\". The source kind and year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "bill3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bright plates of the bill grow in spring. When breeding is over they are shed, and the beak looks narrower, with a duller tip and a darker grey base.",
+   "key_sha256": "8e4fdbbec5d1f0a1c4d41afdd263bb843c21c124208cd6d0678d219830210841",
+   "note": "The grounds say \"bright orange bill plates … develop in the spring\", that they \"are shed in […], and that the beak then appears \"less broad, the […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "bill3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in autumn the bill’s horny front sheath comes off in several pieces; the winter bill is much smaller and duller.",
+   "key_sha256": "0f0172917c0ed58a9271a8df0a0bcd21485d709db5eba400cbeecdd7c1967fc1",
+   "note": "The 1899 book says \"In autumn the horny frontal sheath of the bill is shed in several pieces, and the bill is consequently much smaller in winter, as well as duller in colour\".",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 28–30 cm",
+   "key_sha256": "86b61fa295d8060c8292d32484df2ed9d961836b0e9abf2d735778e72f90408a",
+   "note": "The grounds say \"28 to 30 cm … in length from […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 47–63 cm",
+   "key_sha256": "76c7c9dca41325bbefb7b9e04b542dada4f08ffedd3cf2735165dd61e7e0e835",
+   "note": "The grounds say \"Its wingspan is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "stand",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Standing on land: about 20 cm",
+   "key_sha256": "75b854d2b619cabc120ce78cad10efe3fb8b71e5d2840bafa82f0b2ca9cf93c6",
+   "note": "The grounds say \"on land it […]\", and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "w-north",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight in northern Iceland: about 650 g",
+   "key_sha256": "f4b76b57fbfa80b3672bbcc7398b8b7db154802f2bd257b7fa3f1ccec91a58b1",
+   "note": "The grounds say \"a puffin from […]\". The hedge \"about\" and the place are kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "w-faroe",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight in the Faroes: 400 g",
+   "key_sha256": "273ff32ad0c2ba42dec0686a5b175e6dbd1484987e9497cbc4ef1b36da329b90",
+   "note": "The grounds say \"one from the […]\". The source has no hedge, so none is lost.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crown and back are black, the cheek patches light grey, the body and underparts white. Male and female look the same; usually the male is a little bigger.",
+   "key_sha256": "54f52d59cd14ab34c214347804bd0f89735182e04e17ce641975e1accc28e87b",
+   "note": "Matches 'black crown and […]' and 'identical, though the […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats almost nothing but fish. Now and then, above all nearer the coast, it also takes shrimp and other crustaceans, molluscs and worms.",
+   "key_sha256": "b95b8a57859032bf19b3a3f808291e321e67c707309a02a272b6596c36ce6f20",
+   "note": "'almost entirely of fish' and 'occasionally eats shrimp […]' are rendered faithfully, with the hedges kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "fish-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shallow-bodied fish eaten: up to 18 cm",
+   "key_sha256": "d44d56cd461d3bd3244b5f5ef45254d8ca02996128c46766d63ce94545204ca9",
+   "note": "'can eat shallow […]' supports 'up to 18 cm' for shallow-bodied fish.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "fish-usual",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual prey: about 7 cm",
+   "key_sha256": "3dec2d3e22c97147124e474420e2fd9680cd17848199010c14d8255af56e99b9",
+   "note": "'its prey is […]' supports 'usual prey: about 7 cm', and the hedge 'around' is kept as 'about'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult is estimated to need 40 of these small fish a day. Sand eels, sprats, capelin and herring are the kinds eaten most often.",
+   "key_sha256": "bf5a4955a893dc400bb9d9029e5b3602e47e58cb5b21db9edd11e1ce988130fc",
+   "note": "'needs to eat […]' keeps the hedge. The line lists the same four fish as 'being the most […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "0161266b68207b761cb05aacca57325785c10d2fe8df3dd8af52e684971e27ec",
+   "note": "'The female lays […]' supports one egg per clutch. A possible replacement egg would be a new clutch, so the figure is not contradicted.",
+   "rests_on": [
+    "wp:Reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the egg is sat on: about 39–45 days",
+   "key_sha256": "625e606a8e68b0845847c8507aebdca7266ba4121117dfd408cb3a657f9e6680",
+   "note": "'The total incubation […]' gives the same span, with 'around' kept as 'about'.",
+   "rests_on": [
+    "wp:Reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to fledge: 34–50 days",
+   "key_sha256": "ebbc37b569bd81b23688b58c871764e134d381ed8b1b9bd49da372a4dd8707a6",
+   "note": "'The chicks take […]' gives the same span and unit.",
+   "rests_on": [
+    "wp:Reproduction/p7/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Puffins nest in colonies, mostly on small islands, safe there from mammals that hunt on the ground, such as foxes and rats. They dig a burrow on a grassy clifftop or move into a ready-made hole, a rabbit’s for one.",
+   "key_sha256": "cd8034278c87bdeed8d91e0352d795c958f05d6f07ffafb84a5f8618e62e4ec2",
+   "note": "'Most puffin colonies […]' supports the first sentence. 'excavating burrows on […]' support the second.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s3",
+    "wp:Predators_and_parasites/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The egg is big for the bird: on average 61 mm long and 42 mm wide, and about 62 g. Its white shell usually has no marks and soon gets muddy.",
+   "key_sha256": "1c15267adf62a242f7deea5a633f2aa973e41523d6f71accbc581d7e73681bfe",
+   "note": "'averaging 61 mm long by 42 mm wide and weighing […]' and 'usually devoid of […]' match, with the hedges kept.",
+   "rests_on": [
+    "wp:Reproduction/p3/s4",
+    "wp:Reproduction/p3/s5"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has the new egg dull white, freckled or even zoned with pale brown or lilac, and soon stained.",
+   "key_sha256": "3e81f7dcd190eff3b9b274256eec3623b3ea861450e13efcd8312e0b1aa708a7",
+   "note": "Saunders 1899 says the egg is 'at first of a dull white, freckled or even zoned with pale brown or lilac, but the rough granular shell soon becomes stained'. 'New egg' matches 'at first'.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To fish it swims under water, “flying” with half-spread wings for paddles and steering with its feet.",
+   "key_sha256": "67d6938819e8967d9b7f2e8fe37168836d53cfcc83d0d54f09a70fd500d7c684",
+   "note": "The grounds say 'swims underwater using […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It swims fast, can dive quite deep, and can stay down a minute at most.",
+   "key_sha256": "5ad185e44d3cea8f87334eef1cc9fde4160e9ec0c2f9cf5f827a114e87642ffb",
+   "note": "'Can reach considerable […]' carries 'quite deep' and 'a minute at most'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How fast it can fly: 80 km/h",
+   "key_sha256": "08416ae45d970c26fc93207f84c6202eb228a0c0ee3467bf165e1202e016218e",
+   "note": "The flight sentence says 'it can travel […])'. The number, unit and 'can' are kept.",
+   "rests_on": [
+    "wp:At_sea/p2/s4"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Out at sea it is typically silent, though in flight it sometimes makes soft purring sounds. At the colony it keeps quiet above ground, but from inside its burrow comes a growl a little like a chainsaw being revved.",
+   "key_sha256": "7943bc85bed16febd789fcf09d347ff4d2eaf3d81598baea6b5e5dc6c0fa916a",
+   "note": "The line follows 'typically silent at […]' and 'quiet above ground […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wales, the Isle of Man, England, the Faroes, Norway, Iceland and mainland France are each filled whole; the book speaks of haunts, cliffs and coasts. Guernsey and Jersey are filled for the smaller Channel Islands. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "ba79781e13488cf546600784562203ffebc6cf675efcb00c2624c689c7460f1d",
+   "note": "The legend fills Wales, Isle of Man, England, Faroe Islands, Norway, Iceland and France (main part), and fills Guernsey and Jersey for 'nests on many of the smaller Channel Islands'. The book's words speak of 'haunts', 'cliffs' and 'coast', and the 'Named in the book, not drawn' list exists. The book means only parts of England, Norway and France, which the rule allows.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Norway, Iceland, Britain, Ireland, the Faroe Islands and Russia, in Greenland, Nova Scotia and Newfoundland and Labrador. Its southern ends are Brittany in France and, in the west, Maine.",
+   "key_sha256": "35412556e597c09c5252728d8d97b6cc422d3bd22defeea8609c854032d73803",
+   "note": "The grounds list Russia, Iceland, Ireland […] say 'as far south […])'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "share-eu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Of all puffins, in Europe: over 90%",
+   "key_sha256": "2279df8c5bee872a31628491ab150e84ab43c091ddaac984b05eed31a420baed",
+   "note": "The grounds say 'More than 90 […]', meaning of Atlantic puffins. The name 'Of all puffins' can be read as all puffin species, which the grounds do not carry.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "share-isl",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Iceland’s colonies alone: 60%",
+   "key_sha256": "339944ebef624a0ca54ccee87afb2d6e1530812e2a7666dd2e0235dd9ddd0f7b",
+   "note": "The grounds say 'colonies in Iceland […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It passes autumn and winter on the open ocean, in cold northern seas. In winter it may range south as far as North Carolina and the Mediterranean Sea.",
+   "key_sha256": "82218af604a3d273ab83925fad26f23a28d45617e7932148352b88e8af31f98d",
+   "note": "The grounds say 'Spending the autumn […]' and 'in the winter […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until 2015 its status was Least Concern; that year it was changed to Vulnerable. BirdLife International said in 2018 that extinction threatens it.",
+   "key_sha256": "444351bd3eca97d9388bd4685d24ba6374bb18d8f68ed90d54b8f28a3fb78c93",
+   "note": "The grounds say the IUCN in 2015 \"upgraded its status […]'\". They also say BirdLife International in 2018 \"reported that the […]\". The line matches both.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2",
+    "wp:Status_and_conservation/p1/s9"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since 2000 puffin numbers have dropped sharply in Greenland, the Faroe Islands, Norway and Iceland. If the trend holds, then between 2000 and 2065 Europe’s puffins are estimated to shrink by 50–79%.",
+   "key_sha256": "57f08551b305d7f867c6ac51e78c19874cabe89adac687e351ad42876a74f4af",
+   "note": "\"Since 2000, a […]\" in the same four lands matches the line. \"Based on current trends ... decline an estimated […]\" keeps both the hedge and the span.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s7",
+    "wp:Status_and_conservation/p2/s10"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Possible causes: more hunting by gulls and skuas; foxes, dogs, cats and rats brought to some nesting islands; drowning in fishing nets; poisonous residues; less food; a changing climate.",
+   "key_sha256": "a8f13456b3aa13ecbacb78578d645462f540c59faa43d27f8dc662224a09f8aa",
+   "note": "\"Possible causes\" keeps the hedge of \"may be\". The listed causes (gulls and skuas, rats, cats, dogs […] on \"some islands used […]\", toxic residues, nets, food, climate) all match the grounds.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "lundy-then",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lundy, 1939: 3,500 pairs",
+   "key_sha256": "e2541f02e269bf501bd4709d13bb25339844e0c61f5ecac5e31a08cc176150b8",
+   "note": "The grounds say \"from 3,500 pairs […]\" on Lundy.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "lundy-now",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lundy, 2000: 10 pairs",
+   "key_sha256": "44a7b01637376a0f6dff7df8293ff230c7e62b864667ac0f27a4322c64a83008",
+   "note": "The grounds say \"to 10 pairs […]\" on Lundy.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Lundy rats were the main cause: they had multiplied on the island and ate eggs and young chicks. After the rats were removed, a young puffin was seen in 2005: the island’s first home-raised chick in 30 years, it is believed.",
+   "key_sha256": "d32cf5cb59e1234a250de4aa791f930dd2360493cf669c50dc9b8847a4b7d08c",
+   "note": "\"Mainly due to […]\" supports the first sentence. \"In 2005, a […]\" supports the second, and the hedge \"it is believed\" is kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s6",
+    "wp:Status_and_conservation/p1/s7",
+    "wp:Status_and_conservation/p1/s8"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once a year, out at sea, the puffin drops all its main wing feathers at once. It then goes a month or two without flying at all.",
+   "key_sha256": "20ce807b0f4ef8a27da5379f54ee21514e48eb8b0105ee4b6cf888453de4bd65",
+   "note": "\"While at sea […]\" supports \"once a year, out at sea\". \"Sheds all its […]\" supports the rest.",
+   "rests_on": [
+    "wp:At_sea/p2/s6",
+    "wp:At_sea/p2/s7"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young puffin leaves the nest by night. Not yet able to fly properly, it gets to the sea walking, running and flapping.",
+   "key_sha256": "94baeea3f1819fc3ecc61c224aa08f005f83ed9b459754dad5f6769b972b9a67",
+   "note": "The grounds say the chick \"leaves its nest […]\". They also say \"It cannot fly […]\", matching the line.",
+   "rests_on": [
+    "wp:Reproduction/p7/s8",
+    "wp:Reproduction/p7/s9",
+    "wp:Reproduction/p7/s10"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Heimaey, an island of Iceland, children by tradition rescue young puffins that get confused, perhaps by street lights, and land in the village; they let them go at the sea.",
+   "key_sha256": "4fecf8b910e0eb720048c3d4230b4356ff1e834decf4e43d60534497f838ae4c",
+   "note": "The grounds name \"A tradition ... on the Icelandic […]\". Fledglings \"sometimes get confused […] land in the village. The children \"liberate them to […]\".",
+   "rests_on": [
+    "wp:In_culture/p4/s1",
+    "wp:In_culture/p4/s2",
+    "wp:In_culture/p4/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To bring puffins back to an island in Maine, people moved 954 young ones there from Newfoundland and set up puffin decoys: the newcomers were to think a colony was already there.",
+   "key_sha256": "1f26f4db637cdc083960760d4cef0514623a5502586326c83f53e6f0af21ad4c",
+   "note": "Nestlings were translocated \"from Great Island […]\" in Maine, \"with 954 young […]\". Decoys were installed \"to fool the […]\".",
+   "rests_on": [
+    "wp:On_land/p3/s6",
+    "wp:Status_and_conservation/p5/s3",
+    "wp:Status_and_conservation/p5/s5",
+    "wp:Status_and_conservation/p5/s8"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fratercula comes from Medieval Latin and means “little friar”: the bird’s black and white feathers look like a monk’s robes.",
+   "key_sha256": "d24a0440105318ed0511b424bb948574b067719015ca82cb329e4da746ae6eb6",
+   "note": "The grounds say 'Medieval Latin fratercula […]'. The line says only this.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Puffin” was first a word for the salted, fatty meat of young Manx shearwaters, which are no relatives. The Atlantic puffin got the name much later, possibly because it nests in a similar way.",
+   "key_sha256": "cad608537c4ca8560dbfb98c158bcade6b43c5ded73d5e1cb8a2bf5c09acbdf6",
+   "note": "The grounds say 'originally applied to […]' and 'at a much […]'. The line keeps the hedge 'possibly'.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p2/s3",
+    "wp:Taxonomy_and_etymology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lundy, a British island, has its name, people say, from lund-ey: Norse for “puffin island”. An 1899 book gives the same: lunde, puffin, and ey, island.",
+   "key_sha256": "e470365af8fd1efbddea480fe5c6fd31c3fc6d95812386f86571ab424a11ca51",
+   "note": "'Is reputed to […]\"' carries 'people say'. Saunders' 1899 manual gives '(lunde puffin, ey island)', which matches the line's source and year.",
+   "rests_on": [
+    "wp:In_culture/p2/s2",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long a chick needs depends on how much food there is.",
+   "key_sha256": "28a7d6ce4b086c4377b060d1262b03945fe0b73108cd4520b5fec610f73cfa63",
+   "note": "The note stands beside the fledging figure. The grounds say 'take from 34 […]'.",
+   "rests_on": [
+    "wp:Reproduction/p4/s1",
+    "wp:Reproduction/p7/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Isle of Wight, or on the mainland of Dorsetshire, Devon and Cornwall; but numbers breed in the Scilly Islands, and myriads burrow in the slopes of Lundy Island”, and the map does not draw it: islands and counties, and no area of the map’s set has any of their names.",
+   "key_sha256": "9660a795da4b628bb9ef3e580fe5118f4abb6a2b96ee247e93754c6f34d5f35a",
+   "note": "The quote matches the book's words. The Isle of Wight, Dorsetshire, Devon, Cornwall, the Scilly Islands and Lundy are islands and counties, and the map's list (Wales, England, Isle of Man and so on) shows none of these names. The full set is not given, so this is judged on what the grounds show.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Atlantic coast of America down to the Bay of Fundy, migrating in winter as far as Massachusetts”, and the map does not draw it: a coast of a continent, told by its ocean, and two limits (“down to”, “as far as”); “America” is no one area of the map’s set.",
+   "key_sha256": "1b97f839e4a0a9a37782d4d96514f2d3215787f02469e20117317dbe77484b26",
+   "note": "The book has 'breeds on the Atlantic coast of America down to the Bay of Fundy, migrating in winter as far as Massachusetts'. This is a coast and two limits, and 'America' is not a single area, as the note says.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “off the Berlengas Islands in June; while in winter the bird is not uncommon in the Mediterranean as far east as Sicily, and it has wandered to the Canary Islands”, and the map does not draw it: no area of the map’s set is named for the Berlengas, and the birds were seen off them, at sea; the Mediterranean is a sea and Sicily a limit (“as far east as”); to the Canary Islands the bird has only wandered.",
+   "key_sha256": "fdbac7b449fbe55e94fd6409c825390efd1794be565a57afefc9e3e5808018b6",
+   "note": "The book has 'I observed numbers off the Berlengas Islands', 'not uncommon in the Mediterranean as far east as Sicily' and 'it has wandered to the Canary Islands'. These are at sea, a sea with a limit, and a wanderer, as the note says.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for the places marked “Wikipedia”. Iceland, Norway and the Faroes are “Lives” for the book’s words; the first line below names them as breeding lands. Of Russia only Murmansk is drawn. Not drawn: the last line’s open ocean, and North Carolina and the Mediterranean, its southern ends in winter.",
+   "key_sha256": "91841bac96c35362b3ce9c11b4713bc2dc37e9504ac843f5f5d9a4f92cd4a9c9",
+   "note": "The map lists Lives: Faroe Islands, Norway, Iceland and Murmansk, and Russia is not filled. The book's words are 'visit the Færoes' and 'vast colonies on the coast of Norway… as well as in Iceland'. The breeding line names these lands, and the ocean, North Carolina and the Mediterranean ('may range') are not drawn.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range3",
+    "range3",
+    "nest3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Tourism/p1/s2",
+    "wp:Distribution/p1/s6",
+    "wp:lead/p1/s3",
+    "wp:lead/p3/s1",
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Many haunts exist in Wales, as well as a few in the Isle of Man”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "165723b2c44da6b9d978d3d2f9586c99378401db61c84ccbe6a10edc1c7f1141",
+   "note": "'Many haunts exist in Wales' says the bird is found in Wales. That carries 'Lives'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Isle of Man” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Many haunts exist in Wales, as well as a few in the Isle of Man”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "072ea0fdfc5c9c41e534d176637c0668572e0104cf7527c85c243069bb4ccb81",
+   "note": "'As well as a few [haunts] in the Isle of Man' says the bird is found there. That carries 'Lives'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the only resorts known on the east side of England”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1d4b6464bed74e273eb08498c9f588d73888d0f4d2a227d8ee790920eab81b12",
+   "note": "The book names the 'Flamborough range of cliffs, and some of the Farne Islands' as 'resorts known on the east side of England', so the bird is found in England. These are only parts of England, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the rock-birds which visit the Færoes”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "30ec1cb3475a8383789b532755e4bb031715ad675683d87019d0fd98f27d6141",
+   "note": "'the most abundant of the rock-birds which visit the Færoes' says the bird is found there. 'Færoes' is a spelling of Faroe Islands.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “vast colonies on the coast of Norway—especially north of the Arctic circle—as well as in Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ee5427e8f8ab3fab8abf760e83683dbe10cda9940edf3c028db0a6c0ed653024",
+   "note": "'vast colonies on the coast of Norway' says the bird is found in Norway. Only the coast is meant, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “vast colonies on the coast of Norway—especially north of the Arctic circle—as well as in Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ad9006bc1112d4f12e5ae24e26ec06a5695eeb88bed45a0c09a4b24882986d13",
+   "note": "'vast colonies ... as well as in Iceland' says the bird is found in Iceland.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Guernsey” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “nests on many of the smaller Channel Islands, as well as on the coast of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d65906fdcdf187b70619d4244c5c3c3a0bf98e1de2545d66ff62e72c1dbcc0d8",
+   "note": "The book says only 'many of the smaller Channel Islands'. That is a group name covering both Guernsey and Jersey, not a name of Guernsey, and it does not say which islands are meant.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Jersey” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “nests on many of the smaller Channel Islands, as well as on the coast of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0174b11b046448e3328c11d8db400cb64c0d5794d482f83d348b7224a176f8b0",
+   "note": "'many of the smaller Channel Islands' does not name Jersey. It is a group name for two areas of the list, and 'smaller' does not point to Jersey.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “nests on many of the smaller Channel Islands, as well as on the coast of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6d6ae1510e43e3b381a0ee1cb2b9195bd94ffa52a9320e5aa42910e66efbcb1d",
+   "note": "'the Puffin nests ... on the coast of France' says it breeds in France. The coast is a part of the area, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Ireland” and “United Kingdom” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Ireland, Britain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "35aff3d3bc00d56e68e53b56c7def46c9d046b5828f6e8c4dab52142c423a846",
+   "note": "'The Atlantic puffin […] ... Ireland, Britain' names both lands as breeding places, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Greenland”, “Newfoundland and Labrador” and “Nova Scotia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Greenland, Newfoundland and Labrador, Nova Scotia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bf2cc34713321c04d87c8fa1a9abe3fd3453969bbadd58397a90c5a3997a8fc9",
+   "note": "'breeds in ... Greenland, Newfoundland and […]' names all three as breeding places, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maine” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Maine”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "94e2f2f7de59c37dc8500cb4f9994d2391d4d4ab3422e28ee854afcf4a882bac",
+   "note": "'4000 puffins nest […]' says it breeds in a part of Maine.",
+   "rests_on": [
+    "wp:Tourism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Murmansk” is filled and listed under “Lives”, for these words of Wikipedia’s: “Murmansk”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8ea5320edf9a4736b0ef47dbab24477ed0446cd218ecfb537122e53cfa0262d9",
+   "note": "The sentence says colonies \"are also found\" in \"the Murmansk area […]\" with no hedge, so the bird is plainly found there. That carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "112bdff84a40dcf79c3a6130ec40c5feefbaad82a96536a133be8da38b0eac2e",
+   "note": "The sentence gives only \"rated as vulnerable […]\", with no year. That matches Wikidata's status and states no other or newer one.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0e93e4b9037bcf05f338ab624e55e15d1e72a9aa585e832e5f8e0766cdb9a694",
+   "note": "The sentence is about colonies, predators, gulls and skuas, and states no Red List status at all. So it states no other status and no newer year.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3660697bb8692b5fd8c0fc775c4d22e0298fbde60cb32c28a3adaf64ca60b7a8",
+   "note": "The sentence speaks only of threats \"from the sky\" when the birds come ashore, and states no Red List status or year.",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bright bill",
+   "key_sha256": "1e5b653bf6ea567834c81216b21b53c09c7b4274e45b841470bd027c7b1fa0c5",
+   "note": "What stands under the title is about the bill: \"large, colourful bill\", \"bright orange bill plates\", the grooved tongue and serrations, fish carried in the bill. The seasonal duller bill is reported under it, so the title claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:lead/p4/s2",
+    "wp:Food_and_feeding/p2/s2",
+    "wp:Food_and_feeding/p2/s3",
+    "food1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "0ce49a16b8b9b0cf46feaab52d22872571354eba0592c1515c9ccd62cb9cdc63",
+   "note": "\"28 to 30 cm ... in length from […]\" is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "a04542bf6dd60e4ad10ee311c906167b14ab0b380074e8b523f027b80370601e",
+   "note": "\"Its wingspan is […]\" means the spread wings, not the wing length, so the row name fits.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its height, standing",
+   "key_sha256": "b5700f4a7992c3910a7e4649ad7ef9ea1ae067fe9d12a6619b4efc2861a7d778",
+   "note": "\"on land it […]\" fits \"Its height, standing\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "43fc008c550ef29d96ec2de5b9d5e3106aea53bbb9b66d12675c4ccbd746dd65",
+   "note": "Under the title stand length, wingspan, height, example weights, plumage colours and the likeness of the sexes. \"Size and look\" covers these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Taxonomy_and_etymology/p4/s3",
+    "wp:Taxonomy_and_etymology/p4/s3",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The puffin itself",
+   "key_sha256": "3bd556700533e0e0c7eb0ef8653db57252aae74be6fd737f56719a51682ca271",
+   "note": "The figure is the length \"from the […]\", which is the whole bird. A row named for the puffin itself claims nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "01c8dbb59b2474be296ba17386a4fc9df692ca11b0c3eeea530c7692304bf646",
+   "note": "The line stands over 'fully a month', which is the book's own 'Incubation lasts fully a month', and the source is Saunders' 1899 Manual.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In their retreat, says an 1899 book:",
+   "key_sha256": "1776798bc0c90b95cad5a29c34c5ee78a077de115846b4e301aceb072b849ca6",
+   "note": "The book says the nestlings 'remain for about three weeks in their retreat' (Saunders, 1899). The line keeps 'in their retreat', so it does not claim this as the fledging time.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the egg",
+   "key_sha256": "3dbe3077694906dc87289be86983145c602ffd219648ae144ddb66cd796394c0",
+   "note": "'The total incubation […]': time on the egg, with the hedge kept as 'about'.",
+   "rests_on": [
+    "wp:Reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until the chick fledges",
+   "key_sha256": "c7625fc9a33ed8c6c6a5aae90b5455d3c5d917478503bb78d7686c85ddab8887",
+   "note": "'The chicks take […]' fits the row name 'Until the chick fledges'.",
+   "rests_on": [
+    "wp:Reproduction/p7/s1"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the line introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "37955d984e942f34603ffd060e89436d7138ad8d3a0767f6bf4b90f95f3f3acc",
+   "note": "The section holds fishing, swimming, diving and flight (behaviour) and the sounds at sea and at the colony (voice). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:At_sea/p2/s4",
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Wales, the Isle of Man, England, the Faroes, Norway, Iceland and mainland France are each filled whole; the book speaks of haunts, cliffs and coasts. The smaller Channel Islands, where the book has the bird nest, are not drawn. “About this map” lists all that the book names and the map does not draw.",
+   "key_sha256": "8ecd4690db03f6224c7209addad2b918f75dc2edd5919e75048668ce432c63fc",
+   "note": "The legend fills Wales, Isle of Man, England, Faroe Islands, Norway and Iceland under Lives and France (main part) under Breeds, all for the book's words of haunts, resorts, cliffs and coasts. The \"Named in the book, not drawn\" list includes \"many of the smaller Channel Islands\" among the other places the book names.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "share-eu",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Share found in Europe: over 90%",
+   "key_sha256": "fdc52f52d86c8a5fafe7d45b5144d000bd73ec81de6b483ce9b0004c7e5caa77",
+   "note": "The sentence says \"More than 90 […]\"; \"over 90%\" keeps both the figure and its hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “many of the smaller Channel Islands”, and the map does not draw it: a name for a group of islands, of which the book means the smaller ones; no area of the map’s set has that name.",
+   "key_sha256": "556adebc411981b523c7978dca1fa4b4b51665ea11f900e07ffdab3d0a51bdba",
+   "note": "The book does say \"nests on many of the smaller Channel Islands\", and that is a group of islands. But the grounds do not give the map's set of area names, so the claim that no area of the set has that name cannot be checked.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for the places marked “Wikipedia”. Iceland, Norway and the Faroes are “Lives” for the book’s words; the first line below names them as breeding lands. Of Russia only Murmansk is drawn. Not drawn: the last line’s open ocean, and North Carolina and the Mediterranean, its southern ends in winter.",
+   "key_sha256": "62c672fb9f9a2c3d43f70721833a062ba10d53e4183d02437e631add666b3be2",
+   "note": "The legend shows the 1899 book's fills beside the Wikipedia-marked places. Iceland, Norway and the Faroes are Lives for the book's words, and \"The Atlantic puffin […]\" names them as breeding lands; of Russia the map draws only Murmansk, and the open ocean, North Carolina and the Mediterranean (\"may range as […]\") are not drawn.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range3",
+    "range3",
+    "nest3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Tourism/p1/s2",
+    "wp:Distribution/p1/s6",
+    "wp:lead/p1/s3",
+    "wp:lead/p3/s1",
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The bright bill",
+   "key_sha256": "87b73190393df1b43e0eaaee77118086afbf47ff8daa9ccbfc5e6ab4fc1f71d3",
+   "note": "The part under the title speaks of the \"large, colourful bill\", the fish held in the beak, and the \"bright orange bill plates\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p4/s2",
+    "wp:Food_and_feeding/p2/s2",
+    "wp:Food_and_feeding/p2/s3",
+    "food1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “many of the smaller Channel Islands”, and the map does not draw it: a group of islands; the book means only its smaller ones and names none of them.",
+   "key_sha256": "ea9ee5e38978b9a84aaa28e6f346642f51cb41c68c750ef028fe45772b77ef1b",
+   "note": "The book says \"the Puffin nests on many of the smaller Channel Islands\" and names none of them, so the note's account of the words is right. That the map leaves this group of islands undrawn agrees with the rule for a group of islands.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "which",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "Wales, the Isle of Man, England, the Faroes, Norway, Iceland and mainland France are each filled whole; the book speaks of haunts, cliffs and coasts. The smaller Channel Islands, where the book has the bird nest, are not drawn. “About this map” lists all that the book names and the map does not draw.",
+   "key_sha256": "6710b91c69ec1d69129bea1e0b919b683f25ef3e2cd4d0947ae6bbb2231f18ea",
+   "note": "The legend fills Wales, the Isle of Man, England, the Faroe Islands, Norway, Iceland and France (main part) for the book's words on haunts, the Flamborough cliffs and the coasts of Norway and France. The 'not drawn' list holds 'many of the smaller Channel Islands' and the book's other places, such as the Berlengas, Sicily and the Canary Islands.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for the places marked “Wikipedia”. Iceland, Norway and the Faroes are “Lives” for the book’s words; the first line below names them as breeding lands. Of Russia only Murmansk is drawn. Not drawn: the last line’s open ocean, and North Carolina and the Mediterranean, its southern ends in winter.",
+   "key_sha256": "4a1d1d16d89447e4634bf46c64be6536cf9a3b764c3b50db5e536afd8db3d3ee",
+   "note": "Wikipedia's 'breeds in Russia, Iceland, … Norway, … and the Faroe Islands' bears out the breeding claim, and the map draws only Murmansk of Russia, for 'the Murmansk area […]'. North Carolina and the Mediterranean are not drawn, and the page line beside the note keeps the source's 'may range as […]'.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range3",
+    "range3",
+    "nest3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Tourism/p1/s2",
+    "wp:Distribution/p1/s6",
+    "wp:lead/p1/s3",
+    "wp:lead/p3/s1",
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the map the areas “Newfoundland and Labrador”, “Greenland” and “Nova Scotia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Greenland, Newfoundland and Labrador, Nova Scotia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ed55d63ee3b734c144fcc25971c569955dc94a92ab72352d399772cd7164487c",
+   "note": "The sentence says 'The Atlantic puffin […]' without a hedge, which carries the Breeds fill for all three.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Wales, the Isle of Man, England, the Faroes, the main part of Norway, Iceland and mainland France are each filled whole; the book speaks of haunts, cliffs and coasts. The smaller Channel Islands, where the book has the bird nest, are not drawn. “About this map” lists all that the book names and the map does not draw.",
+   "key_sha256": "af94b30bc1385def38ea5c7fb5c8e6f344d8970213c1622d94a1bd3e66a349c9",
+   "note": "The map's own words list Wales, Isle of Man, England, Faroe Islands, Norway (main part) and Iceland under Lives and France (main part) under Breeds. \"Many of the smaller Channel Islands\" stands among the places named in the book and not drawn, as do the other book places outside the drawn areas.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for the places marked “Wikipedia”. Iceland, the main part of Norway and the Faroes are “Lives” for the book’s words; the first line below names them as breeding lands. Of Russia only Murmansk is drawn. Not drawn: the last line’s open ocean, and North Carolina and the Mediterranean, its southern ends in winter.",
+   "key_sha256": "b0768e42919a7f0ee3a4680b9539e6cce015ef33e8e3f9aba33b7821b74f7f98",
+   "note": "The Wikipedia line \"breeds in Russia […]… Faroe Islands\" carries the first line's breeding lands, and Murmansk is the only Russian area on the map. The not-drawn open ocean and the winter range \"as far […]\" match the last line, which keeps the source's \"may\".",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range3",
+    "range3",
+    "nest3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Tourism/p1/s2",
+    "wp:Distribution/p1/s6",
+    "wp:lead/p1/s3",
+    "wp:lead/p3/s1",
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fratercula arctica",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “vast colonies on the coast of Norway—especially north of the Arctic circle—as well as in Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9b9af54639f2682236510f2e730eff96af0aeaa4dc534a3f9b02c5e71f85d342",
+   "note": "The book says \"vast colonies on the coast of Norway—especially north of the Arctic circle\", so the bird is found in Norway, which carries Lives. Under the rule it is no fault that the book means only the coast, especially the north, while the whole main part is filled.",
+   "rests_on": [
+    "range3"
+   ]
+  }
+ ]
+}

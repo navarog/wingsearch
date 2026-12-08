@@ -1,0 +1,82 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals 'THE COMMON BUZZARD.'; second line in capitals and small capitals 'BÚTEO VULGÁRIS, Leach.' with stress marks on the U and the A, taken as type style. The last D of BUZZARD is a little broken at its right side but reads as D.",
+   "words": "THE COMMON BUZZARD. Búteo vulgáris, Leach."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Print has single curly quotation marks round 'common' and long dashes before 'especially' and after 'west', as in the words.",
+   "words": "As regards the British Islands, the epithet ‘common’ is annually becoming less and less applicable to this species; but there are districts in England—especially in the west—as well as Wales, where the bird may still be seen circling high in the air, and be heard uttering its plaintive mewing cry."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Sixty years ago it used to breed in Norfolk and other eastern counties abounding with Partridges and ground-game, without being considered incompatible with their existence; but with the increase of Pheasant-worship the doom of the Buzzard was sealed."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Degree sign after 66; 'B. desertorum' in italics within round brackets.",
+   "words": "The Common Buzzard appears to reach its northern breeding-limit at about lat. 66° in Sweden; while in Russia it is seldom found to the east of the Baltic Provinces or of the Vistula, beyond which its place is taken by the more rufous African Buzzard (B. desertorum of many authors); and Dr. Menzbier thinks that where the two forms or species meet they interbreed."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The words end with the semicolon after Europe, which is in the print.",
+   "words": "From Poland westward, however, the Common Buzzard is generally distributed throughout Europe;"
+  },
+  "range2-2": {
+   "same": true,
+   "words": "migrating to some extent even from Northern Germany during the colder months, but residing in the central districts."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Our Buzzard, however, inhabits the Cape Verde Islands, Canaries and Madeira, while the Azores owe their name to its abundance when the Portuguese discovered that group."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Cliffs, especially those covered with ivy or scrub, are favourite resorts in Wales, the Lake country and Scotland; but in wooded districts the nest is usually built in a tree, and, when placed in a fork, is frequently a deep, bulky structure of sticks, with a slight cavity on the top, lined and surrounded with green leaves, which are renewed from time to time."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "Dash between 3 and 4; raised points in 2·25 and 1·75; 'measure-' / 'ments' is divided at a line end.",
+   "words": "The 3–4 eggs are greyish-white, blotched and streaked with reddish-brown and pale lilac; measurements 2·25 by 1·75 in."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "Both birds take part in incubation, which usually begins about the middle of April and lasts four weeks."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'mam-' / 'mals' is divided at a line end.",
+   "words": "There is no evidence that this species is destructive to game, its ordinary food consisting of field-mice, moles and other small mammals, frogs, reptiles, grasshoppers, and even earth-worms; but it takes small birds when it can pounce upon them unawares."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "Unless pressed by hunger, it is sluggish in its habits, though when on the wing its spiral gyrations are remarkably graceful."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised point in 14·5; colon after Length, semicolon after the second 'in.'.",
+   "words": "Length: male 21 in., wing 14·5 in.; female 23 in., wing 16 in."
+  },
+  "lenm-1": {
+   "same": true,
+   "words": "Length: male 21 in."
+  },
+  "lenf-1": {
+   "same": true,
+   "note": "Raised point in 14·5.",
+   "words": "Length: male 21 in., wing 14·5 in.; female 23 in."
+  },
+  "wingm-1": {
+   "same": true,
+   "note": "Raised point in 14·5; the words run over two lines of the cut-out.",
+   "words": "male 21 in., wing 14·5 in."
+  },
+  "wingf-1": {
+   "same": true,
+   "words": "female 23 in., wing 16 in."
+  }
+ }
+}

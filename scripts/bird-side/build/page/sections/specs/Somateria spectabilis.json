@@ -1,0 +1,806 @@
+{
+ "bird": "Somateria spectabilis",
+ "slug": "king-eider",
+ "name": "King Eider",
+ "sources": {
+  "wikipedia": "King_eider",
+  "wikidata": "Q207846"
+ },
+ "why": [
+  "The lead is the knob over the bill of the male: the article derives the word “king” from it, and the 1903 book tells how the bill swells for the breeding season and shrinks again in winter. The male’s colours and the book’s remark that a female is known by her bill stand with it.",
+  "The packet sets no picture, so the page opens with its lead. The map is filled from the article’s sentences alone: the 1903 book names lands only as ends of the bird’s journeys, and what it says of the range stands as a line of Range. Length and wings share a ruler; the weights stand as figures, the swing of one bird’s weight through the year among the fun facts."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A knob like a crown",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male king eider has an orange knob above his bill, shaped rather like a crown. That knob is why the bird is called “king”.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s4"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "His feathers of many colours also make one think of a king’s robes.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book says that in the breeding season the grown male’s bill grows huge lumps, rounded or squarish, that bulge high out of its line.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The book says the lumps are soft and held up by a fatty mass, and that in winter they shrink and flatten.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The male is mostly black, with a white breast tinged with buff and a head of many colours. Neck, nape and head are pale bluish grey, with pale green on the cheek.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "In the article’s description the bill is red, its nail white and its large knob yellow. A 1903 book calls the bill reddish-orange.",
+      "on": [
+       "wp:Description/p1/s8",
+       "bill"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A 1903 book says a female can hardly be told from other female eiders by her feathers, but is readily recognised by her bill.",
+      "on": [
+       "female"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "50–70",
+        "unit": "cm",
+        "as": "50–70 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "86–102",
+        "unit": "cm",
+        "as": "86–102 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A male’s weight, on average",
+       "stat": {
+        "id": "w-m",
+        "fig": "1.668",
+        "unit": "kg",
+        "as": "1.668 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "A female’s weight, on average",
+       "stat": {
+        "id": "w-f",
+        "fig": "1.567",
+        "unit": "kg",
+        "as": "1.567 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "The female is warm brown all over, with head and neck a little paler. Now and then she is called a “queen eider” in everyday talk.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look-e",
+      "say": "A 1903 book says the drake, the male, moults into an “eclipse” plumage that is in a general way like that of the duck, the female.",
+      "on": [
+       "eclipse"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "King eiders pass most of the year at sea, close to coasts in the far north.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Habitat_and_range/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "They migrate to the Arctic tundra and breed there in June and July, on tundra of many kinds.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Habitat_and_range/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book calls it a thoroughly maritime bird, much attached to its Arctic waters and sometimes found far out at sea.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "crustaceans"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "king crabs"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “crustaceans” and a crab for “king crabs”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food: starfish, sea anemones, sea urchins and mollusks, as well as crustaceans such as king crabs.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "At sea, where it spends a large part of the year, it dives for animals without backbones that live on the sea bed.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In the breeding season it feeds more on lakes and ponds of fresh water. There it dabbles, eating mainly small invertebrates plucked off the top of the water.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–7",
+        "unit": "eggs",
+        "as": "2–7 eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "Another sentence of the article:",
+        "stat": {
+         "id": "clutch-lead",
+         "fig": "4–7",
+         "unit": "eggs",
+         "as": "four to seven eggs",
+         "on": [
+          "wp:lead/p1/s3"
+         ]
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "22–23",
+        "unit": "days",
+        "as": "22 to 23 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight at birth",
+       "stat": {
+        "id": "hatch",
+        "wd": "P2067:1"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female makes the nest, which is usually near water: a scrape in the ground. She lines it with plants and with down feathers off her own body.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Only the female sits on the eggs.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book counts about 6 eggs, dull greenish-gray, smaller than other eiders’ and laid mostly in July.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Flocks and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In winter the birds can gather in large flocks on coastal waters that suit them.",
+      "on": [
+       "wp:Habitat_and_range/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Some winter flocks number more than",
+       "stat": {
+        "id": "flock",
+        "fig": "100,000",
+        "unit": "birds",
+        "as": "100,000 birds",
+        "on": [
+         "wp:Habitat_and_range/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The male sings a trembling coo, like a dove’s. It has been written down as “hoo-hoo-hooo” or “croo-croo-croo”.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice2",
+      "say": "The female makes several kinds of low sound: growls, grunts and clucks.",
+      "on": [
+       "wp:Voice/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-AK",
+      "CAN",
+      "GRL",
+      "su-NSV",
+      "RUS"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat_and_range/p1/s2",
+      "from": "Alaska",
+      "to": "Russia"
+     }
+    },
+    {
+     "area": "CA-region-eastern-canada",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat_and_range/p1/s3",
+      "from": "eastern Canada"
+     }
+    },
+    {
+     "area": "su-NOR",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Habitat_and_range/p1/s3",
+      "from": "northern Norway"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Of Russia, Svalbard, Greenland, Canada and Alaska the breeding sentence names the Arctic coast, and of Norway the winter sentence names the north. The map fills these lands themselves, Norway as its main part. Canada is listed under “Breeds”, and its east under “Winters” as well.",
+    "on": [
+     "wp:Habitat_and_range/p1/s2",
+     "wp:Habitat_and_range/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Greenland is drawn as “Breeds” alone, though birds also winter off its west coast. The Bering Sea, named in the second line below, has no fill. Scotland, the north-east of the United States, New York and Georgia, named in the lines after it, are not filled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The king eider lives all round the pole, throughout the Arctic. Its breeding grounds are the Arctic coasts of Russia, Svalbard, Greenland, Canada and Alaska.",
+      "on": [
+       "wp:Habitat_and_range/p1/s1",
+       "wp:Habitat_and_range/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It winters at sea in arctic and subarctic waters, above all in the Bering Sea, off northern Norway, off eastern Canada and off Greenland’s west coast.",
+      "on": [
+       "wp:Habitat_and_range/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It also turns up every year off Scotland, off Kamchatka and off the north-eastern United States.",
+      "on": [
+       "wp:Habitat_and_range/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book has it going south in winter in great numbers to the Aleutian Islands and beyond, on the Pacific side. On the Atlantic side it reaches New York rarely but regularly, and Georgia only as an exception.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A 1903 book says that birds found far south are mostly stray young ones.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The king eider’s population is large and its range vast; that is why it is listed as of least concern.",
+      "on": [
+       "wp:Conservation_and_threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Its eggs and young have many predators, among them the Arctic fox, the parasitic jaeger, the common raven and the glaucous gull.",
+      "on": [
+       "wp:Conservation_and_threats/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In spring, fresh meat regularly comes from the king eider, which is called qengallek in Yup’ik.",
+      "on": [
+       "wp:Traditional_uses/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Late in April their migration begins to pass the Yukon–Kuskokwim Delta, and great numbers of them are hunted.",
+      "on": [
+       "wp:Traditional_uses/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life",
+      "say": "A female holds the age record for king eiders: at least 18 years and 11 months.",
+      "on": [
+       "wp:Longevity/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "life-b",
+      "say": "In 1940, already an adult, she got her ring south of Gambell in Alaska; in 1958 she was shot at Utqiagvik, also in Alaska.",
+      "on": [
+       "wp:Longevity/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A single bird’s weight can change a great deal with the seasons: it may be as low as 0.9 kg at one time and as high as 2.2 kg at another.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In May king eiders go past Point Barrow, in the north of Alaska: several hundred thousand of them, on the way to breeding grounds in Canada and Alaska.",
+      "on": [
+       "wp:Traditional_uses/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The females bring up the young together.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Young birds are greyish brown. A young male needs three years to get his full adult feathers.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“King eider” was translated directly from the bird’s name in Icelandic.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "“Eider” is a Swedish, German or Dutch word that goes back to Icelandic, and through it to Old Norse.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Spectabilis, the second word of its scientific name, is Latin for “worth seeing”, “remarkable” or “showy”: the grown male’s feathers are handsome.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book renders the Latin word as “conspicuous, spectacular”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Somateria, its genus, joins the Greek words for “body” and “wool”: a “woolly body”, for the eider’s famously soft, thick down.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Carl Linnaeus first described the bird in 1758 and put it with the other ducks in the genus Anas. In 1819 it was moved to Somateria, with the other large eiders, by William Elford Leach.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s1",
+       "wp:Taxonomy_and_etymology/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It can cross with the common eider, and the other birds of its genus are its very close relatives.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s3"
+   ],
+   "why": "needs “hybrid” and “genus” explained; Its names has four tiles"
+  },
+  {
+   "say": "For all the size of its range, no subspecies are told apart.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s4"
+   ],
+   "why": "the article’s word for it is a hard one, and the fact says little to a child of ten"
+  },
+  {
+   "say": "An agreement between countries on the migratory waterbirds of Africa and Eurasia (AEWA) covers the bird.",
+   "on": [
+    "wp:Conservation_and_threats/p1/s2"
+   ],
+   "why": "the name of a treaty; Conservation has four tiles, and the oldest bird is the better line for a child"
+  },
+  {
+   "say": "The male is a little larger than the female and, in breeding plumage, far more colourful.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the two weights and the two looks show it already"
+  },
+  {
+   "say": "The female’s feathers bear blackish chevrons above and on the flanks and fine black streaks on neck and head; a buffy spot marks the place where the bill begins, and a buffy ring goes round the eye.",
+   "on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ],
+   "why": "detail for a field guide; the page ran long"
+  },
+  {
+   "say": "Her bill is given as black or as grey; greenish grey are the legs and feet.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the page ran long; the 1903 book’s remark on her bill stands in the lead"
+  },
+  {
+   "say": "Some of the male’s tertials curve upward and make “spurs” along his back.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "“tertials” would need explaining, and the sentence itself does not say whose they are"
+  },
+  {
+   "say": "Young males get darker feathers, white on breast and rump, late in the first autumn of their lives.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "the small line under the third fun fact keeps the three years, the more telling half of the sentence"
+  },
+  {
+   "say": "A 1903 book: the male’s curly inner secondaries are black, where other eiders have them white; eyelids and a spot below the eye are black; the feet are reddened, with dusky webs, and the iris is yellow.",
+   "on": [
+    "male",
+    "head",
+    "bill"
+   ],
+   "why": "the page ran long; the lead keeps the colours a child can see at once"
+  },
+  {
+   "say": "A 1903 book: top of the head and nape “beautiful pearl-gray”, sides of the head “washed with sea-green”.",
+   "on": [
+    "head"
+   ],
+   "why": "the article’s colours for the same parts stand in the lead; the two agree"
+  },
+  {
+   "say": "A 1903 book gives the eggs’ measures as commonly 2.75 × 1.80 or less, down to 2.45 × 1.70.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a measure inside a quotation, and the passage names no unit; the line on the eggs says only that they are smaller than other eiders’"
+  },
+  {
+   "say": "A 1903 book: it breeds north from Labrador.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a direction from one end of the breeding range; the article’s sentence names the breeding lands"
+  },
+  {
+   "say": "A 1903 book: it abounds at various points along the shores of the Arctic Ocean, is rare on the Alaskan coast of Bering’s Sea, and in the interior goes south to the Great Lakes.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "Range has its four tiles; the book’s line there keeps the two coasts"
+  },
+  {
+   "say": "How it finds food changes with the time of year.",
+   "on": [
+    "wp:Food_and_feeding/p1/s1"
+   ],
+   "why": "the two lines on diving at sea and dabbling on fresh water show it"
+  },
+  {
+   "say": "By the article’s opening the nest scrape has a lining of grass and of down.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the line on the nest says the same from the Breeding section; the opening’s count of eggs is shown under the clutch"
+  },
+  {
+   "say": "The Icelandic and Old Norse words behind “eider”, and how the Yup’ik name is spoken.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p2/s5",
+    "wp:Traditional_uses/p1/s1"
+   ],
+   "why": "the old words add little for a child, and the spoken form is written in signs the page’s fonts do not hold"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: the article’s Breeding section has 2–7 eggs, its opening four to seven; both are shown, the section’s first. The 1903 book has about 6 and says the variation was not well known (in the small line on the eggs). Wikidata’s “litter size” is 4.5, a number with a fraction, and is not shown.",
+  "The length: Wikipedia gives 50–70 cm, the 1903 book about 22.00 inches, which is 55.9 cm and lies inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia’s 86–102 cm stands alone. Wikidata’s 0.93 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 94.",
+  "The weight: the article’s two means stand as figures. Wikidata’s 1.617 kilogram, marked as an adult’s weight, lies between them and is not shown. Wikidata’s 73 gram, marked “birth weight”, is shown under Nesting as “Weight at birth” and named as Wikidata’s; for a bird that is the weight at hatching, which the item does not say in so many words.",
+  "No ruler for the weights: the shortest ruler ends at 10, and bars of 0.9 to 2.2 kg would be slivers on it. A request is written; until then the two means are figures and the swing of one bird’s weight is a fun fact in a line.",
+  "The knob’s colour: the sentence on the name calls it orange, the sentence that describes the bill calls it yellow; the 1903 book calls the bill reddish-orange and says its processes are framed in glossy black. The lead says orange with the sentence on the name, and gives the description’s colours as the description’s.",
+  "The sentences on the head, the cheek and the bill do not name the male themselves; they follow the sentence that does, which the line on his colours cites with them. The small line on the bill says only what the description says of “the bill”.",
+  "The map, the book: the 1903 book fills nothing by the rule of names. Its places are a sea’s shores (the Arctic Ocean), ends of journeys (the Aleutian Islands, New York, Georgia, the Great Lakes), a coast where it calls the bird rare (the Alaskan coast of Bering’s Sea) and a direction from an end (north from Labrador). A map that no book fills may not speak of a book in its box, so the page has no list of places “named in the book, not drawn”; the book’s range stands as a line of Range, and the line under the map names New York and Georgia.",
+  "The map, the sentences: five lands are “Breeds” for the sentence on the Arctic coast (clause “part”): each is filled whole, which for Russia and Canada is far more land than a coast. Eastern Canada is an area of the map’s set and is “Winters” (clause “named”); the main part of Norway is “Winters” for its north (clause “part”), since Svalbard, named by itself, has an area of its own. Greenland is named for breeding and for wintering (its west coast); the map draws “Breeds” and the line under the map says so.",
+  "Not filled: Scotland, the north-eastern United States and Kamchatka. The sentence has the bird off them every year, which is the sea beside a land and a yearly visit, not a place where it breeds or winters; Kamchatka lies inside the filled Russia all the same. The Bering Sea is no land.",
+  "The line under the legend was worded three times. A second reader doubted that “the rest of Canada” is “Breeds” (the legend lists Canada under “Breeds” and its east under “Winters”, and the map’s words do not say which is drawn where the two meet), then called an “only” false, since the winter sentence names more places than the map fills. The line now says what the legend lists. On the picture the finer area is drawn over the wider one: the six eastern provinces are “Winters”, the rest of Canada “Breeds”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s sentence states the same status and names no year; the article’s box says the same.",
+  "“Benthic invertebrates” is told as animals without backbones that live on the sea bed, and “circumpolar” as all round the pole.",
+  "The lead: the knob is taken as what the bird is known for, since the article rests the name on it. The eider’s famous down stands under Its names.",
+  "The article’s first sentence is cited nowhere on the page or in these notes. It holds the pronunciation in brackets, and the checker’s plain reading of the pinned bytes gives it otherwise than the reader of sentences does, so no statement may rest on it. It calls the bird a big sea duck of the Arctic coasts of three continents; that was weighed and is not shown, since the Range’s first line names the breeding lands themselves. The line on where the bird passes most of the year first rested on it for “the far north”; it now rests on the opening’s second sentence and on the first sentence of the section on habitat and range, which has the bird throughout the Arctic.",
+  "Food pictures: both pairs have been read by a reader of pictures since the page was written. The shrimp fits “crustaceans”; the crab is a stand-in for “king crabs”. The line under them calls both stand-ins, which claims no more of the shrimp than its reader granted, and was read again as it stands. Mollusks, starfish, sea anemones and sea urchins have no picture in the build and are said in a line.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and the litter size (above).",
+  "Length: 60 statements and about 1,200 words on the face, above the guide’s 900 to 1,000 at 55 statements; the map with its legend and its lines takes some 270 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_and_threats/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence gives the reason for it and names no year"
+  }
+ ]
+}

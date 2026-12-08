@@ -1,0 +1,922 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Nestor notabilis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The kea is known for being clever and curious. It needs both to stay alive in the harsh mountains where it lives.",
+   "key_sha256": "ba83f0aeed20aaa424e773f495fa3c23e3ed92355f2844940baf1374dd39a5a4",
+   "note": "Matches \"known for their […].\"",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can solve logic puzzles, for example by pulling and pushing things in a set order to reach food. Kea will also work as a team to reach a goal.",
+   "key_sha256": "f864c30704a2539a5f8a3cf616e02259ecc3a431a5a2ed28913a838b8dfdeba6",
+   "note": "Matches \"can solve logical […].\" \"Work as a team\" is a plain rewording of \"work together\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kea have been filmed getting tools ready and then using them.",
+   "key_sha256": "361642f6d78d29fd77e665996a182c521efbdd91b7f0535b0f43e8d84e13b9ed",
+   "note": "Matches \"They have been […].\"",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cars, snowboards, skis, boots and backpacks: a kea will look into them all. Often it does damage, or flies away with the smaller things.",
+   "key_sha256": "931cbd957324d4d95826af263f4f2cb5d616717593203b2767c32bf4d0e65855",
+   "note": "The same items are listed in a different order, and the hedge \"often causing damage […]\" is kept.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 46–50 cm",
+   "key_sha256": "1a79079b3f6dbf089fe072afb64f3fae209bb3c8769e0ca3d9f90f95477992d9",
+   "note": "\"measuring 46 to […] ... in length\". Leaving out the hedged 55 cm is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "wt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 750–1,000 g",
+   "key_sha256": "1f5f5998a6ed4491240ce4e971a27474e8e9289a3d6b1d0d9f9e47adcc400648",
+   "note": "\"Adult kea weigh […]\". The number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, on average: 956 g",
+   "key_sha256": "decbe3ebe3ed151836de62d925c262e8abdcfe9e51a759fec87692f8635398bf",
+   "note": "\"males averaging 956 g\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, on average: 779 g",
+   "key_sha256": "41aeaca1dce2bd64c8ad7c4bf22b796676e406ea77742a3482e0bae6d775a603",
+   "note": "\"females averaging 779 g\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Olive-green is its main colour. Under the wings the feathers are orange, and on the back and rump they are orange-red.",
+   "key_sha256": "cb41bba822408381f96927b2ffa97925144067dfff4e92b22d6ac3484a07aead",
+   "note": "\"mostly olive-green plumage\", \"orange feathers on […]\"",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its beak is grey, and the upper beak is long, narrow and curved. A male’s upper beak is longer than a female’s by 12–14%.",
+   "key_sha256": "a71ced22ed3b904ef0ed65e80a5d8e34a0ad5dea405f073a225a37bba40cd3a4",
+   "note": "\"a grey beak […]\" and \"The male's upper […].\"",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All through its range the kea is closely tied to forests of southern beech on high mountain ridges.",
+   "key_sha256": "3c13c5b770574622d9ef71b68796611f5bb72b576a19bb1fd440f5588e36bf8d",
+   "note": "Matches \"closely associated throughout […]\". \"High mountain ridges\" is a plain rendering of \"alpine ridges\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds this high above the sea, and higher: 1,600 m",
+   "key_sha256": "ba853764cb0e130348d9f4a272d238f468818b8232d34b7eebb5b64cbb51e439",
+   "note": "\"Breeding at heights […]\" gives the same number, unit and \"and higher\".",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few kinds of parrot in the world regularly spend time higher than the tree line. The kea does.",
+   "key_sha256": "f448d298ae2bbd40abee1710a214a20ffb572bc315fb558cc768eba1dafdedaa",
+   "note": "\"one of the […]\" carries the line as written.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both plants and animals: mainly insects, nectar, berries, leaves and roots, but carrion too, the flesh of dead animals.",
+   "key_sha256": "b7e036285c6eb9f961aab0764e20f85a1821f610ac1dbd9553805c64e0039441",
+   "note": "\"omnivorous diet consists […]\". The line keeps \"mainly\", and the gloss of carrion adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on over 40 kinds of plant. It also eats land snails, grasshoppers and beetle grubs, other birds, and mammals: mice, rabbits and sheep among them.",
+   "key_sha256": "a3246a1c8bec1befbc1a1d9a2223ad0b3d255de3ac448998d8da953afc857fd1",
+   "note": "\"more than 40 […])\". The line only leaves out the shearwater chicks.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At least some kea attack healthy sheep and feed on them. A video from 1992 showed it at night: with beak and claws a kea rips through the wool and eats the fat on the sheep’s back.",
+   "key_sha256": "2ebdc9a913309bd715292a30da22f4554281ed2dc93e21e9f29bb1e59aae7148",
+   "note": "\"In August 1992 ... nocturnal assaults were […]\". Also \"uses its powerful […]\".",
+   "rests_on": [
+    "wp:Sheep/p2/s3",
+    "wp:Sheep/p2/s4"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book already said that a wild kea readily feeds on raw meat, and seems to like it better than its plant food.",
+   "key_sha256": "2ff4b266c505d7d92d2d6302e8f85b5d83e407d94566296a94736941290082e2",
+   "note": "Buller's 1873 book says \"in its wild and natural state, it readily feeds on raw meat, and seems to prefer that to its proper vegetable diet\". Source kind and year match the grounds.",
+   "rests_on": [
+    "food11"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "0a50be77e7e717f3f015d9c4dd427af5c2aea652c353101cf5705870524b22ef",
+   "note": "\"Two to five […]\" gives the same span.",
+   "rests_on": [
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 21 days",
+   "key_sha256": "7e89d6e464c292689682f80061513ffa1d2b42a81568f3b990da1f20dbd8853f",
+   "note": "\"an incubation time […]\". The line keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is usually on the ground: under a big beech tree, in a crack in the rock, or in a burrow dug among roots. A tunnel 1 to 6 metres long leads back to the nest chamber.",
+   "key_sha256": "e3f574e894a3bf30a94fb044c042edfce38df6f711baf43284e637af0858adbe",
+   "note": "\"usually positioned on […]\" and \"tunnels leading back […] ... into a larger chamber\". The line keeps \"usually\" and the span.",
+   "rests_on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "nestbook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says nothing was then known of how the kea breeds. Its writer inferred that it nests in crevices and crannies of the rocks, high in the mountains.",
+   "key_sha256": "94b01d22df3687cb6688124a3ee12740180c69f58f440ae5ed11ed1fef60fb70",
+   "note": "Buller 1873 says \"Nothing is known of the breeding-habits\" and that \"it may be safely inferred that it nests in the crevices and crannies of the rocks in its wild alpine haunts\". The line keeps the inference as an inference, and the year matches.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. Kea lay from July on, right into January.",
+   "key_sha256": "b88ccf391499d69d99e5a459aa7f88dd11bde60bfd003145e6113100566c6c82",
+   "note": "The grounds say \"Two to five […]\" and \"The laying period […].\" The line adds nothing to these.",
+   "rests_on": [
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many young kea die: fewer than 40% live through their first year.",
+   "key_sha256": "962482bf2fba36d5fa0d804bb90735e3b1fd731bf34f67382afbbf0e3c0d41f9",
+   "note": "The grounds say \"Mortality is high […].\" The line matches.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "oldest",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest kea known in captivity had reached the age of 50 in 2008.",
+   "key_sha256": "3b3d74ce9206b54f62ca7e343c6da2ba6e488682b4b7fdfd0c8a5e2991d43260",
+   "note": "The grounds say \"The oldest known […].\" The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "group",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in one group: up to 13 birds",
+   "key_sha256": "eff7f0b9d43063a83e6799f1792ad15d8a280e50a6e284c4b41f04bd9616da93",
+   "note": "The grounds say \"live in groups […]\". The figure, its hedge \"up to\" and its name all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "wait",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A kea can hold back for as long as 160 seconds to get a reward it likes better.",
+   "key_sha256": "9c350a91978680e08c60d71a799b4a8b4eadb6b84d1d179ad05374c389a136be",
+   "note": "The grounds say \"can wait up […]\". \"As long as 160 seconds\" keeps the \"up to\".",
+   "rests_on": [
+    "wp:Cognitive_abilities/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "bruce",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A kea named Bruce, whose upper beak is broken, wedged pebbles between tongue and lower beak and used them to help him preen.",
+   "key_sha256": "6a336a14d66a181b01d382a4f5407b64a76c9854ebf2270a519e482741270a38",
+   "note": "The grounds say \"has a broken […]\". The line matches.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s2",
+    "wp:Diet_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "voice",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says its note at early dawn sounds very like a cat mewing. The kea also gives a short whistle, a chuckle and a held-back scream.",
+   "key_sha256": "4b432e1eec475a688309990a16c3a9561b237cff4f8d9480c990a106a909e239",
+   "note": "Buller 1873 says \"At early dawn its peculiar note is heard, very like the mewing of a cat\" and \"utters a short whistle, a chuckle, and a suppressed scream\". \"Held-back\" is a plain word for \"suppressed\", and the year matches.",
+   "rests_on": [
+    "voice1",
+    "voice6"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "night",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book calls it to some extent a bird of the night that seems to wake up at dusk. On moonlit winter nights numbers were seen feeding on the ground.",
+   "key_sha256": "24259ee196a60dfe6473860cf50beb0287e6af1617952c95c4e4a5c4760df7ef",
+   "note": "The same 1873 book says \"appears to wake up into activity at dusk, being, to a certain extent, nocturnal\" and \"In the moonlight nights of winter, numbers have been observed on the ground feeding.\" The line keeps the hedges \"to some extent\" and \"seems\".",
+   "rests_on": [
+    "habits3",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canterbury and Otago are each filled whole, though the book speaks of the heads of rivers in the one and of snow-mountains in the other. The Southern Alps, a range of mountains that it also names, are not drawn.",
+   "key_sha256": "46ccb311bd7bdf0cf2a4da2f96c96f561dd0f4d078161325b863b8c6c788ad3e",
+   "note": "The map grounds show Canterbury and Otago filled as Lives and the Southern Alps \"Named in the book, not drawn\". The book's words are \"heads of all the principal rivers in the Canterbury Province\" and \"snow-mountains of the Otago Province\", as the note says.",
+   "rests_on": [
+    "habitat3",
+    "habitat12",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The kea lives only in New Zealand, in the forests and high mountains of the South Island.",
+   "key_sha256": "6947f255cd4069d2326294bc33163177ba616a5845a1e2f6b6598bcf1e4832da",
+   "note": "\"endemic to the […]\" carries \"only in New Zealand\" and \"forests and high mountains of the South Island\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today no kea live on the North Island, apart from a stray now and then.",
+   "key_sha256": "a88077d22a91944a3497b9c59180730faabbdf537870fdf31b6d8fae2ebdad57",
+   "note": "\"Apart from occasional […]\" matches \"apart from a stray now and then\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Old kea bones found there show that, until Polynesian settlers came about 750 years ago, kea lived in lowland forest across much of that island.",
+   "key_sha256": "5a131e53c0904bca68ac35b950ea475a90bbe4e0319e4695d37fd2954d337d5e",
+   "note": "\"Subfossil kea bones … indicating that they […]\". The line keeps \"about\" and \"much of\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Predators that are mammals, people among them, have driven kea out of the lowland forests and up into the mountains. That shaped where kea live today.",
+   "key_sha256": "a4969a9361677f1a5f116c5baa2c4dc51827d7409c47714015266c4e3b5f5833",
+   "note": "\"The current distribution […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand’s own Threat Classification System the kea is classed as Nationally Endangered.",
+   "key_sha256": "3b94dffababfcd34032e2b0aec9404466646b35a31c1730f26f48c14bbc9b03a",
+   "note": "\"classified as Nationally […]\".",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "pop86",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated in 1986: 1,000–5,000 birds",
+   "key_sha256": "53d3aaf65acf3d3cc1b0a848ca6290a8f5373e048e10c17e42a5cc4c453d0558",
+   "note": "\"estimated at between […]\". The number, the year and the word \"estimated\" are kept.",
+   "rests_on": [
+    "wp:Conservation/p7/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "pop92",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another estimate, 1992: 15,000 birds",
+   "key_sha256": "ea151678d74841b956c1f7b03c1eb2ddde9823fa27ecf8e4b7dce22913677448",
+   "note": "\"another estimate of […]\".",
+   "rests_on": [
+    "wp:Conservation/p7/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "pop17",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimates published in 2017: 3,000–7,000 birds",
+   "key_sha256": "e6edabb5471b8fc1524260eeefd3a668528c626a1516b16a0a6ee7bffa70ef78",
+   "note": "\"Estimates published in […]\". The name \"Estimates\" keeps the hedge of \"suggest\".",
+   "rests_on": [
+    "wp:Conservation/p7/s3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kea bills once earned a bounty, since the bird preyed on farm animals, sheep above all. The bounty ended in 1970; over the hundred years before, more than 150,000 kea were killed.",
+   "key_sha256": "474687a51655f3c0529c510a43262e1567672847e568ace2cd4c321d9ce58c18",
+   "note": "\"formerly paid a […]\" and \"More than 150,000 […]\". \"Sheep above all\" keeps \"mainly\".",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1986 a law, the Wildlife Act, gave the kea full protection.",
+   "key_sha256": "320e0ea7cd065d7d3a89336e2092f2d00644675b2621b0b990cc686dac9a73d3",
+   "note": "\"In 1986 the […]\". The line dates the protection, not the Act, to 1986, which matches.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kea numbers at Nelson Lakes National Park fell a great deal between 1999 and 2009, mainly because predators took eggs and chicks.",
+   "key_sha256": "f5674801a3b2f608c4350d69329ea1ac247de968517695589f6a922906906f3f",
+   "note": "The grounds say \"substantial decline in […]\". \"Fell a great deal\" and \"mainly\" render these faithfully.",
+   "rests_on": [
+    "wp:Threats/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lead poisoning is another important cause of early deaths among kea. The lead comes mostly from roofs and other building materials.",
+   "key_sha256": "a66f5d6d9f63fdfac012cabb974c2121b246ccd70149810fcf397b43bc4e5bd7",
+   "note": "The grounds say \"mostly from the […]\". The hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Threats/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One kea, a report says, even made off with a tourist’s passport. The tourist was on a visit to Fiordland National Park.",
+   "key_sha256": "741fa9dd8a85502187320096680f4eb48c1b2e37efc9192d06feaf629a76730b",
+   "note": "The grounds say \"has even been […]\". The report hedge is kept.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p3/s4"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Kea have a gym of their own. It went up in 2017 beside the entrance of the Homer Tunnel, in the hope of luring the birds off the road.",
+   "key_sha256": "60b7afdec75c90d9fcab2453e7480dc203d228628254bcd778ef95b3f450e606",
+   "note": "The grounds say \"built near the […]\". The line's \"beside the entrance\" places it closer than \"near\" does. The rest (2017, luring the birds away […]) matches.",
+   "rests_on": [
+    "wp:Conservation/p3/s5"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The brother of an 1873 book’s writer got hold of eight live kea for him, at various times. Every one escaped on the way, some by eating through the wooden cage.",
+   "key_sha256": "7c9f155eac4138982d844a5a7f020e9433408068c541d1c825494f4cf9b055e7",
+   "note": "Buller 1873, p. 57 says \"obtained, at various times, no less than eight live specimens for me; but in every instance they managed to escape, either by eating their way out of the wooden cage, or in some other, unaccountable manner, before reaching their destination\". The line keeps that some escaped in other ways.",
+   "rests_on": [
+    "habitat13"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name kea comes from Māori. It probably copies the call the bird gives in flight: “keee aaa”.",
+   "key_sha256": "477c15a369747dc2ed07eeac681e8ae0d44b61383072580757f3870993d80ab3",
+   "note": "The grounds say \"from Māori, probably […]'\". The hedge \"probably\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould, an ornithologist, described the kea in 1856 from two birds that Walter Mantell had shown him.",
+   "key_sha256": "0ea943732e8a5a6cd9802633ffe47ac121918c029695aa031b67db46b9aa4949",
+   "note": "The grounds say \"described by ornithologist […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Kea Parrot”. It gives “Kea” as the Māori name and “Mountain-Parrot” as the name the colonists used.",
+   "key_sha256": "4b1f3e41e9df9bef73f68c05cc2e3b86c0993932f9325d7b3b4b026a79e6f8ad",
+   "note": "Buller 1873, p. 52 heads the account \"(KEA PARROT.)\" and gives \"'Kea' of the Maoris; 'Mountain-Parrot' of the colonists\".",
+   "rests_on": [
+    "H:s",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A group of kea is called a circus, or a conspiracy.",
+   "key_sha256": "79ac1d2d7f1876d196d8acfe779f84cfc0634f6a4c45ff42cdf1be8e8182268f",
+   "note": "The grounds say \"The collective noun […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p2/s4"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Kea”, the revision of 18 November 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q193337, as it stood on 20 November 2026: no wingspan among its statements. Buller, 1873, pp. 52–57: none in the passages held for this page.",
+   "key_sha256": "e335d4397a719597528973ac91d7697c9d0907b35766fcb6297c0672b8dfe609",
+   "note": "No wingspan appears anywhere in the article: not in its sentences, its box, its captions or its lists. Wikidata has no P2050 statement, and none of the Buller passages gives one."
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Berries” and “insects” are Wikipedia’s words; “seeds” is an 1873 book’s word.",
+   "key_sha256": "6076eead7d632695bea4aca941dc2b380e5ce96f1a13cad977b4355fd8d3ea4e",
+   "note": "Wikipedia lists \"berries, nectar, and insects\", and Buller 1873 speaks of \"hard bitter seeds\" and \"small hard seeds\". The flying-beetle picture is rightly called a stand-in for insects.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "food5"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the slopes of the Southern Alps”, and the map does not draw it: a range of mountains; no area of the map’s set has that name.",
+   "key_sha256": "aae79bff7e9e2c509660a8c5586e104c6550b0c6cd8f422739eaae6f0892764a",
+   "note": "Buller 1873 says \"It inhabits the slopes of the Southern Alps\". That is a range of mountains, which the rule leaves undrawn.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873 and shows two provinces. The first line below speaks of the South Island as a whole; the island’s other parts are not filled.",
+   "key_sha256": "7c247ba1bc89eb27d288ce15777784780d722ced3406e1b4063eb1bf8c5e4079",
+   "note": "The map lists \"Lives: Canterbury, Otago\" from Buller 1873. The Wikipedia line says the bird is endemic to […]\", which speaks of the island as a whole.",
+   "rests_on": [
+    "habitat3",
+    "habitat12",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The estimates of 1986 and of 1992 do not agree.",
+   "key_sha256": "b6a6f2a1db374205eba82352a9b5e0538fd466eda38fbbc6fbd048003be1331e",
+   "note": "The 1986 estimate of \"between 1,000 and 5,000\" is set \"contrasting with another […]\", so the two do not agree.",
+   "rests_on": [
+    "wp:Conservation/p7/s1",
+    "wp:Conservation/p7/s1",
+    "wp:Conservation/p7/s3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canterbury” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the Canterbury Province”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7641ab05f757582f2c278c4ef65b9f4dbd8494eaffe1bbe65e51415499170b72",
+   "note": "Buller 1873 says \"in the Canterbury Province it may generally be seen\", which names the area and says the bird is found there. The book means only \"the heads of all the principal rivers\", a part of the area, which the rule allows.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Otago” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the snow-mountains of the Otago Province”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0569c33cef60abb6f8edbceda7bec22e5ae81644c3468863ca37128be9bc756d",
+   "note": "Buller 1873 says Dr. Hector found the birds \"rather plentiful in the snow-mountains of the Otago Province\", so the bird is found there. The book means only the mountain part of the area, which the rule allows.",
+   "rests_on": [
+    "habitat12"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "955b6a7ba02eafccd10dcb72db42a60021f752c1eb457b831fbf4e4ee8b62d3e",
+   "note": "The sentence speaks only of a CITES Appendix II listing. That is not a Red List status, and it gives no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "70591eb2f29deeff48174dcb65bd69a935c6527e6241a3a5f1f79489a55620fe",
+   "note": "The sentence speaks of road-traffic risk at the Homer Tunnel. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it is called, in Wikipedia’s words",
+   "key_sha256": "bdbdf161ee0a1222bfa86ace45c94eda2f7398142e04441ea89d9154998d2757",
+   "note": "The words stand under \"Called \\\"the clown […]\\\"\", so this is what the bird is called, in Wikipedia's words.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Clever and curious",
+   "key_sha256": "0f8fa7e4ed32c88977977a45f4c2306819841310da0e9f09bf4a683cc99699a6",
+   "note": "The part rests on \"known for their […]\", with puzzles, tools and investigating gear. The title claims nothing beyond these words.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4",
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "59e4ff9d8bbfd4aff052a6328dcb5e9e53cc440d41fbd59017cd500110af17c8",
+   "note": "The part holds length (46–50 cm), weight (750–1,000 g; male 956 g, female 779 g), plumage colours and beak shape. That is size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The words introduce what the game card prints, 'nest: ground', and they claim nothing beyond it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting and life span",
+   "key_sha256": "ec655c7981a9b714161e555329f96e54459360dcc625c271dc79c9ef036454b0",
+   "note": "The part holds the eggs, incubation, nest sites and laying period, which is nesting. It also holds first-year survival under 40% and 'oldest known captive […]', which is life span. The title fits what stands under it.",
+   "rests_on": [
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5",
+    "nest3",
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s6",
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s4",
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4c758f581cfef68c13c539b4ef59a4c9bca5dcd6993dd05613bcb894384028d4",
+   "note": "The part holds group living, waiting up to 160 seconds, Bruce's tool use and dusk activity, which is behaviour. It also holds the 1873 book's mewing note, whistle, chuckle and scream, which is voice. The title fits.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Cognitive_abilities/p1/s3",
+    "wp:Diet_and_feeding/p2/s2",
+    "wp:Diet_and_feeding/p2/s1",
+    "voice1",
+    "voice6",
+    "habits3",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Kea have a gym of their own. It went up in 2017 near the entrance of the Homer Tunnel, in the hope of luring the birds off the road.",
+   "key_sha256": "ca6056fb2a231ac74caff7fa55264710e4b086b69272bfb3e13ccfff9a488d49",
+   "note": "The grounds say \"In 2017, a […]\". The line keeps the year, the place and the purpose, and \"in the hope of\" stands fairly for \"in an attempt to\".",
+   "rests_on": [
+    "wp:Conservation/p3/s5"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "The kea is found only in New Zealand. On the South Island its range runs from the west coast, with its lowland river valleys and forests by the sea, up to the high mountains, such as Arthur’s Pass.",
+   "key_sha256": "7009b1fe2f9d04f80ed7fed13d22371adf6b063d272d743156accea1b95f3ec5",
+   "note": "\"one of nine […]\" carries \"found only in New Zealand\". \"from lowland river […] ... such as Arthur's Pass\" carries the rest; leaving out Aoraki / Mount Cook is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nestor notabilis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873 and shows two provinces. The first line below names the west coast of the South Island and its high mountains; the island outside the two provinces is not filled.",
+   "key_sha256": "abd3eabbc481cf47f8d790b6a8a51cdfb0e1eab4e7a10eaa22dfb5341e160876",
+   "note": "The map record reads \"Lives: Canterbury, Otago\" and the picture shows the South Island, so two provinces are filled and the rest of the island is not. The fill rests on Buller's 1873 book (pp. 53, 57), and the range line above names the west coast and the alpine regions.",
+   "rests_on": [
+    "habitat3",
+    "habitat12",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  }
+ ]
+}

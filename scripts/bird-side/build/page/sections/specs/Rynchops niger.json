@@ -1,0 +1,770 @@
+{
+ "bird": "Rynchops niger",
+ "slug": "black-skimmer",
+ "name": "Black Skimmer",
+ "sources": {
+  "wikipedia": "Black_skimmer",
+  "wikidata": "Q516662"
+ },
+ "why": [
+  "The lead is the bill and what the bird does with it: Wikipedia has it feeding on the wing with the lower half of the bill in the water, and the 1903 book gives it the names Cut-water and Scissor-bill. No figure of the book is set for this page, so the lead opens with a ruler of the two halves of the bill, which the book measured.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, and the weights of male and female. The article is short and has no part on threats, so Conservation holds the status, the book’s word on numbers in 1903 and what the chicks need. The map has one land from the book and two from Wikipedia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bill that skims",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It usually feeds in large flocks. The birds fly low over the water, each with the lower half of its bill skimming the surface.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The prey is caught by touch, at night especially, and by day too.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The lower half of its bill",
+        "stat": {
+         "id": "bill-under",
+         "number": "under"
+        }
+       },
+       {
+        "label": "The upper half",
+        "other": true,
+        "stat": {
+         "id": "bill-upper",
+         "number": "upper"
+        }
+       }
+      ],
+      "note": "Measured in a book of 1903, which calls the two halves the under and the upper mandible."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book says of skimmers that the bill’s under half is much longer than the upper and pressed flat like a knife-blade, with an upper edge as sharp as the under one.",
+      "on": [
+       "bill"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "It adds that a skimmer’s jaw-bone, seen by itself, looks like a pitchfork with a short handle.",
+      "on": [
+       "bill"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "The 1903 book says skimmers seem to feed as they skim low over the water, the bill’s under half probably grazing or cutting the surface.",
+      "on": [
+       "skim"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "40–50",
+        "unit": "cm",
+        "as": "40–50 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "107–127",
+        "unit": "cm",
+        "as": "107–127 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "212–447",
+        "unit": "g",
+        "as": "212 to 447 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird’s length"
+       },
+       {
+        "of": "span",
+        "label": "Wingtip to wingtip",
+        "kind": "span"
+       }
+      ],
+      "note": "With its wings spread the bird is more than twice as wide as it is long."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Lightest to heaviest"
+       },
+       {
+        "label": "Males, on average",
+        "stat": {
+         "id": "male",
+         "fig": "349",
+         "unit": "g",
+         "as": "about 349 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Females, on average",
+        "other": true,
+        "stat": {
+         "id": "female",
+         "fig": "254",
+         "unit": "g",
+         "as": "254 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Females are the smaller of the two."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A breeding adult is black on the crown, the nape and the upper body, and white on the forehead and below.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Half the bill, from the base, is red; the rest of it is mainly black. Its legs are red too.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Rivers, lagoons and coasts are the places it often visits. There it spends much of its time loafing on sandbars, many birds together.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1903 book calls it strictly maritime in the Atlantic and Gulf States: strictly a bird of the sea or its shores.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Small fish come first in its food. Insects come next, then crustaceans, then molluscs.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds mostly at night, when the light is low. It has also been seen looking for food in the daytime, as a way of getting ready for the night’s feeding.",
+      "on": [
+       "wp:Feeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "A 1903 book says skimmers are somewhat nocturnal, or at least birds of the twilight.",
+      "on": [
+       "voice"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A 1903 book passes on a report: skimmers are also said to pry open weak bivalve molluscs, shellfish with two shells, with their odd bill.",
+      "on": [
+       "skim"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s1",
+        "from": "three to seven"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "about 4 in number",
+         "to": "about 4 in number"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Sandbanks and beaches of sand are its breeding places; it breeds there in loose groups. The nest is a hollow, called a scrape.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Both parents sit on the eggs, which are buff or bluish with heavy dark blotches.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book has the eggs pure white to pale buff, spotted and splashed with dark browns and blackish, and dropped on the sand.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "Once hatched, the chicks lie hard to see in the scrape, and their parents shade them from great heat.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Skimmers fly lightly and gracefully, beating their long wings steadily.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A 1903 book says of skimmers that they fly in close flocks, all moving at the same moment, and not in straggling companies.",
+      "on": [
+       "flight"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "“Kak-kak-kak”: its call is like a bark.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "A 1903 book calls the voice of skimmers very hoarse and raucous.",
+      "on": [
+       "voice"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Parents feed their young almost only by day. At night there is almost no feeding, because sometimes all the adults leave the colony to look for food.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "also on the Pacific coast of Mexico",
+       "to": "also on the Pacific coast of Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "Atlantic and Gulf States",
+       "to": "Atlantic and Gulf States"
+      },
+      "why": "two groups of states, told by the seas they lie on and not by the name of any one state or land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "N. regularly to New Jersey",
+       "to": "N. regularly to New Jersey"
+      },
+      "why": "a limit (“N. … to”): the book says how far north the bird regularly goes"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "casually to New England and Nova Scotia",
+       "to": "casually to New England and Nova Scotia"
+      },
+      "why": "the book says the bird comes that far only casually: a limit, and one reached only now and then"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "S. in winter to South America",
+       "to": "S. in winter to South America"
+      },
+      "why": "a limit (“S. … to”): the book says how far south the bird goes in winter, not that it winters all through that continent"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Mexico is filled whole, though the 1903 book names only its Pacific coast. South America is filled as a breeding land and the Caribbean as a winter land, each for words of Wikipedia’s. The Atlantic and Gulf States of the book are not drawn: “About this map” says why.",
+    "on": [
+     "range2",
+     "wp:lead/p1/s2",
+     "wp:lead/p1/s3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-south-america",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "South America"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Caribbean"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Mexico is filled from a book of 1903; South America, as a breeding land, and the Caribbean, as a winter land, for sentences of Wikipedia’s. North America, which the second line below also names as a breeding land, is not filled as a whole. The Atlantic and Gulf States and New Jersey of the first line are not drawn, nor are the winter coasts of the second.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "A 1903 book places it in the Atlantic and Gulf States, north regularly as far as New Jersey, and also on the Pacific coast of Mexico. In winter, the book says, it goes south as far as South America.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Wikipedia’s article says it breeds in South America as well as in North America. For the winter the northern birds go to warmer waters: those of the Caribbean, and of the tropical and subtropical coasts of the Atlantic and the Pacific.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The birds of South America make only shorter moves, in answer to the yearly floods that widen their feeding places in the shallows of rivers.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A 1903 book called it abundant in the Atlantic and Gulf States.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Whether its chicks live depends very much on how much prey of the right size there is close to the nest, and on how good it is.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its pupil stands upright like a cat’s. That is unique for a bird.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A chick hatches with both halves of its bill the same length. While it is fledging, the two quickly become unequal.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A very young chick, not yet six days old, is given food up to twelve times a day. One older than twelve days gets some at least once a day.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Rynchops joins two words of Ancient Greek: one means “bill”, the other “to cut off”.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "And niger means “black” in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book lists three English names for it: Black Skimmer, Cut-water and Scissor-bill.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The book writes the second word of the scientific name nigra, where Wikipedia’s article has niger; the book too explains it as Latin for black.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It is a seabird that looks like a tern and belongs to the gull family. Three kinds of skimmer exist, all much alike; this is the largest.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article lists ten kinds of fish it takes, each by its scientific name.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "a row of scientific names; not for a child of ten"
+  },
+  {
+   "say": "Outside the breeding season adults are paler and browner above, with a white collar on the nape.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the look has two lines already"
+  },
+  {
+   "say": "Young birds are brown above, with white tips and fringes to the feathers.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "the look has two lines already"
+  },
+  {
+   "say": "The wings are black above with a white rear edge; rump and tail are dark grey, edged white.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "a detail of plumage; the page ran long"
+  },
+  {
+   "say": "Under the wing the colour differs by region: white in some, dusky grey in others.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "needs the subspecies to make sense, and the article names those only in a table"
+  },
+  {
+   "say": "Carl Linnaeus, a naturalist of Sweden, described the bird and gave it the name Rynchops niger.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the sentence gives a year that the article’s own box does not give (see the doubts); without the year the line says little"
+  },
+  {
+   "say": "There are three subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "their names and lands stand in a table, which this page does not cite"
+  },
+  {
+   "say": "At times hollows of their own may be dug in the sand.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the sentence does not make plain who digs, the chicks or the parents"
+  },
+  {
+   "say": "Newly hatched chicks are said to quit the nest at once.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the same sentence then has them lying in the nest hollow; the page keeps to that"
+  },
+  {
+   "say": "A 1903 book: the iris is hazel, the feet carmine with black claws; the red of the bill dries yellowish.",
+   "on": [
+    "look"
+   ],
+   "why": "the colours of a bird in the hand; the article’s line on bill and legs stands"
+  },
+  {
+   "say": "A 1903 book: an egg measures about 1.75 by 1.30.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a measure in inches inside a quotation; the proved data holds no number for it"
+  },
+  {
+   "say": "A 1903 book says of skimmers that the wings are exceedingly long and the flight more measured and sweeping than a tern’s.",
+   "on": [
+    "flight"
+   ],
+   "why": "the article’s line on the flight stands; the book’s close flocks are shown under it"
+  },
+  {
+   "say": "A 1903 book: the female is smaller than the male.",
+   "on": [
+    "size3"
+   ],
+   "why": "agrees with the article, whose two weights are drawn"
+  },
+  {
+   "say": "Its genus holds three species.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "said under Its names from two other sentences"
+  },
+  {
+   "say": "A 1903 book: it nests like the terns, in communities.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s line on the loose groups says as much"
+  },
+  {
+   "say": "Looking after the chicks and feeding them is more likely to involve the female. Still, males have been seen giving their older chicks the larger prey.",
+   "on": [
+    "wp:Feeding/p2/s1"
+   ],
+   "why": "the page ran long; the chicks’ meals are among the fun facts"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Black skimmer”, the revision of 18 November 2026: no sentence speaks of either; one says what the chicks need to live, and the page shows it. Wikidata, item Q516662, as it stood on 14 November 2026: the status alone. Coues, 1903, vol. 2, pp. 1019–1020: the bird is called abundant; nothing on a threat, or on numbers that rise or fall."
+  }
+ ],
+ "doubts": [
+  "The length and the wingspan: Wikipedia gives 40–50 cm and 107–127 cm; the 1903 book’s 16–20 and 42–50 inches are 40.6–50.8 cm and 106.7–127.0 cm. They agree. Wikipedia’s stand on the face, the book’s behind the “i”.",
+  "Wikidata’s wingspan is 37 centimetre (its reference is an address of the State of New York’s environment department). It is a third of what the article and the book give and is not shown. The card prints 112, which lies inside the article’s span.",
+  "The weight: Wikidata’s adult masses (349 gram male, 254 gram female) are the article’s two averages; the article’s are shown. Wikidata’s 26.9 gram is marked “birth weight” and is not shown.",
+  "Wikidata’s “diel cycle: nocturnal” has for its reference an item number alone (Q38715521), which nothing in hand opens; it is not shown. That the bird feeds at night is said from the article and from the book.",
+  "The clutch: the article has three to seven, the 1903 book “about 4 in number”. Both are shown.",
+  "The eggs: the article has them buff or bluish, the book pure white to pale buff. Both are shown, each named.",
+  "The iris: the article calls it dark brown, the book hazel. The page shows neither colour; the fun fact keeps to the pupil.",
+  "The range: the 1903 book knows South America only as the land the bird goes south to in winter; the article has it breeding in South America. The two lines under the map say whose statement each is.",
+  "The habitat: the book calls the bird strictly maritime in the Atlantic and Gulf States; the article names rivers and lagoons beside coasts, and river shallows for South America. Both stand under Habitat, the book’s named as the book’s. A first wording glossed “maritime” as “a bird of the sea”; a second reader doubted it, since the word can mean of the coast, and the line now says “of the sea or its shores”.",
+  "The name: the book writes R. nigra (its heading sets a stress mark after “ni”), the article Rynchops niger. Its names says whose spelling each is.",
+  "The year of the first description: the sentence of the article’s Taxonomy gives 1755 for the tenth edition of Linnaeus’s work, the article’s own box gives 1758 after the name. The page shows no year and leaves Linnaeus among the candidates.",
+  "The book’s passages on the bill, the flight, the feeding and the voice are said of the subfamily of skimmers, not of this bird alone. Each line that rests on one says “skimmers”, and none is a fun fact.",
+  "The map, the book: only Mexico is filled (the whole land for its Pacific coast). The Atlantic and Gulf States, the heart of the book’s range, are not drawn: the map’s set has the states one by one and four regions of the United States, none under either of those names, and the book names no state there but New Jersey, which it gives as the northern limit.",
+  "The map, Wikipedia: South America is filled as “Breeds” and the Caribbean as “Winters”, each named outright in a sentence of the lead (clause “named”). North America, named in the same sentence as South America, is not filled: the continent of the map’s set holds Canada, Alaska and Greenland, far more than either source means, and its fill would cover the book’s Mexico. The Caribbean of the sentence is its warmer waters; the map fills the islands of that name.",
+  "The article’s box gives a status (Least Concern) outside its sentences; no sentence of the article speaks of a status, so the status tile has no second line and status_read is empty.",
+  "The book’s heading names a figure (Fig. 701); the packet sets no figure for this page, so it has no picture.",
+  "No food pictures: the build has no picture of a fish, the bird’s first food, and a row of pictures for the lesser foods alone would mislead. The foods are said in a line.",
+  "The chick that “may dig”: the sentence after the one on the chicks begins with “They”, and does not make plain whether chicks or parents dig. It is not shown.",
+  "Length: 57 statements and about 1,120 words on the face, above the guide’s aim; the map with its legend and its two lines, three rulers and the fixed lines take a good third of them. Two lines went to the candidates before the first reading."
+ ],
+ "status_read": []
+}

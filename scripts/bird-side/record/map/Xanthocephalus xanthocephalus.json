@@ -1,0 +1,63 @@
+{
+ "bird": "Xanthocephalus xanthocephalus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Western U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "S. into Mexico",
+   "fact": "map2"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "all-year",
+   "words": "Arizona and California",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "all-year",
+   "words": "Arizona and California",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "British Provinces",
+   "why": "the book does not say which provinces it means, and no area of the map’s set is named so",
+   "fact": "nd6"
+  },
+  {
+   "words": "N. to lat. 58°",
+   "why": "a limit told by a line of latitude; the map draws whole areas and no such line",
+   "fact": "nd1"
+  },
+  {
+   "words": "E. regularly to Illinois, Iowa, Wisconsin, etc.",
+   "why": "a limit (“E. … to”): the book says how far east it regularly goes, not that it fills those states",
+   "fact": "nd2"
+  },
+  {
+   "words": "casually to Ontario, Quebec, Pennsylvania, New York, New England, District of Columbia, S. Carolina, and Florida",
+   "why": "the book says it comes to these lands only casually, as a straggler",
+   "fact": "nd3"
+  },
+  {
+   "words": "accidentally to Cuba and Greenland",
+   "why": "the book says it came there by accident, not that it lives there",
+   "fact": "nd4"
+  },
+  {
+   "words": "from New Mexico to Manitoba",
+   "why": "the two ends of a stretch (“from … to …”), not lands of their own",
+   "fact": "nd5"
+  }
+ ]
+}

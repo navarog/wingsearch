@@ -1,0 +1,984 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Meleagris gallopavo",
+ "common": "Wild Turkey",
+ "card": {
+  "id": 251,
+  "common": "Wild Turkey",
+  "set": "core",
+  "points": 8.0,
+  "wingspan_cm": 135,
+  "egg_limit": 5.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 2,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Wild turkeys were domesticated in the Americas before European contact.",
+  "power": null,
+  "color": null,
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "fam",
+   "volume": "coues1903-2",
+   "leaf": 206,
+   "page": "726",
+   "lines": [
+    [
+     206,
+     47
+    ],
+    [
+     206,
+     47
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "726",
+     "text_layer": "Family MELEAGRIDID^: Turkeys.",
+     "text": "Family MELEAGRIDIDÆ: Turkeys.",
+     "differences": [
+      {
+       "text_layer": "MELEAGRIDID^",
+       "scan": "MELEAGRIDIDÆ"
+      }
+     ]
+    }
+   ],
+   "level": "family",
+   "speaks_of": "the family Meleagrididæ, “Turkeys”: the family of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n205/mode/1up",
+   "of": "of the family of the Turkeys, not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "coues1903-2",
+   "leaf": 207,
+   "page": "727",
+   "lines": [
+    [
+     207,
+     10
+    ],
+    [
+     207,
+     11
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 207,
+     "page": "727",
+     "text_layer": "MELEA'GRIS.",
+     "text": "MELEA'GRIS.",
+     "differences": []
+    },
+    {
+     "leaf": 207,
+     "page": "727",
+     "text_layer": "Lat. meleagris, a Guinea-fowl; transferred in ornithology to this genus.",
+     "text": "Lat. meleagris, a Guinea-fowl; transferred in ornithology to this genus.",
+     "differences": []
+    },
+    {
+     "leaf": 207,
+     "page": "727",
+     "text_layer": "Turkeys.",
+     "text": "Turkeys.",
+     "differences": []
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Meleagris, “Turkeys”: the genus of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up",
+   "of": "of the genus Meleagris (the Turkeys), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 207,
+   "page": "727",
+   "lines": [
+    [
+     207,
+     14
+    ],
+    [
+     207,
+     15
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 207,
+     "page": "727",
+     "text_layer": "M. gallopa'vo. (Lat. galliis, a cock, pavo, a pea-fowl. Figs. 488, 489.) The Turkey. Domestic Turkey. Mexican Turkey.",
+     "text": "M. gallopa'vo. (Lat. gallus, a cock, pavo, a pea-fowl. Figs. 488, 489.) The Turkey. Domestic Turkey. Mexican Turkey.",
+     "differences": [
+      {
+       "text_layer": "galliis",
+       "scan": "gallus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "M. gallopavo, “The Turkey”, “Domestic Turkey”, “Mexican Turkey”: the card's bird; the book keeps the name for the Mexican form, the original of the tame turkey",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up",
+   "of": "of the Mexican bird, which the book takes for M. gallopavo proper",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "f",
+   "volume": "coues1903-2",
+   "leaf": 208,
+   "page": "728",
+   "lines": [
+    [
+     208,
+     29
+    ],
+    [
+     208,
+     33
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "728",
+     "text_layer": "M. g. fe'ra. (Lat. fera, wild. Fig. 491.) Common Wild Turkey op Eastern North America.",
+     "text": "M. g. fe'ra. (Lat. fera, wild. Fig. 491.) Common Wild Turkey of Eastern North America.",
+     "differences": [
+      {
+       "text_layer": "Turkey op Eastern",
+       "scan": "Turkey of Eastern"
+      }
+     ]
+    }
+   ],
+   "level": "form",
+   "speaks_of": "M. g. fera, “Common Wild Turkey of Eastern North America”: a form of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n207/mode/1up",
+   "of": "of the form fera",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "wattles",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 206,
+   "page": "726",
+   "lines": [
+    [
+     206,
+     48
+    ],
+    [
+     206,
+     49
+    ]
+   ],
+   "heading": "fam",
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "726",
+     "text_layer": "Head and upper neck naked, carunculate; in our species with a dewlap on the tliroat, and erectile process on the crown.",
+     "text": "Head and upper neck naked, carunculate; in our species with a dewlap on the throat, and erectile process on the crown.",
+     "differences": [
+      {
+       "text_layer": "tliroat",
+       "scan": "throat"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n205/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n205/mode/1up"
+   ],
+   "of": "of the family of the Turkeys, not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "beard",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 206,
+   "page": "726",
+   "lines": [
+    [
+     206,
+     50
+    ],
+    [
+     207,
+     3
+    ]
+   ],
+   "heading": "fam",
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "726",
+     "text_layer": "Plumage compact, lustrous; in our species with a",
+     "text": "Plumage compact, lustrous; in our species with a",
+     "differences": []
+    },
+    {
+     "leaf": 207,
+     "page": "727",
+     "text_layer": "tuft of hair-like feathers hanging on the breast",
+     "text": "tuft of hair-like feathers hanging on the breast",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n205/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n205/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up"
+   ],
+   "of": "of the family of the Turkeys, not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 207,
+   "page": "727",
+   "lines": [
+    [
+     207,
+     11
+    ],
+    [
+     207,
+     12
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 207,
+     "page": "727",
+     "text_layer": "Se.ves similar in plumage, but 9 less lustrous, smaller, and spurless.",
+     "text": "Sexes similar in plumage, but ♀ less lustrous, smaller, and spurless.",
+     "differences": [
+      {
+       "text_layer": "Se.ves",
+       "scan": "Sexes"
+      },
+      {
+       "text_layer": "but 9 less",
+       "scan": "but ♀ less"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up"
+   ],
+   "of": "of the genus Meleagris (the Turkeys), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nestg",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 207,
+   "page": "727",
+   "lines": [
+    [
+     207,
+     12
+    ],
+    [
+     207,
+     13
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 207,
+     "page": "727",
+     "text_layer": "Nest on ground; eggs indefinitely numerous, colored.",
+     "text": "Nest on ground; eggs indefinitely numerous, colored.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up"
+   ],
+   "of": "of the genus Meleagris (the Turkeys), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "weight",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 207,
+   "page": "727",
+   "lines": [
+    [
+     207,
+     20
+    ],
+    [
+     207,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 207,
+     "page": "727",
+     "text_layer": "Weight of ^ up to .30 Ih.s. or more, tlniugli averaging much less; 9 about 12 lbs.",
+     "text": "Weight of ♂ up to 30 lbs. or more, though averaging much less; ♀ about 12 lbs.",
+     "differences": [
+      {
+       "text_layer": "of ^ up to .30 Ih.s.",
+       "scan": "of ♂ up to 30 lbs."
+      },
+      {
+       "text_layer": "tlniugli",
+       "scan": "though"
+      },
+      {
+       "text_layer": "less; 9 about",
+       "scan": "less; ♀ about"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up"
+   ],
+   "of": "of the Mexican bird, which the book takes for M. gallopavo proper",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "srange",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 207,
+   "page": "727",
+   "lines": [
+    [
+     207,
+     23
+    ],
+    [
+     207,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 207,
+     "page": "727",
+     "text_layer": "Wild in western Texas, Colorado, New Mexico, Arizona, and southward; domesticated elsewhere.",
+     "text": "Wild in western Texas, Colorado, New Mexico, Arizona, and southward; domesticated elsewhere.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up"
+   ],
+   "of": "of the Mexican bird, which the book takes for M. gallopavo proper",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tame",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 207,
+   "page": "727",
+   "lines": [
+    [
+     207,
+     28
+    ],
+    [
+     207,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 207,
+     "page": "727",
+     "text_layer": "Tiie Mexican bird is the original of the domestic race; it was upon this form, imported into Europe, that Linnfcus imposed the name yulln- 2}avo",
+     "text": "The Mexican bird is the original of the domestic race; it was upon this form, imported into Europe, that Linnæus imposed the name gallopavo",
+     "differences": [
+      {
+       "text_layer": "Tiie",
+       "scan": "The"
+      },
+      {
+       "text_layer": "Linnfcus",
+       "scan": "Linnæus"
+      },
+      {
+       "text_layer": "yulln- 2}avo",
+       "scan": "gallopavo"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n206/mode/1up"
+   ],
+   "of": "of the Mexican bird, which the book takes for M. gallopavo proper",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 400 %, the letter between “origi” and “al” is broken in the print: two upright strokes whose join did not print; the word can only be “original”, and it is given so; the letter itself cannot be read for certain",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "is the original of the domestic",
+        "picture_has": "is the origi[broken letter]al of the domestic",
+        "class": "letter"
+       }
+      ],
+      "note": "The letter between origi and al is broken in the print: two short upright strokes with no clear join, looking as much like u (origiual) as like n. It cannot be read for certain. Everything else agrees, including the æ ligature of Linnæus; Europe, imposed and gallopavo are divided at line ends.",
+      "words": "The Mexican bird is the original of the domestic race; it was upon this form, imported into Europe, that Linnæus imposed the name gallopavo",
+      "then": "kept: enlarged to 400 %, the letter between “origi” and “al” is broken in the print: two upright strokes whose join did not print; the word can only be “original”, and it is given so; the letter itself cannot be read for certain"
+     }
+    ]
+   }
+  },
+  {
+   "id": "wild",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 208,
+   "page": "728",
+   "lines": [
+    [
+     208,
+     36
+    ],
+    [
+     208,
+     41
+    ]
+   ],
+   "heading": "f",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "728",
+     "text_layer": "This is the ordinary wild bird, having the ends of the feathers in mention rich chestnut or maroon brown; furthermore, the fleshy frontal finger and the dewlap never show the enormous development they usually acquire in the domestic gallopavo proper.",
+     "text": "This is the ordinary wild bird, having the ends of the feathers in mention rich chestnut or maroon brown; furthermore, the fleshy frontal finger and the dewlap never show the enormous development they usually acquire in the domestic gallopavo proper.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n207/mode/1up"
+   ],
+   "of": "of the form fera",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "frange",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 208,
+   "page": "728",
+   "lines": [
+    [
+     208,
+     41
+    ],
+    [
+     208,
+     48
+    ]
+   ],
+   "heading": "f",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "728",
+     "text_layer": "Eastern U. S. from some of the Middle States, and also from southern Ontario, S. to the Gulf coast, W. to the edge of the Great Plains, in the wooded extensions up streams, S. W. to some parts of Texas",
+     "text": "Eastern U. S. from some of the Middle States, and also from southern Ontario, S. to the Gulf coast, W. to the edge of the Great Plains, in the wooded extensions up streams, S. W. to some parts of Texas",
+     "differences": []
+    },
+    {
+     "leaf": 208,
+     "page": "728",
+     "text_layer": "formerly N. W. in the Missouri region to North Dakota; lately extirpated from that state, South Dakota and Nebraska, and become rave in Kansas and Missouri; still abundant in the Indian Territory and some parts of Texas, in different areas of which great State the present and both the preceding occur.",
+     "text": "formerly N. W. in the Missouri region to North Dakota; lately extirpated from that state, South Dakota and Nebraska, and become rare in Kansas and Missouri; still abundant in the Indian Territory and some parts of Texas, in different areas of which great State the present and both the preceding occur.",
+     "differences": [
+      {
+       "text_layer": "become rave",
+       "scan": "become rare"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n207/mode/1up"
+   ],
+   "of": "of the form fera",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: enlarged to 400 %, the second letter of “England” has the shape of a u in the print (an n set upside down, or worn); the clause with that word (“formerly N. E. to Maine, but long since extirpated from all New England;”) is no longer part of the passage, which is now given in two parts, before and after it; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "extirpated from all New England;",
+        "picture_has": "extirpated from all New Eugland;",
+        "class": "letter"
+       }
+      ],
+      "note": "The second letter of England is printed open at the top and closed at the foot, like a u (Eugland). It may be a turned or worn n; it cannot be read for certain as n. Everything else agrees.",
+      "words": "Eastern U. S. from some of the Middle States, and also from southern Ontario, S. to the Gulf coast, W. to the edge of the Great Plains, in the wooded extensions up streams, S. W. to some parts of Texas; formerly N. E. to Maine, but long since extirpated from all New England; formerly N. W. in the Missouri region to North Dakota; lately extirpated from that state, South Dakota and Nebraska, and become rare in Kansas and Missouri; still abundant in the Indian Territory and some parts of Texas, in different areas of which great State the present and both the preceding occur.",
+      "then": "corrected: enlarged to 400 %, the second letter of “England” has the shape of a u in the print (an n set upside down, or worn); the clause with that word (“formerly N. E. to Maine, but long since extirpated from all New England;”) is no longer part of the passage, which is now given in two parts, before and after it; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "All the words given stand in the picture, from Eastern at the end of the first line to parts of Texas at the start of the fourth, and agree letter for letter and mark for mark, capitals included (Middle States, Gulf coast, Great Plains, southern Ontario with a small s). The print goes on after Texas with a semicolon and more words, which are not compared.",
+       "words": "Eastern U. S. from some of the Middle States, and also from southern Ontario, S. to the Gulf coast, W. to the edge of the Great Plains, in the wooded extensions up streams, S. W. to some parts of Texas"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "limits",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 208,
+   "page": "728",
+   "lines": [
+    [
+     208,
+     48
+    ],
+    [
+     208,
+     50
+    ]
+   ],
+   "heading": "f",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "728",
+     "text_layer": "The present nortliern limits of distribution include some portions of Pennsylvania, Ohio, Indiana, Illinois, probably southern Ontario, Michigan, Wisconsin, and Minnesota.",
+     "text": "The present northern limits of distribution include some portions of Pennsylvania, Ohio, Indiana, Illinois, probably southern Ontario, Michigan, Wisconsin, and Minnesota.",
+     "differences": [
+      {
+       "text_layer": "nortliern",
+       "scan": "northern"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n207/mode/1up"
+   ],
+   "of": "of the form fera",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "woodland",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 208,
+   "page": "728",
+   "lines": [
+    [
+     208,
+     50
+    ],
+    [
+     208,
+     51
+    ]
+   ],
+   "heading": "f",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "728",
+     "text_layer": "This Turkey inhabits woodland, and is resident wherever found; breeds Feb.-June, mostly in April ami May.",
+     "text": "This Turkey inhabits woodland, and is resident wherever found; breeds Feb.–June, mostly in April and May.",
+     "differences": [
+      {
+       "text_layer": "Feb.-June",
+       "scan": "Feb.–June"
+      },
+      {
+       "text_layer": "April ami May",
+       "scan": "April and May"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n207/mode/1up"
+   ],
+   "of": "of the form fera",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the cut-out given to the second reading missed “ever” at its left edge (the text layer places the start of that line late); the first reading stands, and the whole line was looked at again: it begins “ever found;”",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "is resident wherever found;",
+        "picture_has": "is resident wher- / found;",
+        "class": "missing from the picture"
+       }
+      ],
+      "note": "The first line of the cut-out ends 'resident wher-' and the second begins 'found;'. The cut-out is trimmed at the left (its first line begins 'Wisconsin,' where limits-1.png shows the same line beginning 'gan, Wisconsin,'), so the 'ever' that should begin the second line is not in the picture and could not be compared. All the other words are there and agree.",
+      "words": "This Turkey inhabits woodland, and is resident wherever found; breeds Feb.–June, mostly in April and May.",
+      "then": "the cut-out given to the second reading missed “ever” at its left edge (the text layer places the start of that line late); the first reading stands, and the whole line was looked at again: it begins “ever found;”"
+     }
+    ]
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 208,
+   "page": "728",
+   "lines": [
+    [
+     208,
+     51
+    ],
+    [
+     209,
+     4
+    ]
+   ],
+   "heading": "f",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "728",
+     "text_layer": "Eggs 10-14 or more, ordinarily a",
+     "text": "Eggs 10–14 or more, ordinarily a",
+     "differences": [
+      {
+       "text_layer": "10-14",
+       "scan": "10–14"
+      }
+     ]
+    },
+    {
+     "leaf": 209,
+     "page": "729",
+     "text_layer": "devil's or a baker's dozen (11-13), creamy or buff, pretty regularly and uniformly spotted or speckled in tine pattern with chocolate and reddisli-browu, rarely neutral tints; size averaging 2.45 X 1-S5.",
+     "text": "devil’s or a baker’s dozen (11–13), creamy or buff, pretty regularly and uniformly spotted or speckled in fine pattern with chocolate and reddish-brown, rarely neutral tints; size averaging 2.45 × 1.85.",
+     "differences": [
+      {
+       "text_layer": "in tine pattern",
+       "scan": "in fine pattern"
+      },
+      {
+       "text_layer": "reddisli-browu",
+       "scan": "reddish-brown"
+      },
+      {
+       "text_layer": "2.45 X 1-S5",
+       "scan": "2.45 × 1.85"
+      },
+      {
+       "text_layer": "devil's",
+       "scan": "devil’s"
+      },
+      {
+       "text_layer": "baker's",
+       "scan": "baker’s"
+      },
+      {
+       "text_layer": "11-13",
+       "scan": "11–13"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n207/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n208/mode/1up"
+   ],
+   "of": "of the form fera",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap491",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 209,
+   "page": "729",
+   "lines": [
+    [
+     209,
+     12
+    ],
+    [
+     209,
+     13
+    ]
+   ],
+   "heading": "f",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "729",
+     "text_layer": "Fig. 491. — WiM Turk f North America,\" by D. G. Elliot )",
+     "text": "Fig. 491. — Wild Turkey. (From “Game Birds of North America,” by D. G. Elliot.)",
+     "differences": [
+      {
+       "text_layer": "WiM Turk f North America,\" by D. G. Elliot )",
+       "scan": "Wild Turkey. (From “Game Birds of North America,” by D. G. Elliot.)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n208/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n208/mode/1up"
+   ],
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "wattles",
+     "beard",
+     "sexes",
+     "nestg",
+     "weight",
+     "srange",
+     "tame",
+     "wild",
+     "frange",
+     "limits",
+     "woodland",
+     "eggs",
+     "cap491"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 207,
+   "parts": [
+    [
+     "Upper tail-coverts chestnut,",
+     "long, etc."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 207,
+   "parts": [
+    [
+     "For whou the",
+     "Gould, I*."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 207,
+   "parts": [
+    [
+     "I repeatedly set",
+     "since 1872."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 208,
+   "parts": [
+    [
+     "Mus. xxii, 1893,",
+     "pp. 272-275."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "wattles",
+  "beard",
+  "sexes",
+  "nestg",
+  "weight",
+  "srange",
+  "tame",
+  "wild",
+  "frange",
+  "limits",
+  "woodland",
+  "eggs",
+  "cap491"
+ ]
+}

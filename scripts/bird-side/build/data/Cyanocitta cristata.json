@@ -1,0 +1,450 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cyanocitta cristata",
+ "common": "Blue Jay",
+ "card": {
+  "id": 43,
+  "common": "Blue Jay",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 41,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Blue jays can carry up to 5 acorns at a time and will store hundreds for winter.",
+  "power": "Gain 1 [seed] from the birdfeeder, if available. You may cache it on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 550,
+   "page": "494",
+   "lines": [
+    [
+     550,
+     30
+    ],
+    [
+     550,
+     30
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "494",
+     "text_layer": "C. crista'ta. (Lat. cristata, crested. Fig. 334.) Blue Jay.",
+     "text": "C. crista'ta. (Lat. cristata, crested. Fig. 334.) Blue Jay.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. cristata, “Blue Jay”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 550,
+   "page": "494",
+   "lines": [
+    [
+     550,
+     50
+    ],
+    [
+     551,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "494",
+     "text_layer": "Eastern N. Am., especially U. S., but N. to Hudson's Bay; W. to the central plains; a very abundant resident or half-migratory bird, breeding throughout its range;",
+     "text": "Eastern N. Am., especially U. S., but N. to Hudson’s Bay; W. to the central plains; a very abundant resident or half-migratory bird, breeding throughout its range;",
+     "differences": [
+      {
+       "text_layer": "Hudson's",
+       "scan": "Hudson’s"
+      }
+     ]
+    },
+    {
+     "leaf": 551,
+     "page": "495",
+     "text_layer": "a well-known character!",
+     "text": "a well-known character!",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 551,
+   "page": "495",
+   "lines": [
+    [
+     551,
+     2
+    ],
+    [
+     551,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 551,
+     "page": "495",
+     "text_layer": "Nest in trees and bushes, or any tuld nook, lare^e and substantial, 7 or 8 inches across outside X 4 or 5 deep, cupped 3 or 4 X ^-50, with twigs outside, inside (if mixed materials; eggs in April, May, and June according to locality, 3-G in number, usually 4 or 5, 1.00-1.20 X 0.80-0.85, drab-colored varying from greenish to buff, irregularly but generally fully spotted and blotched with the usual brown surface spots and purplish shellmarkings.",
+     "text": "Nest in trees and bushes, or any odd nook, large and substantial, 7 or 8 inches across outside × 4 or 5 deep, cupped 3 or 4 × 2.50, with twigs outside, inside of mixed materials; eggs in April, May, and June according to locality, 3–6 in number, usually 4 or 5, 1.00–1.20 × 0.80–0.85, drab-colored varying from greenish to buff, irregularly but generally fully spotted and blotched with the usual brown surface spots and purplish shell-markings.",
+     "differences": [
+      {
+       "text_layer": "tuld nook, lare^e",
+       "scan": "odd nook, large"
+      },
+      {
+       "text_layer": "outside X 4",
+       "scan": "outside × 4"
+      },
+      {
+       "text_layer": "3 or 4 X ^-50",
+       "scan": "3 or 4 × 2.50"
+      },
+      {
+       "text_layer": "inside (if mixed",
+       "scan": "inside of mixed"
+      },
+      {
+       "text_layer": "3-G in number",
+       "scan": "3-6 in number"
+      },
+      {
+       "text_layer": "1.00-1.20 X 0.80-0.85",
+       "scan": "1.00-1.20 × 0.80-0.85"
+      },
+      {
+       "text_layer": "shellmarkings",
+       "scan": "shell-markings"
+      },
+      {
+       "text_layer": "3-6",
+       "scan": "3–6"
+      },
+      {
+       "text_layer": "1.00-1.20",
+       "scan": "1.00–1.20"
+      },
+      {
+       "text_layer": "0.80-0.85",
+       "scan": "0.80–0.85"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 10 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 551,
+   "page": "495",
+   "lines": [
+    [
+     551,
+     7
+    ],
+    [
+     551,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 551,
+     "page": "495",
+     "text_layer": "The Jay is one of our handsomest birds, of the worst possible reputation; it probably destroys more nests, eggs, and young of other birds than any Shrike or Hawk.",
+     "text": "The Jay is one of our handsomest birds, of the worst possible reputation; it probably destroys more nests, eggs, and young of other birds than any Shrike or Hawk.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 550,
+   "page": "494",
+   "lines": [
+    [
+     550,
+     30
+    ],
+    [
+     550,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "494",
+     "text_layer": "^: Purplish-blue, below pale purplish-gray, whitening _^ ^— ~^~\"^ — _~_~^^^^=— on throat, belly, aud crissum.",
+     "text": "♂: Purplish-blue, below pale purplish-gray, whitening on throat, belly, and crissum.",
+     "differences": [
+      {
+       "text_layer": "^:",
+       "scan": "♂:"
+      },
+      {
+       "text_layer": "whitening _^ ^— ~^~\"^ — _~_~^^^^=— on",
+       "scan": "whitening on"
+      },
+      {
+       "text_layer": "aud crissum",
+       "scan": "and crissum"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 550,
+   "page": "494",
+   "lines": [
+    [
+     550,
+     43
+    ],
+    [
+     550,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "494",
+     "text_layer": "Length 11.00-12.00",
+     "text": "Length 11.00–12.00",
+     "differences": [
+      {
+       "text_layer": "11.00-12.00",
+       "scan": "11.00–12.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up"
+   ],
+   "label": "Length",
+   "value": "11.00–12.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "27.9–30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 550,
+   "page": "494",
+   "lines": [
+    [
+     550,
+     44
+    ],
+    [
+     550,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "494",
+     "text_layer": "''^tent 16.00-17.50",
+     "text": "extent 16.00–17.50",
+     "differences": [
+      {
+       "text_layer": "''^tent",
+       "scan": "extent"
+      },
+      {
+       "text_layer": "16.00-17.50",
+       "scan": "16.00–17.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "16.00–17.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6–44.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "size2",
+     "nest2",
+     "look",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 550,
+   "parts": [
+    [
+     "Nichols sc.) uortheru",
+     "iu Ageheus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 550,
+   "parts": [
+    [
+     "Length 11.00-12.00; '^.\"^•^",
+     "blue; smaller."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "size2",
+  "nest2",
+  "look",
+  "len",
+  "ext"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: C. stel'leri. (To G. W. Steller. Fig. 335.) STELLER'S JAY. MOUNTAIN JAY. PINE JAY. The English names are in capitals and small capitals (type style). The stress mark after 'stel' is a slanted prime-like stroke in print; the words give it as a straight apostrophe in the same place. The apostrophe of Steller's is typographic (curly) in print and in the words.",
+   "words": "C. stel'leri. (To G. W. Steller. Fig. 335.) Steller’s Jay. Mountain Jay. Pine Jay."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Words divided at line ends in print: Pa-cific, Cal-ifornia, Ore-gon, Colum-bia. 'macrolopha' is in italics.",
+   "words": "Pacific coast region, from portions of California through Oregon, Washington, and British Columbia to Cook Inlet, Alaska, especially in pine belts, as of the Coast and Cascade ranges; but E. to the Rocky Mts., where inosculating with macrolopha."
+  },
+  "look-1": {
+   "same": true,
+   "note": "Both sex signs before the colon; semicolon after 'eyes' present. Uncertain: the last letter of 'blackish' is closed at the foot and looks like a b ('blackisb'); it is probably an h with its foot filled in, as the same closing of the foot is seen on some n's in these cut-outs; read as h but not vouched for.",
+   "words": "♂ ♀: Whole head, neck, and back sooty blackish, little if any lighter on throat, and with little if any blue on forehead or about eyes; this sooty color passing insensibly on rump and breast into dull blue."
+  },
+  "bars-1": {
+   "same": true,
+   "note": "There is a small raised speck after the comma of 'blue,' at the end of the line; it looks like dirt on the page, not a printed mark. 'numerous' and 'coverts' are divided at line ends.",
+   "words": "Wings and tail richer blue, crossed with numerous black bars, not on secondary coverts. Bill and feet black."
+  },
+  "size-1": {
+   "same": true,
+   "words": "Size of the Eastern Blue Jay, or rather larger."
+  }
+ }
+}

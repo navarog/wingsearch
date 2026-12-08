@@ -1,0 +1,957 @@
+{
+ "bird": "Bubo virginianus",
+ "slug": "great-horned-owl",
+ "name": "Great Horned Owl",
+ "sources": {
+  "wikipedia": "Great_horned_owl",
+  "wikidata": "Q81515"
+ },
+ "why": [
+  "The lead is the fierce hunter with feather “horns”: the article opens with the old name tiger owl and where it comes from, and the 1903 book calls the bird powerful and second to none in spirit. The tufts that gave it its English name stand right under that.",
+  "Where the sources give numbers they are drawn: the length against the wingspan; the mean weights of female and male; how high it lives in California and in the Rockies; the shares of mammals and of birds in its food; three ages. The map is the 1903 book’s North America, with the Caribbean left plain for a sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A tiger with wings",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Early naturalists described this large owl of the Americas as a “winged tiger”, a “tiger of the air”. That is where another of its names comes from: the tiger owl.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The “horns” are no horns at all. They are feather tufts, known as plumicorns.",
+      "on": [
+       "wp:Description/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "What the tufts are for is not fully understood. The idea generally accepted is that other owls read them as a signal for the eye. Researchers agree that they do nothing for the owl’s hearing.",
+      "on": [
+       "wp:Description/p4/s4",
+       "wp:Physiology_and_measurements/p5/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book calls it a powerful bird, inferior to none in spirit or prowess.",
+      "on": [
+       "power"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "An adult’s length",
+       "stat": {
+        "id": "len",
+        "fig": "43–64",
+        "unit": "cm",
+        "as": "43 to 64 cm",
+        "on": [
+         "wp:Physiology_and_measurements/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "len-book",
+         "word": "size",
+         "from": "nearly or about 2 feet",
+         "to": "nearly or about 2 feet"
+        }
+       }
+      },
+      {
+       "kicker": "An adult’s wingspan",
+       "stat": {
+        "id": "span",
+        "fig": "91–153",
+        "unit": "cm",
+        "as": "91 to 153 cm",
+        "on": [
+         "wp:Physiology_and_measurements/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "span-book",
+         "word": "size",
+         "from": "extent 4 or 5 feet",
+         "to": "extent 4 or 5 feet"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Females, on average",
+        "stat": {
+         "id": "w-f",
+         "fig": "1,608",
+         "unit": "g",
+         "as": "1,608 g",
+         "on": [
+          "wp:Physiology_and_measurements/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Males, on average",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "1,224",
+         "unit": "g",
+         "as": "1,224 g",
+         "on": [
+          "wp:Physiology_and_measurements/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "Both figures are mean body weights."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A female is somewhat bigger than a male. A 1903 book says she averages much larger.",
+      "on": [
+       "wp:Physiology_and_measurements/p1/s5",
+       "female"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A white patch of varying size marks the throat. A 1903 book calls this white collar the most constant colour-mark.",
+      "on": [
+       "wp:Description/p2/s1",
+       "collar"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "As to where it lives, it ranks among the most adaptable owls in the world, or even among the most adaptable birds.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Woods, where it tends to roost and nest, next to open ground, where it often hunts: such places it prefers.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "In California",
+        "stat": {
+         "id": "alt-ca",
+         "fig": "2,100",
+         "unit": "m",
+         "as": "up to 2,100 m",
+         "on": [
+          "wp:Distribution_and_habitat/p3/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "The Rockies, up to",
+        "other": true,
+        "stat": {
+         "id": "alt-ro",
+         "fig": "3,300",
+         "unit": "m",
+         "as": "3,300 m",
+         "on": [
+          "wp:Distribution_and_habitat/p3/s1"
+         ]
+        }
+       }
+      ],
+      "note": "How high up it can be found. In the mountains of North America it is usually missing above the tree line."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rabbit",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s3",
+        "from": "rabbits"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p1/s4",
+        "from": "rodents"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It lives mainly on voles, mice and rats, hares and rabbits.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Counted one by one, the great majority of its prey are small rodents. Counted by weight, hares and rabbits matter most to the owls of North America.",
+      "on": [
+       "wp:Rodents/p1/s1",
+       "wp:Lagomorphs/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Mammals, in North America",
+        "stat": {
+         "id": "sh-m",
+         "fig": "87.6",
+         "unit": "%",
+         "as": "87.6%",
+         "on": [
+          "wp:Prey_and_trophic_ecology/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Birds, in North America",
+        "other": true,
+        "stat": {
+         "id": "sh-b",
+         "fig": "6.1",
+         "unit": "%",
+         "as": "6.1%",
+         "on": [
+          "wp:Prey_and_trophic_ecology/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "Shares of its diet in North America. The rest is reptiles and amphibians, insects, other animals without a backbone, and fish."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Kinds of animal known as its prey",
+       "stat": {
+        "id": "prey-n",
+        "fig": "500",
+        "unit": "species",
+        "as": "Over 500 species",
+        "on": [
+         "wp:Prey_and_trophic_ecology/p1/s4"
+        ],
+        "q": "over"
+       }
+      },
+      {
+       "kicker": "Food one owl needs in a day",
+       "stat": {
+        "id": "need",
+        "fig": "50–100",
+        "unit": "g",
+        "as": "about 50 to 100 g",
+        "on": [
+         "wp:Prey_and_trophic_ecology/p2/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "usually 2 eggs",
+        "on": [
+         "wp:Reproduction/p4/s11"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "usually 2 or 3, often 4, rarely more",
+         "to": "usually 2 or 3, often 4, rarely more"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "28–37",
+        "unit": "days",
+        "as": "28 to 37 days",
+        "on": [
+         "wp:Reproduction/p4/s13"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "incub-book",
+         "word": "eggs",
+         "from": "about three weeks",
+         "to": "about three weeks"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Like every owl, it does not build a nest of its own. It tends to search an area for a nest left empty, generally one that bigger birds such as hawks made, and moves in to raise its young.",
+      "on": [
+       "wp:Reproduction/p2/s3",
+       "wp:Reproduction/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has it laying in hollow trees or clefts of rock, occasionally on the ground, and often in the bulky stick nest of a crow, a large hawk or an eagle, which it takes over and renovates.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "It is one of North America’s earliest nesters. Its eggs are often laid weeks, or even months, sooner than other birds of prey lay theirs.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Usually the female alone sits on the eggs, and she rarely leaves the nest. The male catches food and carries it to her.",
+      "on": [
+       "wp:Reproduction/p4/s14"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "At 6 weeks the young step out onto branches close by, and about a week later they start flying. Usually they are not capable fliers before they are about 10–12 weeks old.",
+      "on": [
+       "wp:Reproduction/p5/s10",
+       "wp:Reproduction/p5/s11"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It hunts mainly from a lookout, watching from a pole or another high perch. From up there it dives to the ground, its wings often folded, and ambushes its prey.",
+      "on": [
+       "wp:Hunting_behavior/p1/s4",
+       "wp:Hunting_behavior/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "hunt1b",
+      "say": "A 1903 book says it preys on birds and four-footed animals up to the size of farmyard fowls and rabbits, and often kills more than it can eat.",
+      "on": [
+       "food"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "Like other owls it can fly with almost no noise that an ear could pick up. Saw-like front edges on its feathers help break up the swirling air of a wingbeat, and softer feathers help dull the sound.",
+      "on": [
+       "wp:Physiology_and_measurements/p2/s4",
+       "wp:Physiology_and_measurements/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "night1",
+      "say": "It is generally a bird of the night, though in some areas it may be up and about late in the afternoon or early in the morning. A 1903 book has it habitually abroad in the daytime, and by all appearance not bothered by sunlight at all.",
+      "on": [
+       "wp:Behavior/p2/s2",
+       "day"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Calls/p1/s1",
+      "from": "a low-pitched but loud ho-ho-hoo hoo hoo",
+      "to": "a low-pitched but loud ho-ho-hoo hoo hoo"
+     },
+     "lead_in": "Its song is normally"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "power",
+       "from": "a common inhabitant of North America at large",
+       "to": "a common inhabitant of North America at large"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "nest",
+       "from": "It is non-migratory",
+       "to": "It is non-migratory"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "typical",
+       "from": "throughout Eastern N. Am.",
+       "to": "W. to the E. edge of the Great Plains"
+      },
+      "why": "the range of one form of the bird: a part of a continent, told by a direction, with two limits (“N. to”, “W. to”)"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled for the book’s words “North America at large”, all of it but the Caribbean, which is left plain. It is marked “All year” because the book calls the bird non-migratory. The range the book gives for the typical form, the east of the continent north to Labrador, is not drawn by itself.",
+    "on": [
+     "power",
+     "typical",
+     "nest"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-caribbean",
+     "kind": "not-here",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "West Indies"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America is filled from a book of 1903, and “All year” stands for the book’s “non-migratory”. The Caribbean is left plain for Wikipedia’s words “West Indies”. No other land is taken out, not even those of Central America where the second line below has the bird rare or absent.",
+    "of": [
+     "map1",
+     "map1w",
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives across most of North America; in Central America it turns up very patchily. No other true owl of North America is spread so widely.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is rare or absent in Panama, Costa Rica, Nicaragua, El Salvador and southern Guatemala. It is also missing from the West Indies, from Haida Gwaii and from almost every island off the shores of the Americas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It makes no yearly migration, not even where its range ends in the north; but owls of the north occasionally push south in times when food is short. A 1903 book calls it non-migratory.",
+      "on": [
+       "wp:Territoriality_and_movements/p3/s7",
+       "nest"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In modern times most deaths have to do with people: owls fly into things people have made, among them barbed wire, power lines, cars and buildings.",
+      "on": [
+       "wp:Human-related_mortality/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It was often named a pest, for the threat people saw in it to farm fowl, and small bounties were offered for dead owls. Today most countries forbid hunting and trapping it, though some may still go on, on a small scale.",
+      "on": [
+       "wp:Human-related_mortality/p2/s1",
+       "wp:Human-related_mortality/p2/s3",
+       "wp:Human-related_mortality/p2/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The usual top age",
+        "stat": {
+         "id": "life",
+         "fig": "13",
+         "unit": "years",
+         "as": "approximately 13 years",
+         "on": [
+          "wp:Longevity_and_natural_mortality/p1/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Highest age in the wild, North America",
+        "stat": {
+         "id": "old-wild",
+         "fig": "29",
+         "unit": "years",
+         "as": "almost 29 years",
+         "on": [
+          "wp:Longevity_and_natural_mortality/p1/s2"
+         ],
+         "q": "nearly"
+        }
+       },
+       {
+        "label": "The record age in captivity",
+        "other": true,
+        "stat": {
+         "id": "old-cap",
+         "fig": "50",
+         "unit": "years",
+         "as": "50 years",
+         "on": [
+          "wp:Longevity_and_natural_mortality/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Skunks have few regular hunters, and this owl is one. With its poor sense of smell, it is the only predator that routinely attacks them and gets away with it.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Other_mammals/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "One nest held what was left of 57 striped skunks.",
+      "on": [
+       "wp:Other_mammals/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Food it has not eaten may be left to freeze, in northern regions where big prey is common. Later the owl thaws it with the heat of its own body.",
+      "on": [
+       "wp:Hunting_behavior/p4/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "To look to the side, an owl has to turn its whole head, not its eyes. This owl’s neck can rotate 270°.",
+      "on": [
+       "wp:Physiology_and_measurements/p7/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, described the bird formally in 1788. He went by the account of George Edwards, an English naturalist, who had seen a live one from Virginia in a house at Chiswick.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book explains virginianus as Latin for “Virginian”, and gives the bird four names: Great Horned Owl, Hoot Owl, Cat Owl and American Grand Duke.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The American Ornithological Society has counted four species since 2026 where there was one great horned owl: it adopted a proposal for the split. Three populations of South America became species of their own; the northern ones stayed Bubo virginianus.",
+      "on": [
+       "wp:Taxonomy/p5/s1",
+       "wp:Taxonomy/p5/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It can settle in trees that edge desert, prairie, rocky coast, mountain country, mangrove swamp, tundra, rainforest and forests of every other kind, and in some towns.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "a long list, and the page ran long; Habitat keeps that the bird is adaptable and what it prefers"
+  },
+  {
+   "say": "Depending on subspecies, the heaviest birds reach 2,503 g.",
+   "on": [
+    "wp:Physiology_and_measurements/p1/s7"
+   ],
+   "why": "the page ran long; the ruler of weights keeps the two means"
+  },
+  {
+   "say": "On average an adult is 55 cm long, with a wingspan of 122 cm.",
+   "on": [
+    "wp:Physiology_and_measurements/p1/s4"
+   ],
+   "why": "both lie inside the spans that are shown"
+  },
+  {
+   "say": "Its talons can press with at least 300 psi, considerably more than a human hand.",
+   "on": [
+    "wp:Physiology_and_measurements/p3/s4"
+   ],
+   "why": "weighed as a fun fact; the build has no unit for the figure, and the three shown are things the bird does"
+  },
+  {
+   "say": "Its eyes are only slightly smaller than a person’s: big ones, even among owls.",
+   "on": [
+    "wp:Physiology_and_measurements/p6/s1"
+   ],
+   "why": "weighed as a fun fact; the turning neck is the eye fact a child repeats"
+  },
+  {
+   "say": "A 1903 book: the iris is yellow, and the round pupil can open as wide as a finger-ring and close to the size of a pea.",
+   "on": [
+    "eye"
+   ],
+   "why": "weighed as a fun fact; the page ran long. The article gives the yellow iris too"
+  },
+  {
+   "say": "The female’s call is the higher one and rises at its end; she is the larger sex, but her syrinx is smaller.",
+   "on": [
+    "wp:Calls/p1/s3",
+    "wp:Calls/p1/s4"
+   ],
+   "why": "the page ran long; the song stands in a block of Wikipedia’s words"
+  },
+  {
+   "say": "The young can make weak chirps before they hatch.",
+   "on": [
+    "wp:Reproduction/p5/s7"
+   ],
+   "why": "weighed as a fun fact; three were chosen before it"
+  },
+  {
+   "say": "Crows sometimes find it at its roost by day, gather from far off and mob it for hours.",
+   "on": [
+    "wp:Behavior/p2/s5",
+    "wp:Behavior/p2/s6"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "A mated pair holds its territory all year and for a long time, and marks it by hooting.",
+   "on": [
+    "wp:Territoriality_and_movements/p1/s3",
+    "wp:Territoriality_and_movements/p1/s4"
+   ],
+   "why": "the page ran long; the line on migration under Range says that the bird stays"
+  },
+  {
+   "say": "When he courts, the male hoots, leans over and puffs up his white throat like a ball.",
+   "on": [
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "the page ran long; the white throat stands under Size and look"
+  },
+  {
+   "say": "A clutch may hold as few as 1 egg or as many as 6; more than 3 is uncommon.",
+   "on": [
+    "wp:Reproduction/p4/s11"
+   ],
+   "why": "the usual clutch stands as the figure, with the 1903 book’s words under it"
+  },
+  {
+   "say": "An egg is on average 55 mm long and 46.5 mm wide, by a measure from one county of California.",
+   "on": [
+    "wp:Reproduction/p4/s12"
+   ],
+   "why": "a measure of one place; the 1903 book’s egg size has no unit and is not shown either"
+  },
+  {
+   "say": "Tree nests often lie some 4.5–22 m above the ground.",
+   "on": [
+    "wp:Reproduction/p3/s1"
+   ],
+   "why": "the page ran long; Nesting has two figures"
+  },
+  {
+   "say": "A 1903 book: the young begin to hoot at about 4 months; taken early from the nest they may grow docile, but captive adults generally stay intractable.",
+   "on": [
+    "hoot"
+   ],
+   "why": "the page ran long; the article has competent hooting of the young only from January"
+  },
+  {
+   "say": "A 1903 book calls it more destructive to poultry than any hawk.",
+   "on": [
+    "food"
+   ],
+   "why": "against the article, which has it pass by farm chickens for wild prey as a rule; told in the doubts"
+  },
+  {
+   "say": "A 1903 book tells it from other owls of its size by its conspicuous ear-tufts.",
+   "on": [
+    "mark"
+   ],
+   "why": "the lead already tells of the tufts from the article"
+  },
+  {
+   "say": "In level flight it can pass 65 km/h.",
+   "on": [
+    "wp:Hunting_behavior/p2/s2"
+   ],
+   "why": "the page ran long; Behaviour keeps how it hunts and how quietly it flies"
+  },
+  {
+   "say": "Counting the Magellanic horned owl with it, about 5.3 million horned owls live wild in the Americas.",
+   "on": [
+    "wp:Human-related_mortality/p1/s2"
+   ],
+   "why": "a count that takes in another species"
+  },
+  {
+   "say": "Town owls that live mostly on rats can be harmed by rat poison that builds up in them.",
+   "on": [
+    "wp:Urban_vs_rural_diet/p1/s5"
+   ],
+   "why": "the page ran long; Conservation keeps the deaths that the article calls the most"
+  },
+  {
+   "say": "Alberta’s provincial bird is this owl.",
+   "on": [
+    "wp:Provincial_bird/p1/s1"
+   ],
+   "why": "about people more than about the bird; Its names has three tiles"
+  },
+  {
+   "say": "At a zoo in England a Eurasian eagle-owl hen and a male of this species had a hybrid chick that seemed healthy.",
+   "on": [
+    "wp:Captivity/p3/s1"
+   ],
+   "why": "weighed as a fun fact; one case in a zoo"
+  },
+  {
+   "say": "The Hopi tied its calling in summer to hot weather and a good crop of peaches.",
+   "on": [
+    "wp:Iconography_and_myth/p1/s5"
+   ],
+   "why": "a belief of people, not a fact about the bird"
+  },
+  {
+   "say": "The young are ready to breed at two years.",
+   "on": [
+    "wp:Reproduction/p6/s4"
+   ],
+   "why": "the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: Wikipedia gives 91 to 153 cm; the 1903 book’s extent of 4 or 5 feet is about 122 to 152 cm and agrees at the upper end. The data holds the book’s measure as a number whose value is written “4 or 5”; the checker cannot work such a figure out anew, so it is no figure and no row of the ruler: it stands in the book’s own words, “extent” included, under Wikipedia’s figure. The ruler sets Wikipedia’s length against Wikipedia’s wingspan alone. Wikidata’s 1.34 m (its source is a paper on the wing loading of North American owls) lies inside Wikipedia’s span and is not shown. The card prints 112.",
+  "The length: Wikipedia gives 43 to 64 cm; the 1903 book says nearly or about 2 feet, which is about 61 cm and lies inside the span. The book’s measure is no figure of the data, so it stands in the book’s own words under Wikipedia’s figure.",
+  "The size of the sexes: the article has the female somewhat larger, the 1903 book much larger on average. Both are said in one line.",
+  "The clutch: the article has usually 2, the 1903 book usually 2 or 3 and often 4. Both are shown.",
+  "Days on the eggs: the article has 28 to 37, the 1903 book about three weeks. They disagree; both are shown, the book’s in its own words.",
+  "Day or night: the article has the bird generally active at night, the 1903 book habitually abroad by day. Both are said in one line, each as its source’s.",
+  "The nest: the article says that no owl builds and that reports of owls mending a nest are only alleged; the 1903 book has the bird renovating the nest it takes. The article’s stands as the line, the book’s under it.",
+  "Poultry: the 1903 book calls the bird worse for poultry than any hawk; the article has it leave farm chickens alone as a rule, with single owls that take to killing fowl. The book’s claim is not shown; the line under Conservation says only that people saw a threat.",
+  "The bill: the article calls it dark gunmetal-gray, the 1903 book black. Not shown.",
+  "The split of 2026: the article’s part on taxonomy says the bird was split into four species and that only the northern populations keep the name. Other parts of the article still speak of the whole of the Americas, of pampas, and of two species where the part on taxonomy has four. The page keeps to North and Central America, tells the split under Its names, and shows no count of birds, because the article’s count takes in the Magellanic horned owl. The card prints South America among the continents.",
+  "The map, North America: the book’s “North America at large” names the continent, which is filled whole by the rule of names. In the map’s set that takes in Greenland, where no source places the bird, and the lands of Central America where the article has it rare or absent. The line under the map says that those lands of Central America are not taken out.",
+  "The map, “All year”: the book’s “It is non-migratory” follows its sentence on the typical form, so “It” can be read of that form alone. The page reads it of the bird, as the article does when it says there is no yearly migration.",
+  "The map, the Caribbean: left plain (“not here”) for the article’s sentence that has the species missing in the West Indies; the map’s set calls those islands “Caribbean”. Not taken out: Panama, Costa Rica, Nicaragua and El Salvador, of which the sentence says absent or rare, which is a hedge; Haida Gwaii and the other islands off the coasts, which are no areas of the set.",
+  "The map, the builder’s note on the book’s “U. S.”: the kept passages of this bird’s account never name the United States, so no fill rests on that name.",
+  "The map, not drawn from the book: the typical form’s range (the east of the continent, north to Labrador, west to the edge of the Great Plains) is a part told by a direction and two limits. The book’s later headings for other forms are not among the kept passages.",
+  "The figure of 3,300 m: its “up to” stands seven words before it in the sentence, with the figure for California; the name of the row carries it.",
+  "The age in the wild: the sentence gives almost 29 years as the top age on record for any owl of North America, in a clause on this bird’s records from the wild; the row is named for that.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says only that the IUCN does not count the bird as globally threatened, and names no year. Four more sentences that the generator finds speak of the owl’s prey or of Michigan around 1900; all are in status_read.",
+  "Not used from Wikidata: the wingspan (inside Wikipedia’s span) and the range map image (it names no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Food pictures: the rabbit under Wikipedia’s word “rabbits” was a new pair for this bird; a reader of pictures has since held that it fits. The rat under “rodents” was read before as a stand-in, and the note under the pictures names it.",
+  "The lead: the old name tiger owl and the feather “horns” are taken as what the bird is known for; that it is the most widespread true owl of North America stands under Range.",
+  "The article’s sentence that lists the habitats can be read two ways: trees that border all the kinds of land it lists, or trees beside forests and, apart from them, the other lands. The list is not shown; it is among the candidates.",
+  "The shares of mammals and of birds are of the diet in North America. A second reader doubted the two rows while their names did not say so, and the row of the highest age in the wild while it did not name North America; the names now carry both.",
+  "Length: 60 statements; the cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Human-related_mortality/p1/s1",
+   "why": "says that the IUCN does not count the bird as threatened worldwide, which agrees with Wikidata’s status; it names no category and no year"
+  },
+  {
+   "on": "wp:Human-related_mortality/p2/s4",
+   "why": "a view held in one state, Michigan, around 1900, and tied to poaching: not a Red List status"
+  },
+  {
+   "on": "wp:Effect_on_conservation-dependent_species/p1/s1",
+   "why": "speaks of threatened animals that the owl may eat, not of the owl’s own status"
+  },
+  {
+   "on": "wp:Effect_on_conservation-dependent_species/p1/s6",
+   "why": "lists prey animals that the IUCN counts as threatened or worse; it states no status of the owl"
+  },
+  {
+   "on": "wp:Effect_on_conservation-dependent_species/p1/s7",
+   "why": "about a list of an American bird body and the standing of other birds, not this owl’s status"
+  }
+ ]
+}

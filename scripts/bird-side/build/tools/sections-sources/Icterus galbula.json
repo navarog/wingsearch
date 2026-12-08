@@ -1,0 +1,26 @@
+{
+ "bird": "Icterus galbula",
+ "files": {
+  "sections/wikipedia/Baltimore_oriole.html": {
+   "url": "https://en.wikipedia.org/wiki/Baltimore_oriole",
+   "fetched": "2026-12-06T16:57:56Z",
+   "bytes": 238894,
+   "sha256": "c8b61077bd6d93999f4c26c94c8a292965ee1ebcb882acac813c651754cbaca8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q805774.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q805774.json",
+   "fetched": "2026-12-05T02:36:29Z",
+   "bytes": 160685,
+   "sha256": "b2d1d5f9fda1f14a5261b7e224102f50b3507d0423ae8bf8b641235abdbf4fca",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q805774.html": {
+   "url": "https://www.wikidata.org/wiki/Q805774",
+   "fetched": "2026-12-06T16:58:22Z",
+   "bytes": 583420,
+   "sha256": "6125b13061806ef52f9dc4f51c74a230cdecefa92aeb99b660957c00c73c6295",
+   "licence": "CC0 1.0"
+  }
+ }
+}

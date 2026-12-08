@@ -1,0 +1,622 @@
+{
+ "bird": "Chrysococcyx xanthorhynchus",
+ "slug": "violet-cuckoo",
+ "name": "Violet Cuckoo",
+ "sources": {
+  "wikipedia": "Violet_cuckoo",
+  "wikidata": "Q470370"
+ },
+ "why": [
+  "The bird is named for the male’s colour, and both sources begin their description with it: the article with the glossy violet of head and upper parts and the shining chin, the 1895 book with the same violet and the barred under side. So the lead is the violet male. The packet names no figure of the book, so the page has no picture.",
+  "The article is short (31 sentences) and gives two figures only, both heights, which stand on one ruler under Habitat. No source gives a size with a unit: the 1895 book’s measures stand in its own words. The map has the book’s two lands and two that one sentence of the article names; the wider lands of the article’s range stand in a line under it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s violet gloss",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A male violet cuckoo is glossy violet on his head, his neck and all his upper parts.",
+      "on": [
+       "wp:Description/p1/s1",
+       "male"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Showiest of all are the chin and upper breast: a violet that is brightly iridescent.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The belly is white, crossed by broad bars of violet, green or black.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "An 1895 book describes broad cross-bars, white by turns with violet or green, on his lower breast and belly, on the lining of the wings and on the feathers under the tail.",
+      "on": [
+       "male"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "An 1895 book gives the bird’s measures as bare figures, with no unit named beside them:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "size1q",
+      "quote": "size1",
+      "from": "Length about 6·5",
+      "to": "bill from gape ·75."
+     }
+    },
+    {
+     "line": {
+      "id": "fem1",
+      "say": "The female’s upper parts are greenish bronze and mottled; her crown is dark brown.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "fem1b",
+      "say": "White marks lie round the eyes; sometimes the forehead has them too.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill1",
+      "say": "By an 1895 book the male’s bill is orange-yellow. In females and young birds only the base of the bill is orange, and its end part is dark brown.",
+      "on": [
+       "bill"
+      ]
+     },
+     "more": {
+      "id": "eye1",
+      "say": "Round the eye of a mature male runs a red ring.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A young bird is barred above in reddish brown and greenish bronze, with a bright reddish-brown crown. Its under parts are white with brown bars.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its natural home is forest in tropical or subtropical lands: moist forest of the lowlands, and mangrove forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It is seen in gardens and orchards too, and where rubber trees are planted.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The highest it occurs",
+        "stat": {
+         "id": "high",
+         "fig": "1,500",
+         "unit": "m",
+         "as": "up to 1500m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s3"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Mainly found below",
+        "other": true,
+        "stat": {
+         "id": "low",
+         "fig": "700",
+         "unit": "m",
+         "as": "mainly below 700m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "By an 1895 book it is found in dense groves.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "word": "range1",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "The word is an 1895 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an insect eater, but it will eat fruit too.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "By an 1895 book it lives mainly on caterpillars.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "To find food it creeps up and down the branches; it can also catch insects in flight.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Cuckoos are brood parasites: a cuckoo’s egg is laid in the nest of another bird. Sunbirds and spiderhunters are the hosts on record for the violet cuckoo.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Spiderhunters are small birds, relatives of the sunbirds.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "In many kinds of cuckoo the chick has been watched throwing the host’s chicks from the nest. Of the violet cuckoo this has not been recorded so far.",
+      "on": [
+       "wp:Behaviour/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1895 book says of this cuckoo that its egg is unknown.",
+      "on": [
+       "egg"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "To draw mates, the males are busy and vocal while the breeding season lasts.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "After mating, a female turns secretive while she searches for nests that suit her eggs.",
+      "on": [
+       "wp:Behaviour/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1895 book, on the word of Oates, calls it a silent bird that is quiet in its movements.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "MMR",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "dist",
+       "from": "throughout Burma",
+       "to": "throughout Burma"
+      }
+     },
+     {
+      "area": "IN-AN",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "dist",
+       "from": "Found also in the Andaman and Nicobar Islands",
+       "to": "Found also in the Andaman and Nicobar Islands"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "dist",
+       "from": "From Dibrugarh in Assam, Cachar and Tipperah",
+       "to": "From Dibrugarh in Assam, Cachar and Tipperah"
+      },
+      "why": "a limit (“From …”): these words tell where the book’s range begins"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "dist",
+       "from": "the Malay Peninsula",
+       "to": "the Malay Peninsula"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "dist",
+       "from": "to Sumatra, Borneo, and Java",
+       "to": "to Sumatra, Borneo, and Java"
+      },
+      "why": "a limit (“to …”): the far end of the book’s range; and no area of the map’s set has any of the three names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "“Burma” is drawn as Myanmar: the site’s own match of an old name. The Andaman and Nicobar Islands are filled for the book’s words as well. “About this map” lists what the book names that is not drawn: the two ends of its range, and the Malay Peninsula.",
+    "on": [
+     "dist"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IN-AS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Assam"
+     }
+    },
+    {
+     "area": "BGD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Bangladesh"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Myanmar and the Andaman and Nicobar Islands are filled from a book of 1895, Assam and Bangladesh for a sentence of Wikipedia’s. The first line below reaches further: Southeast Asia as a whole, the Philippines, Palawan and the Greater Sundas are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "From the north-east of India its range reaches Southeast Asia, the Philippines, Palawan and the Greater Sundas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Southern birds stay where they are all year. Northern ones, for example those of Bangladesh and Assam, seem to be migrants.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Reports call it uncommon everywhere in its range.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1895 book traced it from Assam through Burma to Java, and found it nowhere common there.",
+      "on": [
+       "dist"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its range is wide, and for that reason the IUCN does not count it as threatened.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "One source suggests that habitat loss puts it under threat in parts of its range.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Hairy caterpillars get a shaking: these cuckoos have been seen to do it, so that the stomach contents come out before they eat.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "By an 1895 book the male has green eyelids with red edges, and an orange mouth.",
+      "on": [
+       "bill"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is one of the cuckoos: its family is Cuculidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1895 book already calls it by the two names it has today: Chrysococcyx xanthorhynchus, the Violet Cuckoo.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The male’s tail is blackish and tipped with white; its outer feathers are barred. The 1895 book counts about three broken white bars on the outermost pair.",
+   "on": [
+    "wp:Description/p1/s2",
+    "male"
+   ],
+   "why": "a detail of the plumage; the lead keeps to the violet and the barred under side"
+  },
+  {
+   "say": "A cuckoo named C. amethystinus is told apart by a throat patch of blue-violet where this one has reddish violet.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the sentence calls amethystinus a related species, while a caption of the same article names it as a form of this very cuckoo; unsure which, so not shown"
+  },
+  {
+   "say": "The female’s middle tail feathers are greenish, the outer ones reddish brown with greenish bars; her breast is whitish with bars of bronze-green.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ],
+   "why": "three sentences of feather detail, and two of them seem to disagree about the outer tail feathers; the female has her two lines"
+  },
+  {
+   "say": "An 1895 book sees a coppery tinge in the female’s greenish bronze, and a little white on her forehead.",
+   "on": [
+    "female"
+   ],
+   "why": "agrees with the article’s two sentences on the female, which the page tells"
+  },
+  {
+   "say": "An 1895 book: the iris is red, the legs are brownish green and the claws black.",
+   "on": [
+    "bill"
+   ],
+   "why": "a list of colours; the bill stands under Size and look, the male’s eyelids and mouth among the fun facts"
+  },
+  {
+   "say": "The young bird’s wings are reddish brown with a mottling of brown or green; its tail has bars of brown and reddish brown.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the line on the young bird is long enough with its upper parts, crown and under side"
+  },
+  {
+   "say": "Thirteen species of spiderhunter, as a figure.",
+   "on": [
+    "wp:Behaviour/p3/s1"
+   ],
+   "why": "the sentence can be read as thirteen host species or as the size of the spiderhunters’ genus; not shown as a figure"
+  },
+  {
+   "say": "Hosts often know a grown cuckoo for a danger and drive it away, yet fail to see that its eggs are not their own.",
+   "on": [
+    "wp:Behaviour/p3/s2"
+   ],
+   "why": "said of cuckoos and their hosts in general, not of this species"
+  },
+  {
+   "say": "A cuckoo’s chick is usually the bigger one beside the host’s chicks.",
+   "on": [
+    "wp:Behaviour/p3/s3"
+   ],
+   "why": "said of cuckoos in general, not of this species"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Violet cuckoo”, the revision of 3 April 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q470370, as it stood on 14 November 2026: no mass. Blanford, 1895, pp. 221–222, in the passages held for this page: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Violet cuckoo”, the revision of 3 April 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q470370, as it stood on 14 November 2026: no wingspan. Blanford, 1895, pp. 221–222, in the passages held for this page: the only measure of a wing is “wing 4”; no spread of the wings is given."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia, “Violet cuckoo”, the revision of 3 April 2026: no sentence, list, caption or row of the box gives a number of eggs. Wikidata, item Q470370, as it stood on 14 November 2026: no clutch size. Blanford, 1895, pp. 221–222, in the passages held for this page: the book says only that the egg is unknown."
+  }
+ ],
+ "doubts": [
+  "The size: no source in hand gives a length with a unit. The 1895 book’s measures (length, tail, wing, tarsus, bill) name no unit in the passage held; they are most likely inches, but no passage says so. They stand in the book’s own words, and the line before them says that no unit is named.",
+  "The wingspan: the game card prints 27 cm. No source gives one, and the card’s is not shown (a page shows only the card’s nest).",
+  "The voice: the article has the males vocal in the breeding season; the 1895 book, after Oates, calls the bird silent. Both stand under Behaviour, each named for its source; the page does not settle it.",
+  "The bars below: the article gives the belly as white with bars that are black, green or violet; the 1895 book has cross-bars of white and violet or green and names no black. Both stand in the lead, the book’s as the book’s.",
+  "The neck: the article’s sentence names the head and the upper parts, the book adds the neck all round. The first line of the lead rests on both.",
+  "The caterpillars: the article’s sentence can be read two ways (the bird eats the caterpillar once its stomach is emptied, or eats what comes out). The fun fact says only that the contents come out before the bird eats. The second fun fact is said of the male: a second reader read the book’s list of eyelids and mouth as standing under its words on males.",
+  "Brood parasitism: the article says it of cuckoos as a family and then names the hosts recorded for this species; the page words it the same way. The two sentences on hosts and chicks that speak of cuckoos in general are among the candidates.",
+  "The map, the book: Myanmar is filled for “throughout Burma”, and the union territory Andaman and Nicobar for the islands the book names. The start of the book’s range (a town in Assam, Cachar, Tipperah) and its far end (Sumatra, Borneo, Java) are read as limits and not drawn; the set has no area named for the Malay Peninsula or for any of the three islands. Tipperah could be today’s Tripura or a district now in Bangladesh; it is not drawn either way.",
+  "The map, the article: Assam and Bangladesh are filled as “Lives” for the sentence that names them as places of northern populations (clause “named”); the hedge of that sentence is about migrating, not about being there. Not filled: the Philippines (the far end of a range, which would stand apart from the other fills), Palawan and the Greater Sundas (no area of the set has those names), Southeast Asia (the set’s area of that name holds Myanmar whole, which the book fills, and would reach far beyond the range), north-eastern India as a region (the guide asks for a country or a state named outright; Assam is such a state).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the bird is not held to be threatened and names no category and no year; its box agrees with Wikidata. One more sentence reports a single source’s view of a threat in parts of the range: it stands as a small line, and both sentences are in status_read.",
+  "The young bird: the article’s word rufous is said as reddish brown, the plainer word.",
+  "Food pictures: only the caterpillar, under the 1895 book’s word, a pair read before. Fruit and insects are told in a line: the build has no read pair for the article’s words.",
+  "Wikidata gives this page its status and nothing else: the packet lists no other statement that may be shown.",
+  "Length: the article has 31 sentences, of which 24 are cited; with the book’s seven passages and its heading they carry 50 statements, and the page is not padded beyond them."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p3/s2",
+   "why": "it says the bird is not held to be threatened, which agrees with Wikidata’s Least Concern; it names no category and no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p3/s3",
+   "why": "one source’s view of a threat in parts of the range, not a Red List status; it names no year"
+  }
+ ]
+}

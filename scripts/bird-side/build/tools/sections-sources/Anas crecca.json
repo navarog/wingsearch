@@ -1,0 +1,26 @@
+{
+ "bird": "Anas crecca",
+ "files": {
+  "sections/wikipedia/Eurasian_teal.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_teal",
+   "fetched": "2026-12-06T16:52:07Z",
+   "bytes": 282733,
+   "sha256": "8f1a5d4437b4010f41537e171de99bc0922d2b73c635ffb8fab7925479b5f3c5",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25700.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25700.json",
+   "fetched": "2026-12-05T05:23:27Z",
+   "bytes": 209539,
+   "sha256": "a1e3b5a3ebf01fa7e5b0ce7fe33afedb457a07d37aa9d5af4958e0238a0a04b6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25700.html": {
+   "url": "https://www.wikidata.org/wiki/Q25700",
+   "fetched": "2026-12-06T16:52:13Z",
+   "bytes": 764435,
+   "sha256": "ee6824a2889255cde8b66a04a663cd56d798698389ccab558dc0d0a743a9569b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,950 @@
+{
+ "bird": "Cyanocitta cristata",
+ "slug": "blue-jay",
+ "name": "Blue Jay",
+ "sources": {
+  "wikipedia": "Blue_jay",
+  "wikidata": "Q199758"
+ },
+ "why": [
+  "The lead is the jay’s bad name. The 1903 book gives it the worst reputation a bird can have and guesses at the nests it destroys; the article calls it loud, bold and aggressive, and then sets two shares of its food against the old charge. Those two shares stand on a ruler, so that a child sees how small the second is.",
+  "The book’s account has no figure, so the page opens on the lead and that ruler. Where the sources give numbers they are drawn: the length against the spread wings, the days of the young in the nest, a usual life against the oldest jay known. The map is the 1903 book’s United States, with five lands of Canada that sentences of the article name."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A bird with a bad name",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The blue jay is noisy and bold, and it can be very aggressive towards other birds.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:lead/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book calls the jay “one of our handsomest birds, of the worst possible reputation”. It probably destroys more nests, eggs and young of other birds, the book says, than any shrike or hawk.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Plant matter in its food, by the Audubon Society’s estimate",
+        "stat": {
+         "id": "diet-plant",
+         "fig": "75",
+         "unit": "%",
+         "as": "75%",
+         "on": [
+          "wp:Diet/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Bird material in its food, in one study",
+        "other": true,
+        "stat": {
+         "id": "diet-bird",
+         "fig": "1",
+         "unit": "%",
+         "as": "1%",
+         "on": [
+          "wp:Behavior/p2/s8"
+         ]
+        }
+       }
+      ],
+      "note": "The first figure is an estimate; the second comes from a single study."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It may raid nests of other birds and steal eggs and chicks from them. Yet this may be less common than is typically thought.",
+      "on": [
+       "wp:Behavior/p2/s7",
+       "wp:Behavior/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "It can also be of use to other birds: it may chase hawks and owls, and smaller birds often know its alarm call and hide.",
+      "on": [
+       "wp:Behavior/p2/s1",
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "22–30",
+        "unit": "cm",
+        "as": "22–30 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "34–43",
+        "unit": "cm",
+        "as": "34–43 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "70–100",
+        "unit": "g",
+        "as": "70–100 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its tail, wings, back and crest are blue, between lavender-blue and mid-blue. The face is white and the underside off-white; a black collar goes round the neck and on up both sides of the head.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Male and female look almost the same; he is a little larger.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of places across its large range, from Florida’s pine woods to the spruce and fir forests in the north of Ontario.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Denser forests hold fewer blue jays. It prefers mixed woodland with oak and beech trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It has adapted very well to what people do. It turns up in parks, and it is common where people have their homes.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s1",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p2/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s4",
+        "from": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds and nuts are its main food. It also eats soft fruits and many kinds of small animals without a backbone, and occasionally a small animal that has one.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its strong black bill cracks nuts, which it usually holds with its feet. It particularly loves peanuts in the shell.",
+      "on": [
+       "wp:Diet/p1/s2",
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It may hide seeds and nuts to eat later. How much food it stores away differs widely from one jay to the next.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Diet/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Reproduction/p3/s4",
+        "from": "usually between 3 and 6",
+        "to": "4 or 5)"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size2",
+         "from": "3–6 in number, usually 4 or 5",
+         "to": "3–6 in number, usually 4 or 5"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the female broods the young",
+        "stat": {
+         "id": "brood",
+         "fig": "8–12",
+         "unit": "days",
+         "as": "8–12 days",
+         "on": [
+          "wp:lead/p3/s3"
+         ]
+        }
+       },
+       {
+        "label": "Days from hatching until the young fledge",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "17–21",
+         "unit": "days",
+         "as": "usually between 17 and 21 days",
+         "on": [
+          "wp:Reproduction/p3/s5"
+         ],
+         "q": "usually"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Blue jays typically pair for life. Male and female build the nest together: an open cup among a tree’s branches. They prefer an evergreen, but any tree or big bush that suits may be used.",
+      "on": [
+       "wp:Reproduction/p3/s1",
+       "wp:lead/p3/s1",
+       "wp:Reproduction/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: light brown or bluish, with spots of a darker brown. A clutch may be anything from two eggs to seven.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The eggs are sat on for 16 to 18 days. While the female is brooding them, the male feeds her.",
+      "on": [
+       "wp:Reproduction/p3/s4",
+       "wp:Reproduction/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "crest1",
+      "say": "It can raise or lower its crest according to its mood: fully up when excited or aggressive, flat when resting or feeding among other jays, bristling out like a brush when frightened.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How fast it flies when unprovoked",
+       "stat": {
+        "id": "speed",
+        "fig": "32–40",
+        "unit": "km/h",
+        "as": "roughly 32–40 km/h",
+        "on": [
+         "wp:Behavior/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "Unprovoked, it flies fairly slowly, with slow wing beats and with tail and body level. In the open that makes it an easy catch for owls and hawks.",
+      "on": [
+       "wp:Behavior/p1/s2",
+       "wp:Behavior/p1/s3",
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The sound most often recognised is its alarm call: a loud scream, almost like a gull’s. Among themselves, close together, jays use quiet calls; one, often called the “rusty pump”, squeaks like an old water pump worked by hand.",
+      "on": [
+       "wp:Vocalizations/p1/s4",
+       "wp:Vocalizations/p2/s1",
+       "wp:Vocalizations/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "Eastern N. Am.",
+       "to": "Eastern N. Am."
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book has the bird “breeding throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+       "on": [
+        "nest1"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "especially U. S.",
+       "to": "especially U. S."
+      },
+      "why": "the book names the United States here only as the part of “Eastern N. Am.” where the bird is most at home (“especially”), not as a range of its own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "N. to Hudson’s Bay",
+       "to": "N. to Hudson’s Bay"
+      },
+      "why": "a direction and a limit (“N. to”), and the limit is a bay"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "W. to the central plains",
+       "to": "W. to the central plains"
+      },
+      "why": "a direction and a limit (“W. to”); no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole, which is more land than the book means: it has the bird north to Hudson’s Bay and west only to the central plains. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-NL",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Newfoundland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Canada and the main part of the United States are filled whole from a book of 1903, though the lines below name only southern Canada and end the range, generally, in the foothills east of the Rocky Mountains. Newfoundland is “All year” for a sentence of Wikipedia’s.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs from southern Canada down through the east and the middle of the United States, as far south as Florida and north-eastern Texas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In the west it stops where the dry pine forest and scrub of its close relative, Steller’s jay, begins: generally in the foothills on the eastern side of the Rocky Mountains.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "From the far north of its range it may pull back several hundred kilometres southward, yet some stay all winter in every part of the range. Why they migrate at the times they do, no one has firmly worked out.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2",
+       "wp:Distribution_and_habitat/p3/s6",
+       "wp:Distribution_and_habitat/p3/s9"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds in one loose flock on migration",
+       "stat": {
+        "id": "flock",
+        "fig": "5–250",
+        "unit": "birds",
+        "as": "5 to 250 birds",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s4"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "From 1966 to 2015 its numbers fell along the Atlantic coast. Across the north of its range they grew, by more than 1.5% a year.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In recent decades the West Nile virus has been a common cause of death among blue jays. Despite several big local losses, they do not seem on the whole to have been thinned out by it.",
+      "on": [
+       "wp:Reproduction/p4/s7",
+       "wp:Reproduction/p4/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A more usual life span, for wild birds that grow up",
+        "stat": {
+         "id": "life",
+         "fig": "7",
+         "unit": "years",
+         "as": "around 7 years",
+         "on": [
+          "wp:Reproduction/p4/s6"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Whole years the oldest known wild one had lived, at least",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "26",
+         "unit": "years",
+         "as": "at least 26 years",
+         "on": [
+          "wp:Reproduction/p4/s3"
+         ]
+        }
+       }
+      ],
+      "note": "The oldest one was 26 years and 11 months old at the least. It wore a band; fishing gear had caught it, and it was dead when found."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The blue of a blue jay is no pigment. It comes from what the inner structure of its feathers does to light: crush a blue feather, and the blue is gone.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A blue jay can copy the cries of the hawks that live near it so well that at times it is hard to tell which bird is calling.",
+      "on": [
+       "wp:Vocalizations/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Possibly it is testing whether a hawk is close by; possibly it means to frighten away other birds, which may be its rivals for food.",
+      "on": [
+       "wp:Behavior/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Blue jays use tools. With a piece of bark, a wild one was seen helping itself to catch a spider; captive ones have used strips of newspaper to get food.",
+      "on": [
+       "wp:Behavior/p4/s3",
+       "wp:Behavior/p4/s4",
+       "wp:Behavior/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name “jay” comes from the bird’s noisy, chattering nature. It is used for many more birds of that family, and another word for jays is jaybirds.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:lead/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus name, Cyanocitta, comes from Greek words for “blue” and for “chattering bird” or “jay”. Cristata is Latin for crested, as a 1903 book also says, and is meant of the jay’s blue crest.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Prince Edward Island, a province of Canada, has the blue jay as its provincial bird. The Toronto Blue Jays, a Major League Baseball team, took the bird as their symbol.",
+      "on": [
+       "wp:Mascots_and_symbols/p1/s1",
+       "wp:Mascots_and_symbols/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Jays weighed in Connecticut averaged 92.4 g, and jays weighed in the warmer south of Florida 73.7 g.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a ruler of the two weights was weighed; the page stood past sixty statements, and the rule behind the difference would need explaining"
+  },
+  {
+   "say": "By preference the nest is built 3 to 10 m up in a tree.",
+   "on": [
+    "wp:Reproduction/p1/s3"
+   ],
+   "why": "a plain figure; Nesting has its four tiles"
+  },
+  {
+   "say": "The nest is made of moss, twigs, small roots and strips of bark, with other plant matter, feathers, paper and cloth; now and then mud goes into the cup.",
+   "on": [
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "the page ran long; the line on the nest keeps who builds it and where"
+  },
+  {
+   "say": "A 1903 book calls the nest large and substantial, 7 or 8 inches across outside, with twigs outside, set in trees and bushes or any odd nook.",
+   "on": [
+    "size2"
+   ],
+   "why": "the book’s measures are inches inside a quotation, which stand only in a line; Nesting is full"
+  },
+  {
+   "say": "A 1903 book has eggs in April, May and June, according to the place: drab, from greenish to buff, spotted and blotched.",
+   "on": [
+    "size2"
+   ],
+   "why": "near to what the article says of the eggs; the book’s clutch stands under the figure"
+  },
+  {
+   "say": "A 1903 book describes the male as purplish-blue, pale purplish-gray below, whitening on throat and belly.",
+   "on": [
+    "look"
+   ],
+   "why": "the article’s colours are on the page; the book’s add no part of the bird"
+  },
+  {
+   "say": "A 1903 book calls it a very abundant bird, resident or half-migratory, and a well-known character.",
+   "on": [
+    "nest1"
+   ],
+   "why": "how common it was in 1903; the line on its numbers rests on the article"
+  },
+  {
+   "say": "Young jays snatch bright or shiny things in play, bottle caps or bits of aluminium foil, and carry them about until they tire of them.",
+   "on": [
+    "wp:Behavior/p4/s2"
+   ],
+   "why": "a good fun fact, weighed against the tools; three is the most a page shows"
+  },
+  {
+   "say": "Like other birds of the crow family, it may learn to copy human speech.",
+   "on": [
+    "wp:Vocalizations/p1/s2"
+   ],
+   "why": "one short sentence without a case; the hawk’s cry is the better story of copying"
+  },
+  {
+   "say": "Where nothing better offers, it will even nest in one of the big mailboxes that stand in the countryside of the United States.",
+   "on": [
+    "wp:Reproduction/p2/s1",
+    "wp:Reproduction/p2/s2"
+   ],
+   "why": "a fun fact weighed and left for the three that are shown"
+  },
+  {
+   "say": "It also takes over nests of other middle-sized songbirds; those of the American robin are commonly used.",
+   "on": [
+    "wp:Reproduction/p2/s3"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "In 2023 a bird was found near San Antonio, Texas, whose father was a blue jay and whose mother a green jay; the cross was confirmed in 2025 and is called the grue jay.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "one bird, and news of the last years; not a fact of the species"
+  },
+  {
+   "say": "On the Pacific coast of the northern United States and of southern Canada it now turns up in winter, rarely but regularly, and it may sometimes cross with Steller’s jay.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a visitor’s edge of the range, which the map cannot show; Range has its three tiles"
+  },
+  {
+   "say": "More trees grew on the Great Plains in the past hundred years, as fires were put out and trees planted; that helped the blue jay spread west.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "Conservation has its four tiles; the line on where the range ends in the west stands"
+  },
+  {
+   "say": "Thousands have been watched migrating in flocks, along the Atlantic coast and along the Great Lakes.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "the size of a flock is shown as a figure instead"
+  },
+  {
+   "say": "Young jays may be likelier to migrate than grown ones, though many adults migrate too; a jay may go south one year and stay north the next.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s7",
+    "wp:Distribution_and_habitat/p3/s8"
+   ],
+   "why": "the page ran long; Range keeps one line on migration"
+  },
+  {
+   "say": "After the young have fledged, the family travels and feeds together until early autumn; then the young scatter.",
+   "on": [
+    "wp:Reproduction/p4/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A second wild jay reached about seventeen and a half years. The oldest had been banded in 1989 in the area of Newfoundland, Labrador and Saint-Pierre et Miquelon, and turned up there again in 2016.",
+   "on": [
+    "wp:Reproduction/p4/s4",
+    "wp:Reproduction/p4/s5"
+   ],
+   "why": "the ruler shows a usual life and the oldest; the half year is written as a fraction and cannot stand as a figure"
+  },
+  {
+   "say": "Snakes, cats, crows, tree squirrels, opossums and raccoons may take its eggs and young, and so may other jays.",
+   "on": [
+    "wp:Behavior/p1/s6"
+   ],
+   "why": "a list; the lead keeps to what the jay does to others"
+  },
+  {
+   "say": "At feeders in Florida, red-headed woodpeckers, common grackles, scrub jays and gray squirrels were seen to keep blue jays from the food.",
+   "on": [
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s7"
+   ],
+   "why": "it runs against the bold bird of the lead and was worth a line; left out for length"
+  },
+  {
+   "say": "Smaller birds, and bats that roost among leaves, have been attacked or killed by blue jays.",
+   "on": [
+    "wp:Behavior/p2/s5"
+   ],
+   "why": "the lead says how aggressive it can be; the page keeps to the study of what it eats"
+  },
+  {
+   "say": "Old folktales told by African Americans in the South of the United States give the blue jay a part in making the earth: it brought the first bit of dirt when all was water.",
+   "on": [
+    "wp:Fiction_and_folklore/p1/s1",
+    "wp:Fiction_and_folklore/p1/s2"
+   ],
+   "why": "a tale about what people believed, not a fact about the bird"
+  },
+  {
+   "say": "Three universities have it as their mascot, Johns Hopkins, Elmhurst and Creighton; and Mordecai, a blue jay, is a main character of the cartoon series Regular Show.",
+   "on": [
+    "wp:Mascots_and_symbols/p2/s1",
+    "wp:Fiction_and_folklore/p2/s1"
+   ],
+   "why": "about people more than the bird; the province and the baseball team are shown"
+  },
+  {
+   "say": "Mark Catesby, an English naturalist, first described it in a work of 1731; Linnaeus called it Corvus cristatus in 1758, and Strickland gave it its present name in 1845.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a list of names and years; Its names keeps the meanings of the names"
+  },
+  {
+   "say": "Most count four subspecies, which differ only slightly and by degrees.",
+   "on": [
+    "wp:lead/p1/s7",
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "The mating season starts in the middle of March, is at its height between mid-April and May, and lasts into July.",
+   "on": [
+    "wp:Reproduction/p1/s1"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "The long feathers of the wing and the tail have strong bars of white, sky-blue and black; eyes, legs and bill are black.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ],
+   "why": "the look has its line; more colours would crowd it"
+  },
+  {
+   "say": "It is curious and counted an intelligent bird, like others of the crow family.",
+   "on": [
+    "wp:Behavior/p4/s1"
+   ],
+   "why": "the tools among the fun facts show it"
+  },
+  {
+   "say": "It may turn on people who come near its nest, and it mobs an owl that roosts close to the nest by day until the owl moves off.",
+   "on": [
+    "wp:Behavior/p2/s4"
+   ],
+   "why": "the lead has it aggressive already"
+  },
+  {
+   "say": "Jays use their calls to band together and mob a hawk or another possible predator, to make it leave their nests.",
+   "on": [
+    "wp:Vocalizations/p1/s7"
+   ],
+   "why": "the page ran long; the lead tells how it chases hawks and owls"
+  },
+  {
+   "say": "A high “jayer-jayer” call gets quicker as the bird grows more agitated.",
+   "on": [
+    "wp:Vocalizations/p1/s5"
+   ],
+   "why": "Behaviour has its four tiles"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 22–30 cm; the 1903 book 11.00–12.00 inches, which is 27.9–30.5 cm: the upper end of Wikipedia’s span and half a centimetre above it. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wingspan: Wikipedia gives 34–43 cm; the 1903 book’s “extent” is 16.00–17.50 inches, 40.6–44.5 cm, which reaches above Wikipedia’s span. Wikipedia’s stands on the face, the book’s behind the “i”. The card prints 41.",
+  "The clutch: three statements. The article’s opening has a clutch of anything from two eggs to seven; its section on reproduction says usually 3 to 6, with 4 or 5 on average; the 1903 book says 3–6, usually 4 or 5. The last two agree and stand as the figure, the article’s in its own words: the generator wants the unit word inside the words of a figure, and that sentence sets the average between its span and the word “eggs”, so the span cannot stand there as a number. The opening’s wider span is told in the line on the eggs.",
+  "Days on the eggs: the article gives 16–18 days and sets the word “over” before them, meaning during. The generator takes that “over” for a hedge (more than) and refuses the figure without it; with it the page would say more than 16–18 days, which the sentence does not mean. So the days stand in a line, not as a figure and not on the ruler. A line is written into the requests.",
+  "The oldest jay: the sentence gives years and months (26 and 11), with “at least” before them. A figure has one unit. A first row named “The oldest wild one known, at least” with 26 years was doubted by a second reader in round 601, for the months it drops; the row is now named for the whole years the bird had lived, and the line under the ruler gives the years and the months. A second wild jay of about seventeen and a half years is not shown: the article writes the half as a fraction, which cannot stand as a figure.",
+  "The raiding of nests: the 1903 book says the jay probably destroys more nests, eggs and young than any shrike or hawk; the article says it may raid nests, that this may be rarer than people think, and that one study found 1% of the food to be bird material. Both are shown in the lead, each as what it is; the page does not rank them.",
+  "The two shares on the lead’s ruler are not of one study: 75% is the Audubon Society’s estimate of plant food, 1% is bird material in a study that the sentence does not name. The rows’ names and the line under the ruler say so.",
+  "Its food: the opening of the article names arthropods; the page says small animals without a backbone, after the invertebrates of the section on diet, since a child of ten does not know the first word.",
+  "The egg colour: the article has bluish or light brown eggs with spots of darker brown; the 1903 book drab ones, from greenish to buff, with brown spots and purplish marks in the shell. They do not clash outright; the article’s stands on the face and the book’s among the candidates.",
+  "The map, the book: only “especially U. S.” is a name the map’s set holds. It fills the main part of the United States whole, as the first layout’s maps do for the same book’s “Eastern U. S.” (the set’s area without Alaska and Hawaii, which the book’s east cannot mean). The legend’s word is “Breeds”, for the book’s words that it breeds throughout its range; “resident” stands beside “half-migratory” and is not taken for “All year”. “Eastern N. Am.” is not drawn (a part of a continent told by a direction, as on the Black-capped Chickadee’s page), nor are the two limits, Hudson’s Bay and the central plains. So the West of the United States is filled though the book and the article both end the range before it; the two lines by the map say so.",
+  "The map, Wikipedia: five lands of Canada. Newfoundland and Labrador as “All year” for the opening’s resident populations on Newfoundland (clause “part”: the island is a part of the area). Nova Scotia (“named”), Québec and Manitoba (“part”: the sentence says southern) as “Lives” for the sentence on the rise in numbers, which names them as lands in the north of the range; that sentence names Labrador too, which lies in the first area. Ontario (“part”: the sentence says northern) for the sentence on habitats. Canada as a whole is not filled, though the opening has the bird breeding across the south of Canada: the smaller areas are taken, and the rest of that south stays plain (New Brunswick, Saskatchewan and others, which no sentence names). Florida and Texas are named as ends of the range and lie inside the book’s fill. Prince Edward Island is named only as the province whose bird the jay is, not as a place of the bird, and is not filled. The area where the oldest jay was banded is named for one bird.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status: the generator found none, and reading the article through found none either.",
+  "Not used from Wikidata: the range map image (it names no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The lead: the bad name is taken as what the bird is known for, since the book and the article both dwell on it; the crest and the blue stand under Behaviour, under Size and look and among the fun facts.",
+  "Migration: the opening has some populations of the east perhaps migrating; the section says that the northernmost subspecies migrates when it must, and that much about the migration is not known. The page keeps to those sentences and leaves the subspecies out.",
+  "The card’s own line about acorns carried and stored is the game’s and is not shown; the article says only that the bird may hide what it eats and that it sometimes stores food.",
+  "Length: 60 statements, at the guide’s upper end, and about 1,270 words on the face; the map with its legend and its lines takes about a fifth of them. The cuts made for length are among the candidates.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. The book’s “Eastern N. Am.” now fills Canada and the main part of the United States (ruled), as “Breeds”, for the book has the bird breeding throughout its range; “especially U. S.” is listed as not drawn apart. Three places of Wikipedia’s (Nova Scotia, Quebec and Manitoba, Ontario, each “Lives”) are taken out: they lie inside the book’s Canada and would paint parts of a “Breeds” land in the weaker word."
+ ],
+ "status_read": []
+}

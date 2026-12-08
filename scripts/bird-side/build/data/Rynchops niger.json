@@ -1,0 +1,1042 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Rynchops niger",
+ "common": "Black Skimmer",
+ "card": {
+  "id": 30,
+  "common": "Black Skimmer",
+  "set": "core",
+  "points": 6.0,
+  "wingspan_cm": 112,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Skimmers plow the water with their beaks, snapping shut when they hit a fish.",
+  "power": "Roll all dice not in birdfeeder. If any are [fish], cache 1 [fish] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "sub",
+   "volume": "coues1903-2",
+   "leaf": 499,
+   "page": "1019",
+   "lines": [
+    [
+     499,
+     34
+    ],
+    [
+     499,
+     34
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 499,
+     "page": "1019",
+     "text_layer": "Subfamily RHYNCHOPIN/E: Skimmers.",
+     "text": "Subfamily RHYNCHOPINÆ: Skimmers.",
+     "differences": [
+      {
+       "text_layer": "RHYNCHOPIN/E",
+       "scan": "RHYNCHOPINÆ"
+      }
+     ]
+    }
+   ],
+   "level": "subfamily",
+   "speaks_of": "the subfamily Rhynchopinæ, “Skimmers”: the subfamily of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n498/mode/1up",
+   "of": "of the subfamily Rhynchopinæ (the Skimmers), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 500,
+   "page": "1020",
+   "lines": [
+    [
+     500,
+     12
+    ],
+    [
+     500,
+     12
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 500,
+     "page": "1020",
+     "text_layer": "K. nigra. (Lat. nic/ra, black. Fig. 701.) Black Skimmer. Cut-vv^ater. Scissor-bill.",
+     "text": "R. ni'gra. (Lat. nigra, black. Fig. 701.) Black Skimmer. Cut-water. Scissor-bill.",
+     "differences": [
+      {
+       "text_layer": "K. nigra.",
+       "scan": "R. ni'gra."
+      },
+      {
+       "text_layer": "nic/ra",
+       "scan": "nigra"
+      },
+      {
+       "text_layer": "Cut-vv^ater",
+       "scan": "Cut-water"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "R. nigra, “Black Skimmer”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “ni” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "ni'gra",
+        "picture_has": "ni′gra",
+        "class": "quotes"
+       }
+      ],
+      "note": "Everything else agrees (names in capitals and small capitals as type style; CUT-WATER and SCISSOR-BILL have a small capital after the hyphen). The only difference is the form of the stress mark after 'ni': print has a short slanting stroke like a prime (′), words have a straight apostrophe (').",
+      "words": "R. ni'gra. (Lat. nigra, black. Fig. 701.) Black Skimmer. Cut-water. Scissor-bill.",
+      "then": "kept: the mark after “ni” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "bill",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 499,
+   "page": "1019",
+   "lines": [
+    [
+     499,
+     37
+    ],
+    [
+     499,
+     40
+    ]
+   ],
+   "heading": "sub",
+   "parts": [
+    {
+     "leaf": 499,
+     "page": "1019",
+     "text_layer": "The under mandible is much longer than the upper, compressed like a knife-blade; its end is obtuse; its sides come abruptly together and are completely soldered; the upper edge is as sharp as the under, and fits a groove in the upper mandible; the jaw-bone, viewed apart, looks like a short-handled pitchfork.",
+     "text": "The under mandible is much longer than the upper, compressed like a knife-blade; its end is obtuse; its sides come abruptly together and are completely soldered; the upper edge is as sharp as the under, and fits a groove in the upper mandible; the jaw-bone, viewed apart, looks like a short-handled pitchfork.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n498/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n498/mode/1up"
+   ],
+   "of": "of the subfamily Rhynchopinæ (the Skimmers), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "flight",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 499,
+   "page": "1019",
+   "lines": [
+    [
+     499,
+     45
+    ],
+    [
+     499,
+     47
+    ]
+   ],
+   "heading": "sub",
+   "parts": [
+    {
+     "leaf": 499,
+     "page": "1019",
+     "text_layer": "The wings are excecdiuijlv loiiir. and the liiglit iiKirc incasund and sweeping than that of Terns; the birds fly in close flocks moving simnlt.-ineously, rather than in straggling companies.",
+     "text": "The wings are exceedingly long, and the flight more measured and sweeping than that of Terns; the birds fly in close flocks moving simultaneously, rather than in straggling companies.",
+     "differences": [
+      {
+       "text_layer": "excecdiuijlv loiiir. and the liiglit iiKirc incasund",
+       "scan": "exceedingly long, and the flight more measured"
+      },
+      {
+       "text_layer": "simnlt.-ineously",
+       "scan": "simultaneously"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n498/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n498/mode/1up"
+   ],
+   "of": "of the subfamily Rhynchopinæ (the Skimmers), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "skim",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 499,
+   "page": "1019",
+   "lines": [
+    [
+     499,
+     47
+    ],
+    [
+     500,
+     3
+    ]
+   ],
+   "heading": "sub",
+   "parts": [
+    {
+     "leaf": 499,
+     "page": "1019",
+     "text_layer": "They seem to feed as thev skim low over the water, with the fore parts inclined downward, tlie under mandible probably grazing or cuttini; the surface: but they are also said to use their odd bill to pry open weak bivalve",
+     "text": "They seem to feed as they skim low over the water, with the fore parts inclined downward, the under mandible probably grazing or cutting the surface: but they are also said to use their odd bill to pry open weak bivalve",
+     "differences": [
+      {
+       "text_layer": "thev",
+       "scan": "they"
+      },
+      {
+       "text_layer": "tlie under",
+       "scan": "the under"
+      },
+      {
+       "text_layer": "cuttini; the",
+       "scan": "cutting the"
+      }
+     ]
+    },
+    {
+     "leaf": 500,
+     "page": "1020",
+     "text_layer": "mollusks.",
+     "text": "mollusks.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n498/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n498/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up"
+   ],
+   "of": "of the subfamily Rhynchopinæ (the Skimmers), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 500,
+   "page": "1020",
+   "lines": [
+    [
+     500,
+     3
+    ],
+    [
+     500,
+     4
+    ]
+   ],
+   "heading": "sub",
+   "parts": [
+    {
+     "leaf": 500,
+     "page": "1020",
+     "text_layer": "The voice is very hoarse and raucous, rather than strident. They are somewhat nocturnal or at least crepuscular",
+     "text": "The voice is very hoarse and raucous, rather than strident. They are somewhat nocturnal or at least crepuscular",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up"
+   ],
+   "of": "of the subfamily Rhynchopinæ (the Skimmers), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 500,
+   "page": "1020",
+   "lines": [
+    [
+     500,
+     13
+    ],
+    [
+     500,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 500,
+     "page": "1020",
+     "text_layer": "Adult (J 9, in summer: Bill with basal half carmine (drying yellowish), rest black. Iris hazel. Feet carmine (drying yellowish) with black claws.",
+     "text": "Adult ♂ ♀, in summer: Bill with basal half carmine (drying yellowish), rest black. Iris hazel. Feet carmine (drying yellowish) with black claws.",
+     "differences": [
+      {
+       "text_layer": "Adult (J 9,",
+       "scan": "Adult ♂ ♀,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 500,
+   "page": "1020",
+   "lines": [
+    [
+     500,
+     31
+    ],
+    [
+     500,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 500,
+     "page": "1020",
+     "text_layer": "Length 16.00-20.00; extent 42.00-50.00; wing 13.00-1G.50; tail 4.00-G.OO, forked about 1.50; tibia? bare 1.00; tarsus 1.45; middle toe and claw 1.30.",
+     "text": "Length 16.00–20.00; extent 42.00–50.00; wing 13.00–16.50; tail 4.00–6.00, forked about 1.50; tibiæ bare 1.00; tarsus 1.45; middle toe and claw 1.30.",
+     "differences": [
+      {
+       "text_layer": "13.00-1G.50",
+       "scan": "13.00–16.50"
+      },
+      {
+       "text_layer": "4.00-G.OO",
+       "scan": "4.00–6.00"
+      },
+      {
+       "text_layer": "tibia? bare",
+       "scan": "tibiæ bare"
+      },
+      {
+       "text_layer": "16.00-20.00",
+       "scan": "16.00–20.00"
+      },
+      {
+       "text_layer": "42.00-50.00",
+       "scan": "42.00–50.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 500,
+   "page": "1020",
+   "lines": [
+    [
+     500,
+     31
+    ],
+    [
+     500,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 500,
+     "page": "1020",
+     "text_layer": "Length 16.00-20.00",
+     "text": "Length 16.00–20.00",
+     "differences": [
+      {
+       "text_layer": "16.00-20.00",
+       "scan": "16.00–20.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up"
+   ],
+   "label": "Length",
+   "value": "16.00–20.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6–50.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 500,
+   "page": "1020",
+   "lines": [
+    [
+     500,
+     31
+    ],
+    [
+     500,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 500,
+     "page": "1020",
+     "text_layer": "extent 42.00-50.00",
+     "text": "extent 42.00–50.00",
+     "differences": [
+      {
+       "text_layer": "42.00-50.00",
+       "scan": "42.00–50.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "42.00–50.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "106.7–127.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 500,
+   "page": "1020",
+   "lines": [
+    [
+     500,
+     33
+    ],
+    [
+     500,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 500,
+     "page": "1020",
+     "text_layer": "Length of under mandible 3.50-4.50, of upper about 3.00; height opposite nostrils 0.65; width 0.45; gape 4.50 or more; fused tomia or gonys of under mandible 4.00 or less; greatest depth of under mandible 0.60. 9 smaller than ^.",
+     "text": "Length of under mandible 3.50–4.50, of upper about 3.00; height opposite nostrils 0.65; width 0.45; gape 4.50 or more; fused tomia or gonys of under mandible 4.00 or less; greatest depth of under mandible 0.60. ♀ smaller than ♂.",
+     "differences": [
+      {
+       "text_layer": "9 smaller than ^.",
+       "scan": "♀ smaller than ♂."
+      },
+      {
+       "text_layer": "3.50-4.50",
+       "scan": "3.50–4.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "under",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 500,
+   "page": "1020",
+   "lines": [
+    [
+     500,
+     33
+    ],
+    [
+     500,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 500,
+     "page": "1020",
+     "text_layer": "Length of under mandible 3.50-4.50",
+     "text": "Length of under mandible 3.50–4.50",
+     "differences": [
+      {
+       "text_layer": "3.50-4.50",
+       "scan": "3.50–4.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up"
+   ],
+   "label": "Under mandible, length",
+   "value": "3.50–4.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "8.9–11.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "upper",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 500,
+   "page": "1020",
+   "lines": [
+    [
+     500,
+     33
+    ],
+    [
+     500,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 500,
+     "page": "1020",
+     "text_layer": "Length of under mandible 3.50-4.50, of upper about 3.00",
+     "text": "Length of under mandible 3.50–4.50, of upper about 3.00",
+     "differences": [
+      {
+       "text_layer": "3.50-4.50",
+       "scan": "3.50–4.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up"
+   ],
+   "label": "Upper mandible, length",
+   "value": "3.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "7.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 500,
+   "page": "1020",
+   "lines": [
+    [
+     500,
+     49
+    ],
+    [
+     500,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 500,
+     "page": "1020",
+     "text_layer": "Atlantic and Gulf States, strictly maritime, abundant; N. regularly to New Jersey, casually to New England and Nova Scotia; S. in winter to South America; also on the Pacific coast of Mexico.",
+     "text": "Atlantic and Gulf States, strictly maritime, abundant; N. regularly to New Jersey, casually to New England and Nova Scotia; S. in winter to South America; also on the Pacific coast of Mexico.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 500,
+   "page": "1020",
+   "lines": [
+    [
+     500,
+     51
+    ],
+    [
+     500,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 500,
+     "page": "1020",
+     "text_layer": "Nesting like that of Terns, in communities; eggs dropped on the sand, about 4 in number, about 1.75 X 1.30, pure white to pale bufi\", spotted and splashed with dark browns and blackish, and pale neutral-tint.",
+     "text": "Nesting like that of Terns, in communities; eggs dropped on the sand, about 4 in number, about 1.75 × 1.30, pure white to pale buff, spotted and splashed with dark browns and blackish, and pale neutral-tint.",
+     "differences": [
+      {
+       "text_layer": "1.75 X 1.30",
+       "scan": "1.75 × 1.30"
+      },
+      {
+       "text_layer": "bufi\",",
+       "scan": "buff,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n499/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "bill",
+     "flight",
+     "skim",
+     "voice",
+     "look",
+     "size2",
+     "len",
+     "ext",
+     "size3",
+     "under",
+     "upper",
+     "range2",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 500,
+   "parts": [
+    "Feet carmine (drying yellowish) with black claws."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 500,
+   "parts": [
+    [
+     "In winter: Upper",
+     "hind neck."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 500,
+   "parts": [
+    [
+     "Younger birds bufi\"",
+     "livid brownish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 501,
+   "parts": [
+    [
+     "Tail short or",
+     "in shape."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 501,
+   "parts": [
+    [
+     "Feet usually short,",
+     "or none."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 501,
+   "parts": [
+    [
+     "Among anatomical characters",
+     "supraorbital glands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 501,
+   "parts": [
+    [
+     "Superior unfjiiirom, forming",
+     "mandible. <>."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 501,
+   "parts": [
+    [
+     "Inferior unffiiicorn, forniiiiR",
+     "coiiveiiieiitly studied."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 502,
+   "parts": [
+    [
+     "The food is entirely",
+     "eagerly devoured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 502,
+   "parts": [
+    [
+     "The egg of each",
+     "flufly down."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 502,
+   "parts": [
+    [
+     "Petrels are silent",
+     "is plentiful."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 502,
+   "parts": [
+    [
+     "I also think",
+     "Diving Petrels."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 502,
+   "parts": [
+    [
+     "These last, consisting",
+     "of horizontal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 502,
+   "parts": [
+    [
+     "The Sea-runners —",
+     "North America."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 502,
+   "parts": [
+    "Analysis of North American Families of Tubinares."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 502,
+   "parts": [
+    [
+     "Wings extremely long,",
+     "1st longest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 502,
+   "parts": [
+    [
+     "Unequalled powers of",
+     "very broad"
+    ],
+    {
+     "leaf": 503,
+     "p": [
+      "for its length,",
+      "the furcula."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 503,
+   "parts": [
+    [
+     "The nest is built",
+     "among Petrels."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 503,
+   "parts": [
+    [
+     "The egg is single,",
+     "sexes incubate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 503,
+   "parts": [
+    [
+     "There are about",
+     "our shores."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "bill",
+  "flight",
+  "skim",
+  "voice",
+  "look",
+  "size2",
+  "len",
+  "ext",
+  "size3",
+  "under",
+  "upper",
+  "range2",
+  "nest1"
+ ]
+}

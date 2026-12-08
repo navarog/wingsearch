@@ -1,0 +1,911 @@
+{
+ "bird": "Mniotilta varia",
+ "slug": "black-and-white-warbler",
+ "name": "Black-and-White Warbler",
+ "sources": {
+  "wikipedia": "Black-and-white_warbler",
+  "wikidata": "Q669888"
+ },
+ "why": [
+  "The lead is the way it feeds: the article and the 1903 book both set it apart from other warblers as a bird that works the bark of trunks and branches as a nuthatch does. The packet sets no figure of the book for this bird, so the page has no picture and opens with the lead; under Size and look a ruler sets the article’s length and wingspan against the book’s measures.",
+  "Nesting is the fullest part, as it is in the article. The map is filled for one sentence of the article and shows winter lands alone: neither the book nor a sentence names a breeding land that the map’s set has, other than as a corner of the range, so the breeding range stands in the lines under the map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A warbler on the bark",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It hunts for food as a nuthatch does, and not as other warblers do: up a tree trunk, down again, and out along the branches.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "No other wood-warbler of North America forages on bark.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its legs are short and its hind toe is long: both help it feed this way.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book has it generally seen scrambling about the trunks and larger branches of trees, more like a Nuthatch than a Creeper, its tail not used as a prop.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12",
+        "unit": "cm",
+        "as": "12 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "18–22",
+        "unit": "cm",
+        "as": "18–22 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "11",
+        "unit": "g",
+        "as": "11 g",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Length, a 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread"
+       },
+       {
+        "label": "Wings spread, 1903 book",
+        "other": true,
+        "stat": {
+         "id": "span-book",
+         "number": "ext"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size2",
+      "say": "Another sentence of Wikipedia’s article gives spans: 11 to 13 cm for the length, 8 to 15 g for the mass.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "True to its name, it is black and white. Male and female alike have a white belly streaked with black, wings that are black with two white bars, a white eyebrow, and a crown and a back in black and white.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A breeding male has a black cheek and a throat streaked black and white. A female’s cheek is grey, and her throat and sides are a creamy white.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In its breeding range its typical home is deciduous forest. Outside the breeding season it is less particular about its habitat.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Mature forest is what it prefers for breeding, though it will also use forest that is growing back.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In winter it may be found in many kinds of land cover, among them mangroves, cloud forest, dry forest and wet forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "Gardens and shade coffee plantations have been noted as winter homes too.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s5",
+        "from": "lepidopteran larvae"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s5",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s5",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats insects, spiders and other arthropods. Beetles and ants are named, and lepidopteran larvae: the caterpillars of butterflies and moths.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2",
+      "say": "During breeding and on migration it relies heavily on these larvae.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "In the Caribbean, where it winters, it is known to eat anoles now and then.",
+      "on": [
+       "wp:Food_and_feeding/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "four or five eggs",
+        "on": [
+         "wp:Breeding/p2/s7"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 4–5",
+         "to": "eggs 4–5"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "10–12",
+        "unit": "days",
+        "as": "10 to 12 days",
+        "on": [
+         "wp:Breeding/p2/s9"
+        ]
+       }
+      },
+      {
+       "kicker": "The young fledge after",
+       "stat": {
+        "id": "fledge",
+        "fig": "8–12",
+        "unit": "days",
+        "as": "8 to 12 days",
+        "on": [
+         "wp:Breeding/p2/s12"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a cup. Often it sits on the ground, against a tree or among roots; or else in a crevice of a tree stump.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is made of dry leaves, bark and grassy stuff, with a lining of softer things such as hair and moss.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: speckles of a darker brown on light brown.",
+      "on": [
+       "wp:Breeding/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book has them white, profusely marked with reddish and other dots.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "The female builds most of the nest and does all the sitting on the eggs; the male sometimes feeds her while she sits.",
+      "on": [
+       "wp:Breeding/p2/s6",
+       "wp:Breeding/p2/s9",
+       "wp:Breeding/p2/s10"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "Both parents look after the nestlings, and stay close by while the fledged young keep near the nest.",
+      "on": [
+       "wp:Breeding/p2/s11",
+       "wp:Breeding/p2/s12",
+       "wp:Breeding/p2/s13"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males hold territories in summer and in winter alike. A male defends his by singing and by chasing rivals away.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s8",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "When a female enters his territory he pursues her, and may flap his wings as a display.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is among the first warblers to reach the breeding grounds in spring.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is high-pitched: a wee-see sound, given six times or more in a row.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "It has two calls. One is hard, a tick; one is thin and soft, fsss.",
+      "on": [
+       "wp:Vocalization/p1/s4"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Vocalization/p1/s3",
+      "from": "a high see wee-see",
+      "to": "weet weet weet"
+     },
+     "lead_in": "Its song, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Eastern N. Am.",
+       "to": "Eastern N. Am."
+      },
+      "why": {
+       "id": "map1w",
+       "say": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+       "on": [
+        "habitat1"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "N. to the Fur Countries",
+       "to": "W. to the Plains"
+      },
+      "why": "directions and limits (“N. to”, “W. to”), and no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "accidental in California",
+       "to": "accidental in California"
+      },
+      "why": "the book says it came there by accident, not that it lives there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "winters from the southern border southward",
+       "to": "northern South America"
+      },
+      "why": "limits (“from … southward to”): the book says between which ends the bird winters, not that it fills those lands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole, which is more land than the book means: it has the bird north to the Fur Countries and west to the Plains. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-FL",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Florida"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "the West Indies"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Canada and the main part of the United States are filled from a book of 1903, as “Lives”, each whole: more land than the first line below gives the bird for breeding. The winter lands are filled for one sentence of Wikipedia’s: “Central America” as the seven countries from Belize and Guatemala to Panama, without Mexico, and “the West Indies” as the islands of the Caribbean. South America, in the second line, is not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the north and east of North America. The range reaches the Northwest Territories in the north-west, Newfoundland and Labrador in the north-east, Texas in the south-west and North Carolina in the south-east.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates. For the winter it goes to Central America, Florida, the West Indies and the north of South America, as far as Peru.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book places it in eastern North America, north to the Fur Countries and west to the Plains.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It has a large range and a large population. As of 2021 its numbers were believed to be stable.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The main threats to it are the loss and the spoiling of its habitat, above all the breaking up of forest into pieces.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In the 1970s pesticides had a part in its decline; fenitrothion and phosphamidon are two of them.",
+      "on": [
+       "wp:Conservation_status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "“A flying humbug” is one description of this bird.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its genus name, Mniotilta, joins two Ancient Greek words: one meaning “seaweed” and one meaning “to pluck”.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "“Seaweed” is clearly an error: a word meaning “moss” was the one wanted.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "As a vagrant it has turned up in Northern Europe, in Britain and Ireland especially; Iceland and the Faeroes are named too.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1766 and gave it the name Motacilla varia.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Varia is from the Latin varius: “various”, “diverse” or “variegated”. A 1903 book puts it as “variegated”.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is the only species in its genus, Mniotilta. Louis Vieillot, a French ornithologist, introduced the genus in 1816.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book lists three more names for it: Varied Creeping Warbler, White-poll Warbler and Black-and-white Creeper.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "People can mix it up with the blackpoll warbler, which in summer is black and white too but has a cap of solid black.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ],
+   "why": "Size and look has its four tiles; the first to come back if that part is given room"
+  },
+  {
+   "say": "By the way it behaves it can also be taken for a pine warbler or a yellow-throated warbler.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "names two more birds of which the page tells nothing else"
+  },
+  {
+   "say": "Hybrids with the cerulean warbler and with the Blackburnian warbler are known, though their genus is no close relative of its own.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "needs “hybrid” and “genus” explained; not for a child of ten"
+  },
+  {
+   "say": "Brown-headed cowbirds sometimes parasitize its nests.",
+   "on": [
+    "wp:Breeding/p2/s15"
+   ],
+   "why": "the article does not say what the cowbird does to the nest, and the page may not add it"
+  },
+  {
+   "say": "As many warblers do, it gleans insects as well.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "“gleans” is a birdwatcher’s word that the article does not explain"
+  },
+  {
+   "say": "On migration it sometimes feeds in a mixed flock.",
+   "on": [
+    "wp:Food_and_feeding/p1/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "While migrating it likes forest better than other land cover, and is often met in riparian areas.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "“riparian” would need a gloss that the article does not give"
+  },
+  {
+   "say": "Among the forest kinds it prefers are mixed and deciduous forest; it breeds by preference in wetter areas and sometimes lives in swampy forest.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the page ran long; Habitat keeps the mature forest and the winter homes"
+  },
+  {
+   "say": "A 1903 book calls it a common bird of woodland, thicket and swamp.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran long; the lead rests on the same passage of the book"
+  },
+  {
+   "say": "In the southernmost part of the breeding range, breeding can start in the middle of April.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "As a rule it raises one brood a year.",
+   "on": [
+    "wp:Breeding/p2/s14"
+   ],
+   "why": "the page ran long; as a figure it would read “1 broods”"
+  },
+  {
+   "say": "She starts to sit when the last egg, or the one before it, has been laid.",
+   "on": [
+    "wp:Breeding/p2/s8"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "A 1903 book: the nest is on the ground or in a stump, made of bark-strips, mosses, grasses, leaves, hair and the like.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s two lines name the same places and much the same stuff"
+  },
+  {
+   "say": "A 1903 book gives the size of an egg as 0.70 × 0.52.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the book names no unit beside the two figures, and the article has no size of an egg to set beside them"
+  },
+  {
+   "say": "A 1903 book gives the adult male a black bill and black feet.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article has the legs and feet grey-black; a small difference, told in the doubts"
+  },
+  {
+   "say": "The 1903 book calls it accidental in California, and has it winter southward to the West Indies, Central America and northern South America.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page ran long; the line of the book’s range keeps its northern and western limits"
+  },
+  {
+   "say": "If habitat goes on being lost, in the summer range, the winter range or both, the bird may decline later.",
+   "on": [
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "an “if” about the future; Conservation keeps what has happened and what threatens now"
+  },
+  {
+   "say": "Other pesticides, chlorinated hydrocarbons for one, may still have an effect.",
+   "on": [
+    "wp:Conservation_status/p1/s5"
+   ],
+   "why": "the page ran long; the two pesticides of the 1970s are named"
+  },
+  {
+   "say": "Young birds: a male in his first autumn looks much like a grown female; a female in hers is less streaked, with a buff wash; juveniles are heavily spotted.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ],
+   "why": "detail for a field guide; the look has its two lines"
+  },
+  {
+   "say": "The article’s other account of the calls: a chip, and a seet-seet that it sometimes gives on the wing.",
+   "on": [
+    "wp:Vocalization/p1/s2"
+   ],
+   "why": "the article tells of the calls twice, in different words; the page keeps one pair"
+  },
+  {
+   "say": "Linnaeus drew on an account of 1725 by Hans Sloane and on one of 1760; the home he gave, Jamaica and Dominica, was narrowed in 1910 to Santo Domingo.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the history of the first description; Its names keeps to what the names mean"
+  },
+  {
+   "say": "Among the warblers of the New World it is one of the less studied.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "says something of the studies, not of the bird"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "nothing in it for a child of ten"
+  },
+  {
+   "say": "The IUCN’s estimate of the range is 11,500,000, in a unit that the article writes as km.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the unit as written is a length, where an area must be meant; the page shows no figure whose unit it cannot name"
+  },
+  {
+   "say": "In summer the male’s streaks of black and white are bold.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the page ran long; it stood under the fun fact that rests on the same sentence"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Length and weight: the article gives them twice. The first paragraph of Description has spans, 11 to 13 cm and 8 to 15 g, written with the figure in inches or ounces between the two ends, so the generator cannot read either as one figure. The second paragraph has 12 cm and 11 g, which lie inside those spans. The single figures stand on the face and the spans in a line under the ruler.",
+  "The length, the book: Coues (1903) has 5.00–5.25 inches, which is 12.7–13.3 cm: above the article’s 12 cm and partly above its span. Both stand on the ruler, each row named for its source.",
+  "The wingspan: the article has 18–22 cm, the book’s “extent” is 21.0–22.2 cm; both stand on the ruler. The card prints 20, which the page does not show.",
+  "The clutch: the article (twice) and the book agree on four or five eggs. Both are shown.",
+  "The eggs’ colour: the article has them light brown with darker brown speckles, the 1903 book white with many reddish and other dots. Both are shown, the book’s under the article’s.",
+  "Bill and feet: the book gives the adult male black ones; the article has the legs and feet of both sexes grey-black. Not shown (among the candidates).",
+  "The voice: the article describes it twice. The page takes the song of at least six repeats from the first sentence, the song written out (as the marked block) from the third, and the two calls from the fourth; the two calls of the second sentence are among the candidates. Whether the four sentences speak of the same calls the article does not say.",
+  "Spring arrival: the article’s sentence lacks a word before “of the first warblers”; the page reads it as “one of the first” and says “among the first”.",
+  "The food: “lepidopteran larvae” is said in the line as the caterpillars of butterflies and moths, which is what the words mean; the article does not use the word caterpillar. A caterpillar is the picture over the article’s two words; no reader of pictures has yet held that pair, the other two pairs are read.",
+  "The anoles: the article does not say what an anole is, and the page may not add that it is a lizard; the line leaves the word unexplained. The same holds for “humbug” among the fun facts.",
+  "The map, the book: Coues gives the range as “Eastern N. Am.”, with limits (north to the Fur Countries, west to the Plains), California as an accident, and the winter from the southern border southward to three regions. “Eastern N. Am.” is a part of a continent told by a direction, for which the map’s set has no area; the rest are limits, or ends of a stretch. By the rule of names nothing of the book’s is filled, so the page has no fill of the book’s. The first layout filled Canada and the main part of the United States for the same words on the Red-shouldered Hawk’s page; a writer may not make such a ruling. A request for one is written (as the Black-capped Chickadee’s writer also asked).",
+  "The map, the sentences: three places, all for the one sentence on where it winters, each by the clause “named”: Florida; Central America as its seven countries from Belize and Guatemala to Panama (the set’s own area of that name holds Mexico too, which the article names nowhere); the West Indies as the set’s Caribbean, which holds the islands from the Bahamas and Cuba to Trinidad and Tobago, Aruba and Curaçao. South America is not filled: the sentence names its north, and the continent filled whole would reach Argentina; Peru is an end that would stand apart from the other fills.",
+  "The map, the breeding range: not drawn. The article names it as the north and the east of North America, and by four lands at the corners of the range (the Northwest Territories, Newfoundland and Labrador, North Carolina, Texas); as ends they would stand apart, so by the rule they are not filled. One sentence says outright that North America is where it breeds and that both Americas are where it winters; filling whole continents for it would paint Greenland, Alaska and Mexico as breeding land and all of South America as winter land, so it is not used. The map therefore shows less than half of the story, and the line under it says so. This is the choice I am least sure of.",
+  "The vagrants: Iceland, Ireland, the Faeroes and the United Kingdom are named for stray birds only and are not filled.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same and names no year for the status; the year 2021 in the next sentence is said of the stable population. The article’s sentence that names the IUCN for the size of the range states no status.",
+  "Not used from Wikidata: the mass of 1.6 gram, which is marked as a birth weight; “diel cycle: diurnality”, whose source is given only as an item number; the range map image, which names no source and is a map of someone else’s.",
+  "The lead: its way of feeding on bark is taken as what the bird is known for; the plumage that gave it its name stands under Size and look.",
+  "The picture: the book’s heading points to a figure of its own (“Fig. 164”), but the packet sets no figure for this bird, so the page shows none.",
+  "Length: 58 statements and about 1,080 words on the face, above the guide’s aim; the Range with its map, legend and lines takes about 200 of them. The cuts made for length are among the candidates.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. The book’s “Eastern N. Am.” now fills Canada and the main part of the United States (ruled); the map had winter lands alone."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p1/s4",
+   "why": "names the IUCN for an estimate of how large the range is, not for a status"
+  }
+ ]
+}

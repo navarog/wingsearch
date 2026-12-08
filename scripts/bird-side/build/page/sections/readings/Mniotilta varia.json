@@ -1,0 +1,1026 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mniotilta varia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts for food as a nuthatch does, and not as other warblers do: up a tree trunk, down again, and out along the branches.",
+   "key_sha256": "4f4ec7ccf7d59bd0ddae87181c7aba812d935470f6db147c73114d3b6e3b000d",
+   "note": "The grounds say 'unlike other warblers […]'. The line's 'down again' and 'out along' are plainer wording and add no new fact.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other wood-warbler of North America forages on bark.",
+   "key_sha256": "4e0a43548b3dd46c987f1820a842ae9c495b5f7d552279b865bfa269ff561787",
+   "note": "The line restates 'the only North […]' without change.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs are short and its hind toe is long: both help it feed this way.",
+   "key_sha256": "ab29e89e1953e6a64c678e4747e899f8d21e4d6315179920b74e57f3377da4cb",
+   "note": "The grounds say 'Its short legs […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it generally seen scrambling about the trunks and larger branches of trees, more like a Nuthatch than a Creeper, its tail not used as a prop.",
+   "key_sha256": "07bf2be7fb174145de50898e7d7dd3567842835962893c799c8d93618eac5902",
+   "note": "The source is Coues, Key to North American Birds, 1903. It says 'generally seen scrambling actively about the trunks and larger branches of the trees, rather like a Nuthatch than like a Creeper, the tail not being used as a prop'. The kind of source and the year match.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12 cm",
+   "key_sha256": "d2988a3bf6a4e26d4288ee9a68818c08f224e609e885eb9578d07d3109cb8eab",
+   "note": "The sentence says the bird 'is 12 cm […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 18–22 cm",
+   "key_sha256": "45cf8abe312164fe6800326c17019398d98c54843b230527d702d4866c397700",
+   "note": "The sentence says 'Wingspan ranges from […])', so the figure is the wingspan and matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 11 g",
+   "key_sha256": "3723278c0615e80488963a6a89a4b45221f152a04ff5cd75c7b57c81fb306cc2",
+   "note": "The sentence says the bird 'weighs 11 g […])'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "size2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another sentence of Wikipedia’s article gives spans: 11 to 13 cm for the length, 8 to 15 g for the mass.",
+   "key_sha256": "a07167c8e82fd0829914383d10ae21d268b97c152813e4cc2e4fc2b9be65a64c",
+   "note": "The sentence gives '11 cm (4.3 […])'. The line's spans match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "True to its name, it is black and white. Male and female alike have a white belly streaked with black, wings that are black with two white bars, a white eyebrow, and a crown and a back in black and white.",
+   "key_sha256": "dffdeb8642521868d08092cf9c13a6ced32de267ba154f63158925ab53caf9ea",
+   "note": "The grounds give 'True to their […]'. They say 'Both sexes have […]'. The line says nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding male has a black cheek and a throat streaked black and white. A female’s cheek is grey, and her throat and sides are a creamy white.",
+   "key_sha256": "581b7bd320aa946442b934440f500bc3432a6f85dc62be4c57578acd1675ebc8",
+   "note": "The grounds say 'Breeding males have […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its breeding range its typical home is deciduous forest. Outside the breeding season it is less particular about its habitat.",
+   "key_sha256": "4fefeb3a26744c8b0c6a742d39d963a52be0088707ebdd437bf53505eecef647",
+   "note": "'typically found in […]' and 'becomes more of […]' carry both sentences, with the hedge 'typically' kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mature forest is what it prefers for breeding, though it will also use forest that is growing back.",
+   "key_sha256": "92cd96118b747bdd4180b12c16d7ab2ab506a69463a362d667b41ece5c1a89a8",
+   "note": "'prefers mature forest […]' is fairly put as forest that is growing back.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it may be found in many kinds of land cover, among them mangroves, cloud forest, dry forest and wet forest.",
+   "key_sha256": "7ed7132c9f99b2002598609507492783a7fc5546153cf22d8d125a31e9681a25",
+   "note": "'can be found […]' matches; 'may be found' keeps the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gardens and shade coffee plantations have been noted as winter homes too.",
+   "key_sha256": "5675306774bc6e7be1cf605f0562949adca7edc84a65592bcfdfb771e16887b9",
+   "note": "'has also been […]' matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats insects, spiders and other arthropods. Beetles and ants are named, and lepidopteran larvae: the caterpillars of butterflies and moths.",
+   "key_sha256": "7db7ddaf03b338562e71a65678282fe8489994f5aaa41a85c69738f8c2237d39",
+   "note": "'insects and other […]' carries every item named; glossing lepidopteran as butterflies and moths is plainer wording.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During breeding and on migration it relies heavily on these larvae.",
+   "key_sha256": "8e846a3df808b88ecceff0662f59f643e90e1d87633c108ef20483bea849644c",
+   "note": "'During migration and […]' matches; 'these larvae' points back to the lepidopteran larvae.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Caribbean, where it winters, it is known to eat anoles now and then.",
+   "key_sha256": "15ebc2f9c1b5b9f9fe1449ac18333f307aacd4e4825e4509e4a532bfc2fb1c5d",
+   "note": "'known to occasionally […]' matches; 'now and then' keeps 'occasionally'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–5 eggs",
+   "key_sha256": "d7ebd05ac6684f2391ae0b8a53a3c8a877730b9aa7daa37952f2e9e0872534fc",
+   "note": "'The female lays […]' gives 4–5 eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 10–12 days",
+   "key_sha256": "a8f06b670a6c64bf1ff92e79c639b71d418d38a0530ac43bf49887bc4cf6b714",
+   "note": "'Incubation lasts 10 […]' gives 10–12 days.",
+   "rests_on": [
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge […]–12 days",
+   "key_sha256": "24c29d3b8f6a0713cc3d2b064ef65078746d88af2b439bc87cd3e95b276771f0",
+   "note": "'The young fledge […]' gives 8–12 days.",
+   "rests_on": [
+    "wp:Breeding/p2/s12"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a cup. Often it sits on the ground, against a tree or among roots; or else in a crevice of a tree stump.",
+   "key_sha256": "804494f6757471b23b7dc7f4f51cd3b83fbc9b9e6f1b169db06c858f086523ba",
+   "note": "Source: \"cup-shaped, often […]\". The line keeps the \"often\" and the same three sites.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is made of dry leaves, bark and grassy stuff, with a lining of softer things such as hair and moss.",
+   "key_sha256": "3f8503c9e1199be5be35024ecc4e1d281b51f38f56ff8eef2ba7bd041f269a3f",
+   "note": "Source: \"constructed with grassy […]\". The line matches it.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: speckles of a darker brown on light brown.",
+   "key_sha256": "72ef8336bd3856f27f0c42efece649199dc891b6c11b82a35514b04775863ec3",
+   "note": "Source: \"light brown and […]\". The line matches it.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has them white, profusely marked with reddish and other dots.",
+   "key_sha256": "7ebbd7493def70e3cbc2465b620cb781b400a863301949578e8960a1a7b23f48",
+   "note": "Coues, Key to North American Birds, 1903, says \"white, profusely marked with reddish and other dots\". The kind of source and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds most of the nest and does all the sitting on the eggs; the male sometimes feeds her while she sits.",
+   "key_sha256": "25475fb76b1c13ad60070ff35dde2376db2734a4e7ed15f55d25a102cb69fd9a",
+   "note": "The sources say \"most of the […]\", that incubation is \"done solely […]\", and that the female \"is […]\". All three hedges and limits are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents look after the nestlings, and stay close by while the fledged young keep near the nest.",
+   "key_sha256": "a94e81efe728964963b90ba509726f0a82daf88807b2bc8fc7dc9ff58442dc4d",
+   "note": "The sources say \"Both parents care […]\", that the young \"stay around the nest\", and \"the parents remain nearby\". The line matches them.",
+   "rests_on": [
+    "wp:Breeding/p2/s11",
+    "wp:Breeding/p2/s12",
+    "wp:Breeding/p2/s13"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males hold territories in summer and in winter alike. A male defends his by singing and by chasing rivals away.",
+   "key_sha256": "e4a1d58a7d98c13c7acec1eb094619b94db73a9a1becdd31e8d2c2ab2b992798",
+   "note": "The sources say \"territorial in both […]\" and \"both by singing […]\". The line matches them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s8",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a female enters his territory he pursues her, and may flap his wings as a display.",
+   "key_sha256": "0e84e79c7ad5729a074a71b38297135398d00fa0a5dff4acdafa1bfd99d3d15b",
+   "note": "The sources say \"he pursues her […]\" and \"may display by […]\". The \"may\" is kept, and leaving out the reason is not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is among the first warblers to reach the breeding grounds in spring.",
+   "key_sha256": "bfbc362bdc205f652d3f64d9e68c55ac0ae43d00c11924da31c8ef611a27071e",
+   "note": "Source: \"of the first […]\". \"Among the first\" keeps this sense.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is high-pitched: a wee-see sound, given six times or more in a row.",
+   "key_sha256": "100dcc7a6400944d748185cbac33248ecb0569d97490666ccad977fc08dbc9c5",
+   "note": "Source: \"high-pitched song ... wee-see that […]\". \"Six times or more\" means the same as \"at least six\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Besides the song there are two calls. One is hard, a tick; one is thin and soft, fsss.",
+   "key_sha256": "01e2b4e3cd7393c17cb8417df6c8f2ba704dd21e2348e09949f6b2fc8538b318",
+   "note": "The grounds say \"It has two […].\" They say nothing of a song, so \"Besides the song\" adds a thing the grounds do not carry.",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only winter lands are drawn. “Central America” is drawn as the seven countries from Belize and Guatemala to Panama, without Mexico; “the West Indies” as the islands of the Caribbean.",
+   "key_sha256": "c258724ff211f0794f4d84aa8971bdcb4f3fd9062668f8d1908e2fcc00ff550b",
+   "note": "The legend and the map list only \"Winters\" lands. Central America is drawn as Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama, without Mexico, and \"the West Indies\" is drawn as Caribbean, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the north and east of North America. The range reaches the Northwest Territories in the north-west, Newfoundland and Labrador in the north-east, Texas in the south-west and North Carolina in the south-east.",
+   "key_sha256": "03f9a5d95d51cb890e9594ca3275d35453bed771a5165e4ed592290b0414eeb5",
+   "note": "This matches \"breeds in northern […] the four limits: Northwest Territories, Newfoundland and Labrador, North Carolina and Texas, each in the right direction.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates. For the winter it goes to Central America, Florida, the West Indies and the north of South America, as far as Peru.",
+   "key_sha256": "0f6c01447998444ae78251bab4e49bd98a136c2b47c03cb1504633f0d0f09d33",
+   "note": "This matches \"migratory, wintering in […]\"; the line only changes the order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book places it in eastern North America, north to the Fur Countries and west to the Plains.",
+   "key_sha256": "a8faf028e8440a455fef90838516912b0a3957eed524bc0cbb7b79075ac4b02c",
+   "note": "Coues, Key to North American Birds, 1903, says \"Eastern N. Am.; N. to the Fur Countries; W. to the Plains\". The source is a book and the year is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a large range and a large population. As of 2021 its numbers were believed to be stable.",
+   "key_sha256": "05a1a806e018012fe07b45998e0af2c27bdf680db71066c1d736effc0d60c8cf",
+   "note": "This matches \"due to its […]\" and \"believed to be […]\"; the hedge \"believed\" is kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main threats to it are the loss and the spoiling of its habitat, above all the breaking up of forest into pieces.",
+   "key_sha256": "560b1c62eedffc0dfc7364a26724bd1ed6f65d050145e528f0c11493c29f83a5",
+   "note": "This matches \"Habitat loss and […].\"",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1970s pesticides had a part in its decline; fenitrothion and phosphamidon are two of them.",
+   "key_sha256": "37303e3bb4fd977bda1aa3eb6fcaca5f08b4e9794dcd20e41706066333fe69f7",
+   "note": "This matches \"Pesticides such as […]\"; \"two of them\" keeps the sense of \"such as\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“A flying humbug” is one description of this bird.",
+   "key_sha256": "f47b4845eb6a6361ee9918d5d37eba9a36ba8df46786ad7d9599df62383c071c",
+   "note": "This matches \"the bird has […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name, Mniotilta, joins two Ancient Greek words: one meaning “seaweed” and one meaning “to pluck”.",
+   "key_sha256": "12602198b6044fd9307d88bbdfa006759e827a931f99934ff03ad206f2738d2f",
+   "note": "This matches \"combines the Ancient […]'\". Leaving out that \"seaweed\" was an error for \"moss\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Seaweed” is clearly an error: a word meaning “moss” was the one wanted.",
+   "key_sha256": "1bda9fcb68887ca3999c5c997b033a08dddaee1827e5cc694dde68d1a077a24c",
+   "note": "The grounds say μνιον means \"seaweed\" and call it \"clearly an error […]'\"; the line follows them.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a vagrant it has turned up in Northern Europe, in Britain and Ireland especially; Iceland and the Faeroes are named too.",
+   "key_sha256": "b1071b1374bec76e8d06d985541d27eb77e5dcadeba97f927498e7a764eb4c33",
+   "note": "The grounds give \"recorded as a […]\", and the second statement names Iceland and the Faeroes as vagrant places.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1766 and gave it the name Motacilla varia.",
+   "key_sha256": "7c874e6678df750b328f6750fd996f2ffbc342aeffc9560020d447b17e657082",
+   "note": "The sentence gives \"formally described in […] ... Motacilla varia\"; the line leaves out only the Systema Naturae detail.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Varia is from the Latin varius: “various”, “diverse” or “variegated”. A 1903 book puts it as “variegated”.",
+   "key_sha256": "dd5aab92feab9c56450da8fa4567d8cbd272ee9d3fa54ba49a72cc9cc51d7aea",
+   "note": "Wikipedia gives \"various\", \"diverse\" or \"variegated\". The 1903 Coues Key gives \"Lat. varia, variegated\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the only species in its genus, Mniotilta. Louis Vieillot, a French ornithologist, introduced the genus in 1816.",
+   "key_sha256": "c8920bc6fc4affcc4e76eb4fde5721310f1dbcd2a53f4ae89e7846360bcc761d",
+   "note": "The grounds say \"the only member […]\" and \"introduced by the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists three more names for it: Varied Creeping Warbler, White-poll Warbler and Black-and-white Creeper.",
+   "key_sha256": "1529400f82cb0cfc898fc584d2de91e89df4cb8de1bd0a7407f11a8ba28ddd56",
+   "note": "The 1903 Coues Key lists exactly three names: \"Varied Creeping Warbler. White-poll Warbler. Black-and-white Creeper.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "03c7ed4c0ef82e921354290b49e36973bc80afcf30d3b09cba443149b59a57de",
+   "note": "The captions are the words of the diet sentence. The flying-beetle picture was read as an Egyptian scarab and marked a stand-in for \"beetles\". The note claims nothing about the unread caterpillar picture.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s and shows winter lands alone. Where the bird breeds, in the first line below, is not drawn: its sentences name a part of North America and the four corners of the range, and no land between. South America, in the second line, is not drawn; nor is the 1903 book’s range, in the third.",
+   "key_sha256": "bf286ac5680262d5b6f5b6e974786c6ed4f833d0c0759df82b48dddfbd0c1b05",
+   "note": "The map lists only Winters (Florida, Central American lands, Caribbean), filled from the one wintering sentence. The breeding sentences name \"northern and eastern […] four range limits. South America (\"down […]\") and the Coues range are not filled, and the extent ends at 4° N.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” is filled and listed under “Winters”, for these words of Wikipedia’s: “Florida”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "611747baca27341419d04561bc290fcd690b57a799e150e1f1af963bad5189e1",
+   "note": "The sentence says \"wintering in Florida\" with no hedge, which carries the Winters fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "186f0377da53ccb5e677718d90a0604fcb1c262e4ee82860e457115c79a947f0",
+   "note": "The sentence says \"wintering in ... Central America\" with no hedge. The seven filled countries are the lands that name covers.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “the West Indies”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "36e6cc038ea3423f81d7dcfa7bb63de1ac789af878197f17dcee66c3bc963686",
+   "note": "The sentence says the bird is \"wintering in ... the West Indies\". That carries a Winters fill for the Caribbean, with no hedge and no cut-off population.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e3c345581edd083dc98e50b9d3f99a37a4c286dc97252011cbf1a540be42d842",
+   "note": "\"The IUCN classifies […]\" states the same status as Wikidata and gives no year, so no newer one.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6cc696fb846e53cb9dcc07c84fbcf8401b3bc2067d2e900ccc8a18c9241f5795",
+   "note": "The sentence gives only the extent of occurrence, 11,500,000 km. It states no Red List status and no year, so none that differs from Wikidata's.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A warbler on the bark",
+   "key_sha256": "05f509b66ca3341abaa711268723422d940a0356d066bc3276441b275d4c842f",
+   "note": "\"It is the […]\" and \"moving up and […]\" carry \"A warbler on the bark\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "14113ba0bbeb46c5a5fc43986a5e4af7e960d3c8488e4cebe8d6aa53bcbc4d58",
+   "note": "\"This species is […]\" is a length, as the row name says.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, a 1903 book",
+   "key_sha256": "a0c9c8f1280d214281718ee1d9204ed2a2f5b0e598e7ff1ffa3dd941e8e875de",
+   "note": "Coues 1903, p. 307: \"Length 5.00–5.25\" (inches) is a length from a 1903 book. The row name and year match the grounds.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "8710a43f5fa1a8c62383c0feb7d97eeb805a712979f94b09743d148836e77f49",
+   "note": "\"Wingspan ranges from […])\" is the spread of the wings, as the row name says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, 1903 book",
+   "key_sha256": "33e84e196dfd23a9f47816349417e96fbdd4f9420ec356c3687056e6608933ad",
+   "note": "Coues 1903 gives \"extent 8.25–8.75\", which is the span of the spread wings, from a 1903 book.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f86dd56ab41e0eadd9ccfba29f5993ff5e19c996f2500d1a238c18b722ed3dd9",
+   "note": "The part holds length, wingspan and mass figures (\"12 cm ... long and weighs […]\") and the plumage description (\"black and white […]\"). These are size and look.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "len",
+    "ext",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "40b612ddb59d44d39e35d697732eb7b938b1aa9b682eeff6cc3393c4f589a5d1",
+   "note": "The quoted words \"eggs 4–5\" are from Coues, Key to North American Birds, 1903, which is a 1903 book.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the page shows \"bowl\" under a title that says it is the card's nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song, in Wikipedia’s words",
+   "key_sha256": "a42f71dc375b6e1bb511c8ae0ea3c03057cc3c714be2c6a8d92d472709381de7",
+   "note": "The block under the title is Wikipedia's own sentence, \"Its song is […] … weet weet weet\", word for word.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f353e691c8a12e4f3c4d2e415dc7bbb48a9db5be56c3b85dacd4f8f7b213fa25",
+   "note": "Everything under the title is behaviour (territories, courtship, spring arrival) or voice (song, calls), and each line stays within its sentence: \"at least six times\" becomes \"six times or more\", \"may display by flapping\" keeps its \"may\", and \"of the first warblers\" becomes \"among the first\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s8",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It has two calls. One is hard, a tick; one is thin and soft, fsss.",
+   "key_sha256": "a73245f71b0bff5d1be2e7777bd9108f5caddfb89391e7ed5d5efe023aeb4f37",
+   "note": "The source says \"two calls, a […]\". The line restates this without adding anything.",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c6735e98b29c91de2690df3c50eb85547376500d5b55825ed95834d8d0490867",
+   "note": "Everything under the title is behaviour (territories, courtship, spring arrival) or voice (song, calls), and each page line stays within its source sentence, e.g. \"at least six times\" becomes \"six times or more\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s8",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "6f47f9984625501081e0336ba9e0f196fcefdc3e213b51e88b323f66c8730b21",
+   "note": "The words \"lepidopteran larvae\", \"beetles\" and \"ants\" all stand in the sentence \"including lepidopteran larvae […]\". The picture under \"beetles\" is read as \"it looks like an Egyptian scarab\" and is marked as a stand-in, which the note says.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "622aee4baddb08fd73e15ea87366686a33e650022dd0473604b6082b0f3e673a",
+   "note": "The ruling itself is not among the grounds and is taken as the owner's. The book words it rests on, \"Eastern N. Am.\", stand in the Coues text.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "For the book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole, which is more land than the book means: it has the bird north to the Fur Countries and west to the Plains. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "72c33fb42af71eb2c7c1993c3f052570096c5e3c2813582368388748447bc655",
+   "note": "The book has \"Eastern N. Am.; N. to the Fur Countries; W. to the Plains\", so filling Canada and the main United States whole is more than it means. The map's own text lists \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book names “N. to the Fur Countries; W. to the Plains”, and the map does not draw it: directions and limits (“N. to”, “W. to”), and no area of the map’s set has either name.",
+   "key_sha256": "c3dead1d023bc6688766343cdaa74d7a65fcebd20c0b88b266f9ad5ab7fc387b",
+   "note": "The book has \"N. to the Fur Countries; W. to the Plains\". These are a limit and a direction, which the rule does not fill.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book names “accidental in California”, and the map does not draw it: the book says it came there by accident, not that it lives there.",
+   "key_sha256": "c54399a23bca45507df5c0d4774537d2b94cfb3a0a74b256cf042cb207f1277a",
+   "note": "The book has \"accidental in California (Pasadena, Auk, 1896, p. 260)\". \"Accidental\" marks a straggler, not a place where the bird lives.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book names “winters from the southern border southward to the West Indies, Central America, and northern South America”, and the map does not draw it: limits (“from … southward to”): the book says between which ends the bird winters, not that it fills those lands.",
+   "key_sha256": "3b99c835aa9d9ec6084abfc67ff49bec5a3c7fd57900da707266319a7672c0c6",
+   "note": "The book has \"winters from the southern border southward to the West Indies, Central America, and northern South America\". This is a from–to span, and the map lists it as not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled from a book of 1903, as “Lives”, each whole: more land than the first line below gives the bird for breeding. The winter lands are filled for one sentence of Wikipedia’s: “Central America” as the seven countries from Belize and Guatemala to Panama, without Mexico, and “the West Indies” as the islands of the Caribbean. South America, in the second line, is not drawn.",
+   "key_sha256": "84a6cf3703b3457b80d9d0d27e9b92cfb0d81e0e6761fa24b305c3a5df385c70",
+   "note": "Wikipedia gives breeding as \"northern and eastern […]\", from the Northwest Territories and Newfoundland to Texas and North Carolina, which is less than all of Canada and the US. The winter fill from \"Central America, the […]\" matches the map's seven countries and the Caribbean, and \"northern South […]\" is not drawn.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "06a3f8ff1cc149d86e954d23846e39318946fa4af9aabf9939ca593d146e9f65",
+   "note": "Judged by the ruling, which fills Canada whole for \"Eastern N. Am.\"; the book says the bird is found there and \"breeds throughout most of its range\", which fits \"Lives\". The book means only the eastern part of Canada (\"W. to the Plains\"), which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mniotilta varia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "80c79d5f978452794da76eaa25819e859a0e93b1f99199ea6281455d886d2455",
+   "note": "Judged by the ruling, which fills the main United States whole for \"Eastern N. Am.\"; the book places the bird there, which fits \"Lives\". The book means only the east, west to the Plains, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  }
+ ]
+}

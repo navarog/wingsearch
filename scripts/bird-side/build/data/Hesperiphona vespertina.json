@@ -1,0 +1,574 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Hesperiphona vespertina",
+ "common": "Evening Grosbeak",
+ "card": {
+  "id": 478,
+  "common": "Evening Grosbeak",
+  "set": "promoCA",
+  "points": 7.0,
+  "wingspan_cm": 33,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Despite the eastward expansion of its range, this saffron-colored finch remains vulnerable",
+  "power": "All players draw 1 new bonus card. You draw 1 additional new bonus card.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 432,
+   "page": "376",
+   "lines": [
+    [
+     432,
+     34
+    ],
+    [
+     432,
+     34
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 432,
+     "page": "376",
+     "text_layer": "H. vesperti'na. (Lat. vespertina, of Hespa-us. Fig. 23(1) Evening Grosbeak.",
+     "text": "H. vesperti'na. (Lat. vespertina, of Hesperus. Fig. 236.) Evening Grosbeak.",
+     "differences": [
+      {
+       "text_layer": "Hespa-us",
+       "scan": "Hesperus"
+      },
+      {
+       "text_layer": "Fig. 23(1)",
+       "scan": "Fig. 236.)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "H. vespertina, “Evening Grosbeak”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n429/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "vesperti'na (straight upright apostrophe as stress mark)",
+        "picture_has": "vesperti′na (slanting stress mark, a prime-like stroke after the syllable)",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark stands at the same place as in the words; only its form differs (print: slanting stroke like a prime; words: straight apostrophe). In 'Hesperus' the second e is a heavy, blotted letter (looks like a thick e); it cannot be read for certain but nothing else fits. Everything else agrees, 'Fig. 236.' included. The English name is set in capitals and small capitals (large E, G), which agrees with the capitals of the words.",
+      "words": "H. vesperti'na. (Lat. vespertina, of Hesperus. Fig. 236.) Evening Grosbeak.",
+      "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 433,
+   "page": "377",
+   "lines": [
+    [
+     433,
+     4
+    ],
+    [
+     433,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 433,
+     "page": "377",
+     "text_layer": "Western U. S., northerly, and adjoining British Provinces, N. to the region of the Saskatchewan, E. regularly to Lake Superior, irregularly to Kansas, Kentucky, Ohio, Outario, Quebec, New York, Pa., and New England; common in its ordinary range, but somewhat irregularly distributed, especially during its migrations, when it may appear unexpectedly in large roving flocks.",
+     "text": "Western U. S., northerly, and adjoining British Provinces, N. to the region of the Saskatchewan, E. regularly to Lake Superior, irregularly to Kansas, Kentucky, Ohio, Ontario, Quebec, New York, Pa., and New England; common in its ordinary range, but somewhat irregularly distributed, especially during its migrations, when it may appear unexpectedly in large roving flocks.",
+     "differences": [
+      {
+       "text_layer": "Outario",
+       "scan": "Ontario"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n430/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n430/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 433,
+   "page": "377",
+   "lines": [
+    [
+     433,
+     8
+    ],
+    [
+     433,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 433,
+     "page": "377",
+     "text_layer": "In some places it is known as \"sugar-bird,'' from its fondness for the maple (Acer saccharinum).",
+     "text": "In some places it is known as “sugar-bird,” from its fondness for the maple (Acer saccharinum).",
+     "differences": [
+      {
+       "text_layer": "\"sugar-bird,''",
+       "scan": "“sugar-bird,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n430/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n430/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 433,
+   "page": "377",
+   "lines": [
+    [
+     433,
+     11
+    ],
+    [
+     433,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 433,
+     "page": "377",
+     "text_layer": "The nest and eggs remained unknown till those of its western variety were discovered in Yolo Co., Cala., May 10, 1886,",
+     "text": "The nest and eggs remained unknown till those of its western variety were discovered in Yolo Co., Cala., May 10, 1886,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n430/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n430/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 433,
+   "page": "377",
+   "lines": [
+    [
+     433,
+     14
+    ],
+    [
+     433,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 433,
+     "page": "377",
+     "text_layer": "This nest was in a pine tree at a height of 35 feet, in the fork of a limb, substantially built with a foundation of twigs upon which was a neat superstructure of fine rootlets; it contained 4 eggs, averaging 0.92 X 0.G4, light bluish-green, spotted and blotched irregularly with dark brown and black.",
+     "text": "This nest was in a pine tree at a height of 35 feet, in the fork of a limb, substantially built with a foundation of twigs upon which was a neat superstructure of fine rootlets; it contained 4 eggs, averaging 0.92 × 0.64, light bluish-green, spotted and blotched irregularly with dark brown and black.",
+     "differences": [
+      {
+       "text_layer": "0.92 X 0.G4",
+       "scan": "0.92 × 0.64"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n430/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n430/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "male",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 432,
+   "page": "376",
+   "lines": [
+    [
+     432,
+     34
+    ],
+    [
+     432,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 432,
+     "page": "376",
+     "text_layer": "Adult $: General color sordid yellow, overlaid with a sooty-olive shade, deepest on fore parts, quite black on crown, clearest below behind.",
+     "text": "Adult ♂: General color sordid yellow, overlaid with a sooty-olive shade, deepest on fore parts, quite black on crown, clearest below behind.",
+     "differences": [
+      {
+       "text_layer": "$:",
+       "scan": "♂:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 432,
+   "page": "376",
+   "lines": [
+    [
+     432,
+     39
+    ],
+    [
+     432,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 432,
+     "page": "376",
+     "text_layer": "Length 7.50- 8.50",
+     "text": "Length 7.50–8.50",
+     "differences": [
+      {
+       "text_layer": "7.50- 8.50",
+       "scan": "7.50–8.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n429/mode/1up"
+   ],
+   "label": "Length",
+   "value": "7.50–8.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.1–21.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sun",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 432,
+   "page": "376",
+   "lines": [
+    [
+     432,
+     48
+    ],
+    [
+     432,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 432,
+     "page": "376",
+     "text_layer": "In full plumage this is a bird of distinguished appearance, whose very name suggests the far-away land of the dipping sun, and the tuneful romance which the wild bird throws around the fading light of day;",
+     "text": "In full plumage this is a bird of distinguished appearance, whose very name suggests the far-away land of the dipping sun, and the tuneful romance which the wild bird throws around the fading light of day;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1896",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 433,
+   "page": "377",
+   "lines": [
+    [
+     433,
+     13
+    ],
+    [
+     433,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 433,
+     "page": "377",
+     "text_layer": "Another nest with eggs, taken June 18, 1896, in El Dorado Co., Cala., is figured in colors in the Nidologist for Sept. 1896.",
+     "text": "Another nest with eggs, taken June 18, 1896, in El Dorado Co., Cala., is figured in colors in the Nidologist for Sept. 1896.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n430/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n430/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "name1",
+     "nest1",
+     "size3",
+     "male",
+     "len",
+     "sun",
+     "nest1896"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 433,
+   "parts": [
+    [
+     "Club, iv, Apr.",
+     "various localities."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 433,
+   "parts": [
+    [
+     "As noted in the",
+     "frontlet narrow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 433,
+   "parts": [
+    [
+     "This was the",
+     "to Orizaba."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 433,
+   "parts": [
+    [
+     "The alleged distinction",
+     "most parts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 433,
+   "parts": [
+    [
+     "N. A. B. i, 1874,",
+     "montanus, A. 0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 432,
+   "parts": [
+    [
+     "Bill greenish-yellow; iris",
+     "dark brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 432,
+   "parts": [
+    [
+     "Young of both",
+     "or horn-color."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 433,
+   "parts": [
+    [
+     "Another nest with",
+     "Sept. 1896."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 432,
+   "parts": [
+    [
+     "Length 7.50- 8.50;",
+     "$ wanting."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "name1",
+  "nest1",
+  "size3",
+  "male",
+  "len",
+  "sun",
+  "nest1896"
+ ]
+}

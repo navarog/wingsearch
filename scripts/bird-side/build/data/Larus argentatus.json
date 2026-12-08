@@ -1,0 +1,690 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Larus argentatus",
+ "common": "European Herring Gull",
+ "card": {
+  "id": 512,
+  "common": "European Herring Gull",
+  "set": "promoEurope",
+  "points": 3.0,
+  "wingspan_cm": 140,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "Garbage accounts for up to half of this bird's diet.",
+  "power": "Tuck 1 [card] from your hand behind this bird to draw 1 [card] from the top of the discard pile.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 1013,
+   "page": "673",
+   "lines": [
+    [
+     1013,
+     2
+    ],
+    [
+     1013,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 1013,
+     "page": "673",
+     "text_layer": "THE HERRING-GULL. Larus argentatus, J- F. Gmelin. THE YELLOWT.EGGED HERRING-GULL. Larus cachinnans, Pallas.",
+     "text": "THE HERRING-GULL. Larus argentátus, J. F. Gmelin. THE YELLOW-LEGGED HERRING-GULL. Larus cachínnans, Pallas.",
+     "differences": [
+      {
+       "text_layer": "argentatus, J- F. Gmelin",
+       "scan": "argentátus, J. F. Gmelin"
+      },
+      {
+       "text_layer": "YELLOWT.EGGED",
+       "scan": "YELLOW-LEGGED"
+      },
+      {
+       "text_layer": "Larus cachinnans",
+       "scan": "Larus cachínnans"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Herring-Gull”, Larus argentatus, J. F. Gmelin, set under one heading with “The Yellow-legged Herring-Gull”, Larus cachinnans, Pallas; the words quoted are those the account says of the Herring-Gull",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1013,
+   "page": "673",
+   "lines": [
+    [
+     1013,
+     6
+    ],
+    [
+     1013,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1013,
+     "page": "673",
+     "text_layer": "The Herring-Gull is the most widely distributed member of its family on the coasts of the British Islands, breeding wherever precipitous rocks or isolated 'stacks' afford a suitable refuge, while ii is almost the only Gull that nests on the chalk-cliffs of the Channel.",
+     "text": "The Herring-Gull is the most widely distributed member of its family on the coasts of the British Islands, breeding wherever precipitous rocks or isolated ‘stacks’ afford a suitable refuge, while it is almost the only Gull that nests on the chalk-cliffs of the Channel.",
+     "differences": [
+      {
+       "text_layer": "'stacks'",
+       "scan": "‘stacks’"
+      },
+      {
+       "text_layer": "while ii is",
+       "scan": "while it is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1013,
+   "page": "673",
+   "lines": [
+    [
+     1013,
+     10
+    ],
+    [
+     1013,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1013,
+     "page": "673",
+     "text_layer": "Occasionally it resorts to low marshy ground, and colonies may be found on islets in lochs in some parts of Scotland, though such situations are usually left to the Black-backed and Common Gulls.",
+     "text": "Occasionally it resorts to low marshy ground, and colonies may be found on islets in lochs in some parts of Scotland, though such situations are usually left to the Black-backed and Common Gulls.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1013,
+   "page": "673",
+   "lines": [
+    [
+     1013,
+     14
+    ],
+    [
+     1013,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1013,
+     "page": "673",
+     "text_layer": "It is abundant on the coasts of Scandinavia and the Baltic, and immense numbers nest on some of the low Frisian Islands, especially on Sylt, where from 40,000- 50,000 eggs are taken for eating in a season.",
+     "text": "It is abundant on the coasts of Scandinavia and the Baltic, and immense numbers nest on some of the low Frisian Islands, especially on Sylt, where from 40,000–50,000 eggs are taken for eating in a season.",
+     "differences": [
+      {
+       "text_layer": "40,000- 50,000",
+       "scan": "40,000–50,000"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1013,
+   "page": "673",
+   "lines": [
+    [
+     1013,
+     17
+    ],
+    [
+     1013,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1013,
+     "page": "673",
+     "text_layer": "Southward it ranges down the western sea-board of Europe, stretching out to the Azores.",
+     "text": "Southward it ranges down the western sea-board of Europe, stretching out to the Azores.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1014,
+   "page": "674",
+   "lines": [
+    [
+     1014,
+     3
+    ],
+    [
+     1014,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1014,
+     "page": "674",
+     "text_layer": "The eggs, often laid by the first week in May, and up to 3 in number, are usually olive-brow'n, blotched and spotted with dark umber, but the ground-colour is not rarely green, pale blue, or reddish-buff: measurements 2*9 by i'95 in.",
+     "text": "The eggs, often laid by the first week in May, and up to 3 in number, are usually olive-brown, blotched and spotted with dark umber, but the ground-colour is not rarely green, pale blue, or reddish-buff: measurements 2·9 by 1·95 in.",
+     "differences": [
+      {
+       "text_layer": "olive-brow'n",
+       "scan": "olive-brown"
+      },
+      {
+       "text_layer": "2*9 by i'95 in",
+       "scan": "2·9 by 1·95 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1013/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1013/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1014,
+   "page": "674",
+   "lines": [
+    [
+     1014,
+     6
+    ],
+    [
+     1014,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1014,
+     "page": "674",
+     "text_layer": "This species may sometimes be seen inland, searching for worms, slugs, grubs &c., and newly-sown grain; but its principal food is obtained along the shore or on the sea, and its trivial name is supposed to be owing to its habit of following shoals of herring-fry.",
+     "text": "This species may sometimes be seen inland, searching for worms, slugs, grubs &c., and newly-sown grain; but its principal food is obtained along the shore or on the sea, and its trivial name is supposed to be owing to its habit of following shoals of herring-fry.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1013/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1013/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1014,
+   "page": "674",
+   "lines": [
+    [
+     1014,
+     10
+    ],
+    [
+     1014,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1014,
+     "page": "674",
+     "text_layer": "Like other large (lulls, it is a great rol)ber of eggs, and it has largely contributed to the decrease of the (iannets on Lundy Island.",
+     "text": "Like other large Gulls, it is a great robber of eggs, and it has largely contributed to the decrease of the Gannets on Lundy Island.",
+     "differences": [
+      {
+       "text_layer": "(lulls",
+       "scan": "Gulls"
+      },
+      {
+       "text_layer": "rol)ber",
+       "scan": "robber"
+      },
+      {
+       "text_layer": "(iannets",
+       "scan": "Gannets"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1013/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1013/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 1014,
+   "page": "674",
+   "lines": [
+    [
+     1014,
+     19
+    ],
+    [
+     1014,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1014,
+     "page": "674",
+     "text_layer": "Length 24 in.",
+     "text": "Length 24 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1013/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1013/mode/1up"
+   ],
+   "label": "Length",
+   "value": "24",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "61.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "america",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1013,
+   "page": "673",
+   "lines": [
+    [
+     1013,
+     19
+    ],
+    [
+     1013,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1013,
+     "page": "673",
+     "text_layer": "In America it has been found on the coasts and inland waters, from the Parry Islands (lat. 75 N.) down to about 40'^ (breeding), and in winter to 20^ N.",
+     "text": "In America it has been found on the coasts and inland waters, from the Parry Islands (lat. 75° N.) down to about 40° (breeding), and in winter to 20° N.",
+     "differences": [
+      {
+       "text_layer": "75 N.",
+       "scan": "75° N."
+      },
+      {
+       "text_layer": "40'^",
+       "scan": "40°"
+      },
+      {
+       "text_layer": "20^ N.",
+       "scan": "20° N."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nestform",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1013,
+   "page": "673",
+   "lines": [
+    [
+     1013,
+     22
+    ],
+    [
+     1014,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1013,
+     "page": "673",
+     "text_layer": "The nest, formed of herbage, is usually on the ledges of cliffs,",
+     "text": "The nest, formed of herbage, is usually on the ledges of cliffs,",
+     "differences": []
+    },
+    {
+     "leaf": 1014,
+     "page": "674",
+     "text_layer": "but may be on flat ground, or even on trees, as in some parts of North America, where the bird has been plundered by fishermen.",
+     "text": "but may be on flat ground, or even on trees, as in some parts of North America, where the bird has been plundered by fishermen.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1012/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n1013/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "habitat1",
+     "nest2",
+     "range1",
+     "nest4",
+     "food1",
+     "nest5",
+     "number1",
+     "america",
+     "nestform"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 1014,
+   "parts": [
+    [
+     "The adult male",
+     "feet flesh-coloured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 1014,
+   "parts": [
+    [
+     "Length 24 in.,",
+     "claw 2\"6 in."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 1014,
+   "parts": [
+    "Li winter the head and neck are streaked with grey."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 1014,
+   "parts": [
+    [
+     "An example of",
+     "p. 572)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 1014,
+   "parts": [
+    [
+     "This species frequents",
+     "of Bengal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 1014,
+   "parts": [
+    [
+     "In nidification and",
+     "L. argentatiis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 1014,
+   "parts": [
+    [
+     "Length 23 in.,",
+     "2-65 in."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 1014,
+   "parts": [
+    "Length 23 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 1014,
+   "parts": [
+    [
+     "The young are like",
+     "year {cf."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 1013,
+   "parts": [
+    [
+     "In America it",
+     "of cliffs,"
+    ],
+    {
+     "leaf": 1014,
+     "p": [
+      "but may be on",
+      "by fishermen."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "habitat1",
+  "nest2",
+  "range1",
+  "nest4",
+  "food1",
+  "nest5",
+  "number1",
+  "america",
+  "nestform"
+ ]
+}

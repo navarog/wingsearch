@@ -1,0 +1,106 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Both lines in capitals as given; the second line stands in round brackets with the full stop inside.",
+   "words": "EUDYNAMIS TAITENSIS. (LONG-TAILED CUCKOO.)"
+  },
+  "native-1": {
+   "same": true,
+   "words": "Native names."
+  },
+  "native-2": {
+   "same": true,
+   "words": "Koekoea, Kawekawea, and Koheperoa."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Small, low-resolution cut-out. All decimal points (16·5, 7·5, 9·75, 1·4, 1·5, 1·4, 1·25) stand raised in the print, as given; every figure reads as given.",
+   "words": "Total length 16·5 inches; extent of wings 21; wing, from flexure, 7·5; tail 9·75; bill along the ridge 1, along the edge of lower mandible 1·4; tarsus 1·5; longer fore toe and claw 1·4, longer hind toe and claw 1·25."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Small, low-resolution cut-out; the point in 16·5 stands raised.",
+   "words": "Total length 16·5 inches"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "Small, low-resolution cut-out; the point in 16·5 stands raised.",
+   "words": "Total length 16·5 inches; extent of wings 21"
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Print has the long dash after 'Plate', as given.",
+   "words": "The Long-tailed Cuckoo, which is a native of the warm islands of the South Pacific, visits our country in the summer and breeds with us; but the task of rearing its young is entrusted to the Grey Warbler (Gerygone flaviventris), figured in our Plate—a species that performs the same friendly office for the Shining Cuckoo (Chrysococcyx lucidus), another summer visitant."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Drs. Finsch and Hartlaub, in their valuable work on the Birds of Central Polynesia, record the occurrence of this species in Samoa, as well as in the Friendly, the Society, the Marquesas, and the Fiji groups of islands; but although it migrates to New Zealand, there is no mention of its occurrence in any part of Australia or Tasmania."
+  },
+  "arrive-1": {
+   "same": true,
+   "words": "It begins to arrive about the second week in October, but is not numerous till the following month, when the pairing commences."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In the southern portion of the North Island, and throughout the wooded parts of the South Island, it is comparatively common."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "It is seminocturnal in its habits, and its long, shrill cry at night is generally the first intimation we get that it has arrived in the land."
+  },
+  "plentiful-1": {
+   "same": true,
+   "note": "'Decem-/ber' is divided at a line end; one word.",
+   "words": "It appears to be most plentiful in November and December, becoming scarcer in January and disappearing altogether by the end of February."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "In the early dawn and during the cool hours of the morning, the Long-tailed Cuckoo resorts to the low underwood and brushes; but although its cry may be frequently heard, it is not easy to find the bird, inasmuch as the sound, though produced within a few yards of the listener, has the effect on the ear of one coming from a remote distance. This species, in fact, appears, like some others of the same family, to be endowed with a sort of natural ventriloquism, and its apparently far-off cry is often very deceptive."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "While searching for his food the Koheperoa moves about with much activity; but as soon as the sun is up he betakes himself to the top branches of a kahikatea or other lofty tree, where he remains closely concealed till sunset."
+  },
+  "note-1": {
+   "same": true,
+   "words": "He continues to utter, at intervals of ten or fifteen minutes, his prolonged shrill note (quite distinct from all other sounds of the forest, and very pleasant to hear) till about noon, when he remains perfectly silent for two hours or more."
+  },
+  "night-1": {
+   "same": true,
+   "words": "During the quiet summer nights, too, his note may be heard at intervals till break of day."
+  },
+  "food4-1": {
+   "same": true,
+   "words": "Lizards and large insects form its principal diet; but it also plunders the nests of other birds, devouring alike the eggs and young."
+  },
+  "food5-1": {
+   "same": true,
+   "note": "The apostrophe in 'Cuckoo’s' is curly in the print, as given.",
+   "words": "From the stomach of one which I shot in December 1856, I took the body of a young bird (apparently a Piopio), partly fledged and only slightly mutilated, showing the enormous capacity of the Cuckoo’s throat."
+  },
+  "insects-1": {
+   "same": true,
+   "note": "Not certain: the ligature ending the italic words 'Deinacridæ' and 'Phasmidæ' looks like 'œ' at this size (round left half); in this italic type æ and œ are nearly alike and the cut-out is too small to tell them apart for certain. All else agrees. 'speci-/mens' is divided at a line end; one word.",
+   "words": "The large nocturnal beetle (Prionoplus reticularis), the various species of Deinacridæ and Phasmidæ, the Kekereru or fetid bug, the large bush Cicada, and different kinds of spiders and caterpillars, all contribute to the support of this bird; for I have found their remains in abundance in the stomachs of specimens I have dissected."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "As already stated, it is accustomed to rob the nests of other birds; and whether from this or some other cause, it is an object of constant persecution to the Tui or Parson bird."
+  },
+  "chase-1": {
+   "same": true,
+   "words": "The instant one of these birds shows itself, the Tui commences its pursuit, chasing it from tree to tree, and fairly driving it out of the woods."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Very little is at present known of the breeding-habits of this species."
+  },
+  "voice8-1": {
+   "same": true,
+   "note": "'per-/forms' is divided at a line end; one word. A comma follows 'Warbler' in the print (after the last word given).",
+   "words": "My own belief is, that it performs itself the duty of incubation, and then abandons its young to the Grey Warbler"
+  }
+ }
+}

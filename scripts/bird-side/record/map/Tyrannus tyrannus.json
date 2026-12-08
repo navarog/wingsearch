@@ -2,11 +2,19 @@
  "bird": "Tyrannus tyrannus",
  "fills": [
   {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Temperate N. Am., but chiefly U. S.",
+   "fact": "map1",
+   "why": "the book says “breeds throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
    "area": "su-USB",
    "kind": "breeds",
-   "words": "chiefly U. S.",
+   "words": "Temperate N. Am., but chiefly U. S.",
    "fact": "map1",
-   "why": "“breeds throughout its range”",
+   "why": "the book says “breeds throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
    "why_fact": "map1w"
   },
   {
@@ -88,11 +96,6 @@
   }
  ],
  "not_drawn": [
-  {
-   "words": "Temperate N. Am.",
-   "why": "a part of a continent, told by its climate; no area of the map’s set has that name",
-   "fact": "nd1"
-  },
   {
    "words": "to Rocky Mts.",
    "why": "a limit (“to”), and a range of mountains",

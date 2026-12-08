@@ -1,0 +1,80 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line is set in full capitals, THE GREY WAGTAIL. with its full stop. Second line is set in capitals and small capitals (MOTACILLA MELANÓPE) as type style, with an acute accent over the O, then a comma and Pallas. in roman with a full stop.",
+   "words": "THE GREY WAGTAIL. Motacilla melanópe, Pallas."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Six lines; the words end at 'in winter.' on the last line, the rest of that line was not compared. Semicolon after 'hills' stands with a space before it.",
+   "words": "This beautiful species, easily recognizable by the yellow tints of its under parts and its exceptionally long tail, is resident, or partially migratory, throughout those portions of the British Islands where streams are found in the vicinity of mountains, or even hills; but to the flat country and the sea-coast it is chiefly a visitor on migration and in winter."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Seven lines; semicolons after 'Moscow' and 'common'; the words end at 'the Azores.', the words after it were not compared.",
+   "words": "On the Continent the Grey Wagtail barely reaches the extreme south of Sweden, and is very rare in Northern Germany, while in Russia it is hardly found beyond the latitude of Moscow; but in the mountainous and even rolling ground of the central and southern parts of Europe it is fairly common; breeding down to the basin of the Mediterranean, where it is a resident, as it is also in the Canaries, Madeira and the Azores."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "One line; 'Eastward, it is' stands at the end of the line with a comma after 'Eastward'.",
+   "words": "Eastward, it is"
+  },
+  "range2-2": {
+   "same": true,
+   "note": "Four lines; '67°' with degree sign, 'N. lat.)' with both full stops, 'Indo-Malayan' and 'Somali-land' hyphened inside the line, semicolon after 'Japan'.",
+   "words": "found in summer across Asia (south of about 67° N. lat.) to Persia, Turkestan, the Himalayas, Northern China and Japan; wintering as far south as the Indo-Malayan islands, and down to Somali-land in Africa."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Three lines; the words end at 'the rocks.', the words after it were not compared.",
+   "words": "The nest is placed usually near a stream, in some rugged portion of a bank, occasionally among the stems of a shrub, frequently in a rough stone wall or some crevice of the rocks."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Three lines; the words begin at 'In the Pyrenees,' on the first line and end at 'Lourdes.'.",
+   "words": "In the Pyrenees, where the Grey Wagtail is very abundant, I observed a nest behind a pair of votive crutches at the entrance to the grotto at Lourdes."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "Two lines; the words end at 'a lining.', the words after it were not compared.",
+   "words": "The materials employed are moss, soft grass and fine roots, with abundance of hair for a lining."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "Four lines; figure 5, hyphens in 'greyish-white', 'clay-colour', 'hair-streaks', a colon after 'end', and raised points before 75 and before 55 with no figure in front of them. The two raised points are small marks high beside the figures; they read as raised points, not full stops.",
+   "words": "The eggs, usually 5 in number, are greyish-white, mottled with pale clay-colour, and sometimes marked with a few black hair-streaks at the larger end: measurements ·75 by ·55 in."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "Three lines; semicolons after 'season' and 'April'; the words end at 'incubation.'.",
+   "words": "Two broods are occasionally reared in the season; the first eggs being laid in April; and the male takes his share in the task of incubation."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Five lines; semicolon after 'crustaceans', commas after 'insects', 'Landes', 'corridors', 'familiarity'; the words end at 'of flies.'.",
+   "words": "The food consists of aquatic and other insects, small molluscs and crustaceans; and at the baths of Dax in the Landes, a pair of birds which frequented the courtyard of the hotel used to enter the open windows of the thronged corridors, with the utmost familiarity, in search of flies."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Two lines; 'call-note' hyphened inside the line; 'zis zi' is in italics, two words without hyphen or comma, followed by a full stop.",
+   "words": "The call-note is a sharply uttered zis zi."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "Three lines; the words begin at 'In its constant' and end at 'streams.'.",
+   "words": "In its constant and rapid movements this species resembles its allies, but it is decidedly more addicted to perching on trees by the side of streams."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Two lines; '7 to 7·5 in.,' with a raised point, a full stop and a comma; semicolon after 'variable'; '3·3 in.' with a raised point and a full stop.",
+   "words": "Length from 7 to 7·5 in., depending upon the length of the tail, which is variable; wing 3·3 in."
+  },
+  "wing-1": {
+   "same": true,
+   "note": "One line; 'wing 3·3 in.' with a raised point between the figures and a full stop after 'in'.",
+   "words": "wing 3·3 in."
+  }
+ }
+}

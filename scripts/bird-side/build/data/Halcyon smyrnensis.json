@@ -1,0 +1,646 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Halcyon smyrnensis",
+ "common": "White-Throated Kingfisher",
+ "card": {
+  "id": 444,
+  "common": "White-Throated Kingfisher",
+  "set": "asia",
+  "points": 3.0,
+  "wingspan_cm": 42,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This species hunts not only fish but also invertebrates, snakes, and other small animals.",
+  "power": "Choose any 1 [die]. Roll it up to 3 times. Each time, if you roll a [invertebrate], [fish], or [rodent], cache 1 here. If not, stop and return all food cached here this turn.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 145,
+   "page": "132",
+   "lines": [
+    [
+     145,
+     2
+    ],
+    [
+     145,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "132",
+     "text_layer": "1044. Halcyon smyrnensis. The White-breasted Kingfisher.",
+     "text": "1044. Halcyon smyrnensis. The White-breasted Kingfisher.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Halcyon smyrnensis, “The White-breasted Kingfisher”: the card's bird",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "col",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 145,
+   "page": "132",
+   "lines": [
+    [
+     145,
+     20
+    ],
+    [
+     145,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "132",
+     "text_layer": "Coloration. Gain, throat, and middle of breast white, all the rest of head, neck, and lower plumage deep chestnut or chocolatebrown",
+     "text": "Coloration. Chin, throat, and middle of breast white, all the rest of head, neck, and lower plumage deep chestnut or chocolate-brown",
+     "differences": [
+      {
+       "text_layer": "Gain",
+       "scan": "Chin"
+      },
+      {
+       "text_layer": "chocolatebrown",
+       "scan": "chocolate-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bill",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 145,
+   "page": "132",
+   "lines": [
+    [
+     145,
+     30
+    ],
+    [
+     145,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "132",
+     "text_layer": "Bill dark red, the margins brownish; iris brown; legs coralred {Oates).",
+     "text": "Bill dark red, the margins brownish; iris brown; legs coral-red (Oates).",
+     "differences": [
+      {
+       "text_layer": "coralred",
+       "scan": "coral-red"
+      },
+      {
+       "text_layer": "{Oates)",
+       "scan": "(Oates)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 145,
+   "page": "132",
+   "lines": [
+    [
+     145,
+     32
+    ],
+    [
+     145,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "132",
+     "text_layer": "Length about 11; tail 3*3; wing 4*7; tarsus *65: bill from gape 2 8.",
+     "text": "Length about 11; tail 3·3; wing 4·7; tarsus ·65: bill from gape 2 8.",
+     "differences": [
+      {
+       "text_layer": "3*3",
+       "scan": "3·3"
+      },
+      {
+       "text_layer": "4*7",
+       "scan": "4·7"
+      },
+      {
+       "text_layer": "*65",
+       "scan": "·65"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "dist",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 145,
+   "page": "132",
+   "lines": [
+    [
+     145,
+     39
+    ],
+    [
+     145,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "132",
+     "text_layer": "Throughout India, Burma, and Ceylon, except in the Himalayas, into which this species only penetrates up to a moderate elevation to the westward.",
+     "text": "Throughout India, Burma, and Ceylon, except in the Himalayas, into which this species only penetrates up to a moderate elevation to the westward.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 145,
+   "page": "132",
+   "lines": [
+    [
+     145,
+     43
+    ],
+    [
+     145,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "132",
+     "text_layer": "Outside of India it ranges throughout the Malay Peninsula, Cochin China, &c,, to Southern China, and westwards through Persia and Baluchistan to Asia Minor and Cyprus.",
+     "text": "Outside of India it ranges throughout the Malay Peninsula, Cochin China, &c., to Southern China, and westwards through Persia and Baluchistan to Asia Minor and Cyprus.",
+     "differences": [
+      {
+       "text_layer": "&c,,",
+       "scan": "&c.,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 145,
+   "page": "132",
+   "lines": [
+    [
+     145,
+     47
+    ],
+    [
+     145,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "132",
+     "text_layer": "This, like Alcedo ispida and Ceryle varia , is a common Indian bird, but its habits are very different from those of the other two Kingfishers, for though it occasionally, but rarely, catches fish by plunging after them, it lives chiefly on insects and small lizards, and sometimes on mice or land-crabs.",
+     "text": "This, like Alcedo ispida and Ceryle varia, is a common Indian bird, but its habits are very different from those of the other two Kingfishers, for though it occasionally, but rarely, catches fish by plunging after them, it lives chiefly on insects and small lizards, and sometimes on mice or land-crabs.",
+     "differences": [
+      {
+       "text_layer": "varia ,",
+       "scan": "varia,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n145/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 146,
+   "page": "133",
+   "lines": [
+    [
+     146,
+     2
+    ],
+    [
+     146,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 146,
+     "page": "133",
+     "text_layer": "screaming cry, almost always uttered during flight.",
+     "text": "screaming cry, almost always uttered during flight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n146/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n146/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 146,
+   "page": "133",
+   "lines": [
+    [
+     146,
+     2
+    ],
+    [
+     146,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 146,
+     "page": "133",
+     "text_layer": "It breeds trom March to July, laying 4 to 7 white rounded eggs m a chamber at the end of the usual burrow, which is generally made m the bank of a stream or tank, sometimes m a well, or on a cliff.",
+     "text": "It breeds from March to July, laying 4 to 7 white rounded eggs in a chamber at the end of the usual burrow, which is generally made in the bank of a stream or tank, sometimes in a well, or on a cliff.",
+     "differences": [
+      {
+       "text_layer": "trom",
+       "scan": "from"
+      },
+      {
+       "text_layer": "eggs m a",
+       "scan": "eggs in a"
+      },
+      {
+       "text_layer": "made m the",
+       "scan": "made in the"
+      },
+      {
+       "text_layer": "sometimes m a",
+       "scan": "sometimes in a"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n146/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n146/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 146,
+   "page": "133",
+   "lines": [
+    [
+     146,
+     6
+    ],
+    [
+     146,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 146,
+     "page": "133",
+     "text_layer": "In Cachar, however, Mr. E. C. Steuart Baker has described this bird as building a roughly constructed nest of moss amongst rocks or large stones.",
+     "text": "In Cachar, however, Mr. E. C. Steuart Baker has described this bird as building a roughly constructed nest of moss amongst rocks or large stones.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n146/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n146/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 146,
+   "page": "133",
+   "lines": [
+    [
+     146,
+     8
+    ],
+    [
+     146,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 146,
+     "page": "133",
+     "text_layer": "The eggs measure on an average 1T3 by 1*03.",
+     "text": "The eggs measure on an average 1·13 by 1·03.",
+     "differences": [
+      {
+       "text_layer": "1T3",
+       "scan": "1·13"
+      },
+      {
+       "text_layer": "1*03",
+       "scan": "1·03"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n146/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n146/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "col",
+     "bill",
+     "size1",
+     "dist",
+     "range2",
+     "food1",
+     "voice1",
+     "nest1",
+     "nest2",
+     "nest3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 145,
+   "parts": [
+    "L. S xi, p. 230; Blyth, Cat p. 47; Sharpe, Man."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 145,
+   "parts": [
+    [
+     "Ale. p. 101,",
+     "p. 44, id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 145,
+   "parts": [
+    [
+     "Cat no. 129;",
+     "Muiray, Yet t."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 145,
+   "parts": [
+    [
+     "Sind, p 110;",
+     "Sharpe, Cat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 145,
+   "parts": [
+    [
+     "B M xvn, p. 222",
+     "1866, p. 347."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 145,
+   "parts": [
+    [
+     "But similarly coloured",
+     "and Ceylon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "col",
+  "bill",
+  "size1",
+  "dist",
+  "range2",
+  "food1",
+  "voice1",
+  "nest1",
+  "nest2",
+  "nest3"
+ ]
+}

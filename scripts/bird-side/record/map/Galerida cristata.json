@@ -1,0 +1,96 @@
+{
+ "bird": "Galerida cristata",
+ "fills": [
+  {
+   "area": "SWE",
+   "kind": "all-year",
+   "words": "it is resident in small numbers as far as 60° N. lat. in Sweden and Russia",
+   "fact": "map1"
+  },
+  {
+   "area": "RUS",
+   "kind": "all-year",
+   "words": "it is resident in small numbers as far as 60° N. lat. in Sweden and Russia",
+   "fact": "map1"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "lives",
+   "words": "In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent",
+   "fact": "map2"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "lives",
+   "words": "In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent",
+   "fact": "map2"
+  },
+  {
+   "area": "BEL",
+   "kind": "lives",
+   "words": "In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent",
+   "fact": "map2"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "in the north of France it is fairly common",
+   "fact": "map3"
+  },
+  {
+   "area": "CHN",
+   "kind": "breeds",
+   "words": "north-eastern China",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IND",
+   "kind": "breeds",
+   "words": "eastern India",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "just across the Channel, for instance at Boulogne, Wimereux and Cape Gris Nez (J. H. Gurney), yet authenticated specimens have seldom been obtained, even in the south of England",
+   "why": "two towns and a cape of the coast across the Channel, which no area of the map’s set names; and of the south of England the book says only that proved specimens were seldom got: a straggler there",
+   "fact": "nd1"
+  },
+  {
+   "words": "in Central and Southern Europe it is abundant, especially on dry sandy soils, except in Corsica, Sardinia and Malta, in which it is nearly unknown",
+   "why": "Central Europe is no area of the map’s set, and its area Southern Europe holds Corsica, Sardinia and Malta, where the book says the bird is nearly unknown; an area is filled whole or not at all",
+   "fact": "nd2"
+  },
+  {
+   "words": "It is numerous in North Africa",
+   "why": "a part of a continent, told by a direction (“North”), and not a land by its own name",
+   "fact": "nd5"
+  },
+  {
+   "words": "as far south as Senegal on the west",
+   "why": "a limit (“as far south as”): the book says how far south the bird goes",
+   "fact": "nd3"
+  },
+  {
+   "words": "range eastward from Morocco to Abyssinia, Arabia, and Northern China",
+   "why": "a direction and the ends of a stretch (“eastward from … to …”), not places of their own",
+   "fact": "nd4"
+  }
+ ],
+ "not_here": [
+  {
+   "area": "SWE",
+   "words": "Sweden",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ]
+}

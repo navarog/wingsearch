@@ -1,0 +1,82 @@
+{
+ "bird": "Lanius ludovicianus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "all-year",
+   "words": "Eastern and Southern U. S.",
+   "fact": "map1",
+   "why": "“resident”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "BHS",
+   "kind": "lives",
+   "words": "known to occur in the Bahamas",
+   "fact": "map2"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "map3"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "breeds",
+   "words": "southern Ontario",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-QC",
+   "kind": "breeds",
+   "words": "Quebec",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-AB",
+   "kind": "breeds",
+   "words": "Canadian prairie provinces",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-SK",
+   "kind": "breeds",
+   "words": "Canadian prairie provinces",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-MB",
+   "kind": "breeds",
+   "words": "Canadian prairie provinces",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the S. Atlantic States",
+   "why": "a group of states told by a direction; no area of the map’s set has that name, and it lies inside the filled United States",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. to New England and W. to the Great Plains",
+   "why": "limits (“N. to”, “W. to”): the book says how far such birds reach, not that they fill those lands; and neither name is an area of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "Middle and Western N. Am.",
+   "why": "parts of a continent, told by directions; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "N. to the Saskatchewan, E. to Ohio, New York, Canada, and even New England",
+   "why": "limits (“N. to”, “E. to”): the book says how far north and east this form reaches, not that it fills those lands",
+   "fact": "nd4"
+  }
+ ]
+}

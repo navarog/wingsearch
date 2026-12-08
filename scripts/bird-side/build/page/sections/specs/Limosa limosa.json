@@ -326,7 +326,7 @@
       "area": [
        "POL",
        "DEU",
-       "DNK",
+       "su-DNK",
        "su-NLD",
        "BEL"
       ],
@@ -336,6 +336,26 @@
        "word": "nest2",
        "from": "on the Continent it breeds",
        "to": "Holland and Belgium"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "nest2",
+       "from": "on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia",
+       "to": "on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia"
+      },
+      "why": {
+       "id": "map4w",
+       "say": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+       "on": [
+        "nest2"
+       ]
       }
      },
      {
@@ -378,7 +398,7 @@
        "from": "as far north as lat. 64°–65° in Scandinavia and Russia",
        "to": "as far north as lat. 64°–65° in Scandinavia and Russia"
       },
-      "why": "a limit (“as far north as”): the book says how far north it breeds in these lands; and no area of the map’s set is called Scandinavia"
+      "why": "a limit (“as far north as”): the book says how far north it breeds in these lands. For its Scandinavia the main part of Norway and Sweden are filled all the same, each whole; Russia is filled for a sentence of Wikipedia’s"
      },
      {
       "word": {
@@ -409,7 +429,7 @@
    },
    "which": {
     "id": "which",
-    "say": "Iceland and Germany are filled whole, though the book means the south-east of Iceland and Northern Germany. The Netherlands stand for its Holland. The Færoes, Scandinavia and Silesia are not drawn, and Russia is filled for Wikipedia’s words, not the book’s: “About this map” says why.",
+    "say": "Iceland and Germany are filled whole, though the book means the south-east of Iceland and Northern Germany. The Netherlands stand for its Holland, and the main part of Norway and Sweden, each whole, for its Scandinavia, where the book has the bird breed only sparsely and up to a line of latitude. The Færoes and Silesia are not drawn, and Russia is filled for Wikipedia’s words, not the book’s: “About this map” says why.",
     "on": [
      "nest2"
     ]
@@ -467,6 +487,7 @@
     "of": [
      "map1",
      "map2",
+     "map4",
      "map3",
      "mapw1",
      "mapw2",
@@ -823,7 +844,7 @@
   "The status: Wikidata’s near threatened is of the Red List’s edition 2021.3. The article states the same status and adds the year 2006 and a fall of about a quarter in three generations: shown beside Wikidata’s. The Australian listing of 2024 is a country’s own and stands in the same line. The opening’s sentence (same status, no year) is in status_read.",
   "Britain: the 1899 book says the bird bred there no longer and was seen on passage and occasionally in winter; the article has godwits in Great Britain and Ireland the whole year, with breeding birds that leave in autumn. Both are shown: the book’s under Conservation as the book’s, the article’s under the map.",
   "The call: the article writes it out one way (shown as a marked block of Wikipedia’s words), the 1899 book another, “tŭ-ĕe-toōō”, as the proved passage has it after the reading of the scan. The two stand one after the other and are not reconciled.",
-  "The map, breeding: one sentence of the book fills Iceland and, for the Continent, Poland, Germany, Denmark, the Netherlands (main part) and Belgium. The Netherlands are taken as the main part, since the whole country in the map’s set holds islands in the Caribbean. The Færoes are left plain: “has been known to nest” was read as less than a place where it breeds. Scandinavia and Russia, which the book gives with a limit of latitude, are not filled for the book’s words: a first form filled Russia in Europe for them, and a second reader doubted that words written as a northern limit carry a fill, the more so as the same words were not drawn for Scandinavia.",
+  "The map, breeding: one sentence of the book fills Iceland and, for the Continent, Poland, Germany, Denmark, the Netherlands (main part) and Belgium. The Netherlands are taken as the main part, since the whole country in the map’s set holds islands in the Caribbean. The Færoes are left plain: “has been known to nest” was read as less than a place where it breeds. Scandinavia and Russia, which the book gives with a limit of latitude, are not filled for the book’s words: a first form filled Russia in Europe for them, and a second reader doubted that words written as a northern limit carry a fill, the more so as the same words were not drawn for Scandinavia. Second pass of 7 Dec 2026 (the three rulings of that day): the owner ruled that “Scandinavia” is drawn as Norway’s main part and Sweden, and that a land the book calls rare for the bird is filled. The two lands are filled as “Breeds” for the book’s words, which have the bird breed there sparsely and as far north as lat. 64°–65°; the fill names the ruling as its ground, and that ground is handed to the second reader. Denmark is drawn as its main part (a land of Europe is drawn as its main part where the source speaks of the bird in Europe); Bornholm, which the set has apart, is no longer filled.",
   "The map, migration: the Canaries and Madeira are filled as “Lives” for the book’s “visits” on migration. The winter quarters that the book gives by two ends (the basin of the Mediterranean, Abyssinia) and its Asian regions (Western Siberia, Turkestan, the Indian region to Ceylon) are not drawn; the continent Asia is not filled for the words “In Asia it is found in”, which head a list of parts.",
   "The map, Wikipedia’s places (six areas): the United Kingdom and Ireland as winter lands of Iceland’s birds; Senegal and Guinea-Bissau as “Lives” (the sentence has birds of western Europe fly there and does not say “winter”); Australia as a winter land of Asian birds; Russia, whole, as “Breeds”, for Russia’s far east as the end of the breeding range (clause “end”: on the map it joins Poland, which the book fills). Not added, to keep to about six areas: France and the Netherlands (named with the United Kingdom; the Netherlands are a breeding land on the book’s map), the four other lands named with Australia (Papua New Guinea, Indonesia, Taiwan, the Philippines), New Zealand and India. Not added for a hedge or as stations on the way: Spain, Portugal, Morocco, Tunisia, Algeria, Mali, Chad.",
   "The lead: the long bill and the probing are taken as what the bird is known for; the article’s first sentence has the long legs and the long bill. “Wading bird” stands for the article’s “wader” and “shorebird”.",

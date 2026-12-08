@@ -1036,6 +1036,57 @@
     "wp:lead/p3/s1",
     "wp:lead/p3/s2"
    ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "The main part of Italy, Turkey and Iran are filled whole for the book’s Northern Italy, Asia Minor and Northern Persia. No land is filled for its words on Northern Europe, where the bird breeds as far as conifers grow, nor for Morocco, Algeria and Tunisia, which it sometimes visits in winter.",
+   "key_sha256": "b8c17f21ee9aa722349aa59473e7c20f4ca04617e7760f207874eb168f51f937",
+   "note": "The map fills Italy (main part) under Breeds and Turkey and Iran under Lives for \"Northern Italy\", \"Asia Minor, Northern Persia\". It lists \"breeding-limit … coincides with that of conifer-growth\" and \"in winter sometimes visits Morocco, Algeria and Tunisia\" as named but not drawn, so the line matches both the book and the map.",
+   "rests_on": [
+    "nest3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. The winter lands of the first line below, round the Mediterranean and the Black Sea, are not drawn as such. Russia is filled whole, though the first line below has the bird nest in two separate zones.",
+   "key_sha256": "a51c23dc4f4137969ecd11e4552fcb9fc5b2fded398715f99bccaa59dd49b5a1",
+   "note": "The map's Winters fill is only England, Wales, Xizang and Taiwan, so the overwintering \"in the Mediterranean […]\" is not drawn as winter. Russia is filled whole under Lives from \"present in … Russia\", while the line below says the breeding area \"is […]\"; the note states this tension fairly.",
+   "rests_on": [
+    "nest3",
+    "voice1",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1103aa32b19f3760baf47a032f8049368825e68e3d77020a9618e3848203c765",
+   "note": "The book says \"the bird nests in some of the fir-woods of … Northern Italy as far as the vicinity of Florence\", which names Italy by a shorter name and says it nests there, matching Breeds. The book means only the north of Italy, down to about Florence, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
   }
  ]
 }

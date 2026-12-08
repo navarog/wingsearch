@@ -1,0 +1,925 @@
+{
+ "bird": "Setophaga coronata",
+ "slug": "yellow-rumped-warbler",
+ "name": "Yellow-Rumped Warbler",
+ "sources": {
+  "wikipedia": "Yellow-rumped_warbler",
+  "wikidata": "Q18390024"
+ },
+ "why": [
+  "The lead is the yellow rump: the article has it on every subspecies and behind the bird’s name and its nickname, and the writer of the 1903 book never saw a specimen without it. The four forms stand in the lead too, since the rest of the page speaks of the myrtle and Audubon’s warblers.",
+  "Where the sources give numbers they are drawn: the length against the spread wings and the small bill, and the days of building, sitting and brooding. The book has no picture of this bird, so the page opens with its lead. The map is filled from the 1903 book’s words and from two sentences of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The yellow rump",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Every subspecies of this warbler has a yellow rump, and the bird is named for it.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Birdwatchers have a nickname for the species because of that rump: “butter butt”.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book counts four yellow places on the adult male, in spring, of the bird it calls the Myrtle Bird: the rump, a patch in the middle of the crown, and the sides of the breast.",
+      "on": [
+       "look1",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its writer never saw a specimen without the yellow rump and at least a trace of the other yellow marks.",
+      "on": [
+       "look2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Four forms that are close relatives make up the species: the myrtle warbler of the east, Audubon’s warbler of the west, the black-fronted warbler of north-west Mexico and Goldman’s warbler of Guatemala.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12–15",
+        "unit": "cm",
+        "as": "12 to 15 cm",
+        "on": [
+         "wp:Description/p2/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "quote": "size2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "19–24",
+        "unit": "cm",
+        "as": "19 to 24 cm",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "9.9–17.7",
+        "unit": "g",
+        "as": "9.9 to 17.7 g",
+        "on": [
+         "wp:Description/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "other": true
+       },
+       {
+        "label": "Its bill",
+        "stat": {
+         "id": "bill",
+         "fig": "0.8–1.1",
+         "unit": "cm",
+         "as": "0.8 to 1.1 cm",
+         "on": [
+          "wp:Description/p2/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In summer, males of both forms, Audubon’s and myrtle, have a slate-blue back streaked with black, white patches on the wings, streaks on the breast, and yellow patches that stand out on the rump, the flank and the crown.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In both forms the female is duller, streaked brown in front and behind, yet her yellow rump is still easy to notice.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The throat tells the two groups apart: Audubon’s warbler has a yellow patch there, while the myrtle warbler’s throat is white. The myrtle also has a stripe at the eye, and a black patch on the cheek that stands out.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In the breeding season it generally lives where conifers grow: in areas of conifers alone, or in mixed habitats where conifer forest merges with trees such as aspen and willow.",
+      "on": [
+       "wp:Habitat_in_breeding_range/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter it often lives in open places where scattered trees or shrubs can offer it some food, bayberries or insects for example.",
+      "on": [
+       "wp:Habitat_in_non-breeding_range/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book, after it has told where the bird winters, says it is seen everywhere, but is particularly numerous in shrubbery and along hedge-rows.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_foraging/p1/s5",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_foraging/p2/s4",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet_and_foraging/p2/s5",
+        "from": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food. It also eats fruit, juniper berries for one, and most of all in winter.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Besides gleaning from leaves, as other New World warblers do, it often darts out from a perch in a short loop, like a flycatcher, to catch insects on the wing.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It has been seen taking insects from seaweed washed up on a beach, out of spiders’ webs and off heaps of manure, and skimming them off rivers and the sea.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "4–5 eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 4",
+         "to": "eggs 4"
+        }
+       }
+      },
+      {
+       "kicker": "How high nests are",
+       "stat": {
+        "id": "height",
+        "fig": "1.2–15",
+        "unit": "m",
+        "as": "1.2 to 15 m",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Building the nest",
+        "stat": {
+         "id": "build",
+         "fig": "10",
+         "unit": "days",
+         "as": "about 10 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Sitting on the eggs",
+        "other": true,
+        "stat": {
+         "id": "incub",
+         "fig": "12–13",
+         "unit": "days",
+         "as": "12 to 13 days",
+         "on": [
+          "wp:Breeding/p1/s11"
+         ]
+        }
+       },
+       {
+        "label": "Brooding the young",
+        "stat": {
+         "id": "brood",
+         "fig": "10–14",
+         "unit": "days",
+         "as": "10 to 14 days",
+         "on": [
+          "wp:Breeding/p1/s13"
+         ]
+        }
+       }
+      ],
+      "note": "When the brooding is over, the young can fledge."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It is the female that builds the nest, sometimes with material brought by the male. She makes a cup out of rootlets, grasses, twigs and pine needles, placed on a conifer’s horizontal branch.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The cup’s lining is feathers and fine hair. Sometimes it is woven in so that it curls up, over the eggs.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Before it migrates, it gains weight and lays up extra fat. It does so by taking in more energy from its food, and by choosing first the foods that give more energy.",
+      "on": [
+       "wp:Migration/p1/s5"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Description/p3/s1",
+      "from": "a trill-like song",
+      "to": "chip call note"
+     },
+     "lead_in": "Its voice, as Wikipedia writes it"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The males tend to feed at a greater height in a tree than the females.",
+      "on": [
+       "wp:Diet_and_foraging/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-AK",
+       "US-WA",
+       "US-CA",
+       "US-AZ"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "voice2",
+       "from": "Alaska; Washington; California; Arizona",
+       "to": "Alaska; Washington; California; Arizona"
+      }
+     },
+     {
+      "area": "su-USB",
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "voice2",
+       "from": "winters as far N. as New England, and thence through the U. S.",
+       "to": "winters as far N. as New England, and thence through the U. S."
+      }
+     },
+     {
+      "area": "JAM",
+      "kind": "all-year",
+      "word": {
+       "id": "map4",
+       "word": "voice2",
+       "from": "resident in Jamaica",
+       "to": "resident in Jamaica"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd0",
+       "word": "voice2",
+       "from": "N. Am., but chiefly eastern",
+       "to": "N. Am., but chiefly eastern"
+      },
+      "why": "a part of the continent, told by a direction (“chiefly eastern”); and the book names the West Indies, Mexico and Central America apart from its “N. Am.”, so the words do not stand for the whole continent"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice2",
+       "from": "to the West Indies, Mexico, and Central America",
+       "to": "to the West Indies, Mexico, and Central America"
+      },
+      "why": "a limit (“to”): the book says how far the winter range reaches, not that the bird winters all through those lands; no land is filled for these words"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "Breeds from our northern borders northward",
+       "to": "Breeds from our northern borders northward"
+      },
+      "why": "a limit and a direction (“from … northward”): the book says from where northward it breeds, and names no land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s places are those of the bird it calls the Myrtle Bird; its “N. Am.” is not drawn as a whole: the book names the West Indies, Mexico and Central America apart from it. The United States without Alaska and Hawaii is drawn as “Winters”; Washington, California and Arizona, which the book names by themselves, are drawn as “Lives”, like Alaska. New England, the book’s northern limit for the winter, is not drawn by itself.",
+    "on": [
+     "voice2",
+     "nest1",
+     "H:s"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p2/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": [
+      "MEX",
+      "sub-central-america"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "Mexico, Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States and Jamaica are filled from what a 1903 book says of the bird it calls the Myrtle Bird; Canada (“Breeds”) and Mexico and Central America (“Winters”) are marked for sentences of Wikipedia’s. Each land is filled whole. The lines below say what the map does not show: breeding inside the United States, forms that stay all year in Mexico and Guatemala, and the Caribbean as a winter land. Jamaica’s “All year” is the book’s alone.",
+    "of": [
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The bird can commonly be seen all across North America. In the breeding season the population is concentrated in the north of the continent; for the winter it migrates south, to southern North America and Central America.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The myrtle warbler’s breeding area runs from Alaska to Newfoundland, right across Canada. Southward it reaches Massachusetts and the mountains of Virginia. Audubon’s warbler breeds all through the west of North America, between British Columbia and California, and eastward as far as the Dakotas.",
+      "on": [
+       "wp:Distribution/p2/s1",
+       "wp:Distribution/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Both of these forms migrate. They spend the winter in the Caribbean, Central America, Mexico and the southern United States.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Two forms do not migrate: the black-fronted warbler, found only in Mexico, and Goldman’s warbler, found only in Guatemala’s highlands.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The myrtle and Audubon’s warblers are counted among the most abundant neotropical migrants of North America.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A 1903 book calls it, in the United States, the most abundant of all warblers during the migrations and in winter.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Studies indicate that it generally adapts when the trees of its breeding habitat are thinned, usually by selective logging. It is believed to be able to keep its breeding density as long as some mature trees are left.",
+      "on": [
+       "wp:Habitat_in_breeding_range/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When there are few insects about, the myrtle warbler eats fruit as well, wax-myrtle berries included. No other warbler is able to digest waxy material of this kind.",
+      "on": [
+       "wp:Diet_and_foraging/p2/s1",
+       "wp:Diet_and_foraging/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Being able to use these fruits lets it pass the winter farther to the north than other warblers do, at times as far up as Newfoundland.",
+      "on": [
+       "wp:Diet_and_foraging/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When they migrate, these birds tend to travel by night.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "In spring, while it migrates, the bird often finds its way and its bearings at dusk by the polarization of the light of the sky.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In Mexico, on their winter grounds, they have been seen sipping honeydew, the sweet liquid that aphids give off.",
+      "on": [
+       "wp:Diet_and_foraging/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described the bird in 1766 under the name Motacilla coronata. Coronata is from the Latin coronatus, which means “crowned”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book explains coronata as Latin for crowned, and gives the bird three English names: Yellow-rumped Warbler, Yellow-crowned Warbler and Myrtle Bird. Its account is of that Myrtle Bird, whose throat is white, and not of Audubon’s Warbler, which the book treats apart.",
+      "on": [
+       "H:s",
+       "audu"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus today is Setophaga, a name that joins Ancient Greek words meaning “moth” and “-eating”.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Is it one species or several? By a choice of the American Ornithological Society, the forms have been one species since 1973. The World Bird List of the IOC has three species instead: Goldman’s, Audubon’s and the myrtle warbler. How to class the bird is still debated.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s3",
+       "wp:Taxonomy/p3/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Among myrtle warblers in the breeding season the adult male has a gray back with dark streaks and black cheeks; the female’s back is brown, her cheeks brown or gray.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page ran long; the look keeps to what the two main forms share and to the throat that tells them apart"
+  },
+  {
+   "say": "Goldman’s warbler looks like Audubon’s but is darker, and its yellow throat has a white lower edge.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "a detail of one form that lives in Guatemala alone"
+  },
+  {
+   "say": "Averages: the weight lies from 11 g to 14 g; another sentence gives 12.5 g and a length of 14 cm.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p1/s1"
+   ],
+   "why": "the spans stand on the face, and the averages lie inside them"
+  },
+  {
+   "say": "The wing chord, the tail and the tarsus are measured in the article too.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "the ruler keeps to the length, the spread wings and the bill"
+  },
+  {
+   "say": "Among the warblers of its genus it is middling to large, and it can be heavier than most North American ones; the blackpoll warbler is a little larger.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ],
+   "why": "a comparison with birds the page does not show"
+  },
+  {
+   "say": "In the western United States many of its breeding places are in mountains; where conifers grow it can also live down at sea level.",
+   "on": [
+    "wp:Habitat_in_breeding_range/p1/s1"
+   ],
+   "why": "the page ran long; the breeding line keeps to the conifers"
+  },
+  {
+   "say": "Its open winter places may be farmland, housing areas, shrubland and secondary forest, and open forests too: pine woods, mangroves, even coffee plantations.",
+   "on": [
+    "wp:Habitat_in_non-breeding_range/p1/s2"
+   ],
+   "why": "the page ran long; the winter line says open places that have shrubs, or trees here and there"
+  },
+  {
+   "say": "On migration it uses more kinds of habitat; now and then it is found in deserts in the south-west of the United States.",
+   "on": [
+    "wp:Habitat_in_non-breeding_range/p1/s3"
+   ],
+   "why": "the end of that sentence is hard to follow; left out rather than guessed at"
+  },
+  {
+   "say": "Common foods: larvae, beetles of leaf and bark, weevils, ants, aphids, gnats, grasshoppers, spiders and more.",
+   "on": [
+    "wp:Diet_and_foraging/p1/s5"
+   ],
+   "why": "a long list; caterpillars, the first of it, stand under a food picture"
+  },
+  {
+   "say": "During outbreaks it eats spruce budworm, a serious pest of forests.",
+   "on": [
+    "wp:Diet_and_foraging/p1/s6"
+   ],
+   "why": "the page stood at 60 statements"
+  },
+  {
+   "say": "Fruits it commonly eats may include grapes, dogwood, Virginia creeper, greenbrier, poison oak and poison ivy.",
+   "on": [
+    "wp:Diet_and_foraging/p2/s4"
+   ],
+   "why": "the page ran long; berries stand under a food picture"
+  },
+  {
+   "say": "It eats wild seeds, of goldenrod and beach grasses for example, and at feeders it may take sunflower seeds, raisins, suet and peanut butter.",
+   "on": [
+    "wp:Diet_and_foraging/p2/s5"
+   ],
+   "why": "the page ran long; seeds stand under a food picture"
+  },
+  {
+   "say": "Feeding beside other warblers it sometimes drives other species off aggressively, pine and Blackburnian warblers among them.",
+   "on": [
+    "wp:Diet_and_foraging/p2/s8"
+   ],
+   "why": "the page stood at 60 statements"
+  },
+  {
+   "say": "Of all warblers this species may be the one that feeds in the most ways.",
+   "on": [
+    "wp:Diet_and_foraging/p1/s2"
+   ],
+   "why": "a judgement; the two food lines show the ways it feeds"
+  },
+  {
+   "say": "The female may also build with moss, lichens and the hair of deer, horse and moose.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page stood at 60 statements"
+  },
+  {
+   "say": "Nest trees: hemlock, spruce, pine, white cedar, Douglas-fir, larch or tamarack; now and then a maple, an oak or a birch. The nest may sit far out along a main branch or in a fork close to the trunk.",
+   "on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "lists; the nest line says a conifer’s horizontal branch"
+  },
+  {
+   "say": "At hatching the nestlings are naked and helpless; they grow fast.",
+   "on": [
+    "wp:Breeding/p1/s12"
+   ],
+   "why": "true of most songbirds; the ruler of days says more"
+  },
+  {
+   "say": "The nest of Audubon’s warbler is a deep cup with a softer rim, built so as to hide the eggs while the parents are away.",
+   "on": [
+    "wp:Habitat_in_breeding_range/p1/s3"
+   ],
+   "why": "the nest lines rest on the Breeding section, which says much the same of both forms"
+  },
+  {
+   "say": "A 1903 book has the nest generally low in evergreens.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s figure of the height stands on the face; told in the doubts"
+  },
+  {
+   "say": "A 1903 book describes the eggs: white with a creamy or slight buff tinge, marked with browns, blackish and neutral tints.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page stood at 60 statements"
+  },
+  {
+   "say": "A 1903 book finds it in flocks, with troops of sparrows and titmice.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the page stood at 60 statements"
+  },
+  {
+   "say": "Autumn migration is usually between September and November, the spring one in April and May; the winter places are left from March on.",
+   "on": [
+    "wp:Migration/p1/s4"
+   ],
+   "why": "the page ran long; Range has three lines under a long legend"
+  },
+  {
+   "say": "Some birds of Mexico and Guatemala migrate little or not at all; northern birds may go as far as Central America, or else winter close to where they bred, along the United States’ Pacific coast.",
+   "on": [
+    "wp:Migration/p1/s2"
+   ],
+   "why": "the range line on the two forms that do not migrate says the first half more plainly"
+  },
+  {
+   "say": "In winter no warbler of North America is nearly as widespread as Audubon’s, which is among the last to go in autumn and the first back in spring.",
+   "on": [
+    "wp:Distribution/p3/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Linnaeus worked from a bird that George Edwards had described and drawn in 1760 under the name golden-crowned fly-catcher, from specimens William Bartram sent out of Pennsylvania.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the history of the naming; Its names keeps to what the names mean"
+  },
+  {
+   "say": "William Swainson set up the genus Setophaga in 1827.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the page ran long; the line gives the meaning of the name"
+  },
+  {
+   "say": "A proposal of 2017 to split the species failed; AviList keeps one species for now.",
+   "on": [
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s5"
+   ],
+   "why": "the line on one species or several has three sources already"
+  },
+  {
+   "say": "Ice in the Pleistocene apparently cut the myrtle form off from the others; Audubon’s may have arisen later from crosses between the myrtle and the Mexican form.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "hard for a child of ten"
+  },
+  {
+   "say": "The myrtle subspecies is named after the wax-myrtle berries.",
+   "on": [
+    "wp:Diet_and_foraging/p2/s1"
+   ],
+   "why": "the first fun fact rests on that sentence; the naming itself was cut to keep the fact short"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives a span, 12 to 15 cm, and elsewhere an average of 14 cm. The span stands on the face. The 1903 book’s measures (a length and an extent) stand in a passage that names no unit, so they are no figures and no rows of a ruler: the passage is shown behind the length, as another source, in the book’s own words. The page does not guess a unit.",
+  "The spread wings: the article’s 19 to 24 cm stands alone; the card prints 23.",
+  "The weight: the span 9.9 to 17.7 g is shown. The article also gives averages (from 11 g to 14 g; 12.5 g in another sentence); they lie inside the span and are among the candidates.",
+  "The clutch: the article has 4–5 eggs, the 1903 book 4. Both are shown.",
+  "The nest’s height: the article has 1.2 to 15 m, the 1903 book “generally low in evergreens”. The two do not contradict each other, but they do not say the same; the article’s figure is on the face, the book’s words are among the candidates.",
+  "The nest: the article calls it a cup, the card prints “bowl”. Both are shown, each as its source’s.",
+  "The 1903 book’s words on shrubbery and hedge-rows follow what it says of the migrations and the winter, and may be meant of those seasons alone; a second reader doubted a line that left this out, so the line now says where in the book the words stand.",
+  "The wax: the sentence on digesting waxy material says “it”; the page reads that as the myrtle warbler, the subject of the sentence before, and says so of the myrtle warbler alone.",
+  "Two places of the pinned text hold two sentences run together: wp:Migration/p1/s2 (who migrates and who does not; then the night migration and the polarized light) and wp:Habitat_in_breeding_range/p1/s1 (the conifers; then the mountains and the sea level). The second fun fact rests on the second half of the first place, the breeding habitat on the first half of the other.",
+  "The map, the book: “N. Am., but chiefly eastern” was first drawn as the continent of the map’s set, which reaches from Greenland to Panama and holds the Caribbean. A second reader doubted it, because the book names the West Indies, Mexico and Central America apart from its North America. The words are now among those named and not drawn, and no land is filled for them. Alaska, Washington, California and Arizona are named by themselves and are filled as “Lives”; “Washington” is read as the state, since it stands between Alaska and California. Being finer areas they keep “Lives” inside the United States, which is drawn as “Winters” for the book’s words on the winter.",
+  "The map, the book’s winter lands: “to the West Indies, Mexico, and Central America” is read as the far end of the winter range, a limit, as on the other pages made from this book, and is not drawn for those words. “Resident in Jamaica” is drawn as “All year”. The article knows no birds that stay all year in Jamaica; the fill is shown as the 1903 book’s, and the line under the map says it is the book’s alone.",
+  "The reason given for not drawing the book’s North America was worded twice: a first form said that the map’s set has no area for the smaller land, which its second reader could not check; it now rests on the book’s words alone.",
+  "The map, the article: Canada is marked “Breeds” for the sentence on the myrtle warbler’s breeding area (clause “named”: the range runs across it), Mexico and Central America “Winters” for the sentence on where the two migrating forms winter (clause “named”). Not added: Alaska as “Breeds” (the book fills that very area, and a sentence does not paint over a book’s fill); the Caribbean as “Winters” (the generator lets no sentence’s fill cover the book’s Jamaica, so the other islands stay plain and the line under the map says so); Massachusetts, Virginia, California, British Columbia, the Dakotas and Newfoundland (ends of ranges inside lands already filled); Guatemala and Mexico as “All year” (cut-off forms that do not migrate); Panama (an end of one form’s winter range, inside the filled Central America).",
+  "The map against the lines: the United States is “Winters” on the map, while the lines have both main forms breeding in parts of it; the forms that stay all year in Mexico and Guatemala are not drawn; of the Caribbean, a winter land in the lines, only Jamaica is filled. The line under the map says so.",
+  "The status: Wikidata’s least concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status.",
+  "One species or several: the card and the article treat the yellow-rumped warbler as one species, and so does the page; the article says that another world list splits it in three. The 1903 book’s account is of the bird it calls chiefly eastern and also the Myrtle Bird (its D. coronata); Audubon’s Warbler is another species in that book, under a heading of its own, and the account says the Myrtle Bird resembles it except in points of which the white throat is the first. A second reader of the whole page found that the page did not say whose the book’s lines are: the four yellow places are counted on the adult male in spring of the Myrtle Bird, while the article gives Audubon’s warbler a yellow patch on the throat as well; the book’s clutch, its hedge-rows, its most abundant of all warblers and its places on the map are the Myrtle Bird’s too. The page now says so in four places: the lead’s line on the four yellow places names the adult male in spring of the bird the book calls the Myrtle Bird; the smaller line under the first line of Its names says that the account is of that bird and not of Audubon’s Warbler, which the book treats apart (it rests on the book’s heading and on its words on the white throat); the line under the legend and the line under the map say that the book’s places are that bird’s. The other lines from the book keep their words, and the box behind each says whose they are. That the two are forms of one species today rests on the article’s sentences, in the lead and in Its names.",
+  "The lead: the yellow rump is taken as what the bird is known for. The berries of the wax-myrtle, which other warblers cannot digest, are the first fun fact.",
+  "The nickname: the article has “butter butt”; the card’s own line has a like word. Only the article’s is shown, as the article’s.",
+  "The song: the article writes the song out in syllables. They cannot be said in other words, so they stand in a marked block of Wikipedia’s own words.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 60 statements and about 1,300 words on the face, above the guide’s aim; the map with its legend and its two lines takes over 300 of them. What was cut for length is among the candidates."
+ ],
+ "status_read": []
+}

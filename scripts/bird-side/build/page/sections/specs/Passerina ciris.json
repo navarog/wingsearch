@@ -1,0 +1,855 @@
+{
+ "bird": "Passerina ciris",
+ "slug": "painted-bunting",
+ "name": "Painted Bunting",
+ "sources": {
+  "wikipedia": "Painted_bunting",
+  "wikidata": "Q932970"
+ },
+ "why": [
+  "The lead is the male’s colours and the nickname they earned: the article has people call him North America’s most beautiful bird, and the 1903 book calls the bird well named the “incomparable”. The second tile adds the twist a child will like: so bright, and still hard to see.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, and the days of a nest (on the eggs, brooded, until a second brood) on one ruler. The life span stands under Conservation, which is titled for it. The book’s map gives winter lands alone; the seven states of the United States come from one sentence of the article and are drawn as “Lives”."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Nonpareil: “without equal”",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "People often describe the male as North America’s most beautiful bird. That is why he is nicknamed nonpareil, which means “without equal”.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "His colours are a dark blue head, a green back, a red rump and underparts.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Those colours make him extremely easy to identify. Even so he can be hard to spot, because he often skulks among the leaves, even while singing.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The male’s bright plumage starts to grow in his second year of life. During his first year only a close look can tell him from a female.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A 1903 book calls it an exquisite little creature of matchless hues, well named the “incomparable”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long adults can be",
+       "stat": {
+        "id": "len",
+        "fig": "12–14",
+        "unit": "cm",
+        "as": "12–14 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Their wings can span",
+       "stat": {
+        "id": "span",
+        "fig": "21–23",
+        "unit": "cm",
+        "as": "21–23 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "What adults can weigh",
+       "stat": {
+        "id": "weight",
+        "fig": "13–19",
+        "unit": "g",
+        "as": "13–19 g",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Females and young birds are green and yellow-green. Those colours serve them as camouflage.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A 1903 book adds detail on the grown male: golden-green back, vermilion-red eyelids and under parts, a duller red rump.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of thickets, of shrubbery and brushy places, and of woodland edges where riparian thickets grow.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Today it is often seen beside roads and in suburbs, and in gardens where shrubs grow thick.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Its winter home is typically the shrubby edge of a tropical forest, or savanna with a dense cover of plants.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In winter it eats seeds and almost nothing else.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "While it breeds, and when it feeds its nestlings, it mainly seeks small animals without backbones, among them snails, spiders, and insects such as caterpillars and grasshoppers.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It often feeds on the ground: it hops along and warily stops every few moments for a look around.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "three or four gray-white eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "10",
+        "unit": "days",
+        "as": "around 10 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days the young are brooded",
+       "stat": {
+        "id": "fledge",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "approximately 12 to 14 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "of": "fledge",
+        "label": "Hatchlings brooded"
+       },
+       {
+        "label": "A second brood usually follows the first hatch by",
+        "other": true,
+        "stat": {
+         "id": "second",
+         "fig": "30",
+         "unit": "days",
+         "as": "About 30 days",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are a pale blue-white, with brown speckles or spots. Now and then a clutch has five of them.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest and weaves it into the plants around it, which makes it strong. Typically it lies hidden among low, dense plants.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The nest is cup-shaped. It usually sits in brush or in a low tree, as a rule 3 to 6 feet above the ground and at most 12 feet.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "This is a shy and secretive bird, and people often find it hard to watch. Where it has grown used to bird feeders, though, it can be fairly approachable.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In spring the males sing from exposed perches; the song advertises their territories.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "When the male arrives, the female is still about a week away. He starts to set up a small territory.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Males also put on visual displays. One is a bouncing flight like a butterfly’s; others are the upright display, the body-fluff display, the bow display and the wing-quiver display.",
+      "on": [
+       "wp:Behavior/p1/s2",
+       "wp:Behavior/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "A male displays in a quarrel with another male, or to a female when breeding. The females rarely display.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "The young are looked after by the female alone.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "MEX",
+       "sub-central-america",
+       "CUB"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "winters in Mexico, C. Am., Cuba",
+       "to": "winters in Mexico, C. Am., Cuba"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "South Atlantic and Gulf States",
+       "to": "South Atlantic and Gulf States"
+      },
+      "why": "the names of two groups of states; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "up the coast to Carolina",
+       "to": "to Illinois and Kansas"
+      },
+      "why": "limits (“up the coast to”, “in the interior to”): the book says how far the bird goes, not that it fills those lands"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "accidental in Mass.",
+       "to": "accidental in Mass."
+      },
+      "why": "the book calls the bird accidental there: a straggler, not a bird of the place"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Mexico, Central America and Cuba are filled whole as “Winters”, for the book’s words. The other places the book names are not drawn from it; “About this map” lists them.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-OK",
+      "US-AR",
+      "US-LA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s7",
+      "from": "Oklahoma",
+      "to": "Louisiana"
+     }
+    },
+    {
+     "area": "US-TX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s7",
+      "from": "southern and eastern Texas"
+     }
+    },
+    {
+     "area": "US-FL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s7",
+      "from": "northern Florida"
+     }
+    },
+    {
+     "area": "US-GA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s7",
+      "from": "coastal Georgia"
+     }
+    },
+    {
+     "area": "US-SC",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s7",
+      "from": "South Carolina"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Mexico, Central America and Cuba are filled from a 1903 book, as winter lands. The seven states under “Lives” are filled, each whole, for a sentence of Wikipedia’s that names only a part of Texas, Florida, Georgia and South Carolina; the first line below has the bird breed in them. Not drawn, though the lines below name them: the south of Arizona and of New Mexico, and the Bahamas. Mexico is drawn as “Winters” though the bird also breeds in its north.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in two areas that lie apart from each other. Together they take in southern and eastern Texas, Louisiana, Arkansas and Oklahoma, the south of Arizona and of New Mexico, northern Florida, the coast of Georgia, parts of South Carolina and the north of Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It winters in the Bahamas, Cuba and South Florida, on both of Mexico’s coasts and in much of Central America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "When the breeding season has ended, the buntings migrate: they fly at night and cover short to medium distances.",
+      "on": [
+       "wp:Behavior/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are falling, mainly because habitat is being lost to development.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The male used to be a very popular cage bird. Catching or keeping one has been illegal since 1918, under a law named Migratory Bird Treaty Act.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In Central America it may still be trapped for sale overseas.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How old it can get",
+       "stat": {
+        "id": "life",
+        "fig": "10",
+        "unit": "years",
+        "as": "over 10 years",
+        "on": [
+         "wp:Breeding/p1/s11"
+        ],
+        "q": "over"
+       },
+       "whose": "In the wild, most probably reach barely half that age."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sometimes it goes to a spider’s web and picks off the insects caught in it.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Occasionally males may come to blows, and in such a fight one may even kill the other.",
+      "on": [
+       "wp:Behavior/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says a caged male is liable to lose his brilliant colours: the scarlet turns to orange.",
+      "on": [
+       "look2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are nonpareil, pope, painted finch and Mexican canary.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book heads its account with four names: Painted Finch, Painted Bunting, Nonpareil and Pope.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758 under the name Emberiza ciris.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In Latin, ciris was the name of a mythical bird.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book explains the name: keiris was a bird into which Scylla, daughter of Nisus, was transformed.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A grown female still stands out once she is seen: her green is brighter and truer than that of other songbirds like her.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long; the line on the green of females and young stands"
+  },
+  {
+   "say": "It regularly eats insects, and the seeds of grasses and sedges.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the food pictures and the lines under them say as much; the plants’ scientific names are not for a child of ten"
+  },
+  {
+   "say": "Its breeding places in the east are scrub and what the article calls maritime hammocks.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "“maritime hammocks” cannot be explained from the sources in hand"
+  },
+  {
+   "say": "The loss of habitat is worst in the east, in swamp thickets by the coast and at woodland edges, and in riparian habitat used on migration and in winter.",
+   "on": [
+    "wp:Status/p1/s3"
+   ],
+   "why": "the page ran long; the line on the decline keeps its cause"
+  },
+  {
+   "say": "Occasionally strays may turn up farther north, in Washington, D.C., New Jersey, Pennsylvania or New York; every few years one is found in Canada’s New Brunswick.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s9",
+    "wp:Distribution_and_habitat/p1/s10"
+   ],
+   "why": "the page ran long; strays are no part of the range, and the map fills none of these lands"
+  },
+  {
+   "say": "By their genes the birds of the breeding grounds fall into three main groups: western, central and eastern.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s11"
+   ],
+   "why": "hard for a child of ten beside the line that the breeding range has two parts"
+  },
+  {
+   "say": "Western birds moult in the middle of their migration; eastern birds tend to moult before setting out.",
+   "on": [
+    "wp:Behavior/p1/s7"
+   ],
+   "why": "needs “moult” explained; the migration line under Range is the plainer one"
+  },
+  {
+   "say": "They are mostly monogamous, though polygamy sometimes happens; while breeding they go alone or in pairs.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "two hard words, and no room left under Behaviour"
+  },
+  {
+   "say": "The breeding season runs from late April to early August and peaks between mid-May and mid-July.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "another sentence has eggs from March on; the two do not agree, and the page gives neither (see the doubts)"
+  },
+  {
+   "say": "Cowbirds often parasitize its nests.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "the sentence does not say what that means, and the page may not add it"
+  },
+  {
+   "say": "At the nest, large snakes often prey on the eggs, the young and the brooding female: black rat snakes, eastern racers, eastern kingsnakes and coachwhips.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "A young bird moults twice in its first autumn, and after each it looks like a grown female.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the terms of moult are too hard; the lead says how a first-year male looks"
+  },
+  {
+   "say": "Linnaeus worked mainly from the “Painted Finch” that Mark Catesby, an English naturalist, had described and pictured in a book in 1730.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the first description"
+  },
+  {
+   "say": "Linnaeus gave only America as the bird’s home; in 1931 the American Ornithologists’ Union narrowed that to South Carolina.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a point of naming rules, not for a child of ten"
+  },
+  {
+   "say": "It is one of seven species in the genus Passerina, which Louis Pierre Vieillot set up in 1816, and it belongs to the cardinal family.",
+   "on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:lead/p1/s1"
+   ],
+   "why": "classification; Its names keeps to the names and their story"
+  },
+  {
+   "say": "North America is its native land.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the Range lines say where in more detail"
+  },
+  {
+   "say": "A 1903 book: the nest is in bushes, hedges and low trees.",
+   "on": [
+    "nest1"
+   ],
+   "why": "agrees with the article’s line on where the nest sits"
+  },
+  {
+   "say": "A 1903 book: the eggs are pearly white, speckled with reddish and purplish browns, chiefly about the larger end.",
+   "on": [
+    "nest1"
+   ],
+   "why": "Nesting is full; the colour differs from the article’s two (see the doubts)"
+  },
+  {
+   "say": "A 1903 book calls it a fair songster and a favorite cage-bird in Louisiana.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page ran long; the cage-bird trade stands under Conservation from the article"
+  },
+  {
+   "say": "A 1903 book: abundant in the South Atlantic and Gulf States, up the coast to Carolina and in the interior to Illinois and Kansas.",
+   "on": [
+    "range1"
+   ],
+   "why": "shown in “About this map” as places the book names and the map does not draw; the article’s list of breeding lands has neither Illinois nor Kansas"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The colour of the eggs: the article gives pale blue-white with brown speckles or spots (Description) and, in another place, gray-white and often spotted (Breeding); the 1903 book says pearly white, speckled with reddish and purplish browns. The page’s line follows the first; the second stands behind the “i” of the clutch, in the words the figure is read in; the book’s is among the candidates.",
+  "The clutch: one sentence has three or four eggs, another adds that there are occasionally five. The figure is the first; the line on the eggs adds the five.",
+  "When it breeds: one sentence has eggs from March to July, another a season from late April to early August. The page gives neither.",
+  "The song: one sentence has the bird skulk in foliage even while it sings, another has males sing from exposed perches in spring. Both are shown (the lead, Behaviour); the article does not settle them.",
+  "The measures: the article says adults “can measure” the three spans; the names over the figures keep the “can”. The card prints a wingspan of 23 cm, the upper end of the article’s span; it is not shown.",
+  "The underparts: the article’s list of the male’s colours can be read as a red rump and red underparts, or as a red rump, and underparts of no named colour. The lead keeps the article’s order of words; the 1903 book’s line under Size and look says the under parts are vermilion-red.",
+  "The map, the book: only its winter lands are names of the map’s set (Mexico; C. Am. for Central America; Cuba). In the map’s set Central America holds Mexico too, which the book names beside it. “South Atlantic and Gulf States” is not drawn: no area has that name, and the set’s “South” of the United States is a wider land. Carolina, Illinois and Kansas are limits; Massachusetts is a straggler’s place. Louisiana, where the book knows the bird as a cage-bird, is not said to be a place of the wild bird and is not filled from the book.",
+  "The map, Wikipedia: seven states are filled for the one sentence that lists the breeding lands. That sentence begins “These include” and does not itself say what its list is; the sentence before it says that the breeding range has two parts. A second reader, given the one sentence, would not take “Breeds” from it, so the states are drawn as “Lives”, which the readers passed; the first line under the map says that the bird breeds there. Oklahoma, Arkansas and Louisiana are named outright (clause “named”); Texas, Florida, Georgia and South Carolina by a part (clause “part”), Florida and Georgia each as a place of its own. Left out, to keep the map to what matters: Arizona and New Mexico (their south alone) and the Bahamas as a winter land. Florida, where the bird breeds in the north and winters in the south, is “Lives” like the rest. Mexico stays the book’s “Winters”, though the article has the bird breed in its north. The eastern states are one of the two main parts of the breeding range, not a small flock cut off from the rest, and so are filled.",
+  "The map’s frame is the build’s choice for these fills: it reaches far south of them, over South America, where nothing is filled.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a Red List status; its section headed Status speaks of the cage-bird trade and of falling numbers, which the page shows as lines. Falling numbers and Least Concern stand side by side; the page has no source that explains how both can hold.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The book gives the egg’s measures (0.75 × 0.55) inside a quotation and without a unit; they are not shown.",
+  "The nest’s height stands in the article in feet alone; the line keeps feet, since no source in hand gives it in metres.",
+  "“Riparian” is kept in the first line of Habitat as the article’s word: a second reader doubted the line without it, and the sources do not explain the word.",
+  "The law of 1918: the article gives the act’s name (Migratory Bird Treaty Act) without saying whose law it is; the page does not add the country.",
+  "The 1903 book is Coues’s Key to North American Birds, vol. 1, p. 450; its account is short, and all its passages are quotations (no measure as a number).",
+  "The second brood: the article’s “usually” is said of the laying of a second brood, not of the 30 days. A first name of the ruler’s row put the hedge on the time and was doubted by a second reader; the row now reads that a second brood usually follows.",
+  "Length: 58 statements and about 1,100 words on the face, above the guide’s 900 to 1,000; the map with its legend, its two lines and the two range lines takes some 260 of them. The cuts made for length are among the candidates."
+ ]
+}

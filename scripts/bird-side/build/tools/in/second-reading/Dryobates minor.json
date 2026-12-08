@@ -1,0 +1,68 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines: THE LESSER SPOTTED WOODPECKER. in capitals; the Latin name in small capitals with an acute on the first E of Dendrocopus; Linnæus with the æ ligature, in brackets, full stop after.",
+   "words": "THE LESSER SPOTTED WOODPECKER. Déndrocopus minor (Linnæus)."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Barred stands between curly double quotation marks in print, as given. The words end at England; the mark that follows England in print (outside the words given) is worn and looks like a comma of broken shape.",
+   "words": "Owing to its small size and its partiality for tall trees, such as elms and poplars, this little “Barred” Woodpecker frequently escapes observation; but, though less widely distributed than the preceding species, it is the more numerous in many parts of the southern half of England"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "being, in fact, rather common near London and along the valley of the Thames, as well as in the midlands, especially Northamptonshire."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "In Scandinavia the Lesser Spotted Woodpecker breeds as far north as lat. 70°, while in Russia it is found up to Archangel and to lat. 67° in the valleys of the Petchora and the Ob; though eastward, to the Pacific, its northerly range is rather less extensive."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Our bird is generally distributed throughout the greater part of Europe; but, though common in Southern Russia"
+  },
+  "range3-2": {
+   "same": true,
+   "words": "and Turkey, yet in other parts of the south it is either comparatively rare or has been overlooked."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "chestnut- has its hanging hyphen in print, as given.",
+   "words": "The nest-hole is often made in the highest branches of poplars and other tall trees, but sometimes at very moderate elevations in oaks, chestnut- and fruit-trees, hawthorns, or pollard willows."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "6–7 is joined by a short dash, longer than the hyphens of ivory-like and creamy-white. Both decimal points (·75, ·57) are raised points with no figure before them. Above the i of middle there is a small slanted stroke that looks like an acute accent; it seems to be a blemish over the dot of the i, but this cannot be told for certain.",
+   "words": "The 6–7 eggs, laid about the middle of May, resemble those of the Wryneck; but their texture is more ivory-like and their colour more creamy-white, while they are slightly smaller: measurements ·75 by ·57 in."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The food consists almost entirely of timber-haunting insects."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "keek is in italics, comma after.",
+   "words": "The usual note is an often repeated keek, but the male further produces a vibrating noise like that made by the preceding species."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "In flight and general habits this bird hardly differs from its congener, except perhaps in its extreme restlessness."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Decimal point in 3·7 is a raised point.",
+   "words": "Length 6 in.; wing 3·7 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 6 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Decimal point in 3·7 is a raised point.",
+   "words": "wing 3·7 in."
+  }
+ }
+}

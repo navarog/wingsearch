@@ -1,0 +1,51 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "be'wicki (straight upright apostrophe as stress mark)",
+     "picture_has": "be′wicki (slanting stress mark, a prime-like stroke after the syllable)",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark stands at the same place as in the words; only its form differs (print: slanting stroke like a prime; words: straight apostrophe). The apostrophe in 'BEWICK’S' is curly in the print, as in the words. The full stop after 'bewicki' is lighter than the bold letters but is there. Everything else agrees. The English name is set in capitals and small capitals (large B, W), which agrees with the capitals of the words.",
+   "words": "T. be'wicki. (To Thomas Bewick.) Bewick’s Wren.",
+   "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Eastern U. S., southerly, N. to the Middle States and Minnesota, W. to the edge of the Great Plains; resident in most of its range."
+  },
+  "range1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "common in the Atlantic",
+     "picture_has": "commou in the Atlan-tic (the last letter of the first word looks like a u)",
+     "class": "letter"
+    }
+   ],
+   "note": "The last letter of 'common' looks like a 'u', as an 'n' set upside down or badly printed would; I cannot read it for certain and do not decide for 'n'. The sense is plainly 'common'. Everything else agrees; 'Atlan-tic' is divided at a line end.",
+   "words": "Not very common in the Atlantic States, but so abundant as to replace the House Wren in some parts of the interior.",
+   "then": "kept: enlarged to 360 %, the letter is closed at the foot and open at the top, like a u; the n of this book's type prints so in many words (the text layer reads “iu”, “aud”, “ou” there), and it is read as n here as in every passage of this book; the sense leaves no other word"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nest in holes in trees, stumps, fences, etc.; eggs 5–9, 0.65 × 0.50, white, finely dotted and spotted, resembling those of Catherpes or Salpinctes."
+  },
+  "look-1": {
+   "same": true,
+   "words": "Above, dark grayish-brown; below, ashy-white, with a brownish wash on flanks. Rump with concealed whitish spots. A long whitish superciliary stripe from nostrils to nape."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length about 5.50"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 6.75"
+  }
+ }
+}

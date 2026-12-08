@@ -1,0 +1,48 @@
+{
+ "bird": "Chrysococcyx xanthorhynchus",
+ "fills": [
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "throughout Burma",
+   "fact": "map1"
+  },
+  {
+   "area": "IN-AN",
+   "kind": "lives",
+   "words": "Found also in the Andaman and Nicobar Islands",
+   "fact": "map2"
+  },
+  {
+   "area": "IN-AS",
+   "kind": "lives",
+   "words": "Assam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Bangladesh",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "From Dibrugarh in Assam, Cachar and Tipperah",
+   "why": "a limit (“From …”): these words tell where the book’s range begins",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Malay Peninsula",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "to Sumatra, Borneo, and Java",
+   "why": "a limit (“to …”): the far end of the book’s range; and no area of the map’s set has any of the three names",
+   "fact": "nd3"
+  }
+ ]
+}

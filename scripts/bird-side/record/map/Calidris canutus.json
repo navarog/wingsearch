@@ -1,0 +1,106 @@
+{
+ "bird": "Calidris canutus",
+ "fills": [
+  {
+   "area": "GBR",
+   "kind": "winters",
+   "words": "a regular visitor to the British coasts",
+   "fact": "map1",
+   "why": "“large numbers remain with us until the following May”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "ISL",
+   "kind": "lives",
+   "words": "To Iceland and the south of Greenland the Knot is a visitor",
+   "fact": "map2"
+  },
+  {
+   "area": "GRL",
+   "kind": "lives",
+   "words": "To Iceland and the south of Greenland the Knot is a visitor",
+   "fact": "map2"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "it reaches Australia and New Zealand",
+   "fact": "map4"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "it reaches Australia and New Zealand",
+   "fact": "map4"
+  },
+  {
+   "area": "CA-region-northern-canada",
+   "kind": "breeds",
+   "words": "far north of Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AK",
+   "kind": "breeds",
+   "words": "north-western Alaska",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RU-CHU",
+   "kind": "breeds",
+   "words": "Chukchi Peninsula",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "South America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-western-africa",
+   "kind": "winters",
+   "words": "western and southern Africa",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-africa",
+   "kind": "winters",
+   "words": "western and southern Africa",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "especially on the Humber; but in the Hebrides and down the west side of Scotland it is comparatively rare until the Solway is reached, whence it becomes plentiful in suitable situations down to Cornwall",
+   "why": "these words say where in Great Britain it is plentiful or rare; Great Britain is filled whole",
+   "fact": "nd1"
+  },
+  {
+   "words": "its breeding-grounds, which appear to be chiefly in North Greenland and Arctic America",
+   "why": "the book says only where the breeding grounds appear to be; Greenland is filled for the visitor to its south, and no area of the map’s set is named Arctic America",
+   "fact": "nd2"
+  },
+  {
+   "words": "occurs sparingly in China and Japan on migration",
+   "why": "the book has it there sparingly, and on migration",
+   "fact": "nd3"
+  },
+  {
+   "words": "the coasts of Western Europe, and passes down the west side of Africa to Damara-land",
+   "why": "the coasts of a part of a continent, and a route told by a direction and a limit (“down … to”)",
+   "fact": "nd4"
+  },
+  {
+   "words": "in America it is well-known on the Atlantic sea-board, as well as on the Great Lakes and in the Mississippi Valley, and exceptionally visits Jamaica and Brazil",
+   "why": "a coast, lakes and a river’s valley (not the state named for the river) are no lands of the map’s set; Jamaica and Brazil the bird visits only exceptionally",
+   "fact": "nd5"
+  }
+ ]
+}

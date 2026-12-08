@@ -1,0 +1,26 @@
+{
+ "bird": "Alcedo atthis",
+ "files": {
+  "sections/wikipedia/Common_kingfisher.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_kingfisher",
+   "fetched": "2026-12-06T16:59:09Z",
+   "bytes": 281067,
+   "sha256": "d8f30cfd1cd46bf7fd312d9cee0946702882cc6e1d350c8bc2b8ccb537c54565",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q79915.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q79915.json",
+   "fetched": "2026-12-05T02:51:01Z",
+   "bytes": 224756,
+   "sha256": "a83c674332113939684224bf92dcebb7f08ec09058c029d9f5c0bd8a665ca385",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q79915.html": {
+   "url": "https://www.wikidata.org/wiki/Q79915",
+   "fetched": "2026-12-06T16:59:34Z",
+   "bytes": 783321,
+   "sha256": "cfc00775facc74d20ca39850f1556ebe07c045c118c4077bda1a80cde830d137",
+   "licence": "CC0 1.0"
+  }
+ }
+}

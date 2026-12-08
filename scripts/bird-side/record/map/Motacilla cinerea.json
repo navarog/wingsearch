@@ -1,0 +1,108 @@
+{
+ "bird": "Motacilla cinerea",
+ "fills": [
+  {
+   "area": "su-ESC",
+   "kind": "all-year",
+   "words": "a resident, as it is also in the Canaries, Madeira and the Azores",
+   "fact": "map2"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "all-year",
+   "words": "a resident, as it is also in the Canaries, Madeira and the Azores",
+   "fact": "map2"
+  },
+  {
+   "area": "su-PAZ",
+   "kind": "all-year",
+   "words": "a resident, as it is also in the Canaries, Madeira and the Azores",
+   "fact": "map2"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Iran, Turkey",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Iran, Turkey",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GBR",
+   "kind": "lives",
+   "words": "British Isles",
+   "fact": "mapw10",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "British Isles",
+   "fact": "mapw10",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "Scandinavia",
+   "fact": "mapw11",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "Scandinavia",
+   "fact": "mapw11",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-western-europe",
+   "kind": "lives",
+   "words": "western Europe",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-eastern-europe",
+   "kind": "breeds",
+   "words": "eastern Europe",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-asia",
+   "kind": "breeds",
+   "words": "central Asia",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "those portions of the British Islands where streams are found in the vicinity of mountains, or even hills",
+   "why": "the book names a group of islands together, and of it only the portions where streams run near mountains or hills",
+   "fact": "nd4"
+  },
+  {
+   "words": "barely reaches the extreme south of Sweden, and is very rare in Northern Germany, while in Russia it is hardly found beyond the latitude of Moscow",
+   "why": "three hedged lands: the bird “barely reaches” Sweden, is “very rare” in Northern Germany, and of Russia the book gives only a limit, a line of latitude",
+   "fact": "nd1"
+  },
+  {
+   "words": "the central and southern parts of Europe it is fairly common; breeding down to the basin of the Mediterranean",
+   "why": "parts of a continent told by directions (“central and southern”), and a limit (“down to”) that is the basin of a sea",
+   "fact": "nd2"
+  },
+  {
+   "words": "across Asia (south of about 67° N. lat.) to Persia, Turkestan, the Himalayas, Northern China and Japan; wintering as far south as the Indo-Malayan islands, and down to Somali-land in Africa",
+   "why": "a direction and limits (“Eastward … across … to”, “as far south as”, “down to”): the book says how far the bird goes in summer and in winter, and names these lands as the ends",
+   "fact": "nd3"
+  }
+ ]
+}

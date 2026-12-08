@@ -1,0 +1,92 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals as given. Second line is set in small capitals with a capital A (ALAUDA ARVENSIS), taken as type style; Linnæus has the ligature.",
+   "words": "THE SKY-LARK. Alauda arvensis, Linnæus."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Scot-land is divided at a line end.",
+   "words": "This favourite songster, known also as the Laverock, is distributed throughout the British Islands (though local in the north of Scotland), and is especially abundant in the vicinity of arable or pasture land."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "In Scandinavia it nests as far north as lat. 70°, but is comparatively rare beyond the Arctic circle; while eastward it is found, in suitable localities, across Russia, Siberia, and Asia generally north of the Himalayas, as far as the coast of the Pacific, the Kuril and other islands, and Japan."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The print has north- at a line end and west on the next line, so the hyphen of north-west cannot be told from a line-division hyphen.",
+   "words": "During the summer it is found throughout Europe, and even breeds sparsely in the southern portions of the Spanish Peninsula, while in the north-west dark-coloured residents are found on the higher grounds."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The line ends with Sky- as the words do.",
+   "words": "In autumn a general southward movement takes place, and few Sky-"
+  },
+  "voice2-2": {
+   "same": true,
+   "words": "Larks remain on the northern side of the Baltic; on Heligoland as many as 15,000 have been caught in a single night, and immense numbers are taken on passage, as well as in winter, in the south of Europe."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "The Sky-Lark visits Northern Africa, where a few breed on the slopes of the Atlas; its migrations extending regularly to the Canaries and occasionally to Madeira."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "The e of 'while' after 1850 ; is worn and looks like a c.",
+   "words": "An example was shot at Hamilton, Bermudas, on June 12th 1850; while the importation of this species to the United States, Australia and New Zealand is notorious."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Worn type: the n of 'and' after 'April,' looks like 'ar.d' and the n of 'in a hollow' is broken (looks like two dots after i). Both read as n; no other letter fits.",
+   "words": "The nest, often commenced in the first half of April, and placed on the ground in a hollow among growing crops, or under the shelter of some tuft, clod of earth &c., is made of dry grass, with a finer lining of the same."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Raised points before 94 and 68; a short dash between 3 and 5.",
+   "words": "The 3–5 eggs are dull grey, thickly mottled and often zoned with olive-brown: measurements ·94 by ·68 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Incubation lasts fourteen days, and two broods are generally produced in the season."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists of insects and worms, with seeds of various kinds during the colder portion of the year, and some grit to aid digestion."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "Curly double quotation marks and curly apostrophe in the print, as in the words.",
+   "words": "When the germination of wheat is delayed, and before the leaf is “in two blades,” the Sky-Lark does harm by biting the plantlet; but sentimental persons who own no wheat consider the bird’s song to be ample compensation for the injury to farmers."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The first n of 'singing' is broken (looks like 'si:nging'); read as n.",
+   "words": "Every one must be familiar with the rapturous thrill of the Sky-Lark, as, rising from the ground, it soars, still singing, until almost lost to sight; but it sometimes utters its song while on the ground, and, exceptionally, I have seen a bird—unmistakably of this species and not a Tree-Pipit—giving forth its joyous carol while swaying in the wind on the topmost branch of a tree some twenty feet in height."
+  },
+  "dust-1": {
+   "same": true,
+   "words": "Like other members of the family, the Sky-Lark is fond of dusting itself to get rid of insect parasites."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 7·3.",
+   "words": "average length 7·3 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 4·3.",
+   "words": "wing 4·3 in."
+  },
+  "sexes-1": {
+   "same": true,
+   "words": "The sexes are alike in plumage, but the female has shorter wings."
+  }
+ }
+}

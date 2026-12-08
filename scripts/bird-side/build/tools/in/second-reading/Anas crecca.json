@@ -1,0 +1,77 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two heading lines: 'THE TEAL.' in capitals; 'NETTION CRÉCCA (Linnæus).' with the Latin name in capitals and small capitals (large N only), acute accent on the E, and the ligature æ in Linnæus.",
+   "words": "THE TEAL. Nettion crécca (Linnæus)."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "It is chiefly between September and the following spring that this, the smallest of our indigenous Ducks, is really abundant throughout the British Islands; but it nests, sparsely, throughout the south of England, and even occasionally along the valley of the Thames."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Except in the Outer Hebrides, where it is rare even in winter, it is a widely distributed breeding-species in Scotland, including the Orkneys and Shetlands."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It breeds in every county of Ireland, where a great influx takes place during the cold season."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'Mediter-ranean' is divided at the line end.",
+   "words": "During summer the Teal is common in Iceland and the north of Europe, while a few pairs nest locally as far south as the Mediterranean, and even in the Azores."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In cold weather it is found all over the Continent wherever fresh-water does not freeze for any length of time; it visits Madeira, the Canaries and North Africa; is numerous in Egypt; and goes as far south as the highlands of"
+  },
+  "range3-2": {
+   "same": true,
+   "words": "Abyssinia."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "It is distributed over Asia, from 70° N. in summer to Siam in winter; in all probability it breeds on the islands of the Aleutian chain, and it has been obtained in Alaska in June."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "The comma after 'America' is faint but readable as a comma.",
+   "words": "Throughout North America, however, its representative is N. carolinense, the subject of the next article; but our Teal is an occasional wanderer to the eastern seaboard, from Labrador down to North Carolina; and has been obtained in Greenland."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The nest—placed in tufts of heather or herbage, or under low bushes on the borders of morasses and pools—is composed of dry grass and leaves, to which a lining of down is added during the progress of incubation."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "'measure-ments' is divided at the line end; both decimal points are raised points; the range 8-10 is joined by a short dash.",
+   "words": "The 8–10 and even 15 eggs, usually laid early in May, are buffish- or creamy-white with a faint tinge of green: measurements 1·8 by 1·2 in."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "The 'w' of 'follow' is damaged in print (looks like 'follov:'); read as 'follow'.",
+   "words": "Many instances are on record of the affection of this bird for its brood, and a female has even been known to follow her ducklings into captivity."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food, obtained by night, on or near fresh-water, consists chiefly of the seeds of aquatic grasses, grain, rice (in warm countries), worms, slugs and insects."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Both decimal points are raised points; the one in 14·5 sits a little lower than the one in 7·25 but is above the baseline.",
+   "words": "Length 14·5 in.; wing 7·25 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 14·5, sitting a little low but above the baseline.",
+   "words": "Length 14·5 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 7·25.",
+   "words": "wing 7·25 in."
+  }
+ }
+}

@@ -1156,6 +1156,143 @@
     "wp:Brood_parasitism/p1/s2",
     "wp:Brood_parasitism/p1/s2"
    ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s temperate North America (“Temperate N. Am.”) Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "b63c598886041d67484dde3e21ac6726d543c8486b08453d061e930798509e26",
+   "note": "The book says \"Entire temperate North America\", and the line gives the ruling as filling Canada and the main part of the United States for that term. Nothing in the line goes beyond the ruling or against the book.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled whole for the book’s “Entire temperate North America”. Alaska, which the book gives as an end of the range, and Greenland, where it has the bird only sometimes, are not drawn. The West Indies are drawn as the Caribbean. The book’s “resident in the South” is not drawn: it does not say which lands are meant.",
+   "key_sha256": "9d87d048b38722a8c7c9488061c4a6c777567cc68f6215cc3045b2545a0780a4",
+   "note": "\"even to Alaska\" is an end of the range and \"sometimes Greenland\" a hedged presence, and the map lists both as not drawn. \"West Indies\" appears on the map as Caribbean, and \"resident in the South\" names no land and is listed as not drawn; all of this matches the legend and the book.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The book names “even to Alaska”, and the map does not draw it: a limit (“even to”): the book says how far the range reaches, so these words fill nothing, and Alaska is not drawn.",
+   "key_sha256": "44cd6250327db6dd9c74d1df4f3ec22baf51a516fba2833f5fc4541c8a8df5bd",
+   "note": "The book's \"even to Alaska\" marks how far the range reaches, which is a limit under the rule. The map lists it as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The book names “sometimes Greenland”, and the map does not draw it: the book has the bird there only sometimes, so these words fill nothing, and Greenland is not drawn.",
+   "key_sha256": "880cfa4344fe124ed5e10b39a9c1ff4070f23bd591700c70d5296fd39007e41b",
+   "note": "The book's \"sometimes Greenland\" has the bird there only sometimes. The map does not draw Greenland and lists it as not drawn.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903, but for Mexico and the Caribbean, marked “All year” for two sentences of Wikipedia’s. No state is marked for the Pacific and south-western United States, where the first line below has the bird all year; the north of South America, in the second line, is not drawn.",
+   "key_sha256": "cada43111b65318b445206f78c856001fa2dde85c6007dfbb4ece1b152eb307f",
+   "note": "The book is Coues 1903, and Mexico (\"Mexico year-round\") and the Caribbean (\"Coots resident in […]\") are marked All year from Wikipedia sentences. The page's first line puts the bird all year in the Pacific and south-western US, which has no All-year state on the map, and northern South America from the second line is not in the Lives list.",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:lead/p2/s2",
+    "wp:Caribbean_coot/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Entire temperate North America”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s temperate North America (“Temperate N. Am.”) Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5adac7c47ec4cd5622ff30f42b720973dabbaae3dce97c6b7ade76fb272d57aa",
+   "note": "By the ruling of 7 Dec 2026, the book's \"Entire temperate North America\" fills Canada whole under Lives, and the book says the bird is found there. The book means only the temperate part of Canada, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Entire temperate North America”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s temperate North America (“Temperate N. Am.”) Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e5932f5574c623d0eae65165b25156863321577caba57307184828c70d104e5c",
+   "note": "By the same ruling, \"Entire temperate North America\" fills the main part of the United States under Lives, and the book says the bird is found there (\"abundant\"). The book means only its temperate part, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "971",
+   "verdict": "true",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s temperate North America, Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "93ce5625d1793cbe573ef72d3d8b48fcdea4621097f9e35c8bb1abd90aaba93e",
+   "note": "The book says the bird ranges over \"Entire temperate North America\". The line only states the owner's ruling on how that phrase is mapped, and that matches the book's words. The ruling itself is not among the grounds, so it is taken as given.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "971",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Entire temperate North America”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s temperate North America, Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3374ee9c3725e55a4df0adc737c3e05bb01a702827fbba5206d8f1a8ceea253f",
+   "note": "Under the ruling, \"Entire temperate North America\" covers Canada, and the book says the bird is found there, which carries \"Lives\". The book means only temperate Canada, not the whole country, but under the rule that is no fault.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Fulica americana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "971",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Entire temperate North America”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s temperate North America, Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "074706ba63347565632f5c9614ab1759a224c625658fd8c78c803fb92f054420",
+   "note": "Under the ruling, \"Entire temperate North America\" covers the main part of the United States, and the book says the bird is found there, which carries \"Lives\". The book's \"breeds throughout its range\" and \"resident in the South\" say more, but nothing against \"Lives\".",
+   "rests_on": [
+    "range"
+   ]
   }
  ]
 }

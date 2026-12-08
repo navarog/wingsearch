@@ -1,0 +1,1697 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds, this wagtail is always found with running water.",
+   "key_sha256": "8ad158ee7ebe28d7f7cfcfbf7d0bacc58f56e94ff8301a651c18b8ce4695ef66",
+   "note": "The source says 'always associated with […]'. Leaving out the clause about man-made nest sites is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often wags its tail, as the other wagtails do. It flies low, rising and dipping, and often gives a sharp call on the wing.",
+   "key_sha256": "be5267a60ae229a499d33a3da331001f3a21934dd19a44d019b5490d887acc82",
+   "note": "'Like other wagtails […]' are kept, hedges included.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Away from the breeding season, people may also see it at coasts, lakes and other wet places.",
+   "key_sha256": "761c70d6239802d9e7e6256eff9c1d92c835531ecf22c0cdf9f08db55ba643f8",
+   "note": "'Outside the breeding […]' is kept, and the 'may' survives.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 18–19 cm",
+   "key_sha256": "aefd4b372a02fe986f872bdf27dc4e214aa5382c794cb5b31f71b9822790c96d",
+   "note": "'measuring around 18 […]' matches: same number, unit and span, with 'around' given as 'about'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a slim wagtail, grey above and whitish below, with a yellow vent (the patch under the base of the tail). A narrow white stripe runs over the eye, and the ring round the eye is broken.",
+   "key_sha256": "f38c6200d62924aedfd755cdc1efee97187f86a17df250892cb391ebb30b8684",
+   "note": "'slim wagtail', 'narrow white supercilium', 'broken eye ring', 'upperparts are grey' and 'yellow vent contrasting […]' all match. The gloss of 'vent' adds no claim about the bird.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding male’s throat is black, edged with whitish stripes like a moustache.",
+   "key_sha256": "ae9ed80c1a8b53784f9da17ac897c266dfba3ee02bd4ff416877243158183469",
+   "note": "'The breeding male […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "meas1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book gives the measures of one male from Mindoro (May 1905), in millimetres. His tail was longer than his wing, and close to half of his whole length.",
+   "key_sha256": "39ab319636efca153fb85842f7fb93b22bd5ff1217aa128cdffd69b704dafa37",
+   "note": "The 1909 book gives 'Male (Mindoro, May, 1905)' with length 190, wing 80 and tail 87, all in millimetres. Tail 87 is more than wing 80, and 87/190 is about 46%, so 'close to half' holds.",
+   "rests_on": [
+    "size1",
+    "unit"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats water animals without a backbone, of many kinds. Among them are beetles, mayflies and grown flies, and also molluscs and crustacea.",
+   "key_sha256": "f6994917538c1ce7273b6930740c991dbd50ac50e175bf23138cd8f857085811",
+   "note": "'a variety of […]' is rendered faithfully as 'water animals without a backbone, of many kinds'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts for food on meadows and in shallow marshes, one bird alone or two together.",
+   "key_sha256": "90943953520e249904002dd435866284dcca5b0703b628dfda4cc84966131951",
+   "note": "'They forage singly […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "581e49960e2923d652e822b3d3c58ee9e32133451dc3c698caf99d67eca5baef",
+   "note": "'The clutch consists […]' matches the figure and its name.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time on the eggs: about 2 weeks",
+   "key_sha256": "088db06e85a0cbb96f0090673b70b7aff92f15c3ca96bdf8db918659534e43a5",
+   "note": "\"The incubation period […]\": the line keeps the hedge \"about\" and the span.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are speckled. More than one brood may be raised, and a later brood has fewer eggs.",
+   "key_sha256": "2759ad104ba77635fdd6284439cacf9742fa667339c0ca4bd4bb898ddab81ecb",
+   "note": "\"speckled eggs and […]\": the line keeps \"may\" and says the same.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is set on a bank near a fast stream or river, in between roots and stones.",
+   "key_sha256": "47c0e3173d7a2f7a10830244363278650d38c530a87a97d04b96d4bc2dc1938b",
+   "note": "\"placed near fast […]\": the line restates this in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe the nest is often in a hole in something people have built.",
+   "key_sha256": "dec33654a39fdcd73c51a25b574171e2c57c61b68981c38e1cf3a38a7b614339",
+   "note": "\"In Europe the […]\": the line keeps \"often\" and the place.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding goes on from April to July.",
+   "key_sha256": "4c2162dd9cc3d27fc7b19f25fefdcbc3d727453b4342724f3d82e0b63aa49f8f",
+   "note": "\"The breeding season […]\": the line gives the same span.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "season1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks fledge within a fortnight, which is two weeks.",
+   "key_sha256": "0a3ed666882bc293f93571c2ac871b8fa5752d4198fbd8f8b3d495324752ef00",
+   "note": "\"chicks fledging within […] is two weeks, and the line keeps \"within\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In display, the male takes short flights upward and comes down slowly, fluttering, with a quick string of high chipping notes.",
+   "key_sha256": "ee9ca78f9b9346d4a3af690f3ecf26e3272d0e9c484e5aef47143f25a40b6ed0",
+   "note": "\"makes short flights […]\": the line is a faithful rewording.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call is one clear, sharp note. The song is made up of trills.",
+   "key_sha256": "710fa7ea79dff069abd8b25aa2d659dd4a8e6cad990bf4acffd7e316d315a170",
+   "note": "\"a clear sharp […]\": \"one clear, sharp note\" restates \"a clear sharp […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also uses rocks that stand in water, and often perches in trees.",
+   "key_sha256": "070007c5fa043dcba89608b9caad04faba3ed34ebc42ca2506e98c98ebc77229",
+   "note": "\"They also use […]\": the line keeps \"often\"; \"in trees\" for \"on trees\" is a plain-word change.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small groups of them roost together in winter.",
+   "key_sha256": "c4b87a38a1acedca82a0dd5b530543e87911606a196f262c333c97f33f67c480",
+   "note": "\"In winter, they […]\": the line says the same.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole, and for “Siberia” the Siberian region of Russia. India is drawn as “Winters”. The book’s other winter lands, the Burmese countries, the Malay Peninsula and the Indo-Malay islands, are not drawn for its words: “About this map” says why.",
+   "key_sha256": "874c78cfe35df5cd539d0adf0c4e1939f02296fc510a2161501ed55063f25f7d",
+   "note": "The legend fills Europe and \"Siberian (Russia)\" as Lives and India as Winters for \"in winter to India\". The rule lists \"Burmese countries; Malay Peninsula; Indo-Malay islands\" as named in the book but not drawn. The grounds do not show the \"About this map\" text itself.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a widespread bird. Tropical parts of Africa and Asia take in several populations that breed in Eurosiberia and then migrate.",
+   "key_sha256": "34afbf9b0315a687ea6e876c78afe1bdefb2afb4cc7af6d73852e00db6b9bac1",
+   "note": "\"widely distributed, with […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One race breeds in the north-east of Asia: in Siberia, and on as far as Korea and Japan. These birds winter in Southeast Asia.",
+   "key_sha256": "8461099ce4d6d8ce1ee86d651709784e55407458f97e38d5473b5fc5ad3252c7",
+   "note": "\"Race robusta breeds […]\" and \"These winter in […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Canary Islands, Madeira and the Azores each have an island form of their own.",
+   "key_sha256": "57aa305a2e59cb416ffa936a724e5216400a1a67dbdd85b06a4819fe2c331a6a",
+   "note": "\"patriciae of the […]\" gives each group its own island form.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sometimes turns up on the islands west of Alaska, and as a vagrant it has been known in California, further south.",
+   "key_sha256": "f16670fdb66bf350a69402f510eecf01c3b447e896dd48383bc9d99430c2ae21",
+   "note": "\"sometimes occur on […]\" and \"further south in […]\" are kept, hedge included.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Longest life, living wild: 8 years",
+   "key_sha256": "04b80a56980dc790f3a46f0fe1f49bac9915dae977f078ea6d607c1d95cd01f1",
+   "note": "\"a maximum of […]\" matches the figure.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "success",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding success: about 80%",
+   "key_sha256": "3c021f13884151d13ad4c6cfab53b12473f1a02e6e3bf3f4a32b0e942100d3c7",
+   "note": "\"the breeding success […]%\" matches the figure, hedge included.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When breeding fails, the main cause is that eggs or chicks are taken by predators.",
+   "key_sha256": "ddc9b78b167d5db40425eeb978dee155a23f89a1343b4de3068c6509031aa1d6",
+   "note": "\"predation of eggs […]\" carries the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A kestrel may sometimes hunt one. And sometimes a common cuckoo is its brood parasite: a bird that has its young raised by another.",
+   "key_sha256": "31278b7333d17ff7d32b406436f9c091aa6afef3f2de00fec917e409fefb53d2",
+   "note": "\"kestrels may sometimes […]\" and \"The common cuckoo […]\" are kept with their hedges. The gloss on what a brood parasite is only explains the term.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p5/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some records tell of adult wagtails feeding chicks that were not their own, but a dipper’s.",
+   "key_sha256": "24df74f03d4c5618a836880cfff0f8c87605d90760d436b78fa21eda5a649757",
+   "note": "\"there are some […]\" carries the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white-throated dipper, in some regions, nests in habitat of the same kind as this wagtail does.",
+   "key_sha256": "f1e213fbf3481aadc03784f2369de2ad025d94530a944ae88fb5da38f454946d",
+   "note": "\"In some parts […]\" carries the line, hedge kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it often feeds at roadsides. Flushed there, it gives a sharp call written “chi-cheep” and flies on up the road, then after some way turns round and goes back to the place it left.",
+   "key_sha256": "fcce597436c4ad3f99750128512914495065508d024e2c6bf3f4149f1ac1675b",
+   "note": "\"often forage along […]\" matches, with \"often\" kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds are known to come back each winter to the very same place, sometimes a small garden in a town.",
+   "key_sha256": "cb301add4475e897f9fd4fbe7af0bd8c20040e82eda49be63244ddc4cfa7f36e",
+   "note": "\"Wintering birds have […]\" carries the line, with \"sometimes\" kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Marmaduke Tunstall gave the bird its scientific name, Motacilla cinerea, in a work of 1771 called Ornithologia Britannica.",
+   "key_sha256": "9b505da8b5c19b514fd2eca68138870c8e667a2a2ac9a1ef9ed3e272f25e274d",
+   "note": "\"introduced by Marmaduke […]\" matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Latin, Motacilla is the pied wagtail’s name. The word is really a small form of the word motare, which means “to move about”; but from medieval times its ending, cilla, was wrongly taken to mean “tail”.",
+   "key_sha256": "d51976e702f9fd163b73180ad91ec6aa2785414ac974529bacb82ae82d56ff8d",
+   "note": "\"Latin name for […]'\" matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word, cinerea, means “ash-grey” in Latin and comes from cinis, the word for ashes.",
+   "key_sha256": "c41452bb8ae8319344864bc38a31b952621373c55fd8f7c4bf7a60e117314d49",
+   "note": "\"cinerea is Latin […]'\" matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book heads its account Motacilla melanope, Gray Wagtail. In Wikipedia’s article melanope is one race of the bird, described as the birds that breed in central Asia and eastern Europe, mainly along mountain chains.",
+   "key_sha256": "4d51ba86c6ccdbf321cc094f183e8012a4cfde5316260e241cb699659caca0ae",
+   "note": "The 1909 book heads \"MOTACILLA MELANOPE Pallas. GRAY WAGTAIL.\" Wikipedia's race melanope is \"the population breeding […]\"; \"mainly\" is kept.",
+   "rests_on": [
+    "H:s",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1909 book, a manual of Philippine birds, lists three names with their places. The first, it says, is used for another bird as well.",
+   "key_sha256": "554d61474cab55feb6355e17f507f690a4755860495ac41f25a6aa4dfcba75a3",
+   "note": "The book lists three names, each with a place: Tam-ba-yuc-yuc (Ticao), a-na-noc-yod (Siquijor) and ba-ti-cu-lo (Manila). The first is \"used for Anthus rufulus also\"; its title is A Manual of Philippine Birds, 1909.",
+   "rests_on": [
+    "names"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”. Both words are Wikipedia’s.",
+   "key_sha256": "accdaef543aa8051ba3917de8d71a6dfb2a1635b60126e10760368c02e0e99c8",
+   "note": "Both \"flies\" and \"beetles\" stand in the sentence \"adult flies, mayflies […]\". The beetle picture was judged a \"stand-in\" for the word, as the line says.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Burmese countries”, and the map does not draw it: the book’s words take in several countries together and name none of them singly.",
+   "key_sha256": "68b5c3a0ae7f7296a55226cdfecfc9a94babaf29b4ecb486b2043725cc627a32",
+   "note": "The book writes \"in winter to India, Burmese countries, Malay Peninsula\". The plural \"Burmese countries\" names no single country, so leaving it undrawn is sound.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Malay Peninsula”, and the map does not draw it: the book names a peninsula, a shape of the land, and not a country.",
+   "key_sha256": "98835e83b9e38151b303a132a63e98e381a3413c5cdbc84bd63b6ec37112eca9",
+   "note": "The book's words are \"Malay Peninsula\", which names a peninsula and not a country of the map's set, so the map leaves it undrawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Indo-Malay islands”, and the map does not draw it: the book names a whole group of islands together, and no one island.",
+   "key_sha256": "ec51574490ce6a6a4d3f7ccc710b70a08c40531af0c99fdcab08d12644551147",
+   "note": "The book's words are \"Indo-Malay islands\", which name a group of islands and no single island.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills for Europe, Siberia and India are from a book of 1909. Sentences of Wikipedia’s add the Azores, Madeira, the Canary Islands, Iran and Turkey, and South-Eastern Asia as a winter land. Africa, Korea and Japan, named in the lines below, are not drawn; nor are California and the islands west of Alaska, where the bird only turns up at times.",
+   "key_sha256": "589021bc768fbf56c56daa108875ba9e4109fc325215954b1d119bc7ded96538",
+   "note": "Europe, Siberia and India rest on McGregor's 1909 book. The Azores, Madeira, Canary Islands, Iran, Turkey and Southeast Asia (\"These winter in […]\") rest on the Wikipedia sentences. The map list shows Africa, Korea, Japan, California and Alaska's islands unfilled, and \"sometimes occur\" and \"as a vagrant\" carry \"only turns up at times\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "edd8ffbecae0bb636d22a21035cd1f91c89f7f6d6d90642fdb4ac7e4f1adee4d",
+   "note": "The book says \"Europe and Siberia\" as the bird's range, so it is found there and \"Lives\" fits. The whole continent is filled by the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Siberian (Russia)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5fa3bcd154836d2b4583780defbb8ad83ac38f1227f997fb841e6a29455966bf",
+   "note": "The book's words \"Europe and Siberia\" name Siberia as a land where the bird is found, which fits \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter to India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "722c878732954722c521bb3c2cde0288589a0e708b15e69928af2c10b4b5e250",
+   "note": "\"in winter to India\" says the bird goes to India for the winter, which fits \"Winters\". It is a destination and not a limit like \"as far as\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Azores” is filled and listed under “Lives”, for these words of Wikipedia’s: “Azores”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0fbb5068475274fe3373669e5b388dc413ee9738d39c7de76d52762afe2e7292",
+   "note": "\"patriciae of the Azores\" names the Azores as the home of an island form of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” is filled and listed under “Lives”, for these words of Wikipedia’s: “Madeira”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "78743c8cd763827af1c0c34983bb41a9a5fca64f8963f32f129d15e50f491159",
+   "note": "\"schmitzi of Madeira\" names Madeira as the home of an island form of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canary Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "09dc9c143b99a41465047892faaad40b8d59ebb1d7b41dd6716e1dce672aa341",
+   "note": "\"canariensis of the […]\" names the Canary Islands as the home of an island form of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Iran” and “Turkey” are filled and listed under “Lives”, for these words of Wikipedia’s: “Iran, Turkey”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "295680a7e26c07a53eb36318680545e9f73a6fc9346e811852b57b0094613b0a",
+   "note": "\"includes caspica of […]\" names Iran and Turkey as lands of a form within the nominate race, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South-Eastern Asia” is filled and listed under “Winters”, for these words of Wikipedia’s: “Southeast Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c2f28e752a46cba002be13280c9626a66c166db7f361aeb1687b2b6af3a954f3",
+   "note": "The sentence \"These winter in […]\" names Southeast Asia as a place where the birds winter, with no hedge. \"These\" points to some population, but that population does winter in the area, which is what the Winters fill shows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wagtail of running water",
+   "key_sha256": "b919666f1dc54fe3794522d260b2015d92c27c63e0f0fb75ec55a32f623ce935",
+   "note": "The grounds say \"always associated with […]\". The title claims no more than that tie, and it does not say \"only\".",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "a17d8a7e019a03a8a192051445afc817f3ad7e702558d11a8dc109000b1fb48b",
+   "note": "Wikidata gives \"wingspan: 26 centimetre\", and \"Wings spread\" names that wingspan fairly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "953a9766e780d779bf13b3d4335eceb83a6a7da7e0f75d9d18107bcde576b09a",
+   "note": "The 26 cm figure is Wikidata's own (\"wingspan: 26 centimetre\"), so the line is right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s weight",
+   "key_sha256": "201ff6fd3435cb71b7ae304c13311734937d0f82d9edd6a1aec86de1e2516665",
+   "note": "Wikidata gives \"mass: 17.4 gram\" with the role \"adult weight\", which the title matches.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "551098a032ec87c319f6b6d6aa4f71d6e87b94743af1bbe845e55a8e2dbeaa8b",
+   "note": "The 17.4 g figure comes from Wikidata's item Q201316, so the line is right.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "8c3dc0d639818fee5c8d473af347707076ba04fb098bb7255f49cbc103f7cc83",
+   "note": "The sentence says \"measuring around 18 […]\", so the row name \"Its length\" fits.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c94e19306e61ebd960195613ad8c06f192cbb32b098a9907076d7b07ee2b3495",
+   "note": "Wikidata gives \"wingspan: 26 centimetre\", and \"Its wings, spread\" names the wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2160a22f9ab4f9fb1f80588630f916a3a0926faf95c6059a727a11bcb4dc23ec",
+   "note": "Under the title stand measures (length, wingspan, mass, the 1909 measurements) and plumage (grey upperparts, yellow vent, supercilium, black throat). \"Size and look\" covers both.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P2050",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size1",
+    "unit",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure:",
+   "key_sha256": "ca60604f78377c38ded2fc52e0c590b96cf97878db7451b2c6ace16cefd3d8ae",
+   "note": "Wikidata gives \"egg incubation period: 13 day\", so the 13 days figure under \"Time on the eggs\" is Wikidata's.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The card prints \"nest: bowl\", and the page shows \"bowl\" under \"On the game card, the nest is:\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4f81d442a6c1831fa71853cb499ba98c68ec93d8b9f4ecb768680e1ccda5d4e0",
+   "note": "Everything under the title is behaviour or voice: the display flight with chipping notes, the call note and trilled song, perching on rocks and trees, and roosting in small groups in winter.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "9584a6a66bb020718901effd50cb941c0460cda80766faf6618f42ad1aca2449",
+   "note": "Everything under the title is range: where it lives, breeds and winters (Europe, Siberia, the Atlantic islands, Iran and Turkey, wintering in India and Southeast Asia) and the vagrant records. \"Where it lives\" claims nothing beyond these grounds.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "ac4e7a58987b847bed651a335f09fd5ff3e76ce31dd696beb9338a5bc4e721fd",
+   "note": "The Least Concern status (Wikidata, citing the IUCN Red List 2021.3) and \"a maximum of […]\" carry the title. Breeding success and predation stand beside them as threats to survival, and the title claims nothing beyond the grounds.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Behaviour_and_ecology/p1/s8",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p5/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Europe is filled whole, and for “Siberia” the Siberian region of Russia. India is drawn as “Winters”. The book’s other winter lands, the Burmese countries, the Malay Peninsula and the Indo-Malay islands, are not drawn for its words: “About this map” says why.",
+   "key_sha256": "705ded4065bb8da9001524518c8b1b45ff001446e8950de542b4c94d892c0e94",
+   "note": "The map rule lists Lives: Europe and Siberian (Russia), and Winters: India. It names the Burmese countries, Malay Peninsula and Indo-Malay islands as \"Named in the book, not drawn\", which matches the line. The \"About this map\" text itself is not among the grounds, so its reason cannot be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The fills for Europe, Siberia and India are from a book of 1909. Sentences of Wikipedia’s add the Azores, Madeira, the Canary Islands, Iran and Turkey. Africa, Southeast Asia, Korea and Japan, named in the lines below, are not drawn; nor are California and the islands west of Alaska, where the bird only turns up at times.",
+   "key_sha256": "b98266426d43ff7e3dd932ebb25818f32abf4d784f5cf8228648fb71abbb44e8",
+   "note": "Europe, Siberia and India come from McGregor 1909. The Azores, Madeira, Canary Islands, Iran and Turkey come from Wikipedia's sentences, and Africa, Southeast Asia, Korea and Japan are absent from the map's list. \"Only turns up at times\" fairly renders \"sometimes occur\" and \"as a vagrant\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "09abe238963c876812909b2e66fb37ab5b3ff79e43fb72b92d378f033ff95f67",
+   "note": "The title stands over the range lines, the map and its legend. All of them say where the bird lives, breeds or winters, so \"Where it lives\" claims nothing beyond them.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book has it resident, or partly migratory, in those parts of the British Islands where streams run near mountains, or even hills. To the flat country and the sea-coast, it says, the bird comes chiefly on migration and in winter.",
+   "key_sha256": "3937b6133b0e98b25497050e0faefaa82be6c6dff5766a36c0bcbb69e9565cbe",
+   "note": "Matches \"resident, or partially migratory, throughout those portions of the British Islands where streams are found in the vicinity of mountains, or even hills\" and \"chiefly a visitor on migration and in winter\" for the flat country and sea-coast.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "look-book",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book knows it easily by the yellow tints of its under parts and by its exceptionally long tail. The bird’s length, it says, depends on the tail’s, which is variable:",
+   "key_sha256": "ead9e91be6c61d3cc9ca0dcb9fcf02eefeb0938b6198e89ee855c485f4d9484c",
+   "note": "Matches \"easily recognizable by the yellow tints of its under parts and its exceptionally long tail\" and \"Length from 7 to 7·5 in., depending upon the length of the tail, which is variable\".",
+   "rests_on": [
+    "habitat1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "food-book",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book lists insects, of the water and others, with small molluscs and crustaceans.",
+   "key_sha256": "5825037fd7cebbbab27268c184566d76ba29d4cc1440260c22b9db327b01b6f3",
+   "note": "Matches \"The food consists of aquatic and other insects, small molluscs and crustaceans\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "eggs-book",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "In an 1899 book the eggs are greyish-white, mottled with pale clay-colour, and sometimes marked at the larger end with a few black hair-streaks. It gives their measures in inches:",
+   "key_sha256": "7c11f749d8562181913e24cf57facafc042175763d83a8fbac4e50be7b701549",
+   "note": "Matches \"greyish-white, mottled with pale clay-colour, and sometimes marked with a few black hair-streaks at the larger end\" and the measures \"·75 by ·55 in.\"; leaving out \"usually 5 in number\" is an allowed omission.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "nest-book",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book finds the nest usually near a stream, in a rugged part of a bank; often in a rough stone wall or a crevice of the rocks. It is made of moss, soft grass and fine roots, with plenty of hair for a lining.",
+   "key_sha256": "b2964d948b69421177d78b1acaedaf48d2afdb7f127f7aae00dafbf82536f11d",
+   "note": "Keeps \"usually near a stream, in some rugged portion of a bank\" and has \"often\" for \"frequently in a rough stone wall or some crevice of the rocks\". The materials match \"moss, soft grass and fine roots, with abundance of hair for a lining\".",
+   "rests_on": [
+    "nest3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "season2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Breeding goes on from April to July. More than one brood may be raised, and a later brood has fewer eggs. The chicks fledge within a fortnight, which is two weeks.",
+   "key_sha256": "4130f32cb0f194e4c963fff3cae418e1547adfbb84920fcfc52468304133bcef",
+   "note": "Matches \"The breeding season […]\" and \"chicks fledging within […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "broods-book",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book says the first eggs are laid in April, that two broods are occasionally reared in a season, and that the male takes his share of sitting on the eggs.",
+   "key_sha256": "d7d34875ddb524edbf1c83ffe266d55a7ee4cb5d2374c5227df66b3401c5e22c",
+   "note": "Matches \"Two broods are occasionally reared in the season; the first eggs being laid in April; and the male takes his share in the task of incubation\".",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "voice-book",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book writes the call-note as a sharply uttered “zis zi”.",
+   "key_sha256": "6a98b67f3251bb1f9034e53411c0532105a9e329ed223d9d2299b3053e0f45b1",
+   "note": "Matches \"The call-note is a sharply uttered zis zi\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "habits-book",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book says it is like its relatives in its constant, rapid movements, but perches on trees beside streams decidedly more than they do.",
+   "key_sha256": "f16913d56cf0f3aa72ee62c45a9732d6010252ba21c74405e4a55d4b63daab2e",
+   "note": "Matches \"In its constant and rapid movements this species resembles its allies, but it is decidedly more addicted to perching on trees by the side of streams\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "which",
+   "kind": "say",
+   "round": "631",
+   "verdict": "doubt",
+   "line": "The United Kingdom is filled whole for “the British Islands”, though the book means their parts with streams near mountains or hills. Ireland is filled only for a sentence of Wikipedia’s. The book’s other lands, in Europe, across Asia and for the winter, are not drawn for its words: “About this map” says why.",
+   "key_sha256": "ed1888b4ece540e79d469de86c8d5fec043bbe10e25a5f1689b6d53a76ec30ef",
+   "note": "The United Kingdom and Ireland parts agree with the legend. But the line says the book's other lands are not drawn, while the legend fills the Canary Islands, Madeira and the Azores (All year) for the book's words \"a resident, as it is also in the Canaries, Madeira and the Azores\". So the line can be read to deny drawings that the map makes.",
+   "rests_on": [
+    "habitat1",
+    "nest2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book has it fairly common in the mountainous, and even the rolling, ground of central and southern Europe, and in summer eastward across Asia as far as Japan. In winter, it says, the bird goes as far south as the Indo-Malayan islands, and in Africa down to Somali-land.",
+   "key_sha256": "f3dc27be7170e7c66751711a1ab9e004a9f24bde5d2041c88ec0062f9efb978c",
+   "note": "The line follows the book's 'in the mountainous and even rolling ground of the central and southern parts of Europe it is fairly common' and 'found in summer across Asia … to … Japan; wintering as far south as the Indo-Malayan islands, and down to Somali-land in Africa'. The 1899 date matches the citation.",
+   "rests_on": [
+    "nest2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "ff-lourdes",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The writer of an 1899 book saw a nest behind a pair of votive crutches (crutches left as an offering) at the entrance to the grotto at Lourdes, in the Pyrenees, where he found the bird very abundant.",
+   "key_sha256": "c5779b28b7ca2c5dd9b4471965fce35e8fdcc3d05ad3e3c814537ea8c3d2b0dd",
+   "note": "The book says 'In the Pyrenees, where the Grey Wagtail is very abundant, I observed a nest behind a pair of votive crutches at the entrance to the grotto at Lourdes'. The gloss on 'votive' adds no claim.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "ff-dax",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "At the baths of Dax, in the Landes, a pair of these birds kept about the courtyard of the hotel. They used to go in at the open windows of its crowded corridors, as if quite at home, to look for flies: so an 1899 book tells.",
+   "key_sha256": "184e929212057de4f222722e1968410c7227d96d11f6384504e95914ffec5e8c",
+   "note": "The line rewords 'a pair of birds which frequented the courtyard of the hotel used to enter the open windows of the thronged corridors, with the utmost familiarity, in search of flies' faithfully.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Grey Wagtail” and gives the scientific name as Motacilla melanope. In Wikipedia’s article melanope is one race of the bird, described as the birds that breed in central Asia and eastern Europe, mainly along mountain chains.",
+   "key_sha256": "5efc45e2464c2bf88cfc2ced055a44e2af0d22c1889dd59a7555898bbcd4e5ea",
+   "note": "The book heads its account 'THE GREY WAGTAIL. Motacilla melanópe, Pallas'. The article says race melanope 'is described as […]', and the line keeps 'mainly'.",
+   "rests_on": [
+    "H:s",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book names “barely reaches the extreme south of Sweden, and is very rare in Northern Germany, while in Russia it is hardly found beyond the latitude of Moscow”, and the map does not draw it: three hedged lands: the bird “barely reaches” Sweden, is “very rare” in Northern Germany, and of Russia the book gives only a limit, a line of latitude.",
+   "key_sha256": "19b74d5a44635f5bf5778f1ae7375abe998f9abc5082c2d320fb5375e57fc5e9",
+   "note": "The book has 'barely reaches the extreme south of Sweden', 'very rare in Northern Germany' and 'hardly found beyond the latitude of Moscow'. These are hedges and a limit, as the note says.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book names “the central and southern parts of Europe it is fairly common; breeding down to the basin of the Mediterranean”, and the map does not draw it: parts of a continent told by directions (“central and southern”), and a limit (“down to”) that is the basin of a sea.",
+   "key_sha256": "f820ff88d324ef58357ba823659ee8c839ea0b896282792c74af1e0c485b1b38",
+   "note": "The book gives 'central and southern parts of Europe', which are directions within a continent, and 'breeding down to the basin of the Mediterranean', which is a limit at a sea's basin.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book names “across Asia (south of about 67° N. lat.) to Persia, Turkestan, the Himalayas, Northern China and Japan; wintering as far south as the Indo-Malayan islands, and down to Somali-land in Africa”, and the map does not draw it: a direction and limits (“Eastward … across … to”, “as far south as”, “down to”): the book says how far the bird goes in summer and in winter, and names these lands as the ends.",
+   "key_sha256": "dfff0a369d76b270753a751efdb8fdb120cdfff085edf6bcd8a0e6492fa4d10e",
+   "note": "The words 'Eastward … across Asia … to', 'as far south as' and 'down to' give a direction and limits, with the named lands at the ends, as the note says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The United Kingdom and the three island groups are filled from a book of 1899. Sentences of Wikipedia’s add Ireland, Western Europe, Eastern Europe, Central Asia, Iran and Turkey. Siberia, Korea and Japan, Southeast Asia and Africa, named in the lines below, are not drawn; nor is the south of Europe, where the book has the bird fairly common.",
+   "key_sha256": "589a312fd1f32d775674758513f68cd2216410dada4c78da0a44ee9f7dec751a",
+   "note": "The map lists the United Kingdom and the three island groups from the book. Iran, Turkey, Western Europe, Ireland, Eastern Europe and […] come from the Wikipedia sentences. Siberia, Korea, Japan, Southeast Asia, Africa and southern Europe are not among the filled areas, and the book has the bird 'fairly common' in 'central and southern parts of Europe'.",
+   "rests_on": [
+    "habitat1",
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s4",
+    "nest2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "631",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “those portions of the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8549cb3e78875fcea5b07667a63fca534e6bd1befe47bc672a46b4013950676c",
+   "note": "The book says 'resident, or partially migratory, throughout those portions of the British Islands'. 'British Islands' is not a name or older name of the United Kingdom: it is a wider group of islands that also takes in Ireland. It is unclear whether the rule lets this name carry the fill.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a resident, as it is also in the Canaries, Madeira and the Azores”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "04625f411718fb31031f80035bc6654b20a44d590e42f30307ca478b8e4627d4",
+   "note": "The book's 'where it is a resident, as it is also in the Canaries' names the Canary Islands by a shorter name. 'Resident' carries the 'All year' fill.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a resident, as it is also in the Canaries, Madeira and the Azores”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "40ae9d2a6efeffe1f43c1eff4819ee4a60e0607444945847f10162cb5538e973",
+   "note": "The book says the bird is \"a resident, as it is also in the Canaries, Madeira and the Azores\". That names Madeira and says it stays there, which fits \"All year\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Azores” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a resident, as it is also in the Canaries, Madeira and the Azores”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "23b299f47efc96cb3a1be5418ce6d95f0625863e2fd0d34fd04085b38aae16de",
+   "note": "The same words, \"a resident, as it is also in ... the Azores\", name the Azores as a place where the bird is resident, which fits \"All year\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f7ff969c4d9da321ee8fe0e604fdf0bfd7962f2ee0e1179659dd9de175898583",
+   "note": "\"The usual clutch […]%\" speaks of the bird's nesting in Ireland, so it carries \"Breeds\". Ireland is the subject of the clause, not a passing mention.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Western Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5322a84efa14e49c164693041d978604e5fba32ef16bc3f8e239c1d2e2f85deb",
+   "note": "\"The nominate form ... is from western […]\" names western Europe as a place of the bird without a hedge. That carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Eastern Europe” is filled and listed under “Breeds”, for these words of Wikipedia’s: “eastern Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3142a3883bc9843ee29911ad9b8e75aee078f01198a8a0133fcbfdd6b2b96882",
+   "note": "\"the population breeding […]\" names eastern Europe as a breeding place. \"mainly along the […]\" only says where within it the birds breed and does not hedge their presence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “central Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "86eec28fcfe0e0de3c3356790b782f9ea3bc053668500a74122a41144e123491",
+   "note": "\"the population breeding […]\" names central Asia as a breeding place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "A wagtail of running water",
+   "key_sha256": "2264edabf5dcfb43db9b4ba475056cc368e31072ec0988283d04b58d77c9c503",
+   "note": "\"The species is […]\" and the 1899 book's \"where streams are found\" carry the title. The part beneath it also gives the other wet places outside the breeding season.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s6",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Wing, in an 1899 book",
+   "key_sha256": "6bbc21cf50425a87b00c1981da406c2d9ecaecd481a2ace194c2242468c974b0",
+   "note": "The book has \"wing 3·3 in.\", which is about 8.4 cm, and the source is Saunders, 1899. The row's name fits.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "88c1c52764f053174f7282ab797fd9e3610c78791c5fad34f35132dcff570185",
+   "note": "Everything under the title is size (length, wingspan, mass, wing) or appearance (plumage, supercilium, eye ring, tail). The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P2050",
+    "wd:P2067:2",
+    "wing",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "habitat1",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "cd83438bda57d1b29c69237210d99f9aaa8f9f9c46e1cf8bb37401445ea17206",
+   "note": "The quoted words \"The eggs, usually 5 in number\" come from Saunders, An Illustrated Manual of British Birds, 1899, so \"An 1899 book says:\" is right.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "39ff59a50c52e37ab2e58ca53fce9a5d797500d57ad698fd94b38b3d02469312",
+   "note": "Everything under the title is behaviour or voice: the display flight with chipping notes, the 'clear sharp call […] trills, the 1899 'zis zi', perching on rocks and trees, and roadside foraging with the 'chi-cheep' call. The title claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Description/p1/s6",
+    "voice1",
+    "wp:Description/p1/s5",
+    "habits2",
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "ec008e9261e02b697edbecf24aeab2ededf3b73c194d5425130a742d9bcb2311",
+   "note": "What stands under it is range and distribution: the Wikipedia race ranges, 'widely distributed… migrating to tropical regions', the 1899 book's range passages and the map. 'Where it lives' claims no more than these. The Ireland ground is a breeding-success sentence, but it is used only for a map fill, which the title does not judge.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "nest2",
+    "nest2",
+    "nest2",
+    "range2",
+    "habitat1",
+    "nest2",
+    "range2",
+    "wp:lead/p1/s4",
+    "nest2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "03c0a097b255f97af896b8ed9902522e31dc5797235317a5ff80d2e8af471f66",
+   "note": "Under the title stand the Red List status from Wikidata ('least concern', IUCN 2021.3) and the lifespan ('maximum of 8 […]'), so both parts of the title are carried. The breeding success ('about 80%') and the predation and brood-parasite lines fall outside the title but do not make it claim more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Behaviour_and_ecology/p1/s8",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p5/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "which",
+   "kind": "say",
+   "round": "632",
+   "verdict": "true",
+   "line": "The Canaries, Madeira and the Azores are filled for the book’s words, as “All year”. The book’s British Islands are not drawn for its words: the United Kingdom and Ireland are filled for a sentence of Wikipedia’s. The book’s other lands, in Europe, across Asia and for the winter, are not drawn either: “About this map” says why.",
+   "key_sha256": "8093b427711355a0f9655fdeb75ed1f029ae96684371ebf8cfdd0a55fbe9af14",
+   "note": "The book says the bird is 'a resident, as it is also in the Canaries, Madeira and the Azores', which carries 'All year'. The legend fills the United Kingdom and Ireland for Wikipedia's 'British Isles', and lists the book's other lands under 'not drawn'. What 'About this map' says is not among the grounds, so I could not check it.",
+   "rests_on": [
+    "habitat1",
+    "nest2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "632",
+   "verdict": "true",
+   "line": "The book names “those portions of the British Islands where streams are found in the vicinity of mountains, or even hills”, and the map does not draw it: the book names a group of islands together, and of it only the portions where streams run near mountains or hills.",
+   "key_sha256": "825efc609f16982efbdc099ba8b71dd0eaea8246d6c4ab5def6146f6eec76e51",
+   "note": "The book says 'throughout those portions of the British Islands where streams are found in the vicinity of mountains, or even hills', which is a group of islands named together and limited to parts of it. The map lists these words as not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "632",
+   "verdict": "true",
+   "line": "Only the three island groups are filled from a book of 1899. Sentences of Wikipedia’s add the United Kingdom and Ireland, Western Europe, Eastern Europe, Central Asia, Iran and Turkey. Siberia, Korea and Japan, Southeast Asia and Africa, named in the lines below, are not drawn; nor is the south of Europe, where the book has the bird fairly common.",
+   "key_sha256": "144437ce34802d3b0a7066757d030a0cbd6af37a190bcfc181f4647e2d9f3966",
+   "note": "The map fills only the Canaries, Madeira and the Azores for the 1899 book, and fills the other lands the line lists for Wikipedia's sentences. Siberia, Korea, Japan, Southeast Asia and Africa are not among the filled areas. The book has the bird 'fairly common' in 'the central and southern parts of Europe', and no southern Europe area is drawn for it.",
+   "rests_on": [
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s4",
+    "nest2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "632",
+   "verdict": "true",
+   "line": "On the map the areas “United Kingdom” and “Ireland” are filled and listed under “Lives”, for these words of Wikipedia’s: “British Isles”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c2e54fa47086a310115d6d2cb708342514c809ca4a4b66fc70c08f927b862922",
+   "note": "The sentence says the nominate form 'is from western […]' with no hedge, which names the British Isles as where the bird lives. That carries the 'Lives' fill for the United Kingdom and Ireland.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "632",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "492401a49bc46c783da80ad1447e803b25e1c8edaaabee5ac33d9f35047248a2",
+   "note": "The title stands over the bird's range as Wikipedia and the 1899 book give it, including where it breeds and winters. 'Where it lives' claims nothing more than those grounds say.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "nest2",
+    "habitat1",
+    "nest2",
+    "nest2",
+    "range2",
+    "habitat1",
+    "nest2",
+    "range2",
+    "wp:lead/p1/s4",
+    "nest2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Only the three island groups are filled from a book of 1899. Sentences of Wikipedia’s add the United Kingdom and Ireland, Western Europe, Eastern Europe, Central Asia, Iran and Turkey. Central Asia and Eastern Europe are each filled whole, though their sentence has the bird breeding there mainly along chains of mountains; so Russia’s part in Europe is coloured to its far north, though the book has the bird hardly beyond the latitude of Moscow. Siberia, Korea and Japan, Southeast Asia and Africa, named in the lines below, are not drawn; nor is the south of Europe, where the book has the bird fairly common.",
+   "key_sha256": "7ec7960aa9d611448c8e6988e5447b21a6b374bb5acfb1cf05c06e0545b1161a",
+   "note": "Most of the note matches the grounds. The book's 'resident' in the Canaries, Madeira and the Azores fills the three island groups. The 'mainly along the […]' hedge is rightly noted, and the lands named are not drawn. But no ground says what land the map's 'Eastern Europe' covers, so the claim that Russia's part in Europe is coloured 'to its far north' is not carried.",
+   "rests_on": [
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s4",
+    "nest2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Eastern Europe” is filled and listed under “Breeds”, for these words of Wikipedia’s: “eastern Europe”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "999d6cb01f8fe67aa60a57a5080d0fdee1c5df61a67f687d552cd6bcb08fb8c2",
+   "note": "The sentence says race melanope is 'the population breeding […]', which names eastern Europe as a breeding place. The hedge 'mainly along the […]' narrows it to a part, which the stated clause allows to fill the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “central Asia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2c179a149fdd5a21d32867d62d6ee0951acd9853b1e6d9d392ded6378acae6c7",
+   "note": "The same sentence names 'central Asia' as where the population is 'breeding', so Breeds is carried. The 'mainly along the […] ... Tien Shan and ... the Himalayas' makes it a part, which the clause covers.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "Only the three island groups are filled from a book of 1899. Sentences of Wikipedia’s add the United Kingdom and Ireland, Western Europe, Eastern Europe, Central Asia, Iran and Turkey. Central Asia and Eastern Europe are each filled whole, though their sentence has the bird breeding there mainly along chains of mountains, and though the book has it in Russia hardly beyond the latitude of Moscow. Siberia, Korea and Japan, Southeast Asia and Africa, named in the lines below, are not drawn; nor is the south of Europe, where the book has the bird fairly common.",
+   "key_sha256": "7fe83c779583ffdd305754ca5677218f7c746af05cb1b846f970a26fefe27162",
+   "note": "The map fills all year only the Canaries, Madeira and the Azores, and the 1899 book calls the bird \"a resident\" there. The other lands filled match the Wikipedia sentences: \"British Isles\", \"western Europe\", \"Iran, Turkey\", and \"eastern Europe and […]\". The book's \"hardly found beyond the latitude of Moscow\" and \"central and southern parts of Europe it is fairly common\" are given rightly, and Siberia, Korea, Japan, Southeast Asia, Africa and southern Europe are not among the filled areas.",
+   "rests_on": [
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s4",
+    "nest2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "which",
+   "kind": "say",
+   "round": "911",
+   "verdict": "true",
+   "line": "The Canaries, Madeira and the Azores are filled for the book’s words, as “All year”. The book’s British Islands are not drawn for its words: the United Kingdom and Ireland are filled for a sentence of Wikipedia’s. The book’s other lands, in Europe, across Asia and for the winter, are not drawn either: “About this map” says why.",
+   "key_sha256": "a78edd11ce6bf533e56d90f167945b576c1ae197ee3b0f0312d0f8c831bd068d",
+   "note": "The book says the bird is \"a resident, as it is also in the Canaries, Madeira and the Azores\", which carries \"All year\". The legend shows the United Kingdom and Ireland filled for Wikipedia's \"British Isles\", not for the book's British Islands, and the book's other lands are listed as not drawn. The \"About this map\" text the line points to is not among the grounds, so its reason could not be checked.",
+   "rests_on": [
+    "habitat1",
+    "nest2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "911",
+   "verdict": "true",
+   "line": "Only the three island groups are filled from a book of 1899. Sentences of Wikipedia’s add the United Kingdom and Ireland, Western Europe, Norway’s main part and Sweden for “Scandinavia”, Eastern Europe, Central Asia, Iran and Turkey. Central Asia and Eastern Europe are each filled whole, though their sentence has the bird breeding there mainly along chains of mountains, and though the book has it in Russia hardly beyond the latitude of Moscow. Sweden is filled whole, though the book has the bird barely reaching its extreme south. Siberia, Korea and Japan, Southeast Asia and Africa, named in the lines below, are not drawn; nor is the south of Europe, where the book has the bird fairly common.",
+   "key_sha256": "d87c55f03c9d801f6b1c27147384e85337a4854f4a4a574069fe4bbbb0c1c117",
+   "note": "The legend matches the list: only the three island groups come from the book, and the rest come from Wikipedia's sentences. The hedges are rendered faithfully: \"mainly along the […]\", \"hardly found beyond the latitude of Moscow\" and \"barely reaches the extreme south of Sweden\". Siberia, Korea, Japan, Southeast Asia, Africa and southern Europe appear in no fill of the map.",
+   "rests_on": [
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s4",
+    "nest2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "911",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)” and “Sweden” are filled and listed under “Lives”, for these words of Wikipedia’s: “Scandinavia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "44f4997daef3e0d6b4106fcf20f8b1ac8ef003327a03cf7ddf94b7005db38264",
+   "note": "\"is from western […]\" names Scandinavia, without a hedge, as a land of the nominate form. Norway and Sweden lie within Scandinavia, so \"Lives\" is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "911",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "2307b1a3e2cb089a40f30839ba73305e11840f026d85567a58553a6cb954763e",
+   "note": "The title stands over statements of where the bird lives, breeds, stays all year and winters, from Wikipedia and from the 1899 book. It claims no more than they do.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "nest2",
+    "habitat1",
+    "nest2",
+    "nest2",
+    "range2",
+    "habitat1",
+    "nest2",
+    "range2",
+    "wp:lead/p1/s4",
+    "nest2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  }
+ ]
+}

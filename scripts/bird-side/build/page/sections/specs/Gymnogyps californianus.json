@@ -1,0 +1,938 @@
+{
+ "bird": "Gymnogyps californianus",
+ "slug": "california-condor",
+ "name": "California Condor",
+ "sources": {
+  "wikipedia": "California_condor",
+  "wikidata": "Q194314"
+ },
+ "why": [
+  "The lead is the condor’s way out of the wild and back: by the article every wild bird was caught by 1987, the birds were bred in captivity and set free again from 1991. The counts stand on one ruler, the article’s two counts for 1987 side by side, and the newest count in a line.",
+  "The bird is the largest land bird of its continent, so Size and look opens with its three measures, and the 1903 book’s spread of the wings stands under Wikipedia’s in the book’s own words. The map is the 1903 book’s (Oregon, California and Lower California) with Arizona and Utah from a sentence of the article; the line under it says where the two differ. Food has no pictures: the build holds none of carrion."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Gone from the wild, and back again",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In 1987 the last wild California condors were caught, and none was left in the wild. They were bred in captivity, and since 1991 condors have been set free again.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p3/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "On Easter Sunday 1987 the last condor still wild was caught. For the number alive at that time the article has two counts: 22 in one place and 27 in another.",
+      "on": [
+       "wp:Recovery_plan/p1/s4",
+       "wp:Recovery_plan/p1/s5",
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Left alive, all in captivity",
+        "stat": {
+         "id": "low22",
+         "fig": "22",
+         "unit": "birds",
+         "as": "22 surviving condors",
+         "on": [
+          "wp:Recovery_plan/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Total count, by 1987",
+        "other": true,
+        "stat": {
+         "id": "all27",
+         "fig": "27",
+         "unit": "birds",
+         "as": "27 individuals",
+         "on": [
+          "wp:lead/p3/s2"
+         ]
+        }
+       },
+       {
+        "label": "Alive in May 2012",
+        "stat": {
+         "id": "y2012",
+         "fig": "405",
+         "unit": "birds",
+         "as": "living individuals had reached 405",
+         "on": [
+          "wp:Population_growth/p2/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "By December 2025 there were 607 condors in the world, by the Fish and Wildlife Service’s count. Even so, few kinds of bird on Earth are rarer.",
+      "on": [
+       "wp:lead/p3/s6",
+       "wp:lead/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "2.49–3",
+        "unit": "m",
+        "as": "2.49 to 3 m",
+        "on": [
+         "wp:Description/p3/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "span-book",
+         "word": "size",
+         "from": "about 9½ feet",
+         "to": "about 9½ feet"
+        }
+       }
+      },
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "109–140",
+        "unit": "cm",
+        "as": "109 to 140 cm",
+        "on": [
+         "wp:Description/p3/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "7–14.1",
+        "unit": "kg",
+        "as": "7 to 14.1 kg",
+        "on": [
+         "wp:Description/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "big1",
+      "say": "It is the largest land bird of North America, and no bird of that continent has a wider wingspan.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is black all over, except for big white patches or bands, shaped like triangles, under the wings. Most of its head is bald; the skin there is grey on young birds, and bright orange and yellow on adults that are breeding.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in conifer forest, oak savanna and rocky shrubland. It is often near cliffs or big trees, where it nests.",
+      "on": [
+       "wp:Habitat/p1/s1",
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far one may travel for food",
+       "stat": {
+        "id": "far",
+        "fig": "250",
+        "unit": "km",
+        "as": "up to 250 km",
+        "on": [
+         "wp:Habitat/p1/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "A condor is a scavenger. Carrion, the meat of animals already dead, is what it eats, and in large amounts.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A 1903 book thought it strong enough to kill young or helpless animals as big as itself, though carrion was its usual food.",
+      "on": [
+       "food"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Best liked are the carcasses of big land mammals, among them cattle, deer, horses, sheep, goats, pigs, donkeys, bears and cougars.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It may also feed on the dead bodies of salmon, of California sea lions and whales, and of smaller mammals, coyotes, squirrels and rabbits for example.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Meat gorged in one meal",
+       "stat": {
+        "id": "meal",
+        "fig": "1–1.5",
+        "unit": "kg",
+        "as": "1–1.5 kilograms",
+        "on": [
+         "wp:Feeding/p1/s9"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It has no sense of smell. It finds a carcass by looking out for other scavengers, such as eagles and smaller vultures.",
+      "on": [
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "one egg",
+        "on": [
+         "wp:Reproduction/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "53–60",
+        "unit": "days",
+        "as": "53 to 60 days",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A female with a mate lays a single bluish-white egg, and only every second year. The egg comes in January at the earliest and in April at the latest.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is simple. A pair makes it in a cave or in a cleft of a cliff, best of all where there are trees to roost in close by and open ground to land on.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Once a female has accepted a male, the two are mates for life.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Both parents sit on the egg. At 5 to 6 months the chick can fly, yet it still roosts and looks for food with its parents until its second year.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Speed in flight",
+       "stat": {
+        "id": "speed",
+        "fig": "90",
+        "unit": "km/h",
+        "as": "up to speeds of 90 km/h",
+        "on": [
+         "wp:Ecology_and_behavior/p1/s3"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Height in flight",
+       "stat": {
+        "id": "height",
+        "fig": "4,600",
+        "unit": "m",
+        "as": "as high as 4,600 m",
+        "on": [
+         "wp:Ecology_and_behavior/p1/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is mainly a soaring bird. It flaps its wings to leave the ground, and once it is fairly high it mostly glides, at times for miles with not one wingbeat.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s1",
+       "wp:Ecology_and_behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A condor lacks a syrinx, so its voice is limited to a few grunts and hisses, which are heard only from very close.",
+      "on": [
+       "wp:Description/p2/s5",
+       "wp:Ecology_and_behavior/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cool",
+      "say": "To cool its body down, a condor lets its droppings fall on its own legs.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-OR",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "only locally distributed in Oregon",
+       "to": "only locally distributed in Oregon"
+      }
+     },
+     {
+      "area": "US-CA",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "restricted in the breeding season to California",
+       "to": "S. of lat. 37°"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "from British Columbia to Lower California",
+       "to": "some little portion of Utah"
+      },
+      "why": "the limits of a range that the book calls former (“from … to …”, “E. to”), with a fort where the writer met the bird in 1865 and a guess (“probably”)"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "known to have occurred in Arizona",
+       "to": "Casual in Alberta"
+      },
+      "why": "two records from a journal of birds met there, the second called “casual”, a straggler; the book does not say that it lives in either land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "including some parts of Lower California",
+       "to": "including some parts of Lower California"
+      },
+      "why": "the book speaks only of “some parts” of that land and does not say which"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Oregon and California are filled whole, though the book finds the bird only locally there and breeding in one part of California. Nothing is filled for the book’s words on Lower California or on its former range; “About this map” lists them.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-AZ",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "northern Arizona"
+     }
+    },
+    {
+     "area": "US-UT",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "southern Utah"
+     }
+    },
+    {
+     "area": "MX-BCN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "northern Baja California"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Oregon and California are filled from a book of 1903; Arizona, Utah and Baja California for a sentence of Wikipedia’s, which names only a part of each. In Oregon, by the last line below, the first wild condor in over 120 years was seen in 2026.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Today wild condors live where they have been set free again: in southern Utah and northern Arizona, in California’s coastal mountains, and in the north of Baja California, in Mexico.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Five centuries ago it ranged over the West Coast and the American Southwest.",
+      "on": [
+       "wp:Historic_range/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book says it once lived along the whole Pacific coast region, from British Columbia to Lower California, and east to Arizona.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In May 2026 a condor was sighted in flight over southern Oregon: the first wild condor seen in that state in over 120 years.",
+      "on": [
+       "wp:Expanded_range/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN lists the species as critically endangered, and NatureServe counts it as Critically Imperiled. Another sentence speaks more loosely of its “endangered status”, without naming a list.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Breeding/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "During the twentieth century its numbers fell sharply. The causes named are lead poisoning, poaching, farm chemicals (DDT) and the destruction of its habitat.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In 1903 a book judged that poison and other dangers were not likely to wipe condors out soon: they were shy, and bred in the roughest country.",
+      "on": [
+       "shy"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Years it may live",
+       "stat": {
+        "id": "life",
+        "fig": "60",
+        "unit": "years",
+        "as": "up to 60 years",
+        "on": [
+         "wp:Ecology_and_behavior/p2/s1"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Lead’s share of wild deaths with a known cause, 1992 to 2013, chicks and fledglings left out",
+       "stat": {
+        "id": "leadshare",
+        "fig": "60",
+        "unit": "%",
+        "as": "over 60%",
+        "on": [
+         "wp:Lead_poisoning/p2/s2"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Lead poisoning, from lead shot in the carcasses they eat, kills more young and grown condors than anything else. Nestlings die most often of trash that their own parents feed them.",
+      "on": [
+       "wp:Obstacles_to_recovery/p1/s4",
+       "wp:Obstacles_to_recovery/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Since July 2008 a California law has made hunters use ammunition without lead where condors range.",
+      "on": [
+       "wp:Lead_poisoning/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A condor is so big that, far off, it can be taken for a small aeroplane.",
+      "on": [
+       "wp:Description/p4/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Take a condor pair’s first egg away, and the pair lays another. Breeders use this: they raise the first chick with puppets, and the parents lay a second egg, or even a third.",
+      "on": [
+       "wp:Breeding/p1/s9",
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Two chicks of the San Diego Zoo’s breeding programme hatched, in 2001 and 2009, from eggs that were never fertilised, the zoo reported in 2021: each had a mother and no father.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Gymnogyps is built from two Greek words: gyps, “vulture”, and gymnos, “bare” or “naked”. The second name, californianus, comes from California, where it is found.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "George Shaw, an English naturalist, described the bird in 1797. His name for it was Vultur californianus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book heads its account “Californian Condor” and sets the name “Queleli” after it.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The Yurok tribe has its own name for the condor: prey-go-neesh. The tribe heads an effort to bring the bird back to the redwoods on the coast of northern California.",
+      "on": [
+       "wp:Expanded_range/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In a big group there is a pecking order, and at a carcass the dominant birds eat first.",
+   "on": [
+    "wp:Ecology_and_behavior/p2/s6",
+    "wp:Ecology_and_behavior/p2/s7"
+   ],
+   "why": "the page passed 60 statements; Behaviour keeps the flight, the voice and the cooling"
+  },
+  {
+   "say": "“Condor” goes back to a Quechua word, kuntur.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page passed 60 statements; true of both condors, not of this one alone"
+  },
+  {
+   "say": "A span as wide as 3.4 m is on report; the widest one verified is 3.05 m. The 1903 book, too, passes on a report of “nearly 11 feet”.",
+   "on": [
+    "wp:Description/p3/s4",
+    "size"
+   ],
+   "why": "hearsay in both sources; the measured span stands on the face"
+  },
+  {
+   "say": "Its average weight is put at 8 kg to 9 kg; Wikidata gives 8.45 kg as an adult’s weight.",
+   "on": [
+    "wp:Description/p3/s3",
+    "wd:P2067"
+   ],
+   "why": "both lie inside the span shown; the page is at 60 statements"
+  },
+  {
+   "say": "A 1903 book gives the weight as “20–25 lbs.” and the length as “4–4½ feet”.",
+   "on": [
+    "weight",
+    "size"
+   ],
+   "why": "both lie inside Wikipedia’s spans; the book’s spread of the wings stands under its figure in the book’s own words, and the page is at 60 statements"
+  },
+  {
+   "say": "Only two swans of North America are longer and heavier: the mute swan, which was brought there, and the trumpeter swan.",
+   "on": [
+    "wp:Description/p4/s2"
+   ],
+   "why": "the page ran long; the line on the largest land bird says the main thing"
+  },
+  {
+   "say": "The female is the smaller of the two, which is unusual among birds of prey.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Its claws are straight and blunt, better for walking than for gripping.",
+   "on": [
+    "wp:Description/p5/s2"
+   ],
+   "why": "the page ran long, and it is at 60 statements"
+  },
+  {
+   "say": "It likes a fresh kill best, yet eats rotten meat when it must; dead birds and reptiles are seldom taken.",
+   "on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6"
+   ],
+   "why": "Food has four tiles"
+  },
+  {
+   "say": "A wild condor often goes a few days, even two weeks, with no meal.",
+   "on": [
+    "wp:Feeding/p1/s9"
+   ],
+   "why": "the figure of one meal rests on the same sentence; Food has four tiles"
+  },
+  {
+   "say": "To win a mate the male’s head goes red; he puffs up the feathers of his neck, spreads his wings and walks slowly up to the female.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "Nesting has four tiles; the line on mates for life keeps the end of the story"
+  },
+  {
+   "say": "The chick hatches with open eyes and now and then needs as much as a week to get out of its shell. It keeps a greyish down until it is nearly full-grown; a 1903 book calls the nestlings’ down whitish.",
+   "on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "nestlings"
+   ],
+   "why": "Nesting has four tiles; the two sources differ on the colour of the down (see the doubts)"
+  },
+  {
+   "say": "An egg is about 280 grams in weight. A 1903 book calls the eggs whitish, unmarked and narrowly elliptical.",
+   "on": [
+    "wp:Breeding/p1/s8",
+    "eggs"
+   ],
+   "why": "the page ran long; the book’s own measure of the egg has no unit"
+  },
+  {
+   "say": "It likes to roost on a high perch, from which it can take off with hardly a wingbeat, and it bathes often and preens for hours.",
+   "on": [
+    "wp:Ecology_and_behavior/p1/s4",
+    "wp:Ecology_and_behavior/p2/s4"
+   ],
+   "why": "Behaviour has four tiles"
+  },
+  {
+   "say": "Lewis and Clark’s expedition saw and shot condors by the Columbia River, near its mouth, in the early 1800s; a 1903 book adds that the birds went at the game those travellers had killed.",
+   "on": [
+    "wp:Historic_range/p2/s1",
+    "columbia"
+   ],
+   "why": "Range has its map and three tiles; the book’s line on the former range covers that coast"
+  },
+  {
+   "say": "Up to the end of the 1880s it was met as far north as an island in British Columbia.",
+   "on": [
+    "wp:Historic_range/p2/s2"
+   ],
+   "why": "Range is full; the book’s line names British Columbia as the northern end"
+  },
+  {
+   "say": "Bird flu killed 21 condors of the flock of Utah and Arizona in 2023.",
+   "on": [
+    "wp:Disease/p1/s1"
+   ],
+   "why": "Conservation has four tiles; lead and trash are the standing causes"
+  },
+  {
+   "say": "Since 1994 condors bred in captivity have been taught to keep away from power lines and from people, and far fewer have died on the lines since.",
+   "on": [
+    "wp:Other_premature_death/p2/s2",
+    "wp:Other_premature_death/p2/s3"
+   ],
+   "why": "Conservation has four tiles"
+  },
+  {
+   "say": "One egg at a time and a first brood at about six years: the bird breeds too slowly to make good its losses quickly.",
+   "on": [
+    "wp:Reproduction/p1/s1"
+   ],
+   "why": "Conservation has four tiles; the sentence uses a word that is also a Red List category’s name, in its plain sense"
+  },
+  {
+   "say": "The work to save it has cost over 35 million dollars since the Second World War.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "the sentence hedges twice, and dollars are no unit a figure may carry"
+  },
+  {
+   "say": "In a Chumash story the condor was white once, and flying too near a fire made it black; the Wiyot tell that it made humankind anew after a flood.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:Relationship_with_humans/p2/s5"
+   ],
+   "why": "stories people tell of the bird, not facts about it; Its names keeps to names"
+  },
+  {
+   "say": "Mistaking it for a small aeroplane possibly happens more often than mistaking it for another kind of bird.",
+   "on": [
+    "wp:Description/p4/s4"
+   ],
+   "why": "the first half of the same sentence is the fun fact; this half is a guess"
+  },
+  {
+   "say": "Neither of the two chicks without a father lived long enough to breed.",
+   "on": [
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "the page passed 60 statements; a sad end to a fun fact"
+  },
+  {
+   "say": "In May 2019 Zion saw the hatching of chick number 1,000 of the rescue.",
+   "on": [
+    "wp:Expanded_range/p1/s6"
+   ],
+   "why": "a count of the programme; three fun facts are the most a page holds"
+  },
+  {
+   "say": "A 1903 book found its general habits, as far as it could tell, the same as the Turkey Buzzard’s, and its flight similar.",
+   "on": [
+    "habits"
+   ],
+   "why": "says little of this bird by itself; the article’s lines on the flight say more"
+  },
+  {
+   "say": "A 1903 book reports the iris as brown by some accounts and carmine by others; the article calls the eyes brownish red.",
+   "on": [
+    "look",
+    "wp:Description/p1/s2"
+   ],
+   "why": "a detail few would see; the page is at 60 statements"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The count for 1987: the article’s opening gives a total of 27, the section on the recovery plan 22, all in captivity, at the capture of the last wild bird. They cannot be ranked from the article; both stand on the lead’s ruler, each named, and the second line of the lead says that there are two.",
+  "The newest count, 607 for December 2025, stands in its sentence without a word for what is counted, so it cannot be a figure; it is said in a line, and the ruler’s last row is the count of May 2012 (405). A request is written.",
+  "The wingspan: Wikipedia gives 2.49 to 3 m (its opening 3.0 m; reports as wide as 3.4 m; the widest verified is 3.05 m). The 1903 book’s “about 9½ feet” is 289.6 cm by the data’s own conversion and lies inside that span. It stands under Wikipedia’s figure in the book’s own words and feet, not as a figure or a row of a ruler: the build’s checker cannot work out anew a book’s number that is written with “½”. Wikidata’s 2.819 m lies inside it too and is not shown; the card prints 277 cm.",
+  "The weight: Wikipedia gives 7 to 14.1 kg (its opening: up to 14 kg). Wikidata’s 8.45 kg (adult weight) and the 1903 book’s “20–25 lbs.” lie inside that span and are not shown; the book’s is a quotation in its data, not a number.",
+  "How far it travels: the Habitat section says single birds are known to go up to 250 km for food; the Feeding section says wild condors often travel that far in a day. The figure is the first, with its hedge.",
+  "How often it lays: one egg every second year by the Breeding section; an egg each year or every second year by a sentence of the section on lead. The line under Nesting follows the first.",
+  "The life span: up to 60 years in two places of the article, over 50 years in a third. The figure is the first.",
+  "The down of the young: greyish by the article, whitish by the 1903 book. Neither is shown; both are among the candidates.",
+  "What it kills: the 1903 book holds it strong enough to destroy young or helpless animals of its own size; the article sets it apart from the Andean condor by that one’s habit of killing small animals. The book’s stands as the book’s, with its year, under the line that calls the bird a scavenger.",
+  "The 1903 book’s guess that poison and other dangers would not soon wipe the bird out is told as a guess of that year, under the line on its fall in the twentieth century.",
+  "The map, the book’s present range: Oregon is filled as “Lives” and California as “Breeds”, each whole, though the book finds the bird only locally there and breeding only west of the Sierra Nevada, south of latitude 37°.",
+  "The map, Lower California: the book has the bird breed in some parts of it. The name is the old one of the whole peninsula, which is two states of the map’s set today. A first spec filled both for the name; the second reader doubted each of the two (round 601), since “some parts” does not tell which state is meant. The words are now among the places not drawn, and the northern state is filled for the article’s sentence instead. The reason given for not drawing them was worded three times (rounds 602 to 604): a reader would not take from the page that the peninsula is two states today, nor that no area has its name; the reason that passed keeps to the book’s “some parts”.",
+  "Size and look had a ruler that set the length beside the book’s spread of the wings, and a line under it that the wings are more than twice the bird’s length. The line was doubted in round 601 (the article’s own span can give less than twice) and dropped; the ruler went when the book’s number could not stay a figure (see the wingspan). The part now has three tiles.",
+  "The map, what else is not drawn from the book: the former range (British Columbia to Lower California, east to Arizona, probably a little of Utah) and the single records from Arizona and Alberta. The book’s other passage, on the Columbia river early in its century, is not listed: the page rests on that passage nowhere, and a river is no area of the set.",
+  "The map, Wikipedia’s places: Arizona, Utah and Baja California are filled as “Lives” for the opening’s sentence on where the bird was set free again, each by the clause “part” (it names the north of the first and third and the south of the second). California is named there too and is the book’s fill already. Mexico as a country is not filled: the sentence names its one state. Not added: Oregon’s single sighting of 2026 (the book fills Oregon; the line under the map says how the two differ), British Columbia (the 1880s), Texas, New Mexico, Nevada and Florida (bones and remains), Idaho (a breeding centre).",
+  "The status: Wikidata’s Critically Endangered is of the Red List’s edition 2021.3. The article’s opening names the same status without a year and adds a rank of NatureServe’s; a sentence of the Breeding section speaks of an “endangered status” without a list, and the second reader would not pass it as stating no other status (round 601). Both are told in the second line of the status. Two more sentences use a status word in a plain sense and are named in status_read; one more, on the bird’s slow breeding, uses the word “vulnerable” in its plain sense and is not found by the generator’s pattern; the page does not rest on it.",
+  "The word “syrinx” in the line on the voice is the article’s and is not explained: the sources do not say what it is.",
+  "The card’s nest type is “ground”; the article has the nest in caves and clefts of cliffs, and once in a hollow tree. The card’s word is shown as the card’s.",
+  "Not used from Wikidata: “endemic to: United States” (the article has the bird in Mexico too), the three habitats (the article’s sentence names the same and more exactly), the wingspan and the mass (see above), and the range map image (a file of someone else’s).",
+  "Food has no pictures: the build holds no picture of carrion or of a large dead mammal, and a rabbit or a squirrel under the food of a bird that mostly eats big carcasses would mislead.",
+  "The lead’s second ruler row is drawn in the other colour because it is the other count for the same time, not another kind of thing.",
+  "Length: the page stands above the guide’s aim in words on the face; the map with its legend and its two lines takes over a fifth of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Historic_range/p3/s1",
+   "why": "a plain word for the bird in a sentence on two viewing sites of the 1970s; no Red List category is given and no year of a listing"
+  },
+  {
+   "on": "wp:Condor_Watch/p1/s4",
+   "why": "is about single birds in danger of lead poisoning, not about a status of the species"
+  }
+ ]
+}

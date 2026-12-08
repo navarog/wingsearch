@@ -1,0 +1,721 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dendrocopos major",
+ "common": "Great Spotted Woodpecker",
+ "card": {
+  "id": 396,
+  "common": "Great Spotted Woodpecker",
+  "set": "asia",
+  "points": 6.0,
+  "wingspan_cm": 41,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Woodpeckers can make up to 12,000 pecks a day, at around 20 pecks a second.",
+  "power": "Gain 1 [invertebrate] or [seed] from the birdfeeder, if there is one.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 475,
+   "page": "275",
+   "lines": [
+    [
+     475,
+     2
+    ],
+    [
+     475,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "275",
+     "text_layer": "GREAT SPOTTED WOODPECKER. Dendrocopus major (Linnaeus).",
+     "text": "GREAT SPOTTED WOODPECKER. Déndrocopus major (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Dendrocopus major (Linnaeus)",
+       "scan": "Déndrocopus major (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Great Spotted Woodpecker”, Dendrocopus major (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n474/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 475,
+   "page": "275",
+   "lines": [
+    [
+     475,
+     4
+    ],
+    [
+     475,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "275",
+     "text_layer": "The Great Spotted Woodpecker is often supposed to be rarer than it really is, in consequence of its retiring nature and its habit of confining itself to the higher branches of trees; but nowhere in the British Islands can it be considered abundant.",
+     "text": "The Great Spotted Woodpecker is often supposed to be rarer than it really is, in consequence of its retiring nature and its habit of confining itself to the higher branches of trees; but nowhere in the British Islands can it be considered abundant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n474/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n474/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 475,
+   "page": "275",
+   "lines": [
+    [
+     475,
+     7
+    ],
+    [
+     475,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "275",
+     "text_layer": "It is, however, fairly distributed throughout the wooded portions of England, and though naturally rare in the treeless parts of Cornwall, and scarce in Wales (where it is increasing in Brecon), it is not infrequent in many of the southern and midland counties.",
+     "text": "It is, however, fairly distributed throughout the wooded portions of England, and though naturally rare in the treeless parts of Cornwall, and scarce in Wales (where it is increasing in Brecon), it is not infrequent in many of the southern and midland counties.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n474/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n474/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 475,
+   "page": "275",
+   "lines": [
+    [
+     475,
+     11
+    ],
+    [
+     475,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "275",
+     "text_layer": "North of Durham it becomes rare as a breeding species; and in Scotland, where it formerly nested up to the Moray basin, it has only recently been found breeding in the south-east.",
+     "text": "North of Durham it becomes rare as a breeding species; and in Scotland, where it formerly nested up to the Moray basin, it has only recently been found breeding in the south-east.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n474/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n474/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 475,
+   "page": "275",
+   "lines": [
+    [
+     475,
+     14
+    ],
+    [
+     475,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "275",
+     "text_layer": "Unlike our other Woodpeckers, this species is an irregular migrant from the Continent, and occurs in autumn from the Shetlands and Orkneys southward, especially along the east coast: sometimes in considerable numbers.",
+     "text": "Unlike our other Woodpeckers, this species is an irregular migrant from the Continent, and occurs in autumn from the Shetlands and Orkneys southward, especially along the east coast: sometimes in considerable numbers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n474/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n474/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 475,
+   "page": "275",
+   "lines": [
+    [
+     475,
+     21
+    ],
+    [
+     476,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 475,
+     "page": "275",
+     "text_layer": "This Woodpecker has wandered to the Faroes, and is the only",
+     "text": "This Woodpecker has wandered to the Færoes, and is the only",
+     "differences": [
+      {
+       "text_layer": "Faroes",
+       "scan": "Færoes"
+      }
+     ]
+    },
+    {
+     "leaf": 476,
+     "page": "276",
+     "text_layer": "member of the family which regularly visits Heligoland in autumn; doubtless on its migration from Scandinavia, where it breeds up to 70\" N. lat.",
+     "text": "member of the family which regularly visits Heligoland in autumn; doubtless on its migration from Scandinavia, where it breeds up to 70° N. lat.",
+     "differences": [
+      {
+       "text_layer": "70\" N. lat.",
+       "scan": "70° N. lat."
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n474/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n474/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 476,
+   "page": "276",
+   "lines": [
+    [
+     476,
+     11
+    ],
+    [
+     476,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "276",
+     "text_layer": "In the Canaries our northern form occurs.",
+     "text": "In the Canaries our northern form occurs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 476,
+   "page": "276",
+   "lines": [
+    [
+     476,
+     12
+    ],
+    [
+     476,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "276",
+     "text_layer": "The nesting-hole, smaller than that made by the preceding species, is generally hacked out in a similar manner; but, according to good authorities, a natural cavity in a dead branch is sometimes prolonged and utilized, and several holes are often cut out before the bird is satisfied.",
+     "text": "The nesting-hole, smaller than that made by the preceding species, is generally hacked out in a similar manner; but, according to good authorities, a natural cavity in a dead branch is sometimes prolonged and utilized, and several holes are often cut out before the bird is satisfied.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 476,
+   "page": "276",
+   "lines": [
+    [
+     476,
+     16
+    ],
+    [
+     476,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "276",
+     "text_layer": "The 6-7 eggs, laid on the bare wood about the middle of May, are creamy-white in colour, and in shape rather less pyriform than those of the Green Woodpecker: measurements \"98 by 75 in.",
+     "text": "The 6–7 eggs, laid on the bare wood about the middle of May, are creamy-white in colour, and in shape rather less pyriform than those of the Green Woodpecker: measurements ·98 by ·75 in.",
+     "differences": [
+      {
+       "text_layer": "\"98 by 75 in",
+       "scan": "·98 by ·75 in"
+      },
+      {
+       "text_layer": "6-7",
+       "scan": "6–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 476,
+   "page": "276",
+   "lines": [
+    [
+     476,
+     20
+    ],
+    [
+     476,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "276",
+     "text_layer": "It has been noticed in captivity that this bird descends by a series of jerks with the tail downwards, but in the wild state the mode of progression is usually diagonally or spirally upwards.",
+     "text": "It has been noticed in captivity that this bird descends by a series of jerks with the tail downwards, but in the wild state the mode of progression is usually diagonally or spirally upwards.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 476,
+   "page": "276",
+   "lines": [
+    [
+     476,
+     22
+    ],
+    [
+     476,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "276",
+     "text_layer": "The food consists of insects and their larvae, but in autumn the berries of the mountain-ash, nuts, acorns &c. are eaten.",
+     "text": "The food consists of insects and their larvæ, but in autumn the berries of the mountain-ash, nuts, acorns &c. are eaten.",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 476,
+   "page": "276",
+   "lines": [
+    [
+     476,
+     24
+    ],
+    [
+     476,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "276",
+     "text_layer": "The note is a sharp keek or gick, and sometimes a low, reiterated tra, but the male often makes a loud vibrating noise by rapidly hammering with his bill on the bark of a tree.",
+     "text": "The note is a sharp keek or gick, and sometimes a low, reiterated tra, but the male often makes a loud vibrating noise by rapidly hammering with his bill on the bark of a tree.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 476,
+   "page": "276",
+   "lines": [
+    [
+     476,
+     31
+    ],
+    [
+     476,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "276",
+     "text_layer": "Length 9-4 in.",
+     "text": "Length 9·4 in.",
+     "differences": [
+      {
+       "text_layer": "9-4",
+       "scan": "9·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up"
+   ],
+   "label": "Length",
+   "value": "9·4",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "23.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 476,
+   "page": "276",
+   "lines": [
+    [
+     476,
+     31
+    ],
+    [
+     476,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 476,
+     "page": "276",
+     "text_layer": "wing 5-5 in.",
+     "text": "wing 5·5 in.",
+     "differences": [
+      {
+       "text_layer": "5-5",
+       "scan": "5·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n475/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "5·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat2",
+     "nest1",
+     "habitat3",
+     "habitat4",
+     "range2",
+     "nest2",
+     "nest3",
+     "range3",
+     "food1",
+     "voice1",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 476,
+   "parts": [
+    [
+     "Between the Persian",
+     "pectoral band."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 476,
+   "parts": [
+    "Length 9-4 in.; wing 5-5 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 476,
+   "parts": [
+    [
+     "In ignorance of",
+     "by Prof."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat2",
+  "nest1",
+  "habitat3",
+  "habitat4",
+  "range2",
+  "nest2",
+  "nest3",
+  "range3",
+  "food1",
+  "voice1",
+  "number1",
+  "number2"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Black-capped Titmouse.",
+     "picture_has": "BLACK–CAPPED TITMOUSE.",
+     "class": "punctuation"
+    }
+   ],
+   "note": "The mark joining BLACK and CAPPED is a thin stroke about as long as one of the small capitals, longer than the hyphens of the other headings in this set (MOOSE-BIRD, GREEN-CRESTED, BLACK-AND-WHITE); it looks like a short dash (en) and not a hyphen. Not quite certain: it could be a long hyphen of the small-capital fount. All else agrees: P. atricapil'lus. (Lat. ater, black; capillus, hair. Fig. 130.) ... COMMON CHICKADEE., names in capitals and small capitals, the c of 'capped' a small capital. The stress mark after 'atricapil' is a short upright-to-slanted stroke in print, a straight apostrophe in the words.",
+   "words": "P. atricapil'lus. (Lat. ater, black; capillus, hair. Fig. 130.) Black-capped Titmouse. Common Chickadee.",
+   "then": "kept: enlarged, the stroke between “Black” and “capped” is about as long as a small capital, longer than the hyphens of other headings; it joins the two halves of one compound word and is read as the hyphen of the small-capital type; that reading is not certain"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All eight figures agree. The dash after 0.65 stands at a line end, 0.75 beginning the next line.",
+   "words": "Extremes: Length 4.75–5.50; extent 7.50–8.50; wing and tail 2.35–2.65; tarsus 0.65–0.75."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'northward' is divided at a line end (north-ward); 'well-known' has its hyphen within the line.",
+   "words": "Eastern N. Am., from the Middle States northward, very abundant, well-known by its familiar habits and peculiar notes."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The 0 before .47 is broken at top and bottom (shows like a pair of brackets) but reads as 0. A small speck follows the comma after 0.47 at the line end.",
+   "words": "Nest in holes of trees, stumps, or fences, natural or excavated by the bird, made of grasses, mosses, hair, fur, feathers, etc.; eggs 6–8, 0.58 × 0.47, white, fully sprinkled with reddish-brown dots and spots."
+  },
+  "cap-1": {
+   "same": true,
+   "note": "The sign before ', adult' is the female sign (ring above, cross below), as in the words; a wide blank space stands between 'CHICKADEE.' and the sign, with no other sign visible in it. Uncertain: the h of 'white' is closed at the foot and looks like a b ('wbite'); read as h but not vouched for.",
+   "words": "♀, adult: Crown and nape, with chin and throat, black, separated by white sides of the head."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 5.25"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 8.00"
+  }
+ }
+}

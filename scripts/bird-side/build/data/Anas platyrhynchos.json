@@ -1,0 +1,695 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anas platyrhynchos",
+ "common": "Mallard",
+ "card": {
+  "id": 166,
+  "common": "Mallard",
+  "set": "core",
+  "points": 0.0,
+  "wingspan_cm": 89,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Mallards are among the most abundant ducks in the world.",
+  "power": "Draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 394,
+   "page": "914",
+   "lines": [
+    [
+     394,
+     8
+    ],
+    [
+     394,
+     12
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "914",
+     "text_layer": "A. bos'cas.",
+     "text": "A. bos'cas.",
+     "differences": []
+    },
+    {
+     "leaf": 394,
+     "page": "914",
+     "text_layer": "Mallard. Common Wild Duck and Drake. Domestic Duck aud Drake. Duckin- MALLARD {i.e., Duck 9 and $, \"mallard\" being same word as male.) Stock Duck. \"English\" Duck. \"French\" Duck. Gray Duck (?). Gray Mallard (?). Green-head (<?).",
+     "text": "Mallard. Common Wild Duck and Drake. Domestic Duck and Drake. Duckinmallard (i. e., Duck ♀ and ♂, “mallard” being same word as male.) Stock Duck. “English” Duck. “French” Duck. Gray Duck (♀). Gray Mallard (♀). Green-head (♂).",
+     "differences": [
+      {
+       "text_layer": "aud Drake",
+       "scan": "and Drake"
+      },
+      {
+       "text_layer": "Duckin- MALLARD {i.e., Duck 9 and $, \"mallard\"",
+       "scan": "Duckinmallard (i. e., Duck ♀ and ♂, “mallard”"
+      },
+      {
+       "text_layer": "\"English\" Duck. \"French\" Duck.",
+       "scan": "“English” Duck. “French” Duck."
+      },
+      {
+       "text_layer": "Gray Duck (?). Gray Mallard (?). Green-head (<?).",
+       "scan": "Gray Duck (♀). Gray Mallard (♀). Green-head (♂)."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. boscas, “Mallard”: the card's bird under Coues's name",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “bos” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "bos'cas",
+        "picture_has": "bos′cas",
+        "class": "quotes"
+       }
+      ],
+      "note": "Letters, capitals and full stops agree. The only difference is the form of the stress mark after 'bos': the print has a short slanting stroke like a prime (′), the words set it as a straight apostrophe ('). The mark is neither left out nor added.",
+      "words": "A. bos'cas.",
+      "then": "kept: the mark after “bos” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "male",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 394,
+   "page": "914",
+   "lines": [
+    [
+     394,
+     12
+    ],
+    [
+     394,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "914",
+     "text_layer": "Adult ^J: Bill greenish-yellow. Feet orauge-red. Iris brown. Head aud upper neck glossy-green, succeeded by a white ring. Breast purplish-chestnut.",
+     "text": "Adult ♂: Bill greenish-yellow. Feet orange-red. Iris brown. Head and upper neck glossy-green, succeeded by a white ring. Breast purplish-chestnut.",
+     "differences": [
+      {
+       "text_layer": "Adult ^J:",
+       "scan": "Adult ♂:"
+      },
+      {
+       "text_layer": "orauge-red",
+       "scan": "orange-red"
+      },
+      {
+       "text_layer": "Head aud",
+       "scan": "Head and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 394,
+   "page": "914",
+   "lines": [
+    [
+     394,
+     39
+    ],
+    [
+     394,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "914",
+     "text_layer": "Length 22.00-24.00; extent 32.00-36.00; wing 10.00-11.00; tail 3.00-4.00; bill about 2.00; tarsus rather less; middle toe and claw more. In the drake, a tuft of curly feathers on tail; and in one of his moults a plumage like that of the duck. Weight 2 or 3 pounds.",
+     "text": "Length 22.00–24.00; extent 32.00–36.00; wing 10.00–11.00; tail 3.00–4.00; bill about 2.00; tarsus rather less; middle toe and claw more. In the drake, a tuft of curly feathers on tail; and in one of his moults a plumage like that of the duck. Weight 2 or 3 pounds.",
+     "differences": [
+      {
+       "text_layer": "22.00-24.00",
+       "scan": "22.00–24.00"
+      },
+      {
+       "text_layer": "32.00-36.00",
+       "scan": "32.00–36.00"
+      },
+      {
+       "text_layer": "10.00-11.00",
+       "scan": "10.00–11.00"
+      },
+      {
+       "text_layer": "3.00-4.00",
+       "scan": "3.00–4.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 394,
+   "page": "914",
+   "lines": [
+    [
+     394,
+     39
+    ],
+    [
+     394,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "914",
+     "text_layer": "Length 22.00-24.00",
+     "text": "Length 22.00–24.00",
+     "differences": [
+      {
+       "text_layer": "22.00-24.00",
+       "scan": "22.00–24.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up"
+   ],
+   "label": "Length",
+   "value": "22.00–24.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "55.9–61.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 394,
+   "page": "914",
+   "lines": [
+    [
+     394,
+     39
+    ],
+    [
+     394,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "914",
+     "text_layer": "extent 32.00-36.00",
+     "text": "extent 32.00–36.00",
+     "differences": [
+      {
+       "text_layer": "32.00-36.00",
+       "scan": "32.00–36.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "32.00–36.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "81.3–91.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 394,
+   "page": "914",
+   "lines": [
+    [
+     394,
+     42
+    ],
+    [
+     394,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "914",
+     "text_layer": "Northern Hemisphere; nearly everywhere domesticated, being the well-known original of the barnyard Duck.",
+     "text": "Northern Hemisphere; nearly everywhere domesticated, being the well-known original of the barnyard Duck.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 394,
+   "page": "914",
+   "lines": [
+    [
+     394,
+     43
+    ],
+    [
+     394,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "914",
+     "text_layer": "Wild in abundance nearly throughout North America, breeding in much of U. S. as well as farther north; uncommon in New England, and not known to breed, being replaced there and farther northeast by the Dusky Duck.",
+     "text": "Wild in abundance nearly throughout North America, breeding in much of U. S. as well as farther north; uncommon in New England, and not known to breed, being replaced there and farther northeast by the Dusky Duck.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 394,
+   "page": "914",
+   "lines": [
+    [
+     394,
+     45
+    ],
+    [
+     394,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "914",
+     "text_layer": "Nest on ground, of trash and feathers; eggs usually 6-10, 2.35 X 1.65, smooth, yellowish-drab or some similar dingy color.",
+     "text": "Nest on ground, of trash and feathers; eggs usually 6–10, 2.35 × 1.65, smooth, yellowish-drab or some similar dingy color.",
+     "differences": [
+      {
+       "text_layer": "2.35 X 1.65",
+       "scan": "2.35 × 1.65"
+      },
+      {
+       "text_layer": "6-10",
+       "scan": "6–10"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 394,
+   "page": "914",
+   "lines": [
+    [
+     394,
+     47
+    ],
+    [
+     394,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "914",
+     "text_layer": "Obb. — An anomalous Duck, with the general aspect of a Mallard, but nearly as large as a Goose, is occasionally taken on the Atlantic coast; it is unquestionably part Mallard, the balance of its parentage believed to be Muscovy; Anas maxima GossE; Fuligula viola Bell.",
+     "text": "Obs. — An anomalous Duck, with the general aspect of a Mallard, but nearly as large as a Goose, is occasionally taken on the Atlantic coast; it is unquestionably part Mallard, the balance of its parentage believed to be Muscovy; Anas maxima Gosse; Fuligula viola Bell.",
+     "differences": [
+      {
+       "text_layer": "Obb.",
+       "scan": "Obs."
+      },
+      {
+       "text_layer": "GossE",
+       "scan": "Gosse"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cross",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 394,
+   "page": "914",
+   "lines": [
+    [
+     394,
+     50
+    ],
+    [
+     394,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "914",
+     "text_layer": "The Mallard is known to x with various other species, including the Dusky Duck, A. obscura; VintaXX, Dafila acuta; ShoveUer, Spattila clypeata; GaAwaW, Chaidelasmus streperus; Green-winged Teal, Neition crecca; and even with the Merganser!",
+     "text": "The Mallard is known to × with various other species, including the Dusky Duck, A. obscura; Pintail, Dafila acuta; Shoveller, Spatula clypeata; Gadwall, Chaulelasmus streperus; Green-winged Teal, Nettion crecca; and even with the Merganser!",
+     "differences": [
+      {
+       "text_layer": "to x with",
+       "scan": "to × with"
+      },
+      {
+       "text_layer": "VintaXX",
+       "scan": "Pintail"
+      },
+      {
+       "text_layer": "ShoveUer, Spattila",
+       "scan": "Shoveller, Spatula"
+      },
+      {
+       "text_layer": "GaAwaW, Chaidelasmus",
+       "scan": "Gadwall, Chaulelasmus"
+      },
+      {
+       "text_layer": "Neition",
+       "scan": "Nettion"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n393/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "male",
+     "size",
+     "len",
+     "ext",
+     "range1",
+     "nest1",
+     "nest2",
+     "range2",
+     "cross"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 394,
+   "parts": [
+    [
+     "Speculum violet, purplish,",
+     "light edgings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 394,
+   "parts": [
+    "Adult 9: Feet and wings as in the ^."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 394,
+   "parts": [
+    [
+     "Entire bodycolors variegated",
+     "claw more."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 395,
+   "parts": [
+    "Feet orange-red, with dusky webs."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 395,
+   "parts": [
+    [
+     "General plumage dusky-brown,",
+     "in fulvigida."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 395,
+   "parts": [
+    [
+     "Wing-coverts dusky-gray, the",
+     "violet speculum."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 395,
+   "parts": [
+    [
+     "The general blackish",
+     "on bill."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 395,
+   "parts": [
+    [
+     "Chiefly Eastern North",
+     "Iowa, etc.)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 395,
+   "parts": [
+    "Abundant along the Atlantic coast to Labrador."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 395,
+   "parts": [
+    [
+     "Nest on ground,",
+     "2.40 X 1-75."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "male",
+  "size",
+  "len",
+  "ext",
+  "range1",
+  "nest1",
+  "nest2",
+  "range2",
+  "cross"
+ ]
+}

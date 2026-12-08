@@ -2,25 +2,25 @@
  "bird": "Ardea alba",
  "fills": [
   {
-   "area": "RUS",
+   "area": "su-RUE",
    "kind": "lives",
    "words": "the south of Russia, it is still common",
    "fact": "map1"
   },
   {
-   "area": "ITA",
+   "area": "su-ITX",
    "kind": "lives",
    "words": "in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain",
    "fact": "map2"
   },
   {
-   "area": "FRA",
+   "area": "su-FXX",
    "kind": "lives",
    "words": "in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain",
    "fact": "map2"
   },
   {
-   "area": "ESP",
+   "area": "su-ESX",
    "kind": "lives",
    "words": "in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain",
    "fact": "map2"
@@ -77,7 +77,7 @@
    "source": "wikipedia"
   },
   {
-   "area": "DNK",
+   "area": "su-DNK",
    "kind": "breeds",
    "words": "Sweden in 2012 and in Denmark",
    "fact": "mapw3",

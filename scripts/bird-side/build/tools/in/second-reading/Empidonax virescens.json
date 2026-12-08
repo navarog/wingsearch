@@ -1,0 +1,45 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: E. vires'cens. (Lat. virescens, growing green, greenish.) SMALL GREEN-CRESTED or so-called “ACADIAN” FLYCATCHER. Names in capitals and small capitals (type style), the c of 'crested' a small capital; 'or so-called' in italic small letters; double curly quotation marks round Acadian, as in the words. 'so-called' is divided at the line end after 'so-', so the picture cannot show whether the hyphen belongs to the word. The stress mark after 'vires' is a slanted prime-like stroke in print, a straight apostrophe in the words. Uncertain: the n of 'growing' is closed at the foot and looks like a u ('growiug'); read as n but not vouched for.",
+   "words": "E. vires'cens. (Lat. virescens, growing green, greenish.) Small Green-crested or so-called “Acadian” Flycatcher."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'green' of olive-green is in italics (type style).",
+   "words": "Adult ♂ ♀: Above, olive-green, clear, light, continuous and uniform"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The last figure of 6.25 has a weak top stroke but reads as 5. The dash between 5.75 and 6.25 is short (en), the dash after 6.25 is long (em), as in the words.",
+   "words": "Largest: 5.75–6.25 — rather over than under 6.00; extent rather over than under 9.50;"
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Every semicolon and capital agrees; Nebraska and throughout are divided at line ends. Uncertain: the n of 'woodland' is closed at the foot and looks like a u ('woodlaud'); read as n but not vouched for.",
+   "words": "Eastern U. S., southerly, scarcely known in New England, where it is rare or casual as far N. as Massachusetts; N. in the interior to southern New York, southern Michigan, Wisconsin, Minnesota, rarely Manitoba; W. to the limit of trees in Nebraska, Kansas, Indian Territory, and Texas; S. in winter through Mexico to Ecuador; Cuba; an abundant bird of woodland in our middle districts in summer; migratory; breeds throughout its N. Am. range, mostly in June, but in May in the South; winters extralimital."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "'syllables' is divided at the line end (sylla-bles).",
+   "words": "it has a harsh abrupt note of two syllables."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Figures 3.00, 2.00, 2.00 x 1.00 agree. Uncertain: the mark after 'outside' at the end of the second line is faint; it looks like a comma with a weak tail and could be taken for a full stop.",
+   "words": "Nest in trees, low or at no great elevation, semi-pensile in horizontal fork of a slender bough, thin and open-worked, shallow, flat, saucer-shaped, hardly 3.00 in diameter outside, and 2.00 or less deep, with a cavity about 2.00 × 1.00."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Apostrophe of Pewee's is typographic (curly) in print and in the words. All six figures agree.",
+   "words": "Eggs 2–4, mostly 3, creamy or pale buff, boldly spotted with reddish and darker browns, especially about the larger end, like a Wood Pewee’s; size from 0.78 × 0.56 down to 0.67 × 0.50, averaging about 0.73 × 0.53."
+  },
+  "acadia-1": {
+   "same": true,
+   "note": "'acadicus' is in italics and divided at the line end (acadi-cus).",
+   "words": "The long-established name acadicus, geographically false for a bird which never reaches Acadia (Nova Scotia),"
+  }
+ }
+}

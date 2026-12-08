@@ -1,0 +1,134 @@
+{
+ "bird": "Anas crecca",
+ "fills": [
+  {
+   "area": "ISL",
+   "kind": "lives",
+   "words": "During summer the Teal is common in Iceland and the north of Europe",
+   "fact": "map5"
+  },
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "During summer the Teal is common in Iceland and the north of Europe",
+   "fact": "map5"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "It is distributed over Asia",
+   "fact": "map7"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "breeds",
+   "words": "it nests, sparsely, throughout the south of England, and even occasionally along the valley of the Thames",
+   "fact": "map2"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "it is a widely distributed breeding-species in Scotland, including the Orkneys and Shetlands",
+   "fact": "map3"
+  },
+  {
+   "area": "IRL",
+   "kind": "breeds",
+   "words": "It breeds in every county of Ireland",
+   "fact": "map4"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "breeds",
+   "words": "It breeds in every county of Ireland",
+   "fact": "map4"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "winters",
+   "words": "it visits Madeira, the Canaries and North Africa; is numerous in Egypt",
+   "fact": "map6",
+   "why": "“In cold weather it is found”",
+   "why_fact": "map6w"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "winters",
+   "words": "it visits Madeira, the Canaries and North Africa; is numerous in Egypt",
+   "fact": "map6",
+   "why": "“In cold weather it is found”",
+   "why_fact": "map6w"
+  },
+  {
+   "area": "EGY",
+   "kind": "winters",
+   "words": "it visits Madeira, the Canaries and North Africa; is numerous in Egypt",
+   "fact": "map6",
+   "why": "“In cold weather it is found”",
+   "why_fact": "map6w"
+  },
+  {
+   "area": "GBR",
+   "kind": "winters",
+   "words": "United Kingdom",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JPN",
+   "kind": "winters",
+   "words": "Japan and Taiwan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TWN",
+   "kind": "winters",
+   "words": "Japan and Taiwan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "chiefly between September and the following spring that this, the smallest of our indigenous Ducks, is really abundant throughout the British Islands",
+   "why": "the lands of this group are drawn for other words: England, Scotland and Ireland as “Breeds”, for the book’s own words on each, and the United Kingdom as “Winters”, for a sentence of Wikipedia’s",
+   "fact": "nd7"
+  },
+  {
+   "words": "Except in the Outer Hebrides, where it is rare even in winter",
+   "why": "the book says the bird is rare there, and no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "a few pairs nest locally as far south as the Mediterranean, and even in the Azores",
+   "why": "a limit (“as far south as”) that is a sea, and islands where the book has only a few pairs, far from the rest",
+   "fact": "nd2"
+  },
+  {
+   "words": "it is found all over the Continent wherever fresh-water does not freeze for any length of time",
+   "why": "“the Continent” is the mainland of Europe; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "North Africa",
+   "why": "a part of a continent, told by a direction; Egypt, which the book names next, is drawn",
+   "fact": "nd8"
+  },
+  {
+   "words": "goes as far south as the highlands of Abyssinia",
+   "why": "a limit (“as far south as”): the book says how far south it goes",
+   "fact": "nd4"
+  },
+  {
+   "words": "from 70° N. in summer to Siam in winter; in all probability it breeds on the islands of the Aleutian chain, and it has been obtained in Alaska in June",
+   "why": "two limits (“from … to”), then a guess of the book’s (“in all probability”) and a record that it was obtained in June; none is a land where the book says the bird lives",
+   "fact": "nd5"
+  },
+  {
+   "words": "our Teal is an occasional wanderer to the eastern seaboard, from Labrador down to North Carolina; and has been obtained in Greenland",
+   "why": "the book has it there only as an occasional wanderer, or as a bird that has been obtained",
+   "fact": "nd6"
+  }
+ ]
+}

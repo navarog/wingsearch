@@ -1,0 +1,1189 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Egretta garzetta",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Hats were once decorated with this bird’s plumes. For them it was hunted far and wide during the 19th century, and it died out locally in the north-west of Europe and grew scarce in the south.",
+   "key_sha256": "98d6f1cd34807180102f13f3a7684904c1eb1ac8c965fc8b214082da6d1d6c8d",
+   "note": "Grounds: 'hunted extensively in […]'. 'Far and wide' is a loose but fair plain rendering of 'extensively'.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "A breeding adult wears a crest: two long plumes that grow from its nape, very narrow and pointed.",
+   "key_sha256": "1ab36d1ddc9fb84b7f43e6791ba49ecbf896c9149e37edf7ef61cae6e4c5372f",
+   "note": "Grounds: 'In the breeding […]' and 'pointed and very narrow'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "plume",
+   "kind": "fig",
+   "round": "606",
+   "verdict": "true",
+   "line": "The plumes: about 150 mm",
+   "key_sha256": "1a817797c7312a2753a7ea6c5967a1156b2800c7790493e2871e2e304e177bbc",
+   "note": "Grounds: 'These plumes are […]'. The figure and the hedge 'about' are both kept.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "scap",
+   "kind": "fig",
+   "round": "606",
+   "verdict": "true",
+   "line": "Shoulder feathers may be: 200 mm",
+   "key_sha256": "2f7eb82a951e4aa7dcb52c1365defc9d42c80646eb2ed3e0b96defcb7fb476f2",
+   "note": "Grounds: 'elongated scapular feathers … may be 200 […]'. 'Shoulder feathers' is a plain word for scapulars, and the hedge 'may be' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Most of the plumes sold came from hunting, which brought the bird’s numbers dangerously low. In 1889 that moved people in Britain to found their Royal Society to protect birds.",
+   "key_sha256": "d52629054e73665d0eddd2c742a0a104c2a93637ee1ee8fb3aa84e557ac7b6e1",
+   "note": "Grounds: 'most of the supply … was obtained by […]'.",
+   "rests_on": [
+    "wp:Status_in_northwestern_Europe/p2/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "len",
+   "kind": "fig",
+   "round": "606",
+   "verdict": "true",
+   "line": "How long: 55–65 cm",
+   "key_sha256": "fbe1ea9bc847e356e1724d25f35ecc7a81fcf1b4944f5815c7ac25408c678507",
+   "note": "Grounds: 'The adult little […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "span",
+   "kind": "fig",
+   "round": "606",
+   "verdict": "true",
+   "line": "Wings spread: 88–106 cm",
+   "key_sha256": "7cdbdc2a21cf150d006c7cd9021bba9d2cf6d04dd717d650c467ce64617bd99e",
+   "note": "Grounds: 'with an 88 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "606",
+   "verdict": "true",
+   "line": "How heavy: 350–550 g",
+   "key_sha256": "e656bd592d61ba281491ebb734a957eda1d2f5d2ca9320818f0cb32731983889",
+   "note": "Grounds: 'weighs 350–550 g'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "look1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "This white bird has long black legs and a long, slender black bill. In the western race the feet are yellow.",
+   "key_sha256": "55a426ea52042a74f7f9767daf3d41597ed9fd09ab6b36ede4b5e252d94fd9d2",
+   "note": "Grounds: 'a white bird […]' and 'The bill is […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Its habitat varies widely: the shores of ponds, canals, rivers, lagoons and lakes, of marshes and of flooded land. It prefers open places to dense cover.",
+   "key_sha256": "3ddb67b88558cf7299d4618cd0dcc73bf6eff8ab85d930ed4b972ecec0af1390",
+   "note": "Grounds: 'habitat varies widely […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "By the sea it lives on reefs, sandy beaches and mudflats, and in swamps and mangrove areas.",
+   "key_sha256": "e658685169f5b22607783079ec0b028436be3a56c1e8365d0eba94e105164a37",
+   "note": "The source says \"On the coast […]\". The line gives the same five habitats in another order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "food1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Mainly it eats fish. It also eats amphibians, and small reptiles, mammals or birds, as well as worms, spiders, insects, molluscs and crustaceans.",
+   "key_sha256": "cd7f91da21441819492b7e1ef4e2f1fc708650976fa1ad2d59d5a1dca85acc09",
+   "note": "\"Their diet is […]\" keeps its hedge, and the other foods (amphibians, small reptiles, mammals, birds, crustaceans, molluscs, insects, spiders, worms) all match.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "food2",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "To disturb small fish in the shallows it often runs with wings raised, or shuffles its feet, as it stalks. Or it may keep still and wait in ambush.",
+   "key_sha256": "bc43bd55bec0a94242e8ca244e57ce5ede4c580d33a4af5f5e0edf157a85125f",
+   "note": "\"stalk their prey […]\". The line keeps both \"often\" and \"may\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "606",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "3fd99f1b3556fccc20de55002a4c3fc6ce4970248701cc98294a208ea610691e",
+   "note": "\"The three to […]\" gives 3–5 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "606",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 21–25 days",
+   "key_sha256": "6322c3ee5938ae1d629dae0116fa5974b27f366cd95b22ee6149425a23ef00c9",
+   "note": "\"incubated by both […]\" gives 21–25 days. \"Sat on\" is a plain word for incubated.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "606",
+   "verdict": "true",
+   "line": "Days until fledging: 40–45 days",
+   "key_sha256": "e16cc567096053965e785430bde75623b6eb76ea432ed7bd6aa575caa3ec1850",
+   "note": "\"fledge after 40 […]\" gives 40–45 days.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "The nest is usually a platform of sticks, built in a shrub or a tree, in a bed of reeds or in a bamboo grove.",
+   "key_sha256": "6ebb5b51bfb7266da2b3093ae919179a67b49b560cbaaf61f8fd4b1fb30e304f",
+   "note": "\"usually platforms of […]\". The line keeps \"usually\" and the same places.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "The eggs are oval and pale blue-green, with a shell that is not glossy. Both adults sit on them.",
+   "key_sha256": "491e0af8a983958b1f40f1169349a6ea4db801dde5cf274df858dd9322a00f32",
+   "note": "\"oval in shape\", \"pale, non-glossy […]\" and \"incubated by both adults\" all match the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "They are sociable, and small flocks of them are often seen. Yet a single bird will not put up with others too near the spot it has picked to feed at, though that depends on how plentiful prey is.",
+   "key_sha256": "2fa47d8d8d9b1880e14f7bc84f64fd7fe855c76c1383d5e4b9134709644aefcd",
+   "note": "\"sociable birds and […]\" and \"individual birds do […]\" match the line.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "col1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "They nest in colonies, and other wading birds often nest with them.",
+   "key_sha256": "74ce940ba470f82687a122754bde6cec9b49089cf85bd3b9e3fed89ffbb73f18",
+   "note": "\"Little egrets nest […]\". The line keeps \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "call1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "It is mostly silent. At its breeding colonies it makes croaking and bubbling calls of several kinds and, when it is disturbed, a harsh alarm call.",
+   "key_sha256": "b0347eb1db647669d9d77a5105b8503f12c0e7da619a2540cdc85f3d545f104d",
+   "note": "Matches \"mostly silent but […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "call2",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "An 1899 book writes its note of alarm or defiance as the syllables ak, ark and ork.",
+   "key_sha256": "52c0e344ef443addf222391de2ac7491bd2915c5a1b5b9ac0643d10ad565fabe",
+   "note": "The grounds give Saunders, An Illustrated Manual of British Birds, 1899: \"The note of alarm or defiance resembles the syllables ak, ark, and ork.\"",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Russia in Europe is filled whole, though the book says only “Southern Russia”, and of “the Philippines and Malayasia” the Philippines alone are drawn. The book names more places that are not drawn for its words: the Spanish Peninsula, China and Japan, and Africa, which it gives with a limit.",
+   "key_sha256": "17de6795be8ff540866a95d1b707b9ba930f854de0e8d50830551bb56bc9b6c5",
+   "note": "The legend fills \"Russia (in Europe)\" for \"Southern Russia\" and only the Philippines for \"the Philippines and Malayasia\". The not-drawn list holds \"the Spanish Peninsula\", \"as far east as China and Japan\" and \"in Africa it is found as far as Cape Colony\"; Africa and Spain are drawn only for Wikipedia's words, so \"not drawn for its words\" holds.",
+   "rests_on": [
+    "nest2",
+    "range3",
+    "range2",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "It breeds in the warm temperate to tropical regions of Europe, Australia, Africa and Asia, along shorelines, waterways and wetlands.",
+   "key_sha256": "63a380ee1056c7608b23db9edfb4ac32f4a617f045429a416a8be995e4c629b3",
+   "note": "Matches \"wetlands, waterways and […].\"",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Where it is warmer most birds stay all year. Northern populations, many European birds among them, migrate and spend the winter in southern Asia and Africa.",
+   "key_sha256": "9e1751535edce75e2f13f69232c61b540d16e451a1b740f2200c7238f51e21eb",
+   "note": "Matches \"In warmer locations […].\"",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "An 1899 book calls its visits to the British Islands very uncommon. By the time the 21st century began, it was breeding again in Britain, Ireland, the Netherlands and France.",
+   "key_sha256": "e3d78c0ec5784d1504862c7ef319347986f3d67a5d5cf7788a74838a01738156",
+   "note": "The 1899 book says \"its visits to the British Islands are very uncommon\"; the article says \"By the beginning […].\"",
+   "rests_on": [
+    "habits1",
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "It has started to settle the New World too. Its first record there, of April 1954, is from Barbados; breeding began on that island in 1994, and today it breeds in the Bahamas as well.",
+   "key_sha256": "7b5446feb06201697b18e7a1ad74db6d876394b4569ba229806b57f91acf8170",
+   "note": "Matches \"started to colonise […]\" and \"began breeding on […].\"",
+   "rests_on": [
+    "wp:Colonisation_of_the_New_World/p1/s1",
+    "wp:Colonisation_of_the_New_World/p1/s2",
+    "wp:Colonisation_of_the_New_World/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "con1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Around 1950 southern Europe brought in laws to protect the bird, and its numbers began to grow.",
+   "key_sha256": "13180af8b66ef3006a31f22bcf09daef2b27d708694df87ecc1bf27ad0afadef",
+   "note": "Matches \"Around 1950, conservation […].\"",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "pairs",
+   "kind": "fig",
+   "round": "606",
+   "verdict": "true",
+   "line": "Breeding pairs thought to be in Europe: about 22,700 pairs",
+   "key_sha256": "46078903e4764140c1ada15335df36390139e5fcbc4870cf8f3f09d469b30276",
+   "note": "Matches \"About 22,700 pairs […]\"; the hedge \"about\" and \"thought\" are kept.",
+   "rests_on": [
+    "wp:Status_in_northwestern_Europe/p3/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "con2",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "England’s first breeding record of recent times came in 1996, from Brownsea Island in Dorset. The increase since then has been rapid: in 2008 over 750 pairs bred, in nearly 70 colonies.",
+   "key_sha256": "5041d01f83aaf251d112166c39dd8e8acf3326ea34eb25ebb1763ad7a386dcbd",
+   "note": "Matches \"first recent breeding […].\"",
+   "rests_on": [
+    "wp:Status_in_northwestern_Europe/p4/s3",
+    "wp:Status_in_northwestern_Europe/p4/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "In 1465 a banquet at Cawood Castle, for George Neville’s enthronement as Archbishop of York, included 1,000 egrets among a great many other birds.",
+   "key_sha256": "c7d20efc76141424edd49d0efd434846d9dc50fba9061d75732484846b260bcc",
+   "note": "The ground gives 1,000 egrets \"among […]\" at the banquet for George Neville's enthronement as Archbishop of […]; the line keeps each of these.",
+   "rests_on": [
+    "wp:Status_in_northwestern_Europe/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "It takes its chances: it makes use of fish that cormorants disturb, and of fish that people attract when they throw bread into the water.",
+   "key_sha256": "a611e37b6d5b6a200dcfb1fb69d5730c0b6e144247888e2c28a691c09cf1f2f4",
+   "note": "The ground says \"make use of […]\"; the line restates this plainly.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "It feeds among grazing livestock: on the small creatures that the animals disturb, and on the ticks that sit on them.",
+   "key_sha256": "05c30978500c2bd5a2cd133440bcc11656eb2005e55a847b10b27dc5ff416f21",
+   "note": "The ground says \"creatures disturbed by […]\"; the line adds \"small\", which the ground does not say.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1766 and named it Ardea garzetta. An 1899 book still has it under that name.",
+   "key_sha256": "b68642012d2d24ba585a8c58c06e8aae61774ca4df3562dbfc131f586892ef39",
+   "note": "Wikipedia says Linnaeus, a \"Swedish naturalist\", described it in 1766 as Ardea garzetta. Saunders's 1899 manual heads it \"Ardea garzétta, Linnæus\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Its genus name today, Egretta, is from Aigrette, “egret” in Provençal French. That word is the diminutive of Aigron, “heron”.",
+   "key_sha256": "edd842a5d3cfb3744cf0e32bd369629824dc8d490b85cce42732e8b186d2b0a4",
+   "note": "The ground says \"genus name comes […]'\", and the bird is now placed in Egretta.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "A frog stands for “amphibians” and a beetle for “insects”; both words are Wikipedia’s.",
+   "key_sha256": "a1deb5a99ad3d2022e97770b9f5442bf14b1f6fa0433f51a70546ebb0aa66d13",
+   "note": "Both \"amphibians\" and \"insects\" stand in the diet sentence. The pictures were read as a frog and a scarab beetle, and a beetle is an insect.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The book names “its visits to the British Islands are very uncommon”, and the map does not draw it: the book says the bird comes there only on very uncommon visits.",
+   "key_sha256": "6ddf269d435f242759659592ed24003e1a3b42104a7fc52263a14882e2b91aef",
+   "note": "The book says \"its visits to the British Islands are very uncommon\", so the reason given for leaving it off the map matches the book.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The book names “the Spanish Peninsula”, and the map does not draw it: the book names a peninsula, a shape of the land, and not a country.",
+   "key_sha256": "2f259ac6d4bad0877fca666c2613a185f31794efc21ae9210e087953a2abe7a2",
+   "note": "The book names \"the Spanish Peninsula\", which is a peninsula and not a single country, so the reason given holds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The book names “generally throughout the Mediterranean region”, and the map does not draw it: the book names the region round a sea, and not a land.",
+   "key_sha256": "e53611c11cbb06c3513a619b8d4327af339e71574fc0ee847ab85834651f4d0f",
+   "note": "The book's \"generally throughout the Mediterranean region\" names a region round a sea, not a land, as the note says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The book names “The northern limit of its breeding-range appears to be in the wooded swamps of Slavonia, where Mr. W. E. Clarke found it nesting towards the end of May 1883 on the Obedska ‘bara,’ a marsh on the river Save, not far from Semlin. In the same year Messrs. Seebohm and Young found it breeding in colonies on the Lower Danube”, and the map does not draw it: the book gives the swamps of Slavonia as the northern limit of where the bird breeds, and the Lower Danube is a stretch of a river.",
+   "key_sha256": "a7131d338440a1222305f7577398acc28e25a4760e918f0835d2a16462043fff",
+   "note": "The book says \"The northern limit of its breeding-range appears to be in the wooded swamps of Slavonia\", and \"the Lower Danube\" is a stretch of a river; the note's reasons match these words.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The book names “as far east as China and Japan”, and the map does not draw it: a limit (“as far east as”): the book says how far east across Asia the bird is spread.",
+   "key_sha256": "aceacdfd87ece647eae70561c5140ff611558319c8a2be2bbb0f5c6435258268",
+   "note": "The book says “Across Asia it is distributed as far east as China and Japan”. That is a limit of spread, so the page rightly leaves it undrawn.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The book names “a near ally ranges from Java to Australia”, and the map does not draw it: the book says this of a near relative (“a near ally”), and not of the bird itself.",
+   "key_sha256": "d06a1dd9225145a60c82d39923462c20a51342d6521cfced5b0d714cfea1e40a",
+   "note": "The book says “a near ally ranges from Java to Australia”. That is said of a related bird, not this species.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The book names “in Africa it is found as far as Cape Colony”, and the map does not draw it: the book gives the continent with a limit, “as far as Cape Colony”.",
+   "key_sha256": "ca607d411b6a008b9b0a23a02d15c57017af726eca10227e43313798b993c139",
+   "note": "The book says “in Africa it is found as far as Cape Colony”. It names the continent with a limit, as the note says.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for six that sentences of Wikipedia’s add: the United Kingdom, Spain, Indonesia, Australia, Barbados and Africa, which is filled whole though the sentence says “much of Africa”. Ireland, France, the Netherlands and the Bahamas, named in the lines below, are not drawn.",
+   "key_sha256": "73f18f30b60d7ff3d9506b549d6d3ff7fe76f2997c74618eff0fa2baa56eb072",
+   "note": "The map's words match the note. Outside the book's fills, only the United Kingdom, Spain, Indonesia, Australia, Barbados and Africa come from Wikipedia sentences, and Africa is filled whole for “much of Africa”, which the note admits. Ireland, France, the Netherlands and the Bahamas are named in the lines but are not among the map's fills.",
+   "rests_on": [
+    "range2",
+    "nest2",
+    "range3",
+    "range3",
+    "range4",
+    "wp:lead/p2/s3",
+    "wp:Status_in_northwestern_Europe/p3/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habits1",
+    "wp:lead/p3/s5",
+    "wp:Colonisation_of_the_New_World/p1/s1",
+    "wp:Colonisation_of_the_New_World/p1/s2",
+    "wp:Colonisation_of_the_New_World/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Italy, Sicily, Sardinia, Cyprus”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ce0edb74f0949f3eb2d4dbf470b409b51d9162f9593ff298038c47e9ee724c65",
+   "note": "The book says it is “tolerably abundant in suitable localities in … Italy”, so the bird is found there and “Lives” holds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Sicily” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Italy, Sicily, Sardinia, Cyprus”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "397017d5aec682bd864d59a49027f68dd9d10511adcef8db691a27941cc9f544",
+   "note": "The book says it is “tolerably abundant in suitable localities in … Sicily”, so the bird is found there and “Lives” holds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Sardinia” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Italy, Sicily, Sardinia, Cyprus”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4ebd950ead7c2cfff4728829eeb449e0d5d73ab9695545a183be9074848fadb0",
+   "note": "The book says it is “tolerably abundant in suitable localities in … Sardinia”, so the bird is found there and “Lives” holds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Cyprus” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Italy, Sicily, Sardinia, Cyprus”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9b8bc8cb00557b0548ad8e2cf366304826b162b04808bcf790d490b1ba4bd0b0",
+   "note": "The book says it is “tolerably abundant in suitable localities in … Cyprus”, so the bird is found there and “Lives” holds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is common during the summer in Turkey and Southern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b3d1667ef3cf7b24f67943ef7045f3ef5ea9aa73a3caf58f19cdcc37aa63a1c7",
+   "note": "The book says “it is common during the summer in Turkey”, so the bird is found there and “Lives” holds. The 1899 book likely means only part of the present area, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is common during the summer in Turkey and Southern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "af98d9731f745b5a426c8045853fbeeaa9820f39803ec8de8bfc17cbd3ca719f",
+   "note": "The book says it is “common during the summer in … Southern Russia”, so the bird is found there. The book means only the south of Russia in Europe, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “in India and Ceylon it is resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ae22a85781c6ba67d9da855345eec594a48f14291aefb2917c2eec6c0b9b60fd",
+   "note": "\"in India and Ceylon it is resident\" names India and says the bird stays there, which matches All year.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “in India and Ceylon it is resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "38f78c747ea601e12c454f47f44c251ae60e8dbc5af825429c2bb012fd15edc0",
+   "note": "\"Ceylon\" is the older name of Sri Lanka, and \"it is resident\" matches All year.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it visits the Philippines and Malayasia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "861d9482a74c1b610a3463ac4c3e6489a2d45612218c126d0a20972ecc1f6ee0",
+   "note": "\"it visits the Philippines\" says the bird is found there and does not call it a straggler, which carries Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Azores” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it occurs in the Azores and Canaries, and breeds in the Cape Verde Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d5bc38810bc379a073b160ca8bcb85d63342aebe8585618586c871bcc4fd9cbb",
+   "note": "\"it occurs in the Azores\" says the bird is found there, which carries Lives.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it occurs in the Azores and Canaries, and breeds in the Cape Verde Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "727c0a8b553848d6d97a7f67dc79a012cd705371967337934031262da348aea7",
+   "note": "\"Canaries\" is the shorter name of the Canary Islands, and \"it occurs\" carries Lives.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Cape Verde” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it occurs in the Azores and Canaries, and breeds in the Cape Verde Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9595cf1bb898e8d140eadf449b86db7c8cca671b9f183397c397ce826ba07d27",
+   "note": "\"breeds in the Cape Verde Islands\" says the bird is there, so Lives is carried, though Breeds would be the closer word.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” is filled and listed under “Lives”, for these words of Wikipedia’s: “United Kingdom”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d8e11567e7fe68d251ec2c85fc94ee1b9ef66744aaa5d0d898474f5bf9f4453b",
+   "note": "\"stable and self […]\" names the land as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Spain” is filled and listed under “Lives”, for these words of Wikipedia’s: “Spain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "88033d64afba04d5df0fb2445a525fcdff2d9dc2722ad8922f57a81adb1d6247",
+   "note": "\"populations stable or […]\" names Spain as a place where the bird's populations live.",
+   "rests_on": [
+    "wp:Status_in_northwestern_Europe/p3/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “All year”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7feaccbbf10c7a80885331b374a7d323dfe3a1459688697319a2d40a65c6d09f",
+   "note": "\"E. g. nigripes […]\" carries All year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-16",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b3a7c4283d02c084894cc19f10d89953ae42a4624a0f0e6023091cb64f175aaf",
+   "note": "\"E. g. immaculata […]\" says the bird lives there; the words \"does not breed\" apply only to New Zealand.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-17",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Barbados” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Barbados”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "efb3a2ffb015aab71bda2717273df185c2bc16f81b786dbd8d6e03379d6db2e6",
+   "note": "\"a breeding population […]\" says the bird breeds on Barbados, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-18",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Breeds”, for these words of Wikipedia’s: “much of Africa”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ae12a5dd04895fe3c6e15d72f9ad702402d0217a99423013e04bbe223c382f09",
+   "note": "\"The breeding range […] ... much of Africa\" names part of Africa as breeding range, and the rule lets a part fill the whole. The race named is the nominate race.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "606",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "37cfb6e6d9cae1071ae1be6a5d136636b17e3709e9a47ad1bc63d7bad3b02e01",
+   "note": "The sentence gives only \"least concern\" as the IUCN status and names no year.",
+   "rests_on": [
+    "wp:lead/p3/s7"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "606",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "870455e3c4f452184d5be95a65f30fb92dc3e8c91cb4ebe6434b5fd640ea8b7e",
+   "note": "\"not listed as […]\" states no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "606",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7d6cfb4a78bb4443371ec3c99090e0bcfede1e07e803b55b496a6bd5c4e7432d",
+   "note": "The sentence gives only \"least concern\" from the IUCN and names no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "606",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "30e73b5de3a81f407bab9a926b8b44c2d43831cedbed9083e8d7622f19cccc38",
+   "note": "\"Threatened\" on the […] is a state law's listing, not a Red List status.",
+   "rests_on": [
+    "wp:Status_in_Australia/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "606",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d62b70d864800a69ca6114771b763ca0f0395336c7e1a64bcbaaf65dbb9b8f42",
+   "note": "\"endangered\" on the 2007 […] in Victoria is a state list, not the Red List.",
+   "rests_on": [
+    "wp:Status_in_Australia/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Hunted for its plumes",
+   "key_sha256": "f1ec26a6b82db97626de5df7c4182060301de681e3e89e9e4aee961dbf3493f3",
+   "note": "\"it was hunted […]\" carries the title.",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Status_in_northwestern_Europe/p2/s4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "c87e059d81127374317add3916d70c74340731a7cbe5187d9283db56a8e7f25e",
+   "note": "\"The adult little […] ... long\" matches the row name and figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "d5e6e8651c56f91df75a927fa1ac898a505dea18059fc30410e3268204b8d39a",
+   "note": "\"an 88–106 cm ... wingspan\" matches \"Its wings, spread\" and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Its bill, in an 1899 book",
+   "key_sha256": "461dd0d8891956f56291ebf599b6df10bc21de21d855860c990152c7bb61fe32",
+   "note": "The 1899 Saunders book gives 'bill 4 in.', which is 10.2 cm, so the row name matches what stands under it.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0bb6b381f10939800f24648016639cb35c383418455f0f3e8d3fa733329800d2",
+   "note": "Under the title stand the length, wingspan, weight and bill figures and the description 'white bird with […] ... yellow feet', all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "d667be49a304f8db95737ed1ef111fc7166bf98f415404a895d7340ce97b4e4a",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, which is a book of that year, and it gives 'the 3–6 eggs'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "ecc310f914765dbf5fbd2058efc49d77d2e13ac7f62006b8a3c5284b848d0540",
+   "note": "The figure is 'incubated by both […]', the time spent sitting on the eggs, which the row name 'On the eggs' fairly names.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Until fledging",
+   "key_sha256": "16835008db93038d38c0f9cd29a5e49562d0e3229e47915dd96b138956e11b56",
+   "note": "The sentence says the young 'fledge after 40 […]', which matches 'Until fledging'.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The card prints 'nest: platform', and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "eebb8f5d4939fe6ef8a2e3ce50c37daba8989b35d92e7b14f1c97d6b8fe680a1",
+   "note": "Under the title stand sociability, feeding-site tolerance and colonial nesting (behaviour), and the calls and the 1899 alarm note 'ak, ark, and ork' (voice); the title claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Description/p2/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "It feeds among grazing livestock: on the creatures that the animals disturb, and on the ticks that sit on them.",
+   "key_sha256": "e4995bf70e521fc217dbeb262213f4038d2272f27e54a557bfd532700ca529c3",
+   "note": "The grounds say they \"feed on creatures […]\". The line restates this in plainer words and adds nothing; \"among\" follows from feeding on what the animals disturb and on the animals themselves.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "which",
+   "kind": "say",
+   "round": "911",
+   "verdict": "true",
+   "line": "Russia in Europe is filled whole, though the book says only “Southern Russia”, and of “the Philippines and Malayasia” the Philippines alone are drawn. For “the Spanish Peninsula” the main parts of Spain and Portugal are filled, each whole. The book names more places that are not drawn for its words: China and Japan, and Africa, which it gives with a limit.",
+   "key_sha256": "26467bd66640734c77cffdb7386ea5bd85ebef9fb13355a73140c665d79e88ca",
+   "note": "The legend gives Russia (in Europe) for “Southern Russia”, only the Philippines for “the Philippines and Malayasia”, and Spain (main part) and Portugal (main part) for “the Spanish Peninsula”. The not-drawn list holds “as far east as China and Japan” and “in Africa it is found as far as Cape Colony”, a limit. Africa is filled only for Wikipedia’s “much of Africa”, not for the book’s words, as the line says.",
+   "rests_on": [
+    "nest2",
+    "range3",
+    "range2",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "911",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for five that sentences of Wikipedia’s add: the United Kingdom, Indonesia, Australia, Barbados and Africa, which is filled whole though the sentence says “much of Africa”. Ireland, France, the Netherlands and the Bahamas, named in the lines below, are not drawn.",
+   "key_sha256": "b427ad3e936f584360b548d4f5cb6e5718a80937024a5dfd10066d6e3ca0f826",
+   "note": "The legend marks United Kingdom, Indonesia, Australia, Barbados and “much of Africa” as Wikipedia’s words, and Africa is filled whole. France, the Netherlands […] the Bahamas stand in the lines below and are not among the map’s filled areas.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "nest2",
+    "range3",
+    "range3",
+    "range4",
+    "wp:lead/p2/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habits1",
+    "wp:lead/p3/s5",
+    "wp:Colonisation_of_the_New_World/p1/s1",
+    "wp:Colonisation_of_the_New_World/p1/s2",
+    "wp:Colonisation_of_the_New_World/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "911",
+   "verdict": "doubt",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “tolerably abundant in suitable localities in the Spanish Peninsula”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2497fd645ca4313727d6356a5c07c6213e529e45d9e82fded49c148cde846dc5",
+   "note": "“tolerably abundant in suitable localities in the Spanish Peninsula” says the bird is found there, so “Lives” fits. But “the Spanish Peninsula” is the whole peninsula of Spain and Portugal, not an older or shorter name for Spain alone, so it is unclear the words name this area. Nothing filled lies outside them.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "911",
+   "verdict": "doubt",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “tolerably abundant in suitable localities in the Spanish Peninsula”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "770bd0fb4193d2c000a893074240d05263a407d33e03ac4598099233cf7ae7ba",
+   "note": "Portugal lies within “the Spanish Peninsula”, where the book says the bird is “tolerably abundant”. But that name means the whole peninsula, not Portugal, so the book’s words do not plainly name this area as the rule asks.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "which",
+   "kind": "say",
+   "round": "912",
+   "verdict": "true",
+   "line": "Russia in Europe is filled whole, though the book says only “Southern Russia”, and of “the Philippines and Malayasia” the Philippines alone are drawn. The book names more places that are not drawn for its words: the Spanish Peninsula, China and Japan, and Africa, which it gives with a limit.",
+   "key_sha256": "ac39de7d42ab31052bf773424962300a70445118e92e4fd3a1cf3f14ba41350e",
+   "note": "The legend fills \"Russia (in Europe)\" for \"Southern Russia\" and only the Philippines for \"the Philippines and Malayasia\". The book's \"Spanish Peninsula\", \"as far east as China and Japan\" and \"in Africa it is found as far as Cape Colony\" (a limit) are listed as named in the book and not drawn. Spain and Africa are filled only for Wikipedia's words.",
+   "rests_on": [
+    "nest2",
+    "range3",
+    "range2",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "912",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for six that sentences of Wikipedia’s add: the United Kingdom, the main part of Spain, Indonesia, Australia, Barbados and Africa, which is filled whole though the sentence says “much of Africa”. Ireland, France, the Netherlands and the Bahamas, named in the lines below, are not drawn.",
+   "key_sha256": "f4dfe9f9ba920b09b06f99f7f814d564b4badd8a85687822a3d0fb027ba76ca2",
+   "note": "The map's fills for Wikipedia's words are exactly United Kingdom, Spain (main part), Indonesia, Australia, Barbados and Africa (for \"much of Africa\"); all other fills rest on the 1899 book. Ireland, France, the Netherlands and the Bahamas, named in the page's lines, do not appear among the map's filled areas.",
+   "rests_on": [
+    "range2",
+    "nest2",
+    "range3",
+    "range3",
+    "range4",
+    "wp:lead/p2/s3",
+    "wp:Status_in_northwestern_Europe/p3/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habits1",
+    "wp:lead/p3/s5",
+    "wp:Colonisation_of_the_New_World/p1/s1",
+    "wp:Colonisation_of_the_New_World/p1/s2",
+    "wp:Colonisation_of_the_New_World/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta garzetta",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "912",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Spain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5c33a46fb70fa1eb675a91e621c235545c9f3fbc6df556cfbfb61c152ba1f2a3",
+   "note": "\"populations stable or […]\" names Spain as a place where the bird's populations are. The hedge \"are thought\" applies to the Europe-wide figure of 22,700 pairs, not to Spain, so \"Lives\" is carried.",
+   "rests_on": [
+    "wp:Status_in_northwestern_Europe/p3/s4"
+   ]
+  }
+ ]
+}

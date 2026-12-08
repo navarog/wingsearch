@@ -1,0 +1,795 @@
+{
+ "bird": "Zosterops lateralis",
+ "slug": "silvereye",
+ "name": "Silvereye",
+ "sources": {
+  "wikipedia": "Silvereye",
+  "wikidata": "Q313394"
+ },
+ "why": [
+  "The lead is the bird’s coming to New Zealand: half of the article’s opening tells of it, the Māori name says it, and the 1873 book, written within twenty years of the great arrival, gives it three passages. The white ring round the eye, which gave the bird its English names, stands under Size and look and under Its names.",
+  "The packet names no figure of the book, so the page has no picture. Numbers are drawn where the sources give them: the length against the old book’s measure, and the days to hatching and to fledging on one ruler. Habitat was one sentence and stands with Range under “Where it lives”; what the bird does for fruit growers and against them stands with Conservation. The map has six lands from Wikipedia’s sentences and Canterbury from the book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The stranger",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In Māori it is the tauhou: the “stranger” or, word for word, the “new arrival”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It was first recorded in New Zealand in 1832. In 1856 it came in larger numbers.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "People assume that a storm blew a flock on migration off to the east.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1873 book says it appeared on the north side of Cook’s Strait in the winter of 1856, for the first time in the memory of the oldest native people there.",
+      "on": [
+       "range4"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A week later came word of large flocks of the “tau-hou”, the stranger. The book says they stayed three months, then left as suddenly as they had come.",
+      "on": [
+       "habits1",
+       "name2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11–13",
+        "unit": "cm",
+        "as": "11 to 13 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "10",
+        "unit": "g",
+        "as": "around 10 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its length in an 1873 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "The old book’s figure lies inside the span that Wikipedia gives."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Round its eye runs a ring of white feathers that is easy to see.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "As a rule the wings are olive-green and the back grey or olive-green. The throat is lighter, yellow or grey; the flanks are chestnut, pale buff or a shade between.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food6",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "word": "food8",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "word": "food9",
+        "from": "fruits",
+        "to": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a cherry for “fruits”. All three words are an 1873 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats spiders and small insects, and a great deal of nectar and fruit. Berries are part of its diet too.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Behaviour/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1873 book says a flock searches leaves, flowers and cracks in the bark for the small insects and aphids that are its main food.",
+      "on": [
+       "food6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "When food is short in winter it comes to bird tables for all sorts of food: sugar water, bread, cooked meat, even solid lumps of fat.",
+      "on": [
+       "wp:Behaviour/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four pale blue eggs",
+        "on": [
+         "wp:Behaviour/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest10",
+         "from": "generally three in number (sometimes four)",
+         "to": "generally three in number (sometimes four)"
+        }
+       }
+      },
+      {
+       "kicker": "Young independent at",
+       "stat": {
+        "id": "indep",
+        "fig": "3",
+        "unit": "weeks",
+        "as": "3 weeks",
+        "on": [
+         "wp:Behaviour/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Can breed at",
+       "stat": {
+        "id": "breed",
+        "fig": "9",
+        "unit": "months",
+        "as": "9 months",
+        "on": [
+         "wp:Behaviour/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days to hatching",
+        "stat": {
+         "id": "incub",
+         "fig": "11",
+         "unit": "days",
+         "as": "about 11 days",
+         "on": [
+          "wp:Behaviour/p1/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Days more to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "10",
+         "unit": "days",
+         "as": "another 10 days",
+         "on": [
+          "wp:Behaviour/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a tiny cup that hangs from a forked branch, out at the edge of a small tree or shrub. Grass, moss, hair, spider web and thistledown go into it.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its breeding time is spring and early summer, mostly September to December. The eggs are pale blue. In one breeding season two broods may be raised, sometimes three.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "In one case an 1873 book reports, the birds began to sit on 16 October; their young hatched on 25 October and left the nest on 4 November.",
+      "on": [
+       "nest7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Late in summer they form flocks, and many of the Australian birds migrate north, by the coast and the ranges. They feed busily by day and fly long distances by night.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1873 book says it flies and keeps company in flocks, except in the breeding season, when it is seen singly or in pairs.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Most of Tasmania’s silvereyes cross Bass Strait and spread into New South Wales, Victoria and south-east Queensland. Wikipedia calls that astonishing for birds 12 cm long that weigh only a few grams.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1873 book gives it a soft, plaintive cry, repeated at short intervals. On the wing, and above all in a flock, it utters a quick twittering note.",
+      "on": [
+       "voice9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "NZ-CAN",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest7",
+       "from": "in Canterbury, this species begins nesting early in October",
+       "to": "in Canterbury, this species begins nesting early in October"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range4",
+       "from": "on the north side of Cook’s Strait",
+       "to": "on the north side of Cook’s Strait"
+      },
+      "why": "one side of a strait, not a land; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Canterbury is filled whole for the book’s words that the bird begins nesting there. The north side of Cook’s Strait, which the book also names, is not drawn.",
+    "on": [
+     "nest7",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Australia"
+     }
+    },
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Zealand"
+     }
+    },
+    {
+     "area": "NCL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Caledonia"
+     }
+    },
+    {
+     "area": "VUT",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Vanuatu"
+     }
+    },
+    {
+     "area": "FJI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Fiji"
+     }
+    },
+    {
+     "area": "PYF",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "French Polynesia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Canterbury is marked from a book of 1873; the six other lands are filled for sentences of Wikipedia’s. Australia is filled whole, though the second line below names only parts of it. Lord Howe and the Loyalty Islands, named in the first line below, have no fill of their own.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a native of New Zealand, Australia and these islands in the south-west of the Pacific: Fiji, Vanuatu, the Loyalty Islands, New Caledonia and Lord Howe.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It lives in French Polynesia too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is anything from common to abundant along the well-watered coast of tropical Queensland and all through the fairly fertile south-east and south-west of Australia, Tasmania included.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Anywhere in its range that has plants growing it is likely to turn up, open grassland apart: in forest, in scrub, on land used for horticulture and in town gardens.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and people",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It seems to have brought itself to New Zealand, and so it is protected there as a native species.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It does gardens and orchards a valuable service by eating insects that harm the produce: the diamondback moth, scale insects and aphids among them.",
+      "on": [
+       "wp:Horticulture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "An 1873 book agrees: it takes plums, cherries, figs and other soft fruits, but far more than makes up for that by its war on the insects of fruit trees and vegetables.",
+      "on": [
+       "food9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Even so, some home gardeners, grape growers and orchard owners count it a serious pest.",
+      "on": [
+       "wp:Horticulture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is so small that bird nets do not stop it. It slips through the mesh, in and out, whenever it likes.",
+      "on": [
+       "wp:Horticulture/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1873 book says settlers commonly called it the “Blight-bird”.",
+      "on": [
+       "range21"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "It showed itself a blessing, the book says, by preying on a harmful aphid known as “American blight” and checking its spread.",
+      "on": [
+       "name2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A silvereye named Honey is the main character of a set of children’s books, among them “Honey and Bear”. Ursula Dubosarsky wrote them and Ron Brooks drew the pictures.",
+      "on": [
+       "wp:In_literature/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its English names are silvereye and wax-eye. In New Zealand and Australia it is sometimes called white-eye, a name more commonly used for its whole genus, Zosterops, or its whole family.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1873 book lists Ring-eye, Wax-eye, White-eye and Silver-eye as settlers’ names, all for the circlet of white feathers round its eyes.",
+      "on": [
+       "range21"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "John Latham, an English ornithologist, was the first to describe it, in 1801. He named it Sylvia lateralis.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It has 17 subspecies. In Australia their ranges overlap.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Each of the other islands where it lives tends to have a single subspecies, and so only one kind of plumage is seen there.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Where the Tasmanian birds arrive, the silvereyes already there tend to move further north in their turn; the northernmost stay put all year.",
+   "on": [
+    "wp:Behaviour/p3/s2"
+   ],
+   "why": "the page ran long; the line on the Tasmanian birds says where they go"
+  },
+  {
+   "say": "Brooks writes in a memoir of 2010 that the idea for Honey came from a silvereye seen in his garden in Tasmania.",
+   "on": [
+    "wp:In_literature/p1/s2"
+   ],
+   "why": "the page ran long; the fun fact names the books and their makers"
+  },
+  {
+   "say": "Whether a silvereye migrates might be partly a matter of its genes: versions of a gene called CLOCK go with it.",
+   "on": [
+    "wp:Behaviour/p2/s2"
+   ],
+   "why": "hard for a child of ten, and the sentence hedges twice"
+  },
+  {
+   "say": "In the west of Australia it has been recorded going to and fro between the mainland and islands off the shore.",
+   "on": [
+    "wp:Behaviour/p3/s3"
+   ],
+   "why": "a small detail of movement; Behaviour keeps to the flocks, the migration and the voice"
+  },
+  {
+   "say": "The article measures the bird’s sperm and its parts in thousandths of a millimetre.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "Fruit it is drawn to: persimmons, pears, grapes, figs, feijoas, citrus and apples among many kinds.",
+   "on": [
+    "wp:Horticulture/p1/s3"
+   ],
+   "why": "a list; the line on growers and the old book’s plums and cherries say enough"
+  },
+  {
+   "say": "In New Zealand it takes the fruit of native trees such as rimu and kahikatea.",
+   "on": [
+    "wp:Behaviour/p4/s2"
+   ],
+   "why": "the page ran long; Food has four tiles"
+  },
+  {
+   "say": "An 1873 book: the nest is a slight cup, generally hung by its sides from vines or thin twigs of shrubs, sometimes from the common fern.",
+   "on": [
+    "nest10"
+   ],
+   "why": "the article’s line on the nest says as much, and Nesting is full"
+  },
+  {
+   "say": "An 1873 book: the eggs are of a beautiful uniform pale blue.",
+   "on": [
+    "nest10"
+   ],
+   "why": "agrees with the article’s colour, which the line on the eggs gives"
+  },
+  {
+   "say": "An 1873 book: in some its writer found a large scale insect, small caterpillars, grasshoppers and beetles, and now and then small fruity seeds.",
+   "on": [
+    "food8"
+   ],
+   "why": "the page ran long; one word of the passage stands under a food picture"
+  },
+  {
+   "say": "An 1873 book: the natives caught many of the weary birds alive.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the lead keeps to the arrival itself"
+  },
+  {
+   "say": "An 1873 book finds two other scientific names of its day, Zosterops dorsalis and one of Gould’s, to be the same species as Latham’s.",
+   "on": [
+    "name4"
+   ],
+   "why": "a matter of old synonyms; not for a child of ten"
+  },
+  {
+   "say": "An 1873 book heads its account “The Silver-eye”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the book’s list of settlers’ names, shown under Its names, holds the name already"
+  },
+  {
+   "say": "An 1873 book: “Winter-migrant” was as common a name among the settlers as “Blight-bird”.",
+   "on": [
+    "range21"
+   ],
+   "why": "the page ran long; the Blight-bird has the story"
+  },
+  {
+   "say": "Which colours a bird wears depends on its subspecies.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the line on the islands’ single subspecies, under Its names, says it"
+  },
+  {
+   "say": "The feathers under the tail may be yellow or white.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page ran long; the line on its colours stops at the flanks"
+  },
+  {
+   "say": "Wikidata: mass 1.3 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the item does not say what a birth weight is for a bird; the grown bird’s weight is Wikipedia’s"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Silvereye”, the revision of 6 December 2026: no sentence, list or caption gives one. Wikidata, item Q313394, as it stood on 12 November 2026: no wingspan. Buller, 1873, pp. 80–86, in the passages held for this page: a total length only."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The lead: the coming to New Zealand is taken as what the bird is known for. The white eye-ring, which the English names come from, stands under Size and look and under Its names.",
+  "The arrival: Wikipedia has a first record in 1832 and larger numbers in 1856; the 1873 book says the bird appeared on the north side of Cook’s Strait in the winter of 1856, for the first time in living memory. Both are shown, each as its source’s. That the flocks of the book’s three passages are the same birds is the book’s own order on one page (p. 81).",
+  "The Māori name: the article’s sentence says “more literally”; the page says “word for word”. The book writes “tau-hou” and glosses it as stranger.",
+  "The length: Wikipedia gives 11 to 13 cm, and elsewhere speaks of birds of 12 cm; the 1873 book’s total length of 5 inches is 12.7 cm and lies inside the span. Both stand on one ruler.",
+  "The weight: Wikipedia has around 10 g in one sentence and speaks of a few grams in another; the figure is the first, and the second is told in the line on Bass Strait as the article’s. Wikidata’s only mass is 1.3 gram, marked “birth weight”; it is not shown.",
+  "The clutch: Wikipedia has two to four, the 1873 book generally three, sometimes four. Both are shown.",
+  "Days: by Wikipedia the eggs take about 11 days to hatch, and the young fledge 10 days later. Wikidata’s incubation of 10 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown. The 1873 book’s one case (sitting from 16 October, hatched on 25 October, out of the nest on 4 November) makes nine and ten days; it is told as the book’s, in dates, and the page draws no sum from it.",
+  "The breeding season: the article has it breed in spring and the early part of summer, for the most part from September to December; the book has nesting begin early in October in Canterbury. They agree, and the book’s words fill Canterbury on the map.",
+  "The map: Canterbury is filled as “Breeds” from the book (words of T. H. Potts, as Buller gives him). Six lands rest on sentences of the article, each named outright as a place of the bird (clause “named”): Australia, New Zealand, New Caledonia, Vanuatu, Fiji, and French Polynesia, of which the article says only that the bird is found there. Lord Howe and the Loyalty Islands are named in the same sentence and are no areas of their own in the map’s set.",
+  "The map, Australia: one sentence names Australia whole; another names parts of it (the south-west, the south-east with Tasmania, the coast of tropical Queensland). Of those only Tasmania and Queensland are areas of the set, and filling the two alone would leave out the south-west and the south-east of the mainland. So the country is filled whole, and the line under the map says that the range line names only parts. Victoria and New South Wales, where the Tasmanian birds spread, lie inside the fill and are not marked apart.",
+  "The map, not added: Norfolk Island and the Chatham Islands stand only in the article’s list of subspecies, which the page does not cite.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box gives the same status, and a box is not cited.",
+  "The wingspan: the game card prints 17 cm; neither the article, the item nor the book’s passages give one, so none is shown and a note in the sources says so.",
+  "Habitat: the article’s “horticultural blocks” is worded “land used for horticulture”, and its “liable to be found” is worded “likely to turn up”.",
+  "Food pictures: the three words are the book’s, and each pair of picture and word was read before for other pages (a beetle for insects and a cherry for fruits as stand-ins, the caterpillar as fitting). Nectar, which the game card and the article both give, has no picture in the build and is said in a line.",
+  "Wikidata’s range map image has no source and is a file of someone else’s; it is not used.",
+  "The title “Conservation and people”: the part holds the status, the protection in New Zealand, and what gardeners and growers gain and lose by the bird.",
+  "Length: 58 statements and about 1,120 words on the face, above the guide’s aim of 800; the map with its legend of seven places and the lines under it takes about 230 of them, the two rulers and the fixed lines of the status more. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

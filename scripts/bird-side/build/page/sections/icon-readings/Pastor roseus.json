@@ -1,0 +1,14 @@
+{
+ "bird": "Pastor roseus",
+ "readings": [
+  {
+   "icon": "delapouite/cricket",
+   "word": "locusts",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a grasshopper seen from the side: long folded hind legs bent up high above the back, shorter front legs, a head with an eye, long feelers swept back, wings along the body (could also be: a cricket or locust; grasshopper is likelier. The drawing is made of many broken pieces, so at very small size it may read as a tangle of lines)",
+   "verdict": "fits",
+   "note": "Locusts are grasshoppers of the swarming kind and look the same in a simple outline, so the grasshopper picture shows the thing the word names.",
+   "round": "icons-701"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "g-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "HISTRION'ICUS.",
+     "picture_has": "HISTRION′ICUS.",
+     "class": "quotes"
+    }
+   ],
+   "note": "Capitals, letters and full stop agree. The stress mark between N and I is a short wedge-shaped stroke; in this bold capital line it looks nearer upright than in the species headings, so its form cannot be read for certain. It is the same stress-mark device as in the species heading, where it is plainly a slanting prime-like stroke, not a straight apostrophe as the words have. Not left out, not added.",
+   "words": "HISTRION'ICUS.",
+   "then": "kept: the mark after “HISTRION” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)"
+  },
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "histrion'icus",
+     "picture_has": "histrion′icus",
+     "class": "quotes"
+    }
+   ],
+   "note": "Everything else agrees (names in capitals and small capitals as type style; AND in LORD AND LADY is in small capitals). The only difference is the form of the stress mark after 'histrion': print has a short slanting stroke like a prime (′), words have a straight apostrophe (').",
+   "words": "H. histrion'icus. (For etym. see generic name. Fig. 653.) Harlequin Duck. Painted Duck. Mountain Duck. Rock Duck. Lord and Lady. Squealer.",
+   "then": "kept: the mark after “histrion” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)"
+  },
+  "gname-1": {
+   "same": true,
+   "words": "Lat. histrionicus, histrionic, relating to histrio, a stage-player, the bird being tricked out in various colors, as if to play a part"
+  },
+  "gone-1": {
+   "same": true,
+   "words": "One species, remarkable for its fantastic markings, the ♂ being patched with different colors"
+  },
+  "look-1": {
+   "same": true,
+   "words": "Adult ♂: Bill olivaceous; iris reddish-brown; feet grayish-blue, with dusky webs and pale claws."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Decimal points read as points at the foot of the line. 'aver-ages' is divided at a line end.",
+   "words": "Length of ♂ 16.00–17.00; extent 24.00–27.00; wing 7.00–8.00; tail 3.00–4.00; tarsus 1.30; bill along culmen 1.10, along gape 1.50. ♀ at or under these minima or averages."
+  },
+  "lenm-1": {
+   "same": true,
+   "words": "Length of ♂ 16.00–17.00"
+  },
+  "extm-1": {
+   "same": true,
+   "words": "Length of ♂ 16.00–17.00; extent 24.00–27.00"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print is pale at the right of the last line; the full stop after 'Greenland' is faint but can be seen. 'north-ern' is divided at a line end.",
+   "words": "Europe, Asia, North America, northerly and chiefly coastwise, but also in interior; S. in winter to Middle States and California, but not common on Atlantic coast beyond northern New England; breeds in Rocky Mts. of U. S., as in Colorado; also at lat. 38° in Sierra Nevadas of California, and north, as from Newfoundland to Alaska; Greenland."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Apostrophe in parents’ is curly in print, as in the words. The print is pale in the last line; the point in 1.75 is faint but reads as a point.",
+   "words": "Nest in hollow of a tree or stump (?), or on ground, under rocks, etc., of weeds and grasses and parents’ down; eggs 6–8–10, 2.10 × 1.60 to 2.40 × 1.75, pale buff or creamy."
+  }
+ }
+}

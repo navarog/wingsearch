@@ -20,13 +20,19 @@
    "fact": "map1"
   },
   {
-   "area": "ITA",
+   "area": "su-ITX",
    "kind": "lives",
    "words": "In Southern Russia, Turkey, Greece, along the valley of the Danube, and in Southern Italy",
    "fact": "map1"
   },
   {
    "area": "su-ESX",
+   "kind": "lives",
+   "words": "in the Spanish Peninsula it swarms",
+   "fact": "map2"
+  },
+  {
+   "area": "su-PRX",
    "kind": "lives",
    "words": "in the Spanish Peninsula it swarms",
    "fact": "map2"

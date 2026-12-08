@@ -1,0 +1,14 @@
+{
+ "bird": "Circus aeruginosus",
+ "readings": [
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front, two bulging eyes on top of the head, wide mouth line, bent hind legs at the sides and webbed toes spread at the bottom (could also be: a toad; frog is likelier (smooth outline, big eyes, webbed feet))",
+   "verdict": "fits",
+   "note": "The picture plainly shows a sitting frog seen from the front with bulging eyes and webbed feet, which is the thing the word names.",
+   "round": "801"
+  }
+ ]
+}

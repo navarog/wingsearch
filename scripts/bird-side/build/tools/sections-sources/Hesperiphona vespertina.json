@@ -1,0 +1,26 @@
+{
+ "bird": "Hesperiphona vespertina",
+ "files": {
+  "sections/wikipedia/Evening_grosbeak.html": {
+   "url": "https://en.wikipedia.org/wiki/Evening_grosbeak",
+   "fetched": "2026-12-06T15:51:33Z",
+   "bytes": 179348,
+   "sha256": "11a8f3a50750a9fb1ef328f00ee6844c0ebec0bf78d9e929a6e0b2067a334895",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25167830.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25167830.json",
+   "fetched": "2026-12-05T05:46:12Z",
+   "bytes": 138273,
+   "sha256": "425f36a5a68ad5ba1b310335dfa341b3d547fa848dbdaf5f8d5e1e47fbf45b43",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25167830.html": {
+   "url": "https://www.wikidata.org/wiki/Q25167830",
+   "fetched": "2026-12-06T15:51:43Z",
+   "bytes": 499053,
+   "sha256": "f45a3d7d39c9b310e07a437d5cc67c3e9d701121b77987efc8344180b8ee13c1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

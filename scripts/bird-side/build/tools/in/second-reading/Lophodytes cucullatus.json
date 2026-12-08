@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals as given. Second line in capitals and small capitals (large M) with an acute on the A of CUCULLÁTUS; Linnæus has the æ ligature.",
+   "words": "THE HOODED MERGANSER. Mergus cucullátus, Linnæus."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "There are several unauthenticated statements respecting the occurrence of this North American species in British waters, but the records upon which reliance can be placed are very few in number."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "From what he saw of those he procured, they appeared to fly faster and"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "with a more darting motion than their congeners, though diving with equal facility; on one occasion, however, a crippled Hooded Merganser made no effort to submerge itself, but swam low in the water like a wounded Teal, with the crest laid flat and the head looking small and black, very unlike its usually bushy aspect."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "Single curly quotes round The Water Birds of North America, as given.",
+   "words": "There is no authenticated instance of the occurrence of the Hooded Merganser on the Continent, nor, so far as I can discover, in Greenland, to which this species is stated by the authors of ‘The Water Birds of North America’ to be an occasional visitor."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "north-/ward divided at a line end in the print.",
+   "words": "In winter it reaches Mexico, Cuba and the Bermudas; it is abundant in the Carolinas, which form its southern breeding-limit; and northward it is found up to the St. Lawrence on the east and Alaska on the west, within the limits of forest-growth."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "As far as our present knowledge goes, the Hooded Merganser invariably makes its nest in the hollows of trees, and lines it with down, which, according to Mr. G. A. Boardman, is dark-coloured, and not white, as the down of birds which nest in holes usually is."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Both decimal points are raised points in the print (2·1 and 1·75), as given.",
+   "words": "The 5–8 eggs are of a pure ivory-white, and of an oval or almost globular form: measurements 2·1 by 1·75 in."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "This species feeds on fish; the localities it affects are fresh-water ponds in summer, and deep creeks on the sea-coast in winter."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after 'in.'; that lies after the last word given.",
+   "words": "Length about 19 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 7·75, as given.",
+   "words": "wing 7·75 in."
+  }
+ }
+}

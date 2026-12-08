@@ -1,0 +1,95 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals as given. Second line in small capitals with acute accents on the O and the A (CÓTILE RIPÁRIA), taken as type style; (Linnæus) with the ligature.",
+   "words": "THE SAND-MARTIN. Cótile ripária (Linnæus)."
+  },
+  "first-1": {
+   "same": true,
+   "words": "The Sand-Martin, the smallest member of the family that visits our islands, is one of the earliest species to arrive in spring, often making its appearance by the third week of March."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "commenc- / ing is divided at a line end.",
+   "words": "It is also one of the first to quit our shores, its southward emigrations commencing in August and terminating in October; but, exceptionally, it has been noticed in various localities up to the end of November."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The first e of 'Lerwick' is worn and looks like a c.",
+   "words": "Owing to the nature of its haunts it is somewhat locally distributed throughout the British Islands, but upon the whole it is widely diffused, extending regularly to some of the Outer Hebrides and breeding sparingly in Orkney; while in 1887, Mr. A. H. Evans ascertained that it nested near Lerwick in the Shetlands."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Færoes with the ligature; spar- / ingly divided at a line end.",
+   "words": "In the Færoes and Iceland the Sand-Martin has not yet been obtained, but on the Continent it is generally distributed from 70° N. lat. to the Mediterranean in summer; while it also breeds sparingly in the northern districts of Africa, and abundantly in Egypt and Palestine."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The o of 'on' after 'Kamchatka ;' is worn and looks a little small; read as o.",
+   "words": "Eastward, it is found across Asia to Kamchatka; on the American continent it breeds in large colonies in Alaska and up to 68° N. lat. on the Mackenzie River; while it can be traced to"
+  },
+  "habitat2-2": {
+   "same": true,
+   "words": "Newfoundland."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In winter it visits Mexico, Central America and the valley of the Amazon; and—in the Old World—China, the Indian region, and South-eastern Africa down to Zanzibar."
+  },
+  "canary-1": {
+   "same": true,
+   "note": "Occasion- / ally is divided at a line end.",
+   "words": "Occasionally it wanders to the Canary Islands."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Early in May it makes a nest, generally in banks—whether natural, such as earth-cliffs and chalk-holes by the sides of rivers and lakes, or artificial, such as railway-cuttings, sandpits and gravel quarries—or even in huge heaps of sawdust."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "In such situations galleries slanting slightly upwards are bored, and, in a somewhat wider chamber at the end, the nest is formed of a little dry grass with an abundance of feathers."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Raised points before 7 and 48; a short dash between 4 and 6.",
+   "words": "The eggs, usually 4–6 in number, are pure white: average measurements ·7 by ·48 in."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "The L of 'Lough' is worn at its foot and looks like 'I.ough'; read as L. Curly apostrophe after peasants.",
+   "words": "In some parts of Norway the Sand-Martin burrows into the turf-covered roofs of the peasants’ houses; while in this country holes in old walls are not unfrequently utilised, and Mr. R. Warren found nests in the crevices of a ruin on Lough Cullen."
+  },
+  "ousted-1": {
+   "same": true,
+   "words": "Small colonies are often ousted by the overbearing House-Sparrows, but where large numbers congregate, they are able to defy intruders."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Two broods are generally produced in the season, and after leaving their flea-haunted nest, the young betake themselves to the vicinity of water, where they feed all day upon the gnats and other insects found in such localities, and roost at night in large numbers in the reed-beds and plantations."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The male has a low twittering song, but the alarm-note is rather harsh."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Raised point in 4·8.",
+   "words": "Length 4·8; wing 4 in."
+  },
+  "wing-1": {
+   "same": true,
+   "words": "wing 4 in."
+  },
+  "female-1": {
+   "same": true,
+   "words": "The female has a rather narrower band across the throat."
+  },
+  "young-1": {
+   "same": true,
+   "note": "The o of 'of' at the start of the second line is worn and looks like a c.",
+   "words": "The young bird, shown in the upper figure of the woodcut, has the feathers of the upper parts tipped with dull white, and the under parts tinged with buff."
+  }
+ }
+}

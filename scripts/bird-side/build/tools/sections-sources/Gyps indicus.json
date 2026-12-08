@@ -1,0 +1,26 @@
+{
+ "bird": "Gyps indicus",
+ "files": {
+  "sections/wikipedia/Indian_vulture.html": {
+   "url": "https://en.wikipedia.org/wiki/Indian_vulture",
+   "fetched": "2026-12-06T17:06:04Z",
+   "bytes": 292977,
+   "sha256": "6e046404dcc2a0acc5c6ce2df65627820103167bdc4787b6e2717f0801ebbf92",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q248086.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q248086.json",
+   "fetched": "2026-12-05T05:25:46Z",
+   "bytes": 134836,
+   "sha256": "8d903d18e0288ae979f4a6deccd088dcd29c98179bb77c0b8b69ee066a9a0ca9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q248086.html": {
+   "url": "https://www.wikidata.org/wiki/Q248086",
+   "fetched": "2026-12-06T17:06:20Z",
+   "bytes": 478477,
+   "sha256": "c1efe1bfd4cbda3eb4a269e2c2454a741956dcd303f4b0639f4de32c43f2e2f0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

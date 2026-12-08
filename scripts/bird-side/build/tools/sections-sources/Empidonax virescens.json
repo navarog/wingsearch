@@ -1,0 +1,26 @@
+{
+ "bird": "Empidonax virescens",
+ "files": {
+  "sections/wikipedia/Acadian_flycatcher.html": {
+   "url": "https://en.wikipedia.org/wiki/Acadian_flycatcher",
+   "fetched": "2026-12-06T15:48:46Z",
+   "bytes": 142133,
+   "sha256": "b20087706180fdfcdc6e68b72ccee795d045ed710cfa03713d28e02285970a4f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q252175.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q252175.json",
+   "fetched": "2026-12-05T05:41:33Z",
+   "bytes": 137629,
+   "sha256": "d13bc0d9b86be410e52994b0905c93b2247726793393cf78e0fe80bd80282456",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q252175.html": {
+   "url": "https://www.wikidata.org/wiki/Q252175",
+   "fetched": "2026-12-06T15:48:57Z",
+   "bytes": 504406,
+   "sha256": "e05dccc1670bd011855633fc143df75fa3ca22077dd2306f46afaf5c165cee6e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

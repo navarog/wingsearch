@@ -1,0 +1,953 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Fulica atra",
+ "common": "Eurasian Coot",
+ "card": {
+  "id": 381,
+  "common": "Eurasian Coot",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 75,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "Coots have lobed toes – not webbed feet – that help them swim through water and walk on mud.",
+  "power": "Tuck up to 3 [card] from your hand behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 803,
+   "page": "519",
+   "lines": [
+    [
+     803,
+     2
+    ],
+    [
+     803,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 803,
+     "page": "519",
+     "text_layer": "THE COOT. FULICA ATRA, LinilffiUS.",
+     "text": "THE COOT. Fúlica átra, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "FULICA ATRA, LinilffiUS",
+       "scan": "Fúlica átra, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Coot”, Fulica atra, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n802/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 803,
+   "page": "519",
+   "lines": [
+    [
+     803,
+     4
+    ],
+    [
+     803,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 803,
+     "page": "519",
+     "text_layer": "The Coot is found upon most of the large ponds, lakes and sluggish rivers throughout the British Islands.",
+     "text": "The Coot is found upon most of the large ponds, lakes and sluggish rivers throughout the British Islands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n802/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n802/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 803,
+   "page": "519",
+   "lines": [
+    [
+     803,
+     11
+    ],
+    [
+     803,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 803,
+     "page": "519",
+     "text_layer": "As a rule it is resident, remaining throughout the winter even in the Hebrides and Orkneys; though chiefly a summer-visitor to the Shetlands.",
+     "text": "As a rule it is resident, remaining throughout the winter even in the Hebrides and Orkneys; though chiefly a summer-visitor to the Shetlands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n802/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n802/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 803,
+   "page": "519",
+   "lines": [
+    [
+     803,
+     16
+    ],
+    [
+     803,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 803,
+     "page": "519",
+     "text_layer": "This species is a tolerably regular visitor to the Faeroes, and wanders to the south-west of Iceland, while a solitary example has even reached Greenland.",
+     "text": "This species is a tolerably regular visitor to the Færoes, and wanders to the south-west of Iceland, while a solitary example has even reached Greenland.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n802/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n802/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 803,
+   "page": "519",
+   "lines": [
+    [
+     803,
+     18
+    ],
+    [
+     804,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 803,
+     "page": "519",
+     "text_layer": "On the coast of Norway, under the influence of the Gulf Stream, the Coot has been found up to lat. 70° N.; while it nests in the southern districts of that country and of Sweden, as well as along the shores of the Baltic, as far as",
+     "text": "On the coast of Norway, under the influence of the Gulf Stream, the Coot has been found up to lat. 70° N.; while it nests in the southern districts of that country and of Sweden, as well as along the shores of the Baltic, as far as",
+     "differences": []
+    },
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "St. Petersburg.",
+     "text": "St. Petersburg.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n802/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n802/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     1
+    ],
+    [
+     804,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "Southward it is generally distributed over Europe down to the Mediterranean, where, owing to the arrival of migrants from the north, its numbers in winter are sometimes enormous.",
+     "text": "Southward it is generally distributed over Europe down to the Mediterranean, where, owing to the arrival of migrants from the north, its numbers in winter are sometimes enormous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     7
+    ],
+    [
+     804,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "in winter, however, our bird visits the Azores, Madeira, and the Canaries, swarms upon the waters of North Africa and Egypt, and reaches the Blue Nile.",
+     "text": "in winter, however, our bird visits the Azores, Madeira, and the Canaries, swarms upon the waters of North Africa and Egypt, and reaches the Blue Nile.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     9
+    ],
+    [
+     804,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "Eastward it can be traced across temperate Asia to China and Japan, and it nests, sparingly, as far south as Kashmir and the plains of Northern India; while in the cold season multitudes are found on the lakes of Sind, as well as in Burma.",
+     "text": "Eastward it can be traced across temperate Asia to China and Japan, and it nests, sparingly, as far south as Kashmir and the plains of Northern India; while in the cold season multitudes are found on the lakes of Sind, as well as in Burma.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     13
+    ],
+    [
+     804,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "The range of this species extends to Java; while its representative in North America differs chiefly in having a large amount of white on the under tail-coverts.",
+     "text": "The range of this species extends to Java; while its representative in North America differs chiefly in having a large amount of white on the under tail-coverts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     16
+    ],
+    [
+     804,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "The nests are strong and compact structures of dry flags, and are usually raised from six to twelve inches above the water on foundations of reeds or tufts of rushes, some of them being so firm as to support the weight of a man seated when up to the knees in water; they are, I believe, often utilized in Spain by the Marsh-Harrier.",
+     "text": "The nests are strong and compact structures of dry flags, and are usually raised from six to twelve inches above the water on foundations of reeds or tufts of rushes, some of them being so firm as to support the weight of a man seated when up to the knees in water; they are, I believe, often utilized in Spain by the Marsh-Harrier.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     20
+    ],
+    [
+     804,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "The eggs, 7-10 in number, are stone-colour, minutely speckled with dark brown: measurements 2 by i\"5 in.",
+     "text": "The eggs, 7–10 in number, are stone-colour, minutely speckled with dark brown: measurements 2 by 1·5 in.",
+     "differences": [
+      {
+       "text_layer": "i\"5",
+       "scan": "1·5"
+      },
+      {
+       "text_layer": "7-10",
+       "scan": "7–10"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     22
+    ],
+    [
+     804,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "The young, which are often hatched early in April, leave the nest after three or four days and follow their parents.",
+     "text": "The young, which are often hatched early in April, leave the nest after three or four days and follow their parents.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     24
+    ],
+    [
+     804,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "In winter, when Coots are in large flocks, they protect themselves against birds of prey by throwing up water with their feet; while they are at all times remarkably wary, for which reason their company is much sought by water-fowl, as they give the alarm by day, when many of the latter are asleep.",
+     "text": "In winter, when Coots are in large flocks, they protect themselves against birds of prey by throwing up water with their feet; while they are at all times remarkably wary, for which reason their company is much sought by water-fowl, as they give the alarm by day, when many of the latter are asleep.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     30
+    ],
+    [
+     804,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "The flight of the Coot is powerful when fairly on the wing, the legs being stretched out behind like those of a Heron; while a wounded bird will scratch like a cat.",
+     "text": "The flight of the Coot is powerful when fairly on the wing, the legs being stretched out behind like those of a Heron; while a wounded bird will scratch like a cat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     33
+    ],
+    [
+     804,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "The food consists of aquatic insects, worms, slugs, weeds and other vegetable substances.",
+     "text": "The food consists of aquatic insects, worms, slugs, weeds and other vegetable substances.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     35
+    ],
+    [
+     804,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "The adult has the beak of a pale flesh-colour; the naked patch on the forehead pure white — whence the name Bald ' Coot '; irides crimson; plumage sooty-black below and dark slate-grey above, with a narrow white bar across the wing; legs, toes and webs dark green.",
+     "text": "The adult has the beak of a pale flesh-colour; the naked patch on the forehead pure white—whence the name Bald ‘Coot’; irides crimson; plumage sooty-black below and dark slate-grey above, with a narrow white bar across the wing; legs, toes and webs dark green.",
+     "differences": [
+      {
+       "text_layer": "white — whence",
+       "scan": "white—whence"
+      },
+      {
+       "text_layer": "' Coot '",
+       "scan": "‘Coot’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     39
+    ],
+    [
+     804,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "Length 15 in.; wing 8-5 in.",
+     "text": "Length 15 in.; wing 8·5 in.",
+     "differences": [
+      {
+       "text_layer": "8-5",
+       "scan": "8·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     39
+    ],
+    [
+     804,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "Length 15 in.",
+     "text": "Length 15 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "label": "Length",
+   "value": "15",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "38.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 804,
+   "page": "520",
+   "lines": [
+    [
+     804,
+     39
+    ],
+    [
+     804,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 804,
+     "page": "520",
+     "text_layer": "wing 8-5 in.",
+     "text": "wing 8·5 in.",
+     "differences": [
+      {
+       "text_layer": "8-5",
+       "scan": "8·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n803/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "8·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range1",
+     "range3",
+     "nest2",
+     "range4",
+     "range5",
+     "nest4",
+     "range6",
+     "size1",
+     "nest5",
+     "nest6",
+     "size2",
+     "habits2",
+     "food1",
+     "look1",
+     "size3",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 803,
+   "parts": [
+    [
+     "In East Anglia,",
+     "have increased."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 803,
+   "parts": [
+    [
+     "When the inland",
+     "the sea-coast."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 804,
+   "parts": [
+    [
+     "In the south",
+     "frontal plate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 804,
+   "parts": [
+    [
+     "Hawker says, \"",
+     "tame Swans.\""
+    ]
+   ],
+   "why": "read on the picture; the words inside the marks are Hawker's, whom Saunders quotes: a transcribed writer needs a year of death in tools/in/people.json and Hawker has none there, so the passage is not kept",
+   "fixes": [
+    [
+     "\" If a gentleman",
+     "“If a gentleman"
+    ],
+    [
+     "Swans.\"",
+     "Swans.”"
+    ]
+   ]
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "range1",
+  "range3",
+  "nest2",
+  "range4",
+  "range5",
+  "nest4",
+  "range6",
+  "size1",
+  "nest5",
+  "nest6",
+  "size2",
+  "habits2",
+  "food1",
+  "look1",
+  "size3",
+  "number1",
+  "number2"
+ ]
+}

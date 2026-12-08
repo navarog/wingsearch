@@ -1,0 +1,82 @@
+{
+ "bird": "Histrionicus histrionicus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Europe, Asia, North America, northerly and chiefly coastwise, but also in interior",
+   "fact": "map1"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "Europe, Asia, North America, northerly and chiefly coastwise, but also in interior",
+   "fact": "map1"
+  },
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "Europe, Asia, North America, northerly and chiefly coastwise, but also in interior",
+   "fact": "map1"
+  },
+  {
+   "area": "GRL",
+   "kind": "lives",
+   "words": "Greenland",
+   "fact": "map2"
+  },
+  {
+   "area": "US-CO",
+   "kind": "breeds",
+   "words": "breeds in Rocky Mts. of U. S., as in Colorado; also at lat. 38° in Sierra Nevadas of California",
+   "fact": "map3"
+  },
+  {
+   "area": "US-CA",
+   "kind": "breeds",
+   "words": "breeds in Rocky Mts. of U. S., as in Colorado; also at lat. 38° in Sierra Nevadas of California",
+   "fact": "map3"
+  },
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "Iceland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RUS",
+   "kind": "breeds",
+   "words": "eastern Russia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "S. in winter to Middle States and California",
+   "why": "the book gives these as a limit: how far south the bird goes in winter",
+   "fact": "nd1"
+  },
+  {
+   "words": "not common on Atlantic coast beyond northern New England",
+   "why": "the book names a coast and a limit here, and says the bird is not common beyond it",
+   "fact": "nd2"
+  },
+  {
+   "words": "Rocky Mts. of U. S.",
+   "why": "a range of mountains; the book names the United States only as the land the range lies in",
+   "fact": "nd3"
+  },
+  {
+   "words": "lat. 38° in Sierra Nevadas",
+   "why": "a line of latitude and a range of mountains",
+   "fact": "nd4"
+  },
+  {
+   "words": "north, as from Newfoundland to Alaska",
+   "why": "a direction and a limit (“from … to”): the book gives the two lands as the ends of a stretch",
+   "fact": "nd5"
+  }
+ ]
+}

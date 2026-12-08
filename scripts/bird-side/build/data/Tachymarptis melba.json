@@ -1,0 +1,717 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tachymarptis melba",
+ "common": "Alpine Swift",
+ "card": {
+  "id": 498,
+  "common": "Alpine Swift",
+  "set": "promoEurope",
+  "points": 3.0,
+  "wingspan_cm": 57,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This large swift can fly continuously for more than 6 months.",
+  "power": "Place the action cube used to play this bird in the corresponding habitat, then take that habitat's action, including activation of “When Activated” (brown) powers.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 461,
+   "page": "263",
+   "lines": [
+    [
+     461,
+     2
+    ],
+    [
+     461,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 461,
+     "page": "263",
+     "text_layer": "THE ALPINE SWIFT. Cypselus melba (Linnccus).",
+     "text": "THE ALPINE SWIFT. Cypselus mélba (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Cypselus melba (Linnccus)",
+       "scan": "Cypselus mélba (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Alpine Swift”, Cypselus melba (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n460/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 461,
+   "page": "263",
+   "lines": [
+    [
+     461,
+     4
+    ],
+    [
+     461,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 461,
+     "page": "263",
+     "text_layer": "This large Swift was first noticed as one of our occasional visitors about midsummer 1829, when one was shot off the coast of Ireland; and since that time three or four more have been obtained, at long intervals, in that island.",
+     "text": "This large Swift was first noticed as one of our occasional visitors about midsummer 1829, when one was shot off the coast of Ireland; and since that time three or four more have been obtained, at long intervals, in that island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n460/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n460/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 461,
+   "page": "263",
+   "lines": [
+    [
+     461,
+     19
+    ],
+    [
+     461,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 461,
+     "page": "263",
+     "text_layer": "It also nests sparsely in the Vosges and the Jura; while in some parts of Savoy, and more plentifully in Switzerland, it annually resorts to high crags and towers, arriving at the end of April and leaving in September or October.",
+     "text": "It also nests sparsely in the Vosges and the Jura; while in some parts of Savoy, and more plentifully in Switzerland, it annually resorts to high crags and towers, arriving at the end of April and leaving in September or October.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n460/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n460/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 461,
+   "page": "263",
+   "lines": [
+    [
+     461,
+     23
+    ],
+    [
+     461,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 461,
+     "page": "263",
+     "text_layer": "All the high mountains of Central and Southern Europe are frequented by it during the summer; as well as the ranges of North Africa, Asia Minor, Palestine, Persia, Turkestan, and India as far east as Assam.",
+     "text": "All the high mountains of Central and Southern Europe are frequented by it during the summer; as well as the ranges of North Africa, Asia Minor, Palestine, Persia, Turkestan, and India as far east as Assam.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n460/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n460/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 461,
+   "page": "263",
+   "lines": [
+    [
+     461,
+     26
+    ],
+    [
+     462,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 461,
+     "page": "263",
+     "text_layer": "In the cold season, and during a considerable",
+     "text": "In the cold season, and during a considerable",
+     "differences": []
+    },
+    {
+     "leaf": 462,
+     "page": "264",
+     "text_layer": "portion of the year, it is found in Ceylon; also in suitable situations down to the extreme south of Africa, where it is supposed, though not yet proved, to breed.",
+     "text": "portion of the year, it is found in Ceylon; also in suitable situations down to the extreme south of Africa, where it is supposed, though not yet proved, to breed.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n460/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n460/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 462,
+   "page": "264",
+   "lines": [
+    [
+     462,
+     4
+    ],
+    [
+     462,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 462,
+     "page": "264",
+     "text_layer": "A new spire now (1897) replaces the old tower of the cathedral at Berne, where many ornithologists have studied the breeding-habits of the Alpine Swift; but several places in that city still afford suitable resorts, while there are many such in Friburg, the cliffs of Mont Saleve, and other localities.",
+     "text": "A new spire now (1897) replaces the old tower of the cathedral at Berne, where many ornithologists have studied the breeding-habits of the Alpine Swift; but several places in that city still afford suitable resorts, while there are many such in Friburg, the cliffs of Mont Salève, and other localities.",
+     "differences": [
+      {
+       "text_layer": "Saleve",
+       "scan": "Salève"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 462,
+   "page": "264",
+   "lines": [
+    [
+     462,
+     12
+    ],
+    [
+     462,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 462,
+     "page": "264",
+     "text_layer": "I believe that the eggs are normally 2 in number, but as 3 and 4 are sometimes found, perhaps two birds lay in the same nest; the colour is dead-white: measurements i '2 in. by ■77 in.",
+     "text": "I believe that the eggs are normally 2 in number, but as 3 and 4 are sometimes found, perhaps two birds lay in the same nest; the colour is dead-white: measurements 1·2 in. by ·77 in.",
+     "differences": [
+      {
+       "text_layer": "i '2 in. by ■77",
+       "scan": "1·2 in. by ·77"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 462,
+   "page": "264",
+   "lines": [
+    [
+     462,
+     17
+    ],
+    [
+     462,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 462,
+     "page": "264",
+     "text_layer": "Only one brood is reared in the season; the male and female taking turns in the duties of incubation.",
+     "text": "Only one brood is reared in the season; the male and female taking turns in the duties of incubation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 462,
+   "page": "264",
+   "lines": [
+    [
+     462,
+     18
+    ],
+    [
+     462,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 462,
+     "page": "264",
+     "text_layer": "The food consists of insects: among these the pernicious Tabaniis bovinus.",
+     "text": "The food consists of insects: among these the pernicious Tabanus bovinus.",
+     "differences": [
+      {
+       "text_layer": "Tabaniis",
+       "scan": "Tabanus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 462,
+   "page": "264",
+   "lines": [
+    [
+     462,
+     19
+    ],
+    [
+     462,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 462,
+     "page": "264",
+     "text_layer": "The note is louder than that of the Common Swift, and the flight is more powerful; while the large size, browner colour and white belly are distinctive characters.",
+     "text": "The note is louder than that of the Common Swift, and the flight is more powerful; while the large size, browner colour and white belly are distinctive characters.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 462,
+   "page": "264",
+   "lines": [
+    [
+     462,
+     23
+    ],
+    [
+     462,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 462,
+     "page": "264",
+     "text_layer": "Excepting a blackish patch in front of the eye, the upper parts, sides of the neck, gorget and under tail-coverts are of a nearly uniform mouse-brown, with a metallic lustre on the wings and tail; throat and belly white; bill black; feet brown; length (from the tip of the bill to the end of the tail) 8 in.; wing 8\"45 in.",
+     "text": "Excepting a blackish patch in front of the eye, the upper parts, sides of the neck, gorget and under tail-coverts are of a nearly uniform mouse-brown, with a metallic lustre on the wings and tail; throat and belly white; bill black; feet brown; length (from the tip of the bill to the end of the tail) 8 in.; wing 8·45 in.",
+     "differences": [
+      {
+       "text_layer": "8\"45",
+       "scan": "8·45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 462,
+   "page": "264",
+   "lines": [
+    [
+     462,
+     26
+    ],
+    [
+     462,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 462,
+     "page": "264",
+     "text_layer": "length (from the tip of the bill to the end of the tail) 8 in.",
+     "text": "length (from the tip of the bill to the end of the tail) 8 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up"
+   ],
+   "label": "Length, from the tip of the bill to the end of the tail",
+   "value": "8",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 462,
+   "page": "264",
+   "lines": [
+    [
+     462,
+     27
+    ],
+    [
+     462,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 462,
+     "page": "264",
+     "text_layer": "wing 8\"45 in.",
+     "text": "wing 8·45 in.",
+     "differences": [
+      {
+       "text_layer": "8\"45",
+       "scan": "8·45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n461/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "8·45",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "nest1",
+     "habitat1",
+     "range5",
+     "nest2",
+     "nest4",
+     "nest7",
+     "food1",
+     "voice1",
+     "size1",
+     "len",
+     "wing"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range2",
+   "leaf": 461,
+   "parts": [
+    [
+     "Upwards of a",
+     "in Northumberland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 461,
+   "parts": [
+    [
+     "With the exception",
+     "Cantabrian range."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 461,
+   "parts": [
+    [
+     "The Alpine Swift",
+     "of Burgundy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 462,
+   "parts": [
+    "May 20th is the earliest date on which I have found eggs."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 462,
+   "parts": [
+    [
+     "H. A. Macpherson",
+     "the nests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 462,
+   "parts": [
+    [
+     "\"The nests are",
+     "morsels of cloth\""
+    ]
+   ],
+   "fixes": [
+    [
+     "\"The nests",
+     "“The nests"
+    ],
+    [
+     "birds' saliva",
+     "birds’ saliva"
+    ],
+    [
+     "cloth\"",
+     "cloth”"
+    ]
+   ],
+   "why": "read on the picture; the words are J. H. Gurney's, whom Saunders quotes (Tr. Norw. Soc. vi., p. 258): a transcribed writer needs a year of death in tools/in/people.json and Gurney has none there, so the passage is not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "nest1",
+  "habitat1",
+  "range5",
+  "nest2",
+  "nest4",
+  "nest7",
+  "food1",
+  "voice1",
+  "size1",
+  "len",
+  "wing"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark is printed as a short straight tick, given in the words as a straight apostrophe. The English names are in capitals and small capitals (the s of 'Blue-stocking' is a small capital), compared as type style. Quotation marks about 'Irish Snipe.' are curly in the print, as in the words. The point after 'American Avocet' stands a little above the line; read as a full stop.",
+   "words": "R. america'na. (Lat. americana, American. Figs. 543, 544.) American Avocet. “Irish Snipe.” Blue-stocking."
+  },
+  "look-1": {
+   "same": true,
+   "note": "'summer' and 'Interscapulars' are divided at line ends.",
+   "words": "Adult ♂ ♀, in summer: White, changing gradually to cinnamon or chestnut-brown on neck and head, excepting, usually, the parts about base of bill. Interscapulars and part of scapulars black; wings black, with lining, and part of secondaries and coverts, white. Tail pearl-gray. Iris red (sometimes brown). Legs dull blue (drying blackish), much of the webs flesh-color; bill black, often pale at base below."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The last 0 of '38.00' is thin and broken on its right side but reads as 0; the mark after it is an exclamation mark, as in the words.",
+   "words": "Size extremely variable: length 16.00–20.00; extent 28.00–38.00! wing 7.00–9.50; tail 3.00–4.00; tibiæ bare 2.50; tarsus 3.50 or more; middle toe and claw 2.00 or less; bill 3.50, more or less, varying in shape from nearly straight to strongly recurved and hooked."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Size extremely variable: length 16.00–20.00"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "The last 0 of '38.00' is thin and broken on its right side but reads as 0.",
+   "words": "Size extremely variable: length 16.00–20.00; extent 28.00–38.00"
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The bill resembles whalebone, and"
+  },
+  "size2-2": {
+   "same": true,
+   "note": "The apostrophe in 'woman’s' is curly in the print, as in the words.",
+   "words": "is as flexible as the bones of a woman’s corsets; it acquires its full curvature only in old birds, who have poked in the mud with it for years."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Mackenzie' is divided at a line end ('Mac-' / 'kenzie').",
+   "words": "U. S. and British Provinces; N. in the interior to the Saskatchewan and Mackenzie River regions; S. in winter from Louisiana, Texas, and southern California to Cuba, Jamaica, and Guatemala; rare now in eastern U. S. and only casual in New England."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Abounding in the West, especially in alkaline regions, as those of the Yellowstone and Milk River, Utah, etc."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'breeding-places' is divided at a line end as 'breed-' / 'ing-places'.",
+   "words": "Its appearance is striking, as might be supposed; its clamor is incessant when breeding-places are invaded."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It is not a wary bird, and may easily be approached when wading about in small flocks in the shallow alkaline pools it loves so well."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Feeds by immersing the head and neck for some moments whilst probing about with the curious bill in soft slimy ooze. On getting beyond its depth, it swims with perfect ease, and often alights from on wing in deep water."
+  },
+  "migr-1": {
+   "same": true,
+   "words": "The bird is migratory, but breeds throughout its regular N. Am. range."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Eggs 3–4, as variable in size, shape, and markings as the parents; 1.80–2.10 × 1.25–1.45"
+  }
+ }
+}

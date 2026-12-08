@@ -1,0 +1,26 @@
+{
+ "bird": "Zonotrichia leucophrys",
+ "files": {
+  "sections/wikipedia/White-crowned_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/White-crowned_sparrow",
+   "fetched": "2026-12-06T15:47:23Z",
+   "bytes": 203766,
+   "sha256": "1503f4ba87977fd072ea3ce6d5303dee82b5e80cf08ba120ba73015cf839ccab",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q686673.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q686673.json",
+   "fetched": "2026-12-05T02:48:26Z",
+   "bytes": 159074,
+   "sha256": "15a86b7917e5803a699051ae564fe249fe3ce0912b458038786a424672377ed8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q686673.html": {
+   "url": "https://www.wikidata.org/wiki/Q686673",
+   "fetched": "2026-12-06T15:47:34Z",
+   "bytes": 583336,
+   "sha256": "78e4e5eaabe7e9d20868bface0c9d42e2693bf6da096aa0733ee85877574218a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

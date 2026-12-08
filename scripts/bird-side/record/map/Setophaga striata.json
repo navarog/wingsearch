@@ -1,0 +1,49 @@
+{
+ "bird": "Setophaga striata",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "Winters extralimital, in S. America",
+   "fact": "map1"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AK",
+   "kind": "breeds",
+   "words": "Alaska",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NY",
+   "kind": "breeds",
+   "words": "New York",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. Am., excepting Western and most of Middle Province",
+   "why": "the book takes the Western Province and most of the Middle Province out of the continent, and no area of the map’s set stands for those: the continent filled whole would hold lands the book sets apart",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. to the Arctic Ocean, Greenland, Alaska; W. to Montana and Colorado",
+   "why": "limits (“N. to”, “W. to”): the book says how far north and how far west it goes, not that it fills those lands",
+   "fact": "nd2"
+  },
+  {
+   "words": "Breeds from northern New England and Michigan and mountainous parts of New York",
+   "why": "a limit (“from”): the book says where the breeding range begins, not that it fills those lands; and no area of the map’s set is named New England",
+   "fact": "nd3"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Strix aluco",
+ "files": {
+  "sections/wikipedia/Tawny_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Tawny_owl",
+   "fetched": "2026-12-06T15:54:14Z",
+   "bytes": 318798,
+   "sha256": "b6a73e464c89a6e3495192be04cee983c36463975c8e91fbf25c209691d08873",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25756.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25756.json",
+   "fetched": "2026-12-05T05:52:18Z",
+   "bytes": 203263,
+   "sha256": "5f94b1a6d48ff27f7e7a60a36cb8bcd2dd44e65b8745e6097d292051b2802767",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25756.html": {
+   "url": "https://www.wikidata.org/wiki/Q25756",
+   "fetched": "2026-12-06T15:54:25Z",
+   "bytes": 736434,
+   "sha256": "e0f9b3306aa51844ee73425c8fe89436117835cbc181390ea6c847bf611759b8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

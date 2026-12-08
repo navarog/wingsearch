@@ -1,0 +1,156 @@
+{
+ "bird": "Egretta garzetta",
+ "fills": [
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "Italy, Sicily, Sardinia, Cyprus",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ITY",
+   "kind": "lives",
+   "words": "Italy, Sicily, Sardinia, Cyprus",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ITD",
+   "kind": "lives",
+   "words": "Italy, Sicily, Sardinia, Cyprus",
+   "fact": "map1"
+  },
+  {
+   "area": "CYP",
+   "kind": "lives",
+   "words": "Italy, Sicily, Sardinia, Cyprus",
+   "fact": "map1"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "it is common during the summer in Turkey and Southern Russia",
+   "fact": "map2"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "it is common during the summer in Turkey and Southern Russia",
+   "fact": "map2"
+  },
+  {
+   "area": "IND",
+   "kind": "all-year",
+   "words": "in India and Ceylon it is resident",
+   "fact": "map3"
+  },
+  {
+   "area": "LKA",
+   "kind": "all-year",
+   "words": "in India and Ceylon it is resident",
+   "fact": "map3"
+  },
+  {
+   "area": "PHL",
+   "kind": "lives",
+   "words": "it visits the Philippines and Malayasia",
+   "fact": "map4"
+  },
+  {
+   "area": "su-PAZ",
+   "kind": "lives",
+   "words": "it occurs in the Azores and Canaries, and breeds in the Cape Verde Islands",
+   "fact": "map5"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "lives",
+   "words": "it occurs in the Azores and Canaries, and breeds in the Cape Verde Islands",
+   "fact": "map5"
+  },
+  {
+   "area": "CPV",
+   "kind": "lives",
+   "words": "it occurs in the Azores and Canaries, and breeds in the Cape Verde Islands",
+   "fact": "map5"
+  },
+  {
+   "area": "GBR",
+   "kind": "lives",
+   "words": "United Kingdom",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "Spain",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "all-year",
+   "words": "Indonesia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRB",
+   "kind": "breeds",
+   "words": "Barbados",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-africa",
+   "kind": "breeds",
+   "words": "much of Africa",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "its visits to the British Islands are very uncommon",
+   "why": "the book says the bird comes there only on very uncommon visits",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Spanish Peninsula",
+   "why": "the book names a peninsula, a shape of the land, and not a country",
+   "fact": "nd2"
+  },
+  {
+   "words": "generally throughout the Mediterranean region",
+   "why": "the book names the region round a sea, and not a land",
+   "fact": "nd3"
+  },
+  {
+   "words": "The northern limit of its breeding-range appears to be in the wooded swamps of Slavonia, where Mr. W. E. Clarke found it nesting towards the end of May 1883 on the Obedska ‘bara,’ a marsh on the river Save, not far from Semlin. In the same year Messrs. Seebohm and Young found it breeding in colonies on the Lower Danube",
+   "why": "the book gives the swamps of Slavonia as the northern limit of where the bird breeds, and the Lower Danube is a stretch of a river",
+   "fact": "nd4"
+  },
+  {
+   "words": "as far east as China and Japan",
+   "why": "a limit (“as far east as”): the book says how far east across Asia the bird is spread",
+   "fact": "nd5"
+  },
+  {
+   "words": "a near ally ranges from Java to Australia",
+   "why": "the book says this of a near relative (“a near ally”), and not of the bird itself",
+   "fact": "nd7"
+  },
+  {
+   "words": "in Africa it is found as far as Cape Colony",
+   "why": "the book gives the continent with a limit, “as far as Cape Colony”",
+   "fact": "nd8"
+  }
+ ]
+}

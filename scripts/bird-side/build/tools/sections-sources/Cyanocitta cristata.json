@@ -1,0 +1,26 @@
+{
+ "bird": "Cyanocitta cristata",
+ "files": {
+  "sections/wikipedia/Blue_jay.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue_jay",
+   "fetched": "2026-12-06T15:49:28Z",
+   "bytes": 369527,
+   "sha256": "3ef4ae35dcde140193aa9df59721931d0a5ff277a33519943f6c68d6380d8e2e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q199758.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q199758.json",
+   "fetched": "2026-12-05T02:37:56Z",
+   "bytes": 161420,
+   "sha256": "a6afc49b58cac265ee1748a3e7c5421e46b0bfda71b26d3a352085d268c82f36",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q199758.html": {
+   "url": "https://www.wikidata.org/wiki/Q199758",
+   "fetched": "2026-12-06T15:49:39Z",
+   "bytes": 580310,
+   "sha256": "d92f0a8119bc97ec7dc84769974de1aeb5dffc165755670d8ef4b16de0a596b0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

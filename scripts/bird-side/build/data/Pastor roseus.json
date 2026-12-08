@@ -1,0 +1,723 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pastor roseus",
+ "common": "Rosy Starling",
+ "card": {
+  "id": 425,
+  "common": "Rosy Starling",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 35,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Farmers in China have reduced pesticide use by encouraging these birds to nest near their fields.",
+  "power": "Tuck up to 3 [card] from your hand behind this bird. If you tuck at least 1 [card], gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 415,
+   "page": "229",
+   "lines": [
+    [
+     415,
+     2
+    ],
+    [
+     415,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 415,
+     "page": "229",
+     "text_layer": "THE ROSE-COLOURED STARLING. Pastor roseus (Linnsus).",
+     "text": "THE ROSE-COLOURED STARLING. Pástor róseus (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Pastor roseus (Linnsus)",
+       "scan": "Pástor róseus (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Rose-coloured Starling”, Pastor roseus (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n414/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 415,
+   "page": "229",
+   "lines": [
+    [
+     415,
+     4
+    ],
+    [
+     415,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 415,
+     "page": "229",
+     "text_layer": "This handsome species, which was first recognized as a visitor to the British Islands in 1742, when Edwards figured an example killed near Norwood, has subsequently occurred at intervals in many parts of England, occasionally in Wales, and often in Devon and Cornwall; though more frequently on the eastern side of the island.",
+     "text": "This handsome species, which was first recognized as a visitor to the British Islands in 1742, when Edwards figured an example killed near Norwood, has subsequently occurred at intervals in many parts of England, occasionally in Wales, and often in Devon and Cornwall; though more frequently on the eastern side of the island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 415,
+   "page": "229",
+   "lines": [
+    [
+     415,
+     22
+    ],
+    [
+     416,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 415,
+     "page": "229",
+     "text_layer": "Over the rest of Europe the bird is an irregular migrant, increasing in frequency to the southward; and, though rarer in the extreme west, it has been found near Seville",
+     "text": "Over the rest of Europe the bird is an irregular migrant, increasing in frequency to the southward; and, though rarer in the extreme west, it has been found near Seville",
+     "differences": []
+    },
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "in Spain.",
+     "text": "in Spain.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n414/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 416,
+   "page": "230",
+   "lines": [
+    [
+     416,
+     1
+    ],
+    [
+     416,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "Until June 3rd 1875 it was merely known as an almost annual summer-visitor to Italy, but on that day commenced an irruption of flock after flock, following up large flights of locusts, and the ruined castle of Villafranca in the province of Verona was soon occupied by some twelve or fourteen thousand Rose-coloured Starlings, which speedily ejected the original feathered inhabitants.",
+     "text": "Until June 3rd 1875 it was merely known as an almost annual summer-visitor to Italy, but on that day commenced an irruption of flock after flock, following up large flights of locusts, and the ruined castle of Villafranca in the province of Verona was soon occupied by some twelve or fourteen thousand Rose-coloured Starlings, which speedily ejected the original feathered inhabitants.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 416,
+   "page": "230",
+   "lines": [
+    [
+     416,
+     7
+    ],
+    [
+     416,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "The first eggs were laid about June 17th; by July loth the young were fledged; and by the 14th all had taken their departure.",
+     "text": "The first eggs were laid about June 17th; by July 10th the young were fledged; and by the 14th all had taken their departure.",
+     "differences": [
+      {
+       "text_layer": "July loth",
+       "scan": "July 10th"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 416,
+   "page": "230",
+   "lines": [
+    [
+     416,
+     8
+    ],
+    [
+     416,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "In Bulgaria, the Dobrudscha, Southern Russia, the vicinity of Smyrna in Asia Minor, and in other places, large colonies have been found nesting, though not regularly; while localities inhabited by thousands in one year may be absolutely deserted the next.",
+     "text": "In Bulgaria, the Dobrudscha, Southern Russia, the vicinity of Smyrna in Asia Minor, and in other places, large colonies have been found nesting, though not regularly; while localities inhabited by thousands in one year may be absolutely deserted the next.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 416,
+   "page": "230",
+   "lines": [
+    [
+     416,
+     12
+    ],
+    [
+     416,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "Eastward, the Rose-coloured Starling extends through Turkestan to Lake Saisan; numbers winter in India; vast flocks traverse Palestine in spring; and on migration the bird has occurred at intervals in North Africa.",
+     "text": "Eastward, the Rose-coloured Starling extends through Turkestan to Lake Saisan; numbers winter in India; vast flocks traverse Palestine in spring; and on migration the bird has occurred at intervals in North Africa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 416,
+   "page": "230",
+   "lines": [
+    [
+     416,
+     16
+    ],
+    [
+     416,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "The nest, composed of dry grass with a few feathers, is generally placed in some suitable crevice in ruins, railway-cuttings, quarries and cliffs, or among loose stones on the side of a ravine being occasionally open to the sky.",
+     "text": "The nest, composed of dry grass with a few feathers, is generally placed in some suitable crevice in ruins, railway-cuttings, quarries and cliffs, or among loose stones on the side of a ravine being occasionally open to the sky.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 416,
+   "page": "230",
+   "lines": [
+    [
+     416,
+     19
+    ],
+    [
+     416,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "The 5-6 eggs are glossy bluish-white: measurements I'l by '83 in.",
+     "text": "The 5–6 eggs are glossy bluish-white: measurements 1·1 by ·83 in.",
+     "differences": [
+      {
+       "text_layer": "I'l by '83 in",
+       "scan": "1·1 by ·83 in"
+      },
+      {
+       "text_layer": "5-6",
+       "scan": "5–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 416,
+   "page": "230",
+   "lines": [
+    [
+     416,
+     20
+    ],
+    [
+     416,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "The female sits very closely, and is fed by the male with locusts, apparently the favourite food of old and young; for which reason the bird is protected in the Caucasus and other districts.",
+     "text": "The female sits very closely, and is fed by the male with locusts, apparently the favourite food of old and young; for which reason the bird is protected in the Caucasus and other districts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 416,
+   "page": "230",
+   "lines": [
+    [
+     416,
+     23
+    ],
+    [
+     416,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "In India, however, it is destructive to grain during the cold season, and it also devours mulberries, while it will eat cockroaches in confinement.",
+     "text": "In India, however, it is destructive to grain during the cold season, and it also devours mulberries, while it will eat cockroaches in confinement.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 416,
+   "page": "230",
+   "lines": [
+    [
+     416,
+     25
+    ],
+    [
+     416,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "The note is a harsh and continuous babble, which is described by Canon Tristram as deafening when uttered by dense flocks in rapid flight.",
+     "text": "The note is a harsh and continuous babble, which is described by Canon Tristram as deafening when uttered by dense flocks in rapid flight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 416,
+   "page": "230",
+   "lines": [
+    [
+     416,
+     27
+    ],
+    [
+     416,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "Although so conspicuous in colour when on the ground or perched upon a tree, yet a small party of birds will suddenly become almost invisible by dropping among oleander bushes, the pink flowers of which exactly match the colour of the breast.",
+     "text": "Although so conspicuous in colour when on the ground or perched upon a tree, yet a small party of birds will suddenly become almost invisible by dropping among oleander bushes, the pink flowers of which exactly match the colour of the breast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "adult",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 416,
+   "page": "230",
+   "lines": [
+    [
+     416,
+     32
+    ],
+    [
+     416,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "The adult male has the long crest, head, neck and throat glossy violet-black; wings and tail metallic greenish-black; back, shoulders, breast and belly rose-pink; bill yellowish-pink, black at the base; legs yellowish-brown.",
+     "text": "The adult male has the long crest, head, neck and throat glossy violet-black; wings and tail metallic greenish-black; back, shoulders, breast and belly rose-pink; bill yellowish-pink, black at the base; legs yellowish-brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 416,
+   "page": "230",
+   "lines": [
+    [
+     416,
+     35
+    ],
+    [
+     416,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "230",
+     "text_layer": "Length 8-5; wing 5 in.",
+     "text": "Length 8·5; wing 5 in.",
+     "differences": [
+      {
+       "text_layer": "8-5",
+       "scan": "8·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n415/mode/1up"
+   ],
+   "label": "Length",
+   "value": "8·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "name1",
+     "nest1",
+     "nest2",
+     "habitat2",
+     "nest3",
+     "nest4",
+     "food1",
+     "food2",
+     "voice1",
+     "habitat3",
+     "adult",
+     "len"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 415,
+   "parts": [
+    [
+     "As a rule its",
+     "Starlings &c."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "name1",
+  "nest1",
+  "nest2",
+  "habitat2",
+  "nest3",
+  "nest4",
+  "food1",
+  "food2",
+  "voice1",
+  "habitat3",
+  "adult",
+  "len"
+ ]
+}

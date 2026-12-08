@@ -1,0 +1,816 @@
+{
+ "bird": "Haliastur indus",
+ "slug": "brahminy-kite",
+ "name": "Brahminy Kite",
+ "sources": {
+  "wikipedia": "Brahminy_kite",
+  "wikidata": "Q645755"
+ },
+ "why": [
+  "The article opens with the look of the grown bird (white on head and breast, reddish brown elsewhere) and says that the bird is easy to tell by it; so the lead is the chestnut kite with the white head. The packet names no figure of the book, so the page has no picture: the lead carries a ruler of the bird’s length against its spread wings.",
+  "The 1895 book knows the bird of the ports and paddy-fields of India, and its words stand beside the article’s under Habitat, Food, Nesting and Its names. The map is the book’s (the main part of India, Sri Lanka, Myanmar, China, Thailand), with five places added for sentences of the article; Iran, which the article names and the book rules out, is left plain and told in words."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The chestnut kite with a white head",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Among birds of prey, a grown brahminy kite is easy to pick out: its head and breast are white, against a reddish-brown body.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "45–51",
+         "unit": "cm",
+         "as": "45–51 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "109–124",
+         "unit": "cm",
+         "as": "109–124 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "The spread wings measure more than twice the bird’s length."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The wing tips are black. Apart from them and from the white of head and breast, the feathers are chestnut.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is found mainly by the coast and on wetlands inland. There it eats dead fish, among other prey.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "320–673",
+        "unit": "g",
+        "as": "320–673 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It is about as big as the black kite and flies in the typical way of a kite, its wings held at an angle. Its tail, though, is rounded; the red kite and the black kite have forked tails.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "sexes",
+      "say": "An 1895 book gives the female’s measures and says males are very little less.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Young birds are browner. They can still be told from the black kites of Asia, whether those stay or migrate: the young brahminy kite looks paler, and it has shorter wings and a rounded tail.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "An 1895 book found it common on the sea-coast and near rivers, marshes and large tanks, but rare in the drier parts of the country and in hill forest. It is rarely seen away from water, the book says.",
+      "on": [
+       "habitat1",
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1895 book says it abounds in Calcutta and many other ports, where it perches on the rigging of ships and feeds on refuse thrown overboard.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It is seen mainly on the plains. In the Himalayas, though, it can sometimes turn up above 5000 feet.",
+      "on": [
+       "wp:Distribution_and_status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p2/s1",
+        "from": "crabs"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "word": "food3",
+        "from": "frogs",
+        "to": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "food4",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Crabs” is Wikipedia’s word; “frogs” and “insects” are an 1895 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is chiefly a scavenger. Its main food is dead fish and crabs, above all in marshland and wetlands. Now and then it also hunts live prey, bats and hares for example.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In India it also eats cooked food or rice that has been left as an offering.",
+      "on": [
+       "wp:Behaviour/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1895 book has it pick small fish off the surface of the water with its claws, and catch frogs or crabs in paddy-fields and marshes. At other times, the book says, it feeds on insects, or robs crows or kites.",
+      "on": [
+       "food3",
+       "food4"
+      ]
+     },
+     "more": {
+      "id": "food3",
+      "say": "These kites may also try to steal the prey of other birds.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two dull-white or bluish-white oval eggs",
+        "on": [
+         "wp:Behaviour/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "An 1895 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "two eggs, or occasionally three",
+         "to": "two eggs, or occasionally three"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "26–27",
+        "unit": "days",
+        "as": "about 26 to 27 days",
+        "on": [
+         "wp:Behaviour/p1/s8"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A nest is built of sticks and small branches and lined with leaves; inside it has a bowl. It sits in a tree of one kind or another, often a mangrove.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "They show a good deal of faithfulness to a place: year after year they nest in the same area. In a few rare cases they were seen nesting under trees, on the ground.",
+      "on": [
+       "wp:Behaviour/p1/s4",
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are oval and measure 52 by 41 mm. Their colour is a dull or a bluish white. Both parents share in building the nest and in the feeding, but probably only the female sits on the eggs.",
+      "on": [
+       "wp:Behaviour/p1/s6",
+       "wp:Behaviour/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1895 book calls the eggs greyish white, unspotted or scantily speckled or blotched with reddish brown.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "In South Asia the birds breed between December and April. In Australia’s south and east the season runs from August to October; in its west and north, from April to June.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "roost1",
+      "say": "They sleep together in roosts, on big trees that stand alone. In one place, as many as 600 were seen.",
+      "on": [
+       "wp:Behaviour/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mob1",
+      "say": "They may mob bigger birds of prey, the Aquila eagles for example.",
+      "on": [
+       "wp:Behaviour/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "mob1b",
+      "say": "In some cases where they mobbed steppe eagles, the kites came under attack and were injured or killed.",
+      "on": [
+       "wp:Behaviour/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call sounds like mewing and is written “keeyew”.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1895 book calls the cry kite-like: a peculiar squealing sound, uttered on the wing.",
+      "on": [
+       "cry1",
+       "cry2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "swim1",
+      "say": "A kite fishing over water may sometimes come down in it. Then it swims, and gets back into the air without much trouble.",
+      "on": [
+       "wp:Behaviour/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-INX",
+       "LKA",
+       "MMR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Throughout India, Ceylon, and Burma",
+       "to": "Throughout India, Ceylon, and Burma"
+      }
+     },
+     {
+      "area": [
+       "CHN",
+       "THA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "name10",
+       "from": "eastward it is found in China, Cochin-China, Siam",
+       "to": "eastward it is found in China, Cochin-China, Siam"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "name10",
+       "from": "Cochin-China",
+       "to": "Cochin-China"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "name10",
+       "from": "the Malay Peninsula",
+       "to": "the Malay Peninsula"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "name10",
+       "from": "throughout the Malay Archipelago and Northern Australia",
+       "to": "throughout the Malay Archipelago and Northern Australia"
+      },
+      "why": "the book names these lands for closely allied forms or subspecies, which it tells apart from this bird, so nothing is filled for these words"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka, Myanmar and the main part of India are filled whole for the 1895 book, though it calls the bird rare in the drier parts of the country and in hill forest. Its Ceylon is drawn as Sri Lanka, its Burma as Myanmar, its Siam as Thailand. “About this map” lists the places the book names without a fill of their own; the fills of south-east Asia as a whole and of Australia rest on sentences of Wikipedia’s, not on the book’s words.",
+    "on": [
+     "habitat1",
+     "name10"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NPL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_status/p1/s1",
+      "from": "Nepal"
+     }
+    },
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_status/p1/s1",
+      "from": "Pakistan"
+     }
+    },
+    {
+     "area": "BGD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_status/p1/s1",
+      "from": "Bangladesh"
+     }
+    },
+    {
+     "area": "sub-south-eastern-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_status/p1/s1",
+      "from": "southeast Asia"
+     }
+    },
+    {
+     "area": "su-AUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Australia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1895, but for Nepal, Pakistan, Bangladesh, south-east Asia and the main part of Australia, which sentences of Wikipedia’s add. All of that part of Australia is filled, though the first line below has the bird no further south than New South Wales. Iran, named in that line too, is left plain: by the 1895 book the bird does not range further west.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a familiar bird in the skies above Nepal, India, Sri Lanka, Bangladesh, Pakistan and Iran, over southeast Asia, and south as far as New South Wales in Australia. All over that region the bird is widespread, and it stays the whole year.",
+      "on": [
+       "wp:Distribution_and_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1895 book finds it throughout India, Ceylon and Burma and says it does not range further west; to the east it names China, Cochin-China, Siam and the Malay Peninsula.",
+      "on": [
+       "habitat1",
+       "name10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In some parts of its range it moves with the seasons, and these moves are linked to rainfall.",
+      "on": [
+       "wp:Distribution_and_status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In some parts the species is declining; Java is one such part.",
+      "on": [
+       "wp:Distribution_and_status/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Young birds may play: they let leaves fall and try to catch them again in mid-air.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is on record from the Mekong River: Irrawaddy dolphins herd fish up to the surface, and brahminy kites take advantage.",
+      "on": [
+       "wp:Behaviour/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1895 book says this kite seldom attacks small birds unless they are sickly or weak. Yet a Mr. Rainey saw one kill and eat a kingfisher, which had carried off a small fish just as the kite was stooping at it.",
+      "on": [
+       "food5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1895 book says the name Brahminy Kite comes from the bird’s link with Vishnu.",
+      "on": [
+       "name11"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In Hinduism this kite counts as the present-day representation of Garuda, Vishnu’s mount.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Another of its names is “red-backed sea-eagle”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4",
+      "say": "In Indonesia its name is elang bondol, and it is Jakarta’s official mascot.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Mathurin Jacques Brisson, a French zoologist, described and pictured it in 1760, from a specimen that had been collected at Pondicherry in India. His French name for it was L’aigle de Pondichery.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A scientific name came later: in 1783 Pieter Boddaert, a Dutch naturalist, coined Falco indus.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam5",
+      "say": "Langkawi, an island of Malaysia, is named after this bird. “Kawi” is a stone like ochre, used to decorate pottery; the word points to the main colour of the bird’s plumage.",
+      "on": [
+       "wp:In_culture/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_status/p3/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1895 book has the white reach down to the middle of the belly, each white feather with a dark brown line along its shaft.",
+   "on": [
+    "adult"
+   ],
+   "why": "the page passed 60 statements; the lead tells the colours from the article"
+  },
+  {
+   "say": "An 1895 book gives the female’s length as about 19, her tail as 8·5 and her wing as 15.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit, and the book’s measures are no figures of the data; the article’s length and wingspan stand on the ruler"
+  },
+  {
+   "say": "An 1895 book: the eggs measure about 2·02 by 1·65.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the passage names no unit; the article’s measure in millimetres stands in a line"
+  },
+  {
+   "say": "An 1895 book has the breeding-season run from December to February in the south, and later in Northern India.",
+   "on": [
+    "nest1"
+   ],
+   "why": "cut for length; the article’s months stand, and the difference is told in the doubts"
+  },
+  {
+   "say": "An 1895 book describes a stick-nest placed on a tree, sometimes lined with leaves or other material.",
+   "on": [
+    "nest1"
+   ],
+   "why": "agrees with the article’s line on the nest; said once"
+  },
+  {
+   "say": "An 1895 book finds it much like the Common Kite in flight and habits, above all in seizing its food in its claws during a swoop.",
+   "on": [
+    "food1"
+   ],
+   "why": "cut for length; the article’s line on the kite-like flight stands under Size and look"
+  },
+  {
+   "say": "A pale patch under the wing, near the wrist, is squarish.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the sentence does not say clearly how the patch tells the bird from buzzards"
+  },
+  {
+   "say": "The kites of the genus Milvus and this bird’s genus are very close.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "needs “genus” explained; not for a child of ten"
+  },
+  {
+   "say": "Buffon took the bird into his natural history of birds, and Martinet engraved a hand-coloured plate of it.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a list of books and makers; Its names keeps Brisson and Boddaert"
+  },
+  {
+   "say": "It now shares the genus Haliastur, which Selby set up in 1840, with the whistling kite.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "needs “genus” explained; Its names has four tiles"
+  },
+  {
+   "say": "Four subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the sentence heads a list, and a page cites sentences alone; needs “subspecies” explained"
+  },
+  {
+   "say": "Once a bird was recorded eating honey at a hive of the bee Apis florea, a rare case.",
+   "on": [
+    "wp:Behaviour/p2/s4"
+   ],
+   "why": "the sentence does not say outright that the bird was a brahminy kite"
+  },
+  {
+   "say": "For the Iban people along the upper Rajang, in Sarawak, the highest deity, Singalang Burung, shows himself on earth as a brahminy kite.",
+   "on": [
+    "wp:In_culture/p2/s2",
+    "wp:In_culture/p2/s3",
+    "wp:In_culture/p2/s4"
+   ],
+   "why": "a belief of people, not a fact about the bird; Its names keeps Garuda, which the card tells too"
+  },
+  {
+   "say": "A fable of Bougainville Island has a baby float up into the sky and turn into this kite; the necklace it wore becomes the feathers.",
+   "on": [
+    "wp:In_culture/p3/s1"
+   ],
+   "why": "a legend, not a fact about the bird; the fun facts are things the bird does"
+  },
+  {
+   "say": "Bird lice of three genera have been reported from it.",
+   "on": [
+    "wp:Behaviour/p6/s1"
+   ],
+   "why": "a list of names; too little for a line"
+  },
+  {
+   "say": "Wikidata gives a litter size of 1.4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 117.5 centimetres.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "its source is a work this site links and never copies; it lies inside the article’s span, which stands"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero. The heading of the book’s account points to a figure on another page of the volume (p. 312), which is not among the leaves of this account.",
+  "The lead: the chestnut and white plumage is taken as what the bird is known for; the article’s opening says it makes the adults easy to tell. The link with Vishnu and Garuda, which the card’s own line tells, stands under Its names.",
+  "The wingspan: the article’s 109–124 cm stands. Wikidata has 117.5 cm from a link-only source (not shown); the card prints 125 cm, just above the article’s span.",
+  "The clutch: the article has two eggs, the 1895 book two or occasionally three; both are shown. Wikidata’s litter size is 1.4, no whole number, and is not shown.",
+  "The eggs: a dull or a bluish white in the article; greyish white, plain or scantily marked with reddish brown, in the 1895 book. Both are shown. The article’s 52 by 41 mm stands in a line (two numbers of one measure are no figure); the book’s 2·02 by 1·65 names no unit and is among the candidates.",
+  "When it breeds: December to April in South Asia by the article; December to February in the south and later in Northern India by the 1895 book. The article’s months stand, the book’s are among the candidates.",
+  "Who feeds whom: the article has father and mother both share in the feeding and does not say of whom; the line keeps to “the feeding”.",
+  "Food: the article has dead fish and crabs as the main food; the 1895 book has it pick small live fish off the water and catch frogs or crabs. Both are shown. The build has no picture of a fish, so fish are told in lines.",
+  "Food pictures: the crab under Wikipedia’s “crabs” and the frog under the book’s “frogs” are new pairs for this bird and wait for the reader of pictures; the beetle under “insects” was read before as a stand-in.",
+  "The 5000 feet of the Himalayas stay in feet in a line: a figure on a page is metric only, and the page does not reckon one from the other.",
+  "The roost of 600: the sentence names no unit beside the number, so it stands in a line with the article’s hedge, not as a figure.",
+  "The mobbing: the article’s sentence puts a scientific name in brackets after the steppe eagles; the page keeps to the English name.",
+  "The map, the book’s fills: the main part of India, Sri Lanka (the book’s Ceylon) and Myanmar (its Burma) for one row of names; China and Thailand (its Siam) for a second. Each is filled whole. For India the set’s area “India (main part)” is taken, which leaves out the Andaman Islands, the Nicobar Islands and Lakshadweep: a correction from the builder (6 Dec 2026), on the ground that this book names the Andamans and the Nicobars by themselves where it means them (it does so in another account held in this build), as the guide says of a land the set has twice. With India whole the checker did not find those islands painted for the sentence’s south-east Asia, whose area holds them. Lakshadweep, which no source of this page names, now stays plain. Cochin-China and the Malay Peninsula are not drawn: no area has either name. The Malay Archipelago and Northern Australia are not drawn from the book: it names them for closely allied forms or subspecies, which it tells apart from this bird.",
+  "The map, from the article: Nepal, Pakistan and Bangladesh (each named outright in the sentence on where the bird is a familiar sight), south-east Asia (the same sentence; the set’s area South-Eastern Asia, which also holds Myanmar and Thailand, the Andaman and Nicobar Islands and Australia’s Indian Ocean islands; the Andamans and the Nicobars are painted with it, for the sentence) and the main part of Australia (the article’s opening sentence). All five are “Lives”, clause “named”. Tasmania is left out: the article has the bird no further south than New South Wales.",
+  "The map, Iran: the article’s sentence names Iran among the lands where the bird is a familiar sight; the 1895 book says the bird does not range further west than the lands it names (India, Ceylon, Burma). The two cannot both be right. Iran is not filled; the first line of Range names it as the article does, the small line under it tells the book’s words, and the line under the map says why Iran is plain.",
+  "The map, not filled from the article: the Indian subcontinent (no area of the set has that name; the set’s Southern Asia holds lands the sentence may not mean); New South Wales by itself (it lies inside the filled Australia); Java, the Mekong, Langkawi, Sarawak, Jakarta, Pondicherry and Bougainville (named for a decline, a river, a name, a belief, a mascot, a specimen and a fable, not as places of the bird’s range, or no area of the set).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. The article’s next sentence, which tells of a decline in parts of the range, stands as a line of Conservation.",
+  "Langkawi: the article places the island off the north-east coast of the peninsula; the page leaves the direction out.",
+  "The line under the legend, since the correction: a first wording added that the main part of India leaves out the Andaman and Nicobar Islands; a second reader doubted it, since no ground says what the main part leaves out. The line now says “the main part of India”, as the legend does, and no more. The line under the map and the reasons under “not drawn” say nothing of India’s islands and stand as they were.",
+  "The line under the legend, before the correction: a second reader doubted a first wording that called the book’s unfilled names “not drawn”, since south-east Asia and Australia, filled for the article’s sentences, take those places in. The line now says that those two fills rest on Wikipedia’s sentences; the box “About this map” still lists the names under its fixed words.",
+  "Not used from Wikidata: the wingspan (a link-only source) and the litter size (no whole number).",
+  "Length: 60 statements and about 1270 words on the face, above the guide’s 900 to 1000; the map with its legend of seven places and its two lines takes over 300 of them. The cuts made for length are among the candidates."
+ ]
+}

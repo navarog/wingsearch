@@ -1,0 +1,26 @@
+{
+ "bird": "Cyanocitta stelleri",
+ "files": {
+  "sections/wikipedia/Steller%27s_jay.html": {
+   "url": "https://en.wikipedia.org/wiki/Steller%27s_jay",
+   "fetched": "2026-12-06T15:47:03Z",
+   "bytes": 258889,
+   "sha256": "c2d8446055a666465ddf42556d3343a1580b0342722b74ed912ed84647421195",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q838749.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q838749.json",
+   "fetched": "2026-12-05T02:47:29Z",
+   "bytes": 142010,
+   "sha256": "f28f4b2d5f6dac4db546079889ef726fc34e0c682a658b3e73ef9030ed54f3b9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q838749.html": {
+   "url": "https://www.wikidata.org/wiki/Q838749",
+   "fetched": "2026-12-06T15:47:13Z",
+   "bytes": 521095,
+   "sha256": "5b3a80cceed01ff21290d4f8b1840fe928cdbc4c371eb484b843d4f388c6917c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

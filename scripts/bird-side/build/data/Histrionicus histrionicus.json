@@ -1,0 +1,673 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Histrionicus histrionicus",
+ "common": "Harlequin Duck",
+ "card": {
+  "id": 483,
+  "common": "Harlequin Duck",
+  "set": "promoCA",
+  "points": 3.0,
+  "wingspan_cm": 61,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "This small sea duck is named for the stock comic Harlequin character in commedia dell'arte.",
+  "power": "Discard 1 [invertebrate] or [fish] to tuck up to 2 [card] from the tray behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "g",
+   "volume": "coues1903-2",
+   "leaf": 412,
+   "page": "932",
+   "lines": [
+    [
+     412,
+     43
+    ],
+    [
+     412,
+     43
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "932",
+     "text_layer": "HISTKION'ICUS.",
+     "text": "HISTRION'ICUS.",
+     "differences": [
+      {
+       "text_layer": "HISTKION'ICUS",
+       "scan": "HISTRION'ICUS"
+      }
+     ]
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Histrionicus, “Harlequins”: the genus of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n411/mode/1up",
+   "of": "of the genus Histrionicus, not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “HISTRION” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "HISTRION'ICUS.",
+        "picture_has": "HISTRION′ICUS.",
+        "class": "quotes"
+       }
+      ],
+      "note": "Capitals, letters and full stop agree. The stress mark between N and I is a short wedge-shaped stroke; in this bold capital line it looks nearer upright than in the species headings, so its form cannot be read for certain. It is the same stress-mark device as in the species heading, where it is plainly a slanting prime-like stroke, not a straight apostrophe as the words have. Not left out, not added.",
+      "words": "HISTRION'ICUS.",
+      "then": "kept: the mark after “HISTRION” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 413,
+   "page": "933",
+   "lines": [
+    [
+     413,
+     7
+    ],
+    [
+     413,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "933",
+     "text_layer": "H. histrioii'icus. (For etym. see generic name. Fig. G53.) Harlequin DucK. Paintb:d Duck. Mountain Duck. Rock Duck. Lord and Lady. Squealer.",
+     "text": "H. histrion'icus. (For etym. see generic name. Fig. 653.) Harlequin Duck. Painted Duck. Mountain Duck. Rock Duck. Lord and Lady. Squealer.",
+     "differences": [
+      {
+       "text_layer": "histrioii'icus",
+       "scan": "histrion'icus"
+      },
+      {
+       "text_layer": "Fig. G53.",
+       "scan": "Fig. 653."
+      },
+      {
+       "text_layer": "DucK. Paintb:d",
+       "scan": "Duck. Painted"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "H. histrionicus, “Harlequin Duck”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “histrion” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "histrion'icus",
+        "picture_has": "histrion′icus",
+        "class": "quotes"
+       }
+      ],
+      "note": "Everything else agrees (names in capitals and small capitals as type style; AND in LORD AND LADY is in small capitals). The only difference is the form of the stress mark after 'histrion': print has a short slanting stroke like a prime (′), words have a straight apostrophe (').",
+      "words": "H. histrion'icus. (For etym. see generic name. Fig. 653.) Harlequin Duck. Painted Duck. Mountain Duck. Rock Duck. Lord and Lady. Squealer.",
+      "then": "kept: the mark after “histrion” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "gname",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 412,
+   "page": "932",
+   "lines": [
+    [
+     412,
+     43
+    ],
+    [
+     412,
+     44
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "932",
+     "text_layer": "Lat. histrionicus, histrionic, relating to histrio, a stage-player, the bird being. tricked out in various colors, as if to play a part",
+     "text": "Lat. histrionicus, histrionic, relating to histrio, a stage-player, the bird being tricked out in various colors, as if to play a part",
+     "differences": [
+      {
+       "text_layer": "being. tricked",
+       "scan": "being tricked"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n411/mode/1up"
+   ],
+   "of": "of the genus Histrionicus, not of this bird alone",
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "gone",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 413,
+   "page": "933",
+   "lines": [
+    [
+     413,
+     4
+    ],
+    [
+     413,
+     5
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "933",
+     "text_layer": "One species, remarkable for its fantastic markings, the ^ being patclied with different colors",
+     "text": "One species, remarkable for its fantastic markings, the ♂ being patched with different colors",
+     "differences": [
+      {
+       "text_layer": "the ^ being patclied",
+       "scan": "the ♂ being patched"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up"
+   ],
+   "of": "of the genus Histrionicus, not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 413,
+   "page": "933",
+   "lines": [
+    [
+     413,
+     8
+    ],
+    [
+     413,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "933",
+     "text_layer": "Adult $: Bill olivaceous; iris reddish -brown; feet grayish-blue, with dusky webs and pale claws.",
+     "text": "Adult ♂: Bill olivaceous; iris reddish-brown; feet grayish-blue, with dusky webs and pale claws.",
+     "differences": [
+      {
+       "text_layer": "Adult $:",
+       "scan": "Adult ♂:"
+      },
+      {
+       "text_layer": "reddish -brown",
+       "scan": "reddish-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 413,
+   "page": "933",
+   "lines": [
+    [
+     413,
+     43
+    ],
+    [
+     413,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "933",
+     "text_layer": "Length of $ Ki.OO-l/.OO; extent 24.(H»->J7.(IO; wing 7.00-8.00; tail 3.00-1. (M); tarsus L;}0; bill along culmen LIO, along gape 1. .\")(). 9 •'' <\"\" under these minima or averages.",
+     "text": "Length of ♂ 16.00–17.00; extent 24.00–27.00; wing 7.00–8.00; tail 3.00–4.00; tarsus 1.30; bill along culmen 1.10, along gape 1.50. ♀ at or under these minima or averages.",
+     "differences": [
+      {
+       "text_layer": "$ Ki.OO-l/.OO",
+       "scan": "♂ 16.00–17.00"
+      },
+      {
+       "text_layer": "24.(H»->J7.(IO",
+       "scan": "24.00–27.00"
+      },
+      {
+       "text_layer": "3.00-1. (M)",
+       "scan": "3.00–4.00"
+      },
+      {
+       "text_layer": "L;}0",
+       "scan": "1.30"
+      },
+      {
+       "text_layer": "LIO",
+       "scan": "1.10"
+      },
+      {
+       "text_layer": "1. .\")(). 9 •'' <\"\" under",
+       "scan": "1.50. ♀ at or under"
+      },
+      {
+       "text_layer": "7.00-8.00",
+       "scan": "7.00–8.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenm",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 413,
+   "page": "933",
+   "lines": [
+    [
+     413,
+     43
+    ],
+    [
+     413,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "933",
+     "text_layer": "Length of $ Ki.OO-l/.OO",
+     "text": "Length of ♂ 16.00–17.00",
+     "differences": [
+      {
+       "text_layer": "$ Ki.OO-l/.OO",
+       "scan": "♂ 16.00–17.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "16.00–17.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6–43.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extm",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 413,
+   "page": "933",
+   "lines": [
+    [
+     413,
+     43
+    ],
+    [
+     413,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "933",
+     "text_layer": "Length of $ Ki.OO-l/.OO; extent 24.(H»->J7.(IO",
+     "text": "Length of ♂ 16.00–17.00; extent 24.00–27.00",
+     "differences": [
+      {
+       "text_layer": "$ Ki.OO-l/.OO",
+       "scan": "♂ 16.00–17.00"
+      },
+      {
+       "text_layer": "24.(H»->J7.(IO",
+       "scan": "24.00–27.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "24.00–27.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "61.0–68.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 413,
+   "page": "933",
+   "lines": [
+    [
+     413,
+     45
+    ],
+    [
+     413,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "933",
+     "text_layer": "Eur<)pe, Asia, North America, northerly and chictly coastwise, but also in interior; S. in winter to Middle States and California, but not coninion on Atlantic coast beyond nortiiern New England; breeds in Uncky Mts. of U. S., as in Colorado; also at lat. 38° iu Sierra Nevadas of California, and north, as from Newfoundland to Alaska; Greenland.",
+     "text": "Europe, Asia, North America, northerly and chiefly coastwise, but also in interior; S. in winter to Middle States and California, but not common on Atlantic coast beyond northern New England; breeds in Rocky Mts. of U. S., as in Colorado; also at lat. 38° in Sierra Nevadas of California, and north, as from Newfoundland to Alaska; Greenland.",
+     "differences": [
+      {
+       "text_layer": "Eur<)pe",
+       "scan": "Europe"
+      },
+      {
+       "text_layer": "chictly",
+       "scan": "chiefly"
+      },
+      {
+       "text_layer": "coninion",
+       "scan": "common"
+      },
+      {
+       "text_layer": "nortiiern",
+       "scan": "northern"
+      },
+      {
+       "text_layer": "Uncky",
+       "scan": "Rocky"
+      },
+      {
+       "text_layer": "38° iu",
+       "scan": "38° in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 413,
+   "page": "933",
+   "lines": [
+    [
+     413,
+     48
+    ],
+    [
+     413,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "933",
+     "text_layer": "Nest iii hollow iif a tree or stump (f), or on ground, under rocks, etc, of weeils and grasses and jtarents' down; eg^s tJ-8-lO, U.IO X l.(iO to 12.40 X I ^.l, pale buff or creamy.",
+     "text": "Nest in hollow of a tree or stump (?), or on ground, under rocks, etc., of weeds and grasses and parents’ down; eggs 6–8–10, 2.10 × 1.60 to 2.40 × 1.75, pale buff or creamy.",
+     "differences": [
+      {
+       "text_layer": "Nest iii hollow iif",
+       "scan": "Nest in hollow of"
+      },
+      {
+       "text_layer": "(f)",
+       "scan": "(?)"
+      },
+      {
+       "text_layer": "etc, of weeils",
+       "scan": "etc., of weeds"
+      },
+      {
+       "text_layer": "jtarents'",
+       "scan": "parents’"
+      },
+      {
+       "text_layer": "eg^s tJ-8-lO, U.IO X l.(iO to 12.40 X I ^.l",
+       "scan": "eggs 6–8–10, 2.10 × 1.60 to 2.40 × 1.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n412/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "gname",
+     "gone",
+     "look",
+     "size4",
+     "lenm",
+     "extm",
+     "range1",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 413,
+   "parts": [
+    [
+     "Adult $: Bill",
+     "pale claws."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 413,
+   "parts": [
+    "Adult 9 '• Bill dusky; feet dull bluish-gray."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 413,
+   "parts": [
+    [
+     "Thus 9 is:i very",
+     "very variable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 413,
+   "parts": [
+    [
+     "(M); tarsus L;}0;",
+     "or averages."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 414,
+   "parts": [
+    "Tail short, about f the wing, 14-feathered."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "gname",
+  "gone",
+  "look",
+  "size4",
+  "lenm",
+  "extm",
+  "range1",
+  "nest1"
+ ]
+}

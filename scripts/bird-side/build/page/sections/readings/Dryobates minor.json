@@ -1,0 +1,904 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dryobates minor",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the smallest of Europe’s woodpeckers.",
+   "key_sha256": "7b6b748f4751d8b67f8dfa46f953a811900cf5f2dd026e0f73879fb64da0f565",
+   "note": "The ground says \"This is the […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is small and spends most of its time high up, at the top of tall trees in parks and woods. That is why it is often overlooked.",
+   "key_sha256": "99fe83f6590b5185e4de7ad9315bb040b059039fb6cce251ce364c2b74a35b36",
+   "note": "The ground gives \"small size and […]\" as the reason it \"is often overlooked\", so the \"often\" and \"most of its time\" are kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says much the same: small, and partial to tall trees such as elms and poplars, it frequently escapes notice.",
+   "key_sha256": "6433231496a961845190bc0a39fb502ddda13f728a6a171c4d8bac2d12e0c143",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, says \"Owing to its small size […] partiality for tall trees, such as elms and poplars … frequently escapes observation\". The kind of source and the year match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If one is spotted on a trunk, its bars may give it away at once: narrower ones run across its lower back, and broad ones mark its wings.",
+   "key_sha256": "d2dffb48afb8fd193016e971ba5cb12011f3575f9acfc14702ee005f099733e8",
+   "note": "The ground says \"if sighted on […]\". The line keeps \"may\" and the right parts.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 14–16.5 cm",
+   "key_sha256": "84b3a6f80105823ecc1570b7867278d1fae6ef8b096b18e9995ac0b62847615a",
+   "note": "The ground says \"adults being 14 […] … long\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 24–29 cm",
+   "key_sha256": "7007b630306c2530b904548323aac7e048d1ee5907b2523bb72c5e2a1d2c66f9",
+   "note": "The ground says \"a wing span […]\". \"Wings spread\" names the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 17–25 g",
+   "key_sha256": "35615b5b42bad13ef6a3aaa2e6ddb8b6732078103f40ea06d23745e5ca167563",
+   "note": "The ground says \"weighing 17 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average of 50 weighed in Great Britain: 19.8 g",
+   "key_sha256": "e56ba4145d15d233008f19151a1b230e3bcc39de657ce8a369f06e446942c705",
+   "note": "The ground says \"A sample of […] … in body mass\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s crown is crimson; the female’s is white.",
+   "key_sha256": "b95ff8aa320bd198ce2d658a9c718a2e07c43d092270e5b179c80fca485bbc4f",
+   "note": "The grounds say \"The male has […]\" and \"In the female […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its upper back and nape are black, and lower down the back has black and white bars. Underneath it is white, streaked on the flanks.",
+   "key_sha256": "ce643ff824ee8452c2a7f742d131f00e93a1f8b7e473b2064710a9671cfdb1a1",
+   "note": "The grounds say \"The nape and […]\" and \"The under parts […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between autumn and spring it mainly hunts insect larvae that live in wood. It often finds them in thin dead branches on living trees.",
+   "key_sha256": "464cf96d9db8d9b81040cd48c2069d754eff27cdd1429ce421bfa14bedc3fd99",
+   "note": "The line keeps 'mainly' and 'frequently' (as 'often') from 'From autumn to […].'",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it eats more insects that live on the surface, on the leaves and bark of trees.",
+   "key_sha256": "9c5563fdca3e2ba6645976c519145b77faa5134d04b0cfd526670bcd30a84237",
+   "note": "'Surface-living insects […]' through the breeding season carries 'eats more insects that live on the surface'.",
+   "rests_on": [
+    "wp:Ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks in the nest are fed mainly on surface-living insects, aphids and larvae for example.",
+   "key_sha256": "10232194d5e391c34fb967637a00aa2af8941f26920126837d1504894b9af62b",
+   "note": "Matches 'Nestlings are mainly […].' The hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:Ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 5–8 eggs",
+   "key_sha256": "88ce2275ba16aebd396b824ebfed90d6a5019ef2fc32576c283535535ed9f70f",
+   "note": "'Five to eight […]' gives 5–8 eggs.",
+   "rests_on": [
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up the hole may be: up to 10–20 m",
+   "key_sha256": "4d2749aad1dc2928365557e2c0243d562b33320fcef534a5359fdbc31b487968",
+   "note": "'May be as […]' carries 'How high up the hole may be: up to 10–20 m'. The number, the unit and the hedge are kept.",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "hole",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The burrow, from side to side: 2.5–5 cm",
+   "key_sha256": "ecef9d201b1ce053aa6e8a3a640da2c616e9ec9dd5fd126f25d5730953f1f551",
+   "note": "'A smaller burrow… measuring from 2.5 […] in diameter'. 'From side to side' is a plain word for diameter, and the span and unit match.",
+   "rests_on": [
+    "wp:Ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "deep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting cavity below the entrance: often this or more: 30 cm",
+   "key_sha256": "0648e9cfd8e9bef48be38b91ddc97fa766125f410b626b1f354388175cfa86de",
+   "note": "'The nesting cavity […]'. The line keeps 'often' and 'or more'.",
+   "rests_on": [
+    "wp:Ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a hole the bird digs out itself. It does not always carry the chips away, and a litter of them can show where a nesting hole is.",
+   "key_sha256": "3dcfd67ed458209abfc50899749360d320e69bd736d241f54a68104eeabdf528",
+   "note": "'The bird does […]' says the bird digs the hole itself, and 'a litter of […]' carries the rest.",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the hole is often made in the highest branches of poplars and other tall trees, but sometimes at a very moderate height, in oaks, chestnuts, fruit trees, hawthorns or pollard willows.",
+   "key_sha256": "da670979711fd4635080c13c09e39131d48e2d6a79a11ed1a37e3c7813d3fb12",
+   "note": "The ground is Saunders' 'An Illustrated Manual of British Birds, 1899', so 'an 1899 book' is right. The line follows 'often… in the highest branches of poplars… but sometimes at very moderate elevations' with the same trees.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white with a high polish, and lie on chips and wood dust. As a rule there is a single brood.",
+   "key_sha256": "183d48c39c241f9a37dd961953340a130fb25232b6744fd4adeec001fcafa716",
+   "note": "Matches 'highly polished white […]'.",
+   "rests_on": [
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article puts the laying in the second half of May; an 1899 book, about the middle of May.",
+   "key_sha256": "2b70d03a6b1c2ab65c08fbdfc01bec16812c56f7a9b9ea103394d834bf2c3ec0",
+   "note": "\"laid ... in the latter […]\" carries \"second half of May\". The 1899 Saunders book says \"laid about the middle of May\".",
+   "rests_on": [
+    "wp:Ecology/p4/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a “keek”, said again and again. For a bird this small it is loud.",
+   "key_sha256": "ac5b762541e4ccfcf2dd3f0bf01e2a3845c1e12a1768352088c48f678aaee4e3",
+   "note": "\"Its note is […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "call1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the usual note an often repeated “keek”, and says the male also makes a vibrating noise.",
+   "key_sha256": "e05815283ff1c1286e4cbce56b12ea6c550558e65bb3c2a7c0d114df6a476ab3",
+   "note": "\"The usual note is an often repeated keek, but the male further produces a vibrating noise\" (Saunders, 1899). The line only drops the comparison with the preceding species.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "drum1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also makes a vibrating rattle. With experience, a listener can tell it from the rattle of the larger great spotted woodpecker.",
+   "key_sha256": "5b617e68ec8a5654c15e620b4c9eaac29dba1cf6f6a115ae9fa5273f9cc11a67",
+   "note": "\"its vibrating rattle […]\". The sentence just before names the great spotted woodpecker, so \"the larger species\" points back to it.",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "drum1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has this in place of a song. It may be heard at any time, but most often early in the year, when courtship begins.",
+   "key_sha256": "60ee2a6e2ad78ea82d1f008d0d0cacd2841503c889c75d04c8dab0f9308ec105",
+   "note": "\"This substitute for […]\". The hedge \"most frequently\" is kept as \"most often\".",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its habits are much like the great spotted woodpecker’s. When it bounds from one tree to the next it looks stumpy in the same way, almost like a triangle.",
+   "key_sha256": "003ff0b755b89feae851ad35642ee1978ab38b333a621c2aff74028ff1d494de",
+   "note": "\"Its habits are […].\"",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "fly1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says its flight and general habits hardly differ from those of its congener, a bird of the same genus, except perhaps that it is extremely restless.",
+   "key_sha256": "1aec0bae410d55f007565ba7b0ca732612c9f8de7a6316beae99e64dc572da6c",
+   "note": "\"hardly differs from its congener, except perhaps in its extreme restlessness\" (Saunders, 1899). The gloss of \"congener\" is plain wording, and \"perhaps\" is kept.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "res1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its populations are mostly resident, which means they stay all year, but to some degree they can be nomadic and wander.",
+   "key_sha256": "2985a8c9f92ecd5459ab36a299d584559f96ec84cdc7af63c2fa0e5af7f8dbaf",
+   "note": "\"mostly resident, but […]\". The hedges \"mostly\" and \"to some degree\" are kept, and the glosses add no claim.",
+   "rests_on": [
+    "wp:Ecology/p5/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "res1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Old holes are where it roosts when night comes.",
+   "key_sha256": "e08ae979ee1a944c23e705e1d4070ca9e780d698bff09156eb68f3e0496c8f98",
+   "note": "\"At night it […].\"",
+   "rests_on": [
+    "wp:Ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says only “the greater part” of it; Russia and Turkey are filled whole too. For “Scandinavia”, Norway’s main part and Sweden are drawn as “Breeds”. “About this map” lists the limits that are not drawn.",
+   "key_sha256": "78c691b2943adc2fa80282f008def46e890878ba26e0529ce3eeb08c429f564d",
+   "note": "The legend and map grounds show Lives: Europe, Russia, Turkey and Breeds: Norway (main part), Sweden for \"In Scandinavia ... breeds\", and they list the limits as \"Named in the book, not drawn\". The line rightly notes that the book says only \"the greater part of Europe\".",
+   "rests_on": [
+    "range3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has it spread through the greater part of Europe. Eastward, towards the Pacific, it says, the range reaches rather less far north.",
+   "key_sha256": "64e63c8275935498c5e193fa0ce723f797d64248979fbe478c77283f85775c5a",
+   "note": "The book says \"generally distributed throughout the greater part of Europe\" and \"eastward, to the Pacific, its northerly range is rather less extensive\". The line leaves out the southern rarity, which is allowed.",
+   "rests_on": [
+    "range3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives its range as the Palearctic region.",
+   "key_sha256": "f5ae91ba6fa81dc9d4dad57f805bfae82c190cfa0dd6bc55559bf031a2f3e56a",
+   "note": "The article says \"The range of […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Scandinavia it breeds as far north as 70° of latitude, the 1899 book says.",
+   "key_sha256": "99efb3a36ec05a62daf62ad64d80202230ca5358e9b3ebb7263f0bba88c7728e",
+   "note": "The book says \"In Scandinavia the Lesser Spotted Woodpecker breeds as far north as lat. 70°\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In England, the 1899 book found it rather common near London and along the valley of the Thames.",
+   "key_sha256": "6110d262eaebc5035cfb0a0f6322d08b88bdd5ea6deead24f3db209fb96766e3",
+   "note": "The book says \"rather common near London and along the valley of the Thames\", speaking of the southern half of England.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A report of 2017 put the number in the United Kingdom at around 2,000. Since 2009 it had almost halved.",
+   "key_sha256": "6aeb765bb861dc20e5aeb61ab79b004b7295301d971b02643856a1973b7daf6c",
+   "note": "The article says \"In 2017, the […]\". The hedges \"almost\" and \"around\" are kept.",
+   "rests_on": [
+    "wp:Ecology/p5/s4"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blame, said the British Ornithology Trust, lay with the modern habit of quickly clearing dead trees from woodland and parks. That takes away the decaying wood these birds like best to nest in.",
+   "key_sha256": "eb77e3297cf835bf2eb44551859b6eee5947eaf721be6b4fedc4113b0adf905e",
+   "note": "The article says the Trust \"blamed modern […]\".",
+   "rests_on": [
+    "wp:Ecology/p5/s5"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers commonly go up and down from year to year.",
+   "key_sha256": "2e3c35e47d14f9df276caa2240935c5dbe5344e178bd2999fa6f1bab93a11b46",
+   "note": "The article says \"Annual fluctuations in […]\".",
+   "rests_on": [
+    "wp:Ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It chips rotten wood away to reach larvae that bore into it. Often the litter under the tree is the first sign of insects attacking the upper branches.",
+   "key_sha256": "42a8ca5a540103e2bb6f7f35c95ca78d12dade0a48919e89b934027781ddde90",
+   "note": "The article says \"When hunting for […] that the litter \"is often the […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name, Dryobates minor, is put together from Ancient Greek words for “woodland” and “walker” and the Latin word for “smaller”.",
+   "key_sha256": "12bd20b24717d814b36cbcfb52acf7843b1d743eebea6a9b1a4f5c345359a6e8",
+   "note": "The article says Dryobates is from Ancient Greek \"druos […]\" and that \"minor is Latin […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the head of a young bird there is crimson, more or less, whether it is male or female.",
+   "key_sha256": "2909c3432d737382af88e151917bd1e11c5fe6308794edcbda8100a2b5d840cd",
+   "note": "The article says \"the young birds […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, listed it in 1758 as Picus minor.",
+   "key_sha256": "a375475990bbbee26713834ddf1ad4ca8a67a428ac6e38624459ec95a674aa42",
+   "note": "The grounds say \"listed by the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It used to be counted in the genus Dendrocopos, and some authorities still list it there.",
+   "key_sha256": "2e13c934d8ee28522e4213aed4c5c09b8ef54e93f59098b535a5c0cb0b422333",
+   "note": "The grounds say \"formerly assigned to […]\" and \"Some taxonomic authorities […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Lesser Spotted Woodpecker” and writes the scientific name as Déndrocopus minor. Wikipedia’s article calls the spelling Dendrocopus incorrect; it writes Dendrocopos.",
+   "key_sha256": "703669611a28b5a5abf13c975cd590b73ca97c62b806e6ee70c47b1ee8eff046",
+   "note": "Saunders 1899 heads the account \"THE LESSER SPOTTED WOODPECKER. Déndrocopus minor (Linnæus)\". Wikipedia writes Dendrocopos and calls Dendrocopus \"sometimes incorrectly spelt\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1899 book also calls it the little “Barred” Woodpecker.",
+   "key_sha256": "ce57119491fccf1612bf7896d487f4ae7b3ea55ae4d0d320dfd47dc0d8ced2fb",
+   "note": "The book says \"this little 'Barred' Woodpecker\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, an 1899 book’s word. “Insect larvae” are Wikipedia’s words.",
+   "key_sha256": "31c09d5286a32fb0b91129547e26f86b60133cb83e39e080d72f9f912fd17735",
+   "note": "The book's word is \"insects\" (\"timber-haunting insects\") and Wikipedia's is \"insect larvae\". The picture is a beetle standing in for the word, as the line says.",
+   "rests_on": [
+    "food2",
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far north as lat. 70°”, and the map does not draw it: a limit (“as far north as”), given as a line of latitude and not as a land.",
+   "key_sha256": "ff907ab9377aa0351f98dc88736225cd8172f82b1f7ab049e6b52149b70ee010",
+   "note": "\"breeds as far north as lat. 70°\" is a limit given as a line of latitude, not a land.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “up to Archangel and to lat. 67° in the valleys of the Petchora and the Ob”, and the map does not draw it: limits (“up to”, “to lat. 67°”): the book says how far north in Russia the bird is found.",
+   "key_sha256": "0b0487ff7d2ad1bf3127e2277f1a56732117e46ba155f27bb5a31e6c0b4331fa",
+   "note": "\"in Russia it is found up to Archangel and to lat. 67° in the valleys of the Petchora and the Ob\" gives northern limits in Russia.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “eastward, to the Pacific”, and the map does not draw it: a direction and a limit (“eastward, to”): the book says how far east the range runs.",
+   "key_sha256": "6abee0f4165b9cb91e1c5c07d8e378e9bc9e15b990757277cbef94fe3804b4eb",
+   "note": "\"though eastward, to the Pacific, its northerly range is rather less extensive\" is a direction and a limit. It carries a range running east to the Pacific.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 alone. The Palearctic region, which is the range in Wikipedia’s word (the small line below), is not drawn as such.",
+   "key_sha256": "70bc88d39e8a8f509a612ef5dd3e0853fb4db4daca4f7ab1405871f77d0c50e1",
+   "note": "The map's fills (Europe, Russia, Turkey, Norway, Sweden) all come from Saunders 1899. Wikipedia's \"The range … is the Palearctic region\" is not drawn as an area.",
+   "rests_on": [
+    "range3",
+    "habitat2",
+    "range3",
+    "habitat2",
+    "range3",
+    "habitat2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “generally distributed throughout the greater part of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "57c56495203e058f97b927e2a3841c440528a8dd2182eef14c222753a6518629",
+   "note": "The book says \"generally distributed throughout the greater part of Europe\", which names Europe as a place where the bird is found. It means only \"the greater part\", which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Russia it is found”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7486e9c2fd5fe867a48d6bbfa4bcd14d4c64fd22ed74f7e3715ae747ef0e2a68",
+   "note": "The book says \"in Russia it is found up to Archangel and to lat. 67°\", so it names Russia as a place where the bird is found. It covers only part of Russia, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in Southern Russia and Turkey”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d26e3ad9130a86ddb5403f469036d9d705331f10da775e2807d93d610bbe8137",
+   "note": "The book says \"common in Southern Russia and Turkey\", naming Turkey as a place where the bird is found. The 1899 Turkey in a European context likely means only part of the area, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scandinavia the Lesser Spotted Woodpecker breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6e5cceda6b8ad37e079bab1fd8ba233d34564427791b0bba77a2a02a22289443",
+   "note": "The book names only \"Scandinavia\", which is not an older or shorter name of Norway but a region spanning several areas of the map. Its words therefore do not name this area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scandinavia the Lesser Spotted Woodpecker breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5f487a90e97eb2d601868e15fb034a00ac6f6b52054514d2d866203760f98ad9",
+   "note": "The book names only \"Scandinavia\", which is not a name meaning the same land as Sweden but a region covering several areas of the map. Sweden itself is not named.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe’s smallest woodpecker",
+   "key_sha256": "76db797bbd9109d14371490e5ae09a76c1bd2451e9fc2123b4d4eb1dccd2469f",
+   "note": "The source says \"This is the […]\", and the lines under the title stay within their grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "habitat1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "ec2f7575a6ced2c0800935839e51222c885e7b8128dcecb1333fd55f02fe60df",
+   "note": "The source says \"adults being 14 […] ... long\", which matches the row name and figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "37be13b02e7698006605036c9af079c2b5fac2d77141e8cea0f6a9bd52374aff",
+   "note": "The source says \"a wing span […]\", and \"Its wings, spread\" is a plain rendering of wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "What adults weigh",
+   "key_sha256": "99ee3da7ab865a73354aef107fe1bdbeaeb07783ef2f504d4a5c28103ce2ada1",
+   "note": "The source says \"adults ... weighing 17 to […]\", which matches \"What adults weigh\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b04f309b925b9927977feae38cc9c23a9bfb304d0364e5e758a61114fab99e72",
+   "note": "Everything under the title is size figures and plumage description, so \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "b8f04eb8781531c689626ef843e0732dc112c6fe719debc2ffe7bf609137c835",
+   "note": "The quotation cited is Saunders, An Illustrated Manual of British Birds, 1899, p. 278, a book of 1899, and it gives \"The 6–7 eggs\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown bird’s length",
+   "key_sha256": "3e115d885e2cbffb6394a41e7eef46e476beeee6dff06eb3c5bf81bcd50937c2",
+   "note": "The sentence says \"adults being 14 […] ... long\", so the row name \"The grown bird's length\" fits the figure 14–16.5 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The card prints \"nest: cavity\", which the label introduces as the game card's nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d0ed381fd06e147e31fe79ba940cf48ba8bc0827e50fea41e912733c87d5f9ce",
+   "note": "What stands under it covers calls, the rattle and the courtship-time \"substitute for a song\" (voice), and habits, flight, residency and roosting in \"old holes\" (behaviour). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Ecology/p1/s2",
+    "voice1",
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s3",
+    "wp:Ecology/p1/s1",
+    "habits1",
+    "wp:Ecology/p5/s1",
+    "wp:Ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says only “the greater part” of it; Russia and Turkey are filled whole too. “Scandinavia”, where the book says the bird breeds, has no fill of its own. “About this map” lists it with the limits that are not drawn.",
+   "key_sha256": "b21fe74719961616c504350dafc0c6ae18f349356373c6b461af069da53ca3e9",
+   "note": "The legend fills Europe, Russia and Turkey as \"Lives\", and the book says only \"the greater part of Europe\". The map's words list \"In Scandinavia the Lesser Spotted Woodpecker breeds as far north as lat. 70°\" under \"Named in the book, not drawn\" with the other limits, so Scandinavia has no fill of its own.",
+   "rests_on": [
+    "range3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “In Scandinavia the Lesser Spotted Woodpecker breeds as far north as lat. 70°”, and the map does not draw it: the book names a wide region here and no single land in it, and gives a limit there (“as far north as lat. 70°”).",
+   "key_sha256": "dbba15b7f66264213e560b6c322c3fbe75bbce6961d80888094153faa90556e9",
+   "note": "\"Scandinavia\" is a region and the book names no single land in it. \"as far north as lat. 70°\" is a limit, and the map lists the phrase as not drawn.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Dryobates minor",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 alone, and all of it as “Lives”: Scandinavia, where the book has the bird breeding (the line on it below), is not marked by itself. The Palearctic region, which is the range in Wikipedia’s word (the small line below), is not drawn as such.",
+   "key_sha256": "56fd795a5d8d377a69c0821f2a1732357a7cef2304fe72b7c6880770c33cec52",
+   "note": "Every legend row is \"Lives\" and rests on the 1899 Saunders book, and Scandinavia stands only among the things \"not drawn\". The article's \"range ... is the Palearctic region\" is not among the drawn areas (Europe, Russia, Turkey).",
+   "rests_on": [
+    "range3",
+    "habitat2",
+    "range3",
+    "range3",
+    "habitat2",
+    "wp:lead/p2/s1",
+    "habitat2"
+   ]
+  }
+ ]
+}

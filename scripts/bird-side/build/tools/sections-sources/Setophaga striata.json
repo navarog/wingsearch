@@ -1,0 +1,26 @@
+{
+ "bird": "Setophaga striata",
+ "files": {
+  "sections/wikipedia/Blackpoll_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Blackpoll_warbler",
+   "fetched": "2026-12-06T16:57:24Z",
+   "bytes": 194295,
+   "sha256": "9f26d9f05f0ab873653d14a66386dde43115af75aaac169a2c7765dcd02940d2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27075924.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27075924.json",
+   "fetched": "2026-12-05T05:42:35Z",
+   "bytes": 141644,
+   "sha256": "b7b7cd6ea8c60f5c7b65370535971e8851e8fae9877020f74ef4a058b505ccbf",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075924.html": {
+   "url": "https://www.wikidata.org/wiki/Q27075924",
+   "fetched": "2026-12-06T16:57:40Z",
+   "bytes": 508159,
+   "sha256": "b2618ad33d51204b4d85b9a33c04d4e0dca53c2994c3fbf2fc8a3388633704a8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

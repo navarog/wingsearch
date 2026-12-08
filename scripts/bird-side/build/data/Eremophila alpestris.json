@@ -1,0 +1,437 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eremophila alpestris",
+ "common": "Horned Lark",
+ "card": {
+  "id": 150,
+  "common": "Horned Lark",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 30,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Horned larks form large nomadic flocks, mixing with birds of other species.",
+  "power": "When another player plays a bird in their [grassland], tuck 1 [card] from your hand behind this bird.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 561,
+   "page": "505",
+   "lines": [
+    [
+     561,
+     29
+    ],
+    [
+     561,
+     29
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 561,
+     "page": "505",
+     "text_layer": "O. alpes'tris. (Lat. alpestris, alpine. Figs. 339, 340.) Horned Lark. Shore Lark.",
+     "text": "O. alpes'tris. (Lat. alpestris, alpine. Figs. 339, 340.) Horned Lark. Shore Lark.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "O. alpestris, “Horned Lark”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n558/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 562,
+   "page": "506",
+   "lines": [
+    [
+     562,
+     5
+    ],
+    [
+     562,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "506",
+     "text_layer": "Length of ^ 7.00-7.50; extent 13.00-14.00",
+     "text": "Length of ♂ 7.00–7.50; extent 13.00–14.00",
+     "differences": [
+      {
+       "text_layer": "of ^ 7.00",
+       "scan": "of ♂ 7.00"
+      },
+      {
+       "text_layer": "7.00-7.50",
+       "scan": "7.00–7.50"
+      },
+      {
+       "text_layer": "13.00-14.00",
+       "scan": "13.00–14.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 562,
+   "page": "506",
+   "lines": [
+    [
+     562,
+     21
+    ],
+    [
+     562,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "506",
+     "text_layer": "Nesting of this species, or some of its subspecies, begins very early iu April, or even in March, sometimes before the snow is gone, and frequently other broods are reared through the summer; nest of grasses, etc., sunken in the ground; eggs 3-5, 0.90-1.05 X 0.60-0.75, usually about 0.95-0.70, very variable in tone, but always profusely and heavily marked with brownish -gray or dark stone-gray upon a grayish or greenish-white ground; in some cases the whole surface nearly uniform.",
+     "text": "Nesting of this species, or some of its subspecies, begins very early in April, or even in March, sometimes before the snow is gone, and frequently other broods are reared through the summer; nest of grasses, etc., sunken in the ground; eggs 3–5, 0.90–1.05 × 0.60–0.75, usually about 0.95–0.70, very variable in tone, but always profusely and heavily marked with brownish-gray or dark stone-gray upon a grayish or greenish-white ground; in some cases the whole surface nearly uniform.",
+     "differences": [
+      {
+       "text_layer": "early iu April",
+       "scan": "early in April"
+      },
+      {
+       "text_layer": "1.05 X 0.60",
+       "scan": "1.05 × 0.60"
+      },
+      {
+       "text_layer": "brownish -gray",
+       "scan": "brownish-gray"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      },
+      {
+       "text_layer": "0.90-1.05",
+       "scan": "0.90–1.05"
+      },
+      {
+       "text_layer": "0.60-0.75",
+       "scan": "0.60–0.75"
+      },
+      {
+       "text_layer": "0.95-0.70",
+       "scan": "0.95–0.70"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 562,
+   "page": "506",
+   "lines": [
+    [
+     562,
+     26
+    ],
+    [
+     562,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 562,
+     "page": "506",
+     "text_layer": "Northern Hemisphere at large; the typical form, identical with alpestvis of Europe, etc., breeds beyond U. S. in easterly parts of British America, as the region about Hudson's Bay, and abundantly in Labrador; also Greenland; common in flocks in the E. U. S. in winter S. to the Carolinas and Illinois, or about lat. 35°",
+     "text": "Northern Hemisphere at large; the typical form, identical with alpestris of Europe, etc., breeds beyond the U. S. in easterly parts of British America, as the region about Hudson’s Bay, and abundantly in Labrador; also Greenland; common in flocks in the E. U. S. in winter S. to the Carolinas and Illinois, or about lat. 35°",
+     "differences": [
+      {
+       "text_layer": "alpestvis",
+       "scan": "alpestris"
+      },
+      {
+       "text_layer": "breeds beyond U. S.",
+       "scan": "breeds beyond the U. S."
+      },
+      {
+       "text_layer": "Hudson's",
+       "scan": "Hudson’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n559/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n559/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 561,
+   "page": "505",
+   "lines": [
+    [
+     561,
+     39
+    ],
+    [
+     561,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 561,
+     "page": "505",
+     "text_layer": "A large, distinct, shield-shaped black area on breast.",
+     "text": "A large, distinct, shield-shaped black area on breast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n558/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n558/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 561,
+   "page": "505",
+   "lines": [
+    [
+     561,
+     42
+    ],
+    [
+     561,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 561,
+     "page": "505",
+     "text_layer": "bar across front of vertex, thence extended along sides of crown, and produced into a tuft or \" horn.\" Mack",
+     "text": "bar across front of vertex, thence extended along sides of crown, and produced into a tuft or “horn,” black",
+     "differences": [
+      {
+       "text_layer": "\" horn.\" Mack",
+       "scan": "“horn,” black"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n558/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n558/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size3",
+     "nest1",
+     "habits1",
+     "look1",
+     "look2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 561,
+   "parts": [
+    [
+     "Adult ^ 9) '\"",
+     "jfter Baird.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 561,
+   "parts": [
+    "Fig 340. — Shore Lark, nat. nat. del."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 561,
+   "parts": [
+    [
+     "Wingquills, except innermost,",
+     "primary whitisii."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 562,
+   "parts": [
+    [
+     "Bill plumbeous-blackish, bluish-plumbeous",
+     "iris brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 562,
+   "parts": [
+    [
+     "Adult (^ 9 ,",
+     "very conspicuous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 562,
+   "parts": [
+    "Bill and feet pale or yellowish."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 562,
+   "parts": [
+    [
+     "This peculiar speckled",
+     "is acquired."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "cap340",
+   "leaf": 561,
+   "parts": [
+    [
+     "Fig 340. — Shore Lark,",
+     "nat. del. E. C.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size3",
+  "nest1",
+  "habits1",
+  "look1",
+  "look2"
+ ]
+}

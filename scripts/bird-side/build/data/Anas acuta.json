@@ -1,0 +1,677 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anas acuta",
+ "common": "Northern Pintail",
+ "card": {
+  "id": 486,
+  "common": "Northern Pintail",
+  "set": "promoCA",
+  "points": 3.0,
+  "wingspan_cm": 88,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Pursuit fights among pintails are common, as often several males court a single female.",
+  "power": "Tuck 1 [card] from your hand behind this bird to draw 1 [card] from the deck; up to 2 times you may discard the last drawn card to draw 1 [card] from the deck.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 685,
+   "page": "429",
+   "lines": [
+    [
+     685,
+     2
+    ],
+    [
+     685,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 685,
+     "page": "429",
+     "text_layer": "THE PINTAIL. Dafila acuta (Linnaeus).",
+     "text": "THE PINTAIL. Dáfila acúta (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Dafila acuta (Linnaeus)",
+       "scan": "Dáfila acúta (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Pintail”, Dafila acuta (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n684/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 685,
+   "page": "429",
+   "lines": [
+    [
+     685,
+     4
+    ],
+    [
+     685,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 685,
+     "page": "429",
+     "text_layer": "This slender and elegant Duck — locally known from the length of its tail as the \" Sea Pheasant \" — is a regular visitor to Great Britain, from September onwards.",
+     "text": "This slender and elegant Duck—locally known from the length of its tail as the “Sea Pheasant”—is a regular visitor to Great Britain, from September onwards.",
+     "differences": [
+      {
+       "text_layer": "Duck — locally",
+       "scan": "Duck—locally"
+      },
+      {
+       "text_layer": "\" Sea Pheasant \" — is",
+       "scan": "“Sea Pheasant”—is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n684/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n684/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 685,
+   "page": "429",
+   "lines": [
+    [
+     685,
+     23
+    ],
+    [
+     686,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 685,
+     "page": "429",
+     "text_layer": "It breeds abundantly in the northern portions of Europe; in tolerable numbers in Holland; and, decreasingly, down",
+     "text": "It breeds abundantly in the northern portions of Europe; in tolerable numbers in Holland; and, decreasingly, down",
+     "differences": []
+    },
+    {
+     "leaf": 686,
+     "page": "430",
+     "text_layer": "to lat. 50\"",
+     "text": "to lat. 50°",
+     "differences": [
+      {
+       "text_layer": "50\"",
+       "scan": "50°"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n684/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n684/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 686,
+   "page": "430",
+   "lines": [
+    [
+     686,
+     2
+    ],
+    [
+     686,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 686,
+     "page": "430",
+     "text_layer": "During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan; its summer-range northward in Asia extending up to lat. 72*^ on the Yenesei (Popham).",
+     "text": "During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan; its summer-range northward in Asia extending up to lat. 72° on the Yenesei (Popham).",
+     "differences": [
+      {
+       "text_layer": "72*^",
+       "scan": "72°"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 686,
+   "page": "430",
+   "lines": [
+    [
+     686,
+     6
+    ],
+    [
+     686,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 686,
+     "page": "430",
+     "text_layer": "In America also it has been met with up to 72^^ N. lat. in Alaska, and thence eastward to Labrador; its winter migrations reaching to the West Indies and Panama.",
+     "text": "In America also it has been met with up to 72° N. lat. in Alaska, and thence eastward to Labrador; its winter migrations reaching to the West Indies and Panamá.",
+     "differences": [
+      {
+       "text_layer": "72^^",
+       "scan": "72°"
+      },
+      {
+       "text_layer": "Panama.",
+       "scan": "Panamá."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 686,
+   "page": "430",
+   "lines": [
+    [
+     686,
+     9
+    ],
+    [
+     686,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 686,
+     "page": "430",
+     "text_layer": "The nest — generally placed among coarse herbage in a dry situation, and often at a little distance from water — is deep and well lined with down; the eggs, 7-10 in number, being pale bufhshgreen in colour and rather elongated in form: measurements 2'i by 1*5 in.",
+     "text": "The nest—generally placed among coarse herbage in a dry situation, and often at a little distance from water—is deep and well lined with down; the eggs, 7–10 in number, being pale buffish-green in colour and rather elongated in form: measurements 2·1 by 1·5 in.",
+     "differences": [
+      {
+       "text_layer": "The nest — generally",
+       "scan": "The nest—generally"
+      },
+      {
+       "text_layer": "water — is",
+       "scan": "water—is"
+      },
+      {
+       "text_layer": "bufhshgreen",
+       "scan": "buffish-green"
+      },
+      {
+       "text_layer": "2'i by 1*5",
+       "scan": "2·1 by 1·5"
+      },
+      {
+       "text_layer": "7-10",
+       "scan": "7–10"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 686,
+   "page": "430",
+   "lines": [
+    [
+     686,
+     14
+    ],
+    [
+     686,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 686,
+     "page": "430",
+     "text_layer": "In winter this species resorts to salt-water estuaries; or to large open sheets of fresh-water, in the shallow portions of which it finds succulent plants (and wild rice abroad), as well as insects and their larvae, and small molluscs; its flesh is therefore excellent in flavour.",
+     "text": "In winter this species resorts to salt-water estuaries; or to large open sheets of fresh-water, in the shallow portions of which it finds succulent plants (and wild rice abroad), as well as insects and their larvæ, and small molluscs; its flesh is therefore excellent in flavour.",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 686,
+   "page": "430",
+   "lines": [
+    [
+     686,
+     18
+    ],
+    [
+     686,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 686,
+     "page": "430",
+     "text_layer": "It feeds with its head below the water, its long tail being then raised in the air, and it is notoriously partial to the company of Wigeon.",
+     "text": "It feeds with its head below the water, its long tail being then raised in the air, and it is notoriously partial to the company of Wigeon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 686,
+   "page": "430",
+   "lines": [
+    [
+     686,
+     20
+    ],
+    [
+     686,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 686,
+     "page": "430",
+     "text_layer": "By day it is rather a silent bird, but it utters a low-toned quack at night, and in the pairing-time a short double whistle.",
+     "text": "By day it is rather a silent bird, but it utters a low-toned quack at night, and in the pairing-time a short double whistle.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 686,
+   "page": "430",
+   "lines": [
+    [
+     686,
+     37
+    ],
+    [
+     686,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 686,
+     "page": "430",
+     "text_layer": "Whole length 26-29 in. (the central tail-feathers being sometimes 8'5 in.); wing II in.",
+     "text": "Whole length 26–29 in. (the central tail-feathers being sometimes 8·5 in.); wing 11 in.",
+     "differences": [
+      {
+       "text_layer": "8'5",
+       "scan": "8·5"
+      },
+      {
+       "text_layer": "wing II in.",
+       "scan": "wing 11 in."
+      },
+      {
+       "text_layer": "26-29",
+       "scan": "26–29"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 686,
+   "page": "430",
+   "lines": [
+    [
+     686,
+     37
+    ],
+    [
+     686,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 686,
+     "page": "430",
+     "text_layer": "Whole length 26-29 in.",
+     "text": "Whole length 26–29 in.",
+     "differences": [
+      {
+       "text_layer": "26-29",
+       "scan": "26–29"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n685/mode/1up"
+   ],
+   "label": "Whole length",
+   "value": "26–29",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "66.0–73.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range4",
+     "range5",
+     "range6",
+     "nest3",
+     "food1",
+     "food2",
+     "voice1",
+     "size2",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 685,
+   "parts": [
+    [
+     "In the northern",
+     "not unusual."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 685,
+   "parts": [
+    [
+     "As a rule the",
+     "Evans (Ann."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 685,
+   "parts": [
+    [
+     "To the south",
+     "not numerous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 685,
+   "parts": [
+    [
+     "In spring its",
+     "the south."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 686,
+   "parts": [
+    [
+     "Eagle Clarke and",
+     "Rhone delta."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 686,
+   "parts": [
+    [
+     "Its frequent hybridization",
+     "handsome bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 686,
+   "parts": [
+    [
+     "The adult male",
+     "chiefly slate-grey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range4",
+  "range5",
+  "range6",
+  "nest3",
+  "food1",
+  "food2",
+  "voice1",
+  "size2",
+  "number1"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Ammodramus bairdii",
+ "files": {
+  "sections/wikipedia/Baird%27s_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/Baird%27s_sparrow",
+   "fetched": "2026-12-06T16:56:01Z",
+   "bytes": 187514,
+   "sha256": "48f6c4c09f37410cb34acc01071d1eb92eabe790a2071d30cf27642b744db104",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1593784.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1593784.json",
+   "fetched": "2026-12-05T02:36:18Z",
+   "bytes": 84451,
+   "sha256": "2efdb1886d07e5190a2937172d4df1ba859fd0eca925a7c9a4d5f68a5908079d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1593784.html": {
+   "url": "https://www.wikidata.org/wiki/Q1593784",
+   "fetched": "2026-12-06T16:56:17Z",
+   "bytes": 330574,
+   "sha256": "72f4273e4d310a32f2e4c74f9c41538b2df506a420e1e3d9936b2cb2d6ccd31a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

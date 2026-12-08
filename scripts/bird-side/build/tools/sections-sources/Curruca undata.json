@@ -1,0 +1,26 @@
+{
+ "bird": "Curruca undata",
+ "files": {
+  "sections/wikipedia/Dartford_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Dartford_warbler",
+   "fetched": "2026-12-06T15:55:22Z",
+   "bytes": 205472,
+   "sha256": "a888be61fe59025dada9c70f20e7303eb0bee7bee381a039b1ec2ec2c7e17702",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q110257524.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q110257524.json",
+   "fetched": "2026-12-05T05:44:28Z",
+   "bytes": 120618,
+   "sha256": "4f3cc79847266062f17a3868b069bd500dd042720634e11407c91d4001ed6799",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q110257524.html": {
+   "url": "https://www.wikidata.org/wiki/Q110257524",
+   "fetched": "2026-12-06T15:55:32Z",
+   "bytes": 431988,
+   "sha256": "7e49b35aaf04df03c621203c984e37e5295d5b1b866be4c4e1539de4a7e27340",
+   "licence": "CC0 1.0"
+  }
+ }
+}

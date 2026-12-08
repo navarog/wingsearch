@@ -1,0 +1,61 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "virginia'nus",
+     "picture_has": "virginia′nus",
+     "class": "quotes"
+    }
+   ],
+   "note": "Everything else agrees (names in capitals and small capitals as type style; RED-BREASTED and MUD-HEN have a small capital after the hyphen). The only difference is the form of the stress mark after 'virginia': print has a short slanting stroke like a prime (′), words have a straight apostrophe (').",
+   "words": "R. virginia'nus. (Fig. 598.) Virginia Rail. Little Red-breasted Rail. Small Mud-hen.",
+   "then": "kept: the mark after “virginia” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)"
+  },
+  "look-1": {
+   "same": true,
+   "words": "Coloration exactly as in elegans, of which it is a perfect miniature."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The range 8.50–10.50 runs over a line end after the dash. Decimal points read as points at the foot of the line; the point in 'wing 4.00' and in '14.00' stands a little apart from the figure before it.",
+   "words": "Length 8.50–10.50; extent about 14.00; wing 4.00, always under 4.50; tail 1.50; bill 1.35–1.65; tarsus 1.25–1.50; middle toe and claw 1.50–1.75."
+  },
+  "len-1": {
+   "same": true,
+   "note": "The range runs over a line end after the dash.",
+   "words": "Length 8.50–10.50"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent about 14.00"
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The o of 'North' prints pale but reads as o.",
+   "words": "Temperate North America, chiefly eastern U. S., migratory, abundant, both in fresh and salt marshes."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The second o of 'commonly' prints pale but reads as o.",
+   "words": "Breeds commonly in New England and corresponding latitudes; winters in Southern States chiefly and S. to Cuba and Guatemala."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'num-bers' is divided at a line end.",
+   "words": "Although a regular migrant along the Atlantic coast, it never occurs in such immense numbers as the Carolina Rail."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "There is a wider space between 'smaller' and 'about' at the end of the line; no comma or other mark can be seen there, which agrees with the words.",
+   "words": "Eggs like those of elegans in color, but much smaller about 1.25 × 0.95."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'gun-ners' is divided at a line end.",
+   "words": "The bird is well known to gunners, who always distinguish it from the King Rail and the Clapper, but sometimes call it by the name of the former, with some qualifying term, and sometimes stoutly maintain that it is the male of the Carolina Rail."
+  }
+ }
+}

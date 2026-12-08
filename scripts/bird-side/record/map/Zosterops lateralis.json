@@ -1,0 +1,60 @@
+{
+ "bird": "Zosterops lateralis",
+ "fills": [
+  {
+   "area": "NZ-CAN",
+   "kind": "breeds",
+   "words": "in Canterbury, this species begins nesting early in October",
+   "fact": "map1"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NCL",
+   "kind": "lives",
+   "words": "New Caledonia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VUT",
+   "kind": "lives",
+   "words": "Vanuatu",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FJI",
+   "kind": "lives",
+   "words": "Fiji",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PYF",
+   "kind": "lives",
+   "words": "French Polynesia",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "on the north side of Cook’s Strait",
+   "why": "one side of a strait, not a land; no area of the map’s set has that name",
+   "fact": "nd1"
+  }
+ ]
+}
