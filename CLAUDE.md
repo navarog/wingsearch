@@ -1029,6 +1029,20 @@ the way Back and Forward go on to it,
 and the same page in a window made another size.
 Its head says what was measured to be the same on that road as on a page loaded for every look, and a test takes it for nothing else.
 `e2e/readable-text.spec.ts` holds the page's own text to 4.5 to 1 against its ground (see "Grey text, and what switched off looks like").
+`e2e/bonus-card-cross.spec.ts` holds the cross that closes a bonus card,
+from the pixels a browser paints (the same section):
+the cross to 3 to 1 on its disc,
+and the disc,
+by its face or by its rim,
+to 3 to 1 on every pixel round it,
+with the list behind it at its top,
+at a card's coloured band and at the background between two rows of cards;
+what the keyboard shows on it;
+its size and its name;
+a press at its middle on a first visit at 1280,
+1000 and 390px;
+and the two other crosses that close a dialog,
+each on a ground of its own.
 `e2e/fan-art-filter.spec.ts` reads the flag of the Fan Art Pack filter and holds the build to the state it says (see "The Fan Art Pack").
 Hidden:
 the open panel has no switch,
@@ -3189,7 +3203,10 @@ A bonus card keeps its dialog.
   The bar closes nothing: it tells the page that the cross was pressed (`left`), and the page leaves the card (see "Leaving a card").
   The cross is a box of 48px above 760px and of 44px up to there, where the bar is 48px tall, and takes touches over Material's 48px either way.
   Its middle is where the close icon had its middle at every width, and the bar is as tall as it was with two controls (52px, and 48px up to 760px).
-  `styles.scss` trims the corner button of the bonus card's dialog to 40px below 600px and leaves the page's bar out of that rule (`:not(.card-page-panel)`): it used to trim the bar's button too.
+  The cross in the corner of a bonus card's dialog is sized by that dialog's own stylesheet (see "Grey text, and what switched off looks like"):
+  `styles.scss` used to trim every icon button of a card's dialog to 40px below 600px,
+  the bar's too at first,
+  and has no such rule now.
   The bar had a way back in words at its left end ("All cards", "Back to the question", "Back to Birdle"); it is gone, and the card's name, when the bar shows it, begins at the bar's left edge.
   `Back to the question` is still a row of the `Other` sheets, and no page shows it.
 - **The bar names the card only while the page's heading is out of view.**
@@ -4400,7 +4417,37 @@ So:
   the cookie question.
   The power in words on a bird's page is on no picture: it is the last row under the fold, on the tiles' paper whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
-  Two places are known to be under 3 to 1 and are left as they are: the site's name over the background, and the white cross that closes a bonus card.
+  One place is known to be under 3 to 1 and is left as it is: the site's name over the background.
+- **The cross that closes a bonus card has a ground of its own, because the dialog has none.**
+  A bonus card's dialog has no surface,
+  so its cross stands on whatever lies behind the dialog:
+  the dimmed list,
+  a card's coloured band,
+  the site's background,
+  and on a desktop the corner of the carousel's title.
+  It was white at half strength: 1.54 to 1 over the dimmed search panel on a phone, and 1.04 to 1 where it lay over the carousel's title.
+  What can lie there runs from black to that title's paper with every brightness between, so no one colour is 3 to 1 on all of it.
+  The cross is white on a dark disc, which is the button itself (15 to 1 on a phone and 12 to 1 as a screen with one device pixel paints it, whatever is behind), and the disc has a white rim of 2px.
+  Where the ground is light the disc's face stands out from it by 3 to 1 or more,
+  and where it is dark the rim does;
+  the face alone on a dark ground is under 3 to 1,
+  and so is the rim alone on a light one.
+  That covers a ground of any brightness for as long as the face's luminance is 0.066 or less,
+  so the dialog's stylesheet also sets how strong the layer is that Material lays over a button under the pointer,
+  the keyboard and a press.
+  The disc is 48px where it was,
+  and 44px below 600px,
+  2px from the window's corner,
+  where the box was 40px;
+  it is above the card (`z-index`),
+  which it reaches a few pixels into on a screen narrower than about 360px.
+  The keyboard shows on it as a rim of 5px, drawn inside the disc, so that the pane cannot cut it off.
+  `e2e/bonus-card-cross.spec.ts` reads all of it from the pixels.
+  Of the site's other dialogs two draw a cross,
+  each on a ground of its own:
+  the rules question page (the same symbol, `#666666` on the page's paper, 5.3 to 1) and a bird's page (a character in the page's ink on its bar, 9.2 to 1);
+  the others close with the word "Close",
+  and the same spec holds the two.
 - **The reader follows a text's ancestors only.**
   A ground that something else darkens (the layer Material lays over a chip with the keyboard on it, the shadow of an open list) is not seen; for such a place look at the pixels.
 
