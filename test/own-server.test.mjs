@@ -1,15 +1,17 @@
 // The browser tests are served by a server of their own, e2e/pages-server.mjs, and some of their handlers ask
 // that server themselves, for a file they answer a page with. On 7 Dec 2026 such a request was lost: the
 // server closed a connection that had been kept open for five seconds without work, in the moment the next
-// request was written on it, and the deploy of that day failed (e2e/README.md, "When the tests' own server
-// does not answer"). Two things keep that from coming back, and this holds both:
+// request was written on it, and a browser test of the run that deploys `master` failed (e2e/README.md, "When
+// the tests' own server does not answer"). Two things keep that from coming back, and this holds both:
 //
 // 1. The server never closes a connection that is kept open and has nothing to do. It says so by not naming a
 //    time (`Keep-Alive: timeout=5` is what Node's server says by default), and a connection that has waited
 //    longer than the default's time is still open and takes the next request.
 // 2. No handler asks the server with `route.fetch` itself. Each asks through `fromOwnServer` of
 //    e2e/own-server.ts, which tells the page that its request failed and fails the test with one sentence when
-//    the server does not answer. e2e/own-server.spec.ts holds that helper to what it does, in a browser.
+//    the server does not answer. What fails the test is the guard of e2e/fixtures.ts, which says at a test's
+//    start that it watches the test and asks at its end. e2e/own-server.spec.ts holds that helper to what it
+//    does, in a browser.
 //
 // Run with `npm run test:data`.
 import { test } from 'node:test'
@@ -75,6 +77,12 @@ test('no handler of the browser tests asks the server with route.fetch itself', 
   assert.deepEqual(found, [], 'a handler asks the tests\' own server through fromOwnServer of e2e/own-server.ts, '
     + 'which fails the test with one sentence when the server does not answer: `const response = await fromOwnServer(route); if (!response) return`')
   assert.match(readFileSync(join(root, 'e2e', HELPER), 'utf8'), /await route\.fetch\(asked\)/, 'the helper is where the server is asked')
-  assert.match(readFileSync(join(root, 'e2e', 'fixtures.ts'), 'utf8'), /\n {4}ownServerAnswered\(testInfo\)\n {4}expect\(problems, /,
+  const guard = readFileSync(join(root, 'e2e', 'fixtures.ts'), 'utf8')
+  assert.match(guard, /\n {4}ownServerAnswered\(testInfo\)\n {4}expect\(problems, /,
     'the guard of every test asks at the test\'s end whether the server answered, before it looks at what went wrong in the page')
+  // The helper writes a failed request down only for a test whose guard has said that it watches: under any
+  // other test nothing reads the note. So the guard says it before the test's own code runs.
+  const watches = guard.indexOf('\n    watchOwnServer(testInfo)\n')
+  assert.ok(watches > 0 && watches < guard.indexOf('\n    await use(guard)\n'),
+    'the guard of every test says that it watches the test (watchOwnServer) before the test runs')
 })

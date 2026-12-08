@@ -1,5 +1,5 @@
 import { test as base, expect, Page, Request } from '@playwright/test'
-import { ownServerAnswered } from './own-server'
+import { ownServerAnswered, watchOwnServer } from './own-server'
 
 // Every site ships a Google Analytics tag with the real property id, and a local build would
 // send real hits. Every context blocks these hosts, and every test fails if a request to one
@@ -58,6 +58,8 @@ export const test = base.extend<{ guard: SiteGuard }>({
     const leaked: string[] = []
     const otherHosts: string[] = []
 
+    // From here to the look at the test's end, a file the tests' own server does not answer for fails this test.
+    watchOwnServer(testInfo)
     await context.route(url => fetched(url.href) && !own(url.href), route => route.abort('blockedbyclient'))
     context.on('request', (request: Request) => {
       const url = request.url()
