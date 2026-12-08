@@ -16,8 +16,9 @@ concurrency:
 # one after another (above), a single hung step would hold every later deploy that long.
 # Each limit is several times the job's longest healthy run, so only a stuck run reaches it:
 #
-#   build          about 3m 50s on 4 Dec 2026 (14m 30s, less the browser tests' 10m 41s)
-#   browser-tests  about 11m expected for the slowest shard (see the job)
+#   build          5 to 6m expected (9m 28s on 8 Dec 2026 with the bird pages' checks in it)
+#   bird-pages     about 12m expected with 392 birds (see the job)
+#   browser-tests  9 to 14m expected for the slowest shard (see the job)
 #   visual-diff    4m 7s on 3 Dec 2026
 #   deploy         54s on 3 Dec 2026
 #
@@ -51,8 +52,13 @@ jobs:
 
       # Checks that need the filesystem, which a Karma spec in the browser cannot
       # list: for now, that the art-pack index matches the images on disk.
+      # The variable leaves the checks of test/bird-side.test.mjs that run Python to the job
+      # bird-pages, below: they read every page of the part about the bird, and this job is
+      # the one the browser tests wait for.
       - name: Data checks
         run: npm run test:data
+        env:
+          BIRD_SIDE_RECORD: in-its-own-job
 
       - name: Locate Chrome for Karma
         run: |
@@ -130,6 +136,36 @@ jobs:
         with:
           path: dist/wingsearch
 
+  # The checks of the part about the bird that run Python: every page against its record, the
+  # faults planted for that check, the way in and the measure of a map's pixels (CLAUDE.md,
+  # "The bird side of a bird's page"). They read every page of the part, so they take longer
+  # with every bird that gets one: on one machine about 4 and a half minutes with 193 birds and
+  # 11 and a half with 392, which no run of the workflow has timed. They were part of the build
+  # job's data step until 8 Dec 2026, when that job, which every browser shard waits for,
+  # took 9m 28s with 193 birds. Here they start with the build and hold nothing up but the
+  # deploy, which needs this job. The step below runs their file whole and sets no variable:
+  # the build job's data step runs the rest of the file and leaves these checks here, and
+  # test/ci-bird-pages.test.mjs holds the two to each other. They are plain Python and Node
+  # with no package, so nothing is installed. When this job takes longer than the slowest
+  # browser shard does, the check is what to cut, by bird.
+  bird-pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    # It runs the PR's own checks, and only needs to read the repository.
+    permissions:
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+
+      - name: Check the bird pages against their record
+        run: node --test test/bird-side.test.mjs
+
   # The Karma specs never render the page; these load the build the build job made, the way
   # Pages serves it, in Chromium. A blank page or a console error fails its shard, and with
   # it the deploy, which `needs` every shard. See e2e/README.md.
@@ -141,48 +177,62 @@ jobs:
   # else: the command takes the number from it. test/ci-browser-shards.test.mjs holds the
   # list to 1, 2, 3 and so on.
   #
-  # Nineteen, by the logs of 7 Dec 2026. As six shards the tests took 9.4, 11.3, 18.4, 13.2,
-  # 7.9 and 6.5 minutes on master, the third shard's job 19m 38s of the 20 minutes it then
-  # had, and with the tests of the next pull request (#191) that job was cancelled at the
-  # limit. Playwright cuts by the number of tests and not by their time, and the slow tests
-  # stand together in the list: the desktop tests of e2e/plate-large.spec.ts, those of
-  # e2e/plates.spec.ts after them (e2e/plates-edited.spec.ts and e2e/plates-licence.spec.ts
-  # stand between), and those of e2e/bird-side.spec.ts, on the desktop and on the phone.
-  # In those logs nine tests of the three files took from a minute and a half to over 7
-  # minutes each, and by the logs' times the slowest of nineteen shards took about 10
-  # minutes of tests. Those nine are tests a language, a bird or a handful of birds now,
-  # and no test should take a minute or more here: e2e/README.md ("How long a test may
-  # take") has the rule, and scripts/ci/slow-browser-tests.mjs lists the slow tests of a
+  # They were nineteen from 7 Dec 2026, by that day's logs. As six shards the tests took 9.4,
+  # 11.3, 18.4, 13.2, 7.9 and 6.5 minutes on master, the third shard's job 19m 38s of the 20
+  # minutes it then had, and with the tests of the next pull request (#191) that job was
+  # cancelled at the limit. Playwright cuts by the number of tests and not by their time, and
+  # the slow tests stand together in the list: the desktop tests of e2e/plate-large.spec.ts,
+  # those of e2e/plates.spec.ts after them (e2e/plates-edited.spec.ts and
+  # e2e/plates-licence.spec.ts stand between), and those of e2e/bird-side.spec.ts, on the
+  # desktop and on the phone. In those logs nine tests of the three files took from a minute
+  # and a half to over 7 minutes each, and by the logs' times the slowest of nineteen shards
+  # took about 10 minutes of tests. Those nine are tests a language, a bird or a handful of
+  # birds now, and no test should take a minute or more here: e2e/README.md ("How long a test
+  # may take") has the rule, and scripts/ci/slow-browser-tests.mjs lists the slow tests of a
   # run from its log.
   #
-  # What is expected now, with every test's time from each of those two logs laid on the
-  # list as it is and played two at a time (a test that is newer than the logs takes its
+  # What was expected then, with every test's time from each of those two logs laid on the
+  # list as it was and played two at a time (a test that was newer than the logs took its
   # time on another machine, brought to the log's speed by the test it took the place of):
-  # the slowest of nineteen takes a little over 7 minutes of tests, one or two more 5 and
-  # a half to 7 minutes, and the rest under 5. More shards make the slowest one shorter
-  # quickly up to about twelve and slowly after that: it takes about 13 minutes as six
-  # shards, 11 as eight or ten, 8 to 8 and a half as twelve, just under 8 as sixteen and
-  # 6 and a half to 7 as twenty-four. Add to each a shard's set-up: about a minute in
-  # the twelve jobs of those two runs.
+  # the slowest of nineteen a little over 7 minutes of tests, one or two more 5 and a half
+  # to 7 minutes, and the rest under 5. More shards made the slowest one shorter quickly up
+  # to about twelve and slowly after that: about 13 minutes as six shards, 11 as eight or
+  # ten, 8 to 8 and a half as twelve, just under 8 as sixteen and 6 and a half to 7 as
+  # twenty-four. Add to each a shard's set-up: about a minute in the twelve jobs of those
+  # two runs.
   #
-  # Two things move these numbers. GitHub's machines differ: the same tests took between
-  # two thirds and four thirds of the time from one of those two runs to the other. And a
-  # test added anywhere before the slow ones moves the cuts: the slowest of nineteen can
-  # come to a little over 8 minutes, and that of twelve to 10. Every number above is of
-  # the list with the part about the bird on twenty birds. The list grows with the birds
-  # that have the part. With 110 it was a quarter longer and took a quarter more time in
-  # all, and one machine's times laid on both lists made the slowest of nineteen shards
-  # a quarter longer: about 9 minutes of tests. With 193 the list is a fifth longer again
-  # and takes a quarter more time in all, and one machine's times of a run of each list
-  # make the slowest shard 1.1 to 1.6 times as long at those numbers of shards, as the
-  # cuts fall, and half as long again as nineteen: 7.8 minutes of tests on that machine,
-  # and about 11 by the most the workflow's machines were measured to take over such
-  # tests, with three more shards near it, which no run of the workflow has timed. The
-  # limit is for a stuck run, not for a slow machine or a suite that has grown: it is
-  # three to four times the 10 to 12 minutes expected for the slowest job
-  # (its tests and about a minute's set-up). A shard that is slow by the three files
-  # named above gets shorter only when their tests do. When a shard that holds none of
-  # them takes over 8 minutes, add shards.
+  # Two things move such numbers. GitHub's machines differ: the same tests took between two
+  # thirds and four thirds of the time from one of those two runs to the other. And a test
+  # added anywhere before the slow ones moves the cuts: the slowest of nineteen could come
+  # to a little over 8 minutes, and that of twelve to 10. Every number above is of the list
+  # with the part about the bird on twenty birds. The list grows with the birds that have
+  # the part. With 110 it was a quarter longer and took a quarter more time in all, and one
+  # machine's times laid on both lists made the slowest of nineteen shards a quarter longer:
+  # about 9 minutes of tests. With 193 it was a fifth longer again and took a quarter more
+  # time in all, and one machine's times of a run of each list made the slowest of nineteen
+  # half as long again: 7.8 minutes of tests on that machine, and about 11 by the most the
+  # workflow's machines were measured to take over such tests, with three more shards near
+  # it. The workflow's own run of that list was that most: on 8 Dec 2026 (pull request #200)
+  # the three slowest of the nineteen jobs took 12m 14s, 12m 6s and 11m 22s, and the fastest
+  # 3m 4s.
+  #
+  # Thirty-eight since 8 Dec 2026, for the list with 392 birds, which is a third longer again.
+  # One machine's times of a run of that list, played the same way, make the slowest of nineteen
+  # shards 12.5 minutes of tests on that machine and 19 by that most; of thirty-eight, 8.9
+  # minutes and about 12 and a half by that most, with four more shards over 10 by it. No run of
+  # the workflow has timed that list. Four of those five hold tests of e2e/bird-side.spec.ts and
+  # nothing else, short tests that stand together in the list by the hundred: the tests of the
+  # late credit in a language (one for every twenty birds with a plate, in each language) and the
+  # tests of four or five maps, on each screen. The fifth holds the plates' desktop tests. A
+  # shard of the first kind is slow by the number of its tests and not by a long test, so more
+  # shards make it shorter, but only as the cuts fall: by the same times the slowest of
+  # forty-eight takes about 11 and a half minutes by that most, of sixty 11 and of seventy 9 and
+  # a half. Those tests standing apart in the list would do more than more shards. The limit is
+  # for a stuck run, not for a slow machine or a suite that has grown: it is three to four times
+  # the 9 to 14 minutes expected for the slowest job (its tests and about a minute's set-up). A
+  # shard that is slow by the tests of the plates' files named above gets shorter only when their
+  # tests do. When a shard that holds none of the tests named here takes over 8 minutes, add
+  # shards.
   browser-tests:
     needs: build
     runs-on: ubuntu-latest
@@ -194,7 +244,7 @@ jobs:
       # A red shard does not stop the others: one run shows every failing test.
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
 
     steps:
       - uses: actions/checkout@v4
@@ -347,11 +397,11 @@ jobs:
           retention-days: 7
 
   deploy:
-    # Runs as soon as the build job and every shard of the browser tests have passed on
-    # master. It deploys to the `github-pages` environment; nothing in this file waits for
-    # an approval.
+    # Runs as soon as the build job, the checks of the bird pages and every shard of the
+    # browser tests have passed on master. It deploys to the `github-pages` environment;
+    # nothing in this file waits for an approval.
     if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
-    needs: [build, browser-tests]
+    needs: [build, bird-pages, browser-tests]
     runs-on: ubuntu-latest
     # deploy-pages gives up on its own after 10 minutes; this is the backstop.
     timeout-minutes: 15

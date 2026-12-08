@@ -29,8 +29,13 @@ const HERE = 'scripts/bird-side'
 const read = file => fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8')
 const python = process.env.PYTHON || 'python3'
 const hasPython = spawnSync(python, ['--version']).status === 0
-// On a machine without Python the tests are skipped and say so; in the workflow they never are.
-const needsPython = { skip: !hasPython && !process.env.CI && `needs ${python}` }
+// The workflow runs this file twice: with every other data test in its build job, and by itself in the job
+// bird-pages, which starts beside the build. The tests that run Python read every page of the part, so they
+// grow with the birds, and they are left to that job: the build job's step says so with this variable
+// (test/ci-bird-pages.test.mjs holds the workflow to setting it there and nowhere else).
+const ELSEWHERE = process.env.BIRD_SIDE_RECORD === 'in-its-own-job'
+// On a machine without Python the tests are skipped and say so; in the workflow's job of their own they never are.
+const needsPython = { skip: ELSEWHERE ? 'run by the job bird-pages of the workflow' : !hasPython && !process.env.CI && `needs ${python}` }
 const run = (script, args = []) => spawnSync(python, ['-I', '-B', `${HERE}/${script}`, ...args], {
   cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, env: { ...process.env, PYTHONDONTWRITEBYTECODE: '1' },
 })

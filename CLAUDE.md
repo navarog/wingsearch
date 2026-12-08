@@ -603,6 +603,7 @@ on rings made up for the test,
 on the base's own rings,
 and on the edges the build's function finds with either.
 The four scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
+In the workflow they run in a job of their own, `bird-pages`, and the build job's data step leaves them to it (see "Deployment").
 It also holds the folders to holding no pinned source,
 the first layout's generator to being gone,
 the app's lists of the markup it lets in to the check's,
@@ -1299,6 +1300,7 @@ builds and runs `test:pages` on the build (the `build` job),
 and then runs the browser smoke tests against that build in a job of their own,
 `browser-tests`;
 pull requests also get the visual comparison against their base.
+The checks of the part about the bird that run Python are a job of their own as well, `bird-pages`, which starts beside the build job (below).
 The browser tests run as shards,
 side by side:
 the job's `shard` list says how many,
@@ -1306,7 +1308,8 @@ each shard downloads the site the build job uploaded (the `wingsearch-site` arti
 and a red shard uploads its report as `playwright-report-shard-<n>`.
 They were one step of the build job until 4 Dec 2026, when that step had grown to 10 min 41 s and, with the tests of one more pull request, the job no longer ended inside its 20 minutes.
 They were six shards until 7 Dec 2026, when the slowest shard's job took 19 min 38 s of its 20 minutes on master and was cancelled at the limit on the next pull request.
-They are nineteen now, and a shard's limit is 40 minutes.
+They were nineteen until 8 Dec 2026, when the three slowest jobs took 12 min 14 s, 12 min 6 s and 11 min 22 s with the part about the bird on 193 birds.
+They are thirty-eight now, and a shard's limit is 40 minutes.
 `test/ci-browser-shards.test.mjs` holds the workflow to what makes the shards the whole suite:
 the list is 1 to its length with none left out,
 the command divides by that length,
@@ -1328,13 +1331,21 @@ Those nine are tests a language,
 a bird or a handful of birds now,
 and some go on from one look to the next inside an open page (`e2e/open-page.ts`),
 where that was measured to be the same look as a load.
-By the same runs' times the slowest of nineteen shards takes a little over 7 minutes of tests and most of the others under 5.
+By the same runs' times the slowest of nineteen shards took a little over 7 minutes of tests and most of the others under 5.
 That was with the part about the bird on twenty birds.
-The list grows with the birds that have the part: with 110 it was a quarter longer, and with 193 it is a fifth longer again.
-One machine's times laid on the lists make the slowest shard longer by a quarter and then by half on that machine.
+The list grows with the birds that have the part: with 110 it was a quarter longer, with 193 a fifth longer again, and with 392 it is a third longer again.
+One machine's times laid on the lists made the slowest of nineteen shards longer by a quarter and then by half on that machine.
 By the most the workflow's machines were measured to take over such tests,
-that is about 11 minutes of tests,
-with three more shards near it (`e2e/README.md` has that reckoning, which no run of the workflow has timed).
+that was about 11 minutes of tests with 193 birds,
+and the workflow's own run of that list was that most:
+its slowest job took 12 min 14 s.
+With 392 birds one machine's times make the slowest of nineteen shards about 19 minutes of tests by that most,
+and the slowest of thirty-eight about 12 and a half,
+with four more shards over 10 (`e2e/README.md` has that reckoning, which no run of the workflow has timed).
+Four of those five hold short tests of `e2e/bird-side.spec.ts` and nothing else,
+so they are slow by the number of those tests and get shorter with more shards,
+as the cuts fall;
+the fifth holds the plates' desktop tests.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -1343,8 +1354,27 @@ after a pull request that adds such a test,
 and before the number of shards is changed.
 `test/slow-browser-tests.test.mjs` holds it to a log the test makes up.
 The shard that holds those files' tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
-On master the `deploy` job runs as soon as the build job and every shard have passed,
-so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 10 to 12 minutes, then the deploy):
+The checks of `test/bird-side.test.mjs` that run Python (the pages against their record, the faults planted for that check, the way in and the measure of a map's pixels) run in the job `bird-pages`,
+which starts with the build job and needs nothing of it.
+They read every page of the part,
+so they take longer with every bird that has one:
+on one machine about 4 and a half minutes with 193 birds and 11 and a half with 392,
+which no run of the workflow has timed.
+They were part of the build job's data step until 8 Dec 2026, when that job, which every shard waits for, took 9 min 28 s with 193 birds.
+The build job's data step still runs the file with every other data test and sets `BIRD_SIDE_RECORD` to `in-its-own-job`,
+at which the file skips those checks and says where they run;
+the job `bird-pages` runs the file whole,
+with nothing set.
+`test/ci-bird-pages.test.mjs` holds the two to each other:
+one job runs the file by itself,
+the variable is set on the build job's data step and nowhere else,
+nothing lets that job pass red or skip its step,
+the deploy needs it,
+and the file reads the variable in one line and gives the skip to exactly its tests that run a script.
+**When that job takes longer than the slowest shard, the check is what to cut, by bird.**
+On master the `deploy` job runs as soon as the build job,
+the job `bird-pages` and every shard have passed,
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 9 to 14 minutes, then the deploy):
 nothing in the workflow waits for an approval.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).
@@ -3626,7 +3656,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
 - **Which checks run where.**
   In the workflow,
-  inside `npm run test:data`:
+  in the job `bird-pages`,
+  which runs `test/bird-side.test.mjs` by itself (the build job's `npm run test:data` leaves them to it; see "Deployment"):
   `check.py`,
   with the build's own tests of the map's rule,
   of every page's map and of the base's borders,
@@ -6655,7 +6686,8 @@ and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/
 which is part of the bundle (see "A bird's page").
 `scripts/bird-side/` is of another kind:
 its check and the faults it plants are plain Python with no dependency and make no request,
-and CI runs both inside `npm run test:data`,
+and CI runs both,
+in a job of their own (`bird-pages`; on a machine of one's own they are part of `npm run test:data`),
 to hold a part of some birds' pages to its record (see "The bird side of a bird's page");
 the browser tests run its measure of a map's pixels on pictures they take;
 only the way in (`take-in.py`),
