@@ -1,5 +1,6 @@
 import { Component, Input, inject } from '@angular/core'
 import { BirdCard, BonusCard, RulingCard, englishOnly, isBonusCard } from '../store/app.interfaces'
+import { RulingTexts } from '../ruling-texts.service'
 import { Fill, TranslatePipe } from '../translate.pipe'
 
 /**
@@ -18,6 +19,8 @@ import { Fill, TranslatePipe } from '../translate.pipe'
 })
 export class RulingCardComponent {
   private translate = inject(TranslatePipe)
+  /** A ruling's text and heading in the site's language, where the language has them. */
+  protected readonly rulingTexts = inject(RulingTexts)
 
   @Input()
   card: RulingCard

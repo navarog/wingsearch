@@ -1888,6 +1888,36 @@ and no hit holds a bird's name,
 English or German;
 after the end the page shows the bird by its German name and the hits still hold none.
 
+[translated-rulings.spec.ts](translated-rulings.spec.ts) is about a language's translated rulings: a file of their own, which the site asks for when a ruling is first shown.
+No language of the site has one, so the language of these tests is made up.
+Its memory is a few lines written in the test,
+the repository's own builder (`scripts/i18n/build.mjs`, run as the command it is) makes its language file and its rulings file from them when the test starts,
+and the test answers the requests for the German files with the two.
+One test lists what the visit asks for:
+nothing of the rulings on the list,
+on a card's page that shows no ruling and in a search,
+the rulings file when the first ruling is drawn,
+and the same one request after more rulings were shown in another place.
+In it the file is held back until the page has drawn its rulings: each is English and says so, and when the file arrives the one that has a translation is shown in it and says nothing of a language.
+Four tests are the four places that show a ruling (a bird's page, a bonus card's dialog, the list with the rulings switched on, the rules question page):
+a translated ruling and a translated heading say nothing of a language,
+and every other ruling is its English text and says `lang="en" dir="ltr"`.
+Three are the file that does not come:
+without a connection,
+where the server has no such file and where the file is no rulings file,
+the rulings are English and marked,
+with their notes beside them and no error.
+One is a rulings file that the builder would have refused, written by the test: a translation that opens a tag before a symbol and does not close it.
+The picture the page draws for the symbol would close the tag,
+so the test requires that ruling in English and marked,
+no picture in a ruling but a symbol's,
+nothing of the tag in the page,
+no request in its name and nothing run.
+The last tests are about the build as it is: a language asks for a rulings file exactly when its language file says that it has one.
+One reads the build's files alone: the rulings files it has are those of the languages whose language file says so, which today are none.
+The others are a test a language, read from the build's language files when the tests are listed, so that a language more is a test more and no test gets longer.
+Each opens its language (English and German in the four places, every other language on a bird's page) and lists the rulings files asked for, which today are none.
+
 [english-in-parts.spec.ts](english-in-parts.spec.ts) is the same question for the parts of the site that say their texts through their component: one view of each, in German.
 Each test answers the request for the German file itself, with the build's file and a few rows set: a text for a row the view is to show in German, nothing for a row the language is to lack.
 So every view has a text the language has,

@@ -7,6 +7,7 @@ import { first, flatMap, tap } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard, englishOnly } from '../../store/app.interfaces'
 import { compatibleBirdIdsFor, RelatedBonusCard, relatedBonusCards } from '../../store/carousel-bonuses'
 import { enterPressesOnce } from '../../held-enter'
+import { RulingTexts } from '../../ruling-texts.service'
 import { Fill, TranslatePipe } from '../../translate.pipe'
 import { WayBackService } from '../../way-back.service'
 
@@ -27,6 +28,8 @@ export class BonusCardDetailComponent implements OnInit {
   private wayBack = inject(WayBackService)
   private document = inject(DOCUMENT)
   private translate = inject(TranslatePipe)
+  /** A ruling's text and heading in the site's language, where the language has them. */
+  protected readonly rulingTexts = inject(RulingTexts)
 
   /** Whether a text of a card is the English one, because the language's file has none for it. */
   readonly englishOnly = englishOnly

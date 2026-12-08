@@ -15,6 +15,7 @@
     "visual:diff": "node e2e/visual-diff.mjs",
     "lint": "ng lint",
     "docs:lines": "node scripts/docs/sentence-lines.mjs",
+    "i18n": "node scripts/i18n/import.mjs && node scripts/i18n/build.mjs",
     "http-server": "http-server -p 8080 -c-1 dist/wingsearch",
     "build-local": "ng build --configuration production --output-hashing=bundles && cp dist/wingsearch/index.html dist/wingsearch/404.html",
     "build-pages": "ng build --configuration production --base-href /wingsearch/ --output-hashing=bundles && cp dist/wingsearch/index.html dist/wingsearch/404.html && node tools/card-pages/card-pages.mjs dist/wingsearch && node tools/card-pages/card-previews.mjs dist/wingsearch",

@@ -4,6 +4,7 @@ import { Store } from '@ngrx/store'
 import { BirdCard, BonusCard, englishOnly, isBonusCard } from '../store/app.interfaces'
 import { State } from '../store/router'
 import { CLOSE_LIMIT, NEAREST_LIMIT, RulingEntry, RulingSearchResult, cardName, rulingFinder } from '../store/ruling-finder'
+import { RulingTexts } from '../ruling-texts.service'
 import { Fill, TranslatePipe, phrase } from '../translate.pipe'
 import { ViewAddressService } from '../view-address.service'
 
@@ -135,6 +136,8 @@ export class RulingFinderComponent implements OnDestroy {
   private data = inject<RulingFinderData>(DIALOG_DATA)
   private host: HTMLElement = inject(ElementRef).nativeElement
   private translate = inject(TranslatePipe)
+  /** A ruling's text and heading in the site's language, where the language has them. */
+  protected readonly rulingTexts = inject(RulingTexts)
 
   readonly titleId = RULING_FINDER_TITLE_ID
   readonly EVERY_LINE = EVERY_LINE
