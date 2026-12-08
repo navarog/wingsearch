@@ -880,6 +880,7 @@ Nothing in it moves the keyboard by a pointer or a script: `tabTo()` presses Tab
 One test goes from the panel's header to Reset by Tab and holds every control (`controls()`) to its place in the order of the screen,
 to being found by its role and its name,
 to showing where the keyboard is and to saying its state where it has one.
+The list reads the flag of the Fan Art Pack filter and has that switch while the build draws it, and no test names how many controls there are.
 The others press:
 Space and Enter on the counts of the three kinds of card,
 on the rulings switch and on the question mark beside the language;

@@ -4,6 +4,7 @@ import { test, expect, tiles, pressesMissed } from './fixtures'
 import { contrast } from './contrast'
 import { QUESTION } from './count-lines'
 import { THREE_STATES } from '../src/app/search/three-states'
+import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 
 // The search bar and the filter panel with the keyboard alone. Eight controls of the panel were
 // elements with a click on them: the six counts of the list, the rulings switch and the question
@@ -40,6 +41,8 @@ const help = (page: Page) => button(page, 'More about language support')
 const slider = (page: Page, name: string) => page.getByRole('slider', { name, exact: true })
 const select = (page: Page, name: string) => page.getByRole('combobox', { name, exact: true })
 const searchField = (page: Page) => page.getByRole('textbox', { name: 'Search birds and bonus cards' })
+/** The Fan Art Pack's switch, which the panel has only while the site has that filter. */
+const fanArt = (page: Page) => page.getByRole('button', { name: /^Fan Art Pack \d+$/ })
 const bonusField = (page: Page) => select(page, 'Search birds by applicable bonus cards')
 const reset = (page: Page) => button(page, 'Reset all filters')
 const question = (page: Page) => page.getByRole('region', { name: QUESTION })
@@ -51,7 +54,12 @@ type State = [attribute: string, values: RegExp] | null
 const PRESSED: State = ['aria-pressed', /^(true|false)$/]
 const OPEN: State = ['aria-expanded', /^(true|false)$/]
 
-/** Every control of the search bar and of the open panel, in the order of the screen, with the way it says its state. */
+/**
+ * Every control of the search bar and of the open panel, in the order of the screen, with the way it
+ * says its state. The Fan Art Pack's switch is one of them while the site has that filter
+ * (src/app/store/fan-art-filter.ts), and no test here names how many controls there are: a build
+ * with the flag set is held to its own panel by the same tests.
+ */
 const controls = (page: Page): { name: string, at: Locator, state: State, field?: boolean }[] => [
   { name: 'the panel\'s header', at: header(page), state: OPEN },
   { name: 'the search field', at: searchField(page), state: null, field: true },
@@ -70,6 +78,7 @@ const controls = (page: Page): { name: string, at: Locator, state: State, field?
 ]
 
 /** The page as a visit opens it, with the question answered beforehand or not. Nothing is pressed yet. */
+  ...(FAN_ART_FILTER ? [{ name: 'the Fan Art Pack switch', at: fanArt(page), state: PRESSED }] : []),
 async function visit(page: Page, baseURL: string, answered: boolean, at = './') {
   if (answered) await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   await page.goto(at)
@@ -468,8 +477,9 @@ for (const { name, answered } of VISITS) {
     // is what lies around the ring. A control with a ring has such pixels on all four sides of its
     // middle, two or more deep, and enough of them for a line around seven tenths of its box. A
     // text field and a list keep the line Material draws under them, which is as wide as the field.
-    // Two tests, so that neither is long: the header to the foods, and the nests to Reset.
-    for (const [part, from, to] of [['from the header to the foods', 0, 22], ['from the nests to Reset', 22, 49]] as const) {
+    // Two tests, so that neither is long: the header to the foods, and the nests to Reset, which is
+    // the last control however many the panel has.
+    for (const [part, from, to] of [['from the header to the foods', 0, 22], ['from the nests to Reset', 22, undefined]] as const) {
       test(`every control ${part} shows where the keyboard is, by a ring or a line that is 3 to 1 against what was there`,
         async ({ page, baseURL }) => {
           await visit(page, baseURL, answered)
@@ -478,7 +488,8 @@ for (const { name, answered } of VISITS) {
           await page.addStyleTag({ content: 'mat-tooltip-component { visibility: hidden !important }' })
 
           const all = controls(page)
-          expect(all.length, 'the two tests are about every control between them').toBe(49)
+          expect(all[22].name, 'the two tests are about every control between them: the second begins at the nests').toBe(NESTS[0])
+          expect(all[all.length - 1].name, 'and ends at the last control').toBe('Reset')
           await tabTo(page, all[from].at)
           for (const [index, { name: what, at, field }] of all.slice(from, to).entries()) {
             if (index) await page.keyboard.press('Tab')

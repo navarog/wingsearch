@@ -4659,6 +4659,7 @@ Tab passed them by, and a screen reader was told a number and nothing else.
 - **Those eight are `<button type="button">`.**
   A browser gives a button the keyboard, clicks it at Enter and at Space and says that it is a button, so none of them has a `tabindex`, a `role="button"` or a handler that clicks.
   The one handler for a key is `enterOnce()` in [src/app/search/three-states.ts](src/app/search/three-states.ts):
+The Fan Art Pack's switch is one more, between the promo packs and Reset, while the site has that filter (see "The Fan Art Pack").
   a browser clicks a button again at every repeat of an Enter that is held,
   and the repeats are cancelled,
   as they are on the buttons of the rows.
@@ -4771,6 +4772,9 @@ The things worth knowing before touching it:
   The choice is written on the base path (`/wingsearch/`),
   not the page's directory — the old cookie,
   written without a path,
+  That list reads the flag of the Fan Art Pack filter and has the switch while the build draws it,
+  and no test of the file names how many controls there are,
+  so a build with the flag set is held to its own panel by the same tests.
   could land on `/wingsearch/card`,
   so `getCookies` returns every copy and the reader prefers a `granted`/`denied` one.
 - **gtag commands must be pushed as an `arguments` object.** gtag.js runs a `dataLayer` entry as a command only if it is one;
