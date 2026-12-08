@@ -99,4 +99,16 @@ mat-expansion-panel-header:focus-visible {
         outline: 2px solid $ring;
         outline-offset: 2px;
     }
+
+    // The option the keyboard is on in an open list. Material shows it by a shade of its ground,
+    // 1.3 to 1 beside the options around it, whether a key or a pointer opened the list. The ring
+    // is drawn while the keyboard works the list: under a list whose field shows the keyboard,
+    // and under the bonus cards field once the keyboard has come to it or a key was pressed in it
+    // (the form says so on the field). A list is drawn outside the form, in a layer of the
+    // page's own, so the rule begins at the page. On the shaded option the ring is 5.9 to 1.
+    html:has(app-search mat-select:focus-visible) .mat-mdc-option.mat-mdc-option-active,
+    html:has(app-search .long-field.by-keys) .bonus-card-option.mat-mdc-option-active {
+        outline: 2px solid $ring;
+        outline-offset: -2px;
+    }
 }

@@ -152,13 +152,15 @@ for (const { name, answered } of VISITS) {
         await expect(count(page, of), `${of} after ${first}`).toHaveAttribute('aria-pressed', 'false')
         await expect(count(page, of), `${of} are out of the list`).toHaveAccessibleName(`0 ${of}`)
         await expect(count(page, of), 'the keyboard stays on the count').toBeFocused()
+        // On a wide screen the counts are in the panel's header, which is a button itself: a press on
+        // a count is the count's, and does not close the panel as well.
+        await expect(header(page), `the panel after ${first} on ${of}`).toHaveAttribute('aria-expanded', 'true')
 
         await page.keyboard.press(second)
         await expect(count(page, of), `${of} after ${second}`).toHaveAttribute('aria-pressed', 'true')
         await expect(count(page, of)).not.toHaveAccessibleName(`0 ${of}`)
+        await expect(header(page), `the panel after ${second} on ${of}`).toHaveAttribute('aria-expanded', 'true')
       }
-      // A press on a count in the header does not open or close the panel as well.
-      await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
     })
 
     test('a habitat\'s count goes through its three states by Space and by Enter, says each, and tells each press',
@@ -315,9 +317,11 @@ for (const { name, answered } of VISITS) {
     test('a key that is held presses a count, the rulings switch and the help once', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
-      // A browser sends a key that is held again and again; the second and third here say that they are repeats.
+      // A browser sends a key that is held again and again, and clicks a button at every Enter it is
+      // sent. Twice here, the second of which says that it is a repeat: two clicks would put a count
+      // or the switch back where it was, and take a habitat a state too far.
       const hold = async (key: string) => {
-        for (let sent = 0; sent < 3; sent++) await page.keyboard.down(key)
+        for (let sent = 0; sent < 2; sent++) await page.keyboard.down(key)
         await page.keyboard.up(key)
       }
 
@@ -349,7 +353,10 @@ for (const { name, answered } of VISITS) {
       await page.keyboard.press('Enter')
       await expect(language).toHaveAttribute('aria-expanded', 'true')
       await expect(page.getByRole('option', { name: 'English', exact: true })).toHaveAttribute('aria-selected', 'true')
+      // The option the keyboard is on has the ring, and it goes with the keyboard.
+      await expect.poll(() => ringedOptions(page), 'the option the list opens on').toEqual(['English'])
       await page.keyboard.press('ArrowDown')
+      await expect.poll(() => ringedOptions(page), 'one arrow further').toEqual(['Español'])
       await page.keyboard.press('Enter')
       await expect(language).toHaveAttribute('aria-expanded', 'false')
       await expect(page.locator('html')).toHaveAttribute('lang', 'es')
@@ -365,6 +372,7 @@ for (const { name, answered } of VISITS) {
       const everything = await counts(page)
       await page.keyboard.press('Space')
       await expect(expansions).toHaveAttribute('aria-expanded', 'true')
+      await expect.poll(() => ringedOptions(page), 'the set the list opens on').toEqual(['Base game'])
       // The list opens on its first set, which is switched on: Space switches it off, and Enter on again.
       await page.keyboard.press('Space')
       await expect.poll(() => counts(page), 'the list without the first set').not.toEqual(everything)
@@ -401,8 +409,12 @@ for (const { name, answered } of VISITS) {
       await expect(header(page), 'the cross did not close the panel').toHaveAttribute('aria-expanded', 'true')
 
       await tabTo(page, bonusField(page))
+      // The suggestions open with the keyboard on the first, and it has the ring.
+      await expect(bonusField(page)).toHaveAttribute('aria-expanded', 'true')
+      await expect.poll(async () => (await ringedOptions(page)).length, 'the suggestion the keyboard is on, of all the bonus cards').toBe(1)
       await page.keyboard.type('Anatom')
-      await page.keyboard.press('ArrowDown')
+      await expect(page.getByRole('option')).toHaveCount(1)
+      await expect.poll(() => ringedOptions(page), 'the one suggestion that is left').toEqual(['Anatomist'])
       await page.keyboard.press('Enter')
       const chosen = page.locator('mat-chip-row', { hasText: 'Anatomist' })
       await expect(chosen).toHaveCount(1)
@@ -503,7 +515,48 @@ for (const { name, answered } of VISITS) {
       await page.keyboard.press('Escape')
       await expect(page.getByRole('dialog')).toHaveCount(0)
     })
+
+    test('a list that a pointer opened shows what it always showed: no ring on an option', async ({ page, baseURL }) => {
+      await visit(page, baseURL, answered)
+      await openWithKeys(page)
+      await page.locator('body').click({ position: { x: 4, y: 4 } })
+
+      for (const name of ['Language', 'Expansions']) {
+        await select(page, name).click()
+        await expect(select(page, name)).toHaveAttribute('aria-expanded', 'true')
+        // The list still opens on an option, in Material's shade: that is not the keyboard's place.
+        await expect(page.locator('mat-option.mat-mdc-option-active'), name).toHaveCount(1)
+        expect(await ringedOptions(page), name).toEqual([])
+        await page.keyboard.press('Escape')
+        await expect(select(page, name)).toHaveAttribute('aria-expanded', 'false')
+        await page.locator('body').click({ position: { x: 4, y: 4 } })
+      }
+
+      await bonusField(page).click()
+      await expect(bonusField(page)).toHaveAttribute('aria-expanded', 'true')
+      await expect(page.locator('mat-option.mat-mdc-option-active')).toHaveCount(1)
+      expect(await ringedOptions(page), 'the suggestions, opened by a press').toEqual([])
+      // From the first key in the field the keyboard works the suggestions, and Enter would pick the ringed one.
+      await page.keyboard.type('Anatom')
+      await expect(page.getByRole('option')).toHaveCount(1)
+      await expect.poll(() => ringedOptions(page), 'after typing').toEqual(['Anatomist'])
+    })
   })
+}
+
+/**
+ * The options of the open list that are drawn with the keyboard's ring, by their first words: a
+ * line of 2px in the form's ring colour, inside the option, which the list does not cut off.
+ */
+function ringedOptions(page: Page): Promise<string[]> {
+  return page.locator('mat-option').evaluateAll(options => options
+    .filter(option => {
+      const style = getComputedStyle(option)
+      return style.outlineStyle === 'solid' && style.outlineWidth === '2px' && style.outlineColor === 'rgb(85, 85, 85)'
+        && parseFloat(style.outlineOffset) <= -2
+    })
+    // A bonus card's suggestion is its name and, with nothing between, what it asks for.
+    .map(option => option.textContent.trim().replace(/\s+/g, ' ').split(/(?<=[a-z])(?=[A-Z])/)[0]))
 }
 
 /**

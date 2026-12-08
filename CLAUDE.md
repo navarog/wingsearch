@@ -123,6 +123,18 @@ and its name and its line saying when they are English.
 to cover the toggle's keyboard handling and the rows of filter buttons,
 with the names of their buttons in a stand-in German (the language's where it has them, English that says so where not),
 and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does (see "The rows of filter buttons").
+It holds the rulings switch and the question mark beside the language to being buttons with a name,
+the switch to saying whether it is on,
+a food to the line that describes each of its three states,
+and the form to telling a press on a food or on a habitat's count,
+once,
+in the language's name for it and a line that says it is English,
+and the bonus cards field to saying whether the keyboard works it.
+`src/app/stats/stats.component.spec.ts` holds the six counts of the list to being buttons named by their count and their picture,
+a count of a kind of card to saying whether it is pressed,
+a habitat's count to its three states,
+its name in the third and the line of each,
+and a click and a held Enter on a count to being the count's alone (see "Every control of the panel takes the keyboard").
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
 `src/app/count.service.spec.ts` holds the count without cookies to a stand-in browser that writes down everything the service reads and touches:
 the request,
@@ -697,6 +709,14 @@ at twelve widths,
 before the banner is answered and after),
 that the list goes to its place in one step when the banner is answered or sent to the corner by the footer's link,
 the rows of filter buttons (`e2e/filter-buttons.spec.ts`: a newcomer's clicks against the card data, every row, the way back, the keyboard, what a screen reader is told, old addresses),
+the search bar and the filter panel with the keyboard alone (`e2e/filters-keyboard.spec.ts`:
+Tab to every control in the order of the screen,
+Space and Enter on it and the list's counts before and after,
+the three states of a food and of a habitat's count,
+said and told,
+the ring read from the pixels,
+the ring on the option the keyboard is on in an open list and none after a press with a pointer,
+on a first visit and with the cookie question answered),
 and the view in the address (a reload,
 a copied address in a second browser,
 Back and Forward through filters,
@@ -4327,8 +4347,12 @@ because a click on that empty space is how the panel is opened,
 so each control stops its own:
 the field's `mat-form-field` in the template,
 the count chips in `StatsComponent`.
-The chips cannot take the keyboard focus; a click on one leaves the focus on the header, as a click on the header does.
-So an Enter or Space pressed after a click on a chip still opens the panel, as it always did; that goes away only when the chips become controls of their own, which take the focus themselves.
+The chips are buttons (see "Every control of the panel takes the keyboard"):
+the browser clicks one at Enter and at Space,
+so the key that stops at the title is not cancelled there,
+or the chip would not be pressed.
+A chip that was clicked with a mouse has the focus, in a browser that gives a clicked button the focus, so an Enter or Space after that click presses the chip again.
+While the chips could not take the focus it stayed on the header, and that key opened the panel.
 **A control added to the header has to go inside the title and stop its own clicks**, or it will open the panel.
 
 Enter in the field does nothing on a desktop, because the list already follows the typing.
@@ -4531,6 +4555,110 @@ through the real reducer and cards,
 the lists a newcomer's clicks give;
 `search.component.spec.ts` renders the rows;
 `e2e/filter-buttons.spec.ts` makes the clicks in a browser (see [e2e/README.md](e2e/README.md)).
+
+### Every control of the panel takes the keyboard
+
+The search bar and the open panel hold 49 controls before anything is filtered:
+the panel's header,
+the two text fields,
+the six counts of the list,
+the 27 buttons of the rows,
+the eight handles of the sliders,
+the rulings switch,
+the question mark beside the language,
+the two lists and Reset.
+Tab reaches each of them, in the order of the screen, and each shows where the keyboard is.
+Eight were elements with a click on them until 8 December 2026: the six counts (`StatsComponent`), the rulings switch and the question mark.
+Tab passed them by, and a screen reader was told a number and nothing else.
+
+- **Those eight are `<button type="button">`.**
+  A browser gives a button the keyboard, clicks it at Enter and at Space and says that it is a button, so none of them has a `tabindex`, a `role="button"` or a handler that clicks.
+  The one handler for a key is `enterOnce()` in [src/app/search/three-states.ts](src/app/search/three-states.ts):
+  a browser clicks a button again at every repeat of an Enter that is held,
+  and the repeats are cancelled,
+  as they are on the buttons of the rows.
+  What a button looks like by itself is taken off in the stylesheet (`appearance`, padding, border, ground and the font),
+  so each stands and looks as the element it was:
+  with the keyboard nowhere,
+  pictures of the panel from before and after differ in no pixel,
+  closed and open at 1280x800 and 390x844 and on a first visit at 1280,
+  1000 and 390px wide.
+- **Names.**
+  A count is named by what it holds, its number and its picture's `alt`: "707 birds", "403 forest birds".
+  The rulings switch is its count and "Official rulings", in a span that is not drawn, and the question mark is "More about language support".
+  The cross of a chosen bonus card's chip is "Remove"; it was "cancel", the name of its icon.
+  Every one of those words is a row the sheets had.
+- **States.**
+  A count of a kind of card says `aria-pressed`, and is pressed while that kind is in the list.
+  The rulings switch is `role="switch"` with `aria-checked`.
+  It does not say "pressed":
+  `search.component.spec.ts` holds the form to nothing but the buttons of the rows saying that,
+  which is how it holds the Fan Art Pack's switch to being gone while that filter is hidden.
+  The tooltip of each ("Filter out all birds", "Show official rulings") says what the next press does, and is its description for a screen reader, because Material describes an element by its tooltip.
+- **A food and a habitat's count have three states, and `aria-pressed` has two values.**
+  Not a filter (0), only the birds that have it (1), only the birds that do not (2): a click, a tap, Space or Enter goes one state further, and from the third to the first.
+  The way back of the foods' row and Reset put it at 0 from anywhere.
+  A mouse reaches each state as it always did, and so does a finger.
+  The button says "pressed" in states 1 and 2,
+  its name says "excluded" in state 2 ("fish excluded", "0 forest birds excluded": the row `{food} excluded`, with the count's name in the food's place),
+  and it is described by the line of its state (`aria-describedby`, to one of three elements that are not drawn),
+  which also says what the next press does (`THREE_STATES` in `three-states.ts`):
+  the second says that the button keeps only the birds that match,
+  and that a press leaves those birds out instead.
+  A screen reader does not read a description again when it changes,
+  so a press is told:
+  the form has a line with `role="status"` (`.three-state-told`),
+  which says the button's name as it is now and the line of its new state.
+  What it says is made anew at every press, so that two presses that lead to the same words are two announcements, and is taken away by any other change of the form (`onQueryChange()`).
+  The line is outside the panel, which a habitat's count is pressed without opening, and after the row of chips, which follows the panel directly.
+  The counts' own three lines are in `StatsComponent`, with ids of their own for each place the counts are drawn in.
+- **The three lines are English in every language, and say so** (`appEnglish`).
+  They are rows of no translators' sheet: rows were being added to every workbook by another change when they were written, and a workbook cannot be merged.
+  `NOT_WORDS` in `test/interface-words.test.mjs` names the three with that reason.
+  **On the day they get rows**,
+  add them by a script as the other parts add theirs,
+  say them through the lookup (`words()` in the two components),
+  mark each element by `english()` of its text,
+  and take the three entries out of `NOT_WORDS`,
+  which fails on an entry that fits nothing.
+- **The ring is one for the whole form**: `src/app/search/keyboard.scss`, 2px of `#555555`, under `:focus-visible` alone, so that a press with a pointer draws none.
+  It is 6.9 to 1 on the panel.
+  On a faint button of a row it is black:
+  `opacity: 0.5` is on the button itself there (`e2e/filter-buttons.spec.ts` reads it on the button),
+  so the ring is at half strength too,
+  and black at half strength is 3.98 to 1.
+  The header's ring is inside its edge, because the panel cuts off what reaches out of it.
+  The panel's header,
+  Reset and the two crosses that clear a field used to show a shade of their own ground (1.3 to 1.4 to 1),
+  and the buttons of the rows the browser's own ring,
+  which is another ring in every browser.
+  A text field and a list keep the line Material draws under them, 8 to 1 on the panel.
+  The counts' ring is in `stats.component.scss`.
+  **Up to 460px a rule of `search.component.scss` sets `margin-top` on every `button` of the right-hand column.**
+  It was written for Reset and reaches the rulings switch and the question mark now that they are buttons; `keyboard.scss` puts both back where they stood.
+  The rules are in a file of their own because `search.component.scss` is at the size at which the build warns.
+- **In an open list the option the keyboard is on has the ring too, and only while the keyboard works the list.**
+  Material shows that option by a shade of its ground, 1.27 to 1 beside the options around it, whether a key or a pointer opened the list.
+  The two lists' rule asks whether the list's field shows the keyboard (`mat-select:focus-visible`), which it does not after a press with a pointer.
+  The bonus cards field is a text field, and a text field shows the keyboard however it was reached.
+  So the form says on that field whether the keyboard works it (the class `by-keys`, `bonusByKeys` in `search.component.ts`):
+  from the keyboard's arrival or from the first key pressed in the field,
+  and not after a press with a pointer,
+  whose list looks as it always did.
+  A list is drawn outside the form, in a layer of the page's own, so the two rules begin at the page (`html:has(…)`, under `::ng-deep` in `keyboard.scss`).
+- **A press on a count in the header is the count's.**
+  The click stops at the count and the key stops at the header's title (see "The search field sits inside the filter panel's header"), so neither opens or closes the panel as well.
+- **Below 600px the counts stand in the panel, and from 600px in its header** (`canFitStats`), and they are made anew when a window crosses that width.
+  The keyboard's place on a count is lost then, as it is on any element that leaves the page.
+  A picture of the whole page makes the headless browser of the tests report a window of 1 by 1 for a moment,
+  which is such a crossing:
+  a test that takes one loses its counts,
+  so `e2e/filters-keyboard.spec.ts` takes pictures of the window only.
+- **A control added to the panel** is a real button or input where the markup allows,
+  is named by a row of the sheets,
+  says its state,
+  and goes into `controls()` of `e2e/filters-keyboard.spec.ts` at its place in the order of the screen,
+  where the walk fails until it has the keyboard and a ring.
 
 ### Cookies, consent, and preferences
 

@@ -530,6 +530,31 @@ export class SearchComponent implements OnInit {
     enterOnce(event)
   }
 
+  /**
+   * Whether the keyboard works the bonus cards field: the keyboard came to it, or a key was pressed
+   * in it. Its suggestions then show which one the keyboard is on (keyboard.scss), and show
+   * nothing new to a visitor who pressed the field with a pointer and picks with one. A text field
+   * is `:focus-visible` however it was reached, so the stylesheet cannot tell the two apart.
+   */
+  readonly bonusByKeys = signal(false)
+  private bonusByPointer = false
+
+  /** A press in the field comes before the focus it gives. */
+  bonusPressed() {
+    this.bonusByPointer = true
+    this.bonusByKeys.set(false)
+  }
+
+  bonusFocused() {
+    if (!this.bonusByPointer)
+      this.bonusByKeys.set(true)
+  }
+
+  bonusLeft() {
+    this.bonusByPointer = false
+    this.bonusByKeys.set(false)
+  }
+
   toggleNest(nest: string) {
     this.query = { ...this.query, nest: choose(this.query.nest, nest, this.nestButtons.map(button => button.nest)) }
     this.onQueryChange()

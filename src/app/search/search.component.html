@@ -30,7 +30,7 @@
     <app-stats [mobile]="true" [statsControls]="query.stats" (statsChange)="onStatsChange($event)">
     </app-stats>
   }
-  <mat-form-field appAnalyticsEvent="Search by bonus cards" appearance="fill" class="long-field">
+  <mat-form-field appAnalyticsEvent="Search by bonus cards" appearance="fill" class="long-field" [class.by-keys]="bonusByKeys()">
     <mat-label>
       <picture>
         <img class="input-image" src="assets/cards/backgrounds/bonus-background.webp" appAlt="bonus background"
@@ -51,6 +51,7 @@
       <input #bonusInput [matChipInputFor]="chipList" type="text" matInput [formControl]="bonusControl"
         [attr.aria-label]="words('Search birds by applicable bonus cards')"
         [matAutocomplete]="auto" (matChipInputTokenEnd)="bonusControl.setValue(''); bonusInput.value = ''"
+        (pointerdown)="bonusPressed()" (focus)="bonusFocused()" (keydown)="bonusByKeys.set(true)" (blur)="bonusLeft()"
         (click)="openPanel()">
       @if (bonusControl.value || query.bonus.length) {
         <button mat-icon-button matSuffix appLabel="Clear"

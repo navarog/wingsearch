@@ -1801,6 +1801,51 @@ describe('SearchComponent template', () => {
     })
   })
 
+  // The suggestions of the bonus cards field show which one the keyboard is on, by a ring, while
+  // the keyboard works the field. A text field shows the keyboard however it was reached, so the
+  // form says it on the field, and the stylesheet draws the ring under that.
+  describe('the bonus cards field, worked by the keyboard or by a pointer', () => {
+    const field = () => fixture.nativeElement.querySelector('.long-field') as HTMLElement
+    const input = () => field().querySelector('input') as HTMLInputElement
+    const happens = (event: Event) => {
+      input().dispatchEvent(event)
+      fixture.detectChanges()
+    }
+    const byKeys = () => field().classList.contains('by-keys')
+
+    it('says so when the keyboard comes to the field, and neither before nor when the field is left', () => {
+      expect(byKeys()).toBe(false)
+
+      happens(new FocusEvent('focus'))
+      expect(byKeys()).toBe(true)
+
+      happens(new FocusEvent('blur'))
+      expect(byKeys()).toBe(false)
+    })
+
+    it('does not say so of a field that a pointer pressed, until a key is pressed in it', () => {
+      happens(new PointerEvent('pointerdown'))
+      happens(new FocusEvent('focus'))
+      expect(byKeys()).toBe(false)
+
+      happens(new KeyboardEvent('keydown', { key: 'b' }))
+      expect(byKeys()).toBe(true)
+
+      // A press in the field that has the keyboard: the pointer has it again.
+      happens(new PointerEvent('pointerdown'))
+      expect(byKeys()).toBe(false)
+    })
+
+    it('says so again when the keyboard comes back after a pointer', () => {
+      happens(new PointerEvent('pointerdown'))
+      happens(new FocusEvent('focus'))
+      happens(new FocusEvent('blur'))
+
+      happens(new FocusEvent('focus'))
+      expect(byKeys()).toBe(true)
+    })
+  })
+
   describe('the chips of a sentence', () => {
     const CHEAP = { words: 'cheap', label: [{ key: 'food cost' }, { text: '≤ 1' }] }
     const WETLAND = { words: 'wetland', label: [{ key: 'Wetland' }] }

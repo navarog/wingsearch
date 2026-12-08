@@ -823,6 +823,62 @@ and then at widths from 320px to 1400px,
 the middle of every button and of every way back must belong to it,
 and no way back may lie over the middle of another control.
 
+[filters-keyboard.spec.ts](filters-keyboard.spec.ts) walks the search bar and the filter panel with the keyboard alone,
+as a visitor without a mouse does,
+and makes every walk twice:
+on a first visit,
+with the cookie question unanswered,
+and with the question answered.
+Nothing in it moves the keyboard by a pointer or a script: `tabTo()` presses Tab, or Shift+Tab, until the keyboard is on a control.
+One test goes from the panel's header to Reset by Tab and holds every control (`controls()`) to its place in the order of the screen,
+to being found by its role and its name,
+to showing where the keyboard is and to saying its state where it has one.
+The others press:
+Space and Enter on the counts of the three kinds of card,
+on the rulings switch and on the question mark beside the language;
+a habitat's count and a food through their three states,
+each held to its name,
+to "pressed",
+to the line that describes it and to what the press told a screen reader;
+every button of the power colours,
+the nests,
+the beaks and the promo packs;
+the arrow keys on every handle of the sliders;
+the two lists,
+opened and picked in;
+a search typed and cleared,
+and a bonus card chosen and taken away by the cross of its chip,
+which is named "Remove";
+the way back of every row and Reset.
+Each press reads the list's counts, the six of the bar and the rulings switch's: they have to be other counts after the first press and the counts of before after the last.
+Space goes first on one control and Enter on the next, so each key makes each step somewhere.
+A key that is held presses a count, the switch and the question mark once.
+**The ring is read from the pixels**:
+a picture of the control with the keyboard on it and one without,
+and the pixels that differ between the two by 3 to 1 or more,
+because what lay there before the ring is what lies around it.
+A control with a ring has such pixels on every side of its middle, two or more deep, and enough of them for a line around seven tenths of its box.
+A text field and a list are held to the line Material draws under them, as wide as the field.
+A slider's handle sits on its bar, which is as dark as the ring, so the sides are read in the deepest of the nine rows and columns nearest the middle.
+The measure is two tests, from the header to the foods and from the nests to Reset, so that neither is long.
+A press with the pointer on a count or on the rulings switch must leave no ring.
+**In an open list the option the keyboard is on has the ring**,
+which `ringedOptions()` reads from the option's own style:
+the two lists opened by Enter and by Space,
+one arrow further,
+and the suggestions of the bonus cards field when the keyboard comes to it and after typing.
+A list that a pointer opened must show no ring on any option, the suggestions too, until a key is pressed in their field.
+**No picture in this file is of the whole page**:
+such a picture makes the headless browser report a window of 1 by 1 for a moment,
+the form then moves the counts out of the header and back,
+and the counts are other elements than the ones a test holds.
+The last group is the first visit of the eight buttons that were no buttons:
+at the two usual sizes and at 1000px wide,
+with the question unanswered,
+each takes a press at its middle and just inside either end,
+the counts in the header with the panel closed as well.
+**A control added to the panel goes into `controls()` at its place in the order of the screen**, and into the test that presses its kind.
+
 [fan-art-filter.spec.ts](fan-art-filter.spec.ts) is about the Fan Art Pack filter, which is hidden behind one flag (`FAN_ART_FILTER` in `src/app/store/fan-art-filter.ts`).
 The spec imports the flag and runs the tests of the state the build has; the tests of the other state are skipped.
 Hidden:
