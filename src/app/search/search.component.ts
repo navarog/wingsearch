@@ -1,5 +1,5 @@
 import {
-  ChangeDetectorRef, Component, ElementRef, Injector, OnInit, ViewChild, afterNextRender, computed, inject
+  ChangeDetectorRef, Component, ElementRef, Injector, OnInit, ViewChild, afterNextRender, computed, inject, signal
 } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
@@ -25,12 +25,20 @@ import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { fanArtFilter } from '../store/fan-art-filter'
 import { TranslatePipe, phrase } from '../translate.pipe'
 import { showsRow } from './understood/understood.component'
+import { enterOnce, stateLine } from './three-states'
+
+// The names of the habitats' counts (stats.component.html): what a press on one is told by.
+const HABITAT_NAMES = {
+  forest: phrase('forest birds'),
+  grassland: phrase('grassland birds'),
+  wetland: phrase('wetland birds'),
+}
 
 @Component({
   standalone: false,
   selector: 'app-search',
   templateUrl: './search.component.html',
-  styleUrls: ['./search.component.scss', './filter-rows.scss'],
+  styleUrls: ['./search.component.scss', './filter-rows.scss', './keyboard.scss'],
   // While the row of chips shows anything, what follows the form follows the row: the page's shell
   // does not pull the links up into the room under the panel then (app.component.scss).
   host: { '[class.with-chips]': 'showsRow()' }
@@ -303,6 +311,8 @@ export class SearchComponent implements OnInit {
   }
 
   onQueryChange() {
+    // What the last press on a button of three states was told is true until the form changes.
+    this.told.set([])
     // A removed chip stays plain text for as long as its words are in the box, and no longer:
     // typed again later, or after the box was cleared, they are read as the filter again.
     if (this.query.asText?.length) {
@@ -396,8 +406,14 @@ export class SearchComponent implements OnInit {
   }
 
   onStatsChange(stats) {
+    const was = this.query.stats.habitat
     this.query.stats = stats
     this.onQueryChange()
+    // A habitat's count has three states, like a food: a press on one is told.
+    const habitat = Object.keys(HABITAT_NAMES).find(name => stats.habitat[name] !== was[name])
+    if (habitat) {
+      this.tell(HABITAT_NAMES[habitat], stats.habitat[habitat])
+    }
   }
 
   // The other stats toggles are the stats bar's own; this one lives in the filter form, so it
@@ -484,6 +500,34 @@ export class SearchComponent implements OnInit {
   toggleFood(food: string) {
     this.query = { ...this.query, food: { ...this.query.food, [food]: (this.query.food[food] + 1) % 3 } }
     this.onQueryChange()
+    this.tell(this.foodButtons.find(button => button.food === food).name, this.query.food[food])
+  }
+
+  /**
+   * What a press on a button of three states changed, for a screen reader (three-states.ts): the
+   * button's name as it is now, and its new state. A list of one, made anew at every press, so that
+   * the status line draws it anew and a press that leads to the same words is told again.
+   */
+  readonly told = signal<{ name: string, english: boolean, state: number }[]>([])
+
+  private tell(name: string, state: number) {
+    const excluded = state === 2
+    this.told.set([{
+      name: excluded ? this.translate.transform('{food} excluded', { food: this.words(name) }) : this.words(name),
+      english: this.english(name) && (!excluded || this.english('{food} excluded')),
+      state,
+    }])
+  }
+
+  /** The line that describes a button of three states in a state. */
+  lineOf(state: number): string {
+    return stateLine(state)
+  }
+
+  // The rulings switch and the help about languages are real buttons, which Enter and Space press
+  // by themselves; a held Enter is one press, as on the buttons of the rows.
+  once(event: Event) {
+    enterOnce(event)
   }
 
   toggleNest(nest: string) {

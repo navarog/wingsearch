@@ -154,7 +154,7 @@ mat-panel-title {
     justify-content: flex-end;
     top: 12px;
 
-    div {
+    button {
         // The help icon belongs on the flag's line, not in the middle of the form field beside it:
         // MDC stacks the floated label above the control and reserves subscript room below, so the
         // field's centre is ~10px above where the flag sits. 2.59375em is that line's centre --
