@@ -2754,6 +2754,11 @@ Today every line of the eleven memories is made from a workbook, and no language
   `m` lists the fields a machine translated and `c` names the people for each field that is theirs (`"c": {"Common name": "Wikidata"}`);
   a row of `other` that a machine translated says `"m": true`.
   A field in none of them is the printed text of that card, and the labels of the site's own pages that the workbook's translators wrote carry no mark either.
+  The few points lines whose numbers a script set to the English card's (`i18n/aligned-with-english.json`, see "Internationalization") are the exception:
+  no printed card was read for them,
+  a workbook has no place to say so,
+  the importer makes `official` of such a cell like of any other,
+  and the built file marks nothing on it.
   Nothing in the app reads the marks yet.
   **A machine's line never stands where a printed text or a text by people does**:
   the importer puts a workbook's text in its place,
