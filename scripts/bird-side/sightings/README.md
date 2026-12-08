@@ -126,7 +126,7 @@ They are for the tests and for pictures, and never reach the site.
 | `sightings_site.py` | the rule the way in and the check go by, and the file the site serves |
 | `sightings_take_in.py` | the one way in |
 | `sightings_check.py` | holds the repository to what the way in wrote |
-| `labels-approved.txt` | the fixed words: the frame's own first, then every word the tool writes under a map |
+| `labels-approved.txt` | the fixed words: the frame's own first, then every word the tool writes under a map; each is a row of the translation workbooks (`../add-labels.py` adds them) |
 | `taken-in.json`, `record/` | what was taken in: every file with its SHA-256, and each bird's record |
 | `keys.tsv` | the 747 cards with their keys at GBIF (a copy of the table the request was made from) |
 | `made_up.py`, `made_up_site.py`, `made-up-lists/` | made-up counts, for tests and pictures |

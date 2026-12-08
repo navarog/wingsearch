@@ -100,7 +100,8 @@ export class MapFrame {
     for (const [view, content] of [['seen', seen], ['range', range]] as [View, Element | null][]) {
       if (!content)
         continue
-      const holder = element('div', `mf-view mf-${view}`)
+      const holder = element('div', 'mf-view')
+      holder.classList.add(`mf-${view}`)
       holder.appendChild(content)
       this.views.set(view, holder)
       views.appendChild(holder)

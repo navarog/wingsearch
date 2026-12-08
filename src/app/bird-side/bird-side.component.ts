@@ -232,7 +232,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
       return part
     }
     const alone = document.createElement('main')
-    alone.className = 'bird sx'
+    alone.classList.add('bird', 'sx')
     section.classList.add('first')
     alone.appendChild(section)
     const nodes = document.createDocumentFragment()

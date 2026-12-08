@@ -80,7 +80,7 @@ where neither list speaks, and requires each refusal.
 | `with-sources.py` | the checks that need the pinned sources; run by hand where they are (below) |
 | `site-maps.py` | the build's measure of a map's pixels, on pictures the site's browser test takes of the site's own page; it answers the measure's one costly question, which paths hold a point, sooner than the build's tool and the same |
 | `test_site_maps.py` | holds that answer of `site-maps.py` to the build's own |
-| `add-labels.py` | adds the fixed words of the pages to the translation workbooks and makes the language files again |
+| `add-labels.py` | adds the fixed words of the pages, and of the maps of recorded sightings, to the translation workbooks and makes the language files again |
 | `game-icons-license.txt` | the licence file of the collection the food icons are from, as it was fetched |
 | `record/facts/<bird>.tsv` | **the record**: every statement of the bird's page, one line for each thing it rests on |
 | `record/texts/<bird>.tsv` | every other text of the page that is not a fixed word, with what it is made from |
@@ -143,8 +143,9 @@ stroke but the coast's and the rings round small areas.
 ## The fixed words
 
 The site's own words in a part (a section's name, "Close", "About this map") are the lines of
-`build/page/sections/labels-approved.txt`. Each is a row of the `Other` sheet of every translation
-workbook and of every language file:
+`build/page/sections/labels-approved.txt`. The words of the maps of recorded sightings, and of the frame
+a page shows a bird's two maps in, are the lines of a second list, `sightings/labels-approved.txt`. Each
+line of either is a row of the `Other` sheet of every translation workbook and of every language file:
 
 ```bash
 python scripts/bird-side/add-labels.py           # adds the rows the workbooks lack, makes the language files again

@@ -182,6 +182,21 @@ test('the frame’s words are the first lines of the sightings’ approved list,
   assert.deepEqual(addresses, ['assets/data/bird-sightings/${name}.json', 'assets/data/bird-sightings/index.json'])
 })
 
+// Every line of the sightings' approved list is a row of every language file, so that a translator has it
+// (scripts/bird-side/add-labels.py reads this list after the pages' own); until one has written it, a word
+// is shown in English.
+test('the fixed words of the sightings are rows of every language file, and the script that adds them reads their list', () => {
+  const approved = read(`${HERE}/labels-approved.txt`).split('\n').filter(line => line)
+  assert.ok(approved.length > 6, `${approved.length} lines`)
+  const languages = files('src/assets/data/i18n').filter(name => name.endsWith('.json'))
+  assert.ok(languages.length >= 11, `${languages.length} language files`)
+  for (const language of languages) {
+    const rows = JSON.parse(read(language)).other
+    assert.deepEqual(approved.filter(line => !(line in rows)), [], `${language}: run scripts/bird-side/add-labels.py`)
+  }
+  assert.match(read('scripts/bird-side/add-labels.py'), /os\.path\.join\(HERE, 'sightings', 'labels-approved\.txt'\)/)
+})
+
 // A file for each bird, at 747 birds. Listed among the files the service worker keeps by their hash, each
 // would be a line of ngsw.json, which every visitor's worker downloads. So they are a data group of their
 // own, kept as they are seen, with room for every bird and the list, and no group fetches one ahead of time.

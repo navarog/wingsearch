@@ -662,6 +662,7 @@ no program of the folder to asking a host for anything,
 the frame's style sheet to the tool's own rules for its piece and to no rule for a dark page and no `visibility`,
 the frame's code to no `innerHTML`,
 the frame's words to the first lines of the sightings' approved list,
+every line of that list to being a row of every language file,
 the service worker's lists to naming no file of the sightings,
 and what the site serves to saying nothing of made-up counts.
 The scripts are plain Python with no package and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
@@ -3802,7 +3803,9 @@ The pages come in batches, and nothing here is written for a number of them: a t
   A dark theme would be the whole site's, and is not this part's to bring.
 - **The fixed words are rows of the sheets; a page's own texts are not.**
   The site's own words in a part (a section's name, "Close", "About this map") are the lines of `scripts/bird-side/build/page/sections/labels-approved.txt`.
-  Each is a row of the `Other` sheet and of every language file (`scripts/bird-side/add-labels.py` adds them;
+  Each is a row of the `Other` sheet and of every language file (`scripts/bird-side/add-labels.py` adds them,
+  and after them the words of the maps of recorded sightings,
+  from a list of their own;
   the workbooks are binary and do not merge,
   so after a merge that brings other rows take the other side's workbooks and language files and run it once more).
   The component hands the translation only what a bird's file names under `labels`, and follows the language when its file arrives late or is changed.
@@ -4069,6 +4072,8 @@ What is here is the tool that draws the maps, the one way they come in, the chec
   the sentence after a switch,
   and every word the tool writes under a map) are the lines of `scripts/bird-side/sightings/labels-approved.txt`;
   the component hands them to the translation as it does a part's `labels`.
+  Each is a row of the `Other` sheet and of every language file, as a part's fixed words are: `scripts/bird-side/add-labels.py` reads the pages' list and then this one.
+  None is translated today, so every language shows them in English, inside the part's `lang="en"`; a word that a language has says that language (`relabel()`).
 - **On paper** the frame is the view that is on, with its lands, without chips and arrows.
 - **Offline.**
   No file of the sightings is in a list of the service worker:
