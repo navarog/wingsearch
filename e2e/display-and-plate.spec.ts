@@ -26,11 +26,22 @@ interface Credit {
 }
 /** The credits of the build's plates, by card id: a card has a plate exactly when it has a credit. */
 const CREDITS_OF: Record<string, Credit> = data('plates.json').plates
+interface Card { id: number, 'Common name': string, 'Scientific name': string }
+/** The birds whose page goes on with the part about the bird, as the build lists them: scientific name to file. */
+const PARTS: Record<string, string> = data('bird-side/index.json').birds
+const goesOn = (card: Card) => !!PARTS[card['Scientific name']]
+/** The bird cards and the hummingbird cards, each kind in the order of the card data. */
+const CARDS: Card[] = [...data('master.json'), ...data('hummingbirds.json')]
 /** The birds whose page goes on with the part about the bird and has a plate, as the build lists both. */
-const WITH_THE_PART: { id: number, 'Common name': string }[] = (() => {
-  const parts: Record<string, string> = data('bird-side/index.json').birds
-  return data('master.json').filter((card: { id: number, 'Scientific name': string }) => parts[card['Scientific name']] && CREDITS_OF[card.id])
-})()
+const WITH_THE_PART: Card[] = data('master.json').filter((card: Card) => goesOn(card) && CREDITS_OF[card.id])
+/**
+ * A card whose page ends with its plate below 1200px: it has a plate, and its page does not go on with
+ * the part about the bird. More birds get that part with every batch, so the card is looked up and not
+ * named: the first such card of the card data, a bird while there is one. Any such card serves; the first
+ * one is the same on every run, asks nothing to be known of the birds, and moves on by itself when its
+ * bird gets the part.
+ */
+const ENDS_WITH_ITS_PLATE: Card | undefined = CARDS.find(card => CREDITS_OF[card.id] && !goesOn(card))
 /** The languages of the site beside English, as the repository lists them. */
 const LANGUAGES: string[] = JSON.parse(readFileSync(join(__dirname, '..', 'i18n', 'languages.json'), 'utf8'))
   .map((language: { code: string }) => language.code).filter((code: string) => code !== 'en')
@@ -270,9 +281,13 @@ test('when the credits cannot be fetched the plate\'s place is given up, for a v
 // Below 1200px the plate is the last part of this page, and nothing above it moves. The place
 // cannot be kept for a credit that never comes, and the page does not wait for the file. A visitor
 // who chose the plates always had this; now every visitor has it.
+// The page is one that ends with its plate (`ENDS_WITH_ITS_PLATE`): on a page that goes on with the
+// part about the bird, that part would move up when the plate's place goes.
 test('when the credits fail once the page is shown, the plate\'s place is given up in sight, for a visitor who chose nothing',
   async ({ page, context, baseURL, guard, isMobile }) => {
-    expect(WITH_THE_PART.some(card => card.id === ROADRUNNER.id), 'this page ends with its plate below 1200px').toBe(false)
+    const card = ENDS_WITH_ITS_PLATE
+    expect(card, 'No card is left that has a plate and whose page does not go on with the part about the bird, '
+      + 'so no page ends with its plate any more. This test needs such a page: it has to be given another page, or to go.').toBeDefined()
     await returning(context, baseURL)
     guard.mayFail.push(CREDITS)
     let fail: (() => void) | undefined
@@ -293,9 +308,11 @@ test('when the credits fail once the page is shown, the plate\'s place is given 
             Math.round(part.getBoundingClientRect().top - top)]),
       }
     })
-    await page.goto(`card/${ROADRUNNER.id}`)
+    await page.goto(`card/${card.id}`)
     // The page is shown, with the plate's place in it and no credit yet.
-    await shown(page, ROADRUNNER.id, false)
+    await shown(page, card.id, false)
+    await expect(sheet(page).locator('h1')).toHaveText(card['Common name'])
+    await expect(theBird(page), 'the page does not go on with the part about the bird').toHaveCount(0)
     await expect(frameOf(page)).toHaveCount(1)
     await expect(credit(page)).toBeEmpty()
     await expect.poll(() => !!fail, 'the page has asked for the credits').toBe(true)

@@ -1309,10 +1309,12 @@ With the file of credits answered with a 404 the Greater Roadrunner's page must 
 with no picture of the pack asked for,
 and the next page must ask for the file again and show its plate.
 With the request for the credits failing only once the page is shown,
-the page must first have the plate's place without a credit and then give it up:
+a page that ends with its plate must first have the plate's place without a credit and then give it up:
 at 1280px the sheet goes from three columns to two and the card and the text beside it grow wider,
 and on a phone everything above the plate stays where it was.
 That move is in sight, and the test pins it as what the page does today: the place cannot be kept for a credit that never comes.
+Its page is looked up and not named, because more birds get the part about the bird with every batch: the first card of the card data that has a plate and no such part.
+When no such card is left the test fails and says so.
 Nothing may move when the credit arrives late.
 At 390,
 900,
