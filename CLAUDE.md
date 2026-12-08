@@ -3302,7 +3302,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (392 of the 509; see "The larger picture" under "The historical plates"):
+    where the plate has one (391 of the 509; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -5636,7 +5636,7 @@ One more asset pack, `plates`: "Historical plates", the last option of the publi
 14.6 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 509 of the 747 bird and hummingbird cards (68.1%).
-392 of the 509 plates have a larger picture for a card's page as well,
+391 of the 509 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
 31.6 MB,
 which no list names and only that page asks for ("The larger picture" below).
@@ -6170,11 +6170,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  392 of the 509 plates have a larger picture: 392 from the scan's own pixels and none enlarged by an upscaler.
-  117 keep the card's picture:
+  391 of the 509 plates have a larger picture: 391 from the scan's own pixels and none enlarged by an upscaler.
+  118 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
-  and 102 that were edited after the cut and have no larger picture of their edit.
+  and 103 that were edited after the cut and have no larger picture of their edit.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
   Together they are 31.6 MB, 81 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
@@ -6204,7 +6204,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    38 of the 140 plates that were edited after the cut have the larger picture of their edit.
+    37 of the 140 plates that were edited after the cut have the larger picture of their edit.
     7 have a scan that gives none worth its file.
     **Each of the other 133 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
@@ -6217,8 +6217,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     by a reader who had not made it (a fresh run of a language model that was given the pictures and the questions and nothing else).
     One with a fault that shows on white at that size is not in the pack,
     also where the card's picture has the same fault smaller:
-    the look kept 95 out,
+    the look kept 96 out,
     and their pages draw the card's picture on every screen.
+    A piece of the scene,
+    or what is left of a part of the bird that the cut took for paper,
+    that stands free on white beside what shows of the bird is such a fault,
+    also in a picture that every look passed.
     `test/plates-large.test.mjs` names them and fails on a larger picture of one of them, so such a picture comes back only with a new look.
     **A new edit, or a changed one, gets its larger picture made, looked at and pinned again** (`plate_style.py large --pin`), or taken out (`--take-out`).
   - **It is written at the WebP quality of its kind** (`quality()` in `cut-plate.py`),

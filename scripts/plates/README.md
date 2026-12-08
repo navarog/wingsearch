@@ -1300,11 +1300,11 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-392 of the 509 plates have a larger picture: 392 from the scan's own pixels and none
-enlarged by an upscaler. 117 keep the card's picture: 9 because the scan has hardly more of the
+391 of the 509 plates have a larger picture: 391 from the scan's own pixels and none
+enlarged by an upscaler. 118 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
-and 102 that were edited after the cut and have no larger picture of their edit
-(38 of the 140 plates that were edited after the cut have the larger picture of their edit: "An
+and 103 that were edited after the cut and have no larger picture of their edit
+(37 of the 140 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
@@ -1358,19 +1358,26 @@ between two masks and at every foot. The reader said of each whether the bird is
 there is a rim of the scene that was taken away, a step or a straight line along a mask, a
 see-through crack, paper of the scan left in a gap, or anything else the card's picture does not
 show. A picture with a fault that shows on white at that size is not in the pack, also where the
-card's picture has the same fault smaller, which is the usual case: the look kept 95 out (cards 2,
+card's picture has the same fault smaller, which is the usual case: the look kept 96 out (cards 2,
 4, 12, 14, 30, 33, 34, 40, 47, 49, 64, 77, 79, 81, 83, 89, 92, 93, 96, 132, 136, 141, 144, 146, 148,
 161, 167, 172, 173, 179, 188, 192, 194, 199, 201, 203, 205, 206, 239, 242, 245, 248, 255, 271, 277,
-282, 292, 308, 334, 337, 347, 348, 359, 369, 371, 373, 380, 383, 393, 413, 418, 422, 425, 426, 428,
+282, 292, 308, 334, 337, 347, 348, 357, 359, 369, 371, 373, 380, 383, 393, 413, 418, 422, 425, 426, 428,
 434, 444, 453, 463, 466, 471, 473, 487, 488, 497, 507, 539, 546, 551, 553, 564, 567, 580, 582, 592,
 599, 615, 634, 642, 667, 675, 681, 2010, 2015 and 2036). Their pages draw the card's picture on
 every screen, as they did. No mask, no operation and no prompt was changed for a larger picture.
 `test/plates-large.test.mjs` names those plates and fails on a larger picture of one of them: such a
 picture comes back only by a change of that list, which is to say with a new look, after its edit
 was mended. A pass that its reader doubted was looked at once more by a second such reader, and a
-finding by either kept the picture out. Two of the 95 passed both looks and are out all the same
-(cards 144 and 434): the second reader named a loose piece of the scene, or of a part of the bird
-that the cut took for paper, plain to see on white, and left the call open.
+finding by either kept the picture out. Three of the 96 passed both looks and are out all the same
+(cards 144, 357 and 434): a look named a piece of the scene, or what is left of a part of the bird
+that the cut took for paper, that stands free on white beside what shows of the bird (under the
+Wrybill's tail, a row of cream dashes where the white of the tail's edge and of the underside is
+see-through). It is no ground to keep such a picture that the card's picture has the same piece
+smaller, or that the piece is the bird's own. In the larger pictures that are in the pack, what
+stands free on white is the plate's own drawing of a perch or of a scene that the edit kept (the
+petals round the Shining Sunbeam's flower, the needles of the Pine Grosbeak's pine, the twigs behind
+the Coal Tit), or lies inside the bird, with the bird on every side of it (the lines of the Black
+Swan's white wing feathers).
 
 A plate has a larger picture only where it is worth a second file: where it is at least a quarter
 wider (`WORTH`, 1.25) than the bird is in the card's picture.
@@ -1378,8 +1385,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (fifteen
-plates came later, one hundred and seventeen were edited and lost theirs, thirty-eight edited plates
-have the larger picture of their edit, and the pack has 392). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, thirty-seven edited plates
+have the larger picture of their edit, and the pack has 391). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -1409,13 +1416,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the fifteen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the thirty-eight larger
+pictures of the one hundred and seventeen that were edited after the cut, and with the thirty-seven larger
 pictures of edited plates, the pack's larger pictures are 31.6 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 81 kB, so the pack has room for one hundred and three more.
+**When the 40 MB are full.** A larger picture is about 81 kB, so the pack has room for one hundred and four more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
