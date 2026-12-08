@@ -5866,9 +5866,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the list of plates that are held back;
   the import reads that list and nothing else of the file,
   the test holds the records to the rest.
-  One corrected credit is of a file that was found by the bird's name:
-  the Boat-Billed Heron's page (card 615) lists six people of its book in its Author field and the plate itself prints who drew it,
-  so the credit names that one.
+  Two corrected credits are of files that were found by the bird's name.
+  The Boat-Billed Heron's page (card 615) lists six people of its book in its Author field and the plate itself prints who drew it, so the credit names that one.
+  The Southern Rough-Winged Swallow's page (card 681) names the author of its book, Richard Bowdler Sharpe, and nobody else, and links the volume at the Internet Archive.
+  The Archive's page of that volume says "Plates illustrated by C.W. Wyatt" and gives his life dates,
+  and the text of the volume's scan has his initials before "del" at the plate's caption,
+  as a machine read them.
+  So the credit names Claude W. Wyatt, and the ground counts him and Sharpe, who died last and is named in the ground's line.
+  Nobody has looked at the leaf itself.
   23 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive;
@@ -6279,7 +6284,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and those of the files found after these 20,
   16 in all,
   on 7 December),
-  the leaves and records of the books at the Internet Archive from 4 to 6 December,
+  the leaves and records of the books at the Internet Archive from 4 to 8 December,
+  the last two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
@@ -6490,6 +6496,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   who is not counted;
   it reads only what a record quotes,
   so a page that names an illustrator in words no record quotes is still for a reader to find.
+  The Southern Rough-Winged Swallow's page (card 681) was one: who drew its plate was read at the Internet Archive, in the pages of the book the file page links.
   `evidence.names` says how the names are accounted for:
   `one` (the source names one artist),
   `linked` (its page links every name to life dates, kept in `pageSays.people`),

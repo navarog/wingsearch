@@ -531,6 +531,9 @@ const PLAIN_ADDRESS = /^https:\/\/[^\s?#]+$/
 const ARCHIVE_MACHINE = /^(?:ia|dn)\d+\.(?:us|ca)\./
 const LEAF_PICTURE = /^https:\/\/[\w.-]+\.archive\.org\/BookReader\/BookReaderImages\.php\?id=[\w.-]+&[^\s#]+$/
 const WIKISPECIES_PAGE = /^https:\/\/species\.wikimedia\.org\/wiki\/[^\s?#]+$/
+// The Internet Archive's own page of a book, at the address under which the file page of a scan at Wikimedia Commons
+// links the book (the Archive answers it with its page of the item), and the text of the book's scan as that page links it.
+const BOOK_PAGE = /^https:\/\/archive\.org\/stream\/([\w.-]+)(?:\/\1_djvu\.txt)?$/
 
 /** What is wrong with a fetch table, held against the records and the hand review; nothing for a table that is whole. */
 function tableProblems(rows, records, review) {
@@ -685,11 +688,12 @@ test('what a credit shows is in the words its record quotes', () => {
     for (const [id, plate] of Object.entries(everything)) {
         for (const entry of Object.values(plate.read).flat()) {
             assert.ok(entry.words?.trim(), `${id}: a quote without words`)
-            // Another fetched page: one of Wikimedia Commons, the text of the scan of a book at the Internet Archive, or
-            // the page that Wikispecies has for a species (which the test of the fetch table holds to a bird's name).
+            // Another fetched page: one of Wikimedia Commons, the text of the scan of a book at the Internet Archive, the
+            // Archive's own page of a book with the text of its scan as that page links it (BOOK_PAGE), or the page that
+            // Wikispecies has for a species (which the test of the fetch table holds to a bird's name).
             assert.ok(entry.in === undefined || /^https:\/\/commons\.wikimedia\.org\/wiki\/[^?#]+$/.test(entry.in)
                 || /^https:\/\/(?:ia|dn)\d+\.(?:us|ca)\.archive\.org\/\d+\/items\/([\w.-]+)\/\1_[\w.]+$/.test(entry.in)
-                || WIKISPECIES_PAGE.test(entry.in), `${id}: ${entry.in}`)
+                || BOOK_PAGE.test(entry.in) || WIKISPECIES_PAGE.test(entry.in), `${id}: ${entry.in}`)
             // Words printed on the plate itself are read on its picture, so they name no page.
             assert.ok(entry.on === undefined || (entry.on === 'plate' && entry.in === undefined), `${id}: "on"`)
         }
