@@ -746,6 +746,65 @@ test.describe('"English original"', () => {
     await expect(box).toBeHidden()
   })
 
+  test('a bird\'s page: a mouse on its way from the mark to a box that stands under the ruling\'s open English text arrives in it', async ({
+    page, isMobile,
+  }) => {
+    test.skip(isMobile, 'a mouse')
+    const { of } = await originals(page, 'a bird\'s page')
+    await goesOn(page)
+    const { ruling, button, english, note } = of(0)
+    const mark = note.locator('button.mark')
+    const box = note.locator('.box')
+    await button.click()
+    await expect(english).toBeVisible()
+    // The ruling at the bar: the window has no room over it, so the box stands under the English text.
+    expect(await putUnderTheTop(ruling, 60), 'the mark is in sight').toBe(true)
+    const over = async () => {
+      const at = await mark.boundingBox()
+      const from = [at.x + at.width / 2, at.y + at.height / 2] as const
+      await page.mouse.move(2, 400)
+      await page.mouse.move(...from, { steps: 3 })
+      await expect(box).toBeVisible()
+      return from
+    }
+    let from = await over()
+    const at = await box.boundingBox()
+    // The nearest place of the box's first line.
+    const to = [Math.min(Math.max(from[0], at.x + 12), at.x + at.width - 12), at.y + 14] as const
+    const far = Math.hypot(to[0] - from[0], to[1] - from[1])
+    expect(far, 'the box stands away from its mark, under the open English text').toBeGreaterThan(150)
+    // The page's clock is the test's, so that the page has the time the test says and no other,
+    // however busy the machine is. The mouse is seen 50px further every 200 ms: 250px a second.
+    await page.clock.install({ time: new Date(Date.UTC(2026, 0, 1, 8)) })
+    await page.clock.pauseAt(new Date(Date.UTC(2026, 0, 1, 9)))
+    const steps = Math.floor(far / 50)
+    expect(steps, 'the way is longer than the moment a box waits for the mouse').toBeGreaterThanOrEqual(3)
+    for (let step = 1; step <= steps; step++) {
+      await page.mouse.move(from[0] + (to[0] - from[0]) * step * 50 / far, from[1] + (to[1] - from[1]) * step * 50 / far)
+      await page.clock.runFor(200)
+      await expect(box, `the box after ${step * 50}px of the way and ${step * 200} ms`).toBeVisible()
+    }
+    await page.mouse.move(...to)
+    await page.clock.runFor(1000)
+    await expect(box, 'the box with the mouse in it').toBeVisible()
+    expect(await takesPress(box.getByRole('button', { name: SUGGEST })), 'the box\'s button to the form').toBe(true)
+    // Out of the box and away from it: the box goes when its moment is over.
+    await page.mouse.move(to[0], at.y + at.height + 60)
+    await page.clock.runFor(250)
+    await expect(box).toBeVisible()
+    await page.clock.runFor(60)
+    await expect(box).toBeHidden()
+    // A mouse that sets out for the box and rests on its way is not waited for.
+    await page.clock.resume()
+    from = await over()
+    await page.clock.pauseAt(new Date(Date.UTC(2026, 0, 1, 10)))
+    await page.mouse.move(from[0] + (to[0] - from[0]) * 50 / far, from[1] + (to[1] - from[1]) * 50 / far)
+    await page.clock.runFor(250)
+    await expect(box).toBeVisible()
+    await page.clock.runFor(60)
+    await expect(box).toBeHidden()
+  })
+
   // Where a ruling's column is narrow its last line is short, and the mark stands near the column's start.
   for (const [width, height] of [[1000, 800], [768, 1024]]) {
     test.describe(`at ${width}x${height}`, () => {

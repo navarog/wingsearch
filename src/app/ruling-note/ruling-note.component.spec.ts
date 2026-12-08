@@ -563,6 +563,69 @@ describe('RulingNoteComponent', () => {
       expect(open()).toBe(true)
     }))
 
+    // The mouse at a place of the window: where it leaves the note, and where it is seen on its way.
+    const mouse = (type: string, x: number, y: number, on: EventTarget = host()) =>
+      on.dispatchEvent(new PointerEvent(type, { pointerType: 'mouse', clientX: x, clientY: y, bubbles: type === 'pointermove' }))
+
+    it('gives the mouse its moment again for as long as it comes nearer to the box, and no longer', fakeAsync(() => {
+      show(LINKED)
+      pointer('pointerenter', 'mouse')
+      expect(open()).toBe(true)
+      // A box that stands away from where the mouse leaves the note: 400px under the box's foot.
+      const at = box().getBoundingClientRect()
+      const x = at.left + 10
+      const from = at.bottom + 400
+      mouse('pointerleave', x, from)
+      // On its way to the box, seen each time before the moment is over.
+      for (let step = 1; step <= 4; step++) {
+        tick(LEAVE_DELAY - 20)
+        mouse('pointermove', x, from - 80 * step, document.body)
+        expect(open()).withContext(`after ${step} steps towards the box`).toBe(true)
+      }
+      // It turns away: the moment that was running runs out.
+      tick(LEAVE_DELAY - 20)
+      mouse('pointermove', x, from - 80 * 4 + 40, document.body)
+      expect(open()).toBe(true)
+      tick(20)
+      expect(open()).toBe(false)
+    }))
+
+    it('does not wait for a mouse that rests on its way, or for a finger that moves', fakeAsync(() => {
+      show(LINKED)
+      pointer('pointerenter', 'mouse')
+      const at = box().getBoundingClientRect()
+      const x = at.left + 10
+      const from = at.bottom + 400
+      mouse('pointerleave', x, from)
+      tick(LEAVE_DELAY - 20)
+      mouse('pointermove', x, from - 80, document.body)
+      // The same place again, and a finger that comes nearer: neither is the mouse on its way.
+      tick(LEAVE_DELAY - 20)
+      mouse('pointermove', x, from - 80, document.body)
+      document.body.dispatchEvent(new PointerEvent('pointermove', { pointerType: 'touch', clientX: x, clientY: from - 200, bubbles: true }))
+      expect(open()).toBe(true)
+      tick(20)
+      expect(open()).toBe(false)
+    }))
+
+    it('stays for a mouse that arrives in the box after such a way', fakeAsync(() => {
+      show(LINKED)
+      pointer('pointerenter', 'mouse')
+      const at = box().getBoundingClientRect()
+      const x = at.left + 10
+      const from = at.bottom + 400
+      mouse('pointerleave', x, from)
+      for (let step = 1; step <= 5; step++) {
+        tick(LEAVE_DELAY - 20)
+        mouse('pointermove', x, from - 80 * step, document.body)
+      }
+      expect(open()).withContext('the box is still there for the mouse to arrive in').toBe(true)
+      // In the box, which is a part of the note: the note hears the mouse come in.
+      pointer('pointerenter', 'mouse')
+      tick(LEAVE_DELAY * 3)
+      expect(open()).toBe(true)
+    }))
+
     it('is not opened by a finger that only touches down: the press that follows opens it', () => {
       show(LINKED)
       pointer('pointerenter', 'touch')

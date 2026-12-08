@@ -1,6 +1,9 @@
 import { signal } from '@angular/core'
 
-/** How long a box stays once the mouse has left its note, so that the mouse can cross to the box. */
+/**
+ * How long a box stays once the mouse has left its note, so that the mouse can cross to the box.
+ * It is counted again for as long as the mouse comes nearer to the box.
+ */
 export const LEAVE_DELAY = 300
 /** The room kept between a box and the edge of the window, and between a box and its mark. */
 export const EDGE = 8
@@ -60,7 +63,10 @@ export interface NoteParts {
  * The box shows on the mouse over the note, on the keyboard's focus and on a press. Only a mouse
  * hovers: a finger's press reports a pointer too, and the click that follows opens the box. A press
  * pins the box until the next press or a press anywhere else; the mouse and the focus only show it,
- * and the mouse has `LEAVE_DELAY` to cross to the box.
+ * and the mouse has `LEAVE_DELAY` to cross to the box. A box can stand away from its mark (under a
+ * ruling whose English text is open), and the mouse is then on its way for longer than that: the
+ * time is counted again whenever the mouse has come nearer to the box, and runs out when the mouse
+ * rests or turns away.
  *
  * The box is a `popover`, so the browser draws it over everything else, in the window's own
  * coordinates: a note stands in columns and in pages that scroll and cut off what reaches out of
@@ -87,6 +93,18 @@ export class NoteBox {
   /** A press keeps the box until the next press; the mouse and the focus only show it. */
   private pinned = false
   private leaving: ReturnType<typeof setTimeout> | null = null
+  /** How near the mouse has come to the box since it left the note. */
+  private nearest = 0
+  /** The mouse on its way, heard on the document while the box waits for it. */
+  private readonly nearing = (event: PointerEvent) => {
+    if (event.pointerType !== 'mouse') return
+    const far = this.farFromBox(event)
+    // Nearer by a pixel at least: a hand that rests is not on its way.
+    if (far > this.nearest - 1) return
+    this.nearest = far
+    if (this.leaving !== null) clearTimeout(this.leaving)
+    this.leaving = setTimeout(() => this.hide(), LEAVE_DELAY)
+  }
   /** While Escape hands the focus back to the mark. */
   private returning = false
   private frame = 0
@@ -148,6 +166,8 @@ export class NoteBox {
     if (event.pointerType !== 'mouse' || this.pinned || this.holdsFocus()) return
     this.stay()
     this.leaving = setTimeout(() => this.hide(), LEAVE_DELAY)
+    this.nearest = this.farFromBox(event)
+    document.addEventListener('pointermove', this.nearing, { passive: true })
   }
 
   /** `focusin` on the note. */
@@ -217,6 +237,16 @@ export class NoteBox {
   private stay() {
     if (this.leaving !== null) clearTimeout(this.leaving)
     this.leaving = null
+    document.removeEventListener('pointermove', this.nearing)
+  }
+
+  /** How far the mouse is from the box, in pixels of the window: 0 inside it. */
+  private farFromBox(event: PointerEvent): number {
+    const box = this.parts.box().getBoundingClientRect()
+    return Math.hypot(
+      Math.max(box.left - event.clientX, 0, event.clientX - box.right),
+      Math.max(box.top - event.clientY, 0, event.clientY - box.bottom),
+    )
   }
 
   /** `asked`: by a press or by the keyboard, for which the page may be moved; the mouse over the note moves nothing. */

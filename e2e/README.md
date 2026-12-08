@@ -2020,6 +2020,14 @@ On the rules question page a mouse goes from the mark to "English original" step
 the button stands where a box hung under the mark would lie,
 is free under the mouse,
 and its press opens the English text.
+On a bird's page a ruling with its English text open is put at the bar, where its note's box stands under that text, away from the mark.
+A mouse that opened the box sets out from the mark for it,
+50px further every 200 ms:
+the box is there at every step and when the mouse arrives,
+its button to the form takes a press,
+and the box goes 300 ms after the mouse has left it and turned away.
+A mouse that rests on that way is not waited for.
+The page's clock is the test's for this, so that the page has the time the test says however busy the machine is.
 A card's page has a bar that stays at its top, with the cross that leaves the card, and a note's box is drawn over everything.
 At 320x568,
 360x740,

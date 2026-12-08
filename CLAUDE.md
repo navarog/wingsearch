@@ -198,6 +198,7 @@ and the list's panel drawn before the file is there and drawn again when it is.
 what it says of a ruling by its record and by its source,
 its name for a screen reader,
 when it shows,
+how long it waits for a mouse that is on its way to the box,
 what another ruling in its place does,
 what Escape does,
 with the focus in the note and elsewhere,
@@ -1173,6 +1174,9 @@ the open note lying over none of its ruling and "English original" taking a pres
 with the English text closed and open,
 at three sizes of the window and on a phone,
 a mouse that crosses the mark on its way to "English original" on the rules question page,
+a mouse on its way from the mark to a box that stands under a ruling's open English text,
+which arrives in the box,
+and one that rests on that way,
 the open note of a bird's page keeping off the page's bar at six sizes of the window from 320 to 1280px wide,
 with the cross leaving the card while the note is open,
 the open note of a ruling whose English text is open leaving "English original" its press near the bar at the same six sizes,
@@ -2443,6 +2447,11 @@ So every ruling, in every place the site shows one, has a small mark after its s
 - **It shows on the mouse over it, on the keyboard's focus and on a press.**
   Only a mouse hovers: a finger's press reports a pointer too, and the click that follows opens the box.
   A press pins the box until the next press or a press anywhere else; the mouse and the focus only show it, and the mouse has `LEAVE_DELAY` (300 ms) to cross to the link.
+  **The 300 ms are counted again whenever the mouse has come nearer to the box**, and run out when it rests or turns away.
+  The box of a translated ruling's note can stand away from its mark,
+  under the ruling's open English text:
+  it stood 199 to 440px away on a bird's page at 1280x800,
+  and closed before a mouse at 400px a second had crossed to it.
   **Escape closes the open box and stops there** (`stopPropagation`),
   because the dialog or the page behind closes on the same key;
   with the box closed the note listens for no key,
