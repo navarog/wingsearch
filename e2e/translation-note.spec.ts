@@ -25,7 +25,7 @@ const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 const FILE = JSON.parse(german().de)
 const ENGLISH: { [id: number]: { [text: string]: string } } = Object.fromEntries(
   ['master.json', 'hummingbirds.json', 'bonus.json'].flatMap(file => JSON.parse(readFileSync(join(SITE, 'assets', 'data', file), 'utf8')))
-    .map((card: { id: number }) => [card.id, card]))
+    .map((card: { id: number }) => [card.id, card as unknown as { [text: string]: string }]))
 // The ids of the form's fields, from the form itself: a press may fill in those and nothing else.
 const FORM_IDS = [...readFileSync(join('.github', 'ISSUE_TEMPLATE', 'translation.yml'), 'utf8').matchAll(/^\s+id: "?([a-z-]+)"?\s*$/gm)]
   .map(found => found[1])
