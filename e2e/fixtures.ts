@@ -39,9 +39,9 @@ const fetched = (url: string) => /^(https?|wss?):/.test(url)
  * `page` here is the stock page plus a guard that fails the test, after it has run, on any of:
  * an uncaught exception; a console error from the site's own code; a request for one of the
  * site's own files that failed or came back 4xx/5xx; a request to an analytics host that
- * was not blocked; a request to any other host at all. Before any of those it fails on a file that the
- * tests' own server did not answer for when a handler of the test asked it (own-server.ts): that is no
- * fault of the site's, and what else went wrong may have come of it.
+ * was not blocked; a request to any other host at all. Before it looks at what went wrong in the page it
+ * fails on a file that the tests' own server did not answer for when a handler of the test asked it
+ * (own-server.ts): that is no fault of the site's, and what went wrong in the page may have come of it.
  *
  * The site serves everything it shows, its fonts included. The requests that may leave it are
  * the analytics tag's after a visitor accepts, and, from the published site alone, the count
@@ -98,9 +98,9 @@ export const test = base.extend<{ guard: SiteGuard }>({
 
     await use(guard)
 
-    ownServerAnswered(testInfo)
     expect(leaked, 'requests to another host that were not blocked').toEqual([])
     expect(otherHosts, 'requests to a host that is neither the site nor Google Analytics (the counter\'s host among them)').toEqual([])
+    ownServerAnswered(testInfo)
     expect(problems, 'errors while the page was open').toEqual([])
   }, { auto: true }],
 })

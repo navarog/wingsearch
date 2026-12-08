@@ -8,7 +8,8 @@ import { APIResponse, Route, TestInfo, test } from '@playwright/test'
 // Every such handler asks through `fromOwnServer`. When the server does not answer, the page is told that its
 // request failed, as a browser is told by a server that hangs up, the file and the error's words are written
 // down for the test that is running, and that test fails at its end (the guard of fixtures.ts asks
-// `ownServerAnswered`) with one sentence that names the file. Nothing is asked a second time.
+// `ownServerAnswered`, before it looks at what went wrong in the page) with one sentence that names the file.
+// Nothing is asked a second time.
 // README.md, "When the tests' own server does not answer", has what was measured.
 
 type Asked = Parameters<Route['fetch']>[0]
@@ -48,7 +49,8 @@ export async function fromOwnServer(route: Route, asked?: Asked): Promise<APIRes
     const files = unanswered.get(asking) ?? []
     unanswered.set(asking, files)
     files.push(`${asked?.url ?? route.request().url()} (${error.message.split('\n')[0]})`)
-    await route.abort('failed')
+    // A page that is gone by now is told nothing: what was written down fails the test all the same.
+    await route.abort('failed').catch(() => {})
     return null
   }
 }

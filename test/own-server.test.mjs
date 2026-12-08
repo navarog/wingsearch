@@ -75,6 +75,6 @@ test('no handler of the browser tests asks the server with route.fetch itself', 
   assert.deepEqual(found, [], 'a handler asks the tests\' own server through fromOwnServer of e2e/own-server.ts, '
     + 'which fails the test with one sentence when the server does not answer: `const response = await fromOwnServer(route); if (!response) return`')
   assert.match(readFileSync(join(root, 'e2e', HELPER), 'utf8'), /await route\.fetch\(asked\)/, 'the helper is where the server is asked')
-  assert.match(readFileSync(join(root, 'e2e', 'fixtures.ts'), 'utf8'), /await use\(guard\)\n\n {4}ownServerAnswered\(testInfo\)\n/,
-    'the guard of every test asks, before anything else at the test\'s end, whether the server answered')
+  assert.match(readFileSync(join(root, 'e2e', 'fixtures.ts'), 'utf8'), /\n {4}ownServerAnswered\(testInfo\)\n {4}expect\(problems, /,
+    'the guard of every test asks at the test\'s end whether the server answered, before it looks at what went wrong in the page')
 })
