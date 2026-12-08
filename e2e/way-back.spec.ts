@@ -64,8 +64,9 @@ const BESIDE: [string, Leave] = ['a click beside the sheet', async page => {
   // A dialog opens at four fifths of its size and grows for 150 ms. Until it has, the sheet's edge
   // is further in than it will be, and a click halfway to it lands on the sheet.
   await expect(page.locator('.mat-mdc-dialog-surface')).toHaveCSS('transform', 'none')
+  // The page of a bird with a plate has a wider sheet, and the room beside it is then the page's own margin, 24px.
   const paper = await sheet(page).boundingBox()
-  expect(paper.x, 'the room beside the sheet').toBeGreaterThan(40)
+  expect(paper.x, 'the room beside the sheet').toBeGreaterThan(20)
   await page.mouse.click(paper.x / 2, 400)
 }]
 const waysOfAPage = (isMobile: boolean) => isMobile ? WAYS : [...WAYS, BESIDE]

@@ -72,8 +72,9 @@ const answer = (plates: PagePlates, id: number) =>
 describe('the plate of a card\'s page', () => {
   let http: HttpTestingController
 
-  // The plate is shown to a visitor who has chosen the plates for the cards, so that is the choice here.
-  const configure = (pack?: PlatePack, assetPack = 'plates') => {
+  // The plate is shown to every visitor, whatever they chose for the cards, so the choice here is
+  // the one of a visitor who chose nothing. The store is there for the words alone.
+  const configure = (pack?: PlatePack, assetPack = 'silhouette') => {
     TestBed.configureTestingModule({
       declarations: [PagePlateComponent, ...WORDS],
       providers: [
@@ -152,24 +153,42 @@ describe('the plate of a card\'s page', () => {
       expect((await online).credit.artist).toBe('A. Painter')
     })
 
-    // This used to say the opposite: a plate for every visitor, whatever pictures they had chosen.
-    // The plates are a choice of the "Bird display" list, and a visitor who has not made it is shown
-    // none and asks the server for nothing of the pack.
-    it('answers none, and asks for nothing, unless the visitor has chosen the plates for the cards', async () => {
+    // The plate of a card's page is not a matter of the "Bird display" list, which says how the cards
+    // are painted. For a time it was: only a visitor who had chosen the plates there was shown one.
+    it('answers with the plate whatever the visitor has chosen for the cards, and asks for the credits once', async () => {
       configure(STAND_IN, 'silhouette')
       const plates = TestBed.inject(PagePlates)
       const store = TestBed.inject(MockStore)
 
-      for (const assetPack of ['silhouette', 'robbie', undefined]) {
+      const first = answer(plates, 2)
+      http.expectOne('stand-in/plates.json').flush(CREDITS)
+      expect(await first).toEqual({ picture: 'assets/cards/birds/2.webp', credit: CREDITS.plates[2] })
+
+      for (const assetPack of ['robbie', 'plates', 'a pack the site no longer has', undefined, 'silhouette']) {
         store.setState({ app: { translatedContent: {}, assetPack } })
-        expect(await firstValueFrom(plates.plateOf(2))).withContext(String(assetPack)).toBeNull()
+        expect(await answer(plates, 2)).withContext(String(assetPack))
+          .toEqual({ picture: 'assets/cards/birds/2.webp', credit: CREDITS.plates[2] })
         http.expectNone('stand-in/plates.json')
       }
+    })
 
-      store.setState({ app: { translatedContent: {}, assetPack: 'plates' } })
-      const plate = answer(plates, 2)
+    // A page that is open while the choice changes keeps its plate: one place, then one credit, and nothing after.
+    it('says nothing new to an open page when the choice changes', () => {
+      configure(STAND_IN, 'silhouette')
+      const store = TestBed.inject(MockStore)
+      const seen: unknown[] = []
+      const page = TestBed.inject(PagePlates).plateOf(2).subscribe(plate => seen.push(plate))
       http.expectOne('stand-in/plates.json').flush(CREDITS)
-      expect((await plate)?.picture).toBe('assets/cards/birds/2.webp')
+
+      for (const assetPack of ['plates', 'robbie', 'silhouette'])
+        store.setState({ app: { translatedContent: {}, assetPack } })
+
+      expect(seen).toEqual([
+        { picture: 'assets/cards/birds/2.webp', credit: null },
+        { picture: 'assets/cards/birds/2.webp', credit: CREDITS.plates[2] },
+      ])
+      http.expectNone('stand-in/plates.json')
+      page.unsubscribe()
     })
 
     it('writes the credit as artist, work and year, leaving out what is not known', () => {

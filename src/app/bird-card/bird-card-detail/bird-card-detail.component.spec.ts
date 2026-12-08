@@ -22,6 +22,7 @@ import { ANSWER_WITHIN, CommunityArtService } from '../../fan-art/community-art.
 import { COMMUNITY_ART, CommunityArt } from '../../fan-art/fan-art'
 import { FanArtComponent } from '../../fan-art/fan-art.component'
 import { partFaults } from '../../fan-art/part-rule'
+import { hasPlate } from '../../store/asset-packs'
 import { fanArtBeakDiffers } from '../../store/fan-art'
 import { initialState } from '../../store/app.reducer'
 import { BirdCard } from '../../store/app.interfaces'
@@ -208,11 +209,13 @@ describe('BirdCardDetailComponent', () => {
     const parts = (el: HTMLElement) => Array.from(el.querySelector('.sheet').children)
       .map(part => part.tagName.startsWith('APP-') ? part.tagName.toLowerCase() : part.className.split(' ')[0])
 
-    it('has the card, the name, the appendix entry, the rulings and the fan art, in that order', () => {
+    it('has the card, the name, the appendix entry, the rulings, the fan art and the bird\'s plate, in that order', () => {
       const el = open(byName('Acorn Woodpecker'))
 
       // The bonus cards come from the store, which has none here; the bar stands above the sheet.
-      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art'])
+      // The plate is the site's own: the pack has one of this bird, and the page shows it whatever
+      // is chosen for the cards (here nothing is), after everything the card says.
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate'])
       expect(el.querySelector('.card-page > app-card-page-bar')).not.toBeNull()
       expect(el.querySelector('.rail .card-wrapper > .card-content > app-bird-card')).not.toBeNull()
       expect(el.querySelector('.rail .card-wrapper > .card-content + app-species-links')).not.toBeNull()
@@ -343,7 +346,8 @@ describe('BirdCardDetailComponent', () => {
       expect(woodstar.CardType).toBe('Hummingbird')
       const el = open(woodstar)
 
-      expect(parts(el)).toEqual(['rail', 'head', 'app-fan-art'])
+      // The site has a plate of this hummingbird, which is the page's last part.
+      expect(parts(el)).toEqual(['rail', 'head', 'app-fan-art', 'app-page-plate'])
       expect(el.querySelector('.card-content > app-hummingbird-card')).not.toBeNull()
       expect(el.querySelector('app-bird-card')).toBeNull()
       expect(el.querySelector('app-card-tiles')).toBeNull()
@@ -1173,72 +1177,89 @@ describe('BirdCardDetailComponent', () => {
       2000: { artist: 'B. Engraver', year: 'c. 1800', source: 'Wikimedia Commons', page: `${SCAN}_2.jpg`, ground: 'before-1870' },
     } }
 
+    // The pack the site ships, and a bird it has no plate for.
     it('is left out where the site has none, and nothing is asked for', () => {
-      const el = open(byName('Acorn Woodpecker'))
+      const booby = byName('Abbott\'s Booby')
+      expect(hasPlate(booby.id)).toBeFalse()
+      const el = open(booby)
 
       expect(el.querySelector('app-page-plate')).toBeNull()
       expect(el.querySelector('.card-page').classList).not.toContain('with-plate')
-      http.expectNone(request => /plates/.test(request.url))
+      http.expectNone(request => /plates|plate-boxes/.test(request.url))
     })
 
-    it('stands at the end of the sheet with its credit for a visitor who chose the plates, for a bird and for a hummingbird card', () => {
-      TestBed.resetTestingModule()
-      configure(STAND_IN, 'plates')
+    // The pack the site ships, a bird it has a plate for, and a visitor who chose nothing: the
+    // cards are painted with silhouettes, and the page has the plate's place and asks for its credit.
+    it('is on the page of a bird the site has a plate for, for a visitor who chose nothing as "Bird display"', () => {
+      const woodpecker = byName('Acorn Woodpecker')
+      expect(hasPlate(woodpecker.id)).toBeTrue()
+      const el = open(woodpecker)
 
-      for (const name of ['Acorn Woodpecker', 'Amethyst Woodstar']) {
-        const el = open(byName(name))
-        const part = () => fixture.debugElement.query(node => node.name === 'app-page-plate')
-        // The sheet has the plate's column from the first moment, before the credits are here, so
-        // that nothing moves when they arrive. The file is fetched once: the second card has its credit at once.
-        expect(el.querySelector('.card-page').classList).withContext(name).toContain('with-plate')
-        if (name === 'Acorn Woodpecker')
-          expect(part().properties['plate']).toEqual({ picture: `assets/cards/birds/${byName(name).id}.webp`, credit: null })
+      expect(el.querySelector('.sheet > app-page-plate')).not.toBeNull()
+      expect(el.querySelector('.card-page').classList).toContain('with-plate')
+      http.expectOne('assets/data/plates.json')
+      http.expectOne('assets/data/plate-boxes.json')
+    })
 
-        http.match('stand-in/plates.json').forEach(request => request.flush(CREDITS))
-        fixture.detectChanges()
+    // The choice of "Bird display" is about the cards. The plate stands on the page beside the card
+    // for every visitor: one who chose nothing, one who chose another pack, one who chose the plates
+    // and one whose stored choice is a pack the site no longer has.
+    it('stands at the end of the sheet with its credit whatever the visitor chose for the cards, '
+      + 'for a bird and for a hummingbird card', () => {
+      for (const assetPack of ['silhouette', 'robbie', 'plates', 'a pack the site no longer has']) {
+        TestBed.resetTestingModule()
+        configure(STAND_IN, assetPack)
 
-        const plate = el.querySelector('.sheet > app-page-plate:last-child')
-        expect(plate).withContext(name).not.toBeNull()
-        expect(el.querySelector('.card-page').classList).toContain('with-plate')
-        expect(part().properties['plate']).toEqual({
-          picture: `assets/cards/birds/${byName(name).id}.webp`, credit: CREDITS.plates[byName(name).id],
-        })
-        // A bird card prints a beak, which the plate may not share; a hummingbird card prints none.
-        expect(part().properties['beakNote']).withContext(name).toBe(name === 'Acorn Woodpecker')
+        for (const name of ['Acorn Woodpecker', 'Amethyst Woodstar']) {
+          const el = open(byName(name))
+          const part = () => fixture.debugElement.query(node => node.name === 'app-page-plate')
+          const of = `${name}, ${assetPack}`
+          // The sheet has the plate's column from the first moment, before the credits are here, so
+          // that nothing moves when they arrive. The file is fetched once: the second card has its credit at once.
+          expect(el.querySelector('.card-page').classList).withContext(of).toContain('with-plate')
+          if (name === 'Acorn Woodpecker')
+            expect(part().properties['plate']).withContext(of)
+              .toEqual({ picture: `assets/cards/birds/${byName(name).id}.webp`, credit: null })
+
+          http.match('stand-in/plates.json').forEach(request => request.flush(CREDITS))
+          fixture.detectChanges()
+
+          const plate = el.querySelector('.sheet > app-page-plate:last-child')
+          expect(plate).withContext(of).not.toBeNull()
+          expect(el.querySelector('.card-page').classList).withContext(of).toContain('with-plate')
+          expect(part().properties['plate']).withContext(of).toEqual({
+            picture: `assets/cards/birds/${byName(name).id}.webp`, credit: CREDITS.plates[byName(name).id],
+          })
+          // A bird card prints a beak, which the plate may not share; a hummingbird card prints none.
+          expect(part().properties['beakNote']).withContext(of).toBe(name === 'Acorn Woodpecker')
+        }
       }
     })
 
-    it('is left out, and nothing is asked for, for a visitor who has not chosen the plates', () => {
-      for (const assetPack of ['silhouette', 'robbie']) {
+    it('gives the place up when the credits cannot be fetched, for a visitor who chose nothing as for any other', () => {
+      for (const assetPack of ['silhouette', 'plates']) {
         TestBed.resetTestingModule()
         configure(STAND_IN, assetPack)
         const el = open(byName('Acorn Woodpecker'))
+        expect(el.querySelector('app-page-plate')).withContext(assetPack).not.toBeNull()
 
+        http.expectOne('stand-in/plates.json').flush(null, { status: 504, statusText: 'Gateway Timeout' })
+        fixture.detectChanges()
         expect(el.querySelector('app-page-plate')).withContext(assetPack).toBeNull()
-        expect(el.querySelector('.card-page').classList).not.toContain('with-plate')
-        http.expectNone('stand-in/plates.json')
+        expect(el.querySelector('.card-page').classList).withContext(assetPack).not.toContain('with-plate')
       }
     })
 
-    it('gives the place up when the credits cannot be fetched', () => {
-      TestBed.resetTestingModule()
-      configure(STAND_IN, 'plates')
-      const el = open(byName('Acorn Woodpecker'))
-      expect(el.querySelector('app-page-plate')).not.toBeNull()
+    it('is left out for a card the pack has no plate for, whatever the visitor chose', () => {
+      for (const assetPack of ['silhouette', 'plates']) {
+        TestBed.resetTestingModule()
+        configure(STAND_IN, assetPack)
+        const el = open(byName('American Robin'))
 
-      http.expectOne('stand-in/plates.json').flush(null, { status: 504, statusText: 'Gateway Timeout' })
-      fixture.detectChanges()
-      expect(el.querySelector('app-page-plate')).toBeNull()
-      expect(el.querySelector('.card-page').classList).not.toContain('with-plate')
-    })
-
-    it('is left out for a card the pack has no plate for', () => {
-      TestBed.resetTestingModule()
-      configure(STAND_IN, 'plates')
-      const el = open(byName('American Robin'))
-
-      expect(el.querySelector('app-page-plate')).toBeNull()
-      http.expectNone('stand-in/plates.json')
+        expect(el.querySelector('app-page-plate')).withContext(assetPack).toBeNull()
+        expect(el.querySelector('.card-page').classList).withContext(assetPack).not.toContain('with-plate')
+        http.expectNone('stand-in/plates.json')
+      }
     })
   })
 
@@ -1258,16 +1279,16 @@ describe('BirdCardDetailComponent', () => {
       http.expectNone(request => /bird-side/.test(request.url))
     })
 
-    it('stands at the end of the sheet, after everything the card says, once its file is here', () => {
+    it('stands at the end of the sheet, after everything the card says and after the bird\'s plate, once its file is here', () => {
       const woodpecker = byName('Acorn Woodpecker')
       const el = open(woodpecker)
-      // Until then the page is the page of the card alone.
-      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art'])
+      // Until then the page is the page of the card alone, which ends with the plate the site has of this bird.
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate'])
 
       http.expectOne(FILE).flush(SIDE)
       fixture.detectChanges()
 
-      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-bird-side'])
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate', 'app-bird-side'])
       const side = fixture.debugElement.query(node => node.name === 'app-bird-side')
       expect(side.properties['side']).toEqual(SIDE)
     })
@@ -1281,7 +1302,7 @@ describe('BirdCardDetailComponent', () => {
       fixture.detectChanges()
 
       expect(el.querySelector('app-bird-side')).toBeNull()
-      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art'])
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate'])
     })
 
     it('is left out when its file cannot be fetched, and the page stays the page of the card', () => {
@@ -1290,7 +1311,7 @@ describe('BirdCardDetailComponent', () => {
       fixture.detectChanges()
 
       expect(el.querySelector('app-bird-side')).toBeNull()
-      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art'])
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate'])
     })
 
     it('follows the page to the next bird', () => {
