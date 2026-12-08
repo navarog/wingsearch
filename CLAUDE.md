@@ -3377,6 +3377,11 @@ No language file of the site has such a text today, so no card of today's eleven
   On a bird's page of two columns the drawn card stands beside that column, and the column is narrower than the box's 440px in a narrow window (351px at 761px, 409px at 819px).
   Hung back from the mark by its whole width, the box lay over the card in a window of 761 to 819px, by 59px at 761px and by 10px at 810px.
   It now begins where the column begins, and is 401px wide at 761px, 408px at 768px and 440px from 800px.
+  From 1200px the page of a bird that has a historical plate has a third column,
+  for the plate (see "A bird's page"),
+  and the column of the card's texts is narrower than the box once more,
+  from 1200 to 1223px (416px at 1200px).
+  There the box begins where the column begins as well and ends up to 24px past the column's end, in the 34px between that column and the plate's: at 1200px it ends 10px before the plate.
   A phone's box is as wide as the window lets it be and has no column to keep to: it is where it was.
   Where it has neither,
   a press or the keyboard's focus moves the page up by what the box lacks,
@@ -3395,8 +3400,12 @@ No language file of the site has such a text today, so no card of today's eleven
   800×800 and 819×800 on a bird with three such texts,
   on the bird with four and on a hummingbird.
   At 1280×800 and 1000×800 nothing moved for the four cards with one to three such texts;
-  for the bird with four the page moved by 82 and 50px,
-  and by 351 and 318px with the longest appendix entry of the card data in its place.
+  for the bird with four the page moved by 87 and 50px,
+  and by 383 and 318px with the longest appendix entry of the card data in its place.
+  That bird has a historical plate,
+  which at 1280×800 has a column of its own and leaves the card's texts 496px;
+  while a plate was shown only to a visitor who had chosen the plates the texts had 640px there,
+  and the page moved by 82 and by 351px.
   On a phone the page moves at every press, by 74 to 554px (908px with that entry), because the mark stands low on the first screen there, or under it.
 - **For a screen reader** the mark is a button named "About this translation" with `aria-expanded` and `aria-controls`,
   described by the box's sentences whether the box is drawn or not,
