@@ -2301,9 +2301,9 @@ A red shard does not stop the others, and uploads its report as `playwright-repo
 To see that the shards together are the whole suite, list the tests of each and compare with the list of all (after a build; the lists are made from it):
 
 ```bash
-npx playwright test --list | grep ' › ' | sort > /tmp/all.txt
-for i in $(seq 38); do npx playwright test --list --shard=$i/38; done | grep ' › ' | sort > /tmp/shards.txt
-cmp /tmp/all.txt /tmp/shards.txt && echo "$(wc -l < /tmp/all.txt) tests, each in one shard"
+npx playwright test --list | grep ' › ' | sort > all.txt
+for i in $(seq 38); do npx playwright test --list --shard=$i/38; done | grep ' › ' | sort > shards.txt
+cmp all.txt shards.txt && echo "$(wc -l < all.txt) tests, each in one shard"; rm all.txt shards.txt
 ```
 
 The parts are about equal in the number of their tests, not in time: the tests of one file on one screen stand together in the list, so a file of slow tests makes its shard the slowest.
