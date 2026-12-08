@@ -11,8 +11,10 @@ import { QUESTION, SAYS } from './count-lines'
 // off. (The Fan Art Pack's switch is drawn only while the site has that filter,
 // src/app/store/fan-art-filter.ts: it is read here when it is there, and must not be there otherwise.) These tests read what the browser painted, on the views named in their titles, and fail on any
 // text of the page's own that is under its line. Each runs at 1280x800 and at 390x844. A view they
-// do not open is not held: the rules question page and what the historical plates add to a visit,
-// for two.
+// do not open is not held: the rules question page, the note of the historical plates' pack, which
+// a visitor who chooses the plates is shown, and the list of plate credits, which the page of every
+// bird that has a plate opens, for three. The credit under the plate of a bird's page is text of
+// that page for every visitor, and is read with it.
 //
 // Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
 // picture. One place on a picture is held all the same, by the pixels under its letters: the cookie
@@ -206,12 +208,16 @@ test('an opened bonus card, its note and its rulings', async ({ page, baseURL })
   expect(faint(texts)).toEqual([])
 })
 
-test("a bird's page: its power in words under the fold, and the headings of its rulings", async ({ page, baseURL }) => {
+test("a bird's page: its power in words under the fold, the headings of its rulings, and the credit under its plate", async ({
+  page, baseURL,
+}) => {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
-  // Osprey: a brown power, and rulings it shares with other birds, each under a heading.
+  // Osprey: a brown power, rulings it shares with other birds, each under a heading, and a historical
+  // plate, which the page shows with its credit under it whatever is chosen as "Bird display".
   await page.goto('card/182')
   await expect(page.locator('.card-page details.fold summary')).toBeVisible()
   await expect(page.locator('app-species-links a').first()).toBeVisible()
+  await expect(page.locator('.card-page app-page-plate figcaption .credit')).not.toBeEmpty()
   // What the card says is folded away, and on a phone the related rulings are too; a visitor opens them.
   await page.evaluate(() => document.querySelectorAll('details').forEach(fold => { fold.open = true }))
   await expect(page.locator('.card-page .tiles > li.power')).toBeVisible()
@@ -233,6 +239,12 @@ test("a bird's page: its power in words under the fold, and the headings of its 
   const headings = at(texts, 'div.ruling h3')
   expect(headings.length, 'headings of the rulings').toBeGreaterThan(0)
   expect(at(texts, 'app-species-links').length, 'the species links').toBeGreaterThanOrEqual(3)
+  // The credit under the plate: who made it, where the scan is from, why it may be shown, the note
+  // about the beak and the button to the list of credits, each on the sheet's paper.
+  const credit = at(texts, 'app-page-plate')
+  expect(credit.length, 'the lines of the credit under the plate').toBeGreaterThanOrEqual(5)
+  expect(credit.map(text => text.ground), 'the credit is on paper, not on a picture').not.toContain(null)
+  expect(Math.min(...credit.map(text => text.ratio)), 'the credit on its paper').toBeGreaterThanOrEqual(4.5)
   expect(faint(texts)).toEqual([])
 
   // The page's soft brown is written in more than one stylesheet. It is one brown on the page.

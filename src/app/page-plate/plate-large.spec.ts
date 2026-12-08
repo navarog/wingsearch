@@ -4,7 +4,7 @@ import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { MatDialog } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
-import { firstValueFrom, lastValueFrom } from 'rxjs'
+import { lastValueFrom } from 'rxjs'
 import { take, toArray } from 'rxjs/operators'
 import { PagePlateComponent } from './page-plate.component'
 import { PagePlates, Plate } from './page-plates.service'
@@ -69,7 +69,8 @@ describe('the larger picture of a plate on a card\'s page', () => {
   let screen: Screen
 
   let http: HttpTestingController
-  const configure = (pack?: PlatePack, assetPack = 'plates') => {
+  // The choice of a visitor who chose nothing: the page's plate does not go by it.
+  const configure = (pack?: PlatePack, assetPack = 'silhouette') => {
     screen = new Screen()
     TestBed.configureTestingModule({
       declarations: [PagePlateComponent],
@@ -190,13 +191,21 @@ describe('the larger picture of a plate on a card\'s page', () => {
       expect(ids.filter(id => credits[id].large).length).toBeGreaterThan(300)
     })
 
-    it('asks for nothing unless the visitor has chosen the plates for the cards', async () => {
+    it('is the larger picture\'s address whatever the visitor has chosen for the cards', async () => {
       configure(FRAMED, 'silhouette')
       const plates = TestBed.inject(PagePlates)
       const store = TestBed.inject(MockStore)
-      for (const assetPack of ['silhouette', 'robbie', undefined]) {
+
+      const first = answers(plates, 2)
+      http.expectOne('stand-in/plates.json').flush(CREDITS)
+      http.expectOne('stand-in/plate-boxes.json').flush(BOXES)
+      expect((await first)[1].larger).toBe('stand-in/large/2.webp')
+
+      for (const assetPack of ['robbie', 'plates', 'a pack the site no longer has', undefined, 'silhouette']) {
         store.setState({ app: { translatedContent: {}, assetPack } })
-        expect(await firstValueFrom(plates.plateOf(2))).withContext(String(assetPack)).toBeNull()
+        const told = await answers(plates, 2)
+        expect('larger' in told[0]).withContext(String(assetPack)).toBeFalse()
+        expect(told[1].larger).withContext(String(assetPack)).toBe('stand-in/large/2.webp')
         http.expectNone(() => true)
       }
     })

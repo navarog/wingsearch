@@ -4,7 +4,7 @@ import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { MatDialog } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
-import { firstValueFrom, lastValueFrom } from 'rxjs'
+import { lastValueFrom } from 'rxjs'
 import { take, toArray } from 'rxjs/operators'
 import { PagePlateComponent } from './page-plate.component'
 import { PagePlates, Plate } from './page-plates.service'
@@ -190,7 +190,8 @@ describe('the frame of a plate on a card\'s page', () => {
   const CREDITS = { plates: { 2: credit('A. Painter'), 10: credit('B. Painter'), 2000: credit('C. Painter') } }
 
   let http: HttpTestingController
-  const configure = (pack?: PlatePack, assetPack = 'plates') => {
+  // The choice of a visitor who chose nothing: the page's plate does not go by it.
+  const configure = (pack?: PlatePack, assetPack = 'silhouette') => {
     TestBed.configureTestingModule({
       declarations: [PagePlateComponent],
       providers: [
@@ -282,13 +283,23 @@ describe('the frame of a plate on a card\'s page', () => {
       expect(ids.length).toBeGreaterThan(400)
     })
 
-    it('asks for neither file unless the visitor has chosen the plates for the cards', async () => {
+    it('is the same frame and the same box whatever the visitor has chosen for the cards, with each file asked for once', async () => {
       configure(FRAMED, 'silhouette')
       const plates = TestBed.inject(PagePlates)
       const store = TestBed.inject(MockStore)
-      for (const assetPack of ['silhouette', 'robbie', undefined]) {
+      const whole = [
+        { picture: 'assets/cards/birds/10.webp', credit: null, frame: { height: 54, box: null } },
+        { picture: 'assets/cards/birds/10.webp', credit: CREDITS.plates[10], frame: { height: 54, box: BOXES.boxes[10] } },
+      ]
+
+      const first = answers(plates, 10)
+      http.expectOne('stand-in/plates.json').flush(CREDITS)
+      http.expectOne('stand-in/plate-boxes.json').flush(BOXES)
+      expect(await first).toEqual(whole)
+
+      for (const assetPack of ['robbie', 'plates', 'a pack the site no longer has', undefined, 'silhouette']) {
         store.setState({ app: { translatedContent: {}, assetPack } })
-        expect(await firstValueFrom(plates.plateOf(10))).withContext(String(assetPack)).toBeNull()
+        expect(await answers(plates, 10)).withContext(String(assetPack)).toEqual(whole)
         http.expectNone(() => true)
       }
     })

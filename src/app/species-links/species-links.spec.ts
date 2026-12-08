@@ -11,6 +11,7 @@ import { SafePipe } from '../safe.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
 import { BirdSightingsService } from '../bird-sightings/bird-sightings.service'
 import { CommunityArtService } from '../fan-art/community-art.service'
+import { PagePlates } from '../page-plate/page-plates.service'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
@@ -125,6 +126,9 @@ describe('species links', () => {
           { provide: CommunityArtService, useValue: { art: () => of({ pictures: {} }) } },
           // So is the list of the birds that have a map of recorded sightings, which a card's page asks for.
           { provide: BirdSightingsService, useValue: { seenOf: () => of(null) } },
+          // Nor is the bird's historical plate, which the page shows where the site has one and then
+          // asks for the plates' credits: these birds' pages are drawn here without one.
+          { provide: PagePlates, useValue: { plateOf: () => of(null) } },
         ],
         // The card art, Material and the icon registry are not what is under test here.
         schemas: [NO_ERRORS_SCHEMA],

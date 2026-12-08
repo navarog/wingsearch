@@ -30,17 +30,11 @@ export const hasRobbieDrawing = (id: number): boolean => covers(ROBBIE, id)
 export const showsPlate = (assetPack: string, id: number): boolean => assetPack === PLATES && hasPlate(id)
 
 /**
- * Whether a card's page shows the card's plate, whole and with its credit: to a visitor who has
- * chosen the plates for the cards, and to nobody else. The page asks nothing of the pack otherwise.
- * This is the one place that decides it: answering `true` for every choice puts the plate on the
- * page of every card that has one, for every visitor.
- */
-export const pageShowsPlate = (assetPack: string): boolean => assetPack === PLATES
-
-/**
  * The picture a bird or hummingbird card paints: the chosen pack's where the pack has one for this
  * card, the silhouette otherwise. A pack's file is never named for a card the index does not list,
- * which is also what keeps a pack that is not the chosen one from being requested at all.
+ * which is also what keeps a card from asking for a picture of a pack that is not the chosen one.
+ * (A bird's page shows two pictures whatever is chosen, each beside the card and with its credit:
+ * the bird's historical plate, see `PagePlates`, and Robbie's drawing in the "Fan art" part.)
  */
 export const cardArtUrl = (assetPack: string, id: number): string =>
     covers(assetPack, id) ? `assets/cards/birds-${assetPack}/${id}.webp` : `assets/cards/birds/${id}.webp`
