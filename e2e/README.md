@@ -1513,6 +1513,14 @@ so that file answers the request for the site's script itself,
 with the script as it was built but for the one list in it,
 and a test fails where the list was not put in exactly once.
 The tests hold the button's place and its name;
+the search field's label whole beside the button,
+measured by where its words end against where the field cuts them off,
+at 1280x800 and 390x844 and on phones 320,
+325,
+330,
+343,
+344 and 360px wide,
+a test a width (up to 343px the button is the globe alone and the row gives the field its margins);
 the panel hung from the button,
 with two columns that read across and then down,
 scrolling by itself;
@@ -1995,6 +2003,20 @@ the first words of its English text and the translation;
 the note of a ruling that is shown in English says nothing of a translation.
 The form is on GitHub and no test goes there: the page's `window.open` is the test's own and writes down what it was asked to open ([correction-form.ts](correction-form.ts)).
 On a first visit, with the cookie question unanswered, the button and the note's button to the form take a press at their middle at the two usual sizes and at 1000px wide.
+The open note of a translated ruling lies over none of that ruling,
+a place a test:
+the ruling is put in the middle of the window,
+where it has the least room on either side of it,
+and the note is opened with the English text closed and then open.
+Its box is inside the window and over no row of "English original",
+which takes a press at its middle under the open note;
+with the English text closed the window always has the box's room on a side of the ruling,
+and wherever it has that room the box is over no row of the ruling at all.
+The same is held at 1000x800 and 768x1024, where a ruling's column is narrow.
+On the rules question page a mouse goes from the mark to "English original" step by step (a hover that waits for its target would wait the note away):
+the button stands where a box hung under the mark would lie,
+is free under the mouse,
+and its press opens the English text.
 On a bird's page the keyboard reaches the button after the ruling's note and opens and closes the English text with the focus staying on it.
 Three tests walk the rules question page with the stand-in for the tag, one for each state of the cookie question: nothing of it reaches an analytics host.
 
@@ -2019,6 +2041,13 @@ the mouse shows the note and may cross to it,
 and a finger's press opens it on a mark that takes 44px.
 On a first visit the mark and every button of its box take a press at their middle at the two usual sizes and at 1000px wide,
 with the cookie question still unanswered at the end and no cookie written.
+At 761x800,
+768x1024,
+800x800 and 819x800 a bird's page has two columns and the column beside the card is narrower than the box:
+there the open box of a bird with three such texts,
+of the bird with four and of a hummingbird lies over none of the drawn card,
+is whole and inside the window,
+and its buttons take a press.
 The footer's sentence is there in a language with a machine's text and not in English, and its button opens the form with the language alone.
 One test lets the browser open the tab itself, in a browser profile of its own where the form's address is answered by the test: the tab is told nothing of the page it came from.
 Three tests hold that Analytics is told nothing of the note, one for each state of the cookie question.

@@ -201,6 +201,9 @@ when it shows,
 what another ruling in its place does,
 what Escape does,
 with the focus in the note and elsewhere,
+where its box stands on a ruling that is shown in translation (clear of the ruling where the window has the room on a side of it,
+clear of its "English original" where it has not,
+and under its mark as always on a ruling that is shown in English),
 and what Analytics hears.
 `src/app/store/ruling-notes.spec.ts` holds what the note is told (`modelDrafted`, `modelEdited`) to never being both,
 to being the same wherever one text of one ruling is shown and to reaching the list's panels and the rules question page.
@@ -220,6 +223,7 @@ what the page is told to tint,
 the mouse,
 the keyboard and a press,
 a box that stands beside its mark,
+a box that keeps to the column of the card's texts where that column is narrower than the box,
 a page that is lent room,
 and another card in its place.
 `src/app/translation-note/translation-footer.component.spec.ts` holds the footer's sentence to a language that has a machine's text and to no other, and its mark to having a name.
@@ -1103,6 +1107,7 @@ a link with `lang=jp` and a cookie `language=dk` showing Japanese and Danish fro
 and a Turkish name in Turkish capitals beside an English one in English capitals.
 `e2e/language-picker.spec.ts` holds the language picker with a list of 72 languages (see "The language picker"):
 the button at the end of the search row and its name,
+the search field's label whole beside the button on phones from 320px wide,
 the panel hung from the button with two columns and the sheet on a phone,
 "Your languages",
 the search field,
@@ -1159,6 +1164,10 @@ the English text it opens and the next ruling's staying closed,
 what the note says of the translation,
 by a machine and by players,
 what its button hands to the form,
+the open note lying over none of its ruling and "English original" taking a press under it,
+with the English text closed and open,
+at three sizes of the window and on a phone,
+a mouse that crosses the mark on its way to "English original" on the rules question page,
 a first visit with the cookie question unanswered at three sizes,
 the keyboard on a bird's page,
 and that Analytics is told nothing in each of the three states of the question.
@@ -1169,6 +1178,8 @@ its sentences,
 the tint,
 the box inside the window and over none of the card's texts,
 and what each row hands to the form;
+the open box over none of the drawn card at four sizes of the window from 761 to 819px wide,
+where the column beside the card is narrower than the box;
 no mark on a card that is printed throughout,
 none on a tile,
 and none on the build as it is;
@@ -2469,6 +2480,18 @@ So every ruling, in every place the site shows one, has a small mark after its s
   `test/ruling-notes.test.mjs` holds every `words()` of the template to the note's own table.
   A ruling that is shown in English, which is every ruling of the site today, has neither the sentence nor the button.
   Under such a ruling's text stands "English original" (see that section).
+- **The box of a translated ruling's note lies over none of that ruling** (`around` of `NoteBox`, `ruled()` in the component).
+  The mark stands at the end of the ruling's text and "English original" is the line under it.
+  So a box under the mark lay over the button, and over the English text when that was open: on a phone the note had to be closed before the button could be pressed.
+  The ruling is what its place holds from where it begins to the end of its "English original": its heading, its translation, its marks, and the English text when that is open.
+  What a place lists after that, the cards a ruling applies to, is not the ruling.
+  The box stands over what is above the ruling or under it: on the side its mark is nearer to where the window has the box's room there, and on the other side where it has it only there.
+  Where it has it on neither,
+  which a ruling with its English text open comes to on a phone,
+  the box stands over the ruling's beginning and clear of "English original",
+  above the mark as well where the window has that much room.
+  Only where the window has no room clear of "English original" at all is the box at its mark, as it is on a ruling that is shown in English.
+  A ruling that is shown in English has its note where it always was.
 - **How the box opens and closes is `NoteBox`** ([src/app/note-box.ts](src/app/note-box.ts)).
   Everything this section says of the mouse,
   the focus,
@@ -3048,6 +3071,9 @@ and a visitor who does not read English had to open the filters to find the sele
   The counts stand at the row's end before the button, 12px apart where they were 16px.
   And they stand in the row from 640px of window (`STATS_IN_THE_ROW` in `search.component.ts`) where it was 600px: beside the field's label and the button they need that much.
   From 600 to 639px they therefore stand inside the open panel, as on a phone, where they stood in the row before.
+  Up to 343px of window the title and the search field have no margin at their end.
+  The button is the globe alone there, in a finger's 44px, and its own padding keeps the globe clear of the field and of the arrow.
+  The field's label needs 216px and has 220px at 320px; with the margins the field was 204px wide and the label was cut short ("Search birds and bonus carc").
 - **The panel** has a search field on top, which takes the keyboard when the panel opens and finds a language by its own name, by its English name or by the start of its code.
   Under it are "Your languages": the one in use, the browser's languages that the site has, and English, always.
   Then every language by its own name, with its English name beside it, so that a name in a script the device cannot draw can still be read.
@@ -3222,6 +3248,14 @@ No language file of the site has such a text today, so no card of today's eleven
   beginning where the holder of the card's texts ends (`clear`),
   and nothing moves:
   a bonus card's dialog at 1280×800 and at 1000×800.
+  Under its mark the box hangs back from the mark, its far edge at the mark's.
+  **A box that is narrower than the window keeps to the column of the card's texts**:
+  it begins no further back than the holder of those texts begins (`clear`),
+  and is no wider than the window has room from there.
+  On a bird's page of two columns the drawn card stands beside that column, and the column is narrower than the box's 440px in a narrow window (351px at 761px, 409px at 819px).
+  Hung back from the mark by its whole width, the box lay over the card in a window of 761 to 819px, by 59px at 761px and by 10px at 810px.
+  It now begins where the column begins, and is 401px wide at 761px, 408px at 768px and 440px from 800px.
+  A phone's box is as wide as the window lets it be and has no column to keep to: it is where it was.
   Where it has neither,
   a press or the keyboard's focus moves the page up by what the box lacks,
   never nearer than 72px to the window's top with the mark,
@@ -3233,7 +3267,11 @@ No language file of the site has such a text today, so no card of today's eleven
   the box is whole and inside the window,
   over none of the card's texts and not over the card's cross,
   on every kind of card at 1280×800,
-  1000×800 and 390×844.
+  1000×800 and 390×844,
+  and over none of the drawn card at 761×800,
+  768×1024,
+  800×800 and 819×800 on a bird with three such texts,
+  on the bird with four and on a hummingbird.
   At 1280×800 and 1000×800 nothing moved for the four cards with one to three such texts;
   for the bird with four the page moved by 82 and 50px,
   and by 351 and 318px with the longest appendix entry of the card data in its place.
