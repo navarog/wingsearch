@@ -2,13 +2,14 @@
  * Which picture stands for a bird beside a guess on the puzzle page.
  *
  * It is the bird in the visitor's chosen "Bird display": that pack's picture where the pack has
- * one for the bird, the silhouette otherwise, exactly as the cards in the list do it. So the
- * puzzle sends a historical plate only to a visitor who chose the plates. `packs` is the build's
+ * one for the bird, the silhouette otherwise, exactly as the cards in the list do it. So a row of
+ * the puzzle shows a historical plate only to a visitor who chose the plates. `packs` is the build's
  * own index of its packs (`extra-assets.json`), so a build without a pack never names a file of it.
  *
  * The reveal needs no rule of its own: it draws the day's bird with the list's card component,
  * which paints the same picture by the same choice (`cardArtUrl` in asset-packs.ts). A plate's
- * credit is on the card's page, which the card in the reveal opens.
+ * credit is on the card's page, which the card in the reveal opens; that page shows the bird's
+ * plate with its credit whatever display is chosen, which is the page's matter and not the puzzle's.
  */
 import { SILHOUETTES } from '../store/asset-packs'
 

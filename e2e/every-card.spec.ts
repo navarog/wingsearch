@@ -10,11 +10,14 @@ import { partFaults, PartRule } from '../src/app/fan-art/part-rule'
 // its rule: no heading, credit or note in it that stands under no picture, and without a picture
 // the sentence that the bird has none, followed by the way to send one. And the beak of a bird's
 // Fan Art Pack card is told with the card's facts on the birds where it faces another way than the
-// card's, and on no other. Then the cards with the longest
+// card's, and on no other. The page of a card the site has a historical plate for has one part
+// more, for every visitor: the plate whole, in a frame of the shape of its bird, with its credit
+// under it; the page of a card without one has no such part. Then the cards with the longest
 // strings are opened in each of the other languages, and the cards with the widest values at the
-// widths where a page has least room. Last, the same for a visitor who has chosen the historical
-// plates: the page of every card that has a plate, which then has one part more.
-// card-page.spec.ts holds how one page behaves, and plates.spec.ts the plate on it.
+// widths where a page has least room. Last, the page of every card that has a plate once more,
+// for a visitor who has chosen the historical plates, whose card on the page is painted with the
+// plate as well.
+// card-page.spec.ts holds how one page behaves, and plates.spec.ts and display-and-plate.spec.ts the plate on it.
 
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 const data = (file: string) => JSON.parse(readFileSync(`${SITE}/assets/data/${file}`, 'utf8'))
@@ -54,8 +57,10 @@ const partRule = (card: Card, say: Say = text => text): PartRule => ({
 })
 const BIRDS: Card[] = MASTER.map(named)
 const HUMMINGBIRDS: Card[] = data('hummingbirds.json').map(named)
-// The cards that have a historical plate: the keys of the file of credits.
-const WITH_PLATE: Card[] = [...BIRDS, ...HUMMINGBIRDS].filter(card => card.id in data('plates.json').plates)
+// The cards that have a historical plate: the keys of the file of credits. The page of such a card
+// shows the plate, whatever the visitor chose as "Bird display".
+const PLATES: Record<string, unknown> = data('plates.json').plates
+const WITH_PLATE: Card[] = [...BIRDS, ...HUMMINGBIRDS].filter(card => card.id in PLATES)
 // The birds whose page ends with the part about the bird itself: the part's index names them by their
 // scientific names, each with the name its files and the ids of its boxes begin with.
 const SIDES: Record<string, string> = data('bird-side/index.json').birds
@@ -72,8 +77,8 @@ const CHUNK = 101
  * and returns what is wrong with it. All of it runs in the page: 747 cards are too many to be
  * asked about one question at a time.
  */
-const visit = (page: Page, card: Card, openFold: boolean, plate = false, say: Say = text => text) => page.evaluate(async (
-  { id, name, openFold, plate, box, side, fanArt, fanArtRule, otherBeak, words }) => {
+const visit = (page: Page, card: Card, openFold: boolean, say: Say = text => text, chosen = false) => page.evaluate(async (
+  { id, name, openFold, plate, chosen, box, side, fanArt, fanArtRule, otherBeak, words }) => {
   // The picture of the page's plate is drawn larger than its frame, which cuts it: the frame is
   // held to its place like every other box, and the picture to its frame further down.
   const SKIPPED = 'app-bird-card, app-hummingbird-card, app-bonus-card, app-page-plate .frame img'
@@ -99,7 +104,7 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false, say: Sa
       && !document.querySelector('.card-page.arriving')
       // Not the pictures of the fan art, which are asked for when they come near the screen: further down.
       && [...sheet().querySelectorAll('img')].every(img => img.complete || !!img.closest('app-fan-art .piece'))
-      // With the plates chosen: the credit under the page's plate has arrived.
+      // On the page of a card that has a plate: the credit under the plate has arrived.
       && (!plate || !!sheet().querySelector('app-page-plate figcaption .credit'))
   }
   const since = performance.now()
@@ -184,10 +189,13 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false, say: Sa
     ['app-fan-art .piece', 'a picture of the fan art and its credit'], ['.head', 'the name\'s column'],
     ['.rail', 'the card\'s column'], ['app-page-plate', 'the plate\'s place'], ['app-page-plate figcaption', 'the plate\'s credit']])
     for (const box of paper.querySelectorAll(selector)) within(box, what)
-  // The plate: there exactly when the plates are chosen, in a frame of the shape of its bird, its credit
-  // under it and no taller than the room the page holds for it where the plate has a column of its own.
+  // The plate: there exactly when the site has one for the card, whatever is chosen, in a frame of the shape of its bird,
+  // its credit under it and no taller than the room the page holds for it where the plate has a column of its own.
   const hero = paper.querySelector('app-page-plate')
-  if (!!hero !== plate) found.push(plate ? 'the page has no plate' : 'the page has a plate that was not chosen')
+  if (!!hero !== plate) found.push(plate ? 'the page has no plate' : 'the page has a plate, and the site has none for the card')
+  // The card on the page is another matter: it is painted with the plate for a visitor who chose the plates, and for nobody else.
+  const painted = /birds-plates\//.test(paper.querySelector<HTMLElement>('.card-content .content-wrapper').style.backgroundImage)
+  if (painted !== (chosen && plate)) found.push(painted ? 'the card is painted with a plate that was not chosen' : 'the card is not painted with its plate')
   if (hero) {
     const frameBox = hero.querySelector('.frame').getBoundingClientRect()
     const caption = hero.querySelector('figcaption')
@@ -343,7 +351,7 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false, say: Sa
   }
   return found.map(problem => `${name} (${id}): ${problem}`)
 }, {
-  ...card, openFold, plate, box: plate ? BOXES[card.id] : null, side: sideOf(card.id),
+  ...card, openFold, plate: card.id in PLATES, chosen, box: BOXES[card.id] ?? null, side: sideOf(card.id),
   fanArt: fanArtOf(card), fanArtRule: partRule(card, say), otherBeak: OTHER_BEAK.has(card.id),
   words: Object.fromEntries(WORDS.map(text => [text, say(text)])),
 })
@@ -375,6 +383,9 @@ test.describe('every card\'s page, in English', () => {
     expect(withArt).toBeGreaterThan(0)
     expect(withArt).toBeLessThan(BIRDS.length)
     expect(OTHER_BEAK.size).toBeGreaterThan(0)
+    // And some have a historical plate and some have none, so a page with the plate and a page without are both looked at.
+    expect(WITH_PLATE.length).toBeGreaterThan(0)
+    expect(WITH_PLATE.length).toBeLessThan(BIRDS.length + HUMMINGBIRDS.length)
     test.info().annotations.push({ type: 'measured', description: `${withArt} of ${BIRDS.length + HUMMINGBIRDS.length} cards have a picture `
       + `for the "Fan art" part in this build, and ${OTHER_BEAK.size} birds a Fan Art Pack card with another beak` })
   })
@@ -487,7 +498,7 @@ test.describe('the cards with the longest strings, in each other language', () =
       // The language file has arrived once the card carries its translated name.
       await expect(page.locator('.card-page .sheet .card-content .title')).toHaveText(cards[0].name)
       const problems: string[] = []
-      for (const card of cards) problems.push(...await visit(page, card, isMobile, false, say))
+      for (const card of cards) problems.push(...await visit(page, card, isMobile, say))
       expect(problems).toEqual([])
       // The fold's line is in the reader's language, at both sizes: the fold is there at every width.
       expect(line, `the ${language} file translates the fold's line`).toBeTruthy()
@@ -533,11 +544,12 @@ test.describe('the cards with the widest values, at the widths where a page has 
   }
 })
 
-// A visitor who has chosen the historical plates in the "Bird display" list gets one part more on
-// the page of every card that has a plate: the plate whole, with its credit under it. Every such
-// page is opened in English at both sizes, and the plates with the longest credits at the other
-// widths: a phone 320px wide, the widths around 1200px where the plate gets a column of its own,
-// and around 1424px where that column is at its widest.
+// A visitor who has chosen the historical plates in the "Bird display" list has the card on the
+// page painted with the plate as well, beside the plate whole with its credit under it. The page
+// of every card that has a plate is opened once more for that visitor, in English at both sizes,
+// and the plates with the longest credits at the other widths: a phone 320px wide, the widths
+// around 1200px where the plate gets a column of its own, and around 1424px where that column is
+// at its widest.
 test.describe('with the historical plates chosen, the page of every card that has a plate', () => {
   test.beforeEach(async ({ context, baseURL }) => {
     await context.addCookies([
@@ -558,7 +570,7 @@ test.describe('with the historical plates chosen, the page of every card that ha
         test.setTimeout(10 * 60_000)
         await start(page, cards[0])
         const problems: string[] = []
-        for (const card of cards) problems.push(...await visit(page, card, isMobile, true))
+        for (const card of cards) problems.push(...await visit(page, card, isMobile, undefined, true))
         expect(problems).toEqual([])
       })
   }
@@ -576,7 +588,7 @@ test.describe('with the historical plates chosen, the page of every card that ha
       await page.setViewportSize({ width, height })
       await start(page, LONGEST[0])
       const problems: string[] = []
-      for (const card of LONGEST) problems.push(...await visit(page, card, isMobile, true))
+      for (const card of LONGEST) problems.push(...await visit(page, card, isMobile, undefined, true))
       expect(problems).toEqual([])
     })
   }
