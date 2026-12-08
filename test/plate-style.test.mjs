@@ -351,9 +351,6 @@ test('the folder holds the tool, the rules and the masks, and no weights or mode
     for (const name of files) assert.ok(statSync(join(root, styleDir, name)).size < 200_000, `${name} is large`)
 })
 
-// The tool's files point a reader to its notes by their file names (the rules, the two READMEs). A
-// name that is no file of the repository leaves that reader with nothing: the tool once said that
-// a `SPEC.md` has where its limits come from, and no folder has such a file.
 test('the tool\'s tests and the README\'s commands leave no bytecode beside the tool', () => {
     // Python writes a __pycache__ beside a module it loads. git ignores such a folder and the test above does not:
     // after a run of the tool's tests that left one, it failed on "a file of another kind". The tests start the tool
@@ -374,6 +371,9 @@ test('the tool\'s tests and the README\'s commands leave no bytecode beside the 
     assert.ok(set >= 0 && set < first, 'the README starts Python before it has said that no bytecode is written')
 })
 
+// The tool's files point a reader to its notes by their file names (the rules, the two READMEs). A
+// name that is no file of the repository leaves that reader with nothing: the tool once said that
+// a `SPEC.md` has where its limits come from, and no folder has such a file.
 test('a note that a file of the tool names is a file of the repository', () => {
     const files = readdirSync(join(root, styleDir)).filter(name => /\.(?:py|md|txt)$/.test(name))
     const named = files.flatMap(file => [...read(`${styleDir}/${file}`).matchAll(/[\w./-]*[\w-]\.md\b/g)].map(match => [file, match[0]]))
