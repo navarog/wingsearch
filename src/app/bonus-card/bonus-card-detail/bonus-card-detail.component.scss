@@ -174,7 +174,8 @@ button.close {
     top: 6px;
     right: 6px;
     // Above the card, which is 1000: on a screen narrower than about 360px the disc reaches a few
-    // pixels into the card's rounded corner, and is whole there.
+    // pixels into the card's rounded corner, and on a phone up to 390px wide, at the least, the
+    // card's edge passes under it once the card is scrolled. The disc is whole over both.
     z-index: 1001;
     pointer-events: auto;
     box-sizing: border-box;

@@ -1043,9 +1043,14 @@ to 3 to 1 on every pixel round it,
 with the list behind it at its top,
 at a card's coloured band and at the background between two rows of cards;
 what the keyboard shows on it;
+the cross and the disc held to the same 3 to 1 under the pointer and under a press;
 its size and its name;
 a press at its middle on a first visit at 1280,
 1000 and 390px;
+the disc whole above the card on a phone 320,
+360 and 390px wide,
+as the card opens and with the card scrolled under the disc,
+by its pixels and by what every point of it takes of a press;
 and the two other crosses that close a dialog,
 each on a ground of its own.
 `e2e/fan-art-filter.spec.ts` reads the flag of the Fan Art Pack filter and holds the build to the state it says (see "The Fan Art Pack").
@@ -4432,7 +4437,7 @@ So:
   and on a desktop the corner of the carousel's title.
   It was white at half strength: 1.54 to 1 over the dimmed search panel on a phone, and 1.04 to 1 where it lay over the carousel's title.
   What can lie there runs from black to that title's paper with every brightness between, so no one colour is 3 to 1 on all of it.
-  The cross is white on a dark disc, which is the button itself (15 to 1 on a phone and 12 to 1 as a screen with one device pixel paints it, whatever is behind), and the disc has a white rim of 2px.
+  The cross is white on a dark disc, which is the button itself (15 to 1, whatever is behind), and the disc has a white rim of 2px.
   Where the ground is light the disc's face stands out from it by 3 to 1 or more,
   and where it is dark the rim does;
   the face alone on a dark ground is under 3 to 1,
@@ -4440,14 +4445,23 @@ So:
   That covers a ground of any brightness for as long as the face's luminance is 0.066 or less,
   so the dialog's stylesheet also sets how strong the layer is that Material lays over a button under the pointer,
   the keyboard and a press.
+  Under a press, the strongest of the three, the cross is 9.8 to 1 on the face and the disc 3.15 to 1 on the grey that suits it least.
   The disc is 48px where it was,
   and 44px below 600px,
   2px from the window's corner,
   where the box was 40px;
   it is above the card (`z-index`),
-  which it reaches a few pixels into on a screen narrower than about 360px.
+  which it reaches a few pixels into on a screen narrower than about 360px,
+  and whose edge passes under it once the card is scrolled,
+  on every phone from 320 to 390px wide (7px of the disc at 390px).
   The keyboard shows on it as a rim of 5px, drawn inside the disc, so that the pane cannot cut it off.
-  `e2e/bonus-card-cross.spec.ts` reads all of it from the pixels.
+  `e2e/bonus-card-cross.spec.ts` reads these from the pixels:
+  the cross on its disc and the disc on what lies round it,
+  left alone,
+  under the pointer,
+  under a press and with the keyboard on it,
+  and the disc whole above the card.
+  Of its size it holds 42px or more each way, inside the window.
   Of the site's other dialogs two draw a cross,
   each on a ground of its own:
   the rules question page (the same symbol, `#666666` on the page's paper, 5.3 to 1) and a bird's page (a character in the page's ink on its bar, 9.2 to 1);

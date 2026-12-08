@@ -990,13 +990,25 @@ A second test puts the keyboard on the cross:
 the rim is thicker,
 by the pixels just inside it,
 and the cross and the disc keep their lines under the layer Material lays over a button that has the keyboard.
-A third,
+A third puts the mouse's pointer on the cross and then holds a press on it:
+under each the disc's face is lighter,
+by the layer Material lays over it,
+and the cross and the disc keep their lines;
+let go,
+the press leaves the card.
+A fourth,
 on a first visit at 1280x800,
 1000x800 and 390x844,
 holds the cross to one button named "Close",
 42px or more each way,
 that takes a press at its middle and at the corners of a square about it;
 the press leaves the card and answers nothing of the cookie question.
+A fifth is about the card under the disc,
+on a phone 320,
+360 and 390px wide:
+the disc reaches into the card's corner on a narrow phone,
+and over the card's edge on each of the three once the card is scrolled under it.
+As the card opens and with the card scrolled by 40px, every point of the disc takes the press, every pixel of the rim's ring is white and every pixel of the ring just inside it is the disc's face.
 The last measures the two other crosses that close a dialog, the rules question page's and a bird's page's, against every pixel under them.
 [way-back.spec.ts](way-back.spec.ts) holds where the cross leads.
 
