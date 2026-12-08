@@ -2328,23 +2328,31 @@ the slowest of nineteen can come to a little over 8 minutes,
 and that of twelve to 10.
 GitHub's machines differ as well: the same tests took between two thirds and four thirds of the time from one of the two runs to the other.
 Every number of that reckoning is of the list with the part about the bird on twenty birds.
-With 110 the tests of `bird-side.spec.ts` are five and a half times as many, none of them long, and the list is a quarter longer and takes a quarter more time in all.
-No run of the workflow has timed that list.
+The tests of `bird-side.spec.ts` grow with the birds that have the part, none of them long, and the list with them.
+No run of the workflow has timed the list with 110 birds or the list with 193, so what follows is one machine's times.
+With 110 birds the tests of `bird-side.spec.ts` were five and a half times as many as with twenty, and the list was a quarter longer and took a quarter more time in all.
 One machine's times of 8 Dec 2026,
 laid on both lists and played the same way,
-give the slowest shard 5.6 minutes of tests where the list with twenty birds has 4.4:
+gave the slowest shard 5.6 minutes of tests where the list with twenty birds had 4.4:
 a quarter more,
 which would be about 9 minutes where the reckoning above has a little over 7.
+With 193 birds the list is a fifth longer than with 110 and takes a sixth more time in all.
+The times of one run of that list on 8 Dec 2026,
+laid on both lists and played the same way,
+give the slowest shard 7.8 minutes of tests where the list with 110 birds has 6.6:
+a fifth more,
+which would be about 11 minutes where the reckoning for 110 has about 9.
 Cut plainly into the other numbers of shards named above,
 from six to twenty-four,
-the same times make the slowest shard of the list with 110 an eighth to a third longer than that of the list with twenty.
-Four shards take 5.2 to 5.6 minutes on that machine and no other as much as 4:
+the same times make the slowest shard of the list with 193 the same as that of the list with 110 or up to three tenths longer,
+as the cuts fall.
+Four shards take 6.0 to 7.8 minutes on that machine and no other as much as 4:
 the second,
 with tests of `bird-side.spec.ts` on the desktop and nothing else,
-the eleventh and the twelfth,
+the twelfth and the thirteenth,
 with its tests on the phone and nothing else,
-and the seventh,
-with the desktop tests of `plate-large.spec.ts`.
+and the eighth,
+with the desktop tests of `plate-large.spec.ts` and of `plates.spec.ts`.
 A shard that holds only this file's tests is slow by their number and not by a long test, so it gets shorter with more shards, as a shard of the plates' tests does not.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
