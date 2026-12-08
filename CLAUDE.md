@@ -1126,7 +1126,8 @@ no line for a browser set to English,
 for a language that is only listed,
 and on the build as it is;
 every part beside the line taking its own presses with the question unanswered at three sizes;
-the list standing still when the line goes;
+the list standing still when the line goes,
+in a window from 850px wide;
 and what Analytics is told,
 which is nothing before an answer and after Decline and no language after Accept.
 `e2e/made-up-languages.ts` is how those two bring a list of languages the build does not have: it answers the request for the site's script with the script as it was built but for that list.
@@ -3046,6 +3047,7 @@ and a visitor who does not read English had to open the filters to find the sele
   The search field is 300px where the row has them and gives room where it has not (`flex: 0 1 300px`).
   The counts stand at the row's end before the button, 12px apart where they were 16px.
   And they stand in the row from 640px of window (`STATS_IN_THE_ROW` in `search.component.ts`) where it was 600px: beside the field's label and the button they need that much.
+  From 600 to 639px they therefore stand inside the open panel, as on a phone, where they stood in the row before.
 - **The panel** has a search field on top, which takes the keyboard when the panel opens and finds a language by its own name, by its English name or by the start of its code.
   Under it are "Your languages": the one in use, the browser's languages that the site has, and English, always.
   Then every language by its own name, with its English name beside it, so that a name in a script the device cannot draw can still be read.
@@ -3085,6 +3087,8 @@ and a visitor who does not read English had to open the filters to find the sele
   `angular.json` leaves the folder out of both of its copies of `src/assets`, and `test/languages.test.mjs` fails on a file of the site that names one and on a copy that would ship them.
   A language that joins the list needs no flag.
 - **Analytics hears what it heard**: the language as `site_language`, for a visitor who accepted, as the select told it (`AnalyticsService.setLanguage`).
+  The service is started with the language that is kept, or with English where none is, and is told again at a choice.
+  So a visitor who is shown a language by itself is handed to the tag as `en` until they pick a language or keep the one they are shown.
   The picker sends no event of its own but the one of the way to the dialog, which the mark beside the select sent.
 
 ### A first visit's language, and what is kept of a choice
@@ -3134,7 +3138,7 @@ the browser's languages and the choice;
   a choice they keep,
   a pick in this page view,
   or an address that named the language when the page opened.
-  The list stays where it is when the line goes.
+  From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it, as it does when the question is answered.
 - **A choice is a pick in the picker, "English", or "Keep German"**, and all three go through `ViewAddressService.choose()`.
   English is a choice like any other: before, no cookie meant English, and now no cookie means "never chose".
   Once the cookie question has an answer the choice is kept in the `language` cookie for 180 days.

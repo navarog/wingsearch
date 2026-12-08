@@ -169,9 +169,10 @@ export async function openFilters(page: Page) {
 /** The language picker's button, at the end of the search row. Its name is "Language: " and the language's own name. */
 export const languageButton = (page: Page) => page.locator('app-language-picker .language-button')
 
-/** The picker's panel while it is open. */
 /** The name of the language in use, as the picker's button has it: its text, on every width of the row. */
 export const languageName = (page: Page) => languageButton(page).locator('.name')
+
+/** The picker's panel while it is open. */
 export const languagePanel = (page: Page) => page.locator('app-language-picker .panel.shown')
 
 /** A row of the open picker among all languages, by the language's own name. */

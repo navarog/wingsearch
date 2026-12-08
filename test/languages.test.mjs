@@ -104,7 +104,7 @@ test('the workbooks, the language files and the species links are named by the l
 
 // A flag stands for a country, and a language is not one: the picker names a language in its own
 // letters and draws no flag. The pictures the select used to show (src/assets/icons/i18n) are still
-// in the repository, for the eleven languages that had one, and no build ships them. So a language
+// in the repository, for the twelve languages the select listed, and no build ships them. So a language
 // that joins the list needs no flag, and a flag that is drawn again fails here.
 test('no flag is drawn for a language, and none is shipped', () => {
   const walk = folder => readdirSync(join(root, folder), { withFileTypes: true }).flatMap(entry =>

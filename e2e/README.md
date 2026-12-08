@@ -1558,7 +1558,7 @@ A link with a search text and no language is read in English, a link with filter
 A browser whose language has shipped without an edition gets the English site and one line that offers the language, in that language where the list has the sentence and in English where not.
 No line is shown to a browser set to English, to one whose language is only listed, and, on the build as it is, to a German browser.
 With the cookie question unanswered each kind of line and everything beside it take their own presses at three sizes, a test a size and kind.
-The list stays where it is when the line goes.
+From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it, as it does when the question is answered, and the test is a desktop's.
 Two tests walk a first visit with the stand-in for the tag:
 nothing reaches an analytics host before an answer and after Decline,
 and after Accept no request holds a language,
