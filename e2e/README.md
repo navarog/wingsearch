@@ -2116,7 +2116,12 @@ on the site's own page**:
 for every bird the browser must draw a stroke on the coast's paths and on no other and smooth no fill,
 and a picture of the map where it stands in the page is handed to the build's own measure (`scripts/bird-side/site-maps.py`, which needs `python3`),
 by which no pixel may have another colour than it must have along the edges two areas share and away from them.
-That is a test for every five birds, in the order of the part's index, so a bird that gets the part makes no test longer: the measure is most of a test's time, a second or two a picture.
+That is a test for every five birds,
+in the order of the part's index,
+with the maps dealt evenly over the tests (four or five maps a test),
+so a bird that gets the part makes no test longer:
+the measure is most of a test's time,
+a second or two a picture.
 What is to be compared on a map is worked out by the build's tool from the page's own rules, and nearly all of that work was one question, which paths hold this point.
 `scripts/bird-side/site-maps.py` answers it sooner and the same (`scripts/bird-side/test_site_maps.py` holds its answer to the build's):
 as the build asks it,
@@ -2126,12 +2131,16 @@ the pictures of every map were the same,
 byte for byte,
 taken either way.
 The measure's floors, which say that enough pixels were compared for the count to mean anything, hold for the maps of each test together, which asks more than the maps of all the birds together did.
-Of today's maps three are under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
-and of the tests of five the one that comes nearest has 1.14 times what its floor asks.
+Of the 193 maps of 8 December 2026 five are under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
+and of the tests the one that comes nearest has 1.34 times what its floor asks.
 The tests follow the index, so a bird that gets the part moves the birds after it from test to test.
 **A test that falls under a floor with no pixel wrong has small maps that came to stand together, and says nothing against a map.**
-Of the orders today's birds could stand in, about one in fourteen has such a test at the desktop's size, and none at the phone's, where a map has five times the pixels.
-More maps a test make that rarer and every such test longer: with eight a test it is three orders in a thousand.
+Of the orders those birds could stand in, about one in seventeen has such a test at the desktop's size, and none at the phone's, where a map has five times the pixels.
+More maps a test make that rarer and every such test longer: with seven or eight a test it is two orders in a thousand.
+The maps are dealt evenly so that no test is what the fives leave over.
+Cut into plain fives, the last test held the last one, two or three maps of the index, and the index ends with the Silvereye's map, which has a third of a floor alone.
+With 193 birds that test had 1.10 times what its floor asks, and with any one bird but the Silvereye taken out of the list it was two maps under a floor, with no pixel wrong.
+Dealt evenly, no list with one of the 193 birds taken out has a test under a floor.
 A test of its own gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
 Another gives an area of a map a stroke that is as clear as glass, to see the look at the map's lines find it: it is asked of the styles alone, with nothing drawn.
 In another language of the site the page above the part must speak that language,

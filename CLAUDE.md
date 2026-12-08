@@ -3765,7 +3765,9 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and `test_site_maps.py` holds its answer to the build's.
   The measure's floors,
   so many pixels compared for each picture,
-  hold for the five maps of a test together:
+  hold for the maps of a test together,
+  four or five of them,
+  because the maps are dealt evenly over the tests:
   a batch can bring small maps to stand together in a test,
   which then falls under a floor with no pixel wrong and says nothing against a map (`e2e/README.md` has the numbers).
   It tries the measure with a land a shade off its colour, never with a drawn line, and the look at the lines with a stroke as clear as glass.
