@@ -2339,17 +2339,23 @@ laid on both lists and played the same way,
 gave the slowest shard 5.6 minutes of tests where the list with twenty birds had 4.4:
 a quarter more,
 which would be about 9 minutes where the reckoning above has a little over 7.
-With 193 birds the list is a fifth longer than with 110 and takes a sixth more time in all.
-The times of one run of that list on 8 Dec 2026,
-laid on both lists and played the same way,
-give the slowest shard 7.8 minutes of tests where the list with 110 birds has 6.6:
-a fifth more,
-which would be about 11 minutes where the reckoning for 110 has about 9.
+With 193 birds the list is a fifth longer than with 110 and takes a quarter more time in all.
+One machine's times of a run of each list on 8 Dec 2026,
+each laid on its own list and played the same way,
+give the slowest shard 7.8 minutes of tests where the list with 110 birds has 5.1:
+half as much again on that machine.
+That shard holds short tests of `bird-side.spec.ts` and nothing else.
+Brought to the workflow's speed by the most its machines were measured to take (twice as long as the machine a test was measured on,
+by "How long a test may take" above,
+and 1.3 to 1.6 times as long over the tests of the maps and of the late credit,
+by the comments above those tests),
+it would take about 11 minutes of tests,
+where the slowest shard of the list with 110 birds would take about 9.
 Cut plainly into the other numbers of shards named above,
 from six to twenty-four,
-the same times make the slowest shard of the list with 193 the same as that of the list with 110 or up to three tenths longer,
+the same times make the slowest shard of the list with 193 between 1.1 and 1.6 times as long as that of the list with 110,
 as the cuts fall.
-Four shards take 6.0 to 7.8 minutes on that machine and no other as much as 4:
+Four shards take 5.4 to 7.8 minutes on that machine and no other as much as 4:
 the second,
 with tests of `bird-side.spec.ts` on the desktop and nothing else,
 the twelfth and the thirteenth,

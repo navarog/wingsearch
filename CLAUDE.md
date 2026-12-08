@@ -1331,8 +1331,9 @@ where that was measured to be the same look as a load.
 By the same runs' times the slowest of nineteen shards takes a little over 7 minutes of tests and most of the others under 5.
 That was with the part about the bird on twenty birds.
 The list grows with the birds that have the part: with 110 it was a quarter longer, and with 193 it is a fifth longer again.
-One machine's times laid on the lists make the slowest shard longer by a quarter and then by a fifth:
-about 11 minutes of tests,
+One machine's times laid on the lists make the slowest shard longer by a quarter and then by half on that machine.
+By the most the workflow's machines were measured to take over such tests,
+that is about 11 minutes of tests,
 with three more shards near it (`e2e/README.md` has that reckoning, which no run of the workflow has timed).
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.

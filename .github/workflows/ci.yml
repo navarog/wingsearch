@@ -173,12 +173,13 @@ jobs:
   # that have the part. With 110 it was a quarter longer and took a quarter more time in
   # all, and one machine's times laid on both lists made the slowest of nineteen shards
   # a quarter longer: about 9 minutes of tests. With 193 the list is a fifth longer again
-  # and takes a sixth more time in all, and one machine's times laid on the lists with
-  # 110 and with 193 make the slowest shard the same or up to three tenths longer at
-  # those numbers of shards, as the cuts fall, and a fifth longer as nineteen: about 11
-  # minutes of tests, with three more shards near it, which no run of the workflow has
-  # timed. The limit is for a stuck run, not for a slow machine or a suite that has
-  # grown: it is three to four times the 10 to 12 minutes expected for the slowest job
+  # and takes a quarter more time in all, and one machine's times of a run of each list
+  # make the slowest shard 1.1 to 1.6 times as long at those numbers of shards, as the
+  # cuts fall, and half as long again as nineteen: 7.8 minutes of tests on that machine,
+  # and about 11 by the most the workflow's machines were measured to take over such
+  # tests, with three more shards near it, which no run of the workflow has timed. The
+  # limit is for a stuck run, not for a slow machine or a suite that has grown: it is
+  # three to four times the 10 to 12 minutes expected for the slowest job
   # (its tests and about a minute's set-up). A shard that is slow by the three files
   # named above gets shorter only when their tests do. When a shard that holds none of
   # them takes over 8 minutes, add shards.
