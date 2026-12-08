@@ -20,6 +20,7 @@ npm run build:ai-pack  # a production build with that pack, into dist/wingsearch
 npm run test:ci        # specs in headless Chrome, non-interactive (what CI runs)
 npm run test:data      # node --test checks that need the filesystem (CI runs these too)
 python3 -I scripts/bird-side/take-in.py <hand-over>   # brings a hand-over of the bird pages into the repository: the one way in (see "The bird side of a bird's page")
+python3 -I -B scripts/bird-side/sightings/sightings_take_in.py <run>   # brings the maps of recorded sightings of a download into the repository: the one way in (see "The map of recorded sightings")
 npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
@@ -216,6 +217,24 @@ that the site's own words follow the language and a page's own texts do not,
 what a link to another place of the part and a link that leaves the site do,
 when a picture is asked for,
 and that Escape is kept by an open box and left alone otherwise.
+`src/app/bird-sightings/bird-sightings.spec.ts` holds the map of recorded sightings and the frame it shares with the range map (see "The map of recorded sightings"):
+that the list of the birds is asked for once in a visit and a bird's file once,
+with the part's style sheet,
+that a list,
+a file or a sheet that cannot be had is asked for again by the next page,
+that a page is held for the page's own three seconds and no later page for a request that has had that long,
+the frame in the Range section with its two chips,
+the range view as the bird's file has it,
+the arrows going round,
+a finger that goes sideways and one that scrolls,
+where the keyboard goes when its view is no longer shown,
+the lands of the world in the page once and going with the view,
+a bird with one of the two maps,
+a piece that is refused whole,
+and the frame's six words following the language.
+`bird-card-detail.component.spec.ts` holds the page to asking for a bird's sightings by its scientific name,
+to handing the part both answers once both are known,
+and to a map that stands alone at the end of the sheet of a bird without the part.
 A spec that builds `SearchComponent`,
 `AppEffects` or `ViewAddressService` must provide `ADDRESS_BAR` (`FakeAddressBar` in `src/app/view-address.fake.ts`),
 or it writes to the address of the page the specs run in.
@@ -624,6 +643,35 @@ part of `npm run test:pages`,
 holds the build to serving the repository's files of the part byte for byte,
 to naming none of them in any page,
 and to a service worker that lists none and fetches none by itself.
+`test/bird-sightings.test.mjs` holds the maps of recorded sightings (see "The map of recorded sightings"):
+it runs the tool's own tests (`scripts/bird-side/sightings/test_sightings.py`),
+the tests of the way in and of the check (`test_take_in.py`, which makes its runs in folders of temporary files and plants its faults there),
+and `sightings_check.py` on the repository;
+it names the tests of the way in that must go on being tried:
+made-up counts,
+a record that does not name what its map rests on,
+a piece that is not what its record makes,
+a bird that is no card,
+the eight hexagons,
+a made-up piece planted in the data,
+a text that is neither a fixed word nor a named text of the record,
+a line that is not the coast's,
+and records of two downloads.
+It holds the sightings' folders to being none that the way in of the bird pages owns,
+no program of the folder to asking a host for anything,
+the frame's style sheet to the tool's own rules for its piece and to no rule for a dark page and no `visibility`,
+the frame's code to no `innerHTML`,
+the frame's words to the first lines of the sightings' approved list,
+the service worker's lists to naming no file of the sightings,
+and what the site serves to saying nothing of made-up counts.
+The scripts are plain Python with no package and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
+`tools/card-pages/bird-sightings.test.mjs`,
+part of `npm run test:pages`,
+holds the build to serving the repository's files of the sightings byte for byte and no other,
+to no file that holds a made-up map or says a word of made-up counts,
+to no page that names a file of the sightings or holds a chip,
+an arrow or a second map,
+and to a service worker that lists none of the files.
 
 The public build holds nothing of the AI-made picture pack, and these tests keep it so (see "The AI-made pack is for a local build only").
 `test/ai-pack.test.mjs` reads the source:
@@ -1022,6 +1070,51 @@ that nothing drawn is at another place when the part arrives after its page is s
 that every text of the part and of its boxes stands out from its ground as the page's own text has to;
 and the page on paper.
 It needs `python3`, for the passed pages and for the map's measure.
+On a bird that also has a map of recorded sightings its tests go to the range map first, by the frame's own chip (`rangeFirst()`), whichever bird it is.
+`e2e/map-two-views.spec.ts` holds the frame that a bird's two maps share (see "The map of recorded sightings"),
+with made-up maps that the tests make when they run and answer the page with themselves (`e2e/made-up-sightings.ts`),
+each under the words "Made-up counts, not data":
+a bird of eight hexagons with both views and the sightings first,
+and one of seven with the range map alone;
+a bird with the range map alone,
+whose part is today's to the letter;
+one frame where the range map stood,
+the chips saying which view is on,
+the map of either view at one place,
+and nothing but what stands under the Range section moving at a switch;
+the range view being the markup of the bird's own file;
+the arrows in the sheet's margin at three widths;
+that the arrows' signs and the chips' words are drawn by a face the site serves;
+a finger that goes sideways and one that scrolls the page;
+the keyboard and what a screen reader is told;
+a bird without the part,
+whose page ends with the map alone under its heading;
+a first visit at 1280,
+1000 and 390px,
+with every control of the frame taking its own press and no cookie written;
+that a switch is kept nowhere and told to nobody;
+the lands in the page once,
+and a filled land keeping its colour there and back;
+no line on a map of sightings but the coast's,
+and that the look finds a planted one;
+nothing moving when the lands or a plate's credit arrive late;
+the part waiting for the map,
+and not past the page's three seconds;
+a list or a file that cannot be had,
+and the next page asking again;
+a piece with a script,
+a handler,
+a link,
+the tool's band or an id of the part,
+which is refused whole;
+nothing reaching sideways at 390 and 320px;
+both chips whole in every language;
+a dark device;
+a visitor who asked for less motion;
+paper;
+and the build as it is,
+where no bird has a frame and the list asks for nothing of the sightings.
+It needs `python3`, for the made-up maps.
 `e2e/open-page.ts` is the road some tests of `e2e/plates.spec.ts`,
 `e2e/plate-large.spec.ts` and `e2e/bird-side.spec.ts` take from one look to the next without a load:
 the next card inside the open page,
@@ -3118,7 +3211,7 @@ A bonus card keeps its dialog.
   `.rulings`,
   `app-fan-art` (the one part every page has; see "The Fan art part of a bird's page"),
   the plate,
-  and for some birds `app-bird-side` at the end (next section).
+  and for some birds `app-bird-side` at the end (the next two sections).
   Two columns from 761px (the card's is 380px from 1200px, `clamp(260px, 36%, 330px)` below), one column up to 760px (`PHONE` in the component; the same number is in the four stylesheets).
   A hummingbird card has no numbers, power or appendix entry, so its bonus cards stand beside the card instead.
   Running text is held to `$measure` (540px, about 75 characters a line at the text's size): without a plate the column beside the card is wider than reads well.
@@ -3571,7 +3664,8 @@ after everything the card says,
 in ten sections in one order (a lead, size and look, habitat, food, nesting, behaviour, range with a map, conservation, fun facts, its names) and then the sources.
 Some have nine sections, because their sources say nothing for one (33 of the 193).
 Every statement has what it rests on behind a small "i".
-Every other card's page is as it was and asks for nothing.
+Every other card's page is as it was and asks for nothing of the part.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section); no bird has one yet.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -3823,6 +3917,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and shown with the rest.
   Nothing in the part's style sheets may set `visibility`, or a piece of it would be drawn through that; the data test holds both sheets to it.
   When its file arrives after the page is shown, the part comes in at the end of the sheet.
+  It comes once the answer about the bird's map of recorded sightings is known as well (the next section), so that the frame of the two maps is there when the part is first drawn.
   Its place is not held: how tall the part is, is in the file, and it is some thousands of pixels.
   It is the last part of the sheet, so nothing moves for it.
   **A part added after the bird side, or the bird side moved up the sheet, would move with its arrival.**
@@ -3859,6 +3954,129 @@ The pages come in batches, and nothing here is written for a number of them: a t
   the frame declares the same file once more for that one character (`Bird Side Head Space`),
   or the space came from a font of the device.
 - **Analytics hears nothing of it**, and no page of the site asks another host for anything because of it.
+
+### The map of recorded sightings
+
+A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from one download of GBIF's counts.
+**No bird has such a map yet.**
+The download has not been made, `src/assets/data/bird-sightings/index.json` names no bird, and for a visitor every page is what it was.
+What is here is the tool that draws the maps, the one way they come in, the check, and the frame a page shows them in, built and held on made-up counts.
+[scripts/bird-side/sightings/README.md](scripts/bird-side/sightings/README.md) is the guide, in the order of a download, and [RULES.md](scripts/bird-side/sightings/RULES.md) beside it has the rules.
+
+- **GBIF's counts are a fifth kind of source.**
+  The part "The bird" rests on old books, Wikipedia, Wikidata and the card; a map of sightings rests on a file of counts by half-degree square that the site's owner downloads from GBIF.
+  A bird's record (`scripts/bird-side/sightings/record/<bird>.json`) keeps the DOI of the download,
+  its date,
+  its licence,
+  the SHA-256 of the file of counts and the bird's key at GBIF,
+  and the map is made from the record alone.
+  The credit under every map names the download as GBIF asks, names the licence as the download states it, and says that this site uses the counts for no commercial purpose.
+  That sentence has to stay true: the licence to expect is CC BY-NC 4.0.
+  **No program of the repository asks GBIF or the DOI's host for anything**: not the tool, not a test, not a check of a link (`test/bird-sightings.test.mjs` holds the folder's programs to it).
+  The file of counts and GBIF's record of the download are never in the repository.
+- **The maps come in by one command,
+  and no file it writes is changed by hand**:
+  `python3 -I -B scripts/bird-side/sightings/sightings_take_in.py <run>`,
+  on the folder a run of `sightings.py` wrote for every card.
+  It writes each bird's record,
+  the file the site serves for the bird and the list of the birds (`src/assets/data/bird-sightings/`),
+  and `scripts/bird-side/sightings/taken-in.json` with the SHA-256 of each.
+  It refuses a record of made-up counts,
+  one that does not name the file of counts,
+  the DOI,
+  the date or the licence,
+  a bird that is no card,
+  a piece that its record does not make again byte for byte,
+  a text that is neither a fixed word nor a named text of the record,
+  markup the site's lists do not let in,
+  a line that is not the coast's,
+  and records of two downloads.
+  `sightings_check.py`, inside `npm run test:data`, holds the repository to the same.
+  **These folders are not the bird pages'**:
+  `take-in.py` owns five folders whole and takes out of them what a hand-over does not give,
+  so the sightings lie in none of them,
+  and neither tool writes a file of the other.
+  A piece is drawn on the repository's map base.
+  So **when a hand-over of the bird pages changes the base, the check is red until `sightings_take_in.py --again` has made the pieces again from the records**, which do not change.
+- **Which bird gets a map is the tool's rule, and the site reads the outcome.**
+  A bird has a map when at least eight hexagons are drawn and they hold at least fifty records (`MIN_HEXAGONS` and `MIN_RECORDS` in `sightings_rule.py`, each written once).
+  The site knows no number: a bird has the view exactly when the list names it.
+- **The list of the birds is fetched, not in the bundle.**
+  `BirdSightingsService` ([src/app/bird-sightings/](src/app/bird-sightings/)) asks for `assets/data/bird-sightings/index.json` once a visit,
+  when the first card's page opens,
+  and for a bird's file when its page opens.
+  With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 193 birds is 3.4 kB gzipped.
+  Today it is 215 bytes, and that request is the one thing a card's page asks for that it did not ask for before.
+  A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
+- **One frame, two views** (`MapFrame` in `map-frame.ts`).
+  On a page that has the part,
+  the frame stands in the Range section in the place of the range map,
+  and the two maps are its views:
+  "Sightings" and "Range (books)",
+  one drawn at a time and the other nowhere.
+  **Where a bird has both, the sightings open first**, on every page: a switch is kept nowhere (no cookie, no store, nothing in the address) and tells no counter.
+  The range view is the part's own element (`div.sx-map`: the map, its legend with the books' words, every small "i" and "About this map"), moved into the frame whole.
+  The component moves nodes and writes no word of a bird, so the view's markup is the bird's file's.
+  The section's heading and its tiles of text stay under either view.
+  The view of sightings is the bird's piece: its heading, its map, its legend, its lines and its credit.
+  A bird without sightings has no frame, no chip and no arrow, and its part is the part as it was, node for node.
+- **The controls.**
+  Two chips above the frame, real buttons in a group named "Map" that say which is on with `aria-pressed`, as the rows of filter buttons do.
+  They are not tabs: tabs promise that the arrow keys go from one to the other and that one stop of the Tab key holds them all, and no other control of the site works so.
+  From 761px an arrow stands at either side, in the sheet's margin, so that a view is as wide with them as without: buttons named "Previous map" and "Next map", which go round the two views.
+  Their signs are text in the site's own face (`‹` and `›` in Jost): the site draws no arrows of its own.
+  On a narrower screen there are no arrows, and a finger that goes sideways over the views turns the frame (48px at least, and half as far again sideways as up or down).
+  The views say `touch-action: pan-y pinch-zoom`, so a drag that goes up or down is the browser's, which scrolls the page and tells the frame that the touch is no longer its own.
+  A mouse does not turn the frame by dragging: it selects the words under it.
+  Every control is 44px high.
+  After a switch a `role="status"` line says "Map shown: Range (books)" to a screen reader, and when the view that had the keyboard is no longer shown the keyboard goes to the chip of the view that is.
+  The view that comes in slides the last of its way, in 0.2 s, and not for a visitor who asked for less motion.
+- **The map of either view stands at one place, and the frame is as tall as the view that is on.**
+  The piece's heading stands beside its map on a wide screen and under it on a narrow one, so that the two maps cover each other and the eye stays where it was.
+  The two views are not equally tall (their legends are not),
+  so a switch makes the Range section taller or lower and moves what stands under it by that much:
+  that is the visitor's own move,
+  and nothing else is at another place.
+  Nothing moves that the visitor did not move.
+  The part is drawn only once both answers are known, the part's and the sightings', so the frame is there when the part is first drawn.
+  The wait for the sightings ends after the page's own three seconds (`ANSWER_WITHIN`), and a request that has had that long holds no later page.
+  The lands arrive into a map that has its size, and a plate's credit has its room (see "The bird side of a bird's page").
+- **One set of lands.**
+  The lands of the world (`map-base.svg`) are in the page once.
+  They are put into the map of the view that is on when it comes near, and at a switch the component moves them from the map that had them into the map that is shown, between that map's two marks.
+  So no id stands twice in a page, whichever view is on, and a land that a range map fills keeps its colour there and back.
+- **A bird with sightings and no part gets the frame alone**: `app-bird-side` is then drawn for the map only, last on the sheet, under a small heading "Sightings", with no chip and no arrow.
+  A piece is set by the rules of the part's style sheet, `assets/bird-side/part.css`, which such a page would not have.
+  So the service hands a map out only with that sheet, fetched as it is for a part, and the frame's own rules are in the component's stylesheet.
+- **A piece goes through the same lists as a part** (`readPart()`): anything out of them and the piece is not drawn, the page is the page without it, and the console says why.
+  So is a piece that is not one `div.seen`, that holds a link, a button or a picture, or that has an id of the part.
+  No list was widened for the sightings.
+- **Light only**, like the part: the frame's stylesheet has the tool's own rules for its piece but for the tool's colours for a dark page, which stay for a piece that stands alone on a page of its own.
+- **Made-up counts never reach the site.**
+  The tool marks every picture drawn from them with a band,
+  "Made-up counts, not data",
+  which is a rectangle and a line of text inside the picture:
+  no list of the site holds either,
+  so a made-up piece as the tool writes it is refused by the page.
+  The browser tests answer a page with files that `scripts/bird-side/sightings/made_up_site.py` makes when they run,
+  into a folder of temporary files (it refuses a folder inside a repository or a build).
+  Those files hold the piece without its band, with the words in its heading and in its picture's description, and `e2e/made-up-sightings.ts` lays the words over every such map.
+  The way in refuses a made-up record, the check names a made-up piece planted in the data, and `tools/card-pages/bird-sightings.test.mjs` fails on a build that holds one.
+- **The fixed words** (the chips,
+  the arrows' names,
+  the group's name,
+  the sentence after a switch,
+  and every word the tool writes under a map) are the lines of `scripts/bird-side/sightings/labels-approved.txt`;
+  the component hands them to the translation as it does a part's `labels`.
+- **On paper** the frame is the view that is on, with its lands, without chips and arrows.
+- **Offline.**
+  No file of the sightings is in a list of the service worker:
+  `ngsw-config.json` takes `/assets/data/bird-sightings/**` out of the hashed files and keeps it as the data group `bird-sightings` (`freshness`,
+  at most 800 entries,
+  which is room for every bird's file and the list).
+  A visitor without a connection has the maps of the pages they have read.
+- **Analytics hears nothing of it**, and no page asks another host for anything because of it: the DOI in a credit is text, not a link.
 
 ### View in the address
 
@@ -5139,6 +5357,7 @@ Two things keep the pictures now, the same two as for the fonts:
   some birds have them,
   the worker keeps them as a data group of their own,
   and a visitor keeps those of the pages they have read.
+  The files of the maps of recorded sightings (`assets/data/bird-sightings/`): a data group of their own as well, with room for every bird's file and the list.
   The cookie question's two pictures (112 kB): only a visitor who has not answered sees them.
   And seven symbols that are in the folder and that nothing draws, which are the `!` lines of the group.
 - **What the page has loaded is handed to the worker**:
@@ -6662,6 +6881,12 @@ only the way in (`take-in.py`),
 the checks that need the pinned sources (`with-sources.py`) and `add-labels.py`,
 which writes the translation workbooks,
 are run by hand.
+`scripts/bird-side/sightings/` is of that kind too:
+the tests of the tool that draws the maps of recorded sightings,
+the tests of their way in and the check of the repository are plain Python with no dependency and make no request,
+and CI runs them inside `npm run test:data` (see "The map of recorded sightings");
+the browser tests run `made_up_site.py` for the made-up maps they answer a page with;
+only the tool on a download (`sightings.py`) and the way in (`sightings_take_in.py`) are run by hand.
 
 Source spreadsheets in [scripts/transform/](scripts/transform/),
 transformed by Jupyter notebooks that **write straight into `src/assets/data/`** (there is no `scripts/generated/` step, whatever old docs say):

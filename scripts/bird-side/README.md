@@ -16,6 +16,14 @@ the map: each is tied to what it rests on, and a visitor finds that behind the s
   are the book's own, proved letter for letter against the scan.
 - **The card** gives what the game prints.
 
+A bird's page can also show a **map of recorded sightings**, in one frame with the range map of this
+part. That map rests on a fifth kind of source, counts of records that GBIF gives out as a download, and
+it is not made with the pages: it has a tool, a way in, a check, a record and rules of its own, in
+[sightings/](sightings/README.md). Its record keeps the DOI of the download, its date, its licence, the
+SHA-256 of the file of counts and the bird's key at GBIF; the licence to expect is non-commercial, the
+credit under a map says that this site uses the counts for no commercial purpose, and that has to stay
+true ([sightings/RULES.md](sightings/RULES.md)). No bird has such a map yet.
+
 A test fails on a statement without a line of the record, a line without a statement, a changed word,
 a text that is neither, and a line that no second reader has read on the words it has today.
 
@@ -81,6 +89,7 @@ where neither list speaks, and requires each refusal.
 | `map/` | the map base (`base.svg`), its areas and frames, and the rule of the map (`RULE.md`) |
 | `borders.json` | how the base fills each place where maps of the world differ |
 | `RULES-SECTIONS.md` | the rule of a page in sections, in full |
+| `sightings/` | the map of recorded sightings: the tool that draws it from a download of GBIF's counts, its way in (`sightings_take_in.py`), its check, its records and its rules. **Not a folder of `take-in.py`'s**: that tool neither writes nor takes out a file of it, or of `src/assets/data/bird-sightings/`, which the site serves from it |
 | `build/` | the build as handed over: generator, checker, planted faults, specs, second readings, the approved fixed words, icons, the pictures cut from the books, the proved passages, the tools. `build/README-SECTIONS.md` says what is where |
 
 What the site serves is made from these and committed: `src/assets/data/bird-side/<bird>.json` (the
@@ -167,6 +176,9 @@ reads everything that is about to be committed beside the pinned articles.
   collection's own licence file as it was fetched, and a page draws each icon's path unchanged and
   credits it in its sources.
 - **The map base** is made from Natural Earth, which is in the public domain.
+- **The counts of recorded sightings** are GBIF's, under the licence GBIF states for the download they
+  come from, which every map's credit names with the download's DOI and date
+  ([sightings/RULES.md](sightings/RULES.md)). No map of them is in the repository yet.
 - **The signs' fonts** are made from Source Code Pro and Cantarell, under the SIL Open Font License
   (`src/assets/fonts/README.md`).
 
