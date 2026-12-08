@@ -9,6 +9,7 @@ import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card
 import { IconizePipe } from '../iconize.pipe'
 import { SafePipe } from '../safe.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
+import { BIRD_SIDES } from '../bird-side/bird-side.service'
 import { CommunityArtService } from '../fan-art/community-art.service'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard } from '../store/app.interfaces'
@@ -122,6 +123,9 @@ describe('species links', () => {
           // The page also asks for the file of the players' pictures before it shows itself, which is
           // not what is under test here: the only request these specs expect is the one for the links.
           { provide: CommunityArtService, useValue: { art: () => of({ pictures: {} }) } },
+          // Nor is the part about the bird itself, which some of the birds named here have, and more with
+          // every batch: a page of these specs has none, and asks for no bird's file.
+          { provide: BIRD_SIDES, useValue: {} },
         ],
         // The card art, Material and the icon registry are not what is under test here.
         schemas: [NO_ERRORS_SCHEMA],

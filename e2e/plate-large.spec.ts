@@ -451,7 +451,7 @@ for (const [width, height, dpr] of [[1280, 800, 2], [390, 844, 3]]) {
 // plate-frame.ts) and held to the sheet; the credit is found by its link to the scan's page. No
 // room is held under the credit on paper: on a screen it is held for a credit that arrives late,
 // and on paper it was empty, and made the plate with its credit too tall for what was left of a sheet.
-const CARDS: { id: number, 'Scientific name': string }[] = read('src/assets/data/master.json')
+const CARDS: { id: number, 'Scientific name': string }[] = [...read('src/assets/data/master.json'), ...read('src/assets/data/hummingbirds.json')]
 const WITH_THE_BIRD: string[] = Object.keys(read('src/assets/data/bird-side/index.json').birds)
 /** The cards whose page goes to paper whole and has a plate, with a larger picture or without. */
 const GO_TO_PAPER = CARDS.filter(card => WITH_THE_BIRD.includes(card['Scientific name']) && IDS.includes(card.id)).map(card => card.id)
