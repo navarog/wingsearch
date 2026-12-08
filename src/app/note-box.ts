@@ -43,10 +43,12 @@ export interface NoteParts {
    * What a box that may stand on either side of its mark (`either`) does not lie over, for a note
    * whose mark stands inside what it is about. `whole`: all of that; the box stands over what is
    * above it or under it. `least`: the part of it that stays free also where the window has no
-   * room on either side of the whole; the box then stands over what is before that part. Nothing
-   * where the box may lie over what is around its mark.
+   * room on either side of the whole; the box then stands over what is before that part. `press`:
+   * a control at the beginning of that part, which takes its press also where the window has no
+   * room clear of the part; the box then stands under the control, over what the control has
+   * opened. Nothing where the box may lie over what is around its mark.
    */
-  around?: () => { whole: Span, least?: Span } | null
+  around?: () => { whole: Span, least?: Span, press?: Span } | null
   /** Told when the box has opened and when it has closed. */
   changed?: (open: boolean) => void
 }
@@ -257,7 +259,9 @@ export class NoteBox {
    * that: over what is above it or under it, on the side the mark is nearer to, where the window
    * has the box's room there, and on the other side where it has it only there. Where it has it on
    * neither, the box stands over the beginning of that, clear of the part that is named as never
-   * covered, and where the window has no room for that either, at its mark as it does without.
+   * covered. Where the window has no room for that either, it stands under the control that is
+   * named as taking its press, over the rest of that part, and only where it has no room there, at
+   * its mark as it does without.
    *
    * A box that opens downward only never stands over its mark, where the texts it is about are.
    * Under its mark a box that is narrower than the window begins no further back than what holds
@@ -340,6 +344,9 @@ export class NoteBox {
         if (clear === undefined && kept.least) {
           clear = [Math.min(kept.least.top, icon.top), kept.least.top].map(end => end - GAP - height).find(fits)
         }
+        // No room clear of that part either: under the control at its beginning, which so takes
+        // its press, over what the control has opened.
+        if (clear === undefined && kept.press && fits(kept.press.bottom + GAP)) clear = kept.press.bottom + GAP
       }
       if (clear !== undefined) {
         top = clear

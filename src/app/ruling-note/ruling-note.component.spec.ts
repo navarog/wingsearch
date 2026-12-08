@@ -241,14 +241,20 @@ describe('RulingNoteComponent', () => {
     // A place draws "English original" under the text of a ruling that is shown in translation.
     // The ruling as a place holds it, `top` pixels down the window: `before` pixels of it before
     // the note, `after` pixels of its text after the note, and under those an "English original"
-    // of `original` pixels. After it, what a place lists under a ruling.
-    const held = (top: number, before: number, after: number, original: number) => {
+    // of `original` pixels, which begins with its button where `button` says how tall that is.
+    // After it, what a place lists under a ruling.
+    const held = (top: number, before: number, after: number, original: number, button = 0) => {
       const ruling = el.querySelector<HTMLElement>('.around')
       ruling.style.cssText = `position: fixed; left: 60px; top: ${top}px; width: 320px`
       const tall = (pixels: number) => Object.assign(document.createElement('div'), { style: `height: ${pixels}px` })
       ruling.prepend(tall(before))
       const under = document.createElement('app-ruling-original')
       under.style.cssText = `display: block; height: ${original}px`
+      if (button) {
+        const press = document.createElement('button')
+        press.style.cssText = `display: block; box-sizing: border-box; height: ${button}px; margin: 0`
+        under.append(press)
+      }
       ruling.append(tall(after), under, Object.assign(tall(200), { className: 'applies-to' }))
       return ruling
     }
@@ -258,6 +264,7 @@ describe('RulingNoteComponent', () => {
       const original = ruling.querySelector('app-ruling-original').getBoundingClientRect()
       return {
         box: box().getBoundingClientRect(), mark: mark().getBoundingClientRect(), original,
+        button: ruling.querySelector('app-ruling-original button')?.getBoundingClientRect(),
         // The ruling: from where its holder begins to the end of its "English original".
         ruling: { top: ruling.getBoundingClientRect().top, bottom: original.bottom },
       }
@@ -316,6 +323,27 @@ describe('RulingNoteComponent', () => {
       expect(at.box.top).toBeGreaterThan(at.ruling.top)
       expect(at.box.bottom).toBeLessThanOrEqual(at.original.top)
       expect(at.original.top - at.box.bottom).toBeLessThan(8)
+    })
+
+    it('stands under the button "English original", over the open English text, where the window has no room clear of that text', () => {
+      show(LINKED, false, '', {}, file({ m: true }))
+      roomy()
+      // The ruling begins at the window's top, and its open English text goes on past the window's foot.
+      const at = places(held(10, 30, 0, tall(), 30))
+      expect(at.box.top).toBeGreaterThanOrEqual(at.button.bottom)
+      expect(at.box.top - at.button.bottom).toBeLessThan(8)
+      expect(at.box.bottom).toBeLessThanOrEqual(tall())
+      // The mark and the ruling's text before the button are free as well.
+      expect(at.mark.bottom).toBeLessThanOrEqual(at.box.top)
+    })
+
+    it('stands at its mark where the window has no room under that button either', () => {
+      show(LINKED, false, '', {}, file({ m: true }))
+      roomy()
+      // A button as tall as the window, which no page has: nothing but the mark is left to go by.
+      const at = places(held(10, 30, 0, tall(), tall() - 60))
+      expect(at.box.top).toBeGreaterThanOrEqual(at.mark.bottom - 6)
+      expect(at.box.top).toBeLessThan(at.button.bottom)
     })
 
     it('stands under its mark, as it always did, on a ruling that is shown in English', () => {
@@ -389,6 +417,28 @@ describe('RulingNoteComponent', () => {
         const at = places(ruling)
         expect(at.box.top).toBeGreaterThanOrEqual(at.ruling.bottom)
         expect(at.box.top - at.ruling.bottom).toBeLessThan(8)
+      })
+
+      it('stands under the button "English original" where the only room clear of the open English text would be over the bar', () => {
+        show(LINKED, false, '', {}, file({ m: true }))
+        inPage()
+        // A wider box is a lower one, for the specs' low window.
+        box().style.minWidth = `${Math.min(520, document.documentElement.clientWidth - 16)}px`
+        const lone = height()
+        // The ruling begins under the bar, its mark stands nearly a box's height further down, and
+        // its open English text goes on past the window's foot.
+        const ruling = held(BAR + GAP, lone - 60, 0, tall(), 24)
+        const original = ruling.querySelector('app-ruling-original').getBoundingClientRect()
+        const over = original.top - GAP - lone
+        expect(over).withContext('over the ruling\'s beginning the box would be inside the window').toBeGreaterThanOrEqual(8)
+        expect(over).withContext('and it would begin over the bar').toBeLessThan(BAR)
+        const at = places(ruling)
+        expect(tall() - 8 - (at.button.bottom + GAP + lone)).withContext('the specs\' window has the box\'s room under the button')
+          .toBeGreaterThanOrEqual(0)
+        expect(at.box.top).toBeGreaterThanOrEqual(at.button.bottom)
+        expect(at.box.top - at.button.bottom).toBeLessThan(8)
+        expect(at.box.top).toBeGreaterThanOrEqual(foot())
+        expect(at.box.bottom).toBeLessThanOrEqual(tall())
       })
 
       it('still stands over what is above the ruling where that is under the bar', () => {

@@ -101,14 +101,19 @@ export class RulingNoteComponent implements OnChanges, OnDestroy {
    * when that is open. What a place lists after that (the cards a ruling applies to) is not the
    * ruling. The "English original" is the part the box keeps clear of also where the window has
    * no room on either side of the whole ruling: the button has to take its press, and the English
-   * text is what counts.
+   * text is what counts. Its button is what takes its press also where the window has no room
+   * clear of the open English text: the box then stands under the button, over that text.
    */
-  private ruled(): { whole: Span, least: Span } | null {
+  private ruled(): { whole: Span, least: Span, press?: Span } | null {
     for (let around = this.host.nativeElement.parentElement; around && around !== document.body; around = around.parentElement) {
       const original = around.querySelector('app-ruling-original')
       if (!original) continue
       const { top, bottom } = original.getBoundingClientRect()
-      return { whole: { top: around.getBoundingClientRect().top, bottom }, least: { top, bottom } }
+      const button = original.querySelector('button')?.getBoundingClientRect()
+      return {
+        whole: { top: around.getBoundingClientRect().top, bottom }, least: { top, bottom },
+        press: button && { top: button.top, bottom: button.bottom },
+      }
     }
     return null
   }

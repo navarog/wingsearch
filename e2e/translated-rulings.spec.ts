@@ -510,6 +510,54 @@ async function noteKeepsOffTheBar(page: Page, isMobile: boolean) {
   await crossLeavesTheCard(page, isMobile)
 }
 
+/** Where the beginning of a ruling with its English text open is put under the window's top: every 20px from the bar down. */
+const WITH_ITS_ENGLISH_OPEN = Array.from({ length: 13 }, (_, at) => 60 + 20 * at)
+
+/**
+ * The note of each translated ruling of a bird's page, opened with the ruling's English text open
+ * and the ruling at each of those places. Near the bar the window can lack the room for a box that
+ * is clear of "English original" as a whole. The box then stands under the button, over the English
+ * text the button has opened: the button takes its press wherever it is in sight, and the box is
+ * inside the window and not over the bar.
+ */
+async function noteLeavesTheButtonItsPress(page: Page, isMobile: boolean) {
+  const { all, of } = await originals(page, 'a bird\'s page')
+  await goesOn(page)
+  let looks = 0
+  for (let at = 0; at < await all.count(); at++) {
+    const { ruling, button, english, note } = of(at)
+    const mark = note.locator('button.mark')
+    const box = note.locator('.box')
+    await button.click()
+    await expect(english).toBeVisible()
+    for (const down of WITH_ITS_ENGLISH_OPEN) {
+      if (!await putUnderTheTop(ruling, down)) continue
+      if (isMobile) await mark.tap()
+      else await mark.click()
+      await expect(box).toBeVisible()
+      const seen = await button.evaluate((el, note) => {
+        const bar = document.querySelector('app-card-page-bar').getBoundingClientRect().bottom
+        const at = el.getBoundingClientRect()
+        const a = note.getBoundingClientRect()
+        const inSight = at.top >= bar && at.bottom <= innerHeight
+        const met = document.elementFromPoint(at.left + at.width / 2, at.top + at.height / 2)
+        return {
+          button: !inSight || el.contains(met) ? 'takes its press' : 'is under the note\'s box',
+          overTheBar: Math.max(0, Math.round(bar - a.top)),
+          insideTheWindow: a.left >= 0 && a.right <= document.documentElement.clientWidth && a.bottom <= innerHeight,
+        }
+      }, await box.elementHandle())
+      expect(seen, `the note of ruling ${at} with its English text open, the ruling's beginning ${down}px under the window's top`)
+        .toEqual({ button: 'takes its press', overTheBar: 0, insideTheWindow: true })
+      looks++
+      // Escape, and not a second press on the mark, which can be under the box.
+      await page.keyboard.press('Escape')
+      await expect(box).toBeHidden()
+    }
+  }
+  expect(looks, 'notes that were opened').toBe(await all.count() * WITH_ITS_ENGLISH_OPEN.length)
+}
+
 /**
  * A note that is open while its page is scrolled: the box goes with its ruling, never over the
  * bar, and closes when its mark goes under the bar. The cross then leaves the card.
@@ -722,6 +770,13 @@ test.describe('"English original"', () => {
       }) => {
         test.skip(isMobile !== phone, phone ? 'a finger\'s window' : 'a mouse\'s window')
         await noteKeepsOffTheBar(page, isMobile)
+      })
+
+      test('a bird\'s page: the open note of a ruling whose English text is open leaves "English original" its press near the bar', async ({
+        page, isMobile,
+      }) => {
+        test.skip(isMobile !== phone, phone ? 'a finger\'s window' : 'a mouse\'s window')
+        await noteLeavesTheButtonItsPress(page, isMobile)
       })
 
       test('a bird\'s page: the open note of a translated ruling closes when the page is scrolled until its mark is under the bar', async ({

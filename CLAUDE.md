@@ -203,6 +203,7 @@ what Escape does,
 with the focus in the note and elsewhere,
 where its box stands on a ruling that is shown in translation (clear of the ruling where the window has the room on a side of it,
 clear of its "English original" where it has not,
+under the button "English original" where it has no room clear of the open English text,
 and under its mark as always on a ruling that is shown in English),
 its box on a page with a bar that stays at its top (under the bar's foot, and closed when its mark goes under the bar),
 and what Analytics hears.
@@ -1174,6 +1175,7 @@ at three sizes of the window and on a phone,
 a mouse that crosses the mark on its way to "English original" on the rules question page,
 the open note of a bird's page keeping off the page's bar at six sizes of the window from 320 to 1280px wide,
 with the cross leaving the card while the note is open,
+the open note of a ruling whose English text is open leaving "English original" its press near the bar at the same six sizes,
 the note closing when the page is scrolled until its mark is under the bar,
 on a ruling that is shown in translation and on one that is shown in English,
 a first visit with the cookie question unanswered at three sizes,
@@ -2517,7 +2519,13 @@ So every ruling, in every place the site shows one, has a small mark after its s
   which a ruling with its English text open comes to on a phone,
   the box stands over the ruling's beginning and clear of "English original",
   above the mark as well where the window has that much room.
-  Only where the window has no room clear of "English original" at all is the box at its mark, as it is on a ruling that is shown in English.
+  Where the window has no room clear of "English original" at all,
+  which a ruling with its English text open comes to near a page's bar and on a small phone,
+  the box stands under the button,
+  over the English text the button has opened:
+  the button takes its press,
+  and the ruling's translation and its mark are free.
+  Only where the window has no room under the button either is the box at its mark, as it is on a ruling that is shown in English.
   A ruling that is shown in English has its note where it always was.
 - **No box stands over the bar of a card's page** (`barOver()` in `note-box.ts`).
   A box is drawn over everything, the page's bar and its cross too, and over the cross it takes the press that was to leave the card.

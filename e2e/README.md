@@ -2031,6 +2031,11 @@ with its English text closed and open,
 and its note is opened:
 the box never begins over the bar's foot and the cross is what a press at its middle meets,
 and with a note open that press leaves the card.
+At the same sizes each translated ruling is put every 20px from 60 to 300px down with its English text open:
+near the bar the window can lack the room for a box that is clear of "English original" as a whole,
+and the box then stands under the button,
+so the button takes a press at its middle wherever it is in sight,
+with the box inside the window and under the bar.
 At the same sizes an open note is scrolled with its page,
 12px a step:
 the box is never over the bar,
