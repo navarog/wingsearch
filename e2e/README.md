@@ -1285,8 +1285,10 @@ The spec types no list of all edited plates, so a plate that is edited later cha
 In German, Polish and Japanese the line reads as the language file has it, under the plate and in the list, which is in English until a translator has the rows.
 With the silhouettes chosen,
 the page of an edited plate shows the edited picture in the plate's place with the line that says what was done,
+on the phone the larger picture of the same edit where the build's file of credits says the plate has one,
 its card stays the silhouette,
-and of the pack's pictures only that page's own is asked for.
+and of the pack's pictures each page asks for one,
+the file its plate is drawn from.
 That every line of such a credit takes a press at its middle on a first visit (at 1280, 1000 and 390px),
 that nothing moves when the credit arrives late,
 and that the room held for a credit is enough for the longest one,

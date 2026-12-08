@@ -813,6 +813,8 @@ as many rows of the list with the line as the build's file of credits has edited
 the list's first paragraph;
 the line following the language file under the plate and in the list;
 and for a visitor who has not chosen the plates the edited plate on the bird's page,
+which on a screen with more device pixels is the larger picture of the same edit where the build has one,
+asked for as that page's one file of the pack,
 with the line that says what was done,
 beside a card that stays the silhouette.
 `e2e/display-and-plate.spec.ts` holds the plate of a bird's page for the visitors who have not chosen the plates (see "The historical plates"):
