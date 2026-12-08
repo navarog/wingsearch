@@ -1,0 +1,25 @@
+{
+ "bird": "Calidris canutus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf901",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two wading birds, each seen from the side and facing left, with a straight, pointed bill. The nearer one stands on grassy ground and has dark feathers with pale edges on its back, like scales; the one behind it is paler, and a low mound hides its legs.",
+   "agrees": true,
+   "remark": "The figure is a black-line wood engraving on yellowed paper of two wading birds, both in side view facing left, each with a straight bill about as long as the head that tapers to a narrow (slightly blunt) tip. The nearer bird stands on grassy ground and its back and wing feathers are dark with pale edges, like scales; the bird behind is paler and a mound of ground stands in front of it, so that its legs are not seen. Nothing in the line is absent from the picture. It leaves out the nearer bird's mottled crown and evenly grey-shaded breast against the rear bird's speckled breast and pale belly, the nearer bird's long thin legs with three long toes, the long dark wing tips reaching the tail, the small leafy plant in the grass at the left, and the faint level lines behind that suggest flat shore or water.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "611"
+  },
+  {
+   "figure": "saunders1899-leaf901",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 595, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed page number at the top right of the page is 595, beside the running head CHARADRIIDAE (printed with the AE ligature), and the figure fills the upper part of the page, above the heading THE KNOT and the text. I searched all four quarters and read no name, initials or monogram: the only heavy mark, at the bottom centre below the nearer bird's feet, is drawn as a clod of earth or stone with hatching and does not resolve into letters, and the squiggles on the mound and in the grass are plant texture. The author Saunders and the year 1899 cannot be seen on these pictures (the page shows only the running head, the page number, the heading and the name Tringa canutus, Linnaeus), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "611"
+  }
+ ]
+}

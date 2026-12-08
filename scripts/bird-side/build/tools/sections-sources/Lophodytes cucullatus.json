@@ -1,0 +1,26 @@
+{
+ "bird": "Lophodytes cucullatus",
+ "files": {
+  "sections/wikipedia/Hooded_merganser.html": {
+   "url": "https://en.wikipedia.org/wiki/Hooded_merganser",
+   "fetched": "2026-12-06T16:59:19Z",
+   "bytes": 272536,
+   "sha256": "c9a68580e8e9b9a7d9fb47250e41e2376d1415ffcd498c19761948bb8047f6d6",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q241349.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q241349.json",
+   "fetched": "2026-12-05T02:42:30Z",
+   "bytes": 162140,
+   "sha256": "fa7916cc9f3a1a6494d53a38e3bb3a89b749ea1cff2011d2f7a1c46c2b201ea9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q241349.html": {
+   "url": "https://www.wikidata.org/wiki/Q241349",
+   "fetched": "2026-12-06T16:59:45Z",
+   "bytes": 599720,
+   "sha256": "a308563b348a9888111f9af652eadf437220ba3ee672f0d2584f04c1977d6434",
+   "licence": "CC0 1.0"
+  }
+ }
+}

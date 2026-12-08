@@ -1,0 +1,1111 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anas acuta",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male pintail has a pointed tail with long feathers in the middle. These feathers give the duck its English name, and its scientific name too.",
+   "key_sha256": "37f5b63bc495d1860883af8b89261cd42ac44d93d34b0f7af7547b67041b4dff",
+   "note": "The grounds say the male's long central tail feathers give the English and scientific names. They also say the name refers to the male's pointed tail.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long middle tail feathers: up to 10 cm",
+   "key_sha256": "d7ddec1d3af49a29bb2529a50f1108afe1b89689a25cd9b077b766abb905f90f",
+   "note": "The grounds say the central feathers are elongated to \"as […]\", which \"up to 10 cm\" keeps, hedge included.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it a slender and elegant duck, known in places as the “Sea Pheasant” for the length of its tail.",
+   "key_sha256": "7b65f047f9b58ae5b7641f2b2b3956fab5d3babf97790bd261092a6800ed5c67",
+   "note": "The source is Saunders, Manual of British Birds, 1899: \"This slender and elegant Duck—locally known from the length of its tail as the 'Sea Pheasant'\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, a male: 59–76 cm",
+   "key_sha256": "733b99badc5c8f6c4d59444c221ee403a5b85d65fcd7d1c6b767027c413c0e65",
+   "note": "The grounds give \"The male is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, a female: 51–64 cm",
+   "key_sha256": "e8867393c2e5241c9ddedaa6ee043ce462d8389b33057bd484feca7fa5cfd29a",
+   "note": "The grounds give \"the female, which […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 80–95 cm",
+   "key_sha256": "cfca6578e25b9c510759178652027988cda7d29a8c33b35b3ad4d00834f0fecd",
+   "note": "The grounds give \"wingspan of 80 […])\", which is the wingspan and not the wing chord.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a male: 450–1,360 g",
+   "key_sha256": "c7882ef9c9e349c51eb6d5b26ecf411ff54731b79490b257f11bca5763f9676c",
+   "note": "The grounds give the male \"weighs 450–1,360 g\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a female: 454–1,135 g",
+   "key_sha256": "9b7c42555348179923ac025b5d5e5e07526434fd567b5b45160ae8a4b0623941",
+   "note": "The grounds give the female \"weighs 454–1,135 g\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "look0",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is about the size of a mallard, but slimmer and more drawn-out, with a longer neck for its size; males have a longer tail too.",
+   "key_sha256": "d498812c49abdee8244b22ea9ea66c7e6a8c3ee3d86b141ec2b1d6d900cae1e6",
+   "note": "The grounds say it \"broadly overlaps in […]\". The line puts this in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding male has a head of chocolate brown, a white breast, and a white stripe running up his neck at the side. The female is mostly mottled light brown.",
+   "key_sha256": "1cea0bde8671135474edb2f91b38aadec433c73f888428e289d57b8cd31c33da",
+   "note": "The grounds give \"chocolate-brown head […]\" and \"adult female is […]\". The hedge \"mainly\" is kept as \"mostly\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open wetlands without trees: wet grassland, the shores of lakes, or tundra, for example.",
+   "key_sha256": "6d845ab3a73e0e13c6b4f039815895c468875f2a06273f254f0a81a07a96de02",
+   "note": "Matches \"open unwooded wetlands […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter its choice of open places is wider: coastal lagoons, brackish marshes and sheltered estuaries, for example.",
+   "key_sha256": "0799cf46c8abfd3b50596e63d57b31cd69af88eb536ae0e58ae730829efc88e4",
+   "note": "Matches \"In winter, it […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feeding time is mainly the evening or the night, so it rests for much of the day. It dabbles and tips up in shallow water to get at plant food.",
+   "key_sha256": "683b7a95fd3d45168edbe1f02ef0029fb4a47ad08089a14123a4e4b80597a24f",
+   "note": "The line keeps the hedge in \"mainly in the […]\" carries the resting. \"dabbling and upending […]\" carries the rest.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it feeds with its head under water and its long tail up in the air.",
+   "key_sha256": "bcdc0add68845bb3877fb9500d0d79360b237d9101bed9c89c2be0d290c144df",
+   "note": "Saunders 1899 says \"feeds with its head below the water, its long tail being then raised in the air\", and the year matches.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thanks to its long neck it can pick food off the bottom where the water is up to 30 cm deep. Other dabbling ducks, the mallard for one, cannot reach that far.",
+   "key_sha256": "07d491cf2581c7f3d1d9a20e60e6caefca23905d1f27e69914d9456cbfd74d1d",
+   "note": "Matches \"take food items […]\", with the \"up to\" kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it eats mainly plants, such as the seeds of water plants, and sometimes grain and roots in fields. In the breeding season it eats mainly animals without backbones, such as water insects, molluscs and crustaceans.",
+   "key_sha256": "c41a68cc5b05eb644bcba46d94efb2d6fe857b693319abea7054893431bf220c",
+   "note": "Matches \"winter diet consists […] ... of aquatic plants\" and \"sometimes feeds on […]\". It also matches \"breeding season ... mainly invertebrate animals […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 7–9 eggs",
+   "key_sha256": "6ba4565be5b1031b1da74a618dc267403ee68542bdb1910821bea7fd1a0fa7c7",
+   "note": "Matches \"The female lays […] ... eggs\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 22–24 days",
+   "key_sha256": "00c1543ca28729ae52c1fbeccb086d0b624aacbece95cc96af212e465e8e53b5",
+   "note": "Matches \"incubates the eggs […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a shallow scrape in the ground, lined with down and bits of plants. It is hidden among plants in a dry spot, often some way from water.",
+   "key_sha256": "e4dbfe31e070c7c91f046dcf2cf6121b5f217c26d3efe75703b047535805c920",
+   "note": "Matches \"shallow scrape on […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the nest deep, and well lined with down.",
+   "key_sha256": "d78b434236d7e26f023539033053f13332cb0d52d638635832a9c71ae2448e88",
+   "note": "Saunders 1899 says the nest \"is deep and well lined with down\", and the year matches.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays one egg a day. The eggs are cream-coloured and measure 55 mm by 38 mm.",
+   "key_sha256": "fd467d5ae7f297b70d955feba37b06f3fb346119d55cc07b5378b892a72fa3cb",
+   "note": "The grounds say \"at the rate […]\", \"cream-coloured eggs\" and \"55 mm × 38 mm\". The line leaves out the clutch size and the weight, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the eggs as pale buffish-green and rather long in shape.",
+   "key_sha256": "7575399becda65755e723dbcdb1c7406ca0b58eb7a3ab257c36c06a9ca0f431d",
+   "note": "The grounds say \"pale buffish-green in colour and rather elongated in form\", from Saunders's book of 1899. The source is a book and the year is right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "chicks1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the hen sits on the eggs. When the downy chicks have hatched she leads them to the nearest water, and there they eat dead insects off the surface.",
+   "key_sha256": "209d6733875ff79b0ba60271682fae06092ff45770c4032303252c47a3a8fc0d",
+   "note": "The grounds say \"The hen alone incubates\" and \"led by the […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season it is very sociable: it gathers with other kinds of duck in very large mixed flocks.",
+   "key_sha256": "c0b6d9a67170745ae57b0e7d4d499db826724bde839f013f5183ad4fe093194a",
+   "note": "The grounds say \"highly gregarious outside […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies very fast, with its wings swept back a little; other ducks hold theirs out straight from the body.",
+   "key_sha256": "a1fee0900d25f08aab1b3d833c485d2119c39bbfbc4b3757b3c02926672b0abf",
+   "note": "The grounds say \"very fast flight […]\".",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male calls with a soft whistle, “proop-proop”, much like a common teal’s. A female has a falling quack like a mallard’s, and croaks low when she is put to flight.",
+   "key_sha256": "797b4fda324432ab83ddbcba2f8c29a1d9eefcd2cd8b49df214d3d4fa49f660e",
+   "note": "The grounds say \"soft proop-proop […]\". \"Put to flight\" is a plain word for flushed.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "court1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To mate with a female, the male swims up near her, tail raised and head lowered, and whistles without a stop.",
+   "key_sha256": "36ffb873256b2b2e8f69ba52ae609f1fc147fc46a8fe3b1d6577114502c6d9fe",
+   "note": "The grounds say \"swimming close to […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "court1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where several males are together, they chase the female through the air till a single drake remains.",
+   "key_sha256": "c3356be28f343bcad6310db26bdbde2d6155cf636c7b12796f53120f74dc8546",
+   "note": "The grounds say \"If there is […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whole lands are filled though the book means less: the United Kingdom for “Great Britain”, Northern Europe and Europe for parts of Europe, Turkey for “Asia Minor”. A smaller land keeps its own colour inside a larger. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "a90ef85d233589fdd4a61dd2835f5504ea39c436a71cfe4ec8d6b1d4f6ceb32a",
+   "note": "The legend fills the United Kingdom for \"Great Britain\", Northern Europe and Europe for \"northern portions of Europe\" and \"the rest of the Continent\", and Turkey for \"Asia Minor\". The map's text lists the limits and places that are named but not drawn, as the line says.",
+   "rests_on": [
+    "range1",
+    "range4",
+    "range5",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in northern Europe and right across the north of the Palearctic, south to about Poland and Mongolia. In North America it breeds in Alaska, Canada and the Midwest of the United States.",
+   "key_sha256": "e851815169439de69a10821f58eab9233c44155904a063723a51124692b89098",
+   "note": "The grounds say \"breeds in the […]\". The line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant. It spends the winter mainly south of where it breeds, and nearly reaches the equator: in Panama, in the northern part of Africa south of the Sahara, and in tropical South Asia.",
+   "key_sha256": "b75dd1611461d52d960efe44657de7dcfccc946ec4ae04cd90aa39666ff27f19",
+   "note": "Grounds say \"winters mainly south […]\". The line keeps the hedge \"mainly\" and the \"almost\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some parts of its range, Great Britain and the north-west of the United States among them, it may be there all year.",
+   "key_sha256": "e8b805d2ba97fded9f29fbc5ea8eb37b4bf99e03a5abedeaefc57de02fb72519",
+   "note": "Grounds say \"In parts of […]\". The line keeps both \"some parts\" and \"may\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN does not count the pintail as threatened across the world. In Europe, however, it is endangered.",
+   "key_sha256": "2a57435d6ad506c5ba37f683b4521d0bbdb4bbcab012fe9d8ff5213c98e3c1b2",
+   "note": "Grounds say \"The IUCN has […]\". The line matches this.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the most numerous ducks in the world. Yet hunting and other causes have brought its numbers down, and in places hunting has been limited at times.",
+   "key_sha256": "7253ee6a1911020c58c91dc83ebc82dec2fa247c6308c21d3ee2435a96007504",
+   "note": "Grounds say \"one of the […]\", \"decline in population numbers\" from hunting and other factors, and \"local hunting […]\". The line matches.",
+   "rests_on": [
+    "wp:Health/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The world’s pintails are estimated at 4.8 to 4.9 million birds.",
+   "key_sha256": "9f5324deacf8a21cc57c9b791de4dc69677b74203ae2f223d621d803cf3d44cc",
+   "note": "Grounds say \"a population estimated […]\". The line keeps the figure and the hedge \"estimated\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bird diseases have hit the pintails of North America hard: the breeding birds went from over 10 million (1957) down to 3.5 million (1964). They have recovered from that low, but in 1999 were 30% under the long-term average.",
+   "key_sha256": "ef653d58b5108fcb8308ebf0b373d87aa9d1e321ed2ff6cf8ca6d53d0d63c56a",
+   "note": "Grounds say the North American population was \"severely impacted by […]\" and, \"Specifically\", fell from over […]. They also say the 1999 breeding population was 30% below […]. The line leaves out the recovery efforts, which is no fault.",
+   "rests_on": [
+    "wp:Status/p3/s1",
+    "wp:Status/p3/s2",
+    "wp:Status/p3/s3"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "con4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1997 two outbreaks of avian botulism, a disease of birds, in Canada and Utah killed some 1.5 million water birds, it is estimated. Most of them were pintails.",
+   "key_sha256": "6bd3585d947cd6799c7882941b7f9817c43ad141d650cc88bf68114e69031bd0",
+   "note": "Grounds say \"In 1997, an […]\". The line keeps the hedge, the figure and the places.",
+   "rests_on": [
+    "wp:Status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One pintail was ringed in Labrador, in Canada. Nine days later a hunter shot it in England, across the ocean.",
+   "key_sha256": "5bc7e1435edf6a612d85a5b073851fcac6f9e7b672de02a601f93fe8cd851c9c",
+   "note": "Grounds say a bird \"caught and ringed […]\" as a \"transoceanic\" journey. The line's \"across the ocean\" is carried by \"transoceanic\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight the female shows a dark brown patch, called the speculum. Its white border stands out so much at the back that it can be seen from 1,600 m away.",
+   "key_sha256": "4bc1b2fb31d7a93bb0351bd424419a5853c7e47b94f6193d5ee6180504152c7e",
+   "note": "Grounds say \"the female's speculum […]\". The line says this of the female only, as the grounds do.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the bird in 1758 and named it Anas acuta. Anas is Latin for “duck”; acuta comes from a Latin verb meaning “to sharpen” and points, like the English name, to the male’s pointed tail in breeding plumage.",
+   "key_sha256": "f173322a7015cd6dc4b0a2f5ef2214a085b483ab9b3330b02d3c64add4a38b44",
+   "note": "Grounds say Linnaeus described it in 1758 as Anas acuta, that anas means \"duck\", and that acuta comes from acuere, \"to sharpen\". They also say the name, like the English one, refers to the […]. The line matches all of this.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Pintail” and names the bird Dáfila acúta. Wikipedia says the pintails are at times placed in a genus named Dafila.",
+   "key_sha256": "dbff4c3fb2393add32f2e9bb7e205d88ee915d2ddef8094f4b73209db7eff0c4",
+   "note": "The book heads its account \"THE PINTAIL. Dáfila acúta (Linnæus)\", 1899. Wikipedia's \"sometimes grouped in […]\" is carried by \"at times placed\".",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Seeds” and “grain” are Wikipedia’s words; “insects” is an 1899 book’s word.",
+   "key_sha256": "0f024dfeb3fda98f64f44212aa61c94850a1d97061d534f425799f9f43948e09",
+   "note": "\"seeds\" and \"grain\" stand in Wikipedia's sentence on the winter diet, and \"insects and their larvæ\" stands in the 1899 book. The beetle picture is judged a stand-in for \"insects\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to lat. 50°”, and the map does not draw it: a limit (“down to”), given as a line of latitude and not as a land.",
+   "key_sha256": "d3f53738f80e4ede45bae3e3311a3b5a934942e0b3bec47eb3a6ad21f2ab295b",
+   "note": "\"and, decreasingly, down to lat. 50°\" is a limit given as a latitude, not a land.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Indian region as far south as Borneo”, and the map does not draw it: no area of the map’s set has the name “the Indian region”, and Borneo is named as its limit (“as far south as”).",
+   "key_sha256": "76d4b956f0de9f84ad66cb4da393e8a6b4ccd79cbd3e326f92db79d332f2b745",
+   "note": "\"the Indian region as far south as Borneo\": \"the Indian region\" is not a named area of a fixed set, and Borneo is given only as the limit \"as far south as\".",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its summer-range northward in Asia extending up to lat. 72° on the Yenesei”, and the map does not draw it: a direction and a limit (“northward … up to”); the limit is a line of latitude on a river.",
+   "key_sha256": "837280639319c0a62ab322badb1c021c49f9dfc67723704f4b3080684f816567",
+   "note": "\"its summer-range northward in Asia extending up to lat. 72° on the Yenesei\" is a direction and a limit at a latitude on a river.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “thence eastward to Labrador; its winter migrations reaching to the West Indies and Panamá”, and the map does not draw it: a direction and limits (“eastward to”, “reaching to”): the book says how far the bird goes.",
+   "key_sha256": "0f95ccb0cfb214b529de7c25f893527572bd68248ced6bc8fb8178e3d328faae",
+   "note": "\"thence eastward to Labrador; its winter migrations reaching to the West Indies and Panamá\" gives a direction and limits of range.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Canada, Russia and the Midwest of the United States as breeding lands. Alaska and the United Kingdom keep the book’s “Lives”, though the lines below have the bird breeding in Alaska and perhaps all year in Great Britain. Mongolia and Panama are not drawn; Poland is filled only as part of the book’s winter Europe.",
+   "key_sha256": "6fc8e181e5a48397e766020b598aa88f454d627ffa611ed2321234d2b21923c3",
+   "note": "The map lists Lives: United Kingdom, Alaska and Winters: Europe, and draws no Mongolia or Panama. Wikipedia has breeding in \"Canada, Alaska […]\" and \"breeding populations ... including Russia\", and \"may be present […]\" in Great Britain, matching \"perhaps\". Poland is outside Northern Europe and falls only under the winter fill of Europe.",
+   "rests_on": [
+    "range1",
+    "range4",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a regular visitor to Great Britain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "074a65b04bfc48eb43293897d0faa54a76afca714dac34a75d7761b1000f5e5a",
+   "note": "\"a regular visitor to Great Britain, from September onwards\" says the bird is found there, which fits \"Lives\". Great Britain is only part of the United Kingdom (it leaves out Northern Ireland), which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Europe” (a subregion of the map’s set; it holds: Åland, Denmark, Estonia, Finland, Faroe Islands, United Kingdom, Guernsey, Isle of Man, Ireland, Iceland, Jersey, Lithuania, Latvia, Norway, Sweden) is filled whole and listed under “Breeds”, for these words of the book: “It breeds abundantly in the northern portions of Europe; in tolerable numbers in Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "890fee25ce45757bcd2e7ce07e6a34453b319ceca328698b6ac3ee1ff2ee61de",
+   "note": "The book says \"breeds abundantly in the northern portions of Europe\", a loose phrase, not clearly the subregion as listed. The subregion holds the United Kingdom, which the book sets apart as \"a regular visitor ... from September onwards\", and the Channel Islands, which the words may not cover.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds abundantly in the northern portions of Europe; in tolerable numbers in Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fcdc673645740e00c299992ae04da8412aebc412f5d4cf779b93932d9ef45b6b",
+   "note": "\"in tolerable numbers in Holland\" falls under \"It breeds\"; Holland is an older, shorter name for the Netherlands and means only part of it, which the rule allows.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Winters”, for these words of the book: “During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3d9abeaecee11a9265f2aa4cbef55c4ddb340ec7b7be617b987dc8cbe8da678f",
+   "note": "In a British manual, \"the rest of the Continent\" means mainland Europe outside the breeding range already named. The map's Europe area also holds the United Kingdom, Ireland, Iceland, the Faroe Islands, the Isle of Man and the Channel Islands, which those words do not cover.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Winters”, for these words of the book: “During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "68e137d1b89d76ecd66c8bbbd348b9dd19b9b8f07415691d5f4c6cd385c3bfef",
+   "note": "\"During the cold season it is found ... in Northern Africa\" names the area by its own name and says the bird winters there.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d818e95310aa6d05c5859e38592431f4f9c37d44af558410c7cf5c637b2d0e24",
+   "note": "\"During the cold season it is found ... in ... Egypt\" names Egypt as a wintering place.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f42261f0562180512efd946496b7a4d3c9b7e854f577fb0fa8437b2d82357ce5",
+   "note": "\"During the cold season it is found ... in ... Asia Minor\" uses an older name for the Anatolian land of Turkey. The book means only part of Turkey, which the rule allows.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "13499560252a306b167b66b4a088f8d249457787c837742f279ae738e2a04485",
+   "note": "\"During the cold season it is found ... in ... China\" names China as a wintering place.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “During the cold season it is found over the rest of the Continent, as well as in Northern Africa, Egypt, Asia Minor, the Indian region as far south as Borneo, China and Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4b5785daaf5495d08b2ab0e596523cdf4940cfee8acb17f9dff505ad694d81a1",
+   "note": "\"During the cold season it is found ... in ... Japan\" names Japan as a wintering place.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Alaska” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it has been met with up to 72° N. lat. in Alaska”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "62ef0d4657118f1dc4371a50b728862ee8a2e9482033a980e0e7190bc4d1e90d",
+   "note": "\"It has been met with up to 72° N. lat. in Alaska\" is chiefly a northern limit (\"up to\"), which the rule does not fill. \"Met with\" may mean only that the bird was recorded there.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2d57afd4275dd42cf3b3afa6bf93e58951ba6df6777a7f251bb0e548bf1db29f",
+   "note": "\"This dabbling duck […] Canada\" says plainly that it breeds there, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Midwest (United States of America)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Midwestern United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a03056499dc438a4b470e2e5752c73e02c71832833e71f2616a0128f3c6008a7",
+   "note": "\"Breeds ... in ... the Midwestern United States\" says plainly that it breeds there, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "07c4f0f27146bb718273f3635b8a35e119ee955ee8fcf6eff25c8787e6eafb03",
+   "note": "\"A decline in […]\" says the bird breeds in Russia.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9d066701e0bd205ca59a01cbdc27ffe24d0ca6a11c5137a5ea96817f7481383c",
+   "note": "The sentence says only that the species \"is […]\". That fits least concern and names no other Red List status or year.",
+   "rests_on": [
+    "wp:lead/p3/s6"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "85b578fe56b09fab97d5ba2f6b43546a73782343b62d434d2291f44920565685",
+   "note": "The sentence speaks of AEWA and of having \"no special status under ... CITES\". Neither is a Red List status, and no Red List year is given.",
+   "rests_on": [
+    "wp:Status/p4/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "7d5df3e5922ff50de2531481ebcb8909c019143fbcb114e377b575b0362cd8f7",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, so \"An 1899 book\" is the right kind of source and year.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long, pointed tail",
+   "key_sha256": "f6a59cc102fca8ff9591c1ccac02e1b82f3c7a9e2871f226e57182b99fb8253b",
+   "note": "The grounds say the bird's English and scientific names come from \"the long central […]\" and \"the pointed tail\". The 1899 book's \"Sea Pheasant\" also comes from \"the length of its tail\", so the title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Description/p1/s6",
+    "size2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length",
+   "key_sha256": "7ea247069080791c7db82b1ff9254ed83cbcc3f6500ccedfa63442ff93e2726e",
+   "note": "\"The male is […]\" matches the row name and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length",
+   "key_sha256": "b43eaca4398d64412c7d1d4e735f560530dcc2094b755bcb5fe8992ada6fe313",
+   "note": "\"the female, which […]\" matches the row name and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wings, spread",
+   "key_sha256": "e74070710101a48ffbf1e9e64a38b19f163c91572af450063f4c418d9c4ced41",
+   "note": "\"wingspan of 80 […]\": the figure is the wingspan, not the wing chord, so \"The wings, spread\" is right.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b02bf12287cb1bbafb8e426dcf9483b1436410958fb701bf8e9bb0015591d676",
+   "note": "Under this title stand lengths, wingspan, weights, the comparison with the mallard and plumage. \"Size and look\" covers these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "51fd337110aac40c3afe4bc7e93d524285fd5172d8985b10c21b3501541d7d53",
+   "note": "The quotation \"the eggs, 7–10 in number\" is from Saunders' 1899 Manual, p. 430.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "bf5cd7dd1730d260afdca1157c41f49461739f3e22df337b7994cbe0f50f47d8",
+   "note": "The title covers what stands under it: flocking and flight (behaviour), the male's \"proop-proop\" whistle and the female's quack and croak (voice), and courtship. It claims nothing beyond these.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Description/p3/s3",
+    "wp:Description/p4/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United Kingdom is filled whole for “Great Britain”, and Turkey for “Asia Minor”, though the book means less. The legend keeps the book’s words as they run: of the lands in them, the north of Europe, “the rest of the Continent” and “the Indian region” are not drawn. “About this map” says why, and lists the other places left out.",
+   "key_sha256": "8bb78431dbe645296fea286e9c139d28d021f9c64f2bec16a71572eac09f93a5",
+   "note": "The book names \"Great Britain\" and \"Asia Minor\", and the line itself says they are less than the United Kingdom and Turkey. The legend's quoted words contain \"the northern portions of Europe\", \"the rest of the Continent\" and \"the Indian region\", none of which is drawn, and the map lists the other places left out.",
+   "rests_on": [
+    "range1",
+    "range4",
+    "range5",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the northern portions of Europe”, and the map does not draw it: a part of a continent, told by a direction (“the northern portions”), not a land named by its own name.",
+   "key_sha256": "7e3a8d0955e005e5a6f2287a66fb3e78a5b38c6b766271739a4e3eed34ce11bb",
+   "note": "\"It breeds abundantly in the northern portions of Europe\" gives a direction within a continent, not a land named by its own name.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “over the rest of the Continent”, and the map does not draw it: a part of a continent (“the rest of”), and the continent is not named by its own name.",
+   "key_sha256": "8dcfb6fb534e78f3b7a31672b800ae2c43bf3c70bc895266a373d8fe42a05195",
+   "note": "\"found over the rest of the Continent\" means a remainder of an unnamed continent, as the line says.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “it has been met with up to 72° N. lat. in Alaska, and thence eastward to Labrador; its winter migrations reaching to the West Indies and Panamá”, and the map does not draw it: limits and a direction (“up to 72° N. lat.”, “eastward to”, “reaching to”): the book says how far the bird goes, and “met with” need not mean more than that it was recorded in Alaska.",
+   "key_sha256": "230627e1b6ed3e7320ab8725d66862f6050c0eff3b4991c9313be3fab83ea60b",
+   "note": "\"met with up to 72° N. lat. in Alaska, and thence eastward to Labrador; its winter migrations reaching to the West Indies and Panamá\" gives limits and directions. \"Met with\" says only that the bird was found there.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Canada, Alaska, the Midwest of the United States and Russia, which sentences of Wikipedia’s add as breeding lands. The United Kingdom keeps the book’s “Lives”, though the third line below, from Wikipedia, has the bird there perhaps all year. Northern Europe as a whole, Poland, Mongolia and Panama, named below, are not drawn.",
+   "key_sha256": "f66e0f83c70f90d10d2818ab952604f119413d152b4a0a04109b5e08f9604ec9",
+   "note": "Wikipedia adds the breeding lands: \"breeds ... in Canada, Alaska […]\" and \"breeding populations ... including Russia\". \"Great Britain ... may be present […]\" is the third line below, matching \"perhaps all year\". Northern Europe, Poland (\"as far south […]\"), Mongolia and Panama are absent from the map's filled areas.",
+   "rests_on": [
+    "range1",
+    "range4",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Canada”, “Alaska” and “Midwest (United States of America)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada, Alaska and the Midwestern United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c2b397078cfcba7f705ca598ff90c793aaf4a2c11070e91c34d7ab577b8e06af",
+   "note": "\"breeds ... and in Canada […]\": these lands are named as breeding places. The hedge \"about\" applies only to Poland and Mongolia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "which",
+   "kind": "say",
+   "round": "911",
+   "verdict": "true",
+   "line": "The United Kingdom is filled whole for “Great Britain”, and Turkey for “Asia Minor”, though the book means less. The legend keeps the book’s words as they run: of the lands in them, the north of Europe, “the rest of the Continent” and “the Indian region” are not drawn. “About this map” says why, and lists the other places left out.",
+   "key_sha256": "20d8437d4fbaa87eaa8794636ac23dd33c15e74cd5266f091bfae86991dab5f1",
+   "note": "The map fills the United Kingdom for “a regular visitor to Great Britain” and Turkey for “Asia Minor”, and the line admits the book means less. “The northern portions of Europe”, “the rest of the Continent” and “the Indian region as far south as Borneo” stand under “Named in the book, not drawn”. What “About this map” says is not among the grounds, so that part could not be checked.",
+   "rests_on": [
+    "range1",
+    "range4",
+    "range5",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "911",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Canada, Alaska, the Midwest of the United States and Russia, which sentences of Wikipedia’s add as breeding lands. The United Kingdom keeps the book’s “Lives”, though the third line below, from Wikipedia, has the bird there perhaps all year. Northern Europe as a whole, Poland, Mongolia and Panama, named below, are not drawn.",
+   "key_sha256": "0f990fc66fa0750067b5a6bbc86ba036b275918e671357c9cff2e5ce221dd65d",
+   "note": "Canada, Alaska and the Midwest come from “breeds … in Canada, Alaska […]”, and Russia from “breeding populations … including Russia”. The third line on the page reads “Great Britain … may be present […]”, which the note hedges with “perhaps”. Poland, Mongolia and Panama are not in the map’s fills.",
+   "rests_on": [
+    "range1",
+    "range4",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anas acuta",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "911",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds abundantly in the northern portions of Europe; in tolerable numbers in Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5c1fa5d9056e9d845d73832d897ebf98e29611a74f6b3073d613f04e6460fa9d",
+   "note": "“in tolerable numbers in Holland” says the bird breeds there, and Holland is an older, shorter name for the Netherlands. If the book means only the Holland provinces, the rule allows filling the whole area.",
+   "rests_on": [
+    "range4"
+   ]
+  }
+ ]
+}

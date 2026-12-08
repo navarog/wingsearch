@@ -1,0 +1,750 @@
+{
+ "bird": "Eremophila alpestris",
+ "slug": "horned-lark",
+ "name": "Horned Lark",
+ "sources": {
+  "wikipedia": "Horned_lark",
+  "wikidata": "Q207249"
+ },
+ "why": [
+  "The lead is the “horns”: the article names the bird for the feather tufts of the summer male, the 1903 book traces the black bar that ends in the tuft, and the book’s figure of the head shows it. The other name, shore lark, stands beside them.",
+  "Nesting carries the numbers: the clutch, and three spans of days on one ruler. The article has no sentence on food and the book’s passages have none, so Food is left out. The map is the 1903 book’s, which speaks there of its typical form, with the United Kingdom added from the article; Europe as a whole is not drawn."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf561",
+  "alt": "An old black-and-white engraving of a bird’s head and neck, seen from the side and facing right, with a short pointed bill. A dark band lies on the top of the head with a small pointed tuft sticking out behind it, a dark patch runs from the bill past the eye and down the cheek, and a dark band crosses below the pale throat.",
+  "credit": "From Coues, 1903, p. 505, in the lower part of the page. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The black “horns”",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In summer the male has two black “horns”: tufts of feathers on his head. They gave the bird its American name.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book traces the horn: a black bar crosses the front of the top of the head, runs along the sides of the crown and ends in a tuft.",
+      "on": [
+       "look2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Europe calls it the “shore lark”: across most of Europe people see it most often in winter, on the flats of the seashore.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Unlike most other larks it is easy to know on the ground: its face is boldly marked in yellow and black.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above it is mainly brown-grey, below it is pale.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book adds a large, distinct black patch on the breast, shaped like a shield.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail1",
+      "say": "Its tail is mostly black, except for the middle feathers. Against the paler body that contrast shows best in flight.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "A 1903 book gives two measures of the male, his length and his extent, and names no unit beside them.",
+      "on": [
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "size1q",
+      "quote": "size3"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open ground is where this bird lives.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "North America has no other larks for it to compete with. There you can find it on prairies and farmland as well, in deserts, and on airports and golf courses.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Its breeding places in Eurasia lie above the tree line, up in mountains and far in the north.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "2-5 gray eggs",
+        "on": [
+         "wp:Breeding_and_nesting/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 3–5",
+         "to": "eggs 3–5"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Readying the site",
+        "stat": {
+         "id": "prep",
+         "fig": "2–4",
+         "unit": "days",
+         "as": "2–4 days",
+         "on": [
+          "wp:Breeding_and_nesting/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "10–12",
+         "unit": "days",
+         "as": "10–12 days",
+         "on": [
+          "wp:Breeding_and_nesting/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "Chicks in the nest",
+        "other": true,
+        "stat": {
+         "id": "nestl",
+         "fig": "8–10",
+         "unit": "days",
+         "as": "8–10 days",
+         "on": [
+          "wp:Breeding_and_nesting/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Only the female picks the nest site, early in spring: a natural dip in bare ground, or a hollow she digs herself with bill and feet.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "She weaves it of small roots, cornstalks, fine grasses and other plant stuff, then lines it with feathers, fur and down, and occasionally lint.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are gray with brown spots. Each is about 1 inch long and 0.5 inch wide.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "court1",
+      "say": "When courting, the male sings to the female as he flies in circles above her.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "court1b",
+      "say": "Then he folds his wings and dives at her, opening them again just before he would reach the ground.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its calls are high-pitched and weak; they lisp or tinkle.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "Like many larks it sings while flying: a few chips first, then a warbling trill that climbs.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "par1",
+      "say": "Both parents feed the chick and defend it during its time in the nest.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "par1b",
+      "say": "In the south a female can have two or three broods in one year; in the north one brood is more common.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "CAN",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "habits1",
+       "from": "breeds beyond the U. S. in easterly parts of British America",
+       "to": "breeds beyond the U. S. in easterly parts of British America"
+      }
+     },
+     {
+      "area": "GRL",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "habits1",
+       "from": "also Greenland",
+       "to": "also Greenland"
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "habits1",
+       "from": "breeds beyond the U. S.",
+       "to": "breeds beyond the U. S."
+      }
+     },
+     {
+      "area": "su-USB",
+      "kind": "winters",
+      "word": {
+       "id": "map4",
+       "word": "habits1",
+       "from": "common in flocks in the E. U. S. in winter",
+       "to": "common in flocks in the E. U. S. in winter"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "Northern Hemisphere at large",
+       "to": "Northern Hemisphere at large"
+      },
+      "why": "a half of the world; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "the region about Hudson’s Bay",
+       "to": "the region about Hudson’s Bay"
+      },
+      "why": "a region told by a bay; a bay is no land, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habits1",
+       "from": "abundantly in Labrador",
+       "to": "abundantly in Labrador"
+      },
+      "why": "Labrador is a part of Canada, which the map already fills as “Breeds” for the words before these"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habits1",
+       "from": "S. to the Carolinas and Illinois, or about lat. 35°",
+       "to": "S. to the Carolinas and Illinois, or about lat. 35°"
+      },
+      "why": "a limit (“S. to”) and a line of latitude: the book says how far south the winter flocks go, not that the bird fills those states"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habits1",
+       "from": "identical with alpestris of Europe",
+       "to": "identical with alpestris of Europe"
+      },
+      "why": "the book names Europe only to say that its typical form is the same as the European bird; it does not plainly say that the bird is found there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Canada (the book’s “British America”) and the United States without Alaska and Hawaii are each filled whole, though the book says “easterly parts” and “E. U. S.”. The book says this of what it calls the typical form.",
+    "on": [
+     "habits1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "GBR",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "UK"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Canada, Greenland and the United States are filled from a 1903 book, the United Kingdom for a sentence of Wikipedia’s. The first line below names more breeding land: much of North America, the far north of Europe and of Asia, and mountains of south-east Europe. The rest of Europe, Asia and Colombia are not filled.",
+    "of": [
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds over much of North America, with the high Arctic at one end and the Isthmus of Tehuantepec at the southern end. It also breeds in the northernmost parts of Europe and of Asia, and in mountains of south-east Europe.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Colombia has one more population, isolated on a plateau.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Birds in the southern part of the range mainly stay all year. Northern ones migrate and spend the winter further south.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Along the coasts of the UK, and in eastern England, it stops over in winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Under the United States’ Endangered Species Act, one subspecies was listed as threatened in 2013: the streaked horned lark.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "According to the Breeding Bird Survey of North America, populations of the horned lark are going down.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In 2016 a conservation plan for landbirds, by Partners in Flight, put it among the common birds that are in steep decline.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The decline could come from loss of habitat, through farm pesticides, growing towns, people moving in, and reforestation, which turns the disturbed places these birds prefer back into forest. Collisions at airports and at wind farms could play a part too.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Beside her nest the female often lays a “doorstep”: dung, corncobs or pebbles on one side.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "One guess is that it covers the earth she dug out and hides the nest better.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 2020 the frozen body of a horned lark, a female, came to light in Siberian permafrost in the Russian Far East. It was complete and well preserved.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "She died about 44,000 to 49,000 years before the present, a span the article gives with a margin of error.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says that this bird, or some of its subspecies, starts nesting very early in April or even in March, sometimes before the snow is gone.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758 as Alauda alpestris.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Alpestris is a Latin word made from Alpes, the Alps. In English it says “of the high mountains”.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book gives “alpine” for alpestris and heads its account with two names: Horned Lark and Shore Lark.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Forty-two subspecies are recognized at present, and many of them have “shore lark” as their common name.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Subspecies/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the breeding season a male defends his territory against other males; a female will occasionally chase off a female that intrudes.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s1"
+   ],
+   "why": "the page ran long; the courting flight is the more telling behaviour"
+  },
+  {
+   "say": "A 1903 book: the eggs vary greatly in tone, but are always plentifully and heavily marked with brownish-gray or dark stone-gray on a grayish or greenish-white ground.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long; the article’s line on the egg colour says it shorter"
+  },
+  {
+   "say": "A 1903 book: the nest is made of grasses and sunk in the ground.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s two lines on the nest say the same with more detail"
+  },
+  {
+   "say": "The nest measures about 3 to 4 inches across; inside it is about 2.5 inches wide and 1.5 inches deep.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s7"
+   ],
+   "why": "the page ran long; the measures are in inches, and a figure on the page is metric"
+  },
+  {
+   "say": "How a nest is built can differ with the small-scale climate, the weather and the danger from predators.",
+   "on": [
+    "wp:Breeding_and_nesting/p3/s1"
+   ],
+   "why": "hard words for a child of ten, and the sentence names no example"
+  },
+  {
+   "say": "As of 2016 it was not on the Watch List kept for North America’s birds.",
+   "on": [
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "a list’s name that says little to a child; the line on the steep decline rests on the same sentence"
+  },
+  {
+   "say": "Its genus today is Eremophila, which it shares with Temminck’s lark. A German naturalist, Friedrich Boie, introduced that genus in 1828.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page ran long; a genus and the year it was set up say little to a child of ten"
+  },
+  {
+   "say": "Linnaeus worked from what Mark Catesby, an English naturalist, had written and drawn in a book that came out from 1729 to 1732.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the first description and the meaning of the name"
+  },
+  {
+   "say": "Linnaeus gave North America as the place the species was described from; that has since been narrowed to the coast of South Carolina.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "needs “type locality” explained; not for a child of ten"
+  },
+  {
+   "say": "A genetic study of 2014 found six groups in it that may one day count as species of their own; a 2020 study suggested four species instead.",
+   "on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2"
+   ],
+   "why": "the page ran long, and the second sentence counts Temminck’s lark among the four in a way that is hard to say plainly"
+  },
+  {
+   "say": "A study of 2023 found Temminck’s lark sitting inside the group of forms that count today as this lark’s subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "needs “clade” and “taxa” explained"
+  },
+  {
+   "say": "The horned lark is thought to have parted from Temminck’s lark around the Early to Middle Pleistocene.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "an age of the earth that the page cannot explain from its sources"
+  },
+  {
+   "say": "Remains from the Late Pleistocene are known from about a dozen places, some of them in the United States, Italy, the United Kingdom and Russia; the earliest fossil known is from Spain and around 0.8 to 1 million years old.",
+   "on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the frozen bird of Siberia is the better fact of the deep past, and Fun facts has three"
+  },
+  {
+   "say": "The frozen bird stood between two subspecies, flava and brandti, and nearer to flava.",
+   "on": [
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "the sentence calls the one bird a species; too unsure to say plainly"
+  },
+  {
+   "say": "In North America there are several races; their males differ in the pattern of the face and the colour of the back, most of all in summer.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long; Size and look has four tiles"
+  },
+  {
+   "say": "Penicillata, the race of southern Europe’s mountains, has a greyer upper side and white in its face where the others have yellow.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "a detail of one subspecies; Size and look has four tiles"
+  },
+  {
+   "say": "It is a lark, of the family Alaudidae, and lives right across the northern half of the world.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the range line and the map say where it is found; the family’s name adds little for a child"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the bird’s weight as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Horned lark”, the revision of 18 November 2026: a list under the heading “Description” has a line for the weight; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q207249, as it stood on 14 November 2026: no mass. Coues, 1903, vol. 1, pp. 505–506: none.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "Length and wingspan: no sentence of the article gives either; both stand only in the article’s list of measurements, which a page does not cite. The wingspan on the face is Wikidata’s 32 cm (its source is the British Trust for Ornithology’s BirdFacts); the card prints 30. The 1903 book’s length and extent of the male are shown in the book’s own words: the passage names no unit (by the book’s habit they are inches, which the passage does not say), so they are no figure and no row of a ruler. The generator has no kind of note for a length that is not shown, so it is said here.",
+  "The clutch: Wikipedia has 2 to 5 eggs, the 1903 book 3–5. Both are shown. Wikidata’s “litter size” is 3.2, a number with a fraction and by its look a mean: not shown.",
+  "Food: the article has no sentence on what the bird eats, and none of the book’s proved passages speaks of food. The part is left out; the card’s food signs are not a source for a page.",
+  "The map, the book’s form: the passage opens with the Northern Hemisphere at large and then speaks of what the book calls the typical form (breeding beyond the United States, wintering in their east). The fills follow those words by the rule of names, so the United States are drawn as a winter land only, though the article has the species breed over much of North America. The line under the map says so.",
+  "The map, Europe: not filled, after three forms that a second reader would not pass. First, whole as “Lives” for the book’s words that its typical form is the same as the alpestris of Europe: the book names Europe there in passing and does not plainly say the bird is found in it (Europe is now listed among the places not drawn for the book). Then for the article’s sentence on where the bird is seen in winter over most of Europe, as “Winters” and then as “Lives”: the reader held that the sentence speaks of sightings and of the name. A fill as “Breeds” for the sentence on the breeding range was not tried: that sentence means the northernmost part and the south-east mountains, it names Asia in the same breath, and both continents filled whole would say far more than it does. So of Europe only the United Kingdom is drawn, and the line under the map says that the rest is not.",
+  "The map, Canada and Labrador: “British America” is read as an old name of Canada, as other pages of the set do, and filled whole for its easterly parts. Labrador is not drawn by itself: the set has it only as one area with Newfoundland, and it lies inside the filled Canada.",
+  "The map, Greenland: “also Greenland” follows the clause on breeding and is drawn as “Breeds”.",
+  "The map, the United Kingdom: added as “Winters” for the article’s sentence that has the bird stop over there in winter, on the coasts and in the east of England (clause “named”). Not added: North America as a whole (it would paint over the book’s fills), Asia and Europe (above), Colombia (a population cut off from the rest), and the lands the article names only for fossils.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s sentences state no Red List status; its box does (the same one, no year). The listing of one subspecies in the United States in 2013 stands beside the status as the article’s. The sentence on the conservation plan of 2016 and the watch list is named in status_read though the generator’s words do not find it: it speaks of a label and a list.",
+  "The frozen bird’s age: the article’s sentence gives the span of years and then an error margin followed by the word “thousand”, which reads like a slip. The page says the span as it stands and says that a margin is given, without its size. A shorter wording that left the margin out was read “false”.",
+  "The picture: the cut shows the head only. The build’s record of the figure takes the initials E. C. of the caption for the book’s author, Elliott Coues; the credit keeps to the lettering.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "a label of a North American conservation plan and a watch list, not the Red List; it names no Red List status of the bird and no year of one"
+  }
+ ]
+}

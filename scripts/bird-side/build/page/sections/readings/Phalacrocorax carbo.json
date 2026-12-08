@@ -1124,6 +1124,24 @@
     "range2",
     "range3"
    ]
+  },
+  {
+   "bird": "Phalacrocorax carbo",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "Asia and Greenland are each filled whole, though the book leaves out Asia’s high north and sets a limit at about 70° N. for Greenland. Europe is filled as “Lives”, but for the lands drawn as “Breeds”: the United Kingdom (for the British coast-line), Ireland and Northern Ireland (for the book’s Ireland), and the Netherlands (for Holland). Australia and New Zealand are filled for a sentence of Wikipedia’s, not for the book’s words. “About this map” lists the other places the book names that are not drawn.",
+   "key_sha256": "89796ea60a51ea386de47da6a40ef5e49c19366dea5b4aeec9f3e7c0ac3f12f7",
+   "note": "The map's rule text agrees with each claim. It lists Lives: Europe, Faroe Islands, Iceland, Greenland, Asia, Australia, New Zealand and Breeds: United Kingdom, Ireland, Northern Ireland, Netherlands. The legend ties Australia and New Zealand to Wikipedia's 'Australian and New […]', and the book's 'except in the high north' and 'up to about 70° N. lat.' limits are owned. The grounds show the list as 'Named in the book, not drawn' but do not show the heading 'About this map', so that name is not checked.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "nest3",
+    "nest4",
+    "range2",
+    "range3"
+   ]
   }
  ]
 }

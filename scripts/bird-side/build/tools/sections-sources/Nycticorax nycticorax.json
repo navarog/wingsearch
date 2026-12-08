@@ -1,0 +1,26 @@
+{
+ "bird": "Nycticorax nycticorax",
+ "files": {
+  "sections/wikipedia/Black-crowned_night_heron.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-crowned_night_heron",
+   "fetched": "2026-12-06T17:06:56Z",
+   "bytes": 267025,
+   "sha256": "36463a00d9fd9fb1da509c043284e46eebe84ac49849703ea7652c593d7dddb4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q126216.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q126216.json",
+   "fetched": "2026-12-05T02:37:41Z",
+   "bytes": 277498,
+   "sha256": "8ef3a2c8365bba5f3c56ba540c449f84664e101bf7ea8efa385a2d2cfb34f03f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q126216.html": {
+   "url": "https://www.wikidata.org/wiki/Q126216",
+   "fetched": "2026-12-06T17:07:22Z",
+   "bytes": 996260,
+   "sha256": "b8dfa3cc50cf437a00772b3801f1cbe5b53975992ab4777f638043b7c635cc87",
+   "licence": "CC0 1.0"
+  }
+ }
+}

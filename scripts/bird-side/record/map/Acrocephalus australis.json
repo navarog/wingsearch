@@ -1,0 +1,31 @@
+{
+ "bird": "Acrocephalus australis",
+ "fills": [
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "South Australia and New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "South Australia and New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the banks of the rivers to the northward of Liverpool Plains",
+   "why": "the book names rivers, and says where they lie only by a direction from a plain",
+   "fact": "nd1"
+  }
+ ]
+}

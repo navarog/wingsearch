@@ -1,0 +1,14 @@
+{
+ "bird": "Spatula clypeata",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "small crustaceans",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled: pointed head with one round eye, long feelers swept back, ringed body segments, small legs underneath and a fanned tail (could also be: a crayfish or small lobster (but it has no large claws); shrimp is likelier)",
+   "verdict": "fits",
+   "note": "A shrimp is a plain example of a small crustacean.",
+   "round": "icons-701"
+  }
+ ]
+}

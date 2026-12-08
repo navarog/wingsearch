@@ -1101,6 +1101,147 @@
    "rests_on": [
     "wp:Migration/p1/s2"
    ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "England, Wales and the two parts of Russia are each filled whole, though the book names only their shores or their north. For its Ireland, Ireland and Northern Ireland are both filled. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "1c2fdc49309904422263badad3d307ccc3573337c259daadf4467f549524ebb2",
+   "note": "The book gives \"along the shores of England and Wales\", \"Northern Russia\" and \"across Northern Siberia\", so only shores or the north, yet the whole areas are filled. \"In Ireland\" stands for both Ireland and Northern Ireland, and the map does list what is \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "habitat2",
+    "voice1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Northern America. That area is filled whole, though the first line below gives only the north of North America. For the book’s “Scandinavia” the main part of Norway and Sweden are filled; of Europe, only the lands in the legend are drawn.",
+   "key_sha256": "a0624f40c145ae75f1280952c3cf8d396133441696b473bef1392c6e8a735d16",
+   "note": "The legend takes every fill from Saunders 1899 except Northern America, which rests on Wikipedia's \"northern North America\". Norway (main part) and Sweden stand for \"Scandinavia\", and the other European lands are not drawn.",
+   "rests_on": [
+    "habitat1",
+    "range1",
+    "nest1",
+    "habitat2",
+    "voice1",
+    "wp:Breeding/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "951",
+   "verdict": "doubt",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “This species breeds in Greenland, Iceland, the Færoes, Scandinavia, Northern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2070606de8bcf34d1b6ad300c12927cae123bdbea9210d21a3e4ec123dffe2d0",
+   "note": "The book says \"breeds in ... Scandinavia\", a name for a wider region, not a name of Norway itself. Reading it as the peninsula carries Norway as a part, but the words do not name the area as the rule asks.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "951",
+   "verdict": "doubt",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “This species breeds in Greenland, Iceland, the Færoes, Scandinavia, Northern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7d9b2bfdc6c73ecf44953e8b35cf4e981d716f836f5062cf652e4646cb052b4d",
+   "note": "The book says \"breeds in ... Scandinavia\", which covers Sweden only as part of a wider region and does not name it. Whether that carries the fill under the rule is unclear.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map6w",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "the book says “This species breeds in”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "key_sha256": "fd2aa10ccf8863e311e820e878d7e62e2d842fb3cf87e010ef06ff879fdb8a4e",
+   "note": "The book's sentence begins \"This species breeds in\" and names \"Scandinavia\". The ruling is quoted as the map owner's, and the grounds do not contradict it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "England, Wales and the two parts of Russia are each filled whole, though the book names only their shores or their north. For its Ireland, Ireland and Northern Ireland are both filled. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "66f5c403e667b20b4e0f2db586cd4cf9195fa216d3ca40ecad89ca475f837260",
+   "note": "The book names \"the shores of England and Wales\", \"Northern Russia\" and \"Northern Siberia\", so only their shores or north, yet these areas are filled whole. \"In Ireland … it nests\" covers the whole island, so Ireland and Northern Ireland are filled. The map's \"Named in the book, not drawn\" list exists.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "habitat2",
+    "voice1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Norway and Northern America. That area is filled whole, though the first line below gives only the north of North America; of Europe, only the lands in the legend are drawn.",
+   "key_sha256": "9c9bd574aa12c21e58b4e0684c1f8150cceb692d70b4a9075ec11e00ad40ff0e",
+   "note": "The book is Saunders 1899. Wikipedia's \"northern North America\" stands behind the Northern America fill, which is filled whole. The Iceland/Ireland/Britain/Norway sentence stands behind the Lives fill for Norway, which the book's Scandinavia also fills. Wikipedia's \"Europe\" is not drawn beyond the legend's lands.",
+   "rests_on": [
+    "habitat1",
+    "range1",
+    "nest1",
+    "habitat2",
+    "voice1",
+    "habitat2",
+    "wp:Breeding/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Scandinavia”. The legend’s word rests on: the book says “This species breeds in”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dba78a4927859a07fa0e4e400aa8892a502c2ad0e2415845282f4dd39b688738",
+   "note": "The book says \"This species breeds in … Scandinavia\", which supports Breeds. By the ruling of 7 Dec 2026, Norway (main part) is filled whole for \"Scandinavia\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Scandinavia”. The legend’s word rests on: the book says “This species breeds in”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "725ef6ae65697bdd385e394df04d9327fa414d9348165f96856fdc310aaeb8dd",
+   "note": "The book says \"This species breeds in … Scandinavia\", which supports Breeds. By the ruling, Sweden is filled whole for \"Scandinavia\".",
+   "rests_on": [
+    "habitat2"
+   ]
   }
  ]
 }

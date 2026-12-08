@@ -1,0 +1,71 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals, THE SHOVELER. with full stop. Second line: the Latin name is set in small capitals with the acute accents on the first a of Spátula and the first a of clypeáta, then (Linnæus). in brackets with the æ ligature.",
+   "words": "THE SHOVELER. Spátula clypeáta (Linnæus)."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The print has curly double quotation marks, as the words have. The hyphen of 'Broad-bill' stands at a line end (Broad- / bill), so the print cannot show whether the compound has a hyphen of its own; 'Spoon-bill' has a clear hyphen inside the line. Figures 1876 clear.",
+   "words": "This species—sometimes called the “Spoon-bill” or “Broad-bill”—is chiefly a visitor to this country during cold weather; but since the Act for the Preservation of Wild Fowl was passed in 1876 increasing numbers have remained to breed with us, though less frequently in our southern and western counties, where localities suited to their habits are few."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "It nests regularly in some parts of Norfolk and Lincolnshire, and sparingly in Yorkshire, Durham and Northumberland; while in Nottinghamshire and some parts of the Midlands it is becoming more abundant; and, though rarer in Wales, and on the west side of England, a few pairs inhabit the marshes on the Cumberland side of the Solway."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'Outer islands' has a small i in the print, as the words have; '(W. Evans).' in brackets.",
+   "words": "In Scotland it nests in Kirkcudbrightshire, Roxburgh, and some other southern counties, but its principal breeding-haunts are between the Forth and Tay, while nests have been found up to Sutherland and the Orkneys, as well as on Tiree in the Inner Hebrides, though the bird is almost unknown in the Outer islands (W. Evans)."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The cut-out ends with 'south-' at the end of the line, the word being divided there.",
+   "words": "In summer the Shoveler seldom goes further north than the Arctic circle, but from Denmark, the Baltic, and even Archangel south-"
+  },
+  "nest4-2": {
+   "same": true,
+   "note": "The cut-out begins with 'ward,', the second half of the divided word.",
+   "words": "ward, it nests down to the African side of the Mediterranean, where numbers of migrants appear in winter, and some visit the Canaries."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In the cold season the Shoveler is abundant in Egypt and Nubia; it is even said to be resident in the elevated regions of Abyssinia; and its migrations extend to Cape Colony."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "68° with the degree sign; Panamá has the acute accent on the last a in the print.",
+   "words": "Across Asia south of 68° it is found in suitable localities, visiting India, China, Japan, the Malay Archipelago, Australia, and even the Gilbert Islands during cold weather; while in America this widely-distributed species breeds from Alaska to Texas, wintering as far south as Panamá."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "The nest is usually on dry ground, among heather, rank vegetation or tufts of sedge, and is made of fine grass, with a lining of down plucked by the female from her body after she begins to sit."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "Short dash between 8 and 14; raised point in 1·4; old-style figures. 'measure-ments' is divided at a line end.",
+   "words": "The eggs, 8–14 in number, are of a pale greenish-buff colour: measurements 2 by 1·4 in."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "'took, took' is in italics.",
+   "words": "The note in pairing-time may be syllabled as took, took; otherwise the bird is comparatively silent."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The Shoveler feeds on grasses, worms, slugs, snails, aquatic and other insects, and small crustaceans; its flesh is well-flavoured, rivalling that of the Gadwall or the American Canvas-back."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The print goes on with ' ; wing' after 'in.'",
+   "words": "Length 20 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 9·5; small letter w in 'wing'.",
+   "words": "wing 9·5 in."
+  }
+ }
+}

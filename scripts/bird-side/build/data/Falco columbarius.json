@@ -1,0 +1,444 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Falco columbarius",
+ "common": "Merlin",
+ "card": {
+  "id": 518,
+  "common": "Merlin",
+  "set": "promoEurope",
+  "points": 3.0,
+  "wingspan_cm": 58,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Merlins prey on flocks of birds, often flying from behind trees to surprise them.",
+  "power": "When another player tucks a [card] behind a bird with a [flocking] power, tuck 1 [card] from the deck behind this bird.",
+  "color": "pink",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 437,
+   "page": "426",
+   "lines": [
+    [
+     437,
+     15
+    ],
+    [
+     437,
+     15
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "426",
+     "text_layer": "1268. JEsalon regulus. The Merlin.",
+     "text": "1263. Æsalon regulus. The Merlin.",
+     "differences": [
+      {
+       "text_layer": "1268. JEsalon",
+       "scan": "1263. Æsalon"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Æsalon regulus, “The Merlin”: the card's bird under an older name, as found in British India",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n437/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 438,
+   "page": "427",
+   "lines": [
+    [
+     438,
+     9
+    ],
+    [
+     438,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "427",
+     "text_layer": "Length of females about 12; tail 5*5; wing 8*75; tarsus 1*5; mid-toe 1*3; bill from gape *8: length of a male 11, wing 8.",
+     "text": "Length of females about 12; tail 5·5; wing 8·75; tarsus 1·5; mid-toe 1·3; bill from gape ·8: length of a male 11, wing 8.",
+     "differences": [
+      {
+       "text_layer": "5*5",
+       "scan": "5·5"
+      },
+      {
+       "text_layer": "8*75",
+       "scan": "8·75"
+      },
+      {
+       "text_layer": "1*5",
+       "scan": "1·5"
+      },
+      {
+       "text_layer": "1*3",
+       "scan": "1·3"
+      },
+      {
+       "text_layer": "*8",
+       "scan": "·8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n438/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n438/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range0",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 438,
+   "page": "427",
+   "lines": [
+    [
+     438,
+     11
+    ],
+    [
+     438,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "427",
+     "text_layer": "The Palsearctic region.",
+     "text": "The Palæarctic region.",
+     "differences": [
+      {
+       "text_layer": "Palsearctic",
+       "scan": "Palæarctic"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n438/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n438/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 438,
+   "page": "427",
+   "lines": [
+    [
+     438,
+     11
+    ],
+    [
+     438,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "427",
+     "text_layer": "The Merhn is found iu the Western Himalayas, the Punjab and Smd,but only, so far as is known, in winter.",
+     "text": "The Merlin is found in the Western Himalayas, the Punjab and Sind, but only, so far as is known, in winter.",
+     "differences": [
+      {
+       "text_layer": "Merhn",
+       "scan": "Merlin"
+      },
+      {
+       "text_layer": "found iu",
+       "scan": "found in"
+      },
+      {
+       "text_layer": "Smd,but",
+       "scan": "Sind, but"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n438/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n438/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 438,
+   "page": "427",
+   "lines": [
+    [
+     438,
+     13
+    ],
+    [
+     438,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "427",
+     "text_layer": "It also visits Q-ilgit at the same season, and probably breeds farther north.",
+     "text": "It also visits Gilgit at the same season, and probably breeds farther north.",
+     "differences": [
+      {
+       "text_layer": "Q-ilgit",
+       "scan": "Gilgit"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n438/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n438/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 438,
+   "page": "427",
+   "lines": [
+    [
+     438,
+     15
+    ],
+    [
+     438,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "427",
+     "text_layer": "Eor courage and speed no Paicon ranks before the Merlin, and, despite its small size, it was formerly a great favourite with Palconers, both in Europe and in Asia.",
+     "text": "For courage and speed no Falcon ranks before the Merlin, and, despite its small size, it was formerly a great favourite with Falconers, both in Europe and in Asia.",
+     "differences": [
+      {
+       "text_layer": "Eor",
+       "scan": "For"
+      },
+      {
+       "text_layer": "Paicon",
+       "scan": "Falcon"
+      },
+      {
+       "text_layer": "Palconers",
+       "scan": "Falconers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n438/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n438/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 438,
+   "page": "427",
+   "lines": [
+    [
+     438,
+     17
+    ],
+    [
+     438,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "427",
+     "text_layer": "It hves chiefly on small birds, and nests on the ground, laying 4 to 6 brick-red eggs of the usual falcon type.",
+     "text": "It lives chiefly on small birds, and nests on the ground, laying 4 to 6 brick-red eggs of the usual falcon type.",
+     "differences": [
+      {
+       "text_layer": "hves",
+       "scan": "lives"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n438/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n438/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "range0",
+     "range1",
+     "range2",
+     "range3",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 437,
+   "parts": [
+    [
+     "Falco sesalon, Tunstall",
+     "regulus, Fall."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 437,
+   "parts": [
+    [
+     "Lithofalco sesalon, Blyth,",
+     "1871, p. 242."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 438,
+   "parts": [
+    [
+     "Bill dark slaty",
+     "brown (Hume)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "range0",
+  "range1",
+  "range2",
+  "range3",
+  "nest1"
+ ]
+}

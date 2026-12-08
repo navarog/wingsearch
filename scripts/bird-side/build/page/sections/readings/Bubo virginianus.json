@@ -1,0 +1,1113 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Bubo virginianus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early naturalists described this large owl of the Americas as a “winged tiger”, a “tiger of the air”. That is where another of its names comes from: the tiger owl.",
+   "key_sha256": "d0c228e0985ddcd59333b8cfc564e113660dad77bc3ba96111ece431a0a09e36",
+   "note": "The grounds say \"also known as […]')\" and \"a large owl […]\". The line keeps both phrases and their link to the name.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The “horns” are no horns at all. They are feather tufts, known as plumicorns.",
+   "key_sha256": "165173d82ab3b1bd4bbf341809786448cfbb589c4602cd3d0f523114bd125c5c",
+   "note": "The grounds say \"eyebrow-like 'horns […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What the tufts are for is not fully understood. The idea generally accepted is that other owls read them as a signal for the eye. Researchers agree that they do nothing for the owl’s hearing.",
+   "key_sha256": "3ad0db93f45370bbb3b5302181706c7db9fae8166f0474c8df8607b46f3afb96",
+   "note": "The line keeps \"not fully understood\" and \"hypothesis … visual cue … with other owls […]\". It also matches \"researchers agree that […]\". Leaving out the territorial and sociosexual context is only an omission.",
+   "rests_on": [
+    "wp:Description/p4/s4",
+    "wp:Physiology_and_measurements/p5/s5"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it a powerful bird, inferior to none in spirit or prowess.",
+   "key_sha256": "1ca71113416949ce82b817adc4c2c6030eae2ce44afa3185dd1360017c3e2ed0",
+   "note": "Coues 1903 says \"This powerful bird … inferior to none in spirit or prowess\". The book and year are right.",
+   "rests_on": [
+    "power"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s length: 43–64 cm",
+   "key_sha256": "8a48fbb84fe643676ddb6dcaf1cb047eb5036ebf4a28c6065e64024bf9944efd",
+   "note": "The grounds say \"Adult great horned […]\". The span, unit and subject all match.",
+   "rests_on": [
+    "wp:Physiology_and_measurements/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s wingspan: 91–153 cm",
+   "key_sha256": "d29c8467f39ef40b1060c4089cb14e09440f2922b5761a0c3ddf88b299c409f0",
+   "note": "The grounds say \"possess a wingspan […]\". The span, unit and subject all match.",
+   "rests_on": [
+    "wp:Physiology_and_measurements/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, on average: 1,608 g",
+   "key_sha256": "eec23baece4abdfda63e6d48a6b124d15a8ae62d7adaa61c32649fbd782f6df7",
+   "note": "The grounds say \"Mean body weight […] … for females\", and \"on average\" renders \"mean\".",
+   "rests_on": [
+    "wp:Physiology_and_measurements/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, on average: 1,224 g",
+   "key_sha256": "963b6bff9339b5d35ffbe3a4c3a4310f7c4ee1dbe5c8bc2da8d5c354e15566fb",
+   "note": "The grounds say \"1,224 g … for males\" as the mean body weight, and \"on average\" renders \"mean\".",
+   "rests_on": [
+    "wp:Physiology_and_measurements/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is somewhat bigger than a male. A 1903 book says she averages much larger.",
+   "key_sha256": "8b062f6d945936be7d3441ee1b994a3806a5fbbd808d30a517798e3d1506626d",
+   "note": "The grounds say \"Females are somewhat […]\", and Coues 1903 says \"♀ averaging much larger than ♂\". Both claims are rendered faithfully.",
+   "rests_on": [
+    "wp:Physiology_and_measurements/p1/s5",
+    "female"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A white patch of varying size marks the throat. A 1903 book calls this white collar the most constant colour-mark.",
+   "key_sha256": "731c6105a92431948b0fc5c37f5ce2448adead2c9bd677d42fa80881ae79b798",
+   "note": "The grounds say \"A variable-sized […]\", and Coues 1903 says \"A white collar on throat is the most constant color-mark\". Both speak of the white throat mark.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "collar"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As to where it lives, it ranks among the most adaptable owls in the world, or even among the most adaptable birds.",
+   "key_sha256": "e0884439e26fe1141e2b61e29a4fb2a3b60c807898fc014b4971c6147ebc766e",
+   "note": "The grounds say 'among the world's […]'; the line keeps the 'or even' and the habitat sense.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Woods, where it tends to roost and nest, next to open ground, where it often hunts: such places it prefers.",
+   "key_sha256": "a26c6a5cdd7f0867ac84aa5a7edfbbab1c3437c29541e43a7a34646da3e9a309",
+   "note": "The grounds say 'open habitats, which […]'. The line keeps 'often' and 'tend to'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "alt-ca",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In California: up to 2,100 m",
+   "key_sha256": "960a4945966e44a62fc0ed7ff010e1edfdb3f969d3311341f6e722dead364b83",
+   "note": "The grounds say they 'can be found […]'. The number, unit and 'up to' all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "alt-ro",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Rockies, up to: 3,300 m",
+   "key_sha256": "13a9d82c9f9ada16987349a859b218b7ea62dd21e4b2b35ca41488661dad4c8f",
+   "note": "The grounds say 'up to ... 3,300 m (10,800 […]'. The figure and 'up to' match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly on voles, mice and rats, hares and rabbits.",
+   "key_sha256": "8a7312264ca89e8c519c6eba0477b7b7cbe7bc9fd384641cdd0b6340a74b6eda",
+   "note": "The grounds say the diet 'consists primarily […]'. 'Mainly' keeps the hedge 'primarily'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counted one by one, the great majority of its prey are small rodents. Counted by weight, hares and rabbits matter most to the owls of North America.",
+   "key_sha256": "9754495ddf998b50ebf8b85365455d0380bd4600a583ccbdc70b38965e7b0f96",
+   "note": "The grounds say 'great majority of […]' and that by biomass 'the most […]'.",
+   "rests_on": [
+    "wp:Rodents/p1/s1",
+    "wp:Lagomorphs/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "sh-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Mammals: 87.6%",
+   "key_sha256": "1d46caa23dbb7d9a9028304bf92d87ac32aa9866413dfcff335f3accdb358eae",
+   "note": "The grounds give 87.6% for the 'diet in North America'. The fig name 'Mammals' does not keep 'in North America', so it can be read as the whole diet.",
+   "rests_on": [
+    "wp:Prey_and_trophic_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "sh-b",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Birds: 6.1%",
+   "key_sha256": "92c4e47a8cd3246531855af568a2ca731fbd022f1a71d98fd071b56c113bb1ef",
+   "note": "The grounds give 6.1% birds for the 'diet in North America' only. The fig name drops that limit.",
+   "rests_on": [
+    "wp:Prey_and_trophic_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "prey-n",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kinds of animal known as its prey: over 500 species",
+   "key_sha256": "a3cd23f9b4bff6fef569ff569942f09d70347d7a84e6181ab680f1699ab330b1",
+   "note": "The grounds say 'Over 500 species […]'. The line matches.",
+   "rests_on": [
+    "wp:Prey_and_trophic_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "need",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food one owl needs in a day: about 50–100 g",
+   "key_sha256": "eaffdbd7d8a2e831612d42ab354df7edc506c6fb9bc08a5c931951e0b17bc315",
+   "note": "The grounds say 'A single owl […]'. The hedge 'about' and the span are kept.",
+   "rests_on": [
+    "wp:Prey_and_trophic_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "ed5f397a08fc8a99ea058a83f6a819f3f6b707a64e456e2f9246ce66f22015f7",
+   "note": "\"There are usually […]\": the figure and its hedge \"usually\" are kept.",
+   "rests_on": [
+    "wp:Reproduction/p4/s11"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 28–37 days",
+   "key_sha256": "d1e49b41a2626feaf9d97a53989a309c79a53096ccb1f9a5e596d8c15a409acb",
+   "note": "\"The incubation period […]\" matches the span and unit.",
+   "rests_on": [
+    "wp:Reproduction/p4/s13"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like every owl, it does not build a nest of its own. It tends to search an area for a nest left empty, generally one that bigger birds such as hawks made, and moves in to raise its young.",
+   "key_sha256": "f52279acde3336588b437033505614959f385b25c8005ecc0e08d41d4fb1467b",
+   "note": "\"Like all owls… do not […]\" and \"tend to examine […]\": the hedges \"tend\" and \"generally\" are kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3",
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it laying in hollow trees or clefts of rock, occasionally on the ground, and often in the bulky stick nest of a crow, a large hawk or an eagle, which it takes over and renovates.",
+   "key_sha256": "47dafb1246b6325f805e9549212c9570a85f3b4d2fe91b8951d4bd9c9d36811f",
+   "note": "Coues 1903 gives \"hollows of trees or rifts of rocks, occasionally on the ground, often in a bulky nest of sticks… appropriating and renovating that of a Crow, large Hawk, or Eagle\"; the book and year are right and \"occasionally\" and \"often\" are kept.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of North America’s earliest nesters. Its eggs are often laid weeks, or even months, sooner than other birds of prey lay theirs.",
+   "key_sha256": "4a5154dbbc15305c8eaeab15b37ba7bc555b3c14f3c95f5e53d988dc01dc28dc",
+   "note": "\"one of the […]\": \"one of\" and \"often\" are kept, and \"birds of prey\" is a plain word for \"raptorial birds\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually the female alone sits on the eggs, and she rarely leaves the nest. The male catches food and carries it to her.",
+   "key_sha256": "02aee050cda2877f488591723851c35a08c9404f4e6228291820aa050fba26c0",
+   "note": "\"The female alone […]\": the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p4/s14"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At 6 weeks the young step out onto branches close by, and about a week later they start flying. Usually they are not capable fliers before they are about 10–12 weeks old.",
+   "key_sha256": "04ed06d460722925d4d229272d11a6b5ad43936e068b41660f6e676d2dc92041",
+   "note": "\"move onto nearby […]\" and \"not usually competent […]\": the figures and the hedges \"about\" and \"usually\" match.",
+   "rests_on": [
+    "wp:Reproduction/p5/s10",
+    "wp:Reproduction/p5/s11"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts mainly from a lookout, watching from a pole or another high perch. From up there it dives to the ground, its wings often folded, and ambushes its prey.",
+   "key_sha256": "d722afda607099ac9847cf94be4db6e25e2456c79fb213246c51f8de3bdadc62",
+   "note": "\"hunt mainly by […]\" and \"dive down to […]\": \"mainly\" and \"often\" are kept, and leaving out the snag is no fault.",
+   "rests_on": [
+    "wp:Hunting_behavior/p1/s4",
+    "wp:Hunting_behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "hunt1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it preys on birds and four-footed animals up to the size of farmyard fowls and rabbits, and often kills more than it can eat.",
+   "key_sha256": "94d5eca4bd428c2c97c0743f6d4746f97cc3df10166bc240498d8ec5a68bd752",
+   "note": "Coues 1903 says it \"preys upon birds and quadrupeds up to the size of domestic fowls and rabbits… it often kills more than it can devour\"; the line rephrases this faithfully and names the right book and year.",
+   "rests_on": [
+    "food"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like other owls it can fly with almost no noise that an ear could pick up. Saw-like front edges on its feathers help break up the swirling air of a wingbeat, and softer feathers help dull the sound.",
+   "key_sha256": "57fd11be5ca7c7c3bb1ccbfab801e1a96f693c7ffbd132681f5068a9fdc86d4f",
+   "note": "\"making almost no […]\" and \"softer feathers help […]\" are rendered without adding anything.",
+   "rests_on": [
+    "wp:Physiology_and_measurements/p2/s4",
+    "wp:Physiology_and_measurements/p2/s6"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "night1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is generally a bird of the night, though in some areas it may be up and about late in the afternoon or early in the morning. A 1903 book has it habitually abroad in the daytime, and by all appearance not bothered by sunlight at all.",
+   "key_sha256": "52391525bb4d3520077b8e2c06dc8d714c7f7d520c6c0bbdc0179f26542effe3",
+   "note": "\"Generally ... active at night […]\" and Coues 1903, \"habitually abroad in the daytime, apparently not at all inconvenienced by sunlight\", are both kept with their hedges.",
+   "rests_on": [
+    "wp:Behavior/p2/s2",
+    "day"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled for the book’s words “North America at large”, all of it but the Caribbean, which is left plain. It is marked “All year” because the book calls the bird non-migratory. The range the book gives for the typical form, the east of the continent north to Labrador, is not drawn by itself.",
+   "key_sha256": "25078451290d1998f4db4e2888e7a84c52f3066bdfb491a25a36f1d84dd3801f",
+   "note": "Coues 1903 gives \"a common inhabitant of North America at large\" for the lived-in area and \"It is non-migratory\" for the stay all year. The Caribbean is left plain on Wikipedia's \"West Indies\", and the line rightly says the typical form's range (\"Eastern N. Am., N. to Labrador\") is not drawn by itself.",
+   "rests_on": [
+    "power",
+    "typical",
+    "nest"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives across most of North America; in Central America it turns up very patchily. No other true owl of North America is spread so widely.",
+   "key_sha256": "722738f8f5b6ba57c5ff916657da5ba4d6ec0ae525e4608d5df320c7702365da",
+   "note": "\"Distributed throughout most […]\" and \"the most widely […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is rare or absent in Panama, Costa Rica, Nicaragua, El Salvador and southern Guatemala. It is also missing from the West Indies, from Haida Gwaii and from almost every island off the shores of the Americas.",
+   "key_sha256": "559a4967734496fbdca618f312afa6ce2aa053212796c556a3729968044e4cf3",
+   "note": "\"Absent or rare […]\" and \"absent from the […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes no yearly migration, not even where its range ends in the north; but owls of the north occasionally push south in times when food is short. A 1903 book calls it non-migratory.",
+   "key_sha256": "dcf06f5e3c0fda69a6eefa7227b8b97c15c48dc3faf2f7e02c8439368d0e7e6d",
+   "note": "\"Northern populations occasionally […]\" and Coues 1903, \"It is non-migratory\", carry the line.",
+   "rests_on": [
+    "wp:Territoriality_and_movements/p3/s7",
+    "nest"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In modern times most deaths have to do with people: owls fly into things people have made, among them barbed wire, power lines, cars and buildings.",
+   "key_sha256": "bff4e556e630f1cd9170c76c4efeba7b577747a499d2bbf4872ef8b84208b18f",
+   "note": "\"Most mortality in […]\" carries the line.",
+   "rests_on": [
+    "wp:Human-related_mortality/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was often named a pest, for the threat people saw in it to farm fowl, and small bounties were offered for dead owls. Today most countries forbid hunting and trapping it, though some may still go on, on a small scale.",
+   "key_sha256": "d5ddaf4e181a925d8ded90da3d6d055128ecefa9be72132d6001d7c6286898c2",
+   "note": "\"Frequently ... denominated a pest […]\" and \"may continue on […]\" carry the line. Leaving out small game is not a fault.",
+   "rests_on": [
+    "wp:Human-related_mortality/p2/s1",
+    "wp:Human-related_mortality/p2/s3",
+    "wp:Human-related_mortality/p2/s5"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The usual top age: about 13 years",
+   "key_sha256": "be3d50c4baf5e0fdbd3d6ecdd6b9e653ea473d5f864105b2186cccaa70c93ef4",
+   "note": "\"A more typical […] ... is approximately 13 years\"; the hedge is kept as \"about\".",
+   "rests_on": [
+    "wp:Longevity_and_natural_mortality/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "old-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The highest age in the wild: nearly 29 years",
+   "key_sha256": "949f7a3b8fed6ef8270689644cd2e82283edca7e041a6ec8ac37c55fde2b39d3",
+   "note": "The ground says \"almost 29 years […]\". The line drops \"recorded in North America\", so it can be read as a worldwide record for the wild.",
+   "rests_on": [
+    "wp:Longevity_and_natural_mortality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "old-cap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The record age in captivity: 50 years",
+   "key_sha256": "397f099c2409dfec6f58a592e4a88527556f62139b28fd5fb4a53e97614ba318",
+   "note": "\"In captivity, the […]\" carries the line.",
+   "rests_on": [
+    "wp:Longevity_and_natural_mortality/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Skunks have few regular hunters, and this owl is one. With its poor sense of smell, it is the only predator that routinely attacks them and gets away with it.",
+   "key_sha256": "51d21f771a66078343cd7e66a82c2d09ec3e5de70c86c93bb122fb2b8b303a77",
+   "note": "Matches \"one of the […]\" and \"Due to their […].\" Reading \"these bold mammals\" as skunks follows from the first ground.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Other_mammals/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One nest held what was left of 57 striped skunks.",
+   "key_sha256": "1fd275fb9814cee609f1d85176402cab8fad611ad6ec538d8c75f627757754dd",
+   "note": "Matches \"In one single […].\"",
+   "rests_on": [
+    "wp:Other_mammals/p2/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food it has not eaten may be left to freeze, in northern regions where big prey is common. Later the owl thaws it with the heat of its own body.",
+   "key_sha256": "b3baf6bbae93d94cd2a0570fc2036a0c6c6b049aadb9dca92a64488b36dbb179",
+   "note": "The hedge \"may\" is kept, and the line keeps \"In northern regions […]\" and \"thaw it out […].\"",
+   "rests_on": [
+    "wp:Hunting_behavior/p4/s8"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To look to the side, an owl has to turn its whole head, not its eyes. This owl’s neck can rotate 270°.",
+   "key_sha256": "9e0acff634593d542ba52d3db46397037005385f6383fbe3749f31292c42edfa",
+   "note": "Matches \"Instead of turning […]°.\"",
+   "rests_on": [
+    "wp:Physiology_and_measurements/p7/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, described the bird formally in 1788. He went by the account of George Edwards, an English naturalist, who had seen a live one from Virginia in a house at Chiswick.",
+   "key_sha256": "10c15a5c2fefd3c8b5449ae237bfaafd29aeafc52ead253e9e7536ea6586330e",
+   "note": "Matches \"formally described in […]\" and \"based his description […]\". It also matches \"a live specimen […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains virginianus as Latin for “Virginian”, and gives the bird four names: Great Horned Owl, Hoot Owl, Cat Owl and American Grand Duke.",
+   "key_sha256": "3570d5c4af090da5905cc2203c6d2398188e2ce3e2cf44f85cf2fcb91c200662",
+   "note": "The 1903 source is Coues, Key to North American Birds. It gives \"Lat. virginianus, Virginian\" and the four names Great Horned Owl, Hoot Owl, Cat Owl and American Grand Duke.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The American Ornithological Society has counted four species since 2026 where there was one great horned owl: it adopted a proposal for the split. Three populations of South America became species of their own; the northern ones stayed Bubo virginianus.",
+   "key_sha256": "d549faaf6f09654b8fa51393e4888b7aece760304f106992749dc6f646dd81ff",
+   "note": "Matches \"In 2026, the […]\". Also matches \"Three South American populations ... were elevated to […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1",
+    "wp:Taxonomy/p5/s2"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both figures are mean body weights.",
+   "key_sha256": "ca1b93aaff8a5cf5d7ed67ced41060a6e09e9fee794d1c36cc9299ed2d4716c7",
+   "note": "Both page figures come from \"Mean body weight […] ... for males.\"",
+   "rests_on": [
+    "wp:Physiology_and_measurements/p1/s6",
+    "wp:Physiology_and_measurements/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it can be found. In the mountains of North America it is usually missing above the tree line.",
+   "key_sha256": "6901a0fe12127940bc04dab51cf801063c60fc3f127e3eb856db2811187716e6",
+   "note": "\"Usually missing above the tree line\" keeps the hedge of \"usually absent above […]\". The figures are what the sentence says the owls \"can be […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”. Both words are Wikipedia’s.",
+   "key_sha256": "f4dd79a3a83d841bb831dc873b32973fe2365c31ddba270086e42bfc3497d2d5",
+   "note": "The picture under \"rodents\" is a rat, held as a stand-in. \"Rabbits\" and \"rodents\" both appear in Wikipedia's sentences (\"primarily of rabbits […]\", \"Hunting also includes rodents\").",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Shares of its diet in North America. The rest is reptiles and amphibians, insects, other small creatures without a backbone, and fish.",
+   "key_sha256": "6a65266445b4c61694cf942877ac5b671d4da87bac8e4af248d3ad5596c0eace",
+   "note": "The source says the remaining 4.7% is \"insects, other assorted […]\". The line's \"other small creatures without a backbone\" adds \"small\", which the grounds do not say.",
+   "rests_on": [
+    "wp:Prey_and_trophic_ecology/p1/s6",
+    "wp:Prey_and_trophic_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout Eastern N. Am., N. to Labrador, W. to the E. edge of the Great Plains”, and the map does not draw it: the range of one form of the bird: a part of a continent, told by a direction, with two limits (“N. to”, “W. to”).",
+   "key_sha256": "53a93541cade8f3b5451c46fb68b31adb5700c775ce0d682844b497c1eccf6d8",
+   "note": "Coues says \"The typical or ordinary form (atlanticus Cass.) occurs throughout Eastern N. Am., N. to Labrador, W. to the E. edge of the Great Plains\". That is the range of one form, given by a direction and two limits, and the map's words list it as named but not drawn.",
+   "rests_on": [
+    "typical"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled from a book of 1903, and “All year” stands for the book’s “non-migratory”. The Caribbean is left plain for Wikipedia’s words “West Indies”. No other land is taken out, not even those of Central America where the second line below has the bird rare or absent.",
+   "key_sha256": "14ac5213f6cb14b75538e3f4ad6a15833ed2fa6d978d2dee68c6809a2db4dfa5",
+   "note": "The map is \"All year: North America\" from Coues 1903 (\"common inhabitant of North America at large\", \"non-migratory\") and \"Not here: Caribbean\" for \"absent from the […]\". Central America, given as \"absent or rare\", is not taken out, as the note says.",
+   "rests_on": [
+    "power",
+    "nest",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “All year”, for these words of the book: “a common inhabitant of North America at large”. The legend’s word rests on: “It is non-migratory”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ea4aedc29f218fc5221338efdcfdefc0a063e7fe46bfe262caa4accbc36ce031",
+   "note": "\"A common inhabitant of North America at large\" names the area and says the bird is found there. \"It is non-migratory\" carries \"All year\". \"At large\" covers the whole continent as the area holds it.",
+   "rests_on": [
+    "power"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “West Indies”.",
+   "key_sha256": "8a07a2446b62ddd045e0978c54e49cd6a864ea3470f06caae65398db2322bc34",
+   "note": "\"The species is […]\" says the bird is missing from the Caribbean.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0751af42d3c59fe641417973e01901b28adc441ac4d0bcfb64a4a5e88d603675",
+   "note": "\"Not considered a […]\" states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Human-related_mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d7c8747663a2258ddac0457020d08546332d2a006e34dcc0a90df1d53aac04a1",
+   "note": "\"Considered endangered in […]\" is a state status from around 1900, not a Red List status.",
+   "rests_on": [
+    "wp:Human-related_mortality/p2/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0841fc6a1d20c9ef211bc4185fa351e44962c4cc93312b5e38a3a786c6c5aefe",
+   "note": "\"May prey on […]\" speaks of other species and states no status of this bird.",
+   "rests_on": [
+    "wp:Effect_on_conservation-dependent_species/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d6ccc04426a3a5eb1225b70328b87922333ccef065451d2c38e134d58f05fa3c",
+   "note": "The IUCN statuses named are those of the prey species, not of the great […].",
+   "rests_on": [
+    "wp:Effect_on_conservation-dependent_species/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "29eeaaadb25dd939a487689102ecd80cad7e58c4f3d87470f9032967aaccd717",
+   "note": "The sentence describes the American Bird […]\" and other birds classed near threatened. It states no Red List status of this bird.",
+   "rests_on": [
+    "wp:Effect_on_conservation-dependent_species/p1/s7"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tiger with wings",
+   "key_sha256": "243414c88aac9c5ec1997073debc424844128773ddf09ebfa80fd25b5bb39c92",
+   "note": "The grounds say early naturalists described it as the \"winged […]\", so \"A tiger with wings\" claims no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s4",
+    "wp:Physiology_and_measurements/p5/s5",
+    "power"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "063b675929601fde6c5eceb72c0c05e0be91fb022f230a51efdb623313e42d1a",
+   "note": "\"nearly or about 2 feet\" is from Coues, Key to North American Birds, 1903, so the label names the right kind of source and year.",
+   "rests_on": [
+    "size"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "d647ec6f187b946d9a1f80cf07c512347e9f6ddec2d03c44e185f91cabd58eb9",
+   "note": "Coues 1903 says \"extent 4 or 5 feet\", and 121.9–152.4 cm is that span in metric; the label names the book and year rightly.",
+   "rests_on": [
+    "extent"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "ca1d8cc221c9f2bb8f2c382dbf1f744cccbeb5bf18d5166be7944a49473ceca0",
+   "note": "The sentence says adults \"range in length […]\", so \"Its length\" names the figure rightly.",
+   "rests_on": [
+    "wp:Physiology_and_measurements/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "fc9a8741972e3f1f0a1eb1dfe523dc74b7e38753883291e7946f9d45c403de0f",
+   "note": "The sentence says the owls \"possess a wingspan […]\", so \"Its wings, spread\" is the wingspan.",
+   "rests_on": [
+    "wp:Physiology_and_measurements/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings spread, in a 1903 book",
+   "key_sha256": "245f9a27ced64263b7f2f8e2753fc3373db45ee4e593ae71be0a5d074d36ab98",
+   "note": "Coues 1903 gives \"extent 4 or 5 feet\", which is the spread of the wings; the book and year are right.",
+   "rests_on": [
+    "extent"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9e6330a8dfe0f1029a8843e79de7f2bb6d8d223b05944ddd211e346d1842ae35",
+   "note": "Under the title stand length, wingspan, weight, the size of the sexes and the white throat patch, so \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Physiology_and_measurements/p1/s4",
+    "size",
+    "wp:Physiology_and_measurements/p1/s4",
+    "extent",
+    "wp:Physiology_and_measurements/p1/s6",
+    "wp:Physiology_and_measurements/p1/s6",
+    "wp:Physiology_and_measurements/p1/s5",
+    "female",
+    "wp:Description/p2/s1",
+    "collar"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "2b055a05d31d86c8e579b916ed582f215cffaf88f25d3d9e272d8ea1fd8b63d6",
+   "note": "\"Eggs usually 2 or 3, often 4, rarely more\" is from Coues, 1903, as the label says.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "9068bd7cf3e4595e45b084d911c7eda7d84bbcd1cfa5ef7cad6a022e1ba9e389",
+   "note": "\"duration of incubation about three weeks\" is from Coues, 1903, as the label says.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is normally",
+   "key_sha256": "0709fa658aa92022654e9ab864099f55294afbe19ae827f5301a9dc82408f763",
+   "note": "The sentence says \"The great horned […]\". The label keeps the hedge \"normally\" and claims nothing more.",
+   "rests_on": [
+    "wp:Calls/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9940f6698a40577a88581018c1aefa2ff14e3301bd4eda68c18faf584579f8ef",
+   "note": "The section holds hunting from perches, prey, silent flight and day or night activity, which are behaviour, and the song \"ho-ho-hoo […]\", which is voice. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Hunting_behavior/p1/s4",
+    "wp:Hunting_behavior/p1/s6",
+    "food",
+    "wp:Physiology_and_measurements/p2/s4",
+    "wp:Physiology_and_measurements/p2/s6",
+    "wp:Behavior/p2/s2",
+    "day",
+    "wp:Calls/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "778131ff03cc5cb81bb00cdc0d0bcdabfd8066ac7d1ea603301ea03e6b6e1129",
+   "note": "The section holds the IUCN status \"least concern\", human-caused mortality, pest bounties and legal protection, which are conservation, and lifespans of \"approximately 13 years\", \"almost 29 years\" and \"50 years\" in captivity, which are life span. The title fits what stands under it.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Human-related_mortality/p1/s3",
+    "wp:Human-related_mortality/p2/s1",
+    "wp:Human-related_mortality/p2/s3",
+    "wp:Human-related_mortality/p2/s5",
+    "wp:Longevity_and_natural_mortality/p1/s4",
+    "wp:Longevity_and_natural_mortality/p1/s2",
+    "wp:Longevity_and_natural_mortality/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "sh-m",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Mammals, in North America: 87.6%",
+   "key_sha256": "0d82674da2aa557af19dde1ae0271b4a47a3fcb0b27372d64ff40e8c3d569f06",
+   "note": "The sentence says \"Their diet in […]\". The figure, the unit and the place match.",
+   "rests_on": [
+    "wp:Prey_and_trophic_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "sh-b",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Birds, in North America: 6.1%",
+   "key_sha256": "4106a26d39498d6af3449fca110596aab820bd96f505e05b5dcd23fd4a4c26f6",
+   "note": "The sentence says \"6.1% birds\" of \"Their diet in […]\". The figure, the unit and the place match.",
+   "rests_on": [
+    "wp:Prey_and_trophic_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "old-wild",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Highest age in the wild, North America: nearly 29 years",
+   "key_sha256": "7c2d909f174d3d767618a563f5be0402f7783a3fd6b9a6f655cfb4a5019acc8d",
+   "note": "The sentence says \"longevity records from […]\". 'Nearly 29 years' keeps the hedge 'almost', and the wild and North America are both named.",
+   "rests_on": [
+    "wp:Longevity_and_natural_mortality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Shares of its diet in North America. The rest is reptiles and amphibians, insects, other animals without a backbone, and fish.",
+   "key_sha256": "6f441bf06986454f2f9d3359a388464a50d9b5fb6bb28e02694d32dd05940eb5",
+   "note": "The sentence gives the North American shares and says the rest is \"1.6% reptiles and […]\". The note names those same groups in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Prey_and_trophic_ecology/p1/s6",
+    "wp:Prey_and_trophic_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”. Both words are Wikipedia’s.",
+   "key_sha256": "b4772f3b2ebc6ffb395c9be00ebe861de9c0840a78e9476a3e0d8985af9d6148",
+   "note": "Wikipedia has both words: \"rats and mice\" and \"Hunting also includes rodents\". The picture is delapouite/rat, which the reader saw as a mouse or a rat and judged a stand-in for \"rodents\", so calling it a rat that stands for \"rodents\" holds.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "3a3ddf04c6afb8e7e621d6dd48060a475ec9a50fa8c3841dc52cdb1429a3a865",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 630, which is a book of 1903. It gives 'extent 4 or 5 feet', which is the wingspan figure the line introduces.",
+   "rests_on": [
+    "size"
+   ]
+  },
+  {
+   "bird": "Bubo virginianus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1bdd230ea8bd9e9ae8d159efabe1f0dd9f650f817b1d9af8364c19cfec76467e",
+   "note": "The title stands over length, wingspan, mean weights and the larger female, which are size, and over the white throat patch, which is look. It claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Physiology_and_measurements/p1/s4",
+    "size",
+    "wp:Physiology_and_measurements/p1/s4",
+    "size",
+    "wp:Physiology_and_measurements/p1/s6",
+    "wp:Physiology_and_measurements/p1/s6",
+    "wp:Physiology_and_measurements/p1/s5",
+    "female",
+    "wp:Description/p2/s1",
+    "collar"
+   ]
+  }
+ ]
+}

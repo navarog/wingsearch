@@ -39,8 +39,6 @@ const WIGEON: Card = { id: 618, name: 'Chiloé Wigeon' }
 // Robbie's drawing, a card in the pack and a plate: with a made-up picture, every kind of picture at once.
 // Its page goes on after the fan art: it is one of the few birds with the part about the bird itself.
 const WOODPECKER: Card = { id: 2, name: 'Acorn Woodpecker' }
-// The same kinds of thing, on a page that ends with the fan art.
-const AVOCET: Card = { id: 3, name: 'American Avocet' }
 const WOODSTAR: Card = { id: 2000, name: 'Amethyst Woodstar' }
 // A card of the Fan Art Pack with a ruling that links to the Common Moorhen's card, which has no
 // drawing by Robbie and no card in the pack.
@@ -85,6 +83,8 @@ const ROWS: Row[] = [...data('master.json'), ...data('hummingbirds.json')].sort(
 const ROBBIE: Record<string, unknown> = data('extra-assets.json').robbie
 const PLATES: Record<string, unknown> = data('extra-assets.json').plates
 const FROM_PLAYERS: Record<string, Made> = data('community-art.json').pictures
+// The birds whose page goes on after the fan art, with the part about the bird itself, by their scientific names.
+const GOES_ON: Record<string, unknown> = data('bird-side/index.json').birds
 // Which sides a beak's code names (`LL` and `L` are both the left alone), as the page's line about the pack's beak reads it.
 const sides = (code: unknown) => ['L', 'R'].filter(side => String(code ?? '').includes(side)).join('')
 const bare = (row: Row) => !ROBBIE[row.id] && !FROM_PLAYERS[row.id]
@@ -116,6 +116,11 @@ const KINDS = {
     fits: (row: Row) => bare(row) && /[^\x20-\x7e]/.test(nameOf(row)),
   },
   hummingbird: { is: 'hummingbird card without a picture', fits: (row: Row) => bare(row) && row.CardType === 'Hummingbird' },
+  // More pages get the part about the bird itself with every batch, so the page that ends with the fan art is looked up.
+  lastPart: {
+    is: 'bird with Robbie\'s drawing and a card in the Fan Art Pack whose page ends with the fan art',
+    fits: (row: Row) => !!ROBBIE[row.id] && inPack(row) && !GOES_ON[String(row['Scientific name'])],
+  },
 }
 type Kind = keyof typeof KINDS
 /** The first bird of each kind, by card id; none where the build has no bird of the kind. */
@@ -721,23 +726,25 @@ const cardPlace = (page: Page) => sheet(page).locator('.card-content').evaluate(
 })
 const shifts = (page: Page) => page.evaluate(() => (window as unknown as { shifts: Shift[] }).shifts.filter(shift => shift.inPage))
 
-// The bird is the American Avocet: Robbie's drawing, a made-up player's picture and a card in the pack,
-// on a page that ends with the fan art. The Acorn Woodpecker has the same, and its page goes on with
+// The bird has Robbie's drawing, a made-up player's picture and a card in the pack, on a page that ends
+// with the fan art (`KINDS.lastPart` finds it). The Acorn Woodpecker has the same, and its page goes on with
 // the part about the bird itself, which puts a picture of its own in when its place comes into
 // view: every element of the sheet is compared here, and that part's arrivals are not this test's
 // (e2e/bird-side.spec.ts holds them). That nothing under the fan art moves is held by the part's own
 // box, which is compared like every other.
 test('nothing on the page moves when the part\'s pictures arrive', async ({ page, context, baseURL }, testInfo) => {
+  const card = PICK.lastPart
+  test.skip(!card, noneOf('lastPart'))
   await returning(context, baseURL)
   await page.addInitScript(watchThePage)
-  await page.route(FILE, route => route.fulfill({ json: { pictures: { [AVOCET.id]: record(AVOCET) } } }))
+  await page.route(FILE, route => route.fulfill({ json: { pictures: { [card.id]: record(card) } } }))
   // Both pictures are held back until the test lets them go: Robbie's drawing, which is a file of
   // the site, and the player's, which is made up. The silhouettes are chosen, so the card at the
   // top is painted with neither.
   let release: () => void
   const released = new Promise<void>(done => release = done)
   const asked: string[] = []
-  await page.route(/\/assets\/cards\/birds-(robbie|community)\/3\.webp$/, async route => {
+  await page.route(new RegExp(`/assets/cards/birds-(robbie|community)/${card.id}\\.webp$`), async route => {
     asked.push(route.request().url().replace(/^.*\/assets\//, 'assets/'))
     await released
     if (/community/.test(route.request().url())) await route.fulfill({ contentType: 'image/webp', body: flatPicture(680, 1020, [91, 127, 154, 255]) })
@@ -749,11 +756,11 @@ test('nothing on the page moves when the part\'s pictures arrive', async ({ page
   // asking again (the last test of this file holds that): on a card's own address the drawing is
   // not late. From the list the part asks for both pictures itself.
   await page.goto('')
-  await searchBox(page).fill(AVOCET.name)
-  await expect(birdTile(page, AVOCET.name)).toHaveCount(1)
-  await birdTile(page, AVOCET.name).click()
-  await shown(page, AVOCET)
-  expect(await cardArt(page)).toBe('assets/cards/birds/3.webp')
+  await searchBox(page).fill(card.name)
+  await expect(birdTile(page, card.name)).toHaveCount(1)
+  await birdTile(page, card.name).click()
+  await shown(page, card)
+  expect(await cardArt(page)).toBe(`assets/cards/birds/${card.id}.webp`)
   await expect(sheet(page).locator('> app-bird-side'), 'a page that ends with the fan art').toHaveCount(0)
   // The page is shown without waiting for them: their places are there, empty, at the pictures' shape.
   const before = { card: await cardPlace(page), all: await places(page) }
@@ -769,7 +776,7 @@ test('nothing on the page moves when the part\'s pictures arrive', async ({ page
   expect(after.card, 'the card at the top').toBe(before.card)
   expect(await shifts(page), 'layout shifts inside the page').toEqual([])
   // Each picture was asked for once.
-  expect(asked.sort()).toEqual(['assets/cards/birds-community/3.webp', 'assets/cards/birds-robbie/3.webp'])
+  expect(asked.sort()).toEqual([`assets/cards/birds-community/${card.id}.webp`, `assets/cards/birds-robbie/${card.id}.webp`])
   testInfo.annotations.push({ type: 'measured', description: `the card stands at ${before.card} of the sheet before the pictures and at ${after.card} after; `
     + `${Object.keys(before.all).length} elements compared` })
 })

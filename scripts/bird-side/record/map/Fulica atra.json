@@ -1,0 +1,79 @@
+{
+ "bird": "Fulica atra",
+ "fills": [
+  {
+   "area": "su-PAZ",
+   "kind": "winters",
+   "words": "in winter, however, our bird visits the Azores, Madeira, and the Canaries, swarms upon the waters of North Africa and Egypt",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "winters",
+   "words": "in winter, however, our bird visits the Azores, Madeira, and the Canaries, swarms upon the waters of North Africa and Egypt",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "winters",
+   "words": "in winter, however, our bird visits the Azores, Madeira, and the Canaries, swarms upon the waters of North Africa and Egypt",
+   "fact": "map3"
+  },
+  {
+   "area": "EGY",
+   "kind": "winters",
+   "words": "in winter, however, our bird visits the Azores, Madeira, and the Canaries, swarms upon the waters of North Africa and Egypt",
+   "fact": "map3"
+  },
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Europe, Asia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "Europe, Asia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "Australia, New Zealand",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Australia, New Zealand",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "wanders to the south-west of Iceland, while a solitary example has even reached Greenland",
+   "why": "the book tells only of stragglers there: birds that wander, and one single bird",
+   "fact": "nd1"
+  },
+  {
+   "words": "the waters of North Africa",
+   "why": "a part of a continent told by a direction, not the name of one land",
+   "fact": "nd2"
+  },
+  {
+   "words": "Eastward it can be traced across temperate Asia to China and Japan, and it nests, sparingly, as far south as Kashmir and the plains of Northern India",
+   "why": "a direction with the ends of the range (“eastward … to”, “as far south as”), across a part of a continent",
+   "fact": "nd3"
+  },
+  {
+   "words": "extends to Java",
+   "why": "the book gives it as the end of the range (“extends to”)",
+   "fact": "nd5"
+  }
+ ]
+}

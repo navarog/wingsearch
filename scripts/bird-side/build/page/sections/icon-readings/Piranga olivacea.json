@@ -1,0 +1,14 @@
+{
+ "bird": "Piranga olivacea",
+ "readings": [
+  {
+   "icon": "delapouite/raspberry",
+   "word": "raspberries",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a single knobbly berry made of many small round beads (a raspberry or blackberry), seen from the side, hanging point down, with a cap of leaves and a short bent stalk on top (could also be: a small bunch of grapes, or a hop cone; a raspberry or blackberry is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows one knobbly berry of many small beads with a leaf cap and stalk, which reads as a raspberry (a black shape cannot tell it from a blackberry, but nothing in it speaks against a raspberry).",
+   "round": "701"
+  }
+ ]
+}

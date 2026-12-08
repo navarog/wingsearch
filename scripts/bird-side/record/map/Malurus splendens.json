@@ -1,0 +1,18 @@
+{
+ "bird": "Malurus splendens",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "an inhabitant of the western coast of Australia",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Swan River settlement",
+   "why": "a settlement, named for a river; no area of the map’s set has that name",
+   "fact": "nd1"
+  }
+ ]
+}

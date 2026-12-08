@@ -1,0 +1,53 @@
+{
+ "id": "coues1903-2-leaf209",
+ "volume": "coues1903-2",
+ "leaf": 209,
+ "page": "729",
+ "page_from": "the scan data",
+ "source": "keytonorthameric02coue/n208_w1200.jpg",
+ "source_sha256": "9f2b67ff440848cd9ebcf98484daa44b1c26114db43034f734a80b734500c474",
+ "source_size": [
+  2230,
+  3657
+ ],
+ "box_set_by_eye": [
+  45,
+  900,
+  2027,
+  2328
+ ],
+ "cut": [
+  93,
+  904,
+  1980,
+  2328
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "coues1903-2-leaf209.webp",
+ "size": [
+  640,
+  483
+ ],
+ "bytes": 68170,
+ "scan": "https://archive.org/details/keytonorthameric02coue/page/n208/mode/1up",
+ "lettering": "signed Edwin Sheppard in the picture; From “Game Birds of North America,” by D. G. Elliot (in the caption)",
+ "ground": {
+  "holds": true,
+  "says": "published in Boston in 1903; Edwin Sheppard died in 1904",
+  "makers": [
+   "sheppard"
+  ],
+  "published": 1903
+ }
+}

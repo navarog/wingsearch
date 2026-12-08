@@ -1,0 +1,14 @@
+{
+ "bird": "Recurvirostra americana",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "brine shrimp",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled, pointed head with a round eye and long feelers swept back, segmented body, small legs underneath and a tail fan at the bottom (could also be: a crayfish or small lobster, or krill; shrimp is likelier (curled body, no large claws))",
+   "verdict": "stand-in",
+   "note": "The picture shows an ordinary curled shrimp or prawn with long feelers and a tail fan, a related small water crustacean but not the tiny, differently built brine shrimp, so the kind of food is right but the animal is not exactly the one named.",
+   "round": "801"
+  }
+ ]
+}

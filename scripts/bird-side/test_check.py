@@ -267,6 +267,24 @@ def f_figure_changed_on_both():
     return slug, both(slug, r, piece, re.sub(r'\d', lambda m: str((int(m.group(0)) + 3) % 10), r['shown'], count=1)), ' %s ' % r['fact']
 
 
+def f_second_figure_changed_on_both():
+    """A second figure of Wikipedia's under the first of a tile, which its reader was given under the two names together."""
+    for slug in BIRDS:
+        own = [r['text'] for r in rows(texts(slug))[1] if r['mark'] == 'name' and r['key'].endswith(check.SECOND_FIGURE)]
+        lines = []
+        for rel in (check.READINGS, '%s/%s.json' % (check.READINGS_FOLDER, NAME[slug])):
+            if own and REPO.has(rel):
+                lines += [x['line'] for x in REPO.json(rel)['readings']
+                          if x['bird'] == NAME[slug] and x['verdict'] == 'true' and x['kind'] == 'fig' and check.CUT_OUT not in x['line']]
+        try:
+            slug, r, piece = a_row(lambda r: r['kind'] == 'fig' and re.search(r'\d', r['shown'])
+                                   and any(line.endswith(' %s: %s' % (words, r['shown'])) for line in lines for words in own), [slug])
+        except CannotPlant:
+            continue
+        return slug, both(slug, r, piece, re.sub(r'\d', lambda m: str((int(m.group(0)) + 3) % 10), r['shown'], count=1)), ' %s ' % r['fact']
+    raise CannotPlant('no page has a second figure under a tile whose reading is kept whole')
+
+
 def f_note_of_nothing_found_changed():
     slug, r, piece = a_row(lambda r: r['kind'] == 'none')
     return slug, both(slug, r, piece, other_word(r['shown'])), ' %s ' % r['fact']
@@ -585,6 +603,7 @@ FAULTS = (
     ('a second reading: the record says of a line “NOT YET READ”', ('reading',), f_record_says_not_read),
     ('a second reading: the line a reader read changed in the readings', ('reading',), f_readings_own_line),
     ('a second reading: a figure changed on the page and in the record alike', ('reading',), f_figure_changed_on_both),
+    ('a second reading: a second figure under a tile changed on the page and in the record alike', ('reading',), f_second_figure_changed_on_both),
     ('a second reading: a note of what was not found changed on the page and in the record alike', ('reading',), f_note_of_nothing_found_changed),
     ('Wikipedia: a sentence kept as a passage in a line of the record', ('source',), f_wikipedias_sentence_kept),
     ('Wikipedia: the revision of the article changed in a line of the record', ('source',), f_wikipedias_revision),

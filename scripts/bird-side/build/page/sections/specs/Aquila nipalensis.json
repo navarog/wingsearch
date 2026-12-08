@@ -518,7 +518,7 @@
      {
       "area": [
        "MNG",
-       "RU-region-siberian",
+       "su-RUA",
        "CHN"
       ],
       "kind": "lives",
@@ -562,7 +562,7 @@
    },
    "which": {
     "id": "which",
-    "say": "India is filled whole for the book’s “Northern India”, and Russia’s Siberian region for “Southern and Eastern Siberia”. “About this map” lists what the book names and the map does not draw.",
+    "say": "India is filled whole for the book’s “Northern India”, and Russia in Asia for “Southern and Eastern Siberia”. “About this map” lists what the book names and the map does not draw.",
     "on": [
      "range1",
      "range2"
@@ -1025,8 +1025,9 @@
   "Bab-el-Mandeb: the page names the place and the year as the sentence does and does not say where it lies. Another sentence of the article puts it at the north of the Red Sea and Suez at the south; the page repeats neither.",
   "The mean day’s flight (355 km) is of 16 eagles on their way back to Kazakhstan in spring; the sentence before it says that they carried radio tags and were in their first year. The name over the figure says “16 eagles” only.",
   "The map, India: the book’s “Northern India” fills India whole as “Winters” (a part fills the land). The set’s own region “North (India)” is three small states and is not what the book means: its Northern India reaches south to Khandesh, Seoni and Raipur. Those three, a limit, are not drawn.",
-  "The map, Siberia: the book has “Southern and Eastern Siberia”. Filled: the set’s region “Siberian (Russia)”, taken as the smallest area that holds the name; it holds the Altai, Tuva and the lands beyond Lake Baikal, where the article has the bird breeding, but it also reaches the Arctic coast. Two earlier pages read plain “Siberia” as Russia in Asia; that was tried here first and made the frame a world map with the Pacific in its middle. A reader may rule that Russia in Asia should be filled instead.",
-  "The map, Central Asia: the set has a subregion of that name (five countries), and it was filled at first for the book’s “parts of Central Asia”. A second reader doubted the fill: the book counts Mongolia, Siberia and China among those parts, so its Central Asia is a wider land than the set’s. The fill was taken out and the words stand among the places not drawn; the reason given there was reworded three times before a reader passed it. Kazakhstan is filled for the article’s sentence; Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan stay plain. A reader may rule that the rule of names fills the subregion all the same.", "The map, Eastern Europe: the name of a subregion of the set, filled whole as “Lives” (ten countries and Russia in Europe). The book’s Eastern Europe of 1895 is not the set’s list of countries, and by the article the bird has stopped breeding in Europe outside Russia. The line under the map says the last. With it the frame is the whole world.",
+  "The map, Siberia: the book has “Southern and Eastern Siberia”. Filled: Russia in Asia, whole (a part fills the land). Until 7 Dec 2026 the page filled the set’s region “Siberian (Russia)”, a district of today that is not the book’s Siberia, because Russia in Asia made the frame a world map with the Pacific in its middle. The owner ruled that day that a book’s Siberia is drawn as Russia in Asia, as the earlier pages drew it.",
+  "The map, Central Asia: the set has a subregion of that name (five countries), and it was filled at first for the book’s “parts of Central Asia”. A second reader doubted the fill: the book counts Mongolia, Siberia and China among those parts, so its Central Asia is a wider land than the set’s. The fill was taken out and the words stand among the places not drawn; the reason given there was reworded three times before a reader passed it. Kazakhstan is filled for the article’s sentence; Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan stay plain. A reader may rule that the rule of names fills the subregion all the same.",
+  "The map, Eastern Europe: the name of a subregion of the set, filled whole as “Lives” (ten countries and Russia in Europe). The book’s Eastern Europe of 1895 is not the set’s list of countries, and by the article the bird has stopped breeding in Europe outside Russia. The line under the map says the last. With it the frame is the whole world.",
   "The map, China: the whole land is filled as “Lives”, though the article has the bird breeding in its west and north and wintering in its east.",
   "The map, places from sentences: Kazakhstan as “Breeds” (clause “named”) and Saudi Arabia as “Winters” (clause “named”). Not added: Russia, Mongolia and China as “Breeds” (the book fills them, or a part of them, as “Lives”, and a sentence does not paint over a book’s fill); Yemen, Azerbaijan and Syria (named as winter lands, lesser ones); Oman (its sentence does not say winter by itself); the lands of southern Africa (named as ends of the range, and they would stand apart) and of eastern Africa (none is named outright); Nepal, Pakistan and others (ends, parts or hedges). North-eastern Africa, the book’s words, is no area of the set. So Africa is not drawn, and the line under the map says so.",
   "The ruler of heights: the sentence gives four heights; the page shows the first and the last. The last is told as a record on Mount Everest, of a bird on passage. The first is no upper limit (the sentence goes on to a greater height reached locally, and has the bird only “known” to live so high): a second reader doubted two names of the row, and it now reads “Known to live this high, locally higher”.",

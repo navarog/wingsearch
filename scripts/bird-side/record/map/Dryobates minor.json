@@ -1,0 +1,40 @@
+{
+ "bird": "Dryobates minor",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "generally distributed throughout the greater part of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "RUS",
+   "kind": "lives",
+   "words": "in Russia it is found",
+   "fact": "map2"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "common in Southern Russia and Turkey",
+   "fact": "map3"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "In Scandinavia the Lesser Spotted Woodpecker breeds as far north as lat. 70°",
+   "why": "the book names a wide region here and no single land in it, and gives a limit there (“as far north as lat. 70°”)",
+   "fact": "nd1"
+  },
+  {
+   "words": "up to Archangel and to lat. 67° in the valleys of the Petchora and the Ob",
+   "why": "limits (“up to”, “to lat. 67°”): the book says how far north in Russia the bird is found",
+   "fact": "nd2"
+  },
+  {
+   "words": "eastward, to the Pacific",
+   "why": "a direction and a limit (“eastward, to”): the book says how far east the range runs",
+   "fact": "nd3"
+  }
+ ]
+}

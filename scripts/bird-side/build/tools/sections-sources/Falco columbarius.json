@@ -1,0 +1,26 @@
+{
+ "bird": "Falco columbarius",
+ "files": {
+  "sections/wikipedia/Merlin_(bird).html": {
+   "url": "https://en.wikipedia.org/wiki/Merlin_(bird)",
+   "fetched": "2026-12-06T16:59:50Z",
+   "bytes": 331501,
+   "sha256": "589ad207633afcd73ca1ef4b940053f4249381020d27043c40dd4178b0bb70e2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q131918.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q131918.json",
+   "fetched": "2026-12-05T05:48:41Z",
+   "bytes": 233554,
+   "sha256": "0de05ea6f894d11bfaf8c2eafbe879dfdcea34127d978604215d3dd317f7fe1d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q131918.html": {
+   "url": "https://www.wikidata.org/wiki/Q131918",
+   "fetched": "2026-12-06T17:00:16Z",
+   "bytes": 848672,
+   "sha256": "67fc061163b4c97fe9ed4c5beff3b55613953cda604849da14554ac29931419c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

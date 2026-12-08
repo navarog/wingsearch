@@ -1,0 +1,26 @@
+{
+ "bird": "Certhia americana",
+ "files": {
+  "sections/wikipedia/Brown_creeper.html": {
+   "url": "https://en.wikipedia.org/wiki/Brown_creeper",
+   "fetched": "2026-12-06T17:07:07Z",
+   "bytes": 172350,
+   "sha256": "2e1bfaf87201951823e6ee3c0b36f631184d3f40de0cb3352bcf00e5e1fe6693",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q490294.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q490294.json",
+   "fetched": "2026-12-05T05:43:06Z",
+   "bytes": 137007,
+   "sha256": "44931da6c1180b518c4f9e03d367ed97536e760773c4f735d021f53b321ddf7d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q490294.html": {
+   "url": "https://www.wikidata.org/wiki/Q490294",
+   "fetched": "2026-12-06T17:07:33Z",
+   "bytes": 495632,
+   "sha256": "7fc243e6a366b7134d31ed0049607596ea67325b47fd897a5e594c3b97b4b760",
+   "licence": "CC0 1.0"
+  }
+ }
+}

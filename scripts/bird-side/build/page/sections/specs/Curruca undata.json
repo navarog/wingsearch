@@ -1,0 +1,888 @@
+{
+ "bird": "Curruca undata",
+ "slug": "dartford-warbler",
+ "name": "Dartford Warbler",
+ "sources": {
+  "wikipedia": "Dartford_warbler",
+  "wikidata": "Q110257524"
+ },
+ "why": [
+  "The lead is the hard winter: both sources tell how cold winters cut this bird down, the article with the ten pairs left in 1962/1963 and the count of 2006, the 1899 book in a sentence of its own. The two counts stand on one ruler.",
+  "The article is short (66 sentences) and gives few figures, so Size sets its one length against Wikidata’s wingspan. The 1899 book carries the map, the calls and two of the three fun facts. Habitat, Food and Behaviour are short, as the sources are."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf179",
+  "alt": "An old black-and-white engraving of a small bird perched on a spiny twig, seen from the side with its head to the left. It has a short thin bill and a long narrow tail held out behind it, and fine grasses are sketched in the background.",
+  "credit": "From Saunders, 1899, p. 55, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hard winter",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In the United Kingdom the Dartford warbler came close to dying out. After the winter of 1962/1963, a severe one, only ten pairs were left in the whole country.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Pairs left, 1962/1963",
+        "stat": {
+         "id": "pairs63",
+         "fig": "10",
+         "unit": "pairs",
+         "as": "just ten pairs",
+         "on": [
+          "wp:Status_and_conservation/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Pairs in 2006",
+        "other": true,
+        "stat": {
+         "id": "pairs06",
+         "fig": "2,500",
+         "unit": "pairs",
+         "as": "more than 2,500 pairs",
+         "on": [
+          "wp:Status_and_conservation/p4/s1"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "Both rows count the United Kingdom. Since 1963 there has been a period of warming climate."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book knew the danger: severe winters, it says, are apt to cut the bird’s numbers down greatly.",
+      "on": [
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Yet the species can recover well, given good habitat and kind temperatures and rainfall: it nests again and again, and a high share of its young survive.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13",
+        "unit": "cm",
+        "as": "13 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The tail is long and thin, the bill thin and pointed. That long tail tells it from other warblers.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its feathers are of quiet, muted colours. Against old wood, sunny greyish wood or dry, dead plants, in the places it prefers, the bird blends in.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown male is grey-brown above and a dull reddish-brown on the underside, but for a dirty white patch in the middle of the belly. The throat has light speckles, and a red ring runs round the eye.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Females are usually paler on the underside and not so grey on top. Young birds look like females.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Description/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is common in heather. It also lives in open fields where the scrub is in a poor state.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1899 book finds it chiefly on “furze-covered commons”.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the south of England its breeding places are heaths, at times near the coast. There it nests in common heather or common gorse.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In winter it may come into towns and other built-up places, but there too it always feeds inside shrubs.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "fruits",
+        "to": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”, cherries for “fruits”. “Caterpillars” and “beetles” are Wikipedia’s words; “fruits” is an 1899 book’s word, for the wild fruits of autumn."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is mostly an insect-eater. Spiders, beetles, butterflies and caterpillars are among what it eats.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book says old and young alike feed chiefly on moths and other insects, with wild fruits added in autumn.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "typically 3–5 eggs",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "4–5 eggs",
+         "to": "4–5 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12–14 days",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ]
+       }
+      },
+      {
+       "kicker": "Days from hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "10–14",
+        "unit": "days",
+        "as": "10–14 days",
+        "on": [
+         "wp:Breeding/p1/s12"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a compact cup set in a dense bush, usually no more than 60 cm from the ground. The bushes it nests in have thorns.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: white or, now and then, pale green, with brown speckles that sometimes gather at the larger end. The shell is smooth and glossy.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "broods1",
+      "say": "For southern France and Spain, laying starts early in April; for southern England, in mid-April. Usually the birds raise two broods in a year, occasionally three.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s13"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1899 book calls it a skulking little bird, most of all in dull, rainy weather.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its song is a rattling warble, and a distinctive one.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "An 1899 book writes its usual note as pit-it-chou, and a scolding cha-cha for when the bird is irritated.",
+      "on": [
+       "voice4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ENG",
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "more generally distributed in England",
+       "to": "more generally distributed in England"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range1",
+       "from": "it may be described as a resident species in the south",
+       "to": "it may be described as a resident species in the south"
+      }
+     },
+     {
+      "area": "su-FXX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "size1",
+       "from": "It is found throughout France",
+       "to": "in suitable localities"
+      }
+     },
+     {
+      "area": [
+       "su-PRX",
+       "su-ESX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "size1",
+       "from": "in many parts of Portugal and Spain it is common",
+       "to": "in many parts of Portugal and Spain it is common"
+      }
+     },
+     {
+      "area": [
+       "MAR",
+       "DZA"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "In Morocco and Algeria it is also resident",
+       "to": "In Morocco and Algeria it is also resident"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "nearly all the southern counties",
+       "to": "Suffolk and Norfolk"
+      },
+      "why": "counties, an island and the valley of a river: the map’s set has no area of any of these names"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "size1",
+       "from": "from the foot of the Western Pyrenees eastward",
+       "to": "from the foot of the Western Pyrenees eastward"
+      },
+      "why": "a direction from the foot of a range of mountains; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "size1",
+       "from": "the orange-gardens of Murcia",
+       "to": "the sierras of the south"
+      },
+      "why": "the gardens of one place and ranges of mountains: no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "it has been recorded from Lower Egypt and Palestine",
+       "to": "the bird seldom reaching Malta"
+      },
+      "why": "Lower Egypt and Palestine are named only for records, which the page takes for stragglers; Italy and Sicily are named as a limit, how far east in Europe the range is known to go; Malta the bird seldom reaches"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book, each land is filled whole though the book says less: the south of England, “suitable localities” in France, “many parts” of Portugal and Spain. Of France, Portugal and Spain the main part is drawn. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "voice1",
+     "range1",
+     "size1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-ITX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Italy"
+     }
+    },
+    {
+     "area": "su-WLS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Wales"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for the main part of Italy and for Wales, which a sentence of Wikipedia’s adds; of Wales that sentence names only the south. Morocco and Algeria are drawn “All year” for the book’s word “resident”; the small line below has the bird wintering in the north of both.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Western Europe, in its warmer parts, and the north-west of Africa are its home. The lands where it breeds lie to the west of a line between southern England and Italy’s heel.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Europe’s largest populations are on the Iberian peninsula, and Spain has the largest numbers. Others live in south Wales, southern England, Italy and much of France.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Status_and_conservation/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Africa has it only in small areas of its north. It winters in northern Algeria and northern Morocco.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Usually it stays the whole year where it breeds; there is some migration, but it is limited.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Estimates for 2012 put the whole population between 1.1 and 2.5 million pairs of breeding birds. Spain alone was believed to hold 983,000 to 1,750,000 pairs.",
+      "on": [
+       "wp:Status_and_conservation/p3/s2",
+       "wp:Status_and_conservation/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Spain’s population appears to be going down. The reasons probably include the loss of suitable habitat.",
+      "on": [
+       "wp:Status_and_conservation/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Forecasts built on climate say: over 60% of today’s range in Europe may have stopped suiting the bird by 2080. Evidence says it is under way already: numbers have fallen severely in France and Spain.",
+      "on": [
+       "wp:Status_and_conservation/p4/s5",
+       "wp:Status_and_conservation/p4/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "It is sensitive to drought as well, which affects how well it breeds or brings heath fires. So it was in England in 1975 and 1976, when virtually all the young birds failed to live through their first year.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sometimes a male puts up several simple nests, known as cock nests, and the female chooses one of them. More usually both birds build the nest they breed in.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Two or three pairs can live in one patch of gorse, and even a careful watcher may walk past it and think nobody is at home, says an 1899 book.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It lands abruptly, as if landing were an afterthought, an 1899 book says. For an instant it spreads its long, thin tail, as if to keep its balance.",
+      "on": [
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is named for Dartford in Kent: near there, on Bexley Heath, the ornithologist John Latham obtained two specimens. An 1899 book gives the year as 1773.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The second word of its scientific name, undata, comes from Medieval Latin undatus, “with wavy markings”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book writes its usual note pit-it-chou, and says the French name Pitchou comes from it.",
+      "on": [
+       "voice4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It has been spreading out of the heart of its range to places further north, from Hampshire and Dorset to Suffolk and Derbyshire, and to fitting patches as high as 400 m; milder winter weather has probably helped.",
+   "on": [
+    "wp:Status_and_conservation/p4/s2"
+   ],
+   "why": "the page stood at 62 statements; the note under the lead’s ruler says that the climate has warmed"
+  },
+  {
+   "say": "An 1899 book thought the bird was apparently extending its range to the west and to the north in the years before.",
+   "on": [
+    "range1"
+   ],
+   "why": "it goes with the spread of today, which is not shown"
+  },
+  {
+   "say": "A bird-protection society found 264 pairs on its own reserves in 2025.",
+   "on": [
+    "wp:Status_and_conservation/p4/s3"
+   ],
+   "why": "a count of one society’s reserves, not of the country; the ruler keeps the two counts of the whole United Kingdom"
+  },
+  {
+   "say": "In the United Kingdom the numbers are expected to go on rising.",
+   "on": [
+    "wp:Status_and_conservation/p4/s4"
+   ],
+   "why": "a forecast without a figure; the forecast for Europe, which has one, is shown"
+  },
+  {
+   "say": "Should southern Europe go on losing birds, the United Kingdom will matter more and more for saving the species.",
+   "on": [
+    "wp:Status_and_conservation/p4/s8"
+   ],
+   "why": "the page ran long; the forecast for 2080 stands"
+  },
+  {
+   "say": "An 1899 book has it nesting in the sierras of the south “at elevations of from 1,000 to 3,000 feet”.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book’s measure is no number of the data and would stand in feet; which south is meant (of Spain alone, or of Portugal and Spain) the passage leaves open"
+  },
+  {
+   "say": "An 1899 book on British birds: the nest “in this country” is placed among the branches of the thickest furze; on the Continent, above all in the south, broom and heather are chosen.",
+   "on": [
+    "nest2"
+   ],
+   "why": "Habitat names gorse and heather from the article; cut for length"
+  },
+  {
+   "say": "An 1899 book: the nest is mainly of goose-grass and the softer shoots of furze, with a little wool and moss, and the second nest of a season is generally flimsier than the first.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article’s line on the nest stands; a second line on what the nest is made of was cut for length"
+  },
+  {
+   "say": "Grasses are the main stuff of the nest; the finer lining can have thin roots and feathers in it.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "cut when the page stood at 62 statements"
+  },
+  {
+   "say": "An 1899 book: the eggs are greenish-white with olive or reddish-brown markings.",
+   "on": [
+    "nest4"
+   ],
+   "why": "it agrees with the article’s egg colours, which stand; the book’s clutch from the same passage is shown"
+  },
+  {
+   "say": "An 1899 book: the first nest is built about the middle of April, the second in June or July.",
+   "on": [
+    "nest5"
+   ],
+   "why": "it agrees with the article’s line on laying and broods, which stands"
+  },
+  {
+   "say": "An average egg measures 17 mm by 13 mm and weighs 1.4 g; 6 percent of that weight is shell.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "two measures that are no span and cannot stand as one figure; Nesting was full"
+  },
+  {
+   "say": "It is mainly the female that sits on the eggs.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "the figure for the days stands; cut for length"
+  },
+  {
+   "say": "Once fledged, the young still get food from the parents for two more weeks.",
+   "on": [
+    "wp:Breeding/p1/s12"
+   ],
+   "why": "the figure for the days in the nest stands; cut for length"
+  },
+  {
+   "say": "Both parents feed the chicks, on arthropods.",
+   "on": [
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "the word arthropods would need explaining, and no source in hand explains it"
+  },
+  {
+   "say": "Usually one male pairs with one female, and the two can stay a pair in the following year too. They breed for the first time at one year old.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "cut when the weight note brought the page to 61 statements; true of many small birds"
+  },
+  {
+   "say": "Thomas Pennant, a Welsh naturalist, described it first, in 1776, from Latham’s two specimens; the English name is his.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "cut when the page stood at 62 statements; Its names keeps where the name comes from"
+  },
+  {
+   "say": "Latham made his own scientific name, Sylvia dartfordiensis, only in 1787; Pieter Boddaert had named the bird Motacilla undata in 1783, going by a coloured plate of a bird of Provence.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "a history of scientific names, hard for a child of ten"
+  },
+  {
+   "say": "A bird of the Americas, the wrentit, looks like the Dartford warbler and its nearest kin without being a close relative of theirs.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ],
+   "why": "said of a group of warblers, not of this species alone; the term the article uses for such a likeness would need explaining"
+  },
+  {
+   "say": "An 1899 book: a restless bird that flits from the top of one furze bush to another, with a quick and very undulating flight.",
+   "on": [
+    "voice3"
+   ],
+   "why": "the fun fact on how it lands rests on the same passage; cut for length"
+  },
+  {
+   "say": "An 1899 book heads its account “The Dartford Warbler” and gives the scientific name as Sylvia undata.",
+   "on": [
+    "H:s"
+   ],
+   "why": "an older scientific name; Its names keeps to the English and French names and to what undata means"
+  },
+  {
+   "say": "Some populations have males whose back and head are brownish-grey or bluish-grey.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "a detail of some populations; the look has two lines"
+  },
+  {
+   "say": "By nature the species is a rare one.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "a bare statement without a reason or a figure; the counts under Conservation say more"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird. Wikipedia gives one weight, and it is an egg’s: an average, in its part on breeding, which this page does not show.",
+   "looked": "Wikipedia, “Dartford warbler”, the revision of 9 November 2026: the section Breeding has one sentence with a weight, the average weight of an egg; no sentence, list, table, caption or box gives the weight of a bird. Wikidata, item Q110257524, as it stood on 21 August 2026: no mass. Saunders, 1899, pp. 55–56: the passages of the bird’s account give a length and no weight.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 13 cm; the 1899 book’s 5·1 inches are 13.0 cm. They agree; Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: the article gives none. Wikidata’s 16 cm (its source is the British Trust for Ornithology’s BirdFacts) is shown and named as Wikidata’s; the game card prints 15, which the page does not show.",
+  "The weight: no source in hand gives the weight of a grown bird. The article’s only weight is an egg’s, Wikidata has no mass, the book gives a length alone. The generator finds the egg’s weight in the article and refuses a note that says “not found”; the note therefore has the form “Not shown”, and says that the one weight there is an egg’s.",
+  "The clutch: Wikipedia has typically 3–5, the 1899 book “4–5 eggs”. Both are shown. Wikidata’s “litter size” of 4 (from a paper on clutch sizes) lies inside both and is not shown.",
+  "Days on the eggs: Wikipedia’s 12–14 days stands; Wikidata’s 13 days (its source: the British Trust for Ornithology) lies inside it and is not shown.",
+  "Male and female: the article’s opening calls the sexes similar and then says how the female usually differs; its part on the look says the two have distinct plumages. The page says how the female differs and takes no side.",
+  "The speckled throat and the red eye-ring: the article’s opening tells them of “it”, right after the grown male; its part on the look gives white throat spots to the female too. The page’s line says them of the bird without naming a sex.",
+  "Morocco and Algeria: the 1899 book calls the bird resident there, and the map draws both as “All year”; the article has it wintering in the north of both. Both are shown: the book’s on the map, the article’s in the small line under it, and the line under the map says so. A place from Wikipedia with the kind “winters” was not added: it would paint over the whole of the book’s fill, which the generator refuses.",
+  "The map, England: the book’s “resident species in the south” stands in the sentence after the one that names England and does not name England itself; the page reads the two together and draws England as “All year”.",
+  "The map, France, Portugal and Spain: the main parts are filled (as the Atlantic Puffin’s page fills France for its book), not the whole lands. The guide’s rule takes the whole land where the book names no far part by itself; but the whole “France” of the map’s set holds French Guiana and Réunion, the whole “Spain” the Canary Islands, the whole “Portugal” the Azores and Madeira, and a book of 1899 on British birds means the lands in Europe. Corsica and the Balearic Islands stay plain.",
+  "The map, Italy and Wales: added from the article’s sentence on the European populations, Italy by the clause “named”, Wales by the clause “part” (the sentence says south Wales). The book names Italy and Sicily only as the eastern limit, which the rule does not fill, so the two sources do not disagree. Italy is filled whole, with Sardinia and Sicily.",
+  "The range: the article’s opening and its part on distribution give the bird north-western Africa too; one sentence under Status and conservation speaks of western and southern Europe alone. The page follows the first two.",
+  "Where the name comes from: the 1899 book says the bird was first obtained near Dartford in 1773, by Latham; the article names Bexley Heath near Dartford and two specimens of Latham’s, and has Pennant describe the bird in 1776. The page takes the place from the article and the year from the book; they do not disagree.",
+  "“Furze” is the 1899 book’s word; the same book also writes “gorse”, and the article writes “common gorse”. No source in hand says that the two words mean one plant, so the page does not say it: “furze” stands in the book’s words, “gorse” where a source says gorse.",
+  "The song: the article’s sentence on the song stands under its heading Feeding; the page shows it under Behaviour and voice.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. Two sentences of the article state the same status and name no year; each gives a reason (a falling Spanish population; a forecast of range lost to climate), which the page tells in lines of its own.",
+  "The 2012 estimate and the Spanish count are told in a line, not as figures: the first is in millions, which no unit of the generator’s carries, and the second would need a ruler longer than the longest there is.",
+  "The lead: the hard winter of 1962/1963 is taken as what the bird is known for. The gorse and heather it lives in, the other choice, stand under Habitat and in a fun fact.",
+  "Length: 60 statements and about 1,150 words on the face, of which the map with its legend and lines takes some 280; the sibling pages of the batch lie between 900 and 1,300. The cuts made for length are among the candidates.",
+  "The line on the colours that blend in stood under Behaviour and voice at first. A second reader doubted that title over it (a look, not a behaviour), so the line now stands under Size and look; no line was dropped.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. Wikipedia’s Italy is drawn as its main part (map ruling 1): the sentence names Italy and neither Sicily nor Sardinia."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p3/s5",
+   "why": "the same status as Wikidata’s (Near Threatened); the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p4/s7",
+   "why": "the same status as Wikidata’s (Near Threatened); the sentence names no year"
+  }
+ ]
+}

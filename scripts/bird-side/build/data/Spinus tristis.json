@@ -1,0 +1,364 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Spinus tristis",
+ "common": "American Goldfinch",
+ "card": {
+  "id": 7,
+  "common": "American Goldfinch",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 23,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Goldfinches breed late, after the milkweek and thistle have gone to seed.",
+  "power": "Gain 3 [seed] from the supply.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 449,
+   "page": "393",
+   "lines": [
+    [
+     449,
+     6
+    ],
+    [
+     449,
+     7
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 449,
+     "page": "393",
+     "text_layer": "A. tris'tis. (Lat. tristis, sad; from its note. Fig. 2.57.) American Goldfinch. Yellowbird. Thistle-bird. \" Wild Canary.\"",
+     "text": "A. tris'tis. (Lat. tristis, sad; from its note. Fig. 257.) American Goldfinch. Yellowbird. Thistle-bird. “Wild Canary.”",
+     "differences": [
+      {
+       "text_layer": "Fig. 2.57.)",
+       "scan": "Fig. 257.)"
+      },
+      {
+       "text_layer": "\" Wild Canary.\"",
+       "scan": "“Wild Canary.”"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. tristis, “American Goldfinch”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n446/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 449,
+   "page": "393",
+   "lines": [
+    [
+     449,
+     7
+    ],
+    [
+     449,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 449,
+     "page": "393",
+     "text_layer": "c?) iu sumnier: Rich yellow, changing to whitish on tail-coverts; a black patch on crown; wings black, more or less edged with white; lesser wingcoverts white or yellow; greater coverts tipped with white; tail black, every feather with a white spot; biU and feet flesh-colored.",
+     "text": "♂, in summer: Rich yellow, changing to whitish on tail-coverts; a black patch on crown; wings black, more or less edged with white; lesser wing-coverts white or yellow; greater coverts tipped with white; tail black, every feather with a white spot; bill and feet flesh-colored.",
+     "differences": [
+      {
+       "text_layer": "c?) iu sumnier:",
+       "scan": "♂, in summer:"
+      },
+      {
+       "text_layer": "wingcoverts",
+       "scan": "wing-coverts"
+      },
+      {
+       "text_layer": "biU",
+       "scan": "bill"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n446/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n446/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 449,
+   "page": "393",
+   "lines": [
+    [
+     449,
+     18
+    ],
+    [
+     449,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 449,
+     "page": "393",
+     "text_layer": "Length 4.80-5.20; extent 8.75-9.25",
+     "text": "Length 4.80–5.20; extent 8.75–9.25",
+     "differences": [
+      {
+       "text_layer": "4.80-5.20",
+       "scan": "4.80–5.20"
+      },
+      {
+       "text_layer": "8.75-9.25",
+       "scan": "8.75–9.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n446/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n446/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 449,
+   "page": "393",
+   "lines": [
+    [
+     449,
+     23
+    ],
+    [
+     449,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 449,
+     "page": "393",
+     "text_layer": "N. Am., especially Eastern U. S.; an abundant and familiar species, conspicuous by its bright colors, and plaintive lisping notes; in the fall, collects in large flocks, and so remains until the breeding season; irregularly migratory, but winters as far north as New England; feeds especially on seeds of thistle and button-wood; flies in an undulating course.",
+     "text": "N. Am., especially Eastern U. S.; an abundant and familiar species, conspicuous by its bright colors, and plaintive lisping notes; in the fall, collects in large flocks, and so remains until the breeding season; irregularly migratory, but winters as far north as New England; feeds especially on seeds of thistle and button-wood; flies in an undulating course.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n446/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n446/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 449,
+   "page": "393",
+   "lines": [
+    [
+     449,
+     27
+    ],
+    [
+     449,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 449,
+     "page": "393",
+     "text_layer": "Nest small, compact, built of downy and other soft pliant substances, placed in a crotcli of a low tree, bush, or tall weed; eggs 3-6, usually 4 or 5, faintly bluish-white, normally unmarked, 0.65 X 0.50.",
+     "text": "Nest small, compact, built of downy and other soft pliant substances, placed in a crotch of a low tree, bush, or tall weed; eggs 3–6, usually 4 or 5, faintly bluish-white, normally unmarked, 0.65 × 0.50.",
+     "differences": [
+      {
+       "text_layer": "crotcli",
+       "scan": "crotch"
+      },
+      {
+       "text_layer": "0.65 X 0.50",
+       "scan": "0.65 × 0.50"
+      },
+      {
+       "text_layer": "3-6",
+       "scan": "3–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n446/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n446/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 449,
+   "page": "393",
+   "lines": [
+    [
+     449,
+     12
+    ],
+    [
+     449,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 449,
+     "page": "393",
+     "text_layer": "In September, the black cap disappears; the general plumage changes to a pale Haxen-brown above and whiteybrown below, with traces of yellovp, especially about head; wings aud tail much as in summer; sexes then much alike: this continues until the following April or May.",
+     "text": "In September, the black cap disappears; the general plumage changes to a pale flaxen-brown above and whitey-brown below, with traces of yellow, especially about head; wings and tail much as in summer; sexes then much alike: this continues until the following April or May.",
+     "differences": [
+      {
+       "text_layer": "Haxen-brown",
+       "scan": "flaxen-brown"
+      },
+      {
+       "text_layer": "whiteybrown",
+       "scan": "whitey-brown"
+      },
+      {
+       "text_layer": "yellovp",
+       "scan": "yellow"
+      },
+      {
+       "text_layer": "wings aud tail",
+       "scan": "wings and tail"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n446/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n446/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look1",
+     "size2",
+     "food1",
+     "nest1",
+     "look2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 449,
+   "parts": [
+    [
+     "Young like winter",
+     "with tawny."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look1",
+  "size2",
+  "food1",
+  "nest1",
+  "look2"
+ ]
+}

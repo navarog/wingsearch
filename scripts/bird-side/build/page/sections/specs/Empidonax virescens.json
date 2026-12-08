@@ -1,0 +1,692 @@
+{
+ "bird": "Empidonax virescens",
+ "slug": "acadian-flycatcher",
+ "name": "Acadian Flycatcher",
+ "sources": {
+  "wikipedia": "Acadian_flycatcher",
+  "wikidata": "Q252175"
+ },
+ "why": [
+  "The lead is the bird’s flying: the article says it is well known for how it handles itself in the air, hovering and backward flight included. The page has no picture, for the book’s leaf holds no figure of the bird.",
+  "The article is short and gives its measures only in a list, so the page shows two numbers (the 1903 book’s clutch and the share of young cowbirds that fledge) and tells the rest in lines. The name, which both sources call a mistake, has a part of its own; the 1903 book’s range limits stand under the map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Nimble in the air",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "What this bird is well known for: it manoeuvres in the air with great skill.",
+      "on": [
+       "wp:Distribution/p5/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its movements are quick and direct. For short spells it can hover and fly backwards.",
+      "on": [
+       "wp:Distribution/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is a small bird that eats insects. Its family is that of the tyrant flycatchers.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds are olive above, with wings and tail of a darker shade, and whitish below. There is a wash of olive on the breast.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book describes the grown male and female as olive-green above: “clear, light, continuous and uniform”.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Round each eye runs a white ring, and each wing has white bars. The bill is wide: dark on its upper part, yellowish on the lower.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "A 1903 book prints these figures for it, with no unit: “Largest: 5.75–6.25 — rather over than under 6.00; extent rather over than under 9.50”.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in forests of deciduous trees, often ones near water. Its nests are mainly in forests of the lowlands and in marshy places.",
+      "on": [
+       "wp:Distribution/p1/s1",
+       "wp:Distribution/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1903 book calls it an abundant bird of woodland in summer, in what the book calls “our middle districts”.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution/p3/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Distribution/p3/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Distribution/p3/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are Wikipedia’s; of berries and seeds it says only that the bird may eat some."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It perches in the middle part of a tree and waits. Then it flies out and catches an insect in flight. This is called hawking.",
+      "on": [
+       "wp:Distribution/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Sometimes it also hovers and picks insects off the leaves. This is called gleaning.",
+      "on": [
+       "wp:Distribution/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Some seeds and berries may be eaten as well.",
+      "on": [
+       "wp:Distribution/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "2–4, mostly 3",
+        "to": "2–4, mostly 3"
+       },
+       "whose": "A 1903 book’s words.",
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is loose and shallow. It is made in a horizontal fork of a tree or shrub.",
+      "on": [
+       "wp:Distribution/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book finds the nest in trees, low or at no great height, half hanging in the fork of a slender bough: thin, open-worked, flat, the shape of a saucer.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book describes the eggs as creamy or pale buff, boldly spotted with reddish and darker browns, most of all about the larger end. It likens them to a Wood Pewee’s.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book has the bird breed mostly in June, but in May in the South.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It sings “peet-sa”, in an explosive burst. Its call, “peet”, is soft.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "A song of two notes, described as “ka-zeep”, is unique and helps people to tell this species.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "A 1903 book hears “a harsh abrupt note of two syllables”.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice3",
+      "say": "One more call is like the call of the northern flicker.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habitat1",
+       "from": "breeds throughout its N. Am. range",
+       "to": "breeds throughout its N. Am. range"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "S. in winter through Mexico",
+       "to": "S. in winter through Mexico"
+      }
+     },
+     {
+      "area": "CUB",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat1",
+       "from": "Cuba",
+       "to": "Cuba"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "scarcely known in New England",
+       "to": "as far N. as Massachusetts"
+      },
+      "why": "the book calls the bird scarcely known there, and rare or casual; “as far N. as” is a limit, and no area of the map’s set is named New England"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "N. in the interior to southern New York",
+       "to": "Minnesota"
+      },
+      "why": "a direction and limits (“N. … to”): the book says how far north the bird goes inland"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "rarely Manitoba",
+       "to": "rarely Manitoba"
+      },
+      "why": "the book says “rarely”, at the end of its northern limits: a place the bird seldom reaches"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "W. to the limit of trees",
+       "to": "and Texas"
+      },
+      "why": "a direction and a limit (“W. to”): the book says how far west the bird goes"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "to Ecuador",
+       "to": "to Ecuador"
+      },
+      "why": "a limit (“to”): the far end of the stretch the book gives for the winter"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat1",
+       "from": "our middle districts",
+       "to": "our middle districts"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Eastern U. S.”; the map fills the main part of the United States whole: the far West too, and New England, where the book calls the bird scarcely known. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-ON",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "southwestern Ontario"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "western Venezuela"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Ecuador"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States, Mexico and Cuba are filled from a book of 1903; Ontario, Colombia, Venezuela and Ecuador for sentences of Wikipedia’s. The south of Central America, named in the second line below, is not drawn, and of the Caribbean only Cuba, which the book names. Mexico is a winter land in the book; in that line the bird passes through its east.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the east of the United States and in the south-west of Ontario.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its migration takes it by way of the Caribbean and eastern Mexico, to the south of Central America and to South America’s far north-west: Ecuador, Colombia and the west of Venezuela.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book has it scarcely known in New England. Inland, the book takes it north to southern New York, southern Michigan, Wisconsin and Minnesota, and rarely to Manitoba.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Westward the book takes it to the limit of trees in Nebraska, Kansas, Indian Territory and Texas; in winter, south through Mexico to Ecuador.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the south of its range its numbers have gone down somewhat.",
+      "on": [
+       "wp:Distribution/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cow1",
+      "say": "In some areas this flycatcher’s nests get eggs laid in them by brown-headed cowbirds.",
+      "on": [
+       "wp:Distribution/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Cowbird young that fledge from its nests",
+        "stat": {
+         "id": "cowfig",
+         "fig": "16",
+         "unit": "%",
+         "as": "16%",
+         "on": [
+          "wp:Distribution/p2/s3"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In September 2015 one of these birds turned up on a beach in England, at Dungeness in Kent. DNA from its droppings settled which bird it was.",
+      "on": [
+       "wp:Distribution/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "By October 2015 Europe had two records of the species. The first was in Iceland in 1967, where a dead one was found.",
+      "on": [
+       "wp:Distribution/p6/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "This bird hops and walks so little that there is no real information on how it does either.",
+      "on": [
+       "wp:Distribution/p5/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name goes back to a mix-up. Because Empidonax flycatchers look so much alike, the type specimen of the species was wrongly identified; it came from Nova Scotia, from the historic region of Acadia.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Yet neither Nova Scotia nor historic Acadia is part of the bird’s native range.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book calls the long-established name acadicus “geographically false”, since the bird never reaches Acadia (Nova Scotia).",
+      "on": [
+       "acadia"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The book heads its account the Small Green-crested “or so-called ‘Acadian’ Flycatcher”, and explains virescens as Latin for growing green, greenish.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The ornithologist Alexander Wilson first described the bird in 1810. Muscicapa querula was the first scientific name it had.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Its closest relatives are the willow flycatcher and the alder flycatcher.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book measures the nest: hardly 3.00 across outside, 2.00 or less deep, with a hollow of about 2.00 by 1.00.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the book prints no unit beside the figures, and the page already gives one row of such figures under Size and look"
+  },
+  {
+   "say": "A 1903 book gives the size of the eggs, from 0.78 by 0.56 down to 0.67 by 0.50.",
+   "on": [
+    "nest2"
+   ],
+   "why": "figures without a unit; the colour of the eggs and the clutch say more to a child"
+  },
+  {
+   "say": "Inside Empidonax it stands alone in its branch of the family tree.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "needs the word “clade” explained; the line on its nearest relatives is kept"
+  },
+  {
+   "say": "A length of 14–15 cm, a weight of 11–14 g and a wingspan of 22–23 cm.",
+   "on": [],
+   "why": "the article has the three only as items of a list under “Measurements”; a page cites sentences alone, so none can stand as a figure. Two notes in the sources say so of the weight and the wingspan"
+  },
+  {
+   "say": "Wikidata has a range map image for the bird.",
+   "on": [
+    "wd:P181"
+   ],
+   "why": "the statement names no source, and its value is a file of someone else’s; nothing is read from it"
+  },
+  {
+   "say": "The game card prints a wingspan of 23 cm, the habitat forest and the food invertebrates.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "of the card only the nest is shown on a page"
+  },
+  {
+   "say": "The cowbird line and its figure could stand among the fun facts.",
+   "on": [
+    "wp:Distribution/p2/s2",
+    "wp:Distribution/p2/s3"
+   ],
+   "why": "the figure is the only one a sentence of the article gives; it is drawn large under Nesting, where the eggs are"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Acadian flycatcher”, the revision of 23 October 2026: its section Description gives a weight in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, p. 528: none. Wikidata, item Q252175, as it stood on 14 November 2026: no mass.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Acadian flycatcher”, the revision of 23 October 2026: its section Description gives a wingspan in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, p. 528: an “extent” in figures without a unit, which the page gives in the book’s words. Wikidata, item Q252175, as it stood on 14 November 2026: no wingspan.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "Size: the article gives length, weight and wingspan only in a list, which a page does not cite, so the page has no figure of the bird’s size in a unit. The 1903 book’s row of figures (5.75–6.25, extent 9.50) carries no unit in the passage; it is shown in the book’s own words, and the line says that no unit stands there. The book’s “Largest” is not explained by the passage and is left as it is.",
+  "The clutch: no sentence of the article gives one. The 1903 book has “2–4, mostly 3”; Wikidata has a “litter size” of 2, from a paper on clutch sizes. The book’s words stand as the figure and Wikidata’s 2 right under it; they do not agree on the usual number.",
+  "The voice: the article writes a song as “peet-sa” and a two-note song as “ka-zeep”; the 1903 book speaks of a harsh abrupt note of two syllables. These may be one and the same sound. Each is told as its source’s.",
+  "The map, the United States: the book’s “Eastern U. S.” fills the main part of the United States whole, as the first layout’s maps do for the same words of the same book (the Yellow-breasted Chat). The book sets New England apart as a land where the bird is scarcely known; it lies inside the fill, and the line under the legend says so. “Breeds” rests on the book’s words that it breeds throughout its North American range.",
+  "The map, the limits: the states the book names after “N. … to” and “W. to” (New York, Michigan, Wisconsin, Minnesota, Nebraska, Kansas, Indian Territory, Texas) are limits and are not filled by themselves; Manitoba is “rarely”. They stand in a line under the map.",
+  "The map, Mexico: the book has the bird in winter south through Mexico to Ecuador, and Mexico is drawn as “Winters”. The article has it only migrate through eastern Mexico. Both are on the page; the line under the map says where they differ.",
+  "The map, Cuba: the book names Cuba after the winter lands without a word of its own; it is drawn as “Lives”, not “Winters”.",
+  "The map, places from Wikipedia: Ontario as “Breeds” (the sentence says south-western Ontario; clause “part”), Colombia and Ecuador as “Lives” (clause “named”), Venezuela as “Lives” (the sentence says western; clause “part”). “Lives” and not “Winters”, because the sentence says the birds migrate to these lands and does not use the word winter. Not added: Central America (the sentence says only its south, and the set’s Central America would fill seven lands) and the Caribbean (a sea and many islands); Iceland and England, where the article has one stray bird each.",
+  "The name: the article says the type specimen came from Nova Scotia’s old Acadia region and was misidentified, and that the bird has no native range there; the 1903 book says the bird never reaches Acadia. The page tells both and does not try to settle whether the specimen was this species.",
+  "The first description: the sentence of the article names Wilson, 1810, and the name Muscicapa querula; the box of the article credits the present name to Vieillot, 1818. The page tells the sentence’s and gives no author for the present name.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box says Least Concern too.",
+  "The two records in Europe are told as of October 2015, the date the sentence gives; the page cannot say whether there have been more since.",
+  "Flight: the sentence says the bird can hover and fly backwards “for short durations”; the page keeps that for both. The card’s own line says the same of hovering and backward flight, but only the card’s nest is shown.",
+  "Length: 60 statements and about 970 words on the face; the map with its legend and its two lines takes about 270 of them.",
+  "The cowbirds: the line on their eggs in this flycatcher’s nests and the figure of their young that fledge (16%) stand under Conservation, after the line on the falling numbers, as the article’s paragraph has them; the figure is on a ruler of its own, drawn against the whole. A first spec had both under Nesting, the figure as a big figure beside the clutch. The checker asks a page that shows figures for at least one bar, and this page had none (the 1903 book’s measures are no numbers, and the article gives no other figure); Nesting had no room for one more tile. The builder moved them after the first proof run."
+ ],
+ "status_read": []
+}

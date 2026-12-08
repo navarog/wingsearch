@@ -1,0 +1,80 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in letter-spaced capitals 'THE GARDEN-WARBLER.'; second line in capitals and small capitals 'SYLVIA HORTÉNSIS, Bechstein.' with a stress mark on the E only, taken as type style.",
+   "words": "THE GARDEN-WARBLER. Sylvia horténsis, Bechstein."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Later in its arrival than the Blackcap, the Garden-Warbler seldom comes to us before the end of April or beginning of May, and is far more local than that species, although generally distributed over the greater part of England."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Print has the ligature in 'Færoes' and degree signs after 70 and 65.",
+   "words": "The Garden-Warbler is only a wanderer to the Færoes; but south of 70° N. in Norway and about 65° N. in Finland and Russia, it is found breeding through Europe down to the shores of the"
+  },
+  "nest2-2": {
+   "same": true,
+   "words": "Mediterranean; it is, however, locally distributed, and although common in Southern Spain, is not known to breed in Sicily or Greece, yet it does so in Palestine."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "On migration it leaves Europe by the middle of October, and, passing through Asia Minor and Northern Africa, is found in winter down to Cape Colony."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'East-' / 'ward' is divided at a line end. The last letters of 'Siberia' are lightly printed but read as 'ia'.",
+   "words": "Eastward its range appears to be bounded by the Caspian and the Ural Mountains; but possibly it may extend as far as Omsk, on the Irtisch, in Siberia."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'grass stems' is two words without a hyphen in the print. 'goose-' / 'berry-bushes' is divided at a line end, so a hyphen after 'goose' inside a line cannot be ruled out from this cut-out; the words give 'gooseberry-bushes'.",
+   "words": "The nest, rather loosely made of grass stems externally, but with a well-shaped inner cup of finer materials, is generally placed in low brambles, shrubs and ferns; sometimes among peas or in gooseberry-bushes in a garden."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Dash between 4 and 5; 'greenish-' stands at a line end before 'and', so its hyphen is a real one, as in the words; raised points before 75 and 6.",
+   "words": "The 4–5 eggs, laid from May 14th onward, are white, marbled and blotched with shades of greenish- and buffish-brown; a good deal like one variety of those of the Blackcap, but never, as in that species, suffused with a reddish tint: they are also on the average a trifle larger and the shell is less glossy: measurements ·75 by ·6 in."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "Incubation lasts 13 days, and only one brood is, as a rule, reared in the season."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The nestlings are fed largely on insects, particularly on the caterpillar of the white cabbage-butterfly; but later, peas, fruit of all kinds and berries, are largely consumed."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "'compre-' / 'hensive' is divided at a line end.",
+   "words": "From its partiality to figs this bird has acquired the Italian name of Beccafico, which is, however, used as a comprehensive term for many other small species."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "'teck' is in italics in the print.",
+   "words": "Its song is continuous and mellow, though softer and less rich than that of the Blackcap; the alarm-note being a harsh teck, resembling the sound made by knocking two small pebbles together."
+  },
+  "voice4-1": {
+   "same": true,
+   "note": "'Garden-' / 'Warbler' is divided at a line end. The comma after 'rivalry' is thinly printed but reads as a comma.",
+   "words": "In its habits the Garden-Warbler is rather more shy and skulking than most of its congeners; and it appears to be intolerant of rivalry, for it is often scarce in those districts where the Blackcap abounds, and common where that bird is scarce."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised point in 5·75; semicolon after the first 'in.'.",
+   "words": "Length 5·75 in.; wing to the tip of the 3rd and longest quill 3 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 5·75.",
+   "words": "Length 5·75 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "The words run over two lines of the cut-out.",
+   "words": "wing to the tip of the 3rd and longest quill 3 in."
+  }
+ }
+}

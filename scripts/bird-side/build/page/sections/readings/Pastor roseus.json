@@ -1,0 +1,975 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pastor roseus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rosy starlings hunt locusts and grasshoppers, which are pests. That keeps these insects’ numbers down and is a great help to farmers.",
+   "key_sha256": "5ad2449ee775856ecebb66de51f515f120a5238d119d52d53a885dd3eab0fa56",
+   "note": "Matches 'greatly beneficial to […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farmers in Xinjiang, China, once fought locusts with insecticide, which is costly and pollutes. Experts found in the 1980s that starlings coming to the farms to feed on locusts could do the job instead.",
+   "key_sha256": "43712f2759c96472c43ecd7a25073b40c9aba9b546bc416a322d2ad565d6b0fe",
+   "note": "Matches 'farmers used to […]… costly and polluting' and 'In the 1980 […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The experts began building artificial nests to attract them. That is reported to have worked so well that there were too few locusts for the birds, and many young ones died of hunger.",
+   "key_sha256": "e41279446394ccb9d47db18e444e5d13ad6f61d609a189ed24899e8ba6d0e4e1",
+   "note": "Matches 'build artificial nests […]'. The hedge 'reported' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells of 3 June 1875, when flock after flock began to pour into Italy behind great flights of locusts. Some twelve or fourteen thousand soon took over a ruined castle at Villafranca.",
+   "key_sha256": "521e579ce6cacff31b682a8e472601137c6321edd6a416e33a150395c7daac09",
+   "note": "Saunders' 1899 Manual says 'on that day [June 3rd 1875] commenced an irruption of flock after flock, following up large flights of locusts' and the castle of Villafranca 'was soon occupied by some twelve or fourteen thousand'. 'Took over' fits 'occupied… ejected the original feathered inhabitants'.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 19–22 cm",
+   "key_sha256": "203e12e9dbe73ce52f243263ebfb07d1ff73250900647c2a2879a02db92c07a2",
+   "note": "The ground gives '19–22 cm long'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 60–88 g",
+   "key_sha256": "1d811215a2198ad9a75b201cf2bbae95a0d08b1b86f76152dfd4c6b2d47d3806",
+   "note": "The ground gives 'a weight of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is about as big as a common starling. In breeding plumage the body is pink, while head, wings and tail are glossy black. Its legs go from pink to pale orange; the bill has a bright pink tip and a black base.",
+   "key_sha256": "7d96c7bac664913224a666a995e0d8bdd9930a6a990dba7a49ad97f8396ccd9b",
+   "note": "Matches 'about the same […]'. 'Go from' reads as a range of colour.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter plumage the bill is grey, and the feathers of the body are a rather dull greyish-pink; the crest is shorter then.",
+   "key_sha256": "bd23a643c167850b754d449e6b8070cc65d0673332137cb82570e7c5b575e829",
+   "note": "Matches 'In winter plumage […]' and 'In winter, the […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a male has long head feathers that make a wispy crest. It is fluffed up, and stands out more, when he gets excited.",
+   "key_sha256": "0bf5f2a8801f42263e48f5f023e2e073543c032cbced3449a890c0388f8e78b9",
+   "note": "Matches 'Males in the […].'",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s crest is shorter, and her pink and black are not so sharply divided.",
+   "key_sha256": "8819dc95a5ba832a97f3fe0aec8df5b8e3f08a18a735413447c56295c0e435cf",
+   "note": "Matches 'Females have a […].'",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in steppe, in semi-desert and in desert, and it is a bird of open farmland too.",
+   "key_sha256": "97293399cf50b449f9dc7f59ccfe886d4928c029f622d6a1ae7b6d764e903fdf",
+   "note": "The grounds give \"breeding range ... in steppes, semi […]\" and \"a bird of […]\"; the line leaves out only the regions.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flowering trees draw these birds strongly.",
+   "key_sha256": "27c8b06a69384fefbbc0242970e2078147c3f0a16523f3ef8ba750493a4f5bca",
+   "note": "The grounds say \"the birds are […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it lives chiefly on insects. In winter, cereal grain, berries, fruit and the nectar of flowers matter more.",
+   "key_sha256": "55c1f3f8e17222a8f25bbdbf5335c6c95f7bb8cd5ec8efa6e53e901f1482bacd",
+   "note": "The grounds say \"feeds chiefly on […]\"; the hedge \"chiefly\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in India it does harm to grain in the cold season and also eats mulberries; in captivity it will eat cockroaches.",
+   "key_sha256": "9caded8d25e892d4615585f5728b2ca26a584ff38f0fd0133db60c45ff83cd0a",
+   "note": "Saunders 1899 says \"In India ... destructive to grain during the cold season ... devours mulberries ... will eat cockroaches in confinement.\" The kind of source and the year match.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the nest is of dry grass with a few feathers, and generally lies in a crevice in ruins, railway cuttings, quarries and cliffs, or among loose stones on the side of a ravine.",
+   "key_sha256": "a99b60ed224fb45119ebdcf70a2f78f61dac74ebbf03d0dc735f2cec8de405bf",
+   "note": "Saunders 1899 says the nest is \"composed of dry grass with a few feathers, is generally placed in some suitable crevice in ruins, railway-cuttings, quarries and cliffs, or among loose stones on the side of a ravine\"; \"generally\" is kept and the clause about the nest being open to the sky is only left out.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the eggs glossy and bluish-white.",
+   "key_sha256": "7db1a5cf0df68093df71a6c25f459f31f6a52fd44db0bc214a1495f6b265b5e3",
+   "note": "Saunders 1899 says \"The 5–6 eggs are glossy bluish-white.\"",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits very closely, it says, and the male feeds her with locusts.",
+   "key_sha256": "48f9b7bdd93d811a5891588208957b20c1ef7442a5b7e53040feec8a91659fff",
+   "note": "The book says \"The female sits very closely, and is fed by the male with locusts\"; \"it says\" refers back to the same 1899 book.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "col1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rosy starlings nest in tight colonies. Their breeding season is very short, and it is timed for the peak of the grasshoppers, between May and June.",
+   "key_sha256": "c69f78d173e64c213853628ea1a0c023b4ba404477edb48d72c99692beb1684e",
+   "note": "The grounds say the birds \"breed […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "col1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: a place where thousands live one year may be wholly deserted the next.",
+   "key_sha256": "832bfa0ef058eae04abd04c2262b2f099bfb930891df348ea97af23bb8297a14",
+   "note": "Saunders 1899 says \"localities inhabited by thousands in one year may be absolutely deserted the next\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These starlings are very sociable: they often form big, noisy flocks, and large flocks in winter too.",
+   "key_sha256": "b7037a904b57888a5a05278fab5254a21696bc088fdb693442793a649778b95e",
+   "note": "The grounds say \"highly gregarious birds […]\" and \"forming large winter flocks\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such flocks can now and then be a pest to people who grow cereal crops or keep orchards.",
+   "key_sha256": "ec28f37fd2509a81e0d81f7f919e57d7a5ad2f7f32d7e25b1f7f0da9e1516d59",
+   "note": "The source says the flocks \"can on occasion […]\". \"Now and then\" keeps that hedge.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a mix of squeaks and rattles, as starling songs usually are, sung with much trembling of the wings.",
+   "key_sha256": "c0cb260e894a2a16c01d74e7ddb487f2364275b029e83a7602c6583b8bf92bc1",
+   "note": "The source says the song is […]\", and the line restates exactly that.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls its note a harsh, continuous babble, which a Canon Tristram found deafening from dense flocks in fast flight.",
+   "key_sha256": "e98b135512af8ea000ab0205af9436bca75c7bf603923be6a04a09e53825354b",
+   "note": "Saunders, 1899: \"harsh and continuous babble ... described by Canon Tristram as deafening when uttered by dense flocks in rapid flight.\" The source kind and year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bulgaria and Russia are filled whole, though the book has large colonies nesting there “not regularly” and names only the south of Russia. India is filled whole. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "618505a8a4d234a48c70ee69559731be135c423b85f7b88eecd7113a60700140",
+   "note": "The legend fills Bulgaria and Russia under Breeds and India under Winters. The book's \"though not regularly\" and \"Southern Russia\" are reported correctly, and the map lists the book's other names as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "nest2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range lies in Central Asia and the south-east of Europe. It is found from north-western Mongolia to Ukraine, southern Russia, Armenia and Azerbaijan, by way of Xinjiang, Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan.",
+   "key_sha256": "af0278a148e54133ef90b81e59bdb749e4562b4c4696e90bea666c641b979623",
+   "note": "The source has \"Central Asia and […]\" and \"from northwestern Mongolia via ... Xinjiang, Kazakhstan, Kyrgyzstan […]\". The line only leaves out Dzungarei and the habitat words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some years it also nests outside that range, westward as far as Romania and Bulgaria, though not regularly.",
+   "key_sha256": "2c82a4959adbb7b932a50980d9406f8e897be7e4bfe34c6fcc6729b0935ca311",
+   "note": "The source has \"Irregular breeding ... outside of this […]\", and the line keeps both \"in some years\" and the irregularity.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A strong migrant, it spends the winter in India, where it then often seems to outnumber the starlings and mynas that live there.",
+   "key_sha256": "481c223116c01d1bb343cf9aa2ee9136af0e56871beb4abe6a10c7ff7b8c0b2c",
+   "note": "The source has \"strong migrant, and […]\" and \"often appears to […]\". The hedges \"often\" and \"appears\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In years rich in grasshoppers and other insects it bursts far beyond its main range, and significant numbers reach Ireland, the United Kingdom and France.",
+   "key_sha256": "cb97248fc7ce4dd4b10d2da34a976b5e52ce878356a76573690eb0ecd20475d1",
+   "note": "The source has \"irrupt well beyond […].",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls locusts apparently the favourite food of old and young, and says the bird was protected for that reason in the Caucasus and other districts.",
+   "key_sha256": "a9baf2a0ac37ac5b663dab4c69c17e7272fc65cc23079ab0973d6b4ffb6797d8",
+   "note": "Saunders, 1899: \"locusts, apparently the favourite food of old and young; for which reason the bird is protected in the Caucasus and other districts\". The hedge \"apparently\" is kept, and the past tense fits the book's date.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Xinjiang, where artificial nests were built to attract the starlings, many farms had greatly cut their use of insecticide by the 2000s.",
+   "key_sha256": "827be804c76dfb6c5ab6289e1dd5a3f9c45fa7bd20fb53fa27d274ec474acba1",
+   "note": "The source has \"build artificial nests […]\" and \"By the 2000 […]\". The line keeps \"many\" and does not state a cause.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small party of these bright birds can suddenly almost vanish, says an 1899 book: they drop among oleander bushes, whose pink flowers exactly match the colour of their breasts.",
+   "key_sha256": "c99ac54d2442da607c513fa0573dbe3e27bd67789164345d86d6bc853dc63ffc",
+   "note": "Saunders 1899 p. 230: \"so conspicuous in colour… a small party of birds will suddenly become almost invisible by dropping among oleander bushes, the pink flowers of which exactly match the colour of the breast.\" The hedge \"almost\" is kept.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At a ruined castle in 1875, an 1899 book says, the first eggs were laid about 17 June; by 10 July the young were fledged, and by the 14th all the birds had left.",
+   "key_sha256": "814f4ec37af7f76c675667d1e22bb1e4ebee6b73958bd0c5aa2226f28417cb71",
+   "note": "Saunders 1899 places the 1875 irruption at \"the ruined castle of Villafranca\", and the next sentence gives \"first eggs were laid about June 17th; by July 10th the young were fledged; and by the 14th all had taken their departure.\" The hedge \"about\" is kept.",
+   "rests_on": [
+    "name1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is pale buffy brown. A female wears her adult plumage only when nearly one year old, and a male needs nearly two years.",
+   "key_sha256": "d50df2a78834fcd216ff0d4adc89e1138954443d91f40a2ee8650db17edf4c2d",
+   "note": "Wikipedia: \"The juveniles are […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the rose-coloured starling; an 1899 book heads its account “The Rose-coloured Starling”.",
+   "key_sha256": "a9e1a4c42f08e89f9a055305f6560a18705b8caf747404bf439721ab7f04ce63",
+   "note": "Wikipedia: \"also known as […]\". Saunders 1899 p. 229 is headed \"THE ROSE-COLOURED STARLING.\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Latin word pastor means “shepherd”: from it come the genus name, Pastor, and the bird’s old English name. Roseus means “rose-coloured” in Latin.",
+   "key_sha256": "de4da34bafae5c193ec84ceb03f7c842b28c12204c9000c9c43bcadcc2343ea7",
+   "note": "Wikipedia: \"The genus name […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described it formally in 1758. He counted it among the thrushes and gave it the name Turdus roseus.",
+   "key_sha256": "d11bb72eaf92dc342bcdd5edbcd9b6c8bacc5757b40254f9efa80c884880bbda",
+   "note": "Wikipedia: \"formally described in […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Rosy starling”, the revision of 18 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q20823352, as it stood on 16 November 2026: no wingspan. Saunders, 1899, pp. 229–230: the folded wing only (“wing 5 in.”).",
+   "key_sha256": "ce573e5b7498330b044f1acbd352d735c4d53c770ce6c93de837d1b0168f9e8b",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan, and the Wikidata statements have no P2050. The book gives only \"Length 8·5; wing 5 in.\", the folded wing."
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s range. The two below are Wikidata’s weights of a grown male and a grown female: the male is the heavier.",
+   "key_sha256": "5c0b4b6d811b1ccc456e479a6dcf22bde6c74fa792832681569464f3f30c820a",
+   "note": "Wikipedia gives \"a weight of […]\". Wikidata gives adult weight 79.6 g for the male and 66.9 g for the female, so the male is the heavier.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Locusts” is an 1899 book’s word; “grain” and “berries” are Wikipedia’s words.",
+   "key_sha256": "5a748367216c790073f508897410325fa6a83e38317e0f25d34341c8c4d29f60",
+   "note": "\"Locusts\" stands in Saunders 1899 (\"fed by the male with locusts\"). \"Berries\" and \"cereal grain\" stand in Wikipedia's feeding sentence.",
+   "rests_on": [
+    "food1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “a visitor to the British Islands”, and the map does not draw it: the book has it there as a visitor that has occurred at intervals, which the page takes for a straggler.",
+   "key_sha256": "8894363772fbf41221a336b6cac6086ab57c910a2050582f5c91c8d3e331f31e",
+   "note": "Saunders: \"first recognized as a visitor to the British Islands in 1742… has subsequently occurred at intervals in many parts of England\". These are occurrences of a visitor, not a residence or breeding place, which fits not drawing it on the map.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Over the rest of Europe the bird is an irregular migrant, increasing in frequency to the southward; and, though rarer in the extreme west, it has been found near Seville in Spain”, and the map does not draw it: the book has the bird there as an irregular migrant, and names Spain for a find near Seville; the page takes that for a straggler.",
+   "key_sha256": "00c22b0de4f49b2ac6bd822a2bc02dfdcc5a01f4ac5b7d421e3c0f1378ed7986",
+   "note": "The book says \"over the rest of Europe the bird is an irregular migrant\" and \"it has been found near Seville in Spain\". The line reports both faithfully; calling a single find a straggler is the page's own reading, and the line says so.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “an almost annual summer-visitor to Italy”, and the map does not draw it: the book knew it there merely as a visitor in most summers until 1875, and then tells of one irruption.",
+   "key_sha256": "f03a0269d4db31cdda0413819ea15159560944d12083d591e2d3a2a6b01e2980",
+   "note": "\"Until June 3rd 1875 it was merely known as an almost annual summer-visitor to Italy, but on that day commenced an irruption\". \"Visitor in most summers until 1875\" and \"one irruption\" match these words.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Dobrudscha”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "5970ce9e9d88f4c5400beab88f13b26d551dc786a6a2f7770fdc22b2852a0994",
+   "note": "\"the Dobrudscha\" is a regional name, not the name of a country or area of the map's set, so the line's reason holds.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the vicinity of Smyrna in Asia Minor”, and the map does not draw it: the country round one town: one district of the land, which is not filled for it.",
+   "key_sha256": "d2158e3101f2e8b255b1fca92ed733f056af53030e47ec79b2342922426a2a59",
+   "note": "\"the vicinity of Smyrna in Asia Minor\" is indeed the country round one town. The line describes it correctly and adds nothing the book does not say.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “extends through Turkestan to Lake Saisan”, and the map does not draw it: a direction and a limit (“through … to”); no area of the map’s set has either name.",
+   "key_sha256": "db0aca5ddc48a9b06ce83e7a8eaccdfe67429fc08f5343bd1a3e857295f79c5e",
+   "note": "\"extends through Turkestan to Lake Saisan\" is a direction and a limit, and neither Turkestan nor Lake Saisan is an area name of the map's set.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “vast flocks traverse Palestine in spring; and on migration the bird has occurred at intervals in North Africa”, and the map does not draw it: birds on their way, by the book: flocks that cross Palestine in spring, and a bird met at intervals in North Africa on migration.",
+   "key_sha256": "2e1294effd57471eb4d11b5f0a3c5dc33dd916e81229428975cdd85718d63811",
+   "note": "\"vast flocks traverse Palestine in spring; and on migration the bird has occurred at intervals in North Africa\". The line rightly treats both as birds in passage.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. Mongolia, Armenia and Azerbaijan, named in the first line below, are not drawn; nor are Romania, Ireland, the United Kingdom and France, which the other lines name.",
+   "key_sha256": "490628a2059cc43a71c5b3eac5d64a81a8fba18f4b3882740461ef809d5bf335",
+   "note": "The map lists Lives: Xinjiang…Ukraine, Breeds: Bulgaria, Russia, and Winters: India. Mongolia, Armenia, Azerbaijan, Romania, Ireland, the United Kingdom and France do not appear, and the Wikipedia lines do name them.",
+   "rests_on": [
+    "nest2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bulgaria” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Bulgaria, the Dobrudscha, Southern Russia”. The legend’s word rests on: “large colonies have been found nesting, though not regularly”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c5154afce9a69b27d775e4bed7a2eedc30f286bdd84c99d83601fea739780cbf",
+   "note": "\"In Bulgaria … large colonies have been found nesting, though not regularly\". This names Bulgaria and says the bird nests there, which carries Breeds, though only irregularly.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Bulgaria, the Dobrudscha, Southern Russia”. The legend’s word rests on: “large colonies have been found nesting, though not regularly”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e30a9cc700bfa8fd093d73ff6cebe9a73bccfe97c560f11480b1f8b8e6786db5",
+   "note": "\"Southern Russia … large colonies have been found nesting, though not regularly\". The book means only the south of Russia, which the rule allows, and nesting carries Breeds.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “numbers winter in India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c29bdfecb093293725a3bf36781337ff1a654ee767ac5259982508e317836900",
+   "note": "\"numbers winter in India\" names India and says the bird spends the winter there, which matches Winters.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Xinjiang”, “Kazakhstan”, “Kyrgyzstan”, “Tajikistan”, “Uzbekistan” and “Turkmenistan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Xinjiang, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan and Turkmenistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a5cdd950aefadd029bd37b8287cfaa88e4541d9291eb2584b68f311a30620234",
+   "note": "The sentence says \"It can be […]\". It names each of these lands, without a hedge, as a place where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ukraine” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ukraine”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "cf84a814546d07c5f912dd968464f01cba3afe71dd14a33f6528ad3f416aac8a",
+   "note": "The words \"to southern Russia […]\" name Ukraine as one of the lands where the bird \"can be found\". Unlike \"southern Russia\", it is not limited to a part, so \"Lives\" holds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The locust eater",
+   "key_sha256": "11a0db70252b9b58097dea7ad2156703a89ac43621397189f213aedf79d37706",
+   "note": "The grounds say the birds \"prey on pests […]\" and \"feed on locusts\", and the 1899 book has them \"following up large flights of locusts\". \"The locust eater\" claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "8999df7908cd641896be664ebdc3cf4f4937cb614f4d03a642bdc1c923e3755f",
+   "note": "The sentence gives \"a weight of […]\" for the adult bird, and the row shows that figure as its weight.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a male",
+   "key_sha256": "d841195830fbf7442788290d4c6f26bf7aef2c189b855785caaec0b4f92c0858",
+   "note": "Wikidata gives \"mass: 79.6 gram; sex or gender: male organism; adult weight\", which matches \"How heavy, a male\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a female",
+   "key_sha256": "e9ccf23cacfff79e2b73c4299ac1d14a8d8b834929dc91c6d4f0eb49357b65ea",
+   "note": "Wikidata gives \"mass: 66.9 gram; sex or gender: female organism; adult weight\", which matches \"How heavy, a female\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "99fad311f0fab879bb1a999ba5fb9a4150a89f981dda99ea2f0f83a0c6266a4b",
+   "note": "Everything under the title is size (19–22 cm long, the weights) or look (plumage, legs, bill, crest), so \"Size and look\" claims nothing beyond it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "06d8644a761c3840e4431c6093e0cc1ec1ae9b415ac2f8c8429f1de0bdae5ce5",
+   "note": "The book's \"The 5–6 eggs are glossy bluish-white\" gives the number of eggs the bird lays, which is the clutch the title names.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "067ee0fa37b5fc68a1041802fe41e27adf375fa9f0ef51e4ffd22ae961fe1c56",
+   "note": "The grounds cite \"Howard Saunders, An Illustrated Manual of British Birds, 1899\", so the line names the right kind of source (a book) and the right year.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is exactly what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "874bd0bc7d29d890690f1fc60ae271ebee866aada689198fbd7fbde02ecea6bd",
+   "note": "The part holds behaviour ('highly gregarious', 'large, noisy flocks', 'large winter flocks', pest to growers) and voice ('song is a […]', 1899 book's 'harsh and continuous babble'). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Breeding/p1/s3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "“Locusts” is an 1899 book’s word; “grain” and “berries” are Wikipedia’s words.",
+   "key_sha256": "80789f83be2e2c86042fc103b27edcdcf200baaea2a5bcbdc8234b08c80a7643",
+   "note": "Saunders' 1899 Manual says the male feeds the female 'with locusts', and Wikipedia's sentence names 'berries' and 'cereal grain', so each word is credited to the right source.",
+   "rests_on": [
+    "food1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "which",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "Bulgaria and Russia are filled whole, though the book has large colonies nesting there “not regularly” and names only the south of Russia. India is filled whole. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "0235ac9429a1f4f89e19eec4602fe1a4da7a65671b466c5247391f56afcb8a0b",
+   "note": "The book says \"In Bulgaria, the Dobrudscha, Southern Russia ... large colonies have been found nesting, though not regularly\" and \"numbers winter in India\". The line rightly says the fill is whole while the book names only southern Russia, and the map's list of what the book names but does not draw is there.",
+   "rests_on": [
+    "nest2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. Mongolia, Armenia and Azerbaijan, named in the first line below, are not drawn; nor are Romania, Ireland, the United Kingdom and France, which the other lines name.",
+   "key_sha256": "ccb2936e9903dd0fff6130c3730ce9ad93246030b5842df7c0f35a74e2f48d3f",
+   "note": "The map's Lives, Breeds and Winters lists leave out Mongolia, Armenia and Azerbaijan, which the line \"It is found from north-western Mongolia to Ukraine, southern Russia, Armenia and Azerbaijan\" names. They also leave out Romania, Ireland, the United Kingdom and France, which the later lines name; the other fills rest on the 1899 book or are marked as Wikipedia's.",
+   "rests_on": [
+    "nest2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the map the areas “Kazakhstan”, “Xinjiang”, “Uzbekistan”, “Kyrgyzstan”, “Turkmenistan” and “Tajikistan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Xinjiang, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan and Turkmenistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "321067bd4203645f709cd64fe19ea8254979f2102c56d96020a841236c6e5218",
+   "note": "\"It can be […]\" names all six lands as places where the bird is found. No hedge or cut-off population is attached to any of them, so \"Lives\" is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Bulgaria and the part of Russia in Europe are filled whole, though the book has large colonies nesting there “not regularly” and names only the south of Russia. Of Italy the main part is filled, for a visitor that the book knew there in almost every summer. India is filled whole. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "bfd4dbfe8da0a613f67fc3252e8d9828c3dffc5d2a4d8ca65319fc607b6bf20d",
+   "note": "The book has colonies nesting \"in Bulgaria, the Dobrudscha, Southern Russia… though not regularly\" and calls the bird \"an almost annual summer-visitor to Italy\"; it says \"numbers winter in India\". The map fills Bulgaria and Russia (in Europe) whole, Italy (main part) and India, and the not-drawn list exists, as the line says.",
+   "rests_on": [
+    "nest2",
+    "habitat2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”; of Ukraine the main part is drawn. Mongolia, Armenia and Azerbaijan, named in the first line below, are not drawn; nor are Romania, Ireland, the United Kingdom and France, which the other lines name.",
+   "key_sha256": "50576a1dab46be8d429ad62f5a076b6378c4670a822d349647e3f072aa29e590",
+   "note": "The first line below names Mongolia, Armenia and Azerbaijan, and the other lines name Romania, Ireland, the United Kingdom and France. None of these is among the map's fills, which are Italy, the Central Asian lands, Ukraine (main part), Bulgaria, Russia (in Europe) and India. The book is of 1899, and Ukraine is filled as the main part.",
+   "rests_on": [
+    "nest2",
+    "habitat2",
+    "name1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Bulgaria, the Dobrudscha, Southern Russia”. The legend’s word rests on: “large colonies have been found nesting, though not regularly”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "20b1353f86a2c9fec1406f50e6ffe2880eb9757ba43e7bec79ddf9b3bd27c3fc",
+   "note": "\"Southern Russia… large colonies have been found nesting, though not regularly\" names Russia and says the bird nests there, which carries \"Breeds\". The book means only the south of Russia, which the rule allows; the hedge \"not regularly\" is kept in the page's wording.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “an almost annual summer-visitor to Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7013bbfa913b7be80fa36afda830768894829a75eebcb38e5332618c53182830",
+   "note": "\"An almost annual summer-visitor to Italy\" names Italy and says the bird is found there, which carries \"Lives\". It is not described as a mere straggler.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Pastor roseus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Ukraine (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ukraine”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "88658363a43aa6a912de503de6cc72011e0aaef64c877bcad5350ac16b724283",
+   "note": "\"It can be […]\" names Ukraine as a place where the bird is found, at the end of its range. That carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

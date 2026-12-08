@@ -50,6 +50,12 @@
    "fact": "map5"
   },
   {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "comparatively scarce along the west coast of England and Wales",
+   "fact": "map6"
+  },
+  {
    "area": "DEU",
    "kind": "winters",
    "words": "Germany",
@@ -57,7 +63,7 @@
    "source": "wikipedia"
   },
   {
-   "area": "NLD",
+   "area": "su-NLD",
    "kind": "winters",
    "words": "the Low Countries",
    "fact": "mapw2",
@@ -79,11 +85,6 @@
   }
  ],
  "not_drawn": [
-  {
-   "words": "Wales",
-   "why": "the book says only that the bird is comparatively scarce along its west coast",
-   "fact": "nd1"
-  },
   {
    "words": "To Ireland it is an irregular visitor",
    "why": "the book calls the bird an irregular visitor there, not a regular one",

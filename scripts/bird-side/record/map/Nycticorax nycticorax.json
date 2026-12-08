@@ -1,0 +1,77 @@
+{
+ "bird": "Nycticorax nycticorax",
+ "fills": [
+  {
+   "area": "USA",
+   "kind": "lives",
+   "words": "U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "lives",
+   "words": "most of West Indies",
+   "fact": "map2"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "South America",
+   "fact": "map3"
+  },
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "Europe, Asia and Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-asia",
+   "kind": "breeds",
+   "words": "Europe, Asia and Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-africa",
+   "kind": "breeds",
+   "words": "Europe, Asia and Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "Mexico",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "British Provinces",
+   "why": "a name for several provinces together, not the name of one land",
+   "fact": "nd1"
+  },
+  {
+   "words": "resident in the South",
+   "why": "the book tells a part of the land by a direction here, and gives no state or land by name",
+   "fact": "nd2"
+  }
+ ]
+}

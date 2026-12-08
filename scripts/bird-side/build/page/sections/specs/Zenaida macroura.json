@@ -1,0 +1,940 @@
+{
+ "bird": "Zenaida macroura",
+ "slug": "mourning-dove",
+ "name": "Mourning Dove",
+ "sources": {
+  "wikipedia": "Mourning_dove",
+  "wikidata": "Q750027"
+ },
+ "why": [
+  "The lead is the call: Wikipedia has the bird’s English name coming from it, and the 1903 book hears the cooing on every side in the mating season. The call written out is the page’s one block of Wikipedia’s words.",
+  "The book’s leaves gave no picture, so the page opens with its lead. Where the sources give numbers they are drawn: the length against the spread wings, and the shares of grown and of young doves that a year can take. The map has Arizona from the 1903 book and the other lands from one sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The mournful coo",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The “mourning” in its name is for its call, which sounds sad.",
+      "on": [
+       "wp:Taxonomy/p7/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalization/p1/s1",
+      "from": "a distinctive, plaintive cooOOoo-wooo-woo-woooo",
+      "to": "a distinctive, plaintive cooOOoo-wooo-woo-woooo"
+     },
+     "lead_in": "The call, as Wikipedia writes it"
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Males call like this to draw females. A listener may at first take the sound for an owl’s.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book says that in the mating season, where these doves are many, their cooing sounds on every side.",
+      "on": [
+       "voice"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "31",
+        "unit": "cm",
+        "as": "approximately 31 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "37–45",
+        "unit": "cm",
+        "as": "37–45 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "112–170",
+        "unit": "g",
+        "as": "112–170 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       },
+       "whose": "Usually it is nearer 128 g."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are generally a light grey-brown on top, paler and pinkish underneath. The wings carry black spots, and it has a long, tapered tail.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "On a grown male the sides of the neck show patches of bright purple-pink, and the crown is clearly bluish-grey. Females lack that crown; they are browner overall and slightly smaller.",
+      "on": [
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s6",
+       "wp:Description/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of open and half-open country, such as towns, farms, prairie, grassland and places with few trees. It stays away from thick forest and from swamps.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It does well in land that people have shaped, in the countryside as in towns.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How much of its food is seeds",
+       "stat": {
+        "id": "seedshare",
+        "fig": "99",
+        "unit": "%",
+        "as": "more than 99%",
+        "on": [
+         "wp:Feeding/p1/s1"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It usually looks for food on the ground. It walks there; it does not hop.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It does not scratch or dig for seeds. It eats those it can plainly see, though it will push litter on the ground aside.",
+      "on": [
+       "wp:Feeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Often it swallows grit, fine gravel or sand for example, which helps it to digest.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p4/s1",
+        "from": "almost always two eggs"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "Eggs 2, or only 1",
+         "to": "Eggs 2, or only 1"
+        }
+       }
+      },
+      {
+       "kicker": "Weeks the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "two weeks",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Broods they may raise in one season, in warmer places",
+       "stat": {
+        "id": "broods",
+        "fig": "6",
+        "unit": "broods",
+        "as": "up to six broods",
+        "on": [
+         "wp:Breeding/p6/s2"
+        ],
+        "q": "up to"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "broods-book",
+         "word": "nest2",
+         "from": "2 or even 3 broods in the South",
+         "to": "2 or even 3 broods in the South"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is flimsy: twigs, grass blades or conifer needles. Trees hold most of the nests.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book finds the nest in trees, usually low down, in cactus or bushes, on the ground or on a cliff.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. Both parents sit on them: the male in the hours from morning to afternoon, the female at night and for what is left of the day.",
+      "on": [
+       "wp:Breeding/p4/s3",
+       "wp:Breeding/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The young are called squabs. For their first 3–4 days both parents feed them crop milk; after that, seeds are slowly added.",
+      "on": [
+       "wp:Breeding/p5/s2",
+       "wp:Breeding/p5/s3",
+       "wp:Breeding/p5/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and flight",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its wings whistle. In flight the sound is hard to hear; at take-off and landing it is much louder.",
+      "on": [
+       "wp:Vocalization/p1/s5",
+       "wp:Vocalization/p1/s6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How fast it can fly",
+       "stat": {
+        "id": "speed",
+        "fig": "88",
+        "unit": "km/h",
+        "as": "up to 88 km/h",
+        "on": [
+         "wp:lead/p1/s6"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A male opens his courtship with a noisy flight. Then he glides in a graceful circle, wings stretched out and head down.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "As a rule a dove keeps to one mate, and the bond is strong. Paired birds often preen one another’s feathers.",
+      "on": [
+       "wp:Breeding/p7/s1",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-AZ",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Arizona",
+       "to": "Arizona"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Temperate N. Am.",
+       "to": "Temperate N. Am."
+      },
+      "why": "the book names only the temperate part of a continent, not the whole continent and no land inside it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "N. to southern British provinces",
+       "to": "N. to southern British provinces"
+      },
+      "why": "a limit (“N. to”): the book says how far north the bird is found"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "S. to the West Indies and Panama",
+       "to": "S. to the West Indies and Panama"
+      },
+      "why": "a limit (“S. to”): the book says how far south the bird is found"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Canada and Mexico are filled whole, though Wikipedia’s sentence says southern Canada and most of Mexico; in northern Canada the bird is a stray. Of the 1903 book’s places only Arizona is drawn: “About this map” lists the others.",
+    "on": [
+     "range1",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p1/s4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-region-midwest",
+      "US-region-northeast",
+      "US-region-south",
+      "US-CA",
+      "US-CO",
+      "US-ID",
+      "US-MT",
+      "US-NV",
+      "US-NM",
+      "US-OR",
+      "US-UT",
+      "US-WA",
+      "US-WY"
+     ],
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Continental United States"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "most of Mexico"
+     }
+    },
+    {
+     "area": "CAN",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "southern Canada"
+     }
+    },
+    {
+     "area": "BMU",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Bermuda"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Arizona is filled from a book of 1903. The rest of the continental United States, Mexico, Canada and Bermuda are filled for one sentence of Wikipedia’s. The Greater Antilles, named in the first line below, are not drawn; nor is the south of Central America, where the small line under it has the bird in winter only.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It stays all year in southern Canada, the continental United States and most of Mexico, on Bermuda out in the Atlantic, and throughout the Greater Antilles.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "On much of Canada’s prairie it is seen in summer only; the south of Central America has it in winter only.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Doves of Canada travel farthest: they probably spend the winter in Mexico or still further south. In the south of the range, doves are there the whole year.",
+      "on": [
+       "wp:Migration/p1/s2",
+       "wp:Migration/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book calls it the most widely spread of its tribe, and tells of “millions” in Arizona.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and numbers",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is among the most plentiful and most widely spread birds of North America.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In 1994 their number was estimated at about 475 million. For September 2024, newer reports give about 337 million doves for the US.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is a popular game bird: in the U.S. more than 20 million are shot a year, in some years up to 70 million. It can bear this because it breeds so fast.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "Reports warn, though, that in the west of the United States it is in decline.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Adults that die in a year, up to",
+        "stat": {
+         "id": "die-adult",
+         "fig": "58",
+         "unit": "%",
+         "as": "58%",
+         "on": [
+          "wp:Breeding/p6/s4"
+         ]
+        }
+       },
+       {
+        "label": "Young that die in a year, up to",
+        "other": true,
+        "stat": {
+         "id": "die-young",
+         "fig": "69",
+         "unit": "%",
+         "as": "69%",
+         "on": [
+          "wp:Breeding/p6/s4"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "To sunbathe, or to bathe in the rain, a dove lies down on the ground or on a flat branch, leans over and stretches out one wing. It can keep the pose for as long as twenty minutes.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Asleep, it keeps its head between its shoulders, near the body. It does not tuck the head under its shoulder feathers, as many other species do.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "While the female builds the nest, the male fetches the material and stands on her back to hand it to her.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are rain dove and American mourning dove; in everyday talk people also say turtle dove.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book heads its account with four English names: Carolina Dove, Mourning Dove, Turtle Dove and Wild Dove.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Macroura, the second word of its scientific name, is from Ancient Greek: makros, “long”, and -ouros, “-tailed”.",
+      "on": [
+       "wp:Taxonomy/p3/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The 1903 book spells the name macrura; Wikipedia writes macroura.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "In 1758 Linnaeus mixed this dove up with the passenger pigeon. In 1955 a ruling settled it: the mourning dove is macroura, the passenger pigeon migratorius.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "While it calls, the dove’s throat swells.",
+   "on": [
+    "wp:Vocalization/p1/s2"
+   ],
+   "why": "the lead has four tiles: the name, the call written out, who calls, and the book’s cooing"
+  },
+  {
+   "say": "The outer feathers of the tail are white and stand out against the black inner ones.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "a fine detail; the line on the look already has the colours, the spots and the tail"
+  },
+  {
+   "say": "Under the eye is a dark crescent of feathers, and the skin round the dark eye is light blue.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ],
+   "why": "a fine detail; Size and look has its four tiles"
+  },
+  {
+   "say": "A 1903 book: where they are very many, they grow familiar.",
+   "on": [
+    "food1"
+   ],
+   "why": "the book’s word may mean tame or common; the article’s line on land shaped by people says it plainly"
+  },
+  {
+   "say": "A 1903 book, too, has it almost always feeding on the ground.",
+   "on": [
+    "food1"
+   ],
+   "why": "agrees with the article’s line, which stands; the page ran long"
+  },
+  {
+   "say": "Rarely it eats snails or insects.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the figure of more than 99% says how little else it eats"
+  },
+  {
+   "say": "At a bird feeder it likes sunflower seeds, safflower, millet, corn and rapeseed best.",
+   "on": [
+    "wp:Feeding/p1/s6"
+   ],
+   "why": "a list of seeds; Food has its four tiles"
+  },
+  {
+   "say": "It generally fills its crop and then flies off to rest while it digests.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "needs the word “crop” explained, which no source in hand does"
+  },
+  {
+   "say": "Now and then a female lays in another pair’s nest, which then holds three or four eggs.",
+   "on": [
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "the page ran long; the clutch stands as a figure with the book’s beside it"
+  },
+  {
+   "say": "After about 11–15 days the young fledge, not yet fully grown; their father still feeds them close by, up to two weeks longer.",
+   "on": [
+    "wp:Breeding/p5/s5",
+    "wp:Breeding/p5/s6"
+   ],
+   "why": "the page ran long; Nesting keeps the eggs, the nest and the crop milk"
+  },
+  {
+   "say": "An egg is 2.57–2.96 cm long and 2.06–2.30 cm wide; the 1903 book’s average is 1.12 × 0.82, in inches.",
+   "on": [
+    "wp:Breeding/p4/s3",
+    "nest2"
+   ],
+   "why": "not worth a child’s while; the two sources agree"
+  },
+  {
+   "say": "The nest is rarely left alone by the grown birds.",
+   "on": [
+    "wp:Breeding/p4/s5"
+   ],
+   "why": "the line on who sits when says as much"
+  },
+  {
+   "say": "Sometimes a pair takes over an unused nest of other doves, other birds or a squirrel.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "On taking off it can clap its wings together too, as the rock dove does.",
+   "on": [
+    "wp:Vocalization/p1/s7"
+   ],
+   "why": "the whistle of the wings is the better known sound"
+  },
+  {
+   "say": "A 1903 book: great numbers may be together, but hardly in close flocks.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the article says they roost together and migrate in flocks; the book’s finer point is kept in the doubts"
+  },
+  {
+   "say": "They usually migrate by day, in flocks and flying low; northward from March to May, southward from September to November.",
+   "on": [
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s2",
+    "wp:Migration/p2/s3"
+   ],
+   "why": "Range has its three tiles; the line on the doves of Canada says who travels"
+  },
+  {
+   "say": "In Alaska, South America and the north of Canada it turns up as a stray; at least nine times one has reached the western edge of the Old World.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "strays are no part of the range; the line under the legend says it of northern Canada, which the map fills"
+  },
+  {
+   "say": "People set it free in Hawaii as a game bird in the middle of the 1960s.",
+   "on": [
+    "wp:As_an_introduced_species/p1/s1"
+   ],
+   "why": "the sentence does not say that it lives there today"
+  },
+  {
+   "say": "“American” tells it apart from the mourning collared dove of Africa, a distant relative.",
+   "on": [
+    "wp:Taxonomy/p7/s1"
+   ],
+   "why": "the page ran long; Its names keeps the names themselves"
+  },
+  {
+   "say": "Charles Lucien Bonaparte, a naturalist from France, set up the genus Zenaida in 1838 and named it for Zénaïde, his wife.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "the page ran long; the mix-up with the passenger pigeon is the better story of its names"
+  },
+  {
+   "say": "A study of 2011 found that wetting the shiny neck feathers changed their colour and made them reflect almost 50% more light.",
+   "on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ],
+   "why": "a laboratory finding that needs more words than a fun fact has"
+  },
+  {
+   "say": "Cowbirds rarely lay in its nests, and its food of seeds does not suit a young cowbird.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s3",
+    "wp:Predators_and_parasites/p1/s4"
+   ],
+   "why": "needs the cowbird’s habit explained first"
+  },
+  {
+   "say": "Its main hunters are birds of prey that fly by day, such as hawks and falcons.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1"
+   ],
+   "why": "the page ran long; the ruler of deaths says how many are lost"
+  },
+  {
+   "say": "A 1903 book calls it a bird of the ground more than of the trees.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page passed sixty statements; Food says that it feeds on the ground"
+  },
+  {
+   "say": "When they are not breeding, they roost together in dense trees, conifers or deciduous ones.",
+   "on": [
+    "wp:Behavior_and_ecology/p2/s1"
+   ],
+   "why": "the page passed sixty statements; Behaviour keeps the wings, the speed and the courtship"
+  },
+  {
+   "say": "Wheat is one of the foods it takes before others, with pine nuts, corn, sesame and the seeds of sweetgum, pokeberry, amaranth and canary grass.",
+   "on": [
+    "wp:Feeding/p2/s2"
+   ],
+   "why": "a list of plants; a picture of wheat beside the picture of grain would show the same thing twice"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives approximately 31 cm, the 1903 book about 12.50 inches, which is 31.8 cm. They agree; Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia gives 37–45 cm, the 1903 book an extent of about 18.00 inches, which is 45.7 cm and lies just above Wikipedia’s span; the card prints 46. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The clutch: Wikipedia says two, with “almost always” before it, which no figure of the page can carry; so the four words stand as Wikipedia’s own. The 1903 book has 2, or only 1. Both are shown.",
+  "The broods: Wikipedia has up to six in a season in warmer areas, the 1903 book 2 or even 3 in the South; the card’s line says 5 or 6. The first two are shown, each as its source’s.",
+  "The deaths in a year: the sentence says the share “can reach” 58% and 69%. The generator knows no such hedge, so each row’s name ends in “up to” and the figures stand bare.",
+  "The meaning of macroura: one sentence of the article gives the Greek words as “long” and “-tailed”, another as “large” and “tail”. The page takes the first, which names the Greek words.",
+  "The spelling: the 1903 book heads its account Z. macrura, Wikipedia writes Zenaida macroura. The small line under the meaning of the name says whose spelling each is.",
+  "The numbers: the 475 million of 1994 has no land named with it, the 337 million of 2024 is for the US. The page gives both in one small line and draws no ruler of them, since they are not counts of the same thing. The article’s two sentences on hunting differ too (the opening has 70 million as the most, reached in some years; the later one gives 40–70 million as the most); the page keeps the opening’s.",
+  "The range figure of the article (nearly 11,000,000, written with “km” where an area is meant) is not shown.",
+  "Habitat: the card prints forest, grassland and wetland; the article says the bird avoids thick forest and swamps. The page shows the article’s statement; of the card it shows only the nest.",
+  "The book calls the bird irregularly migratory and not truly a bird of flocks; the article has it migrating in flocks and roosting together. The page shows the article’s roost; the book’s line is among the candidates.",
+  "The map, Arizona: the 1903 book names Arizona as a place where the bird swarms, and by the rule of names it is filled as “Lives”. The generator does not let a fill of Wikipedia’s paint over the whole of a book’s fill, so the main part of the United States could not be filled as one area. It is filled as its other parts instead: the Midwest, the Northeast, the South and the ten western states that are not Arizona, all for the article’s words “Continental United States”. The legend therefore lists thirteen names for those three words.",
+  "The map, the other lands: Mexico (“most of Mexico”, clause “part”), Canada (“southern Canada”, clause “part”) and Bermuda (clause “named”) are filled as “All year” for the article’s word “resident”. Canada is filled whole though much of its prairie has the bird in summer only and its north has only strays; the line under the legend says so. Alaska and Hawaii are not filled: the article calls the bird a stray in Alaska, and of Hawaii it says only that the bird was set free there.",
+  "The map, not filled: the Greater Antilles (a name over several areas of the set, and no country that the sentence names outright), Central America (the sentence says its south, in winter only; the set’s area of that name holds Mexico too), Panama and the West Indies (the book gives them after “S. to”, as a limit), the Florida Keys, the Bahamas and Clarion Island (named for subspecies).",
+  "The book’s “Temperate N. Am.” is not drawn: a second reader of an earlier page of this batch would not take a wide phrase for a whole area of the set.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "Not used from Wikidata: the two range map images (one has no source, the other only the Wikimedia project it came from; and a page reads nothing from a map of someone else’s).",
+  "Hunters of the dove: the article names falcons and hawks as a group; no line of the page names any one of them.",
+  "The food pictures: one picture, grain under Wikipedia’s word “seeds”, a pair a reader of pictures has held. The build has no picture of a snail, and snails and insects are eaten rarely."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p1/s6",
+   "why": "about another bird, the Socorro dove, gone from one island; no status of this page’s bird is stated"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Sylvia borin",
+ "files": {
+  "sections/wikipedia/Garden_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Garden_warbler",
+   "fetched": "2026-12-06T17:00:32Z",
+   "bytes": 360900,
+   "sha256": "6ff64cc9b5a99ee3ddfb294d7bc7dc98345ce298961a472fc0c726582d576163",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q202478.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q202478.json",
+   "fetched": "2026-12-05T05:46:22Z",
+   "bytes": 186211,
+   "sha256": "62887f84966c8475efc2428fcfde37fead7bf094f012366ed399a1d1784dd5cf",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q202478.html": {
+   "url": "https://www.wikidata.org/wiki/Q202478",
+   "fetched": "2026-12-06T17:00:58Z",
+   "bytes": 662630,
+   "sha256": "34b9518089babe04b1377948f864440839d6728943ae9bd3b8a9dd75497f3e4d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

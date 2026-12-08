@@ -1,0 +1,26 @@
+{
+ "bird": "Certhia familiaris",
+ "files": {
+  "sections/wikipedia/Eurasian_treecreeper.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_treecreeper",
+   "fetched": "2026-12-06T15:50:51Z",
+   "bytes": 221111,
+   "sha256": "1026b7b59b9027e4420259a4847b8d4d9d0f9e6060da97a155b15474b9ce2a13",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q193593.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q193593.json",
+   "fetched": "2026-12-05T05:24:23Z",
+   "bytes": 180020,
+   "sha256": "cd3e618f3d969f78a8d6a880dcd4f6e7c45a976aa4b5de154e40efde1d3392c5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q193593.html": {
+   "url": "https://www.wikidata.org/wiki/Q193593",
+   "fetched": "2026-12-06T15:51:01Z",
+   "bytes": 634250,
+   "sha256": "5d62d532e080c53aeec438fcf0e2a265c8837845badf2ef3acdf839912937ea6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

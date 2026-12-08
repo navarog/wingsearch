@@ -1,0 +1,740 @@
+{
+ "bird": "Glaucidium brasilianum",
+ "slug": "ferruginous-pygmy-owl",
+ "name": "Ferruginous Pygmy-Owl",
+ "sources": {
+  "wikipedia": "Ferruginous_pygmy_owl",
+  "wikidata": "Q518608"
+ },
+ "why": [
+  "The lead is the mobbing: of the article’s short account of how the owl behaves, every sentence is about the small birds that crowd round it, and the part on its call says that people copy the call to bring those birds out. The count of the mobbing birds is drawn as the lead’s figure.",
+  "The page has a book and no picture. Where the sources give numbers they are drawn: the article’s size against the 1903 book’s male, female and spread wings on one ruler, the two weights of Wikidata, the eggs and the days at the nest. Habitat was one sentence and stands with Range under “Where it lives”. The book gives its places only as the ends of a stretch, so the map is filled from the article’s sentences alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Mobbed by small birds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Small songbirds gather round this owl and mob it as it sits up in the treetops. Their bustle often makes the owl easy to find.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds seen mobbing one owl",
+       "stat": {
+        "id": "mob",
+        "fig": "40",
+        "unit": "birds",
+        "as": "up to 40 individual birds",
+        "on": [
+         "wp:Behavior_and_ecology/p1/s2"
+        ],
+        "q": "up to"
+       },
+       "whose": "They were of 11 species."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Birdwatchers can copy its call with ease. They do it to bring out small songbirds that are eager to mob the owl.",
+      "on": [
+       "wp:Call/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How big",
+       "stat": {
+        "id": "len",
+        "fig": "15",
+        "unit": "cm",
+        "as": "typically 15 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "How heavy, a grown male",
+       "stat": {
+        "id": "wt-m",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure.",
+       "also": {
+        "label": "A grown female, also on Wikidata:",
+        "stat": {
+         "id": "wt-f",
+         "wd": "P2067:3"
+        }
+       }
+      },
+      {
+       "kicker": "Dark bars across the tail, in a 1903 book",
+       "stat": {
+        "id": "bars",
+        "word": "tail",
+        "from": "7 to 9 bars",
+        "to": "7 to 9 bars"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its size, in Wikipedia"
+       },
+       {
+        "label": "A male’s length, 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-m",
+         "number": "lenm"
+        }
+       },
+       {
+        "label": "A female’s length, 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "number": "lenf"
+        }
+       },
+       {
+        "label": "A male’s wings spread, 1903 book",
+        "kind": "span",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      ],
+      "note": "Wikipedia does not say what its figure measures. The book’s lengths of a male and of a female both lie above it."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a small, stocky owl whose feet and claws are very big for its body. Male and female look alike, but females are slightly bigger and often redder.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its crown has long pale streaks, its wings have white spots, and its underside is heavily streaked with white. Bold white eyebrows stand over its face.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its colour varies a great deal: from grey-brown birds whose tails are barred in black and white to rich rufous (reddish-brown) birds whose tails are plain rufous.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book describes a “red phase”, deep rufous-red all over the upper parts, and says birds are found at every step between it and the normal state, in both sexes.",
+      "on": [
+       "red",
+       "stages"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "reptiles"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "amphibians"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a snake for “reptiles” and a frog for “amphibians”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats a wide range of animals: mammals, birds, amphibians, reptiles, and invertebrates such as insects.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Prey on record includes insects such as crickets, cicadas and grasshoppers, and also scorpions.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It also goes for small reptiles, such as skinks, whiptails and racerunners, and for birds, thrushes and eared doves among them.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–7",
+        "unit": "eggs",
+        "as": "one to seven white eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "3–4 in number",
+         "to": "3–4 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28",
+        "unit": "days",
+        "as": "approximately 28 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days the young take to fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "27–30",
+        "unit": "days",
+        "as": "27 to 30 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nestline",
+      "say": "Its nest is a cavity: it lays its eggs in hollows of trees and of column-shaped cacti.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest-book",
+      "say": "A 1903 book has its eggs laid in holes in trees, in April and May.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are white.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "It breeds between late winter and early spring.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is mainly active in the twilight of dusk and dawn, though it often hunts in daylight too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It calls in whistles with a steady beat: hoo-hoo-hoo-hoo.",
+      "on": [
+       "wp:Call/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "which": {
+    "id": "which",
+    "say": "The United States is left plain: Wikipedia’s sentence names only its south-west, and no state. In South America only the four countries that the sentence lists are filled.",
+    "on": [
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "PRY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Paraguay"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Argentina"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Every fill is for a sentence of Wikipedia’s. The line below that begins “It is found” names the south-west of the United States, of which no part is filled, and South America, of which only the four countries it lists are filled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found from the south-west of the United States south through Mexico and Central America into South America. Argentina, Paraguay, Bolivia and Brazil are among its countries there.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book gives its range as Texas to Arizona and Southern California, and southward.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of half-open country with trees.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Of all pygmy owls it is the one spread most widely across South and Central America. People think it is among the most common owls of those regions.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The northernmost subspecies, whose common name is cactus ferruginous pygmy owl, used to be listed as endangered under the Endangered Species Act of the United States. In 2006 it was taken off the list.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1",
+       "wp:Status_and_conservation/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Its range goes on across the border into Sonora, in Mexico.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4",
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In south-central Arizona that listing shielded it from losing its habitat and from buffel grass fires.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2",
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Buffel grass takes fire very readily. The flames spread to cacti, and so the owl’s main habitat burns.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The back of its neck bears two dark spots. Birders often call them “false eyes”.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The whistles of its call are typically pitched at the note E flat.",
+      "on": [
+       "wp:Call/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It often flies in a wavy line, up and down, much as many kinds of woodpecker do.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, gave it its first formal description in 1788. He named it Strix brasiliana and so grouped it with other owls in the genus Strix.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "His description goes back in the end to a small owl called “Caburé”, which Georg Marcgrave set down in 1648 in his Historia Naturalis Brasiliae.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today it is placed in the genus Glaucidium, beside 28 other small owls. That name comes from glaukidion, Ancient Greek for “little owl” or “owlet”.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book lists it as G. phalænoides, the Ferruginous Pygmy Owl. Its earlier editions, 1872 to 1890, had G. ferrugineum; the author then identified the bird with the old Strix phalænoides of Daudin, of 1800.",
+      "on": [
+       "H:s",
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Thirteen subspecies are recognised. Trinidad and other regions have subspecies of their own, found nowhere else.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata calls it nocturnal.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its only reference is an item number for which the pinned item page has no words, so the page could not name the source; the article has it mainly active at twilight and often hunting by day (told in the doubts)"
+  },
+  {
+   "say": "NatureServe considered the northernmost subspecies imperiled, and the whole species secure.",
+   "on": [
+    "wp:Status_and_conservation/p1/s6",
+    "wp:Status_and_conservation/p1/s1"
+   ],
+   "why": "a second scale of ranks beside the Red List’s would need explaining to a child; the page ran long"
+  },
+  {
+   "say": "Recent genetic work found marked differences between these owls from region to region; the northern ridgwayi group is sometimes treated as a species of its own, named Ridgway’s pygmy-owl.",
+   "on": [
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "needs “subspecies” and “species” explained; not for a child of ten. It bears on the 1903 book’s northern bird (told in the doubts)"
+  },
+  {
+   "say": "A 1903 book calls the eggs granulated, and of the same size and shape as the Gnome Owl’s.",
+   "on": [
+    "nest1"
+   ],
+   "why": "needs a second bird that the page does not show"
+  },
+  {
+   "say": "A 1903 book says its habits are like those of the Gnome Owl.",
+   "on": [
+    "nest1"
+   ],
+   "why": "says nothing of this bird without the other; the page does not show the Gnome Owl"
+  },
+  {
+   "say": "A 1903 book says the marks of the tail tell it from G. gnoma in any plumage.",
+   "on": [
+    "tail"
+   ],
+   "why": "needs a second bird that the page does not show; the count of the bars is shown"
+  },
+  {
+   "say": "A 1903 book also measures a male’s wing, tail, tarsus, middle toe and claw, and a female’s wing and tail.",
+   "on": [
+    "size1"
+   ],
+   "why": "fine measures of a skin in inches, of no use to a child; the lengths and the spread of the wings are on the ruler"
+  },
+  {
+   "say": "A 1903 book says that in the red phase the dark bars of the tail can scarcely be traced.",
+   "on": [
+    "red"
+   ],
+   "why": "the line on the red phase is long enough; the article says the same of the rufous birds’ tails"
+  },
+  {
+   "say": "The genus Glaucidium was set up in 1826 by Friedrich Boie, a German zoologist.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a date and a name more; Its names has four tiles already"
+  },
+  {
+   "say": "Glaukidion is a small form of the Greek glaux, which means owl.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the meaning of the name is shown; its make-up is one step too many"
+  },
+  {
+   "say": "Gmelin’s description stood in his enlarged edition of the Systema Naturae of Linnaeus.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a book’s title that says little to a child; the year and the name are shown"
+  },
+  {
+   "say": "Wikidata has a mass of 9.4 gram, marked as birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "not a grown bird’s weight, and nothing read says what was weighed"
+  },
+  {
+   "say": "Wikidata gives a “litter size” of 3.2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count"
+  },
+  {
+   "say": "Among the birds it takes, the article names creamy-bellied and pale-breasted thrushes.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "the line on its prey says thrushes; the two kinds are names a child will not know"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The size: Wikipedia calls the bird small, typically 15 cm, and does not name the measure; a second reader would not take it for the length. The page shows it as “How big”. The 1903 book measures the length of a male at about 6.50 inches (16.5 cm) and of a female at 7.00 or more (17.8 cm), both above the article’s figure. The three stand on one ruler, and the note under it says how they differ.",
+  "The wingspan: the article gives none. The 1903 book’s “extent 14.50” inches of a male (36.8 cm) is shown as the book’s. Wikidata’s 38 cm names as its only source a printed handbook that is the forerunner of a site this page only links; it is not shown, whatever the packet’s mark. The card prints 39.",
+  "The weight: the article gives none. Wikidata’s two adult weights (male 66.3 g, female 73 g; its source is a paper on avian body sizes) are shown and named as Wikidata’s. Its third mass, 9.4 g marked as birth weight, is not shown.",
+  "The clutch: Wikipedia has one to seven, the 1903 book 3–4. Both are shown, each as its source’s. Wikidata’s “litter size” of 3.2 is no whole number and is not shown.",
+  "The season: the article puts breeding between late winter and early spring; the 1903 book has the eggs laid in April and May, which is later. Both are shown, each as its source’s; the page does not say which is right. The book speaks of the bird at the northern end of its range.",
+  "When it is active: the article has it mainly active at twilight and often hunting by day. Wikidata’s “diel cycle” says nocturnal. That statement is not shown, though the packet marks it as showable: its only reference is an item number (Q38715521) for which the pinned item page has no words, so the page could not say what the source is. The difference is kept here and among the candidates.",
+  "The name: the article says the bird was first described in 1788 as Strix brasiliana. The 1903 book lists it as Glaucidium phalænoides, after a Strix phalænoides of Daudin (1800), and says its own earlier editions called it G. ferrugineum. Both are shown, each as its source’s; the page does not say which name is the right one today beyond the card’s.",
+  "Which bird the book means: the 1903 book is a key to the birds of North America, so its account is of the northern birds. The article says that the northern ridgwayi group is sometimes counted as a species of its own. The page does not settle whether the book’s measures and colours hold for the birds of South America.",
+  "The colours: the article says females are often more reddish; the 1903 book says its colour conditions are common to both sexes. The two are not flatly against each other, and both are shown.",
+  "The tail: the 1903 book gives the normal grown bird a rusty tail crossed by 7 to 9 blackish-brown bars; the article gives grey-brown birds a tail barred in black and white and rufous birds a plain one. Each is shown as its source’s.",
+  "The map, the book: the book’s one line of range, “Texas to Arizona and Southern California, and southward”, is read as the two ends of a stretch and a direction. By the guide’s rule (a stretch from one land to another is a limit) none of the three states is filled, as on the maps of other birds of this book. So the map has no fill of the book’s, and a map that no book fills does not speak of a book: the book’s words are not listed in the map’s box as places not drawn. They stand as the small line under the first line of Range, named as the 1903 book’s; the line under the map says that no part of the United States is filled.",
+  "The map, the article: filled as “Lives” are Mexico and Central America (clause “named”: the range runs through them; the set’s Central America holds Mexico too), and Argentina, Bolivia, Brazil and Paraguay (clause “named”). Not filled: the United States, which the opening sentence names only by its south-west. Filled whole by the clause “part” it would paint the whole country, Alaska and Hawaii with it, for an owl of its southern edge; a first build filled Arizona instead, for the sentence on the protection of the northern subspecies in the south-central part of that state, and a second reader doubted that the sentence says the bird lives there, so the fill was taken out. The line under the map says that the United States is left plain. Also not filled: South America as a whole, of which the sentence lists four countries; Sonora, which lies inside the filled Mexico; Trinidad, named only for a subspecies of its own. Texas stands in the article only inside the name of a lizard.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article states no Red List status. Its three sentences on listings speak of a law of the United States under which one subspecies was listed until 2006, and of NatureServe’s ranks; the first two are told in a line of Conservation, the third is among the candidates. All three are named in status_read.",
+  "The article’s second sentence under “Status and conservation” begins with two pronouns run together, a slip of the article’s. The page reads it as: the listing protected the subspecies.",
+  "The article counts scorpions among the insects it lists as prey. The page’s line keeps the list and sets the scorpions apart with “and also”.",
+  "“Rufous” is glossed as reddish-brown, “crepuscular” as active in the twilight of dusk and dawn, “supercilia” as eyebrows, “nape” as the back of the neck, and “canopy” as the treetops: plainer words for the article’s, not facts from another source.",
+  "Not used from Wikidata: the range map image (no source, and a file of someone else’s; a page reads nothing from a map of someone else’s).",
+  "The lead: mobbing is taken as what the bird is known for. Its small size, which gave it the name pygmy owl, stands under Size and look; the “false eyes” are a fun fact."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "a listing under a law of the United States, of one subspecies, and one that has ended; not the Red List. Told in a line of Conservation"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s5",
+   "why": "the year in which that subspecies left the United States’ list; no Red List status and no year of one"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s6",
+   "why": "NatureServe’s ranks for the subspecies and for the species, not the Red List’s; no year"
+  }
+ ]
+}

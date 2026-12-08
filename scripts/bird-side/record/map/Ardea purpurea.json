@@ -2,13 +2,13 @@
  "bird": "Ardea purpurea",
  "fills": [
   {
-   "area": "NLD",
+   "area": "su-NLD",
    "kind": "breeds",
    "words": "Its nesting-places nearest to our shores are in Holland",
    "fact": "map1"
   },
   {
-   "area": "FRA",
+   "area": "su-FXX",
    "kind": "breeds",
    "words": "it breeds in considerable numbers in the marshy districts of the Loire, and in some parts of the south and east of France",
    "fact": "map2"
@@ -44,6 +44,14 @@
    "fact": "map4"
   },
   {
+   "area": "su-ESC",
+   "kind": "lives",
+   "words": "It is found in Madeira, the Canaries (rarely)",
+   "fact": "map6",
+   "why": "a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler",
+   "why_fact": "map6w"
+  },
+  {
    "area": "ETH",
    "kind": "lives",
    "words": "in Abyssinia it has been obtained",
@@ -74,11 +82,6 @@
    "words": "from Central Germany to the swampy parts of Southern Russia",
    "why": "a limit (“from … to”): the two ends of a stretch of land, not places of their own",
    "fact": "nd2"
-  },
-  {
-   "words": "the Canaries (rarely)",
-   "why": "the book says “rarely”: a straggler’s land is not filled",
-   "fact": "nd3"
   },
   {
    "words": "down to Cape Colony and Madagascar",

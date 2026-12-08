@@ -1,0 +1,54 @@
+{
+ "bird": "Motacilla flava",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "it is found throughout Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "it is found across Asia",
+   "fact": "map2"
+  },
+  {
+   "area": "US-AK",
+   "kind": "breeds",
+   "words": "also in Alaska, where it breeds up to 64° N. lat.",
+   "fact": "map3"
+  },
+  {
+   "area": "EGY",
+   "kind": "all-year",
+   "words": "Egypt",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-asia",
+   "kind": "winters",
+   "words": "southern Asia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "breeding in the west down to the shores of the Mediterranean",
+   "why": "a direction and a limit (“in the west down to”), and the limit is the shore of a sea",
+   "fact": "nd1"
+  },
+  {
+   "words": "pushing its migrations in winter to the south of Africa",
+   "why": "a limit (“to”): the book says how far its winter journeys reach, and names a part of a continent by a direction",
+   "fact": "nd2"
+  },
+  {
+   "words": "to the Pacific",
+   "why": "a limit (“to”), and an ocean: no land of the map’s set",
+   "fact": "nd3"
+  }
+ ]
+}

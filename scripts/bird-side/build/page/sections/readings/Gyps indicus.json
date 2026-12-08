@@ -1,0 +1,892 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gyps indicus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the 1990s on, this vulture’s numbers fell fast. The main cause was traced to diclofenac, a drug that cattle were commonly given: it is thought to have poisoned vultures that fed on dead cattle.",
+   "key_sha256": "42f0567473627bf4ce84f15b65656ecf7420ec4457c0cdf4acbdf127d91c0990",
+   "note": "Grounds: 'Beginning in the […]… 97% population decrease… over a period […]' and 'It is thought […]'. The hedge 'it is thought' is kept.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p1/s1",
+    "wp:Population_decline_and_recovery/p1/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Vultures lost in 10–15 years: 97%",
+   "key_sha256": "f6beb0e129513e8f0d4d057ca23025ff93dd6d87f1cc2f38308d5fd0642ae115",
+   "note": "Grounds: '97% population decrease… over a period […]'. The line leaves out 'in its range […]', which is an omission and not an addition.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "enough",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Share of carcasses with the drug that can cause a crash: about 0.8%",
+   "key_sha256": "cb6a287496c88ebfe5c8d784e2e238134c8b06fe46445dac7b41d098acde83f2",
+   "note": "Grounds: 'a tiny proportion […]'. The line keeps 'about' and 'can'.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does a crucial job in nature: the rotting meat it removes would otherwise spread disease.",
+   "key_sha256": "9bf747a883f9c25c5e3bc2f64e5234ab9a3039b2854d7e95c77a7e5d463882ff",
+   "note": "This restates 'plays a crucial […]'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Without the vultures, a great many dead animals lay rotting. Feral dogs grew in number too: in India by at least 5 million.",
+   "key_sha256": "349a57cf3b9618fee8074ed4fc22d3f4b4289419fc8dc32001e545088384cf81",
+   "note": "Grounds: 'a large number […]' and 'feral dog population […]'.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p3/s4",
+    "wp:Population_decline_and_recovery/p3/s5",
+    "wp:Population_decline_and_recovery/p3/s6"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 89–103 cm",
+   "key_sha256": "13a145b3f241947bb8b48ab4189d92b80ce56e433be59e2fc5750c61938ff2d7",
+   "note": "The sentence says 'It is 89 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 5.5–6.3 kg",
+   "key_sha256": "8b67a004042ff872039a229e95138b640269b1fe6513e223f15ab3c4a78e4c7f",
+   "note": "The sentence says 'It weighs 5.5 […])'.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 2.22–2.58 m",
+   "key_sha256": "3f6c872651a23ae49d08d69d1a0b610593b681fec3ea80e48bcbc11ef25328d2",
+   "note": "The sentence says 'has a wing […]'. The figure is the wingspan, as the line's name says.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body is pale brown, its flight feathers darker. It has white thighs, broad wings and short tail feathers.",
+   "key_sha256": "a24d74d7b023094d2e1f2d265c4079c321400ed45d3f83b273122a36e76609f0",
+   "note": "Grounds: 'body and covert […]' and 'white thighs… broad wings with […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The small, bare head is dark brown, the long neck featherless, the long bill yellowish.",
+   "key_sha256": "0ccb80bcafde2f85d4a8128d8dd340758c38833aaef5de4d543619bac3fd36fc",
+   "note": "Grounds: 'small, bare, dark […]… long yellowish beak'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in semi-desert and dry foothills, on open fields and farmland near villages, and in towns near rubbish dumps and slaughterhouses.",
+   "key_sha256": "1733cc72765354f85af32ae1a22620ff52d25f7bdcc6a4dee7a5bddd2fe1aba1",
+   "note": "The grounds say \"ranging from semi […]\". The line matches this in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More and more, these vultures are found close to people. There they are prone to more deaths: on roads, from the current of high power lines, or by colliding with trains, windmills and other high structures.",
+   "key_sha256": "ecb0356297dc32efa0ac68017cef6477b8a628823de5d4f5a149992c92d582bb",
+   "note": "The grounds give \"increasingly found close […]\" and \"prone to higher […]\". The line carries both without adding anything.",
+   "rests_on": [
+    "wp:Lifespan_and_mortality/p1/s3",
+    "wp:Lifespan_and_mortality/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a scavenger: mostly it feeds on the carcasses of animals that have died.",
+   "key_sha256": "26f0f2a8560e7794098508ad178599c9c2eb270ff28a45e581a79a1a31fa0423",
+   "note": "The grounds say \"a scavenging bird […]\". The line keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In general that means dead cattle, and whatever large predators leave behind.",
+   "key_sha256": "08220b8ea6d8d744c04433d1f600035dbddbb662af40ca4bba915f00ed4bff85",
+   "note": "The grounds say \"generally feed on […]\". The line keeps \"in general\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for carcasses over wide areas, sometimes ranging over hundreds of miles, and spots them mainly by eyesight.",
+   "key_sha256": "5e0015b04aaba9e99d89307fdb1b0a6c3a119c653e4cb97c25b0bf96a6dd2357",
+   "note": "The grounds say \"covers wide areas […]\". The line keeps both hedges, \"sometimes\" and \"mainly\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At a carcass birds often fight for the best place. Not as big as some other species, this vulture must sometimes back down before larger birds.",
+   "key_sha256": "3a56c3342b0d2c6e5dc1d6ef757b898c5dba6d5e6adb2a55f4b5dbdfcb3574e5",
+   "note": "The grounds give \"Individual birds often fight ... to maintain the […]\" and \"comparatively smaller than […]\". The line keeps \"often\", \"some\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s3",
+    "wp:Diet_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: about 50 days",
+   "key_sha256": "474d1f679f7d17fabb4ade5e5ee23b3e1aeadf56920c174f0f30a42c363590b6",
+   "note": "The grounds say \"the egg hatches […]\". The figure, its unit and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests at heights over 900 m: nearly 90%",
+   "key_sha256": "8f9c5ac21084a31087648e959f09cdfedcbf8314886da9eea75a78c00432de74",
+   "note": "The grounds say \"nearly 90% of […]\". The figure, the unit and the hedge \"nearly\" match.",
+   "rests_on": [
+    "wp:Reproduction/p2/s7"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a platform made of twigs or sticks, lined with leaves. Added green leaves show that it is taken and help keep parasites off.",
+   "key_sha256": "96a57d1b2a22547f3aa1da3531158b13bb5d7ff302563bda88aa7246c6a02741",
+   "note": "The grounds say \"A platform of […]\". The line says the same.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests mainly on cliffs; also on high buildings, sometimes on towers and old monuments, and more rarely in trees.",
+   "key_sha256": "a8bd7b4db862c89aaebd554fda10bc731459724500b28f2c7f1287d26190cd04",
+   "note": "The grounds say \"nests mainly on cliffs\", \"high […]\" and \"sometimes build nests […]\". Every hedge is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book: it breeds from December to February, in colonies on sheer cliffs. Wikipedia’s article: nests are built from September, and breeding is between November and March.",
+   "key_sha256": "69612287a1f17b78a3db17711e20d4bec9c1e83e4ef92e211b67dce168f9588f",
+   "note": "Blanford 1895 says 'breeds from December to February in colonies on precipitous cliffs', and the article says 'Nest building starts […]'. Both are given faithfully, and 'sheer' is a plain word for 'precipitous'.",
+   "rests_on": [
+    "size3",
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female lays just one egg in a year. It may be pure white, or rusty spots may mottle it. The two parents sit on it by turns.",
+   "key_sha256": "3b90be2f56eb51484dd383651009bf916a67d251bddde9c9c7b16b83b832bec8",
+   "note": "The grounds say 'the females lay […]' and 'Both the parents […]'. The line says no more than this.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3",
+    "wp:Reproduction/p2/s4",
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book calls the egg greenish white: generally unspotted, sometimes with spots or blotches of reddish brown.",
+   "key_sha256": "471f385d19013e35a826970a9f2e3dd5b913ddcd6c4b0d1275e369fa0a360333",
+   "note": "The 1895 Blanford book says 'greenish white, generally unspotted, sometimes spotted or blotched with reddish brown'. The line keeps both hedges, 'generally' and 'sometimes'.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies powerfully, and thermal currents carry it as it soars.",
+   "key_sha256": "5db41d59e170cf961a1282d7420069cdf5cab660a7753d89f12f61be894f42c9",
+   "note": "The grounds say 'is a powerful […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate.",
+   "key_sha256": "8ef1f03930886911194479704f3756dde91427b9e8e1a4023434240e67efb8b4",
+   "note": "The grounds say 'They are not migratory'. The line leaves out the travel of hundreds of miles, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "glide",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Gliding speed: up to 35 km/h",
+   "key_sha256": "5a759235915c56ccb46184f59760c9f6b73d8ce0d7fef16e29485d30a6e1c8e3",
+   "note": "The sentence says 'reaches speeds of […] when gliding'. 'Up to' makes 35 km/h a stated maximum, which the sentence does not plainly say.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "aloft",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can fly without a stop for: 6–7 hours",
+   "key_sha256": "a38a92ffe8e62dbb8c7118aa519cc3fdfef5d5b6205a8eeda725edcf08b988fe",
+   "note": "The sentence says 'can fly for […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is usually seen in small flocks, and vultures of other species are sometimes among them.",
+   "key_sha256": "31b7831a32c1ceb53d06b4908b635eb48912f4847817c46686fe4f59550592e7",
+   "note": "The grounds say 'usually found is […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "age",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when it starts to breed: about 5 years",
+   "key_sha256": "48067bdbb4756524832d1e829b3cf31f1e42211362ce8a11f403a7e295de8456",
+   "note": "The grounds say 'reach breeding age […]', and the line keeps 'about'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it lives: 40–45 years",
+   "key_sha256": "4273823369ebc43945005b4ecfed4273377a99d6290eab1dd6e840bd17730460",
+   "note": "The grounds say 'have a lifespan […]'.",
+   "rests_on": [
+    "wp:Lifespan_and_mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is filled whole; the book says the greater part of its peninsula. Sind and Ceylon, which the book rules out, get no fill for its words.",
+   "key_sha256": "f8454e899c110bda94008f9cbcd4d0d3d40651d700ac06c6f97fe38060291aef",
+   "note": "The book's words are \"Throughout the greater part of the Peninsula of India … not in Sind nor in Ceylon\". Under the rule, meaning only a part of India is no fault, and the line says so. Sind and Ceylon are left out for the book's words; Pakistan is filled from Wikipedia's \"southwest Pakistan\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it lives mostly in India’s centre and peninsula, to the south of the plains of the Ganges. It is found in Nepal, in Bangladesh and in the south-west of Pakistan as well.",
+   "key_sha256": "510b589296fe723740cb811d20b7c92ce76856eaf19fccc14f29aaed1e38801d",
+   "note": "The line keeps the hedge of \"current populations existing […]\" is matched.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once its range ran from the south-east of Pakistan to the south of India, and eastward to Indochina and the north of the Malay Peninsula. In South-East Asia it is now extinct.",
+   "key_sha256": "c14963120592bf41c7f3dace2141788140898c5a6c24cbb80c5d6d42d25f030c",
+   "note": "This matches \"extended from southeastern […]\" and \"now extinct in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "it has been on the Red List as Critically Endangered since 2002, because its numbers fell so fast.",
+   "key_sha256": "993cf28729560dc377721a96f1565d787e0c24505524821690fa33b633868c9a",
+   "note": "This matches \"listed as Critically […]\" and \"due to the […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Population_decline_and_recovery/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "left",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds living wild, an estimate: 5,000–15,000 birds",
+   "key_sha256": "c7be26c175455421dcd1a193a731d1682d10f9808ba551b90b308c94ff02afc9",
+   "note": "The figure has the same number and span, and keeps the hedge, in \"It is estimated […]\". \"Grown birds living wild\" renders \"mature individuals in […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India, Nepal and Pakistan all banned diclofenac in 2006.",
+   "key_sha256": "0a54dbc1c459163f6723b1616a79684543e67d41701fc471f565bdf527c5a139",
+   "note": "This matches \"Diclofenac bans were […]\".",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Later surveys found the numbers slowly recovering in India, Nepal and Pakistan, after the drug was strictly banned.",
+   "key_sha256": "7311e6238abf92939f3d89979a83034a0927c420e903662ccb40817bb72e6c7b",
+   "note": "This matches \"the population was […]\". Leaving out the slowed decline is no fault.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p5/s6"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Programmes to breed Indian vultures in captivity were started, to help the numbers recover. In 2016 a centre at Pinjore set captive-bred vultures free, in Asia’s first programme to put vultures back into the wild.",
+   "key_sha256": "6eff2844a51a83b76e4fccaa641ba638f6e801fe49101504a0b61437a07de62c",
+   "note": "This matches \"Captive-breeding programmes … were started to […]\" and \"In 2016, Jatayu […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head has very few feathers, which helps keep it clean when it is pushed into a rotting carcass to feed.",
+   "key_sha256": "dbdbdc2a552ecf303ff2c44d18cef34c1c4f0b9e9821c7a78a48bc729aa3077d",
+   "note": "This matches \"very few feathers […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the cold it tucks its neck in close to its body to keep warm; in the heat it stretches the neck out.",
+   "key_sha256": "8d79e520f3a7cf1c2376c34595594c3d8744654f1e018d50cfe086c6dc3ef3b6",
+   "note": "This matches \"When it is […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the valley of the Moyar river a small population was discovered in 2010. The bird had not been sighted in that region since the 1970s.",
+   "key_sha256": "b7fd35c86fa7cea9a77a18ed177ac375dc47e0e994d1b811589e3f16100fd0eb",
+   "note": "The grounds say \"In 2010, a […]\" and \"It was last […].\" The line adds nothing to these.",
+   "rests_on": [
+    "wp:Conservation/p4/s1",
+    "wp:Conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the long-billed vulture. An 1895 book heads its account “The Indian Long-billed Vulture”.",
+   "key_sha256": "968178df495c2fcefdf8c43bf0540ad2b186d085a00f9123888daa0ec4b162df",
+   "note": "The article says \"The Indian vulture […]\", and Blanford's 1895 heading reads \"1194. Gyps indicus. The Indian Long-billed Vulture\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gyps comes from gups, Ancient Greek for a vulture; indicus is Neo-Latin and means Indian.",
+   "key_sha256": "68545cc92300aff12d11f46a8fb825a29e3f6ceca69f64d363beb3dfb9055050",
+   "note": "The grounds say \"Ancient Greek gups […] \"Neo-Latin indicus ... meaning 'Indian'\". Leaving out the Greek indikós is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book gives three more names for it: Gidh, Gidad and Maha-dho.",
+   "key_sha256": "3dfd2b0ff341e682fbedc7635c8ac4c8aeafeb2a4624b5aeabf1313529d2a8cb",
+   "note": "The 1895 book lists \"Gidh, H.; Gidad, Maha-dho, Mahr.\", which is three names. Leaving out their languages is no fault.",
+   "rests_on": [
+    "names"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second figure comes from data modelling, and is a share of livestock carcasses.",
+   "key_sha256": "96cc15f51345c9fc7f86a526019fa93d4f917f09d76e8eb0565acac74cf7a902",
+   "note": "The grounds say \"Data modelling revealed […]\", which is a share of livestock carcasses.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p1/s1",
+    "wp:Population_decline_and_recovery/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “south of the Indo-Gangetic plain”, and the map does not draw it: a limit told by a direction (“south of”), and no area of the map’s set is that plain.",
+   "key_sha256": "3450bf097151e17c96f355ecbbce3f327079d130b5dc797f77102ac4d82f4c27",
+   "note": "\"south of the Indo-Gangetic plain\" is a limit told by a direction. A plain is not an area of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “not in Sind nor in Ceylon”, and the map does not draw it: the book says the bird is missing from both.",
+   "key_sha256": "1110b3f738d1ca7240826c32f2a86a678eadba0f36d6eeb7cfd5345733b430d6",
+   "note": "The book says \"not in Sind nor in Ceylon\", so the bird is missing from both. The map description lists these words as named, not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is filled from a book of 1895; Pakistan, Bangladesh and Nepal for a sentence of Wikipedia’s, which says the south-west of Pakistan. South-East Asia, where the bird is extinct by the second line below, is not drawn.",
+   "key_sha256": "7a487b14d5c8e830d71dbd4e2034d03f6b097a7a908679073a62f264043bfeb8",
+   "note": "The map lists India (from the book) and Pakistan, Bangladesh and Nepal (from \"It is also […]\"). The second page line says \"In South-East Asia it is now extinct\", and no South-East Asian land is filled.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Throughout the greater part of the Peninsula of India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d49a0c849f56ddd0afb92dcd816d8200de38504ddad8e87e6a5bc5f92a330870",
+   "note": "\"Throughout the greater part of the Peninsula of India\" names India and says the bird is found there. The book means only the peninsula south of the Indo-Gangetic plain, a part of the area, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “southwest Pakistan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d6250e1520a80c83533ff48dcb32917284e2a64c7b2628f510ade5f9669f46ee",
+   "note": "\"It is also […]\" says the bird lives in a part of Pakistan, and the rule's clause lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bangladesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bangladesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "427b5590245ab32c093a24e4a466e198f6771080c81f293bcd120411dfbffae6",
+   "note": "\"It is also […]\" names Bangladesh as a place the bird is found, with no hedge, so it carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "da211e4ed24652bc5c90881be3822ef29301b80fe18d3b6cf473287b5a9858ae",
+   "note": "The same sentence names Nepal as a place the bird is found, with no hedge, so it carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The vulture crash",
+   "key_sha256": "ee5497434ab68f6d4c4806980c45ef75586256f8ec140305d12ad6cd766ff8ff",
+   "note": "The grounds give a \"97% population decrease\" over 10–15 years and speak of a \"significant crash in […]\", so the title claims nothing more.",
+   "rests_on": [
+    "wp:Population_decline_and_recovery/p1/s1",
+    "wp:Population_decline_and_recovery/p1/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4",
+    "wp:Population_decline_and_recovery/p1/s1",
+    "wp:Population_decline_and_recovery/p3/s1",
+    "wp:Diet_and_feeding/p1/s2",
+    "wp:Population_decline_and_recovery/p3/s4",
+    "wp:Population_decline_and_recovery/p3/s5",
+    "wp:Population_decline_and_recovery/p3/s6"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Wikidata’s figure for the wings",
+   "key_sha256": "6802adf1cd1e4d18b619ef54658873192ea4bea51534861bdf25ca8902cc5b57",
+   "note": "Wikidata's figure is \"wingspan: 2.286 metre\". A \"figure for the wings\" can be read as wing length rather than wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b396ddd7c7b202a5ef142422bd44b8cd1b68e003fbddc62e841b2095d777c705",
+   "note": "What stands under it is length, weight, wingspan and plumage (\"pale brown\", \"bare, dark-brown head\"), which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s5",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "92da1526725f332274ecce85452af0804bde3c8132c8d1ac6de6f91945d4eb42",
+   "note": "The book says \"laying a single egg\", which is the eggs of one clutch.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book’s words.",
+   "key_sha256": "007bf55e7c7f8c94e8af052e3822ef975385bfdb6f4ce4db839ef3713ab989a7",
+   "note": "The source is Blanford, The Fauna of British India: Birds, vol. III, 1895, which is a book of 1895.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "f788dfdca8a3b68efaa24eca740a698d66ef9168dec04dc0b620ba9dfc7fbf74",
+   "note": "What follows is Wikidata's \"litter size: 1\" for Q248086.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and life span",
+   "key_sha256": "00c0acd8a9d4809e73d37af329b52927af99985eadf0adea8dcc671cc3ac6b1a",
+   "note": "Under it stand flight, not migrating and flocking, which are behaviour, and \"a lifespan of […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Reproduction/p2/s1",
+    "wp:Lifespan_and_mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "beh1c",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "When it glides it reaches 35 km/h.",
+   "key_sha256": "53cea618a59224b0861aca89ba577d50448ecdd35eabff75466cbb25398623ff",
+   "note": "The ground says \"It reaches speeds […] the line gives the same figure, unit and condition.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Wikidata’s figure for the wingspan",
+   "key_sha256": "be049d1236b764de04075f9afe94fa34555bbc5b9df37df65096e25cf3bbb6c3",
+   "note": "Wikidata's item Q248086 gives \"wingspan: 2.286 metre\", which is the figure under the row; the row's name claims nothing more.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and life span",
+   "key_sha256": "9e3330124425f33319188a21e3f0ddd790916e3b36dc36d661f227c5b69e4a5b",
+   "note": "Under the title stand flight, gliding speed, flight time, flocking, not migrating, breeding age (\"about five years old\") and lifespan (\"40 to 45 years\"). All of these are behaviour or life span, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Reproduction/p2/s1",
+    "wp:Lifespan_and_mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gyps indicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "India is filled whole; the book says the greater part of its peninsula. Sind and Ceylon, which the book rules out, get no fill for its words; Sind is coloured all the same, inside Pakistan, which is filled whole for a sentence of Wikipedia’s.",
+   "key_sha256": "59ffc18940563607a51f80354b1297e468f57bf1cae213cb944555be287699b8",
+   "note": "The legend fills India for the book's \"Throughout the greater part of the Peninsula of India\", and the line keeps that limit (\"the greater part of its peninsula\"). The book's \"not in Sind nor in Ceylon\" is honoured: Ceylon is not among the filled lands, and the line itself says Sind is coloured inside Pakistan, which is filled whole for Wikipedia's \"southwest Pakistan\". The grounds do not themselves say that Sind lies within Pakistan.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

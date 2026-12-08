@@ -1,0 +1,35 @@
+{
+ "bird": "Picus viridis",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf473",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two birds with long, straight, pointed bills. The nearer one clings to a rough, gnarled branch and is seen from the side, with a dark patch round its pale eye, a dark stripe below it and dark-and-light bars along the edge of its wing; the one behind is finely streaked and holds its bill up.",
+   "agrees": false,
+   "remark": "Most of it can be seen: a black-line engraving on cream paper of two woodpeckers with long, straight, pointed bills, the nearer one clinging to a rough, gnarled bough, seen from the side, with a black patch round a pale-ringed eye, a black stripe running down from the bill below it, and black-and-white chequered bars along the lower edge of the folded wing; the one behind is finely streaked. What I could not confirm is 'holds its bill up': the hind bird's head is lifted high on a stretched neck, but its bill points left and is tilted only about ten degrees above level, the same angle as the nearer bird's bill, so the words suggest a posture and a contrast between the two birds that the picture does not show. Left out, and worth telling a visitor who cannot see it: both birds face left, the nearer bird's crown is dark and speckled, its stiff pointed tail with dark flecks is pressed down behind the bough, only the head and breast of the hind bird show above the nearer bird's back, and faint foliage is sketched round the bough.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf473",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two birds with long, straight, pointed bills. The nearer one clings to a rough, gnarled branch and is seen from the side, with a dark patch round its pale eye, a dark stripe below it and dark-and-light bars along the edge of its wing; the one behind is finely streaked and holds its head high.",
+   "agrees": true,
+   "remark": "The figure is a black-line wood engraving of two woodpeckers, both with long, straight, pointed bills turned to the left. The nearer one grips a rough, gnarled piece of wood with its claws and is seen in side view, with a white-ringed pale eye inside a black patch, a black stripe running down from the bill below that patch, and a row of dark-and-light chequered bars along the edge of the folded wing; the one behind shows only head, neck and back, is drawn in fine streaks and has its head and bill raised. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the nearer bird's whole crown is dark, that its stiff, dark-marked tail points down against the wood, that both birds face left, and that faint leaves and a bare twig are sketched round the perch.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "702"
+  },
+  {
+   "figure": "saunders1899-leaf473",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 273, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head PICINAE (printed with the AE ligature) and the page number 273 at the right, as the credit gives it. The figure stands in the upper half of the page, above the heading THE GREEN WOODPECKER and the text, so 'in the upper part of the page' is right. I searched all four quarters and read no name, initials or monogram: the only loose marks are a few tiny broken strokes at the lower edge under the twig and the scribbled foliage at the right, which form no letters. The author Saunders and the year 1899 cannot be seen on these pictures (the page text only mentions 'up to 1898'), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "702"
+  }
+ ]
+}

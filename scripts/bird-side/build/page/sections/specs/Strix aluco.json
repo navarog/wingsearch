@@ -1,0 +1,1055 @@
+{
+ "bird": "Strix aluco",
+ "slug": "tawny-owl",
+ "name": "Tawny Owl",
+ "sources": {
+  "wikipedia": "Tawny_owl",
+  "wikidata": "Q25756"
+ },
+ "why": [
+  "The lead is the call. The article closes its opening with the double hoot and says in its Description that this best-known call is two birds answering each other; it also writes the male’s song out, which stands in the one block of Wikipedia’s own words. The third line of the lead is what people made of a call like that heard at night.",
+  "Numbers are drawn where the sources give them: the length against the spread wings, and how high the bird breeds in three places. The 1899 book fills the map land by land, since its “temperate Europe” is no area of the map’s set and the book itself takes two islands out of it; two sentences of the article add six lands. Hearing and silent flight stand under Behaviour, the eye among the fun facts."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The call that is a duet",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male and the female call in turn: she makes a “kew-wick” sound, and he answers with a hoot. Together they give the double call that Shakespeare wrote as “Tu-whit; Tu-who”.",
+      "on": [
+       "wp:Description/p7/s2",
+       "wp:lead/p4/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Description/p7/s1",
+      "from": "the male has",
+      "to": "hoo-hoo-hoo-hoo"
+     },
+     "lead_in": "The male’s song, written out"
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Many people find its call haunting, and the bird is active at night. For those two reasons people have by tradition linked this owl with death and with bad omens.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "37–46",
+        "unit": "cm",
+        "as": "37–46 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "81–105",
+        "unit": "cm",
+        "as": "81–105 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "385–800",
+        "unit": "g",
+        "as": "385 to 800 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its large, round head has no ear tufts, and its eyes are dark brown. Above, it may be brown or grey; underneath it is pale with dark streaks.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "sex1",
+      "say": "Males are the smaller sex: a female is 5% longer and weighs over 25% more.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is forest, deciduous or mixed, and sometimes a mature plantation of conifers. It prefers places where it can get to water.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Parks, gardens and cemeteries have let it spread into towns and cities, central London among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Scotland: breeds to",
+        "stat": {
+         "id": "alt-sco",
+         "fig": "550",
+         "unit": "m",
+         "as": "550 metres",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "The Alps: breeds to",
+        "stat": {
+         "id": "alt-alps",
+         "fig": "1,600",
+         "unit": "m",
+         "as": "1,600 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Turkey: breeds to",
+        "stat": {
+         "id": "alt-tur",
+         "fig": "2,350",
+         "unit": "m",
+         "as": "2,350 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Each bar shows how high up it breeds there. Where its range is colder, though, it is mainly a bird of the lowlands."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s4",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents”, and a scarab beetle with its wings spread for “beetles”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "prey1",
+      "say": "Woodland rodents are its main prey. It also takes other mammals, as big as a young rabbit at most, and birds, beetles and earthworms.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "prey1b",
+      "say": "An 1899 book lists voles, rats, mice, shrews, squirrels and moles as its chief food, with small birds, insects and surface-swimming fishes now and then.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It hunts almost entirely by night. It watches from a perch, then drops or glides down in silence and seizes its prey.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pel1",
+      "say": "As a rule it swallows prey whole. What it cannot digest it brings up again as pellets: grey, of medium size, mostly the fur of rodents, with bones often sticking out.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "typical clutch of two or three eggs",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "3–4 and even 6 white eggs",
+         "to": "3–4 and even 6 white eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "30",
+        "unit": "days",
+        "as": "30 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days more until the chicks fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "35–39",
+        "unit": "days",
+        "as": "35–39 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Typically it nests in a tree hole. It will also use an old nest of the European magpie, a squirrel’s drey or a hole in a building, and it readily takes to a nest box.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white and glossy. Each measures 48 mm by 39 mm and weighs 39.0 g.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "As many as ten days before they fledge, the young have usually left the nest to hide on branches nearby.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and senses",
+   "tiles": [
+    {
+     "line": {
+      "id": "hear1",
+      "say": "It hears ten times as well as a person, and on an overcast night it can hunt in a dark wood by that sense alone.",
+      "on": [
+       "wp:Description/p6/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "Like most owls it flies in silence. Its feathers are soft and furry on their upper side, and the outer primaries have a fringe along their front edge.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "Tawny owls pair up from one year old and stay together for life, usually with one mate only. The pair defends its territory all year.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "terr1",
+      "say": "Between August and November the young owls scatter, looking for territories to make their own. Any that find none vacant usually starve.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ENG",
+       "su-WLS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "tolerably abundant in England and Wales",
+       "to": "tolerably abundant in England and Wales"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "In the south of Scotland it is well-known",
+       "to": "In the south of Scotland it is well-known"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "In Norway it is numerous",
+       "to": "the southern parts of that country"
+      }
+     },
+     {
+      "area": "su-RUE",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "habitat1",
+       "from": "in Russia it is generally distributed",
+       "to": "in Russia it is generally distributed"
+      }
+     },
+     {
+      "area": "su-ITX",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "habitat2",
+       "from": "almost confined to the higher wooded districts",
+       "to": "the Spanish Peninsula and Italy"
+      }
+     },
+     {
+      "area": [
+       "su-ESX",
+       "su-PRX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map7",
+       "word": "habitat2",
+       "from": "almost confined to the higher wooded districts in the Spanish Peninsula",
+       "to": "almost confined to the higher wooded districts in the Spanish Peninsula"
+      }
+     },
+     {
+      "area": "TUR",
+      "kind": "breeds",
+      "word": {
+       "id": "map6",
+       "word": "range3",
+       "from": "Asia Minor it is known to breed in small numbers",
+       "to": "Asia Minor it is known to breed in small numbers"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "the Moray basin",
+       "to": "several of the Inner Hebrides"
+      },
+      "why": "places in Scotland that the map’s set does not have as areas of their own; Scotland is filled whole"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "ireland",
+       "from": "In Ireland its presence has not yet been authenticated",
+       "to": "In Ireland its presence has not yet been authenticated"
+      },
+      "why": "the book says it had not yet been proved that the bird is found there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "as far as the western slopes of the Ural Mountains",
+       "to": "unknown in Siberia"
+      },
+      "why": "a limit (“as far as”) told by a range of mountains; beyond it the book has the bird scarce, and in Siberia not yet known"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "Throughout temperate Europe",
+       "to": "Throughout temperate Europe"
+      },
+      "why": "a part of a continent, told by its climate; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat2",
+       "from": "it has not yet been obtained in Corsica or Sardinia",
+       "to": "it has not yet been obtained in Corsica or Sardinia"
+      },
+      "why": "the book says the bird had not yet been found on either island"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range3",
+       "from": "In North Africa",
+       "to": "In North Africa"
+      },
+      "why": "a part of a continent, told by a direction; the book names no land of it one by one"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range3",
+       "from": "among the cedars of Lebanon",
+       "to": "among the cedars of Lebanon"
+      },
+      "why": "one district, its cedar woods, where one traveller met the bird; a land named for one district is not filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each land is filled whole, though the book often means a part: Norway mostly up to one fjord, Russia below 60°–61° north, Italy almost only its higher wooded districts. Turkey stands for the book’s “Asia Minor”, and the main parts of Spain and Portugal for its “Spanish Peninsula”. North Africa, where the book also has the bird, is not drawn; “About this map” lists every such place.",
+    "on": [
+     "voice1",
+     "range1",
+     "range2",
+     "habitat1",
+     "habitat2",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "BEL",
+      "su-NLD",
+      "su-UKR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p3/s5",
+      "from": "Belgium, the Netherlands, Norway and Ukraine"
+     }
+    },
+    {
+     "area": [
+      "FIN",
+      "EST",
+      "ALB"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p3/s6",
+      "from": "Finland, Estonia, Italy and Albania"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899; six lands are added for two sentences of Wikipedia’s. The book and the first line below both have the bird right across temperate Europe, but only lands that a source names one by one are filled. Western Siberia, named in that line, is not drawn. Ireland is plain: the bird is missing there.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "map7",
+     "map6",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It does not migrate. It lives, with gaps, right across temperate Europe, from the Iberian Peninsula and Great Britain in the west as far east as western Siberia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Ireland has none, probably because the long-eared owl competes with it there. On the Canary and Balearic Islands it is only a rare vagrant.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The RSPB’s Amber List of Concern, in the United Kingdom, includes it.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Europe alone holds an estimated 970,000 to 2,000,000 tawny owls. How their numbers change has not been measured, but there are signs of an overall rise.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mal1",
+      "say": "More and more tawny owls get avian malaria: over the past 70 years its rate has tripled, while the world has grown warmer. Among British tawny owls the rate was 2–3% in 1996 and 60% in 2010.",
+      "on": [
+       "wp:Breeding/p6/s1",
+       "wp:Breeding/p6/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "A typical tawny owl lives five years. One wild owl is on record at over 18 years.",
+      "on": [
+       "wp:Breeding/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "This owl defends its nest and young without fear, striking with sharp talons at an intruder’s head. In 1937 Eric Hosking, a photographer of birds, tried to photograph one close to its nest; it struck him, and he lost his left eye.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The call is easy to copy: blow into your cupped hands through thumbs held slightly apart. A study in Cambridgeshire tried it: in 94% of its trials the owl answered within 30 minutes.",
+      "on": [
+       "wp:Description/p7/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its retina is not any more sensitive than a person’s. Hearing matters more to its hunting: its ears are set unevenly on its head, so it can pinpoint more exactly where a sound comes from.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name, Strix aluco, dates from 1758: Carl Linnaeus gave it in his Systema Naturae, tenth edition. Strix is the Greek for “owl”; aluco comes from allocco, the Italian for “tawny owl”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Another name for it is the brown owl. An 1899 book calls it the Tawny, Brown or Wood-Owl, and says it is familiarly called “the Hooter”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book writes the old birds’ loud call as hoo-hoo, whoo-it or tu-whit, to-who, heard chiefly in the evening but also shortly before dawn.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the lead has the article’s account of the duet and the male’s song in a block; a second way of writing the call would crowd it"
+  },
+  {
+   "say": "The owl marks its territory by calling, most often at night, though some go on calling by day.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long; the lead says what the call is"
+  },
+  {
+   "say": "Males call more than females all year, and calling peaks while the eggs are sat on and after breeding.",
+   "on": [
+    "wp:Description/p7/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "How a male answers a played song seems to show his health: one with more blood parasites uses fewer high notes.",
+   "on": [
+    "wp:Description/p7/s4"
+   ],
+   "why": "hard for a child of ten, and the sentence hedges twice"
+  },
+  {
+   "say": "Wikidata gives a grown male 426 g and a grown female 524 g.",
+   "on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ],
+   "why": "both lie inside the article’s span; a ruler of the two was cut when the page passed 60 statements; told in the doubts"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 99 cm.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside the article’s span, which stands as the figure"
+  },
+  {
+   "say": "An 1899 book measures the wing at 10 inches.",
+   "on": [
+    "number2"
+   ],
+   "why": "the folded wing, not the spread wings; it would be taken for the wingspan"
+  },
+  {
+   "say": "Brown birds are the more common in the damper west of Europe and grey ones further east; in the far north all are a cold grey.",
+   "on": [
+    "wp:Geographical_variation/p1/s1"
+   ],
+   "why": "the page ran long; the look says that a bird may be brown or grey"
+  },
+  {
+   "say": "An 1899 book knows a red and a grey phase, whichever the sex, and thinks the ruddy one perhaps the more common in Britain.",
+   "on": [
+    "range4"
+   ],
+   "why": "agrees with the article’s two colours; the page ran long"
+  },
+  {
+   "say": "The owls of Siberia and Scandinavia are larger than those of western Europe by 12%, heavier by 40% and longer in the wing by 13%.",
+   "on": [
+    "wp:Geographical_variation/p1/s2"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "The feathers are changed bit by bit between June and December.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It flies with long glides, rather heavily and slowly, yet can reach about 50 miles an hour.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the speed is given in miles an hour only, and a page shows metric figures"
+  },
+  {
+   "say": "In towns it is less likely to be found where nights are noisy.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; Habitat keeps the line on parks and gardens"
+  },
+  {
+   "say": "In Myanmar it is said to breed up to 2,800 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "against the article’s own sentence that another owl takes its place in East Asia; told in the doubts"
+  },
+  {
+   "say": "In towns more of its prey is birds; even a mallard and a kittiwake have been eaten.",
+   "on": [
+    "wp:Feeding/p1/s3",
+    "wp:lead/p2/s4"
+   ],
+   "why": "the page ran long; Food has four tiles"
+  },
+  {
+   "say": "Weaker owls, the long-eared owl and the little owl among them, can seldom live beside it, and it may eat them; in buildings it tends to push barn owls out.",
+   "on": [
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s2"
+   ],
+   "why": "the page ran long; the line on Ireland names the long-eared owl"
+  },
+  {
+   "say": "By day the two sit hidden on a branch near the trunk; small birds may mob them, and the owls normally take no notice.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "An 1899 book says it stays hidden by day and seems to dislike sunlight more than any other British owl.",
+   "on": [
+    "day"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Nesting starts in February in the south of the range, but seldom before the middle of March in Scandinavia; an 1899 book has eggs in England at the end of February at times.",
+   "on": [
+    "wp:Breeding/p2/s2",
+    "early"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "An 1899 book also finds eggs in old nests of rooks, crows and magpies, in rabbit burrows and on the bare ground under fir branches.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the page ran long; the article’s line names the usual sites"
+  },
+  {
+   "say": "An 1899 book calls the eggs rather smooth and nearly round, 1·8 by 1·5 inches.",
+   "on": [
+    "nest3"
+   ],
+   "why": "agrees with the article’s measure in millimetres, which is shown"
+  },
+  {
+   "say": "Seven parts in a hundred of an egg’s weight are shell.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The female usually sits alone; a male has rarely been seen to help.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The parents go on looking after the fledged young for two months or three.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "the page ran long; the line on the young owls says what comes after"
+  },
+  {
+   "say": "Of grown owls, 76.8% live through a year.",
+   "on": [
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "a survival rate is hard for a child; the life span is said in a line"
+  },
+  {
+   "say": "A captive owl has reached over 27 years.",
+   "on": [
+    "wp:Breeding/p4/s4"
+   ],
+   "why": "the page ran long; the wild bird’s age is the more telling"
+  },
+  {
+   "say": "Its enemies are large birds such as eagle owls and goshawks; pine martens may rob nests, and jackdaws have built a nest over a female that was sitting on hers.",
+   "on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2"
+   ],
+   "why": "the page ran long; grim, and no fun fact"
+  },
+  {
+   "say": "In a Danish study 36% of the young died between fledging and independence, many taken by foxes; late broods fared worst.",
+   "on": [
+    "wp:Breeding/p5/s3",
+    "wp:Breeding/p5/s4"
+   ],
+   "why": "one study of one country; the page ran long"
+  },
+  {
+   "say": "A rise of one degree makes malaria two to three times as common.",
+   "on": [
+    "wp:Breeding/p6/s2"
+   ],
+   "why": "the sentence does not say of what the degree is a rise; the line on malaria keeps to the two counts"
+  },
+  {
+   "say": "Its range has grown in Ukraine, Norway, the Netherlands and Belgium; its numbers have fallen in Albania, Italy, Estonia and Finland.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p3/s6"
+   ],
+   "why": "the two sentences fill six lands of the map; as a line they would be two lists of names"
+  },
+  {
+   "say": "Trade in the bird between countries is regulated under the CITES convention.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s7"
+   ],
+   "why": "the page ran long; named in status_read"
+  },
+  {
+   "say": "Further east the Himalayan owl takes its place.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page ran long; Range has two lines under the map"
+  },
+  {
+   "say": "Its nearest relatives include the Ural owl and the barred owl of North America.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "the page ran long; Its names keeps the names of this bird"
+  },
+  {
+   "say": "People still say that in dim light it sees ten to a hundred times as well as we do; the article thinks that claim probably wrong by a factor of ten at least.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ],
+   "why": "a claim and its denial in one line is hard to read; the fun fact on the retina says the upshot"
+  },
+  {
+   "say": "Of the two ear openings the left is the higher and the right the larger.",
+   "on": [
+    "wp:Description/p5/s3"
+   ],
+   "why": "the fun fact says that the ears are set unevenly; the page ran long"
+  },
+  {
+   "say": "The photographer later made the lost eye the title of the story of his life.",
+   "on": [
+    "wp:Breeding/p3/s5"
+   ],
+   "why": "the title is five words of the article’s in a row, and a line of the page may not hold such a row"
+  },
+  {
+   "say": "Dogs, cats and people may be attacked, at times without being provoked; an 1899 book knows cases of distinct aggressiveness near the nest.",
+   "on": [
+    "wp:Breeding/p3/s3",
+    "bold"
+   ],
+   "why": "the fun fact tells the best-known case"
+  },
+  {
+   "say": "Shakespeare makes it a bird of ill omen in Julius Caesar; Wordsworth describes calling owls with the hands in a poem.",
+   "on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p2/s1"
+   ],
+   "why": "about writers more than about the bird; the lead names Shakespeare once"
+  },
+  {
+   "say": "An 1899 book too has the female much the larger, and often more rufous.",
+   "on": [
+    "female"
+   ],
+   "why": "agrees with the article’s line on the sexes, which has the figures"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the call is taken as what the bird is known for. The article’s opening says the double hoot is two birds, male and female; its Description says which bird makes which sound. The 1899 book writes the call as tu-whit, to-who and gives it to the old birds without saying that two take part; it also gives the young a clicking kee-wick, where the article gives kew-wick to the female. Only the article’s account is on the face.",
+  "The block of Wikipedia’s own words is the male’s song as the article writes it out: a row of hoots cannot be said in other words.",
+  "The length: Wikipedia gives 37–46 cm; the 1899 book about 15 inches, which is 38.1 cm and lies inside that span. Wikipedia’s stands on the face, the book’s behind the “i”. The book’s wing of 10 inches is the folded wing and is not shown.",
+  "The wingspan: Wikipedia’s 81–105 cm stands alone. Wikidata’s 99 cm (its source is the British Trust for Ornithology’s BirdFacts) lies inside it and is not shown; the card prints 99.",
+  "The weight: Wikipedia’s span of 385 to 800 g stands alone. Wikidata has 426 g for a grown male and 524 g for a grown female (its source is a handbook of the birds of Europe, the Middle East and North Africa); both lie inside the span. By those two the female is about 23% heavier, a little under the article’s “more than 25%”. A ruler of the two was written and cut when the page passed 60 statements.",
+  "The clutch: the article’s usual clutch is two eggs or three, the 1899 book’s 3–4 and even 6. Both are shown. Wikidata’s litter size is 3.2, no whole number, and is not shown.",
+  "The heights: the article’s sentence ends with Myanmar, up to 2,800 m. Another sentence of the same article says that in East Asia and the Himalayas a different owl takes this bird’s place. The page shows Scotland, the Alps and Turkey and leaves Myanmar out, as a figure and on the map.",
+  "The article gives the size of the bird’s range in km, ten million at the least: a length where an area is meant. The figure is not shown.",
+  "The subspecies: the article’s opening counts seven, its Taxonomy section eight, and says that authors have described ten to fifteen. No count is shown.",
+  "The pair: the article’s “usually” stands beside “monogamous”, not beside “for life”; the line says for life, usually with one mate only.",
+  "The eye: several sentences of the article’s Description speak of owls in general. The fun fact rests on the two sentences of the opening that are said of this bird.",
+  "The map, the book’s fills: England and Wales; Scotland (the book names its south, the Moray basin and the far north of the mainland); Norway as its main part, without Svalbard and Jan Mayen, which were no part of the book’s Norway in 1899 (the guide would take the whole land where the book names no far part; the main part is the smallest area that holds the name, and the truer one); Sweden; Russia in Europe (the book’s Russia ends at the Urals and sets Siberia apart); the main part of Italy, since the book takes Sardinia out; Turkey for “Asia Minor”, under “Breeds”. A first wording also filled the main parts of Spain and Portugal for “the Spanish Peninsula”; a second reader doubted both, since the book does not say in which of the two lands the higher wooded districts lie. A place of the map cannot be worded anew, so both were taken out, and the peninsula stands among the places not drawn.",
+  "The map, not drawn from the book: “temperate Europe” (a part of a continent told by its climate; the same book’s words on the Tree Sparrow fill Europe on that bird’s page, but here the same passage takes Corsica and Sardinia out, and another takes Ireland out, so the continent is not filled); the Spanish Peninsula (see above); North Africa (a part of a continent told by a direction; the set’s Northern Africa reaches to Egypt and Sudan, more than a book that has the bird breed there in small numbers can carry, and a first reason that said so was doubted because a reader of the note cannot see the set); the cedars of Lebanon (one traveller’s meeting in one district); Ireland, Siberia, Corsica and Sardinia (the book says the bird was not known there); the places inside Scotland. England and Scotland could also stand under “Breeds” for the book’s sentence on early eggs; they are left as “Lives” so that the map does not seem to say the bird breeds nowhere else.",
+  "The map, from the article: Belgium, the Netherlands (the main part, not the islands in the Caribbean) and Ukraine for the sentence on where the range has grown; Finland, Estonia and Albania for the sentence on where numbers have fallen. Each is named outright (clause “named”); a land where a bird has declined is a land where it lives. Norway and Italy stand in the same two rows of names and are the book’s fills. Not added: Great Britain (an end of the range, which the book’s fills cover), the Iberian Peninsula (an end of the range too, and a peninsula, which no area of the set names), western Siberia (a part of Russia in Asia that no area of the set names), Ireland (missing: no fill of the book’s covers it, so there is nothing to take away), the Canary and Balearic Islands (a rare vagrant), Myanmar (see above), Denmark (the article has only “a Danish study”).",
+  "So the map shows less than the range: France, Germany, Spain, Portugal and the other lands between the fills are plain because no source in hand names them one by one as areas of the map’s set. The line under the map says so.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article states the same and names no year. The article’s sentence on the RSPB’s Amber List is a listing in one country and is shown beside the status; the generator’s search does not find that sentence, the writer did. The sentence on CITES is named in status_read.",
+  "Malaria: the article says the incidence has tripled in 70 years and gives two counts for British owls, 2–3% in 1996 and 60% in 2010, which is far more than a tripling. Both are in one line, as the article has them.",
+  "The fun fact on the photographer: the title of his autobiography is five words of the article’s in a row and cannot stand in a line of the page; it is among the candidates.",
+  "Food pictures: a rat under Wikipedia’s “rodents” and a beetle under its “beetles”, both pairs read before as stand-ins. The book’s list of prey is said in a line; no new pair of picture and word was made.",
+  "Not used from Wikidata: the range map image (a file, with no source); the litter size (a fraction); “endemic to: Namdapha National Park”, which has a reference but is against every other source in hand (the park lies in India, where the article has another owl); “diel cycle: nocturnal”, whose source is given only as an item number (the article says the same in its own words).",
+  "Length: 60 statements and over 1,200 words on the face, above the guide’s aim. The map takes about 300 of them: a legend of eight rows, the line under it and two lines of the range. The cuts made for length are among the candidates.",
+  "Mended on 7 Dec 2026 for the owner’s ruling of that day on the words of the sources: “the Spanish Peninsula” is drawn as Spain and Portugal, main parts. The two lands, taken out after a first reader’s doubt, are filled again, in a fill of their own on the words that name the peninsula; Italy keeps its fill.",
+  "Second pass of 7 Dec 2026 (the three rulings of that day): Ukraine, filled for a sentence of the article, is drawn as its main part (a land of Europe is drawn as its main part where the source speaks of the bird in Europe); Crimea, which the set has apart, is no longer filled."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p3/s3",
+   "why": "the same status as Wikidata’s (Least Concern), with the reason for it; the sentence names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p3/s7",
+   "why": "the list of a convention on trade (CITES, its second appendix), not the Red List; it states no Red List status of the bird and no year"
+  }
+ ]
+}

@@ -1,0 +1,811 @@
+{
+ "bird": "Circus aeruginosus",
+ "slug": "eurasian-marsh-harrier",
+ "name": "Eurasian Marsh-Harrier",
+ "sources": {
+  "wikipedia": "Western_marsh_harrier",
+  "wikidata": "Q26431"
+ },
+ "why": [
+  "The lead is the low glide: the article has the bird hunting as harriers do, low above open flat country with its wings in a shallow V, and it is the biggest harrier of Europe. The page has no picture, so the lead carries a ruler of the bird’s length against its spread wings.",
+  "Where the sources give numbers they are drawn: the weights of the two sexes, the days on the eggs and until fledging, the count of 2006 from Great Britain. The 1895 book was written for British India; it speaks beside the article where it adds something (food, nest, eggs, the months it found the bird there), and the map’s winter lands are the book’s, the other fills Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The low glide",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It hunts the way harriers typically do: in a low glide above flat, open ground, searching for prey. It holds its wings in a shallow V, and its legs often dangle.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "48–56",
+         "unit": "cm",
+         "as": "48 to 56 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "115–130",
+         "unit": "cm",
+         "as": "115 to 130 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is bigger than Europe’s other harriers: a bulky bird whose wings are fairly broad.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1895 book calls it a more powerful bird than the smaller harriers, yet very like them in its movements. Occasionally, the book says, it flies at a considerable height, like a buzzard.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "400–650",
+         "unit": "g",
+         "as": "400 to 650 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "550–800",
+         "unit": "g",
+         "as": "550 to 800 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "The male is mostly reddish-brown; streaks of a lighter yellowish colour show most on his breast. His shoulders and head are mostly pale, a greyish yellow. Seen flying, he looks three-coloured: brown, grey and black.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "The female is chocolate-brown almost all over. Her throat, her shoulders and the top of her head are clearly lighter, of a yellowish colour.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is strongly tied to wetlands, above all to wetlands with plenty of common reed. So are the other marsh harriers.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It can also be found in other open country, grassland and farmland for example, especially where such land borders on marshland.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab-book",
+      "say": "An 1895 book finds it commonly about swampy plains or at the edges of large pieces of water. Sometimes, it says, the bird may be met hunting over dry grass plains.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "frogs",
+        "to": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, a beetle for “insects” and a snake for “reptiles”. “Frogs” and “insects” are an 1895 book’s words; “small mammals” and “reptiles” are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Small birds are part of its food too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1895 book names fish and eggs among its food, and small or weakly birds. It often carries off wounded snipe or teal, the book says, or makes a meal of a wounded duck that is too heavy for it to carry.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–8",
+        "unit": "eggs",
+        "as": "between three and eight eggs",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       },
+       "whose": "In a normal clutch.",
+       "also": {
+        "label": "An 1895 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size3",
+         "from": "4 or 5 eggs",
+         "to": "4 or 5 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "31–38",
+        "unit": "days",
+        "as": "31–38 days",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "30–40",
+        "unit": "days",
+        "as": "30–40 days",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest lies on the ground and is built of grasses, reeds and sticks. Usually it is in a reedbed, though the bird will nest in fields of crops too.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1895 book has it nesting like other harriers: a nest of grass or straw, on the ground or among reeds.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white and oval. One that has just been laid shows a bluish or a greenish tinge.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1895 book calls the eggs either pure white or slightly spotted, and gives their size as about 2 by 1·5 inches.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male often has two females as mates, and occasionally three.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Usually a pair is together for one breeding season only. Some pairs, though, stay with each other for several years.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "While breeding it holds a territory. In winter, too, it seems less sociable than the other harriers; those often gather in big flocks.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "IND",
+       "LKA",
+       "MMR"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "throughout India, Ceylon, and Burma",
+       "to": "throughout India, Ceylon, and Burma"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range1",
+       "from": "from September or sometimes earlier, till April or May",
+       "to": "from September or sometimes earlier, till April or May"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "the greater part of Asia, Europe, and Africa",
+       "to": "the greater part of Asia, Europe, and Africa"
+      },
+      "why": "the book gives three continents here by their greater part alone, and names no land in them"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India, Sri Lanka (the book’s Ceylon) and Myanmar (its Burma) are filled whole, though the book says “in suitable localities”. Europe is filled whole, though Wikipedia’s sentence says nearly every country of it and names regions where the bird is absent. The book’s “greater part of Asia, Europe, and Africa” is not drawn.",
+    "on": [
+     "range1",
+     "habitat1",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-europe",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Europe"
+     }
+    },
+    {
+     "area": [
+      "MAR",
+      "DZA",
+      "TUN"
+     ],
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Morocco",
+      "to": "Tunisia"
+     }
+    },
+    {
+     "area": [
+      "TUR",
+      "IRQ",
+      "IRN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Turkey",
+      "to": "Iran"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "India, Sri Lanka and Myanmar are filled from a book of 1895; Europe, Morocco, Algeria, Tunisia, Turkey, Iraq and Iran for sentences of Wikipedia’s. Europe is filled whole, also its mountains and subarctic Scandinavia, where a line below says the bird does not breed. Central Asia, and the winter lands in Africa and Arabia, are not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across a wide range: from north-western Africa and Europe to the north of the Middle East and to Central Asia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It breeds in nearly every country of Europe, though not in mountain regions or in subarctic Scandinavia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most populations are migrants, or disperse. Some birds spend the winter in milder parts of western and southern Europe. Others fly to Africa (the Great Lakes region, the Nile basin, the Sahel), or to Myanmar, the Indian subcontinent or Arabia.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "One subspecies lives in Tunisia, Algeria and Morocco, and stays there all year.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1895 book found it common in suitable places throughout India, Ceylon and Burma from September, or sometimes earlier, till April or May. Though as a rule a migrant, the book says, it appears to breed in India occasionally.",
+      "on": [
+       "range1",
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "From the 19th century until late in the 20th it declined in many areas. The causes were persecution, the destruction of its habitat, and too much use of pesticides. Many countries now protect it.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1",
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Some threats remain. Birds on migration are shot in the Mediterranean region, disturbance while they breed can harm them, and lead shot can poison them. But the threats have largely been averted.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1",
+       "wp:Status_and_conservation/p2/s2",
+       "wp:Status_and_conservation/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Great Britain it had likely died out by the time the 19th century ended. Then, in 1911, a single pair bred at Horsey in Norfolk.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3",
+       "wp:Status_and_conservation/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "It came back in Ireland too; there it had died out in 1918.",
+      "on": [
+       "wp:Status_and_conservation/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Females rearing young by 2006, at least",
+       "stat": {
+        "id": "gb-f",
+        "fig": "265",
+        "unit": "females",
+        "as": "at least 265 females",
+        "on": [
+         "wp:Status_and_conservation/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Young those females were rearing",
+       "stat": {
+        "id": "gb-y",
+        "fig": "453",
+        "unit": "young",
+        "as": "453 young",
+        "on": [
+         "wp:Status_and_conservation/p1/s4"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Each November/December, around 100 of these harriers are seen sharing a roost in a national park in Rajasthan, India. They pick tall grassland. Where people disturb that too much, they roost on floating carpets of water hyacinth instead.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Such roosts may be chosen for the early warning they give: a predator sneaking up on the resting birds would rustle noticeably through the plants.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A rare form of this bird has largely dark feathers. A young bird of that form may look entirely black when it flies.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It has even been recorded in the Americas. The confirmed records: Guadeloupe in winter 2002/2003, Puerto Rico in 2004 and 2006, Bermuda in December 2015.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2",
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Wikipedia’s article calls it the western marsh harrier, and gives Eurasian marsh harrier as another name for it.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It used to be plain “marsh harrier”: a number of its relatives were counted as the same species then. Now those relatives are generally treated as species of their own.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1895 book heads its account “The Marsh-Harrier”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus described it for science in 1758 and named it Falco aeruginosus. Aeruginosus means “rusty” in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1895 book describes females as dark brown, but for the crown, the nape, the chin and more or less of the throat: those are buff, striped with brown.",
+   "on": [
+    "female"
+   ],
+   "why": "the article’s line on the female says much the same; Size and look has three tiles"
+  },
+  {
+   "say": "Young birds look like females, though usually with less yellow, above all on the shoulders.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the page ran long; the two sexes have a line each"
+  },
+  {
+   "say": "An 1895 book: the bill is black, the legs and feet rich yellow, the eye yellow, or brownish yellow in females and young.",
+   "on": [
+    "soft",
+    "wp:Description/p1/s8"
+   ],
+   "why": "the article says the same in short; a line on bare parts is not worth a child’s while, and “cere” would need explaining"
+  },
+  {
+   "say": "An 1895 book measures males at a length of 21 and females at 22·5, with tail, wing and tarsus beside them.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit; told in the doubts"
+  },
+  {
+   "say": "Breeding begins at some time between the middle of March and the first days of May.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long; Nesting keeps the eggs, the days and the nest"
+  },
+  {
+   "say": "The dark form turns up most often in the eastern part of the bird’s range.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "the page ran long; the fun fact keeps the young that look black"
+  },
+  {
+   "say": "A first report from the Americas, one bird said to have been photographed in Virginia in December 1994, was never confirmed.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "the page ran long; the fun fact keeps the confirmed records"
+  },
+  {
+   "say": "Its genus today is Circus, a name set up in 1799; it comes from a Greek word for a bird of prey that flies in circles, probably the hen harrier.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the page ran long; Its names keeps the first name and what aeruginosus means"
+  },
+  {
+   "say": "The Middle East has populations in Iran, Iraq and Turkey, and in Central Asia the bird is found east to Mongolia, the north-west of China and the country round Lake Baikal in Siberia.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the page ran long; the map’s legend shows the three lands of the Middle East, and the first line of the Range names Central Asia"
+  },
+  {
+   "say": "Stray birds have got as far as Sumatra, Malaysia, the Azores and Iceland.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "a list of places; the records from the Americas are the more surprising and stand among the fun facts"
+  },
+  {
+   "say": "It is often split into two subspecies: one migrates widely and lives over most of the range, the other stays in north-west Africa all year.",
+   "on": [
+    "wp:lead/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "the small line on the birds of Tunisia, Algeria and Morocco says what matters of it"
+  },
+  {
+   "say": "In Great Britain it is rare but on the rise, and has spread north to the east of Scotland.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "Conservation tells Britain’s story with its numbers"
+  },
+  {
+   "say": "That it is less sociable in winter is probably a matter of habitat: its relatives of grassland and steppe share winter lands and meet where food is plentiful, at a swarm of locusts for example.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ],
+   "why": "hard for a child of ten (the sentence turns on a term of science), and the page ran long"
+  },
+  {
+   "say": "An 1895 book lists further names for it, Kutar, Kulesir and Mat-chil among them.",
+   "on": [
+    "names"
+   ],
+   "why": "the passage gives the tongues only as short forms that the page cannot spell out from its sources"
+  },
+  {
+   "say": "Linnaeus gave Europe as the place it came from, and narrowed that to Sweden in 1761.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a detail of naming, not for a child of ten"
+  },
+  {
+   "say": "The male’s tail and part of his wing feathers are pure grey, the wingtips black; the female has no grey patch on wing or tail, and the area round her eye is always darker.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s3"
+   ],
+   "why": "the sentences name feather tracts in terms of science; the three colours of the flying male say it plainly"
+  },
+  {
+   "say": "An 1895 book: eggs believed to be this bird’s were obtained in the Kurnool district, and other writers noticed the bird in Northern India in the hot season and the rains.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the grounds of the book’s “appears occasionally to breed in India”, which the Range tells in one line"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The name: the card says Eurasian Marsh-Harrier, the article is headed for the western marsh harrier and gives the card’s name as another; the 1895 book says only “The Marsh-Harrier”. The article says that relatives were once counted with this bird; the book’s Marsh-Harrier of 1895 may therefore be a wider bird than today’s, above all in its “greater part of Asia, Europe, and Africa”. The page names the book wherever the book speaks.",
+  "The length: Wikipedia’s 48 to 56 cm stands on the face. The 1895 book gives 21 for males and 22·5 for females and names no unit in the passage; read as inches (the book’s custom, and its eggs are in inches) that is 53.3 and 57.2 cm, the female a little above Wikipedia’s span. Not shown, since the unit is not in the words.",
+  "The wingspan: Wikipedia’s 115 to 130 cm stands alone. Wikidata’s 1.16 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 130.",
+  "The clutch: Wikipedia has three to eight in a normal clutch, the 1895 book 4 or 5. Both are shown. Wikidata’s “litter size” of 4.2 is no whole number (by its look a mean) and may not be shown.",
+  "Days on the eggs: Wikipedia’s 31–38 days stands on the face. Wikidata’s 34 days (its source: the British Trust for Ornithology) lies inside it and is not shown.",
+  "Wikidata’s only mass is 40 gram, marked “birth weight”; the mark does not say whether a chick or an egg was weighed, and it is not shown. The adult weights are Wikipedia’s.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The eggs: the article calls them white, tinged bluish or greenish while fresh; the 1895 book pure white or slightly spotted. Both are shown, each as its source’s. The nest: sticks, reeds and grasses in the article, grass or straw in the book; both shown.",
+  "The food: the book names fish and eggs, which the article does not; they stand as the book’s. The article names small mammals and reptiles, which the book does not.",
+  "The map, the book’s fill: “throughout India, Ceylon, and Burma” fills India, Sri Lanka and Myanmar whole (older names of the same lands). The legend’s word “Winters” rests on the book’s months, from September or sometimes earlier till April or May; the book does not use the word winter. India of 1895 was wider than today’s India; only today’s India is filled.",
+  "The map, breeding in India: the book says the bird appears occasionally to breed in India, on eggs believed to be its own from the Kurnool district. That is hedged twice and is not drawn; India stays under “Winters”, and the line under the map tells it as the book’s.",
+  "The map, the three continents: the book’s “greater part of Asia, Europe, and Africa” is listed as not drawn. By the letter of the rule of names a continent that a book names may be filled whole, but the words give no land and set India apart (“Beyond Indian limits”); earlier readers of this batch would not take such a wide phrase for a whole area.",
+  "The map, Wikipedia’s fills: Europe as “Breeds” (clause “part”: the sentence says almost every country), Morocco, Algeria and Tunisia as “All year”, Turkey, Iraq and Iran as “Lives” (the sentence says populations, not breeding). That is seven areas, one above the guide’s “about six”; the three lands of each row come from one sentence. Each quotation from a sentence is four words or fewer.",
+  "The map, Europe: the set’s Europe holds Iceland, which the article names only for vagrants, and the mountains and the subarctic north where the article says the bird is absent. A sentence can take a land out only from a book’s fill, so Iceland stays inside the filled Europe; the line under the legend says that Europe is filled whole though the sentence says less.",
+  "The map, not added: Central Asia (the article names it as the eastern stretch of the breeding range; left out to keep the fills few), Mongolia, the north-west of China and Siberia (ends of the range, which the page does not name), the winter lands in Africa and Arabia (regions, not lands of the set), Great Britain and Ireland (inside the filled Europe), the lands of stray birds.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "Conservation, the figures of 2006: the sentence that holds them does not name Great Britain; the sentence before it does, and the line above the figures tells both. The kickers of the two figures say only what their sentence says.",
+  "The roost in Rajasthan: the sentence writes “each November/December”; the page keeps that form, not knowing whether both months or the turn of them is meant.",
+  "The lead: the low glide is taken as what the bird is known for; its tie to reedbeds stands under Habitat.",
+  "Pictures: none opened; the packet sets no figure for this bird. One new pair of food picture and word waits for a reader of pictures: the frog under the book’s “frogs”."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p2/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

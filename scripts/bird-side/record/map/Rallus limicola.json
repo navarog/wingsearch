@@ -1,0 +1,48 @@
+{
+ "bird": "Rallus limicola",
+ "fills": [
+  {
+   "area": "USA",
+   "kind": "lives",
+   "words": "chiefly eastern U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "US-region-south",
+   "kind": "winters",
+   "words": "winters in Southern States chiefly",
+   "fact": "map2"
+  },
+  {
+   "area": "CA-NS",
+   "kind": "breeds",
+   "words": "Nova Scotia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "breeds",
+   "words": "Southern British Columbia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Temperate North America",
+   "why": "a part of a continent, told by its climate and not by the name of a land; the book’s next words say which land it chiefly means",
+   "fact": "nd1"
+  },
+  {
+   "words": "Breeds commonly in New England and corresponding latitudes",
+   "why": "a region of several states under one name, and beside it a belt told by its latitude; the book names no single state or country here",
+   "fact": "nd2"
+  },
+  {
+   "words": "S. to Cuba and Guatemala",
+   "why": "a limit (“S. to”): the book says how far south it goes in winter, not that it fills those lands",
+   "fact": "nd3"
+  }
+ ]
+}

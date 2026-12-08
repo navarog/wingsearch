@@ -1,0 +1,1058 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Certhia familiaris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes up a tree trunk like a mouse: in short hops, propped on its stiff tail, its feet spread wide.",
+   "key_sha256": "2f900c4393b39801aab445ba16fd034e75b2cb19b8a6face70921bae758c1939",
+   "note": "The source says it 'hops mouse […]'.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually starts near the foot of a tree and works its way upward. With its long, thin, curved bill it pulls insects and spiders out of cracks in the bark.",
+   "key_sha256": "721f7c44096f6877a614d8300248bcea6eca411727c47c0bb84ba98af5717ed3",
+   "note": "'Typically ... starting near the […]' carries 'usually'. 'Long thin bill', 'fine curved bill' and 'extract insects and […]' carry the rest.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s3",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not climb down head first, the way a nuthatch does. Instead it flies to the foot of another tree close by.",
+   "key_sha256": "a6d26fba3f72d47d4452533f7db3926f5acf5b9a0e96a9c601dd7d0750dff205",
+   "note": "The source says 'Unlike a nuthatch […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that as it climbs it holds the stiff, pointed feathers of its tail pressed down, and that these and its long curved claws help it up, in short jerks and generally in spirals.",
+   "key_sha256": "40937b4a03cbd644e6e59522698bc7ae2e1168fb124da1f411486f16e7510548",
+   "note": "The grounds are Saunders, An Illustrated Manual of British Birds, 1899: tail feathers 'depressed', 'by that of its long curved claws, with a short jerking movement, and generally in spiral curves'. The book and year match.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12.5 cm",
+   "key_sha256": "5acd274f7a23439a70b3021adc8dee362b03bf9649d3860e261988b92da5e9fe",
+   "note": "The source says 'is 12.5 cm […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 7–12.9 g",
+   "key_sha256": "0f900f665bb4dc6ff32c4f136a021e346a72583ab1109e7e3419897ff3211d1a",
+   "note": "The source says 'weighs 7.0–12.9 g'. The same span is given as 7–12.9 g.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is warm brown with a fine pattern in white, buff and black; below it is whitish. The tail is plain brown. Male and female are similar.",
+   "key_sha256": "3210b2b83f047734d28e4a5145d5983e10892268863272b4f1757fb6e9828b23",
+   "note": "The grounds give 'warm brown upperparts […]', 'whitish […] 'The sexes are similar'.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in woods of every kind and likes full-grown trees best. Parks and big gardens have it too.",
+   "key_sha256": "f8f84064954f0159489aaf3cbbb4a23d0f174d0368b7a2e09cc277f4ea50997d",
+   "note": "The grounds give 'found in woodlands […]'. Leaving out the caveat about overlap is an omission, not an addition.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most of Europe the short-toed treecreeper lives in the same lands. There this bird tends to keep mainly to conifer forest, spruce and fir above all.",
+   "key_sha256": "d50e621056118350cfd80afb65da418c12e20cb9e9a5dd8463a1e966f6216b8c",
+   "note": "The source says 'in most of […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In places such as the British Isles or the European part of Russia it has no other treecreeper beside it. There it goes for mixed or broadleaved woods rather than conifers.",
+   "key_sha256": "834ae057a6df2f681c088e62d711d37b912f0fd8fef6677565d54bb5027bb079",
+   "note": "The source says 'where it is […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the northern part of its range it breeds as low as sea level. Farther south it tends to be a bird of the highlands.",
+   "key_sha256": "39be861d8d4192c2015382430de6296ea6e863a3f52820541a1746ff44cd927b",
+   "note": "The line matches \"breeds down to […]\", hedge \"tends to\" kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "alt-cn",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "China: breeds at: 400–2,100 m",
+   "key_sha256": "6ec8b6e0ed2039b578cf15c78085e002322c29f04849536ccab281b9ca18d401",
+   "note": "The line matches \"in China from […]\" for breeding.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "alt-jp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Southern Japan: breeds at: 1,065–2,135 m",
+   "key_sha256": "966086876b74f350524ced71b2c4901bb203135287120c4051ff8f5267c1e309",
+   "note": "The line matches \"in southern Japan […]\" for breeding.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "alt-py",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pyrenees: breeds above: 1,370 m",
+   "key_sha256": "8fb0386cb300ee81406f95a423ce7248e651691a20eaa02d5be17b3409f834ba",
+   "note": "The line matches \"In the Pyrenees […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an insect-eater. In the colder months it may add some seeds of conifers.",
+   "key_sha256": "f65bf19afbff00fca07a3505ce5edf8e4e0b87f19dcad26d28e0f7936d586587",
+   "note": "\"is insectivorous\" and \"may add […]\" carry the line, hedge kept.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female feeds mainly on the upper part of a trunk, the male lower down.",
+   "key_sha256": "215e6faf9ed4c1a7d77649c56f72563c9bec89f3206d5d1ff4098b491cea436b",
+   "note": "\"forages primarily on […]\" is rendered with \"mainly\" for \"primarily\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Eggs in a clutch: usually 5–6 eggs",
+   "key_sha256": "178ca5d75e5d42faec19c058d33241b1a03edb4aaed72243613b043c906c2de1",
+   "note": "The source gives five–six eggs as the typical clutch \"In Europe\" only, and says \"in Japan three […]\". The line drops the place and states the European figure for the species as a whole.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 13–17 days",
+   "key_sha256": "08a23e220375b5746eebafbced043ab535ad6c952dff5cdfe840dfe31469d826",
+   "note": "\"incubated by the […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: 15–17 days",
+   "key_sha256": "0e41ef2051aad4d6c271a61571b0e2a714725b3ece059bf3d1b7465a426d6bb3",
+   "note": "After the chicks hatch they are cared for \"for a further […]\", which is the span from hatching to fledging.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest sits in a crack of a tree or behind a flake of bark. Bark, grass, pine needles or twigs make its base; the lining is finer: spider web, lichen, moss, wool or feathers, for example.",
+   "key_sha256": "e979bfe4a9039286681a1354596c3bf141d67bf09e4d1fc42924e4c714acda96",
+   "note": "\"nesting in tree […]\" carry the line, \"such as\" kept as \"for example\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it not seldom puts its nest behind loose plaster or under the eaves of a shed or house, and sometimes in a pile of timber or bricks.",
+   "key_sha256": "a72dc0c3949eec4936d679c3140c1b567954d3aa8a1c36ebca6e06afcbe07422",
+   "note": "The book says \"not unfrequently placing it behind loose plaster, or under the eaves of a shed or dwelling; sometimes … in piles of timber or bricks.\" Saunders, 1899 matches the named source.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each egg is white, and its broad end above all is dotted with pinkish speckles, very fine ones.",
+   "key_sha256": "20bf6af0547a6f7fb818ede8dbb3ec672915e5aaca056d56e12da82f8a6a41cc",
+   "note": "\"white with very […]\": \"above all\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "eggw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One egg: 1.2 g",
+   "key_sha256": "33b6e8c6a2e5a0b72b6a3255279c7769dfffff8f2e8c0f3c437f72ee77d7722d",
+   "note": "\"weigh 1.2 g\" is said of the eggs, so each egg weighs 1.2 g. The figure and unit match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight is distinctive, erratic and wavy: bouts of fluttering wing beats, like a butterfly’s, take turns with tumbles and slips to the side.",
+   "key_sha256": "ef3e15ed267c1002afa8cb95c59c4d5196824c2c0253d5123869ff54a28a09f9",
+   "note": "\"distinctive erratic and […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Habits/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is easily overlooked: a small bird of the woods with a quiet call and feathers that hide it well.",
+   "key_sha256": "00d7cbd2f1c14136e1b9bb8dee3208ffa0337b80b1cb38a960ae6c928fa3e788",
+   "note": "\"As a small […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Still, it is no wary bird: for the most part it takes no notice of people.",
+   "key_sha256": "4c3fc9c1cbd8307a5dbccc843fc98839d0ce865b7acd3b38129e8df178f500de",
+   "note": "\"it is not […]\": \"for the most part\" keeps \"largely\".",
+   "rests_on": [
+    "wp:Habits/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the call-note as “a feeble cheep, cheep”, and calls the song shrill but rather pleasing.",
+   "key_sha256": "6818cfa00052eb40d46fed4238b9964d326b73df4b4fb9a0cd0d4bbf3b4c4b74",
+   "note": "\"The call-note is a feeble cheep, cheep\" and \"The song … is shrill, but rather pleasing\" both come from Saunders, 1899.",
+   "rests_on": [
+    "voice2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole; Great Britain, Ireland, Norway and Sweden, which the book names one by one, lie inside it. “Persia” is drawn as Iran, “Asia Minor” as Turkey: the site’s own matches of old names. China is filled whole for “Northern China”. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "43b8b58e294c1f2b213201ea607133575f101d4a4871e0681de23d30179140fd",
+   "note": "The line describes the map as the legend and rule give it: Europe, Iran for Persia, Turkey for Asia Minor, the People's Republic of China for \"Northern China\", and the named-but-not-drawn list. Great Britain, Ireland, Norway and Sweden are named in the book and lie within Europe. The book covers only northern China, which the rule allows and the line states openly.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in temperate woodland from Ireland all the way to Japan, across the region called the Palearctic. No other bird of its genus is spread so widely.",
+   "key_sha256": "8ebbb8beeb723280d180e7860f44032a44e487a226156f0befb8cb4db624b491",
+   "note": "\"most widespread member […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the west and the south of the range it breeds in, where it is milder, it does not migrate. Some birds of the north go south for the winter, and those nesting on mountains may come lower down in winter.",
+   "key_sha256": "1ac2127f14a3398f44f152b6d31c24cf43092b18e589b858850eace4e848d357",
+   "note": "\"non-migratory in […]\": the hedges \"some\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book did not find it in the Outer Hebrides, islands of Scotland. Wikipedia’s article says it has spread to them, and that in 1993 it bred in the Netherlands for the first time.",
+   "key_sha256": "3b2c2993cbf75f1666705841ec1c7dae9d51f959149c3cced0172b9b1f657d19",
+   "note": "Saunders 1899 says 'though not found in the Outer Hebrides'. Wikipedia says it 'has spread […]'.",
+   "rests_on": [
+    "range1",
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is wide and its numbers are large: an estimated 11 to 20 million birds in Europe alone.",
+   "key_sha256": "d59ae394ebe83d03e1949c59ea29fcb3f3e752b1dd2c3069b2ef92077c32056e",
+   "note": "The grounds say 'extensive range' and 'a large population […]'. The line keeps the hedge 'estimated'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over much of its range it is common. In the farthest north it is rare: hard winters are a danger to it, above all when freezing rain or a glaze of ice on the trees gets in the way of its feeding.",
+   "key_sha256": "ae0d345e4eb78c35f09504f646a28a82d14f2a1c050b58be89b0f797e7bbca14",
+   "note": "This matches 'common through much […]'.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "pred1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Predation in fragmented landscapes: 32.4%",
+   "key_sha256": "5d0c527cabb1441bc8bccc447a95395c275ad563ebcb4e48b34925498a84c8d2",
+   "note": "The sentence gives '32.4%' as the predation of treecreeper nests […] in fragmented landscapes. The number and the name match.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "pred2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In less fragmented woodlands: 12%",
+   "key_sha256": "daf9d936dd682c0b28d10131bcd86e276842cc2794465eaf179962958fe74059",
+   "note": "The sentence gives '12.0% in less […]'. The page's 12% is the same figure.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A typical life lasts two years. The oldest bird on record reached 8 years and 10 months.",
+   "key_sha256": "1f8244c4261cec021b6ecaa43769c0d8df4ce741e9c1f59d98a3be08ace3a6d9",
+   "note": "This matches 'typical lifespan is […]' and 'maximum recorded age […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where giant sequoias grow, trees brought in from North America, they are a favourite for its nest: a hollow is easily made in their soft bark.",
+   "key_sha256": "a75a19aafdbd5d5fedf140943888039414f5bdf63870c2b94a35ff3161eebaa1",
+   "note": "This matches 'Where present, the […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter each bird lives alone. But in cold weather as many as a dozen of them, or more, will roost together in one sheltered crack.",
+   "key_sha256": "cc63708a4529197d521670e33fb0a0fbd77135415ed08e843b86ac4286cedcc3",
+   "note": "This matches 'solitary in winter […]'. The line keeps 'up to' as 'as many as'.",
+   "rests_on": [
+    "wp:Habits/p1/s5"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The short-toed treecreeper looks much the same, and the song is the easiest way to tell the two apart. Yet birds of both kinds are known to have sung the other one’s song.",
+   "key_sha256": "9a6bffc156a902521a0cfdf2f0871a63b5e5683731879d95b553348b2b092eb3",
+   "note": "This matches 'most easily distinguished […] ... by its different song' and 'both species have […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p4/s5"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the common treecreeper. In the British Isles no other living bird belongs to its genus, and there people just say treecreeper.",
+   "key_sha256": "f1c96a02a88ff519f423a3880f382cee7a6438229cc6873091583d8321913e03",
+   "note": "This matches 'or common treecreeper' and 'also known in […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described it in 1758 under the scientific name it still bears.",
+   "key_sha256": "601b887bda4f4b0c66b02dfec0380bc9d9243bde9afa1b7bccf1fa63760e2be5",
+   "note": "The grounds say it was first described […]. The line says no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Certhia comes from kerthios, an Ancient Greek name for a small bird that lives in trees, which Aristotle and others described; familiaris is Latin for familiar or common.",
+   "key_sha256": "5ae00d26d224904e8ac6c70783c8df8abe0e3651b4b2e75429d11235a99cccf3",
+   "note": "The grounds give Ancient Greek kerthios […]'. The line matches both.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1899 book’s, which says it eats mainly insects, and seeds of the Scotch fir only now and then.",
+   "key_sha256": "7842076b90de8b524352fd0e7a3030d21f5280bade391815ca0638f8844df750",
+   "note": "The book says 'principally of insects, and occasionally of seeds of the Scotch fir' (Saunders, 1899), which the line gives as 'mainly' and 'now and then'. The picture under 'insects' is a beetle, held as a stand-in, so 'stands for' is right.",
+   "rests_on": [
+    "food3",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Cornwall to Caithness, occasionally wandering to the Orkneys and Shetlands, and residing in Skye, though not found in the Outer Hebrides”, and the map does not draw it: counties and islands of Great Britain, for which the map’s set has no areas; the book has the bird only as a wanderer in the Orkneys and Shetlands, and missing from the Outer Hebrides.",
+   "key_sha256": "a439552942767aca23631b785875c23b6dba75c87ef66c0202e4d3acb49b61b9",
+   "note": "The quoted words name counties and islands, not areas of the map's set. The book has the bird 'occasionally wandering to the Orkneys and Shetlands' and 'not found in the Outer Hebrides', as the line says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “up to Trondhjems-fjord”, and the map does not draw it: a limit (“up to”): how far north in Norway the book has the bird abundant; a fjord is no area of the map’s set.",
+   "key_sha256": "46ce5b6a421be6eecaba8d42f98dc1920b8cdc1b9e5273cc17bc4a604d175123",
+   "note": "The book says it is 'abundant in all the lower conifer-woods up to Trondhjems-fjord'. That is a northward limit in Norway, and a fjord is not an area of the map's set.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Asia down to the Himalayas”, and the map does not draw it: a part of a continent, told by a limit (“down to”); the book says other species replace it in those mountains and south of them.",
+   "key_sha256": "60d5a4a5c7ba89b6f9b366876a74d015d09d1a1ee34f8d5f4c26ba5d39957276",
+   "note": "The book says 'Asia down to the Himalayas, in and south of which several distinct species replace it'. That is a limit, and the line reports the replacement correctly.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the basin of the Mediterranean generally as far as the Spanish Peninsula”, and the map does not draw it: the lands round a sea, told with a limit (“as far as”); no area of the map’s set has either name.",
+   "key_sha256": "cb88891e2ac7ba87e25f7f3bbf5e183d92f7455f8b52d50026716c63c8dd4c64",
+   "note": "The words are 'the basin of the Mediterranean generally as far as the Spanish Peninsula': the lands round a sea, told with the limit 'as far as'. Neither 'Mediterranean' nor 'Spanish Peninsula' is the name of an area in the set.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899. The lines below name fewer lands than it fills: none of them names Tunisia, Algeria, Iran, Turkey, China or Russia. The Outer Hebrides, where the book did not find the bird, lie inside the filled Europe.",
+   "key_sha256": "05df5db234b2843d737f457f46fbf3a93e6d6b76b75449888641c2b0f790e557",
+   "note": "The map lists 'Lives: Europe, Russia, Japan, People's Republic of China, Iran, Turkey, Tunisia, Algeria'. The text lines below name Ireland, Japan, the Outer Hebrides and the Netherlands but none of the six lands the line lists. The Outer Hebrides, where the book has 'not found', lie in the United Kingdom, which is inside the filled Europe.",
+   "rests_on": [
+    "range4",
+    "range3",
+    "range4",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range1",
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Predators such as small mustelids, the red squirrel and the great spotted woodpecker take nests and young: about three times as often where woodland is fragmented, that is broken up, as in solid woodland.",
+   "key_sha256": "7b7c5878033eb455f6332b5d1a030dc2e04c12b2c40bb8f747879125b2f59535",
+   "note": "The grounds name 'great spotted woodpecker […]' as predators of nests and young. They say predation 'is about […]', and the line keeps the hedge 'about'.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “distributed throughout Europe in suitable localities”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "26e4a1c393e76e991cd1c103be89d8921ff00dfa53b1d4e498ec48eb82ad5a12",
+   "note": "The book's words 'distributed throughout Europe in suitable localities' name the area Europe and say the bird is found there, which fits 'Lives'. The hedge 'in suitable localities' means only part of the area is meant, which the rule allows.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Russia, and across Siberia, as far north as trees flourish, to the Pacific”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "77963a99c0504e8a44a2b7cdfd362587d26351135866596efcf9fa40a458d7f2",
+   "note": "The book says \"it occurs in Sweden, Russia, and across Siberia\", so it names Russia as a place where the bird is found. That carries \"Lives\"; the limit \"as far north as trees flourish\" only bounds the range.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Japan, Northern China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0980c3ce96d4952d569c06661a18354480d24385b67d9ce6fd1d912431414320",
+   "note": "The book says \"it is found in Japan\", which names the area and says the bird is there.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Japan, Northern China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cb19e2a668ee24ee9a3ab83b040daa784a0966b7e49d08f9b928d061aeb1594b",
+   "note": "The book says \"it is found in ... Northern China\". This is only part of the area, which the rule allows for a fill of the whole.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Persia, Asia Minor, Tunisia, Algeria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "41c9f204646d0d11e03f74eda9c27c230159b59668911a5df205f4caa288ca7e",
+   "note": "The book says \"it inhabits Persia\", and Persia is the older name of Iran.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Persia, Asia Minor, Tunisia, Algeria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ba9d55a62a88222bb05fe963344eb29548ee52cf3aea16503e638ff7f33fc0af",
+   "note": "The book says \"it inhabits ... Asia Minor\", an older name for the Anatolian part of Turkey. Partial coverage is no fault under the rule, and the European part is covered by \"distributed throughout Europe\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tunisia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Persia, Asia Minor, Tunisia, Algeria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cc284f3c546f4cad9cda97e3c047d001d36b60b2b63c9dba1bde37deb3f5d0a5",
+   "note": "The book says \"it inhabits ... Tunisia\", which names the area and says the bird lives there.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Algeria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Persia, Asia Minor, Tunisia, Algeria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "94fc4dc02c04c5b8d0c30d0e4cdb0afc3ac0dc0630310cc6f847a8c126d3b68e",
+   "note": "The book says \"it inhabits ... Algeria\", which names the area and says the bird lives there.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1f7367857d315855130f3e6895b4b30ce5ccb562540fd8fe608f01d577092cce",
+   "note": "The sentence speaks only of the population decline thresholds of the IUCN […]. It states no status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7070e43a7f73c22514a95d137086cc16e666652f9ed6f73c3f67472ebc5c2a00",
+   "note": "The sentence says \"evaluated as Least Concern\", the same status Wikidata gives, and it states no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Up the trunk like a mouse",
+   "key_sha256": "db4c0ffa337810442dfdc95f0f26175797cfce83ebf429750311f9a1bf18b39a",
+   "note": "The grounds say it \"climbs up tree […]\" and \"hops mouse-like […]\". The title claims no more than that.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Habits/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s3",
+    "wp:lead/p3/s1",
+    "wp:Feeding/p1/s2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "3b40e6abd54fe05172ab56de5ac3df9a1bf5789d5e5b6378d7693415cc1e452f",
+   "note": "Wikidata gives 'wingspan: 19 centimetre', so 'Wings spread' fairly names the 19 cm figure.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "95a265efc7c35927a66c63a0e89f1f15deb019e58edf02d2b8760020f260560b",
+   "note": "The 19 cm figure comes from Wikidata's item Q193593 ('wingspan: 19 centimetre'), so 'Wikidata's figure' is right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "004f922635c3c4b38db73b7da1b89e40d92e4a5dc53658b64d7f3990ae9169ed",
+   "note": "'The Eurasian treecreeper […]' supports 'Its length' for 12.5 cm.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "013896ec91ae4c201a3a25f848c203875d0e074b65f68bea369a5dbd76dacddb",
+   "note": "Wikidata's 'wingspan: 19 centimetre' supports 'Its wings, spread' for 19 cm.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "eda19fe73f040fa9ed53c1666079658043a68affd88f4d8dfef07677420cd13e",
+   "note": "The part holds the length, wingspan and weight figures and a plumage description ('warm brown upperparts… whitish underparts', 'sexes are similar'), which 'Size and look' fairly names.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wd:P2050",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe; in Japan it lays three to five.",
+   "key_sha256": "95235296727631b114cdd54ea8d658150de3283a7f309f4acb6f59912146c9ae",
+   "note": "'In Europe, the […]' matches the line and the 'usually 5–6' figure above it.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "beca4cd0f1f17bf4bbc4dfc8984a59d0bdc2be711a4db8b6002797184cc2cf90",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, which is a book of 1899.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird",
+   "key_sha256": "eb2aa5f7ccf1c3e09e7eb7d8e1c7f8dd7c1c0ac5acc0d91c53973e86636b5c4b",
+   "note": "The row name 'The bird' beside the weight figure claims only that the figure is the bird's own; 'weighs 7.0–12.9 g' carries this.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', matching the line and the figure shown.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls, as Wikipedia writes them",
+   "key_sha256": "94dfa71e73529abbdaa8ff9d05ca02e4c924f7e3686e2a5fd8028b8a4206ab52",
+   "note": "The block quotes Wikipedia's words on the 'contact call… sit' and the 'tsree' call; it leaves out the end of the sentence and adds nothing.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9188815e5affc8402d40fee047d15354933b29f590ad9dce51d49c798dbe9211",
+   "note": "The title stands over the flight, the bird being easily overlooked and indifferent to humans, the 'sit' and 'tsree' calls, and the 1899 book's 'feeble cheep, cheep' and song. All of these are behaviour or voice, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Habits/p1/s3",
+    "wp:Habits/p1/s1",
+    "wp:Habits/p1/s2",
+    "wp:Description/p3/s1",
+    "voice2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "60016bcacc8e207987c9715242ea901a4769eac4d5843407adb724cc9cc039d3",
+   "note": "The title stands over the IUCN 'least concern' status, the range and population, rarity in the far north from hard winters, and nest predation figures (32.4% against 12.0% in fragmented woodland). These are conservation matters, and 'typical lifespan is […]' carries 'life span'.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p2/s1",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch, in Europe: usually 5–6 eggs",
+   "key_sha256": "6d25b76023db6d1278a455c7009839f52418b0d485c15d032b356df0a2fe2267",
+   "note": "The sentence says \"In Europe, the […]\"; \"usually 5–6 eggs\" keeps the hedge, the number and the place.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Japan it lays three to five.",
+   "key_sha256": "119ad6c264898cdcb2d846ea1b68dc2e0cb6c85ad3a2594c76e1bb7dba1454ee",
+   "note": "The sentence says \"in Japan three […]\"; the line says no more than that.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "deb1a45722a5a4ee514bc0f4dcfa3559063e4046b60c72ad108d4992551f4e0a",
+   "note": "The ground is Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 118, which says \"The 6–9 eggs\". It is a book of 1899, as the label says.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where the giant sequoia grows, a tree brought in from North America, it is a favourite for nesting: a hollow is easily made in its soft bark.",
+   "key_sha256": "0feb7d3c6a90d373276366f9714e196838dd619aab86688d91d3fd1d2d26c339",
+   "note": "The grounds say \"Where present, the […].\" The line keeps \"where present\", \"introduced\", \"favourite\" and the soft-bark reason, and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Certhia familiaris",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Europe is filled whole; Great Britain, Ireland, Norway and Sweden, which the book names one by one, lie inside it. “Persia” is drawn as Iran, “Asia Minor” as Turkey: the site’s own matches of old names. China is filled whole for “Northern China”. The book’s “Asia down to the Himalayas” is not drawn. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "b072340f6183ec989df8e42312bac01363f3918edbbc6bc313bbadea8b24d57c",
+   "note": "The legend gives Lives: Europe for “throughout Europe”, Iran and Turkey for “Persia, Asia Minor”, and People's Republic of China for “Japan, Northern China”; the book names Great Britain, Ireland, Norway and Sweden one by one, and “Asia down to the Himalayas” stands under “Named in the book, not drawn”. The grounds do not show the heading “About this map”, but they do show that list of what the book names and the map does not draw.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range3",
+    "range4"
+   ]
+  }
+ ]
+}

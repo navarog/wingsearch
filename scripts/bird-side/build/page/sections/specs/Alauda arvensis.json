@@ -1,0 +1,939 @@
+{
+ "bird": "Alauda arvensis",
+ "slug": "eurasian-skylark",
+ "name": "Eurasian Skylark",
+ "sources": {
+  "wikipedia": "Eurasian_skylark",
+  "wikidata": "Q25961"
+ },
+ "why": [
+  "The lead is the song in flight: the article says the bird is known for the male’s song, given while he hovers 50 to 100 metres up, and the 1899 book tells of the same rise into the sky. The height is the page’s first figure; how long a song lasts is told in a line, since the build has no unit for minutes.",
+  "Where the sources give numbers they are drawn: the days after which the young leave the nest against the age at which they can fly, and the United Kingdom’s losses over ten years and over 22 to 25. The map is the 1899 book’s (Europe, Russia, Northern Africa, six winter lands), and lands to which people took the bird are added from Wikipedia’s sentences. Habitat is short: one line from each source."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf441",
+  "alt": "An old black-and-white engraving of a bird standing upright on the ground, seen from the side and facing right; its back and breast are marked with dark streaks, its belly is pale and its bill is short and pointed. Behind it grow grasses and a plant with wide open flowers, and far off there are fields and a few farm buildings.",
+  "credit": "From Saunders, 1899, p. 249, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The song from the sky",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male skylark is known for his song. He sings it in the air, hovering high above the ground.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high he sings",
+       "stat": {
+        "id": "high",
+        "fig": "50–100",
+        "unit": "m",
+        "as": "50 to 100 metres",
+        "on": [
+         "wp:lead/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Someone watching from below may see no more than a dot high in the sky.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book has it rise from the ground and soar, singing all the while, until it is almost lost to sight.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The bird sings while it rises, circles or hovers high in the air: one long warble, clear and bubbling, with no break in it.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Two to three minutes is the usual length of a song. Later on in the mating season songs tend to be longer, and can last 20 minutes or even more.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "18–19",
+        "unit": "cm",
+        "as": "18–19 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female look alike: greyish-brown with streaks on the upper side and the breast, and buff-white on the belly.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "It can raise and lower the short, blunt crest on its head.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In flight its tail looks short and its wings short and broad. The white edges of the tail and of the wings’ back edge show when it flies away, not when it comes towards you.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open farmland and heath are where the skylark lives.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1b",
+      "say": "An 1899 book finds it especially plentiful near fields of crops or pasture.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects” and “seeds” are an 1899 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It looks for its food on foot, walking over the ground and searching the top of the soil.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It eats insects and parts of plants: young leaves and seeds, for example. In summer, insects are an important part of its diet.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It swallows seeds husk and all; a finch does not.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "3 to 5 eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "11",
+        "unit": "days",
+        "as": "around 11 days",
+        "on": [
+         "wp:lead/p2/s2"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "incub-book",
+         "word": "nest4",
+         "from": "fourteen days",
+         "to": "fourteen days"
+        }
+       }
+      },
+      {
+       "kicker": "Broods in a season",
+       "stat": {
+        "id": "broods",
+        "fig": "4",
+        "unit": "broods",
+        "as": "up to 4 broods",
+        "on": [
+         "wp:Breeding/p1/s11"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Leaving the nest, after",
+        "stat": {
+         "id": "leave",
+         "fig": "8–10",
+         "unit": "days",
+         "as": "eight to ten days",
+         "on": [
+          "wp:lead/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Able to fly, at",
+        "other": true,
+        "stat": {
+         "id": "fly",
+         "fig": "18–20",
+         "unit": "days",
+         "as": "18 to 20 days",
+         "on": [
+          "wp:lead/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "The chicks leave the nest long before they can fly. They hide among the plants, and their parents go on feeding them."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is open: a shallow dip in the earth, lined with grass, on open ground well clear of hedges, bushes and trees. Probably the female builds it alone.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are grey-white or greenish with brown or olive spots. Only the female sits on them, and the chicks all hatch together.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The male’s wings are broader than the female’s, which helps him hover. That may have come about because females prefer a male who hovers and sings for longer.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1899 book says it sometimes sings on the ground too. Its writer had, exceptionally, seen one sing from the topmost branch of a tree some twenty feet high.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1899 book says the skylark, like others of its family, is fond of dusting itself to get rid of insect parasites.",
+      "on": [
+       "dust"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "During the summer it is found throughout Europe",
+       "to": "During the summer it is found throughout Europe"
+      }
+     },
+     {
+      "area": "RUS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "eastward it is found",
+       "to": "across Russia, Siberia"
+      }
+     },
+     {
+      "area": "sub-northern-africa",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "The Sky-Lark visits Northern Africa",
+       "to": "The Sky-Lark visits Northern Africa"
+      }
+     },
+     {
+      "area": [
+       "CHN",
+       "IND",
+       "AFG",
+       "IRN",
+       "TUR",
+       "EGY"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map4",
+       "word": "range1",
+       "from": "In winter it visits China",
+       "to": "Palestine and Egypt"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "Asia generally north of the Himalayas",
+       "to": "and Japan"
+      },
+      "why": "a part of Asia, bounded by a range of mountains, and after “as far as” the far ends of the range; the map draws whole areas and no such line"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "its migrations extending regularly to the Canaries",
+       "to": "occasionally to Madeira"
+      },
+      "why": "limits (“extending … to”): the book says how far its migrations reach, and Madeira it reaches only occasionally"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "An example was shot at Hamilton, Bermudas",
+       "to": "is notorious"
+      },
+      "why": "one bird shot in Bermuda is a straggler; of the United States, Australia and New Zealand the book says that the bird was brought there, not that it lives there"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "Palestine",
+       "to": "Palestine"
+      },
+      "why": "a land’s name as it was used in 1899; it does not match one of the map’s areas of today"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe, Russia and the region Northern Africa are filled whole; so are six of the book’s winter lands, India for its “North-western India”, Iran for “Persia” and Turkey for “Asia Minor”. Its seventh, “Palestine”, is not filled: the name of 1899 does not match one of today’s areas. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range2",
+     "nest1",
+     "range3",
+     "range1",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "NZ-region-north-island",
+      "NZ-region-south-island"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Introduced_populations/p1/s2",
+      "from": "North and South Islands"
+     }
+    },
+    {
+     "area": [
+      "AU-VIC",
+      "AU-TAS"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Introduced_populations/p2/s4",
+      "from": "Victoria and Tasmania"
+     }
+    },
+    {
+     "area": "AU-NSW",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Introduced_populations/p2/s3",
+      "from": "New South Wales"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899; New Zealand’s two main islands and three states of Australia are added for sentences of Wikipedia’s. Europe and Northern Africa are filled whole, though the first line below speaks of the greater part of Europe and of mountains in the north of Africa. Of Asia, where that line has the bird nest in the greater part, only Russia and the book’s winter lands are filled, and of those not Palestine. Hawaii and Canada, named below, are not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "nd4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "intro1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Skylarks nest in the greater part of Europe and Asia. They also nest in mountains in the north of Africa.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In the west of that range it mostly stays all year; skylarks of the east migrate more and winter further south.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "intro1",
+      "say": "People have taken the skylark to the Hawaiian Islands, Canada, Australia and New Zealand. By the 1920s it had spread all over New Zealand’s North and South Island; in Australia it has become widespread across the south-east.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Introduced_populations/p1/s1",
+       "wp:Introduced_populations/p1/s2",
+       "wp:Introduced_populations/p2/s1",
+       "wp:Introduced_populations/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the United Kingdom skylark numbers have been falling since the 1970s. A count of birds begun early in the 1960s shows it.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "UK loss in 10 years (a 2017 estimate)",
+        "stat": {
+         "id": "uk10",
+         "fig": "4–10",
+         "unit": "%",
+         "as": "4-10%",
+         "on": [
+          "wp:Threats/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "UK loss in 22–25 years (same estimate)",
+        "other": true,
+        "stat": {
+         "id": "uk25",
+         "fig": "6–28",
+         "unit": "%",
+         "as": "6-28%",
+         "on": [
+          "wp:Threats/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The RSPB has shown that the main cause of this fall is a change in farming; pesticides are only part of it. Cereals are now sown in autumn, not in spring. By summer such fields are far too dense for a skylark to get about among the stems and find food.",
+      "on": [
+       "wp:Threats/p1/s3",
+       "wp:Threats/p1/s4",
+       "wp:Threats/p1/s5",
+       "wp:Threats/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Farmers in England now get encouragement and pay to improve the skylark’s habitat: for one, by growing a spring cereal in place of a winter crop and leaving its stubble free of pesticide over winter.",
+      "on": [
+       "wp:Threats/p2/s2",
+       "wp:Threats/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Male skylarks have tiny local dialects: neighbours share song patterns that mark their group and help to tell a local bird from a stranger.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The noise of wind turbines changes the song: at wind farms, males were found singing at higher frequencies.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book tells that on Heligoland as many as 15,000 skylarks have been caught in a single night.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus named it Alauda arvensis in 1758, and that is still its scientific name. Alauda is Latin for lark; arvensis, also Latin, means “of the field”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s3",
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Say just “lark”, and this is usually the bird that is meant. Other names for it are sky lark and northern skylark.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "wp:Taxonomy_and_systematics/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book heads its account “The Sky-Lark” and says the bird is also known as the Laverock.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A group of skylarks can be called an “exaltation”. The Oxford English Dictionary calls that use fanciful, yet follows it back to about 1430, to words of John Lydgate.",
+      "on": [
+       "wp:In_culture/p1/s2",
+       "wp:In_culture/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Even in the milder western part of the range, many go to the coast or the lowlands for the winter.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page ran long; the small line under the breeding range keeps to who stays and who migrates"
+  },
+  {
+   "say": "On Vancouver Island in Canada, where skylarks were brought in 1903 and 1913, there were about 1,000 by 1962; after habitat was lost, an estimate for 2007 gives only about 100.",
+   "on": [
+    "wp:Introduced_populations/p4/s1",
+    "wp:Introduced_populations/p4/s2",
+    "wp:Introduced_populations/p4/s3"
+   ],
+   "why": "a small flock far from the bird’s home; the page ran long, and Range keeps to the lands where it is widespread"
+  },
+  {
+   "say": "“To skylark” is a verb too, first used by sailors: to play practical jokes or tricks, or to frolic.",
+   "on": [
+    "wp:In_culture/p1/s4"
+   ],
+   "why": "the page ran long; Its names keeps three tiles"
+  },
+  {
+   "say": "An 1899 book gives an average length of 7·3 inches, which is 18.5 cm.",
+   "on": [
+    "number1"
+   ],
+   "why": "it lies inside the article’s 18–19 cm, which stands on the face; the page ran long"
+  },
+  {
+   "say": "An 1899 book measures the wing at 4·3 inches, which is 10.9 cm.",
+   "on": [
+    "number2"
+   ],
+   "why": "the folded wing; beside “Wings spread” a child would take it for half the spread, and the two cannot share a ruler (Wikidata’s figure is in metres)"
+  },
+  {
+   "say": "An 1899 book: the two sexes have the same plumage, but the female’s wings are shorter.",
+   "on": [
+    "sexes"
+   ],
+   "why": "the article’s broader wings of the male stand under Behaviour; the page ran long"
+  },
+  {
+   "say": "An 1899 book adds worms to its food, and some grit to help digestion.",
+   "on": [
+    "food1"
+   ],
+   "why": "the book’s two main words stand under the food pictures; the page ran long"
+  },
+  {
+   "say": "For their first week the young get almost nothing but insects, and both parents look after them.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "Nesting and Food are full; the note under the ruler says that the parents feed the young"
+  },
+  {
+   "say": "Nesting can begin late in March or early in April; an 1899 book has the nest often begun in the first half of April.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "nest2"
+   ],
+   "why": "Nesting has four tiles already"
+  },
+  {
+   "say": "An 1899 book places the nest in a hollow among growing crops, or sheltered by a tuft or a clod of earth, and has it made of dry grass.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article’s line on the nest says much the same; the page ran long"
+  },
+  {
+   "say": "An 1899 book calls the eggs dull grey, thickly mottled and often zoned with olive-brown.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article’s line on the eggs gives the colours; the page ran long"
+  },
+  {
+   "say": "An 1899 book: two broods are the rule in a season.",
+   "on": [
+    "nest4"
+   ],
+   "why": "no contradiction with the article’s “up to 4”, which is the figure shown; told in the doubts"
+  },
+  {
+   "say": "A skylark breeds for the first time at one year old.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "Nesting has four tiles already"
+  },
+  {
+   "say": "An egg of the nominate subspecies measures 23.4 mm by 16.8 mm on average and weighs about 3.35 g.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "Nesting already has three figures and a ruler; the note on the bird’s weight in the sources names the egg’s"
+  },
+  {
+   "say": "The young need their parents no longer after about 25 days.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "the ruler keeps to the two ages that tell the story: out of the nest, and able to fly"
+  },
+  {
+   "say": "Many nests are robbed, by bigger birds and by small mammals.",
+   "on": [
+    "wp:lead/p2/s5"
+   ],
+   "why": "the page ran long; Conservation keeps to the fall in numbers and its cause"
+  },
+  {
+   "say": "An 1899 book: in autumn skylarks move south, and few stay north of the Baltic.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the article’s line on migration stands in Range; the book’s night on Heligoland is a fun fact"
+  },
+  {
+   "say": "An 1899 book says the bird harms late wheat by biting the young plant, and that people who own no wheat think its song makes up for it.",
+   "on": [
+    "voice3"
+   ],
+   "why": "a joke about people more than a fact about the bird, and hard for a child of ten"
+  },
+  {
+   "say": "On Oahu it has become less common and on Kauai it is gone; a study of 1986 found it on two Hawaiian islands only, with about 10,000 birds.",
+   "on": [
+    "wp:Introduced_populations/p3/s2",
+    "wp:Introduced_populations/p3/s3"
+   ],
+   "why": "Range is full; the line on the lands it was taken to names the Hawaiian Islands"
+  },
+  {
+   "say": "In South Australia it lives in one corner, around Adelaide.",
+   "on": [
+    "wp:Introduced_populations/p2/s4"
+   ],
+   "why": "a detail of one state; the line says the south-east of Australia"
+  },
+  {
+   "say": "Birds of an Asian subspecies turn up in Alaska as vagrants.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "stray birds; Range is full"
+  },
+  {
+   "say": "Eleven subspecies are recognised; the skylark of Japan was once counted a species of its own by many.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "needs “subspecies” and “species” explained; not for a child of ten"
+  },
+  {
+   "say": "A study of 2013 found the Oriental skylark to be its nearest relative; the genus Alauda has four species.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ],
+   "why": "about the family tree, not about the bird a child sees"
+  },
+  {
+   "say": "Pliny believed that the Latin word alauda came from a Celtic tongue.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "Its names ran long; the meaning of the two Latin words is kept"
+  },
+  {
+   "say": "Shelley, Meredith and Ted Hughes wrote poems about it, and Vaughan Williams a piece of music named after Meredith’s poem.",
+   "on": [
+    "wp:In_culture/p2/s1"
+   ],
+   "why": "about people’s works more than about the bird; the three fun facts are things skylarks do or that happened to them"
+  },
+  {
+   "say": "It is the bird emblem of a prefecture of Japan, Kumamoto.",
+   "on": [
+    "wp:In_culture/p2/s2"
+   ],
+   "why": "an emblem, not a fact about the bird"
+  },
+  {
+   "say": "England’s stewardship scheme gives grants for five and for ten years; a British trust for the study of birds compares winter stubble to huge bird tables.",
+   "on": [
+    "wp:Threats/p2/s3",
+    "wp:Threats/p2/s5"
+   ],
+   "why": "the line on the farmers says what is done; the page ran long"
+  },
+  {
+   "say": "Wikidata: diel cycle, diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the item names its source only by an item number, and no line of the article says when the bird is active"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight. Wikipedia gives one only for an egg, not for the bird, and this page does not show it.",
+   "looked": "Wikipedia, “Eurasian skylark”, the revision of 18 November 2026: its section Breeding gives the weight of an egg; no sentence, list, caption or row of the box gives the weight of the bird itself. Wikidata, item Q25961, as it stood on 14 November 2026: no mass. Saunders, 1899, pp. 249–250, in the passages held for this page: none.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "Days on the eggs: the article has about 11 in its opening and 11 under Breeding; the 1899 book says fourteen. The article’s stands as the figure and the book’s words stand right under it.",
+  "Broods: the article says up to 4 in a season (and “several” in its opening); the 1899 book says two as a rule. These do not contradict each other; the article’s figure is shown and the book’s is among the candidates.",
+  "The clutch: the article and the 1899 book both give 3 to 5. The article’s figure is shown.",
+  "The length: the article gives 18–19 cm, the 1899 book an average of 7·3 inches, which is 18.5 cm. They agree; the article’s stands on the face.",
+  "The wingspan: the article gives none. Wikidata has 0.35 metre (its source is a paper on flight speeds) and that is shown as Wikidata’s; the game card prints 33 cm. Shown in metres, the figure cannot stand on a ruler beside the length.",
+  "The weight: no source in hand gives the bird’s; the article has an egg’s weight only. The note in the sources says so.",
+  "Who builds the nest: the article’s opening says the female does; its section Breeding says probably the female alone. The page keeps “probably”.",
+  "The wings of the sexes: the article says the male’s are broader, the 1899 book that the female’s are shorter. The page tells the article’s under Behaviour and keeps the book’s among the candidates.",
+  "The song’s length is told in a line: the build knows no unit for minutes (a request is written).",
+  "The lead says “tiny local dialects” for the article’s one word for them; the word itself is not used.",
+  "The map, Europe: the 1899 book says the bird is found throughout Europe in summer. It is filled as “Lives”, not “Breeds”: the book’s word there is “found”. The British Islands, of which the book says first that the bird is spread all over them, are part of the map’s Europe and are not listed a second time.",
+  "The map, Russia: filled whole as “Lives” for the book’s Russia and Siberia. The book’s Asia north of the Himalayas is not drawn (a part of a continent told by a mountain range), and Japan and the Kurils stand after “as far as”, as ends. The article’s list of subspecies places one in Japan, but that is a list and not a sentence, so Japan stays plain.",
+  "The map, Northern Africa: the book’s two words are the name of a region of the map’s set, which reaches to Sudan and Western Sahara; it is filled whole as “Lives”, though the book speaks of visits and of a few pairs on the Atlas, and the article only of mountains there. The line under the map says so.",
+  "The map, winter: the book names seven winter lands, and six are filled as “Winters”: China and India whole (the book says North-western India), Iran for Persia, Turkey for Asia Minor, Afghanistan and Egypt. Egypt lies inside the filled Northern Africa and is drawn as a winter land. Palestine is not filled: the book’s name of 1899 is of an older and wider land than the area the map’s set has today, a second reader doubted that very pairing on another page of this batch that rests on the same book, and the builder asked that the two pages agree. A first form of this page filled the set’s area and was read true; the fill was taken out afterwards. The legend still quotes the book’s whole list, in which the name stands; the line under the legend and “About this map” say that it is not drawn.",
+  "The map, not drawn from the book: Palestine (see the winter lands), the Canaries and Madeira (how far its migrations reach, Madeira only now and then), Bermuda (one bird shot in 1850), and the United States, Australia and New Zealand, of which the book says only that the bird was taken there.",
+  "The map, from sentences: New Zealand’s North and South Island and the Australian states Victoria and Tasmania are filled as “Lives” (clause “named”): the article has the bird spread or widespread all over them. New South Wales is filled by the clause “part”: the article has it there mostly in the south. All three populations were brought by people; the line under the map says so of none in particular, and the second line below it tells it.",
+  "The map, not added from sentences: South Australia (one corner of a very large state), the Hawaiian Islands (the article has the bird brought to the south-eastern ones, fallen on one, gone from another, and in 1986 left on two), Canada (a flock of about 100 on one peninsula of one island: a cut-off population), Alaska (vagrants), and Asia as a continent (the article says most of it; the map would fill the whole south of Asia).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box names the same one, without a year.",
+  "The fall in the United Kingdom: the article’s figures are estimates as of 2017 (4 to 10 per cent in ten years, 6 to 28 per cent in 22 to 25 years). The game card prints a much larger fall for 1980 to 2025; the card’s line is not shown, and the page does not try to reconcile the two.",
+  "Not used from Wikidata: the range map image (a file, and without a source) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The picture: its description names what can be seen on the cut; that the far fields are a harvest scene is left out as a guess."
+ ]
+}

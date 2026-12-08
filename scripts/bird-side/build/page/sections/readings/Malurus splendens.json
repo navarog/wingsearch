@@ -1,0 +1,863 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Malurus splendens",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In his breeding feathers the male is mostly bright blue and black: a small bird with a long tail.",
+   "key_sha256": "a669e4234371950170613d7b9a9804da9872ccc5bef4db6afc3d54da6f9e56f4",
+   "note": "The grounds say \"the male in […]\"; \"mostly\" keeps the hedge \"predominantly\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it may very justly be thought more gorgeous than any other of its race: its whole plumage sparkles with a beautiful, shining metallic lustre.",
+   "key_sha256": "9e45b31bf8f6ff1a9a1c1a072601fe665d13ba721d1c3c2923e976b6d1091d2a",
+   "note": "The grounds are Gould's Handbook of 1865: \"may very justly be considered more gorgeous than any other of its race, its whole plumage sparkling with beautiful shining metallic lustre\". The line keeps the \"may\" and names the right kind of source and year.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word splendens in its name is Latin for “shining”.",
+   "key_sha256": "27a45708f9fe733eb0ef633c61167204d43cbdcedd8c356632a50ef294ea8215",
+   "note": "The grounds say the specific epithet […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding male’s blue feathers are highly iridescent, his ear feathers most of all. The cause is the flattened, twisted surface of their barbules.",
+   "key_sha256": "802ab1ec96569b2adc8bc32a7e01fb447b36c2bb549df0a1847226b01f21f954",
+   "note": "The grounds say \"blue plumage, particularly […]\"; \"most of all\" renders \"particularly\".",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue reflects ultraviolet light strongly, too. Other fairywrens see into that part of the spectrum, so to them it may stand out even more.",
+   "key_sha256": "a952767fa88e2c678af29ff63fbaa3814db7b21141189fbae523b23728287d4f",
+   "note": "The grounds say the plumage \"reflects ultraviolet light […]\". The line keeps the \"may\".",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 14 cm",
+   "key_sha256": "ee85b7ae5622b5c31953f6994e8f87b8cf293ff14d0537c39b95dbbf8482e743",
+   "note": "The grounds say the bird is \"14 cm (5.5 […]\"; the figure, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding male’s throat is violet; his forehead and ear feathers are bright blue. Tail, chest, wings and back are a deeper, rich blue; bill, chest band and eye band are black.",
+   "key_sha256": "187d9cbe15b724b88a85c968bfc7e2c338e304cafe6f5ae259c62fc5e50d4fbc",
+   "note": "The grounds give \"bright blue forehead […]\". The line gives each of these correctly.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male that is not breeding is brown, with a bluish tail and blue in his wings. A female looks like him, but her bill and eye-patch are chestnut.",
+   "key_sha256": "9229d654e0a59136f8ab6880391337fbd30a93a38e5c2d5f89791fe58a80849f",
+   "note": "The grounds say \"The non-breeding […]\" and the female \"resembles […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After breeding, in autumn, both sexes moult; males then wear a non-breeding plumage called eclipse. In winter or spring comes another moult, into nuptial plumage, as the male’s blue breeding plumage is often called.",
+   "key_sha256": "1faaba45f0acc79ba07b819888f19e2255c039078c2ec4eee439681c8475fed2",
+   "note": "The grounds give \"Both sexes moult […]\", and that the blue breeding plumage \"is often referred […]\". The line keeps \"often\".",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some older males have stayed blue the whole year, moulting straight from the nuptial plumage of one year into that of the next.",
+   "key_sha256": "18caf72b46ac0428e37eb17111814e83c3783c3566164acc9f29c1547024314b",
+   "note": "The grounds say \"Some older males […]\"; the line keeps \"Some\".",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically lives in dry, shrubby country. In the drier parts of Australia that takes in mulga and mallee; in the southwest, forested areas.",
+   "key_sha256": "cc903697bfbdd5d85313e96682a9553a88c1eb4d45d0fa19cbc55102478715c0",
+   "note": "The source says 'typically dry and […]'. The second ground makes clear the country is Australia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book found it in scrubby places covered with underwood, in the Swan River settlement.",
+   "key_sha256": "e2466a9e653b942d4176cb1e1994f4bb5ec54a81dd7910f6d30b85ca1479dbfe",
+   "note": "Gould's Handbook (1865, p. 323) says it is distributed 'over the Swan River settlement, where it inhabits scrubby places covered with underwood'. The book's 'I believe' hedges how widely it is spread, not the habitat the line states.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whether in forest or in dry scrub, it generally has plenty of vegetation to shelter in.",
+   "key_sha256": "e8104509a52f5f94a40863cd6b7ac19d3c4c46e10dc0d2d06ad41dafb97c742c",
+   "note": "The source says 'ranges from forest […]'. The line keeps the hedge 'generally'.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mostly insects. All sorts of small creatures are on its menu, most of them arthropods such as bugs, spiders, crickets, grasshoppers and ants.",
+   "key_sha256": "1c809c29b9f762a743d9133d2e0af4439493d4168b30b2d25436779d47daf5ed",
+   "note": "The source says 'predominantly insectivorous; its […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It adds small amounts of fruit, flowers and seeds.",
+   "key_sha256": "b9ad26fa31b0ea4a58fe240430aeaee3c1f8b9f16f0dd177abe3607121287f51",
+   "note": "The source says 'supplemented by small […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its foraging is done on the ground itself, or in shrubs less than 2 m up. The name for this is hop-searching.",
+   "key_sha256": "9675d283db836f6c77fd5c601d7c9f1621a8d8de4775f3d3f42794cc6ae471f9",
+   "note": "The source says 'mostly forage on […]'. The hedge and the figure are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It moves in jaunty hops and bounces. Its tail, large for its body, helps its balance; it is rarely still and usually held upright.",
+   "key_sha256": "eccd961adecd2b17a3c7eadcbf06c51b36a6d4a4f8540de164a955eb1affd754",
+   "note": "The source says 'a series of […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter finding food is harder, and they must spend the day foraging without a break. Ants then become important as a last resort, making up a much higher share of the diet.",
+   "key_sha256": "b4f72f58451653694616d2298916f052b9b95ecf8fef3963c4b850f4e79a86e3",
+   "note": "The sources say 'harder to find […] ... foraging continuously' and 'Food can be […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s8",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "5ac316100eef41824358c9a508da00611d269e493c91de74bab1440bea4e4a47",
+   "note": "The source says 'A clutch of […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 14–15 days",
+   "key_sha256": "3fe270fef36d6caea1d6961e7f57f82067ac001b07d623293c41bcc56a6783bc",
+   "note": "The source says 'The female incubates […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days fed in the nest: 10–13 days",
+   "key_sha256": "676aea5a6c71f456b0ea4bed5370a5eae2f5783e702f1d8183910be9fa80b324",
+   "note": "The grounds say nestlings \"are fed ... by all group […]\". The figure and its unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest: round or domed, with a side entrance, loosely woven of grasses and spider webs. It sits close to the ground, well hidden in thick, often thorny plants.",
+   "key_sha256": "49f33b23c148e76e4ce03a6289b7f0dd6d05fedca7ccd6e74188474bd2e52c43",
+   "note": "The grounds say the nest \"is […]\" and is \"a round […]\". The line keeps \"often\", and it reads \"close to the ground\" as said of the nest, which the sentence reasonably supports.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book describes a dome-shaped nest of dried, soft grasses, lined with hair, wool or feathers, “about six or eight inches in height”, its top like the peak of a cap.",
+   "key_sha256": "1e410b7fcd5a6b7172573b5beff29a2f4f63abcc44167e8c374aa2fa7507f722",
+   "note": "The ground is Gould's Handbook, 1865. It gives \"dried, soft grasses, and lined either with hair, wool, or feathers, is of a dome-shape, the cover of the top resembling the peak of a cap, and is about six or eight inches in height\". The quote and the year match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds from late August right through to January; heavy August rain may delay that. The eggs are dull white, spotted and splotched with reddish brown, and measure 12 mm by 16 mm.",
+   "key_sha256": "02e11ed9d58fc22af4dbb3c08f8737806ea2df5263bc3906af8aad83b996c67b",
+   "note": "The grounds give \"from late August […]\" and \"dull white eggs […]\". The hedge is kept and the figures match.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has it breed in September and the three months after, and calls the eggs flesh-white, thickly blotched and freckled with reddish brown.",
+   "key_sha256": "a7d7780e743a3e52e454bf08b8cdbf17d09eabf67e5463163eabf36101935c04",
+   "note": "Gould, 1865, says \"It breeds in September and the three following months\" and calls the eggs \"of flesh-white, thickly blotched and freckled with reddish brown\". The line matches this and names the right year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "group",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in a group: 2–8 birds",
+   "key_sha256": "c994e85eca41d378918415acf28806f80833d5c00fbb8b5421fb7a41140d2693",
+   "note": "The grounds say \"Groups of two […]\". The span matches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "terr",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A territory, on average: 4.4 ha",
+   "key_sha256": "f0b49396c058933add359a7c40f1a81db60d3ca057e58afa3c3933b92cba5027",
+   "note": "The grounds say \"Territories average 4.4 ha ... in woodland-heath areas\" and that size varies with vegetation and the number of males. The line drops \"in woodland-heath areas\", so it can be read as an average for all territories.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A group stays on its territory and defends it all year. It is a pair with one or more helpers that hatched there, though the main pair may not be their parents. Helpers help defend the territory and feed and rear the young.",
+   "key_sha256": "b1dcc31df2a8321dc512415ff4b776135c85fac2da4560f0f10b5d1383029e37",
+   "note": "The grounds give \"remain in their […]\" and \"assist in defending […]\". The line keeps the hedge on parentage.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair bonds for life. Yet both partners regularly mate with other birds, and over a third of the young come from such matings.",
+   "key_sha256": "dd9f29287d9d11b7b9d855720a78fc26f3afc29c23c3145a3527545ad74c0167",
+   "note": "The grounds give \"pairs bond for […]\". The line says nothing beyond these.",
+   "rests_on": [
+    "wp:Courtship/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "court1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males have several courtship displays. In the “sea horse flight”, named for its seahorse-like movements, a male flies in exaggerated waves, his neck stretched out and his head feathers raised.",
+   "key_sha256": "ce7cc940ebfbd3aa254611491f31d0ea4ff79594cc14145c6cca85044fc4caf5",
+   "note": "The grounds give \"Several courtship displays ... the 'sea horse […]\". \"Exaggerated waves\" is a plain rendering of \"exaggerated, undulating flight\".",
+   "rests_on": [
+    "wp:Courtship/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People describe its call as a gushing reel, louder and harsher than that of other fairywrens. It varies from one bird to the next.",
+   "key_sha256": "a40a8fdc7a0c1a16d0e0cc448fc4e2d48b4cd68170ff71da0484f716c6c96d1e",
+   "note": "The grounds say \"described as a […]\". The line keeps all of it.",
+   "rests_on": [
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds foraging together keep in contact with a single soft “trrt”. As an alarm they call “tsit”, and a brooding female gives a purr.",
+   "key_sha256": "3649434dd9e21405fdbe5c351887d74b20ac97c190512f8f5b114be6fe822254",
+   "note": "The grounds say \"A soft single […]\" and \"Females emit a […]\". The line matches these.",
+   "rests_on": [
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s15"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book speaks of its western coast. The Swan River settlement, which the book also names, is not drawn.",
+   "key_sha256": "d70d62c87d0bb591729c5d42fe6af4067dca0cc43b8a59208f5a5b9fbadd35bb",
+   "note": "The map grounds show \"Lives: Australia (main part)\" and \"Named in the book, not drawn: the Swan River settlement\". The line rightly says the book (Gould's Handbook, 1865) speaks only of \"the western coast of Australia\"; under the rule, filling the whole mainland for a part of it is no fault.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found over a large part of the Australian continent. The range runs from the centre-west of New South Wales and Queensland’s south-west across to the coast of Western Australia.",
+   "key_sha256": "d03f51c7920f788eebf3b6a93039013462cdde49ffb9fb67c3254bad570c6bdb",
+   "note": "The grounds say \"across much of […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly in arid and semi-arid regions, and is widely spread there.",
+   "key_sha256": "2e8147a774dd784dcff30d263752bae18085103e1538ec2af94fbc51bf95cb85",
+   "note": "\"predominantly arid and […]\" is kept as \"mainly\", and \"widely distributed in […]\" carries \"widely spread there\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlike the superb fairywren of the east, it has not adjusted well to people occupying the landscape. From some urbanised areas it has disappeared.",
+   "key_sha256": "3a5675c8f33e1afcf69f58e94137ac75c582e057c4a3bb743e92e65a80ea070b",
+   "note": "The grounds say \"has not adapted […] line keeps the contrast and the hedge \"some\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Major predators at its nests include Australian magpies, butcherbirds, the laughing kookaburra, currawongs, crows, ravens and shrike-thrushes, and also introduced mammals such as cats, black rats and red foxes.",
+   "key_sha256": "c2760c3b354389da77cd5681a9c73d5a5594cb99a10ba17a55c0f9f411830a4e",
+   "note": "Every predator in the line is in the grounds' list: magpies, butcherbirds, laughing kookaburra, currawongs, crows and ravens, shrike-thrushes, red fox, cat and black rat.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Horsfield’s bronze cuckoo, a brood parasite, commonly uses it as a host; the shining bronze cuckoo has been recorded too.",
+   "key_sha256": "f412fa158106d18dca46a054ec794450ab0ca40610231d69f2e2c68e26b13c82",
+   "note": "The grounds say \"commonly play host […] ... also recorded\". The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a male plucks petals and shows them to females. Most are purple or pink, colours that stand out against his plumage.",
+   "key_sha256": "155097f45e46d25b8011c3c892c347175bfe6872467790014ab01625c49dd39f",
+   "note": "The grounds say \"during the reproductive season ... pluck petals (in […]\". \"Most\" keeps the hedge \"predominantly\".",
+   "rests_on": [
+    "wp:Courtship/p2/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To draw a predator away from a nest with young, it may put on a “rodent-run”. Head, neck and tail lowered, wings held out and feathers fluffed, it runs fast and keeps up an alarm call.",
+   "key_sha256": "f259c8fe80650ec30e3cb8f7d04886a7c3ddd90d7988fe24e6531f81853baed9",
+   "note": "The grounds say \"may use a […]\" and describe the lowered head, neck and tail, wings held out, fluffed feathers, rapid run and continuous alarm call. The line keeps \"may\" and every detail.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2",
+    "wp:Behaviour_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia Post meant to picture this bird on a 45-cent prestamped envelope that came out on 12 August 1999. By mistake a superb fairywren was pictured instead.",
+   "key_sha256": "8cbc4f6b2ae028f4e4d4aefee23cbea327c3a27bea96f0c3709396121ef527e2",
+   "note": "The line matches \"intended to be […].\"",
+   "rests_on": [
+    "wp:Cultural_depictions/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names: splendid wren for short and, in everyday talk in Western Australia, blue wren. Like other fairywrens, though, it is no relative of the true wren.",
+   "key_sha256": "38602c64b6b8da157a245bf093a2e74ea3b23dad3a98661c479cd566c1ea6484",
+   "note": "The grounds say \"also known simply […]\" and \"unrelated to the […]\"; the line only uses plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy_and_systematics/p2/s5"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Banded Superb Warbler”, and gives two names used by Aboriginal people: Djur-jeel-ya in the lowland, and Jeer-jal in the mountain districts of Western Australia.",
+   "key_sha256": "4f02d146f3074142bcfb0b3417559d835d600f07a6b9f526d5676e15b93a6259",
+   "note": "Gould's 1865 Handbook heads the species \"Banded Superb Warbler\" and gives \"Djur-jeel-ya of the Aborigines of the lowland, and Jeer-jal of the Aborigines of the mountain districts of Western Australia\". The line keeps the source's wording and its scope, and the book and year are right.",
+   "rests_on": [
+    "H:s",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two French naturalists, Quoy and Gaimard, described it in 1830 as Saxicola splendens.",
+   "key_sha256": "d407d3cc1bea5a2a082a1e6ff4423a1fbf69f16fadae2013b8e0db0463428209",
+   "note": "The grounds say \"described as Saxicola […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three years on, John Gould named it Malurus pectoralis, the banded superb-warbler. His genus was right, but the earlier species name took priority.",
+   "key_sha256": "55272e9cfe173e3f029c5a2ccd4849960c4a710bf5beeb8d48d3ac8085c8a11e",
+   "note": "The grounds say \"Three years later […]\" and \"correctly placed it […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Four subspecies are accepted today. Three were once counted as separate species, and recent genetic evidence suggests that was right after all.",
+   "key_sha256": "257a5f911a10ada0d6edfb5eb0b7eb735f0159bf6b906a6acb08678e43035c81",
+   "note": "The grounds say \"Four subspecies are […]\". The line keeps the hedge \"suggests\".",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s4"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Splendid fairywren”, the revision of 12 October 2026: no sentence, list or caption gives one. Wikidata, item Q850528, as it stood on 14 November 2026: no mass. Gould, 1865, vol. 1, pp. 323–324, in the passages held for this page: none.",
+   "key_sha256": "0c1481e714b26d7593a11bf022ccd1ed696508af5873d7bdad2b1d4a69bbaa1b",
+   "note": "No sentence, list, caption or box row of the article gives a weight; the eggs get only dimensions. Wikidata has no P2067 statement, and the book passages give no weight."
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Splendid fairywren”, the revision of 12 October 2026: no sentence, list or caption gives one. Wikidata, item Q850528, as it stood on 14 November 2026: no wingspan. Gould, 1865, vol. 1, pp. 323–324, in the passages held for this page: no measure of the bird.",
+   "key_sha256": "3fb4cf153f92c81b33ba81e72125879f42f5828e87093c2added3bf64d0c294e",
+   "note": "The article gives only a length (14 cm) and egg dimensions; Wikidata has no P2050 statement. The book passages measure only the eggs and the nest, not the bird."
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three words are Wikipedia’s.",
+   "key_sha256": "a484f68e2f0d07726fb67b9160f9fd9e7d548870804f7f9490d7dc82ff7cb1a1",
+   "note": "The picture under \"insects\" is a beetle, held as a stand-in. \"Insects\", \"ants\" and \"seeds\" all stand in Wikipedia's sentences (\"mainly eats insects ... with seeds\"; \"arthropods such as ants\").",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:Feeding/p1/s1",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs. After hatching, the whole group feeds the young until they are fledged.",
+   "key_sha256": "6d88d2dd029985f4d90c3f22a97dd7aac67c1fe8024047ea3004e2455793f04b",
+   "note": "The grounds say \"The female incubates […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Swan River settlement”, and the map does not draw it: a settlement, named for a river; no area of the map’s set has that name.",
+   "key_sha256": "5944a6e12ef9a3fab9567e3d2a1d9e254b57321de9f5629067cb3979960351c2",
+   "note": "The book names \"the Swan River settlement\". That is a settlement named for a river, not an area of the map's set, so leaving it undrawn is right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865, for one name: Australia. It shows the whole mainland, more land than the first line below gives the bird.",
+   "key_sha256": "1e191aeee8d9ded00d6a92fa0eeaa71053c60320851911cdaa632183802c73a1",
+   "note": "The map is filled from Gould's 1865 book for \"Australia\", and it shows Australia (main part). That is more than \"much of the […]\" in the Wikipedia line, so the note is right to say so.",
+   "rests_on": [
+    "habitat2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “an inhabitant of the western coast of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6ce368dc824272641858a01da5f68af3ef0472c20531fd1d3d08a8203bc7c0b5",
+   "note": "The book's words \"is an inhabitant of the western coast of Australia\" name Australia and say the bird is found there, which carries \"Lives\". The book means only the western coast, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shining blue",
+   "key_sha256": "38fad715894240a2b3955db1d9908054de5165eff442af6ce2021d2ce65f27fb",
+   "note": "The grounds carry the title: \"bright blue\", \"shining metallic lustre\", splendens meaning \"shining\", and \"highly iridescent\" blue plumage.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "habitat2",
+    "wp:Taxonomy_and_systematics/p2/s4",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b5b9a7d8913393d3efb8d3399966cd8b9329074e36b295fd8bc5cb8a69fdf8d8",
+   "note": "The part gives the 14 cm length and describes the plumage of males and females and the moults, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "fa388ab0bee59f667f1cc0f3227c5b18f83c78b33ada6e68db8bef1834c5cdaf",
+   "note": "The quotation \"generally four in number\" comes from Gould's Handbook to the Birds of Australia, 1865, so \"An 1865 book\" is right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In areas of woodland-heath.",
+   "key_sha256": "a503c7bd8807626672131edbb742c2e39974896296c24709203ab938ffb2b47a",
+   "note": "The source says \"Territories average 4.4 […]\", so the line matches the figure.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a01e1abbc41a3195dd9ca63d33f31642ca42b65c815afc2089b07321a87fe601",
+   "note": "The part covers groups, territory, helpers, mating, courtship displays and calls, which are all behaviour and voice as the grounds give them.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s6",
+    "wp:Courtship/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s5",
+    "wp:Courtship/p1/s1",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s15"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "terr",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "A woodland-heath territory, on average: 4.4 ha",
+   "key_sha256": "524f9e58e43d90def53e7a6d26524fcbedd52383e27d5b7be77e9950bb189e47",
+   "note": "The grounds say \"Territories average 4.4 […]\". The line keeps the figure, the unit, the averaging and the habitat, and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Fairywren pairs bond for life, yet they regularly mate with other birds. In this species each partner mates with others, and over a third of the young come from such matings.",
+   "key_sha256": "def2f42da085be9e4c3bc22c4a141fd613d8237b6ff342c58187f2b302b7f7b3",
+   "note": "The grounds say \"pairs bond for […]\". They also say \"Over a third […]\", which the line follows without adding anything.",
+   "rests_on": [
+    "wp:Courtship/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Malurus splendens",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "641",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "82ca66c479f279872cd978eafba8cb8800683ee3b9543571b089d62a467d400f",
+   "note": "Under the title stand territory, group make-up, helpers, mating, courtship displays and calls (\"gushing reel\", \"trrt\", \"tsit\", purr). All of these are behaviour or voice, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s6",
+    "wp:Courtship/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s5",
+    "wp:Courtship/p1/s1",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s15"
+   ]
+  }
+ ]
+}

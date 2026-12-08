@@ -1,0 +1,692 @@
+{
+ "bird": "Crotophaga ani",
+ "slug": "smooth-billed-ani",
+ "name": "Smooth-Billed Ani",
+ "sources": {
+  "wikipedia": "Smooth-billed_ani",
+  "wikidata": "Q256046"
+ },
+ "why": [
+  "The lead is the nest that several pairs build and use together: the article’s section on breeding tells it, the 1903 book tells it of this ani by name, and the game card’s own line is about it. A child can repeat it in one breath.",
+  "The article is short, so the page is short. Where it gives numbers they are drawn: the weights of male and female against Wikidata’s weight at birth, and the eggs of one female against the eggs found in one nest. The map is the 1903 book’s, with one place from a sentence of the article; the page has no picture, because the packet names no figure of the book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The shared nest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Several pairs of smooth-billed anis build one nest together. A number of females then lay their eggs in it.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The ani belongs to the cuckoo family.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "After the laying the females share the work: the sitting on the eggs, and the feeding.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book tells it of this ani at least: several birds unite, “a sort of colony of Communists”, to build a large nest that they use in common.",
+      "on": [
+       "g_nest"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "35",
+        "unit": "cm",
+        "as": "approximately 35 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "len-book",
+          "number": "length"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, a male",
+       "stat": {
+        "id": "wm",
+        "fig": "115",
+        "unit": "g",
+        "as": "around 115 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy, a female",
+       "stat": {
+        "id": "wf",
+        "fig": "95",
+        "unit": "g",
+        "as": "around 95 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "wm",
+        "label": "A male"
+       },
+       {
+        "of": "wf",
+        "label": "A female",
+        "other": true
+       },
+       {
+        "label": "At birth, by Wikidata",
+        "stat": {
+         "id": "hatch",
+         "wd": "P2067:1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cmp1",
+      "say": "Middle-sized among its relatives: the greater ani is bigger, and the groove-billed ani, on average, smaller.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "tail1",
+      "say": "By a 1903 book’s measures, the tail makes up more than half of the bird’s whole length.",
+      "on": [
+       "size"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is mostly glossy black. Its tail is long, its black bill is deep and ridged, and the iris of its eye is brown.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book sees violet and steel-blue reflections in the black, and describes the bill as smooth or with a few wrinkles across it.",
+      "on": [
+       "look",
+       "bill"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open country, in half-open country and on farmed land.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is a common bird and easy to see, and the clearing of forests has helped it greatly.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "large insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “large insects”. The words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Termites, big insects and other invertebrates are its food. It even eats frogs and lizards, fruit, and other birds’ eggs and hatchlings.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Usually it is on the ground when it feeds.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, laid by one female",
+       "stat": {
+        "id": "clutch",
+        "fig": "7",
+        "unit": "eggs",
+        "as": "up to seven eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13–15",
+        "unit": "days",
+        "as": "13–15 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "clutch",
+        "label": "Eggs of one female"
+       },
+       {
+        "label": "Eggs found in one nest",
+        "other": true,
+        "stat": {
+         "id": "nest29",
+         "fig": "29",
+         "unit": "eggs",
+         "as": "up to 29 eggs",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "Seldom do more than ten of a nest’s eggs hatch."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Up in a tree, usually 2 to 6 metres high, sits the nest: a deep cup of twigs with leaves for a lining.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "fledge1",
+      "say": "Once the eggs have hatched, the young need another 10 days until they fledge.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are blue and chalky.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book finds this ani’s eggs very variable in size and shape. Of the anis as a group it says the eggs are greenish-blue under a white chalky layer, which rubs off easily while they are fresh.",
+      "on": [
+       "eggs",
+       "g_eggs"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It flies weakly and wobbles in the air, but it is a good runner.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A 1903 book calls the anis terrestrial: birds of the ground.",
+      "on": [
+       "g_ground"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "greg1",
+      "say": "A very gregarious bird: it works side by side with others of its kind.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "One of its calls is a whine, written “ooo-leeek”.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-FL",
+       "US-LA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Florida and Louisiana",
+       "to": "Florida and Louisiana"
+      }
+     },
+     {
+      "area": "sub-caribbean",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "West Indies",
+       "to": "West Indies"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "Tropical America",
+       "to": "Tropical America"
+      },
+      "why": "a part of the Americas told by its climate, not by the name of a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "accidental near Philadelphia",
+       "to": "accidental near Philadelphia"
+      },
+      "why": "the book has the bird there only by accident, as a straggler; and Philadelphia is a city, which no area of the map’s set is named for"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Florida and Louisiana are filled whole. For the book’s “West Indies” the map fills the islands of the Caribbean. The book’s “Tropical America” is not drawn, and neither is Philadelphia, where the book calls the bird accidental.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-ECG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Galápagos"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Florida, Louisiana and the islands of the Caribbean are filled from a book of 1903; the Galápagos Islands are added for a sentence of Wikipedia’s. Central America is not filled: the first line below names only parts of it. South America is left plain as well: that line names Ecuador, Brazil, Argentina and Chile only as the southern ends of the range, and the book’s “Tropical America” is the name of no area of the map.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a resident: it stays all year and breeds. Southwards its range reaches western Ecuador, Brazil, the north of Argentina and the south of Chile; in the north it takes in parts of Central America, the Caribbean and the south of Florida.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book gives its home as tropical America, the West Indies, Florida and Louisiana.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Around the 1960s it was introduced to the Galápagos. Across those islands it may be affecting the native species, also the ones that live nowhere else.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In South Florida the birds were recorded to be getting fewer while the state put off its decision on protecting them.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A season may see as many as three broods, and the young from the earlier ones help feed the chicks that come after.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Now and then it picks ticks and other parasites off grazing animals.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "In 1756 Patrick Browne wrote that these anis live chiefly on small vermin such as ticks, and may often be seen hopping about the oxen and cows in the fields.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book notes the bird as “accidental near Philadelphia”: a stray there.",
+      "on": [
+       "range"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Georg Marcgrave, a naturalist from Germany, described and drew the bird in 1648. “Ani” was his name for it; where the word came from he did not say.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The word is probably Tupi: Anim, “social bird”.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1756 Patrick Browne, a physician from Ireland, called the bird Crotophaga. He made the name of two Ancient Greek parts: krotōn, “tick”, and -phagos, “-eating”.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book gives kroton as “a bug”.",
+      "on": [
+       "H:g"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus took the bird into the tenth edition of his Systema Naturae, in 1758, and coined its two-part name, Crotophaga ani.",
+      "on": [
+       "wp:Taxonomy/p1/s7",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book also has the names Black Witch, Tick-bird and Savanna Blackbird, and calls Ani “the Brazilian name”.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Folklore in Venezuela knows it as “el pijul”.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Jamaica is the bird’s type locality.",
+   "on": [
+    "wp:Taxonomy/p1/s9"
+   ],
+   "why": "a term of naming that a child of ten does not know, and the page cannot explain it from its sources"
+  },
+  {
+   "say": "No subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s10"
+   ],
+   "why": "needs “subspecies” explained; not worth a child’s while"
+  },
+  {
+   "say": "A 1903 book says of the anis: nest in trees and bushes.",
+   "on": [
+    "g_ground"
+   ],
+   "why": "said of the genus; the article gives the height of this bird’s nest in a tree"
+  },
+  {
+   "say": "A 1903 book calls the eggs of the anis indefinitely numerous.",
+   "on": [
+    "g_eggs"
+   ],
+   "why": "said of the genus, and the article’s two figures say how many"
+  },
+  {
+   "say": "A 1903 book gives the size of an egg as about 1.35 by 1.00.",
+   "on": [
+    "eggs"
+   ],
+   "why": "the passage held names no unit beside the figures"
+  },
+  {
+   "say": "A 1903 book gives the wing as 6.00 and the tarsus as 1.50.",
+   "on": [
+    "size"
+   ],
+   "why": "bare figures of a skin; the tail against the length is the one a child can picture"
+  },
+  {
+   "say": "A 1903 book says of the anis that the feathers of head and neck are long and lance-shaped with scale-like edges, and that the face is naked.",
+   "on": [
+    "g_look"
+   ],
+   "why": "said of the genus, in a describer’s terms; the look has two lines already"
+  },
+  {
+   "say": "A 1903 book finds bronze borders on the feathers of head and neck, and the black duller below.",
+   "on": [
+    "look"
+   ],
+   "why": "feather detail; the line under the look keeps the reflections and the bill"
+  },
+  {
+   "say": "A 1903 book says the upper edge of the bill is regularly curved.",
+   "on": [
+    "bill"
+   ],
+   "why": "needs “culmen” explained; the line keeps what the name speaks of, the smooth bill"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Smooth-billed ani”, the revision of 25 November 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q256046, revision 2569074809: no wingspan. Coues, 1903, p. 604, in the passages held for this page: the only measure of a wing is “wing 6.00”; no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia has about 35 cm, the 1903 book 13.00–15.00 inches, which is 33.0–38.1 cm. They agree; Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The weight: Wikipedia gives a male and a female figure. Wikidata has an adult weight of 97 g with no sex named; it lies between the two and is not shown. Wikidata’s other mass, 13.2 g, is marked “birth weight” and stands on the ruler under that name; for a bird that is the weight at hatching, but the row keeps Wikidata’s word.",
+  "The bill: the article calls it deep and ridged, the 1903 book smooth or with a few wrinkles across. The two are shown one under the other, each as its source’s; the page does not say which is meant by the bird’s English name.",
+  "The clutch: no source gives a clutch by that word. The article says how many eggs each female can lay (up to seven), and that stands under the name of the figure, which adds that the eggs are one female’s: under the bare name a second reader took the figure for the eggs of a whole nest. Wikidata’s “litter size” is 2.9, a number with a fraction, and is not shown. The 1903 book says only that the eggs of the anis are indefinitely numerous.",
+  "Days on the eggs: Wikipedia’s 13–15 stands. Wikidata’s 14 days rests on a work this site links and never copies, and is not shown.",
+  "The eggs’ colour: the article says chalky blue, the 1903 book (of the genus) greenish-blue under a white chalky layer. Both are shown.",
+  "The nest: the game card prints “platform”, the article describes a deep cup. The card’s word is named as the card’s.",
+  "Greek: the article gives the first half of Crotophaga as “tick”, the 1903 book as “a bug”. Both are shown.",
+  "The range: the article runs it south to four lands, and the far end it names in Chile is the south; the page says what the article says. Louisiana is in the 1903 book alone.",
+  "The map, the book: Florida and Louisiana are filled for the book’s words, and the set’s Caribbean for “West Indies”, taken as the older name of the same islands. “Tropical America” names no area and is not drawn, so the book puts nothing on the map’s South America.",
+  "The map, the article: the Galápagos Islands are filled by the clause “named”: the bird was brought in there, and the sentence speaks of it across the whole island group today; the second reader passed the fill. Central America is not filled. A first form filled the seven lands from Belize to Panama by the clause “part”; the second reader doubted it in round 601, since the sentence does not say which of the seven hold a part of the range. The set’s own area of that name was not tried in its place: it holds Mexico, which the sentence does not name. Ecuador, Brazil, Argentina and Chile are named as the southern ends of the range and would stand apart from the other fills, with Colombia and more between; by the rule they are not filled. The line under the map says all this, so the map shows the bird’s north and the Galápagos and none of its South American range.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Food pictures: only the beetle under “large insects” is shown, a pair a reader has held before. Termites, the food named first, have no picture in the build, and are said in a line.",
+  "Browne’s words of 1756 stand in the article as a quotation; the fun fact tells them in the page’s own words and keeps his “may”."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

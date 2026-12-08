@@ -1,0 +1,910 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Fulica atra",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The coot is mostly black. What stands out is the white of its bill and of the shield on the front of its head.",
+   "key_sha256": "3d06b268191d142ff5dd04ae0e4e5d1e136b98ffd2f031b1479556bbbe7b3ea1",
+   "note": "\"largely black except […]\" carries \"mostly black\" with a white bill and shield on the front of the head.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The white bill and shield are behind the saying “bald as a coot”. People were already using it in 1430.",
+   "key_sha256": "b6d792c2b8dc98aa4581e21bc256ecc039101381b82cdd6924b61f0e9573b4e4",
+   "note": "\"which gives rise […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "An 1899 book says the naked, pure white patch on the forehead gave the bird the name Bald Coot. It calls the beak pale flesh-coloured.",
+   "key_sha256": "75f379ecb1604911345c771b3aa3e8fc1b20f9a5e601d23dde6fb1617a489dc8",
+   "note": "The 1899 Saunders manual says \"the naked patch on the forehead pure white—whence the name Bald 'Coot'\" and \"the beak of a pale flesh-colour\". It says this of the adult, which the line leaves out without changing the sense.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A young coot is paler than a grown one, with a whitish breast and no shield yet. The white shield is complete only at about one year.",
+   "key_sha256": "7002ed4b378f317fa6763184616412de4d41275210a56f833c3c80effe34a47d",
+   "note": "\"The juvenile is […]\": the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "len",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "How long: 36–38 cm",
+   "key_sha256": "18cdcc98be1c5b4e01a83f653b5ce01a1a95abc2efbd91edb518b69203f59985",
+   "note": "\"36–38 cm […]\" matches the number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "span",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Wings spread: 70–80 cm",
+   "key_sha256": "1e0b5117ec7bbf22a9cbb5a1cf175bb621c929b4387812091fdfa32bb592fc19",
+   "note": "\"a wing-span […]\" is the wingspan, as the label says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "A male’s weight: about 890 g",
+   "key_sha256": "9100f0377b8a19bd0a1dd5acd4189b16b17cf01084ba8f91a539258e1d3619c5",
+   "note": "\"males weigh around […]\": \"about\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "A female’s weight, roughly: 750 g",
+   "key_sha256": "c28b4b8c5bf7cf07a01cd1fe869509fd8d18ff279c923e8e210203e1f5fdef7d",
+   "note": "\"females 750 g\" falls under the same \"around\" of the sentence, so \"roughly\" is fitting.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "look1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Head glossy black, body slaty black. Male and female look alike.",
+   "key_sha256": "c1bec4d76a41845f3e0251eaf5e9836c065c98bd2ee4a8109c64174da5f9564d",
+   "note": "\"a slaty-black […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "An 1899 book adds a crimson iris in the eye, a narrow white bar across the wing, and dark green legs and toes.",
+   "key_sha256": "5b43884765edf7521659de450799abebb44ae5de468aeff0f4879e45ac26c65e",
+   "note": "The 1899 book has \"irides crimson\", \"a narrow white bar across the wing\" and \"legs, toes and webs dark green\"; leaving out the webs is no fault.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It breeds on lakes and ponds of fresh water.",
+   "key_sha256": "95320c0c9f069aa2e7fb94744a7861f161545bfed840792caa3fc77f67ffdfa1",
+   "note": "Grounds: \"breeds ... on freshwater lakes […]\". The line leaves out \"much of the […]\", which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Like the common moorhen, a relative, it has taken well to life in towns. It often turns up in a park or a garden where there is water.",
+   "key_sha256": "90e23e80207a13687c8e6d6ca7795ef9e533542929c1a72c80bccc7f1fbd7441",
+   "note": "Grounds: \"like its relative […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Most of its relatives, the rails, hide far more than the coot does. It can be seen out on open water, swimming, or walking over grassland beside the water.",
+   "key_sha256": "e647288e558ecdb2f9f9b6fac79aab1fd23310e42bac17f5954ad68d02e8eb69",
+   "note": "Grounds: \"much less secretive […]\". The line keeps \"most\" and \"can be seen\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "food1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The coot eats animals and plants alike. It takes many kinds of small live prey, and even eggs laid by other water birds; it also eats algae, plants, fruit and seeds.",
+   "key_sha256": "67149c1ec96debecb267b691571a43b99916256e5964bfeb4657ca00631a0239",
+   "note": "Grounds: \"an omnivore, and […]\". \"Many kinds\" is a fair plain rendering of \"a variety\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "food2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "An 1899 book lists water insects, worms, slugs and weeds, with other plant matter.",
+   "key_sha256": "1ec9bd7fa1f02b12013658585ca3792875c63414258accf71041c66b3003dfe7",
+   "note": "Grounds: Saunders, An Illustrated Manual of British Birds, 1899: \"aquatic insects, worms, slugs, weeds and other vegetable substances\". The source is a book and the year 1899 is right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "food3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It feeds in many ways. It grazes in the water or on land; afloat, it may tip up like a mallard, or dive for its food.",
+   "key_sha256": "c2b8d5b96584fa5d718ba3e3ba502203ae8bc7e9d76640ee1e3ad6fb55b5ebae",
+   "note": "Grounds: \"considerable variation in […]\" and \"In the water […]\". The line keeps \"may\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "The eggs hatch after: 21–24 days",
+   "key_sha256": "dcbc1c5b902ae8993f5267cf112bfcd1918e47db57c21d40630f4b132597f4ec",
+   "note": "Grounds: \"hatch asynchronously after […]\". The span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "feed",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "The young feed themselves at: about 30 days",
+   "key_sha256": "52913e8834e25dc892c3c376d6c63fa691d3290acbc94f95e80e830e0e140eae",
+   "note": "Grounds: \"can feed themselves […]\". \"About\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Breeding/p1/s18"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "The young fledge at: 55–60 days",
+   "key_sha256": "7712d8ad3f1adc2857d5c52db5d9a57b101c4fc3f005e4777187f3813c85b29b",
+   "note": "Grounds: \"fledge at 55 […]\". The span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s18"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A coot’s nest is bulky and shaped like a neat bowl. It either floats, or rests on a stump or log, low or just under water, where the water is shallow.",
+   "key_sha256": "dfac4f34467712873e3157287bc59126808f1f309bc4e0266931ba6c7d6e86a6",
+   "note": "Grounds: \"bulky structure that […]\". Dropping \"large\" is an allowed omission.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The eggs are buff, smooth and a little glossy, with speckles of black or dark brown. One is laid each day, and both parents sit on them.",
+   "key_sha256": "5d2875edde997d6a488d143390cb2fd665f3da619d16805d6d9e5de258131e68",
+   "note": "The grounds say \"smooth and slightly […]\", \"laid at daily intervals\" and \"incubated by both sexes\". The line leaves out the clutch size, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Chicks hatch in black down, tipped orange-red on the head’s sides, the nape and the throat. A chick has a bright red shield, and its red bill has a white tip.",
+   "key_sha256": "7e0ba665dcd1e974601c8f5ab8059f7eea43b1d17d626cf91a6842ad6df11c7f",
+   "note": "The grounds say \"covered with a […]\", the tips on the \"sides […]\" are \"orange-red\", and \"The shield is […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s10",
+    "wp:Breeding/p1/s12",
+    "wp:Breeding/p1/s14"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Coots are aggressive. When breeding they defend a territory strongly, mother and father alike. A fighting coot charges its opponent and strikes at it with its long legs.",
+   "key_sha256": "703feeefa7101025c02ff5ac81b4e8fc1bc7b6db6250e2d47b196865d5b1783f",
+   "note": "The grounds say \"aggressive species, and […]\", and it attacks \"by charging […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Flying is not what a coot likes. To get into the air it runs over the water, splashing a great deal.",
+   "key_sha256": "d5a111a2d56426aa8db5c7bd1d54f92c79467a892212c0d0f2590fad817db636",
+   "note": "The grounds say \"reluctant to fly […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls its flight weak, yet says a migrating coot can travel surprisingly far, usually by night. An 1899 book calls the flight powerful once the bird is fairly on the wing.",
+   "key_sha256": "70808e85b026fe3accebb9d05e01b77c47028163c1ffa2573e30bf9652007283",
+   "note": "Wikipedia says \"weak flight\" and \"on migration, usually […]\". Saunders' 1899 Manual says \"powerful when fairly on the wing\"; the year and kind of source match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It bobs its head while swimming. Its dives are short, and each starts with a little jump.",
+   "key_sha256": "c4dcf957ba2c9b4f6b53827179844d036edf8db9f8f794cdad99e380f9f1f985",
+   "note": "The grounds say \"bobs its head […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The coot is noisy. Its many calls crackle, explode or sound like a trumpet, and it often calls at night.",
+   "key_sha256": "c38efe7b42cae20cfdda40866b5684f058b8a0125d2695047fc6d541044d9f98",
+   "note": "The grounds say \"noisy bird with […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "which",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Europe is filled for Wikipedia’s word, not for the book’s: the book has the bird generally distributed over Europe, but only wandering to Iceland and only a visitor to the Faroes. The book’s British Islands, where it calls the bird resident as a rule, are not marked by themselves; nor are Sind and Burma, its winter places in Asia.",
+   "key_sha256": "f8826cba84262cd0337a458937d1b71dcee0ac868b1785a5efa4a1979d144e16",
+   "note": "The legend fills Europe under \"Lives\" with Wikipedia's words, and the book says \"generally distributed over Europe\", \"wanders to the south-west of Iceland\" and \"tolerably regular visitor to the Færoes\". The British Islands (\"As a rule it is resident\") and Sind and Burma (\"in the cold season\") stand nowhere on the map's list.",
+   "rests_on": [
+    "range4",
+    "range3",
+    "habitat1",
+    "range1",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Coots live in Europe and Asia, in Australia, and in parts of North Africa. Not long ago they spread to New Zealand as well.",
+   "key_sha256": "b08eaf44f7616a1d12ac08a503e7ef86231e8003d6746b9f09202527a750f351",
+   "note": "The grounds say \"found in Europe […]\" and \"recently expanded its […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Coots stay all year where the weather is milder. From much of Asia, though, they move away in winter, when the water freezes: further to the south and the west.",
+   "key_sha256": "cf7b7abf63417911a1f7e707aaac3d3f611a43c42c5000116117ac16b72b0bfc",
+   "note": "The grounds say \"resident in the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "An 1899 book calls it resident in the British Islands as a rule: it stays the winter even in the Hebrides and Orkneys, but is chiefly a summer visitor to the Shetlands.",
+   "key_sha256": "7a5d0db3e2fe4d040b7b96b0689cbe2b0d72f1ae8278fe4270eb6f63859be241",
+   "note": "Matches \"As a rule it is resident, remaining throughout the winter even in the Hebrides and Orkneys; though chiefly a summer-visitor to the Shetlands\" (Saunders, 1899). The hedges \"as a rule\" and \"chiefly\" are kept.",
+   "rests_on": [
+    "habitat1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "In North America the coot is known as a vagrant, a stray.",
+   "key_sha256": "a186665cf1d14ae9738fed7616609b55bd50423b0d5ab8acbe00a3e20214c328",
+   "note": "Matches \"It is known […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "An 1899 book has it only wandering to the south-west of Iceland, and knew of a single coot that had reached Greenland.",
+   "key_sha256": "3144cf46d3178f57221c110d66613de48c40432a0109fd90ed1d6926f9312afc",
+   "note": "The book says only that it \"wanders to the south-west of Iceland\". The line's \"only\" is not in the grounds and could be read as limiting it to that part of Iceland. \"A solitary example has even reached Greenland\" carries the single coot.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "con1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "An agreement called AEWA is meant to conserve the migratory waterbirds of Africa and Eurasia. The coot is among the species it applies to.",
+   "key_sha256": "999a340de914204e3d4a7303a160dcfdf70ded393fddf4e6574ab1030562daf0",
+   "note": "The agreement's name, \"Agreement on the […])\", carries its aim. \"one of the […] ... applies\" carries the coot being among them.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "An 1899 book says some coot nests are so firm that a man can sit on one, up to his knees in water, and it will bear his weight.",
+   "key_sha256": "b3b8bd8a836d40b2f0d41b8db23fb2fb207380f206e05d02e50be74e85f7a010",
+   "note": "Matches \"some of them being so firm as to support the weight of a man seated when up to the knees in water\" (Saunders, 1899). The hedge \"some\" is kept.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "An 1899 book says coots in a large winter flock protect themselves from birds of prey by throwing up water with their feet.",
+   "key_sha256": "b9d49261b079faca62248897d2f47475eb4bb479c5874f88ec1033a4d25344dc",
+   "note": "Matches \"In winter, when Coots are in large flocks, they protect themselves against birds of prey by throwing up water with their feet\" (1899).",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It adds that coots are so wary that waterfowl seek their company: by day, when many of those are asleep, the coots give the alarm.",
+   "key_sha256": "362e8de13f1f749c1a9098ca4b130889baf7790592733165f314ad9d7acb1b5a",
+   "note": "Matches \"remarkably wary, for which reason their company is much sought by water-fowl, as they give the alarm by day, when many of the latter are asleep.\"",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A coot’s eggs do not always end up in its own nest: some are laid in the nest of another coot.",
+   "key_sha256": "dd15d811c616f58e5eaeebc1e9a2131c8fa3129c81b5f949969503b76a6e1d1a",
+   "note": "Rests on \"Coots will also […]\". The line leaves the conditions to the next line, which is not a fault.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "They do so when their surroundings or the state of their body limit how well they can breed, or to make their breeding life longer.",
+   "key_sha256": "c1c07dea35b7d9dd224322c1330a39212835bc8e7a27e70c08e013c9ec345a6f",
+   "note": "A plain rewording of \"when their environment […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It is also called the common coot or the Australian coot. It belongs to the family of the rails and crakes.",
+   "key_sha256": "740a3102cfadb829dcc55e81583ea98d348961a86280a2c7251af12267da89fe",
+   "note": "Matches \"also known as […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The scientific name, Fulica atra, is Latin. “Atra” is black and “Fulica” is coot. Carl Linnaeus, a naturalist from Sweden, described the bird in 1758 under this name, which it still has.",
+   "key_sha256": "1bd05de8f54f4df3ed13e890fc9a0433f79616ce49951959ba28bcddc17015e9",
+   "note": "The grounds say Fulica means 'coot […]'. They also say the Swedish naturalist […] described the bird in 1758 under its current […].",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, an 1899 book’s word. “Seeds” is Wikipedia’s word.",
+   "key_sha256": "9050d7c412ca6a74b5286f207ee56802f62b9ed7cb6dc85c81edc90dfc388605",
+   "note": "Saunders' 1899 Manual has 'aquatic insects' and the Wikipedia sentence has 'seeds'. The beetle picture is judged a stand-in, so 'stands for' is fair.",
+   "rests_on": [
+    "food1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “wanders to the south-west of Iceland, while a solitary example has even reached Greenland”, and the map does not draw it: the book tells only of stragglers there: birds that wander, and one single bird.",
+   "key_sha256": "88692a4e173372b602979aeaf220662f1dced68955da9d2ca9228fe8916875d3",
+   "note": "The book has 'wanders to the south-west of Iceland' and 'a solitary example has even reached Greenland'. Both are wanderers or a single bird, so they are stragglers and not filled.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “the waters of North Africa”, and the map does not draw it: a part of a continent told by a direction, not the name of one land.",
+   "key_sha256": "98d6e835215aa2f9c204f896277c78d8f3cf3ac4eb9ab9fa0aac6d4471989f1d",
+   "note": "'the waters of North Africa' names a part of a continent by direction, not one land of the map.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “Eastward it can be traced across temperate Asia to China and Japan, and it nests, sparingly, as far south as Kashmir and the plains of Northern India”, and the map does not draw it: a direction with the ends of the range (“eastward … to”, “as far south as”), across a part of a continent.",
+   "key_sha256": "a5b8f3c1134babf6c66e83e454c5b8e8b4878d794d01f4fcbceb19d81b103a86",
+   "note": "The quoted words are given as a direction and the ends of the range: 'Eastward it can be traced … to China and Japan' and 'as far south as Kashmir and the plains of Northern India'.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "The book names “the lakes of Sind”, and the map does not draw it: the book names the lakes of one province, not a land.",
+   "key_sha256": "ae47e97bfe5629cfa5fb2418cb23998d3a18d3f7390c926b465164ea413991cc",
+   "note": "The book says only 'the lakes of Sind'. Nothing in the grounds calls Sind a province, so the note's 'one province' goes beyond them.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “extends to Java”, and the map does not draw it: the book gives it as the end of the range (“extends to”).",
+   "key_sha256": "22fa422840b58950dc6eecebeb43d077c36baa06b884a2c35f3dc8e2bdbd72e4",
+   "note": "'The range of this species extends to Java' gives Java as the end of the range.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "Europe, Asia, Australia and New Zealand are filled for a sentence of Wikipedia’s; the winter lands are from a book of 1899. The first line below also names parts of North Africa: no land is filled for those words, and Egypt is filled as a winter land of the book’s. North America, where the bird is a vagrant, is left plain.",
+   "key_sha256": "a7eeb3ecff7c191d50293d5668c2963972614a529f817f0fef27144b46ea6af4",
+   "note": "The map's rule text lists Lives: Europe, Asia, New Zealand, Australia (from the Wikipedia sentence) and Winters: Azores, Madeira, Canary Islands, Egypt (from the 1899 book). 'parts of North Africa' and 'the waters of North Africa' are not drawn. 'occur as a […]' fits North America left plain.",
+   "rests_on": [
+    "range5",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Azores” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter, however, our bird visits the Azores, Madeira, and the Canaries, swarms upon the waters of North Africa and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0efe7bfb6ac089500709a8582d47f9f2bdd45ec02f20f11eb38269f0a5f3ac79",
+   "note": "'in winter, however, our bird visits the Azores' names the area and says the bird is there in winter, which matches 'Winters'.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter, however, our bird visits the Azores, Madeira, and the Canaries, swarms upon the waters of North Africa and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d7017ded04f016ab86168ea02bc2b7d2e2352189ea2ea113f8ae1b84f3943bcf",
+   "note": "'in winter, however, our bird visits … Madeira' names the area and says the bird is there in winter, which matches 'Winters'.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter, however, our bird visits the Azores, Madeira, and the Canaries, swarms upon the waters of North Africa and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b46fa1b9104f4c98c51ac6047090769a4b78f3a04c913a42bcf895910f819f55",
+   "note": "The book says \"in winter, however, our bird visits ... the Canaries\". That names the Canary Islands by a shorter name and says the bird is there in winter, which fits \"Winters\".",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter, however, our bird visits the Azores, Madeira, and the Canaries, swarms upon the waters of North Africa and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6a1881385b16779fbd8ed6134b3a653f90613b6d4137ae5307637c5d6fa41ce5",
+   "note": "The book says that in winter the bird \"swarms upon the waters of North Africa and Egypt\". That names Egypt as a place where it spends the winter. The book likely means only part of Egypt, which is no fault under the rule.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the areas “Europe” and “Asia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Europe, Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e3c56661b9ed0421bebcf3cd0ff022354a41ebe8a1b65bdb0846d653d4f006e6",
+   "note": "\"It is found […], ...\" names both lands as places where the bird lives, with no hedge on them. The hedge \"parts of\" applies only to North Africa.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the areas “New Zealand” and “Australia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Australia, New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a4ca04c8d76cbfc379df7f630a81555c63972b65b1007d00f116fc982ec69552",
+   "note": "\"It is found in ... Australia, New Zealand\" names both lands as places where the bird lives, without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Bald as a coot",
+   "key_sha256": "f456974f9658537f3381a23fb22a00878259fade4e66a7405beccbcb2252ab3c",
+   "note": "The grounds say the white bill […]\". The 1899 book adds \"whence the name Bald 'Coot'\", so the title fits the part it heads.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s2",
+    "look1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "4670b2947b5d9d59fc1b2de9f6159a92e192a3c39885b30e1fb6e7238354f595",
+   "note": "\"36–38 cm […]\" is the bird's length, so the row name is right.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c9d0e78db42bf79feb1e63c0ba73fcff9f82ff5b63f45434e250343a27e7e0f4",
+   "note": "\"wing-span of […]\" is the spread wings, so the row name is right.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "dd7ef14435264dcad348665a9374ac775a12a25f516adca44be7d8553e8cb244",
+   "note": "Everything under the title is size (length, wingspan, weights) or appearance (plumage, sexes alike, the book's iris, wing bar and legs). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "030b8e3ebc4ca7a3a57557c364cd036bf6d12283c7cb051f5a8ea37ae9519c67",
+   "note": "\"The clutch usually […] ... eggs\" is a figure of eggs in a clutch, and the hedge \"usually\" is kept in the figure shown.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "af857fa90a8e17f5a0acb9bb331832b255e69bea62d26393ac69b0afa9660a06",
+   "note": "The ground is Saunders, An Illustrated Manual of British Birds, 1899: \"The eggs, 7–10 in number\". The kind of source and the year are both right.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The card prints \"nest: ground\", and the page shows \"ground\" under the words \"On the game card, the nest is:\"; the title claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "6d026195d219927c20c126350ddb6677564b30ea379d15d7985058959e32ba76",
+   "note": "Everything under the title is behaviour (aggression, territorial defence, fighting, take-off, flight, swimming and diving) or voice (\"noisy bird… crackling, explosive, or […]\"), so \"Behaviour and voice\" claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s3",
+    "habits2",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "An 1899 book says it wanders to the south-west of Iceland, and knew of a single coot that had reached Greenland.",
+   "key_sha256": "aed31b496806aaab1ac8c2a370165c5a8b09ac97f7dc33ef483adce5889cdac9",
+   "note": "The 1899 Saunders manual says it \"wanders to the south-west of Iceland, while a solitary example has even reached Greenland\". The line keeps both points and names the right kind of source and year.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "612",
+   "verdict": "doubt",
+   "line": "The book names “the lakes of Sind”, and the map does not draw it: the book names lakes, not a land.",
+   "key_sha256": "c8863ac2521c5b602e49cb73fd8d82e45d76f9b2f248d0298032e7a7b0323dc6",
+   "note": "The book says \"in the cold season multitudes are found on the lakes of Sind\". That names Sind, a land, as where the birds are found, so the note's reason (\"the book names lakes, not a land\") is not plainly carried by the words. Whether the map's set has Sind is not shown in the grounds.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "which",
+   "kind": "say",
+   "round": "613",
+   "verdict": "true",
+   "line": "Europe is filled for Wikipedia’s word, not for the book’s: the book has the bird generally distributed over Europe, but only wandering to Iceland and only a visitor to the Faroes. The book’s British Islands, where it calls the bird resident as a rule, are not marked by themselves; nor are Sind and Burma, its winter places in Asia.",
+   "key_sha256": "6c507c3522be802e5a2788bbc29869d063a33f528d5289546ee91e3c0e839457",
+   "note": "The legend fills Europe for Wikipedia's words \"Europe, Asia\". The book says \"generally distributed over Europe\", \"a tolerably regular visitor to the Færoes\", \"wanders to the south-west of Iceland\" and \"As a rule it is resident […] British Islands, and has multitudes \"in the cold season\" on the lakes of Sind and in Burma; none of these is drawn on its own.",
+   "rests_on": [
+    "range4",
+    "range3",
+    "habitat1",
+    "range1",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Fulica atra",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "613",
+   "verdict": "true",
+   "line": "Europe, Asia, Australia and New Zealand are filled for a sentence of Wikipedia’s; the winter lands are from a book of 1899. The first line below also names parts of North Africa: no land is filled for those words, and Egypt is filled as a winter land of the book’s. North America, where the bird is a vagrant, is left plain.",
+   "key_sha256": "002fbfe75611b4e981a782a568bbb91a146b53b76797bdd14619f8496fd4870a",
+   "note": "Europe, Asia, Australia and New Zealand are filled for \"It is found […]\". The winter lands come from Saunders 1899, and \"the waters of North Africa\" stands among the book's words not drawn, while Egypt is filled under Winters. North America rests on \"occur as a […]\" and is not filled.",
+   "rests_on": [
+    "range5",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  }
+ ]
+}

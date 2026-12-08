@@ -1,0 +1,87 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two heading lines: 'THE CRESTED LARK.' in capitals; 'ALAUDA CRISTÁTA, Linnæus.' with the Latin name in capitals and small capitals (large A only), acute accent on the second A of cristata, and the ligature æ in Linnæus.",
+   "words": "THE CRESTED LARK. Alauda cristáta, Linnæus."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The 'W' of 'Wimereux' is printed thin and faint but readable.",
+   "words": "The Crested Lark is a tolerably common bird just across the Channel, for instance at Boulogne, Wimereux and Cape Gris Nez (J. H. Gurney), yet authenticated specimens have seldom been obtained, even in the south of England."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "The Crested Lark flourishes best in warm countries, but it can bear cold well, though snow interferes with its means of subsistence, and it is resident in small numbers as far as 60° N. lat. in Sweden and Russia."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "'Bel-gium' is divided at the line end. The 'p' of 'Europe' is damaged (its tail is weak, so it looks a little like 'Euroce'); read as 'Europe'.",
+   "words": "In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent; in the north of France it is fairly common; while in Central and Southern Europe it is abundant,"
+  },
+  "range3-2": {
+   "same": true,
+   "words": "especially on dry sandy soils, except in Corsica, Sardinia and Malta, in which it is nearly unknown."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'develop-ment' is divided at the line end.",
+   "words": "It is numerous in North Africa, and as far south as Senegal on the west; but there and elsewhere an approach to the desert is generally accompanied by a more sandy tint, and sometimes by an increase of size and a greater development of bill."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "'sub-species' is divided at the line end; taken as one word, as the words have it.",
+   "words": "Allowing for these and other climatic variations, which have led to the fabrication of at least thirty species and subspecies, the Crested Lark may be said to range eastward from Morocco to Abyssinia, Arabia, and Northern China."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest, often commenced early in March, is usually placed in some depression of the dry ground, such as a hoof-print, or amongst herbage, but at times on an old wall or bank of earth, or even on the ridge of a low thatched shed in the fields; the materials employed being dry grass and roots."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Both decimal points are raised points standing before the figures ('·95 by ·69'), with no nought before them; the range 4-5 is joined by a short dash.",
+   "words": "The eggs, 4–5 in number, vary from greyish-white distinctly spotted with brown and violet-grey, to greenish-grey mottled with olive-brown: measurements ·95 by ·69 in."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The Crested Lark is a tame and conspicuous bird, frequenting sandy roads—in which it is fond of dusting itself—and running with great rapidity: I have actually seen it glide beneath a horse when at a slow walk, rather than take wing."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The bird is not gregarious, and is generally seen singly, or in pairs and family parties."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "The short but rather liquid, flute-like and melodious song of the male is generally uttered on the ground, though often during a short flight, and occasionally from a bush; the call-note may be syllabled as coo-hai."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Ligature æ in 'larvæ' in print as in the words; '&c.' printed with an ampersand.",
+   "words": "The young are fed on insects and their larvæ, but seeds and grain form the principal food of this species, and in snowy weather it may be seen examining horse-droppings &c."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised point in 4·2; long dashes before 'length' and after 'in.'.",
+   "words": "Owing to the shortness of its tail and wings, the dimensions—length 7 in., wing 4·2 in.—are less than those of the Sky-Lark, though the bird is rather more bulky."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "length 7 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 4·2.",
+   "words": "wing 4·2 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Incubation, in which the male takes part, lasts a fortnight."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "'quill-' stands at a line end and 'feathers' begins the next line, so the print alone does not show whether the hyphen belongs to the compound or only to the line division; the words have 'quill-feathers'.",
+   "words": "The characteristics of this species are the long, drooping, pointed crest, large bastard primary, orange-tawny hue of the under side of the wing and inner portion of the quill-feathers, and the absence of white from the tail—the feathers of which are tawny brown and black."
+  }
+ }
+}

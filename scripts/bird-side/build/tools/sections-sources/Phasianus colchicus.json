@@ -1,0 +1,26 @@
+{
+ "bird": "Phasianus colchicus",
+ "files": {
+  "sections/wikipedia/Common_pheasant.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_pheasant",
+   "fetched": "2026-12-06T15:52:51Z",
+   "bytes": 564216,
+   "sha256": "3ea1b9c5cb28ffc38506e838b842b7f42120606da433a9d5cf6bb3fd02ee973a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25432.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25432.json",
+   "fetched": "2026-12-05T05:43:57Z",
+   "bytes": 240012,
+   "sha256": "9c3f782a74b9f575e11bff7a67026ea18cbde816ae6e6ee93383a834aaa8d294",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25432.html": {
+   "url": "https://www.wikidata.org/wiki/Q25432",
+   "fetched": "2026-12-06T15:53:01Z",
+   "bytes": 892237,
+   "sha256": "cca0f20e68879c3cf4bb41cab71770b5e6898ed7e3ebc408d4a5b5b0b9941f48",
+   "licence": "CC0 1.0"
+  }
+ }
+}

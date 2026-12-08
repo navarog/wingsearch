@@ -14,7 +14,7 @@
    "fact": "map1"
   },
   {
-   "area": "DNK",
+   "area": "su-DNK",
    "kind": "breeds",
    "words": "Denmark",
    "fact": "map2"
@@ -50,7 +50,7 @@
    "fact": "map5"
   },
   {
-   "area": "NOR",
+   "area": "su-NOR",
    "kind": "breeds",
    "words": "Norway, Denmark, Sweden",
    "fact": "mapw1",

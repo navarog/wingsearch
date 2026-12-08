@@ -1,0 +1,928 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is named after its nest, which people call the “oven”. The nest has a dome for a roof and a doorway in its side; it is woven out of plants and sits on the ground.",
+   "key_sha256": "32db2e8af6b22d67677d7c76eda6a58d9b61308448255f8ce81f9cea8fda404c",
+   "note": "The grounds say the nest is 'referred to as […])', and is 'a domed […]'. The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it is called Oven-bird from the way it roofs over its nest. The book calls it a pretty and engaging species.",
+   "key_sha256": "8938f330d1d3797852bde4fcd4f5689314d6307a64ab2b3cad0eb4a3ee26ef36",
+   "note": "Coues, Key to North American Birds, 1903, says 'A pretty and engaging species, called Oven-bird from the way it has of roofing over its nest'. The kind of source and the year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There is a family of birds called ovenbirds, and this bird, for all its name, is not one of them. It is a small songbird that belongs to the New World warblers.",
+   "key_sha256": "f61fad1f707048da3d79af6b9e73e9d4b322db85d78fac34227f52e3cf45b623",
+   "note": "The grounds say 'Despite its name […]' and 'a small songbird […]'.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11–16 cm",
+   "key_sha256": "570c5b6d4105536296026d74e81ef930829263ae7acd1a58892872658d819adb",
+   "note": "The grounds say 'Adults measure 11 […] ... long'. The number, unit and span match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 19–26 cm",
+   "key_sha256": "27b02f2b60baa70208c2945450aec8e4fe38d7452d0db80ff0072a15cf216b80",
+   "note": "The grounds say 'span 19–26 cm ... across the wings'. This is the wingspan, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 14–28.8 g",
+   "key_sha256": "939047e7c8e8604e36d98c0f3394871bd7a5a8fce6b8d6e1088b7fe6cfc40735",
+   "note": "The grounds say 'with a range […]'. The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "wavg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy On average:: 19 g",
+   "key_sha256": "13f62320bca50a5560f0b5b3e3b715aff969396e9ab0258f4f14913f024a9e86",
+   "note": "The grounds say 'They weigh 19 g ... on average'. The figure is correct, though the label 'How heavy On average::' is oddly formatted.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look the same: olive-brown above, and white below with heavy black streaks. A white ring goes round the eyes, and under the cheek runs a black stripe.",
+   "key_sha256": "7c1223c9c41133a24e5782ab49f26525a981a96ece1738df7040184e47a4a1a6",
+   "note": "The grounds say 'Males and females […]'. The line leaves out the flanks, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Orange feathers tipped with olive-green form a line on top of the head, with blackish-brown on both sides of it. The bird can raise the orange feathers into a small crest.",
+   "key_sha256": "02d22225047c283b9a17cbd8feec6df0e056f58b97ae2daeed1ead9473a9da7b",
+   "note": "The grounds say 'a line of […]' and 'can be erected […]'.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "size2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a wood warbler it is large. Someone without training may sometimes take it for a thrush.",
+   "key_sha256": "e1202120825598e6976039fb45f43788e47fde9900d465307efda3048dcee776",
+   "note": "The grounds say 'large wood warblers […]'. The line keeps the hedges 'may sometimes'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in mature forest, deciduous or mixed, above all in spots that have little undergrowth.",
+   "key_sha256": "4aec62e71708556f6f7f5f7d074ad066684bfef7671800f38bdc6f1c836d8e0e",
+   "note": "The grounds say \"mature deciduous and […]\". The line keeps the hedge as \"above all\" and only leaves out the range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it looks for food it prefers woods where plenty of shrubs grow underneath. In short, the best place for it is a mixture of primary forest and secondary forest.",
+   "key_sha256": "8f671ff2f06df82987beb7a5fead9665b0f083d0615e5092016457a7fe05a2e4",
+   "note": "The grounds say \"For foraging, it […]\". The line follows this closely.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it may go in winter: up to 1,500 m",
+   "key_sha256": "e43b84ce804481ed88ca826464a975d87ed8010109230fc21c103305cc88cd9a",
+   "note": "The grounds say \"In winter ... may ascend up […]\". The number, the unit, the \"up to\" and the \"may\" are all kept, and the label says it is for winter.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it lives mainly in lowlands. Costa Rica is named as one place where it may go higher.",
+   "key_sha256": "7f98ef0bc55e52dcb5c7d1a3fb6bbe910fbadc81fc87e08976347112f3624535",
+   "note": "The grounds say \"dwell mainly in […]\". The line keeps \"mainly\" and gives Costa Rica only as an example.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main food is arthropods that live on land, and snails. In winter fruit is part of its diet too.",
+   "key_sha256": "a0df27b173b632ddcc5bb2661cfd5324e346b69aef94e32c258a18df565218ab",
+   "note": "The grounds say \"mainly eat terrestrial […]\". The line keeps the hedge and the season.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It searches for food among dead leaves on the ground. Sometimes it hovers, or snaps up insects on the wing.",
+   "key_sha256": "0f3188d66a84e291be75238cd0424525e8ee8e10c51c9de42059757eeeb524cf",
+   "note": "The grounds say \"forage on the […]\". The line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "c9cd2be22279122d14896fbf04b78170c6fc5f1205d2f57eda92608eafc5c180",
+   "note": "The grounds say \"usually lays 4 […]\". The span and the hedge match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 11–14 days",
+   "key_sha256": "cfdf6c216a284a5513c467456328c0976d93864f30c4eba2a91601c09d527a1d",
+   "note": "The grounds say \"Only the female […]\". The figure matches, and the label does not wrongly name who sits on the eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at first flight: 8–11 days",
+   "key_sha256": "b5a80cb2b3966f79a6a3c32fdb5083417b0bdb5c1208d3fd5ad00677e17ee4fd",
+   "note": "The grounds say \"First flight is […]\". The figure matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the nest as on the ground, made of leaves, grasses and the like.",
+   "key_sha256": "558c85504b7088648c0bef60c85848c94902983ca0b7191e5a0bff45cfc95fed",
+   "note": "The grounds give \"Nest on the ground, of leaves, grasses, etc.\" from Coues, Key to North American Birds, 1903. The kind of source and the year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both of the parents bring food to the young.",
+   "key_sha256": "c5c11ffdbfd1e5fda56eee361e905f59cf132690b34e1f3b3f0949b7e78af79f",
+   "note": "The ground says \"fed by both parents\", which the line restates.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs have speckles of brown or gray. Only the female sits on them.",
+   "key_sha256": "4fd41c682a8b87c0b4e92576a596ad0ae40dc76b53791004fb7116e23e14f0f5",
+   "note": "\"speckled with brown […]\" and \"Only the female incubates\" carry both sentences. Leaving out the clutch size is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the eggs white or slightly creamy, thickly speckled with reddish-brown and lilac.",
+   "key_sha256": "669f5579508cf610b072280090a84ba5d8d1fed08fb1285be63069162afdb21b",
+   "note": "Coues 1903 says \"white or slightly creamy, profusely speckled with reddish-brown and lilac\"; \"thickly\" is a plain word for \"profusely\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As it walks it often tips up its tail and bobs its head. A resting bird may flick the tail up and lower it slowly; an alarmed one flicks it often, starting half raised.",
+   "key_sha256": "c12f63153767b0d6fa32ab54f290c38efc582798d30d6ec6fb27e8c6f2d2cef1",
+   "note": "\"frequently tilts its […]\" and \"flick the tail […]\" are kept, with their hedges.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "walk1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it spend much of its time on the ground, going among fallen leaves with mincing steps.",
+   "key_sha256": "a18bbb8ebac056f73e163c7ae386998d6b117bc207fbc7d1ab4e78c82ef1e98e",
+   "note": "Coues 1903 says \"spends much of its time on the ground, trailing prettily among fallen leaves with mincing steps\".",
+   "rests_on": [
+    "walk"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main song is a row of two-syllable phrases, strident and rather low in pitch. They come about eight times with no pause between, growing louder.",
+   "key_sha256": "b32f9855cc7755618762ec02e3400a1bd68ca0bc8bbf9073c0919d6392184a14",
+   "note": "\"strident, relatively low […]\" is kept, including the hedge \"about\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "song2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the woods resound in May with its loud crescendo chant.",
+   "key_sha256": "4c70b2c38a79b0bb8fc93db6cbc9c36b507fb7f68100f4116d408221b508d4f3",
+   "note": "Coues 1903 says \"In May the woods resound with its loud crescendo chant\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ovenbirds hold territories the whole year. Each lives alone, or as one of a mated pair when it is the season for breeding; for a short while the young stay with the pair.",
+   "key_sha256": "c7b0650c491ce4b876d8a9e615931ad0ee05a0519734792d957263b53e5c05c0",
+   "note": "\"territorial all year […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “N. Am.”; the map fills North America whole. It is drawn as “Lives”: the book has the bird breed throughout its range there and winter from “our S. border” southward. The book’s western limit (Colorado, Montana and Alaska) is not drawn by itself. Where the legend lists a land under “Breeds” or “Winters”, that is for Wikipedia’s words.",
+   "key_sha256": "d000dedf658415930e05b3c7151b6a5b30446578a10d855ba1f68f503c77bd72",
+   "note": "The line describes the book's \"N. Am.\", \"breeds throughout its N. Am. range\" and \"winters from our S. border southward\" as the grounds give them. It openly says the limit \"W. to Colorado, Montana and Alaska\" is not drawn, which the map rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant that breeds in the east of North America: its breeding forests are found in the eastern United States and across Canada.",
+   "key_sha256": "0943be962ce2de103d047102078d7f74146cbef07fa78b5b2387d7de884001c6",
+   "note": "\"This migratory bird […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It spends the winter in Florida, in Central America, on many of the Caribbean islands and in northern Venezuela.",
+   "key_sha256": "0108bbe430ef2a7bdc34b95babdef0da06cd0b28aa6b144909c4c08ddad0b2a3",
+   "note": "The grounds say it \"winters in Central […]\". The line gives the same places and keeps \"many\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Migrating ovenbirds head for the south-east of the United States, for the Caribbean, and for a stretch that runs from Mexico to the north of South America.",
+   "key_sha256": "dfc51bcb9d796c1a4138757d355ae2838506eb5ae5808bd24ba38e459c62e609",
+   "note": "The grounds say \"migrate to the […]\". The line restates this in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first set off in late August and are seen on the winter grounds from September, at the earliest; more come in waves until about late October. They start back from late March to early May, and they reach the breeding grounds all through April and May.",
+   "key_sha256": "3b09ddcbbd259b8e49c770634540c809e5f0ade63412806f17b47cc8684a19c0",
+   "note": "\"as early as September\" and \"until late October […]\" become \"from September, at the earliest\" and \"until about late October\", so both hedges are kept. \"between late March […]\" and \"throughout April and May\" are carried faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brown-headed cowbirds are nest parasites, and ovenbird nests are open to them. In some areas these cowbirds are becoming more common.",
+   "key_sha256": "12ece5fbbd0fa4fa7e669b7a1f85a2954d9a2d5a58ac80ccb4d386a89d908b4a",
+   "note": "\"vulnerable to nest […]\" carries both parts of the line, and the line keeps \"some areas\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, the number of ovenbirds seems to be holding steady.",
+   "key_sha256": "cd77ba335dc571c77a9fc2c74e4fda2b9e43d9099113c6d1774ea338f48a308a",
+   "note": "\"numbers appear to […]\" becomes \"seems to be holding steady\", which keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest sits on the ground. So predation by chipmunks, red squirrels and snakes is a greater worry than it is for birds that nest in trees.",
+   "key_sha256": "9f1341a000dae3038d973c0e2aa18ff66dcfc774b87a1db697915d6ee3cf0ce4",
+   "note": "\"placement of the […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chipmunks are known to have dug straight into a nest and eaten the young.",
+   "key_sha256": "8f83830033ad5955c0060b29271fabcf7a60845767f9a19e499a062fa44adb1e",
+   "note": "\"Chipmunks have been […]\" matches \"known to have dug straight into a nest and eaten the young\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At twilight a male also sings while flying, the way a skylark does: a sweet, chattering song. Diving back to earth, he jumbles pieces of his main song together with sputtering notes and mimicry.",
+   "key_sha256": "5bb6a13a6fb7c5d452165fbfc8d00f8fefe5bea0b7747fdab45da595e5ead259",
+   "note": "The grounds give a \"sweet chattering […]\" and \"portions of the […]\". The line restates both faithfully.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When an animal that might be a predator comes near the nest, the female can put on a show to distract it: she acts like a bird that is hurt.",
+   "key_sha256": "555e3a433bc068813a983a975a8f280bcac702dd90f5962c95a291a138b1ec65",
+   "note": "\"The female can […]\" matches the line, and \"can\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Robert Frost wrote a poem about this bird and called it “The Oven Bird”. It appeared in 1916 in Mountain Interval, a collection of his poems.",
+   "key_sha256": "3a958db51cc2430a3a3eb372ab9c551f6bd8eac2f1ce962034358b648ad54e80",
+   "note": "The grounds say \"a poem by […]\". The title, the collection and the year all match.",
+   "rests_on": [
+    "wp:In_literature/p1/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1766 and named it Motacilla aurocapilla. The second word is put together from Latin: aurum, “gold”, and -capillus, “-crowned”.",
+   "key_sha256": "dc1dc649b76bc736b56b6cb1c54add2b2c2d6e7a82c7c12a717eecb0fd1c12d5",
+   "note": "The grounds say it was described in 1766 […] as Motacilla aurocapilla. They also say the epithet combines Latin aurum \"gold\" with -capillus \"-crowned\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seiurus, the name of its genus, comes from an Ancient Greek word that means “wag-tail”. No other species is placed in that genus.",
+   "key_sha256": "a9e044d1940c0e0c5e4e5b7256a9c64d4fbe721628e36053b80d5f2fd11b5a8f",
+   "note": "The grounds say the genus name […]\". They also say it is \"the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives it four English names: Golden-crowned Wagtail Warbler, Golden-crowned Accentor, Golden-crowned Thrush and Oven-bird.",
+   "key_sha256": "96ae40aeeb242a2f1aa81a68616494c2caab23d6454a545717e7c21e1e5ab9ae",
+   "note": "Coues's Key to North American Birds (1903) lists Golden-crowned Wagtail Warbler, Golden-crowned Accentor, Golden-crowned Thrush and Oven-bird, which are the four names the line gives.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1758 George Edwards, an English naturalist, described and drew “The golden-crowned thrush” in one of his books. Linnaeus worked from that account.",
+   "key_sha256": "11f23cc67ab97f4630bdb5448db826a5b6bd897c0483a7c28ac0ab45bf3c6442",
+   "note": "The grounds say the thrush was \"described and illustrated […]\" and that \"Linnaeus based his […] it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A beetle stands for “insects” and a cherry for “fruit”; both words are Wikipedia’s. Fruit is eaten in winter. Its main foods, arthropods and snails, have no picture here.",
+   "key_sha256": "2c8c15f894dbc74dfb9013fdbc9fe807a71f42f617c10f4dc560fb6b529c98fc",
+   "note": "The food claims are carried: \"mainly eat terrestrial […]\". But the picture under \"fruit\" is marked \"unread\", so the grounds do not confirm that it shows a cherry; the beetle is only a stand-in for insects.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. to Colorado, Montana and Alaska”, and the map does not draw it: a limit (“W. to”): the book says how far west the bird goes, not that it fills those lands; all three lie inside North America, which is filled.",
+   "key_sha256": "6011433d950a0d2becc8d98e403c4df603e030fab0f9d72b842ad4278477b5c9",
+   "note": "\"W. to Colorado, Montana and Alaska\" is a westward limit. All three lands lie inside the filled North America; Alaska is listed in that area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “winters from our S. border southward”, and the map does not draw it: a limit and a direction (“from … southward”); the words hold no name of an area of the map’s set.",
+   "key_sha256": "4c631dc61694ae9f1e61001548cd50097203bc68dc8983a8a26b4d49f1d443a1",
+   "note": "\"winters from our S. border southward\" is a limit and a direction and names no area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled whole for a 1903 book’s “N. Am.”. Sentences of Wikipedia’s mark Canada and the United States (without Alaska and Hawaii) as “Breeds”, and Florida, Central America, the Caribbean and Venezuela as “Winters”. Each land is filled whole, though the lines below name only the east of the United States, many of the Caribbean islands and the north of Venezuela. Of South America, whose north the second line’s small line names, only Venezuela is filled.",
+   "key_sha256": "85291d51bfabeba88ed85a7c2d1640e4aa1666da072284a32f6c54676dbc3340",
+   "note": "The note matches the map: Canada and the […] are filled as Breeds; Florida, Central America, many […] and northern Venezuela as Winters; North America is filled for \"N. Am.\". It rightly says each land is filled whole, though the sentences name only parts. The phrase \"the second line's small line\" is unclear, but the claim about northern South America is carried by the migration sentence.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4cb607e982ec158428c3d64f8890c8f0d94c9d9e1d68d39f74c77bf545032b87",
+   "note": "The book's \"N. Am.\" is a shorter name of North America and says the bird is found there. The \"W. to\" limit shows the book means only part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "25c45cf221f289602d893848d339010f45243979d336d049427f55ece3a57497",
+   "note": "The grounds say \"Their breeding habitats are ... across Canada and […]\", which names Canada as a breeding place without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “eastern United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f033387bf444402453b2d789cbc5329d0e2fccfe3e6fde4c2ba023a964fb9727",
+   "note": "The sentence says the bird breeds \"across Canada and […]\", which names a part of the land as a breeding place. Under the stated rule a part fills the whole; the sentence covers only the east of the main part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” is filled and listed under “Winters”, for these words of Wikipedia’s: “Florida”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7f0a8c97865d453a53b27dc23e7ef7c3a54cf4470b805cfa92d22f2737207c0c",
+   "note": "The sentence says it \"winters in … Florida\" without any hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "78dac2206f88468307f8e0d5ba18931e73a2fd98a3de6bf0a3bfe86a9123a5d7",
+   "note": "The sentence says it \"winters in Central America\" without any hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “many Caribbean islands”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2c8a5772beb8a068ac3e5f7d4c11a190ae264f62408edad08874cb720c4668b5",
+   "note": "The sentence says it \"winters in … many Caribbean islands\", which is a part of the area. Under the rule that part fills the whole, though not every island is meant.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Winters”, for these words of Wikipedia’s: “northern Venezuela”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "fee77c8e3af1ac7e7b4275ae5496a9c64d5a3fa0b55ab4f8ced2290f03ec8a5f",
+   "note": "The sentence says it \"winters in … northern Venezuela\", which is a part of the land. Under the rule that part fills the whole.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1072fb804252285e4a4f7ad273dbb5fb4bd4b5a205a39b792379499d230d09c4",
+   "note": "\"Not considered a […]\" states no other Red List category and no year, and it agrees with least concern.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oven nest",
+   "key_sha256": "b73578de882586218ef55e6ba20c02bd0f9a71e97eb66fbd4bb45c7fb78e20fb",
+   "note": "Everything under the title concerns the nest called the \"oven\" that gives the bird […], and the title claims nothing beyond that.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "nest1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "d0175feda7889610cf6b34699c4ac2adfbd9ca4a2430fa22286da1ac2994fe23",
+   "note": "\"Adults measure 11 […] … long\": the row name fits the figure. It is the adults' length, which the row name does not contradict.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c60300bfcbb24ebbc49671c148e8fca24614825b5ced2187519c0cca956d4549",
+   "note": "\"span 19–26 cm … across the wings\" is the wingspan, which matches \"Its wings, spread\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a053c8338d8ee7f82894e7a468d5435c3e2f3688cca98898b0d504441b333e65",
+   "note": "The part holds length, wingspan, weight and plumage descriptions, all of which fall under \"Size and look\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "039767d9cd012312c04a1d0b632efc48e6ee0ea6274f07c3efb7f8ebd6fb4513",
+   "note": "The ground is Coues, Key to North American Birds, vol. 1, 1903, which is a book of 1903. It gives \"eggs 4–6\", as the page shows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "575994f934b58726a7b72795b2c6f204d3fe5155f445d4a298d8204be08f54cc",
+   "note": "The ground says \"Only the female […]\", so \"On the eggs\" names the incubation span plainly. Leaving out that only the female sits is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at first flight",
+   "key_sha256": "bd6c8e18ccc91bf2b94ed0fce412e940dd89bada7bcd498976b2ed456c28ad42",
+   "note": "The ground says \"First flight is […]\", which is exactly what the row's name says.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it sounds, in Wikipedia’s words",
+   "key_sha256": "e3bc894c0496c4eb7150c12c5aa478b98fedacf5f6f89725b2a8875bb3a26ae6",
+   "note": "The block is the article's own quoted rendering \"chur-tee' chur […]!\" of the song. So \"How it sounds, in Wikipedia's words\" is accurate.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "1010ad951d1da9ba8bde8336e40850b519735d689824bfe43ff80218722904c3",
+   "note": "Everything beneath is behaviour or voice: tail-tipping and head-bobbing, time on the ground, the main song and the May chant, and being \"territorial all year round\". The title claims nothing more.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "walk",
+    "wp:Vocalizations/p1/s1",
+    "voice1",
+    "wp:Vocalizations/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s; the fruit is winter food. Its main foods, arthropods and snails, have no picture here.",
+   "key_sha256": "607414cde6802b8f119cfa1dae11853e2a8af817a545e6dad12df3f312de4fbc",
+   "note": "The grounds carry each part. \"catching insects in flight\" and \"include fruit in […]\" give both words and the winter food, and \"mainly eat terrestrial […]\" gives the main foods; the beetle is a stand-in for \"insects\". The page shows no word or picture for arthropods or snails, though a beetle is itself an arthropod, so that clause is loose but not against the grounds.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Seiurus aurocapilla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s; the fruit is winter food. Its main foods, arthropods and snails, have no picture here.",
+   "key_sha256": "63fa8eadd0cb22afb1b8bd047cc4dac77afdd67a01ac0ab1142361485f981409",
+   "note": "“Insects” comes from “catching insects in flight” and is shown by a stand-in beetle. “Fruit … during winter” carries “the fruit is winter food”, and “mainly eat terrestrial […]” carries “main foods”; dropping “terrestrial” is only an omission.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  }
+ ]
+}

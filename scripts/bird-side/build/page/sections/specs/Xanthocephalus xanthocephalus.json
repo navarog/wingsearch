@@ -1,0 +1,742 @@
+{
+ "bird": "Xanthocephalus xanthocephalus",
+ "slug": "yellow-headed-blackbird",
+ "name": "Yellow-Headed Blackbird",
+ "sources": {
+  "wikipedia": "Yellow-headed_blackbird",
+  "wikidata": "Q527750"
+ },
+ "why": [
+  "The lead is the yellow head: the article opens with it, the scientific name is made of the words for yellow and for head, and the 1903 book says the head is what makes the bird stand out. The page has no picture, because the packet names no figure of the book, so the lead tells the colours of male and female in words.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, and Wikidata’s weights of a male and of a female against Wikipedia’s range. The clutch and the eggs are the 1903 book’s alone. Voice stands with Behaviour, and the danger from birds of prey with Conservation. The map shows little: Mexico from the book, and Arizona and California for a sentence of Wikipedia’s; the book’s main range could not be filled by the rule of names, and the lines under the map tell it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The yellow head",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This is a middle-sized blackbird whose head is yellow. The grown male’s head and breast are yellow; the rest of him is mainly black.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "The grown female is brown for the most part, and her throat and breast are a dull yellow.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book calls it a fine large species, picked out by its yellow head among the several blackbirds that troop together in the West.",
+      "on": [
+       "known"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "In the 1903 book the male’s whole head, neck and breast are rich yellow, “orange in high feather”, but for a small black space round the eye and the bill.",
+      "on": [
+       "male"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "21–26",
+        "unit": "cm",
+        "as": "21–26 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         },
+         {
+          "id": "lenf-book",
+          "number": "lenf"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "42–44",
+        "unit": "cm",
+        "as": "42–44 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "ext-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "44–100",
+        "unit": "g",
+        "as": "44–100 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       },
+       {
+        "label": "How heavy, a male",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        },
+        "other": true
+       },
+       {
+        "label": "How heavy, a female",
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        },
+        "other": true
+       }
+      ],
+      "note": "The first row is Wikipedia’s range. The two below are Wikidata’s weights of a grown male and a grown female: the male is the heavier."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown male has a white patch on the wing as well; sometimes it can be seen only when he flies. Grown birds have a pointed bill.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Young birds, male or female, are brown, and their yellow is duller than a grown male’s. On a young male’s wing there are some white patches too.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in marshes, particularly among plants such as common reeds, bulrush and cattails.",
+      "on": [
+       "wp:Migration,_habitat,_and_breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1903 book found it generally, though irregularly, spread over the prairies. It flocked about ranches and settlements, and gathered in colonies to breed in marshy spots, sloughs and coulées.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds are what it eats for the greater part of the year. All through the summer months it eats insects.",
+      "on": [
+       "wp:Food/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It forages on the ground, in fields or in marshes, and sometimes catches insects in the air. It also flips stones over, and takes insects off the top of the water.",
+      "on": [
+       "wp:Food/p1/s2",
+       "wp:Food/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "With the birds of the Northern Great Plains, sunflowers are fairly popular. A study pointed to a difference: more sunflower than grain for the males, the other way round for the females.",
+      "on": [
+       "wp:Food/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "A female mainly feeds her newly hatched young on insects of the order Odonata, to which dragonflies and damselflies belong.",
+      "on": [
+       "wp:Food/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "size5",
+        "from": "2–6, usually 3–4",
+        "to": "2–6, usually 3–4"
+       },
+       "whose": "A 1903 book’s words."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds the nest out of marsh plants and fastens it to them, above open water.",
+      "on": [
+       "wp:Migration,_habitat,_and_breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: a light but large nest with a thick brim, of dried reeds and grasses slung to growing ones, not far above the water; “5–6 inches in outside diameter, and about as deep”, and usually built late in May and in June.",
+      "on": [
+       "size5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour, in the 1903 book: pale greyish-green, spotted with reddish and other browns and with neutral tints, but seldom scrawled.",
+      "on": [
+       "size5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male is very territorial while the birds breed and nest. Much of his time goes on chasing intruders off, or on displaying, perched on the stalks of reeds.",
+      "on": [
+       "wp:Migration,_habitat,_and_breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It nests in colonies. Often the red-winged blackbird is a close neighbour in the same habitat.",
+      "on": [
+       "wp:Migration,_habitat,_and_breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It often migrates in huge flocks along with birds of other species. Outside the nesting period it often feeds in flocks as well, often with related species.",
+      "on": [
+       "wp:Migration,_habitat,_and_breeding/p1/s2",
+       "wp:Food/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "When they migrate, the males travel apart from the females.",
+      "on": [
+       "wp:Migration,_habitat,_and_breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "In spring, males typically reach the marshes before females by",
+       "stat": {
+        "id": "ahead",
+        "fig": "2–3",
+        "unit": "weeks",
+        "as": "2–3 weeks",
+        "on": [
+         "wp:Migration,_habitat,_and_breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Males have been observed to sing songs of two kinds: the “buzz song” and the “accent song”.",
+      "on": [
+       "wp:Songs_and_calls/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "The buzz song is much higher in pitch, and in the dense marshes it echoes less well; so it is typically for birds close by, and the accent song for birds farther off in the marshes.",
+      "on": [
+       "wp:Songs_and_calls/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Western U. S.",
+       "to": "Western U. S."
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "S. into Mexico",
+       "to": "S. into Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range1",
+       "from": "British Provinces",
+       "to": "British Provinces"
+      },
+      "why": "the book does not say which provinces it means, and no area of the map’s set is named so"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "N. to lat. 58°",
+       "to": "N. to lat. 58°"
+      },
+      "why": "a limit told by a line of latitude; the map draws whole areas and no such line"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "E. regularly to Illinois, Iowa, Wisconsin, etc.",
+       "to": "E. regularly to Illinois, Iowa, Wisconsin, etc."
+      },
+      "why": "a limit (“E. … to”): the book says how far east it regularly goes, not that it fills those states"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "casually to Ontario",
+       "to": "S. Carolina, and Florida"
+      },
+      "why": "the book says it comes to these lands only casually, as a straggler"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "accidentally to Cuba and Greenland",
+       "to": "accidentally to Cuba and Greenland"
+      },
+      "why": "the book says it came there by accident, not that it lives there"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest1",
+       "from": "from New Mexico to Manitoba",
+       "to": "from New Mexico to Manitoba"
+      },
+      "why": "the two ends of a stretch (“from … to …”), not lands of their own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “Western U. S.” the main part of the United States is filled whole, though the book means the west of it. Mexico is filled whole for “S. into Mexico”. The book’s “British Provinces” are not drawn. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range1",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-AZ",
+      "US-CA"
+     ],
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Migration,_habitat,_and_breeding/p1/s3",
+      "from": "Arizona and California"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "From a book of 1903 the map fills the main part of the United States and Mexico, as “Lives”; the second line below has the bird in Mexico in winter. Arizona and California are “All year” for a sentence of Wikipedia’s on two valleys there. Canada is left plain, though the first line below names North America and not its lands.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the marshes of North America, mainly westward of the Great Lakes.",
+      "on": [
+       "wp:Migration,_habitat,_and_breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter it migrates to the south-west of the United States and to Mexico.",
+      "on": [
+       "wp:Migration,_habitat,_and_breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "As a vagrant it has reached western Europe, but extremely rarely; some of those records are suspected to be of birds that escaped from captivity.",
+      "on": [
+       "wp:Migration,_habitat,_and_breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the United States it is a permanent resident in two regions only: Arizona and California’s Lower Colorado River Valley, and the San Joaquin Valley.",
+      "on": [
+       "wp:Migration,_habitat,_and_breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and threats",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It typically lives in wetlands, so the number of birds depends on the state those wetlands are in.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Herbicides and pesticides, drainage projects and other ways to protect crops affect how healthy wetlands are; in consequence the number of birds goes up and down.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "At present its numbers are stable, and over the long term they will likely stay so.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Birds of prey occasionally hunt its flocks.",
+      "on": [
+       "wp:Natural_threats/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Media outlets reported a flock, migrating to Chihuahua in Mexico, that was seen to drop dead early in the morning of February 7, 2022. Experts thought it most likely that a predatory bird was chasing the flock, so that some birds flew into one another, into the ground and into buildings close by.",
+      "on": [
+       "wp:Natural_threats/p2/s2",
+       "wp:Natural_threats/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its song sounds like a rusty hinge grating.",
+      "on": [
+       "wp:Songs_and_calls/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When a flock forages in the uplands it takes a “rolling” formation: birds from the back of the flock fly forward and feed at the front.",
+      "on": [
+       "wp:Food/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Research suggests that a female chooses where to breed by how well that place did in earlier years: how many young there were for each breeding female.",
+      "on": [
+       "wp:Migration,_habitat,_and_breeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The scientific name is built from two words: xanthous, which is Greek for yellow, and cephalus, for head.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "No other species belongs to its genus, Xanthocephalus.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Xanthocephalus xanthocephalus says the same word twice. A 1903 book calls such a name a tautonym, and thinks it sad that the rules of the A. O. U. require it to be kept up, when there were so many names to choose from.",
+      "on": [
+       "wp:lead/p1/s1",
+       "tautonym",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "South America’s yellow-hooded blackbird is smaller, but its male resembles this bird’s male and its female this bird’s female.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "Size and look has four tiles already, and the other bird would need a line of its own to be known"
+  },
+  {
+   "say": "It reacts to the risk of nest robbers, marsh wrens for example, by changing how it attends its nest.",
+   "on": [
+    "wp:Natural_threats/p1/s1"
+   ],
+   "why": "hard words for a child of ten, and Conservation has four tiles already"
+  },
+  {
+   "say": "The female sings too; her song is described as much like the male’s buzz song, made of harsh grating or buzzing sounds.",
+   "on": [
+    "wp:Songs_and_calls/p1/s4"
+   ],
+   "why": "the page ran long (over 1,100 words on the face); the two songs of the male are shown"
+  },
+  {
+   "say": "Male and female both give harsh call notes as well.",
+   "on": [
+    "wp:Songs_and_calls/p1/s5"
+   ],
+   "why": "the page ran long; a plain fact beside the rusty hinge"
+  },
+  {
+   "say": "The 1903 book gives the eggs as 0.95 to 1.12 long by 0.69 to 0.78 broad, in inches.",
+   "on": [
+    "size5"
+   ],
+   "why": "a measure inside a quotation, which may stand only in a line in the book’s own units; of little use to a child, and Nesting is full"
+  },
+  {
+   "say": "The 1903 book calls the bird migratory and very abundant.",
+   "on": [
+    "range1"
+   ],
+   "why": "how common it was in 1903; Conservation keeps to what the article says of today"
+  },
+  {
+   "say": "In the 1903 book the male’s yellow runs on, with breaks, to or toward the belly, and some feathers round the vent and on the legs are usually yellow too.",
+   "on": [
+    "male"
+   ],
+   "why": "a detail of the plumage; the lead has the head, the neck and the breast"
+  },
+  {
+   "say": "The 1903 book’s heading already has the English name Yellow-headed Blackbird.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the page ran long; the name stands at the top of the page"
+  },
+  {
+   "say": "The writer of the 1903 book had himself found it breeding from New Mexico to Manitoba.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the two ends of a stretch; the words stand in “About this map” as named and not drawn"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "How big: the article’s opening calls the bird medium-sized, its Description calls it relatively large among blackbirds, and the 1903 book says “a fine large species”. The lead keeps the opening’s word and gives the book’s as the book’s.",
+  "The length: Wikipedia gives 21–26 cm. The 1903 book gives two lengths, which the data file labels as a male’s (10.00–11.00 inches, 25.4–27.9 cm) and a female’s (8.00–9.50 inches, 20.3–24.1 cm); the male’s upper end lies above Wikipedia’s span. Wikipedia’s stands on the face, the book’s two behind the “i”. A ruler of male and female was not drawn from them: the passages that a second reader is given read only “Length” and a figure, with no sign of the sex, so a row named for a sex could not be carried by its grounds (a request is written).",
+  "The wingspan: Wikipedia’s 42–44 cm stands on the face; the 1903 book’s extent of 16.50–17.50 inches (41.9–44.5 cm, a male’s by the data file’s label) is behind the “i” and agrees. The game card prints 38 cm, which is not shown.",
+  "The weight: Wikipedia’s 44–100 g is the range; Wikidata’s two weights (89.3 g for a male, 49.7 g for a female, from a paper on avian body sizes) lie inside it and are drawn under it.",
+  "The clutch: the article gives no number of eggs and says nothing of their colour. The 1903 book’s “2–6, usually 3–4” stands as the figure, in the book’s words, and the egg colour is the book’s too.",
+  "The two or three weeks by which males come first: the sentence’s hedge (“typically”) stands far before the figure, so it is kept in the name over the figure and not in the figure itself.",
+  "The map, the United States: the book’s main range is “Western U. S. and British Provinces”. A first map filled the main part of the United States whole, as the first layout’s maps do for a part told by a direction; a second reader called that false, because the book sets the eastern states apart as lands the bird reaches only casually. A second map filled the set’s region “West”; a second reader doubted it, since nothing shows what that region holds, and in the set it does hold Alaska and Hawaii, which the book does not name, and leaves out the prairie states. So the words are not drawn at all, and the map has no fill where the bird breeds; the two lines by the map say so.",
+  "The map, Canada: a first map read “British Provinces” as an older name of Canada and “Western” as said of both lands, and filled the region Western Canada; a second reader doubted that the name means that region. Canada whole would take in Ontario and Quebec, where the book has the bird only casually, so no land of Canada is filled, and no sentence of the article names one. The book’s limit of latitude 58° is not drawn either.",
+  "The map, Mexico: “Lives” for “S. into Mexico”, as two maps of the first layout fill it for the same words; the article has the bird there in winter, and the line under the map says so. A “Winters” fill for Mexico from the article was not added: it would paint over the whole of the book’s fill. The book’s words that the bird breeds anywhere in its general range name no land and fill nothing.",
+  "The map, Arizona and California: marked “All year” for the article’s sentence on the two valleys where the bird is a permanent resident (clause “part”: a valley of a state fills the state whole). Not added from the article: the United States as a winter land for its south-west (the guide says to fill the parts that other sentences name, here the two states, and to leave the country unfilled; the whole country in the colour of winter would also be at odds with the line on where it breeds), western Europe (a vagrant), Chihuahua (named in the story of one flock), and North America as a breeding land (a continent, hedged by the words on the Great Lakes, and it would paint over the book’s Mexico).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a status; only its box does (Least Concern), so status_read is empty.",
+  "The flock of February 2022: the article gives it as what media outlets reported and what experts held most likely; the page tells it so, under the line on birds of prey.",
+  "The tautonym: the 1903 book speaks of “the tautonym above adopted”, which is the name in its heading; the page gives the name in full from the article’s first sentence. The book’s heading abbreviates the genus to “X.”.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "The picture: the book’s heading points to a figure (“Fig. 317”), but the packet sets none for this bird, so the page has no picture and opens with its lead.",
+  "Length: 59 statements and about 1,170 words on the face, above the guide’s aim; the map’s legend and its two lines take about 200 of them. The cuts made for length are among the candidates.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. The book’s “Western U. S.” now fills the main part of the United States (ruled: the United States); “British Provinces” stays not drawn, as on the landed pages."
+ ],
+ "status_read": []
+}

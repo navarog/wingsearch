@@ -1,0 +1,815 @@
+{
+ "bird": "Riparia riparia",
+ "slug": "sand-martin",
+ "name": "Sand Martin",
+ "sources": {
+  "wikipedia": "Sand_martin",
+  "wikidata": "Q25909"
+ },
+ "why": [
+  "The lead is the tunnel: the article and the 1899 book both tell of nests bored into banks of sand, many side by side, and the bird’s names (sand martin, bank swallow, riparia) say the same. The book’s woodcut shows the bird on such a bank.",
+  "The article is short, and the page keeps to what it and the book carry. Habitat was two facts and stands with Range under “Where it lives”. The measures are the book’s and Wikidata’s, because the article gives its own only in a list. The map is the 1899 book’s, with Great Britain and four winter lands added for two sentences of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf329",
+  "alt": "An old black-and-white engraving of two small birds on a rough bank of earth. The nearer one lies low, seen from the side and facing right, with long pointed wings and a short bill; its throat and belly are white, and a dark hollow opens in the bank just in front of it; the other sits higher up, facing left, and the feathers of its back and wings have pale edges.",
+  "credit": "From Saunders, 1899, p. 167, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The tunnel in the bank",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A sand martin’s nest lies at the far end of a tunnel bored into sand or gravel. Some tunnels are only a few inches long; others reach three or four feet.",
+      "on": [
+       "wp:Ecology/p4/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a sociable nester. From a dozen pairs to many hundred nest close to each other, depending on how much room there is.",
+      "on": [
+       "wp:Ecology/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book says the nest is generally made in a bank: a natural one, such as an earth-cliff by a river or a lake, or a man-made one, such as a railway cutting, a sandpit or a gravel quarry.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "len"
+       },
+       "whose": "From an 1899 book."
+      },
+      {
+       "kicker": "Its wing",
+       "stat": {
+        "id": "wing",
+        "number": "wing"
+       },
+       "whose": "From the same book."
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "wing",
+        "label": "Its wing",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above it is brown, below it is white, and a narrow band of brown crosses its breast. Its bill is black and its legs are brown.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "The upper bird in the old picture is a young one, the 1899 book says: the feathers of its upper parts are tipped with dull white, and its under parts are tinged with buff.",
+      "on": [
+       "young"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tell1",
+      "say": "It can be told from similar swallows, the common house martin for one, by its small size, brown back, white throat and breast band, and by its quick, jerky flight.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p3/s1",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects” is an 1899 book’s word; “flies” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats small insects. Most of them are gnats and other flies that spend the first part of their lives in water.",
+      "on": [
+       "wp:Ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "At first the newly arrived birds flit about alone over the bigger waters, looking for early flies.",
+      "on": [
+       "wp:Ecology/p2/s1",
+       "wp:Ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "Four or five white eggs",
+        "on": [
+         "wp:Ecology/p4/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "usually 4–6",
+         "to": "usually 4–6"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The burrow ends in a chamber. There lies the nest itself, a bed of feathers and straw. Before long it is full of parasites.",
+      "on": [
+       "wp:Ecology/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: the gallery slants slightly upwards, and the nest at its end is made of a little dry grass and plenty of feathers.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white and are laid about mid to late May. Except at the most northerly breeding places, a second brood usually follows.",
+      "on": [
+       "wp:Ecology/p4/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "arr1",
+      "say": "In Britain no other member of its family reaches the breeding grounds as early: it comes from mid-March on, one or two weeks ahead of the barn swallow.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "dep1",
+      "say": "It also leaves early, at least from its more northerly places. Once September is over, the birds are as good as gone from the breeding range.",
+      "on": [
+       "wp:Ecology/p2/s5",
+       "wp:Ecology/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "roost1",
+      "say": "In August the crowds at the night roost grow enormously, but their numbers swing a great deal as passing birds come and go.",
+      "on": [
+       "wp:Ecology/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The song is an unbroken, gravelly twitter that the birds give in flight. Once they have settled at the roost it sinks to a quiet undertone, like talk.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "A harsh alarm call is heard when a falcon, a crow or some other suspected predator passes by and has to be driven off by the birds together.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-NOR",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest5",
+       "from": "In some parts of Norway the Sand-Martin burrows",
+       "to": "In some parts of Norway the Sand-Martin burrows"
+      }
+     },
+     {
+      "area": "EGY",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "it also breeds sparingly in the northern districts of Africa",
+       "to": "abundantly in Egypt"
+      }
+     },
+     {
+      "area": "con-asia",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "habitat2",
+       "from": "it is found across Asia",
+       "to": "it is found across Asia"
+      }
+     },
+     {
+      "area": "US-AK",
+      "kind": "breeds",
+      "word": {
+       "id": "map5",
+       "word": "habitat2",
+       "from": "it breeds in large colonies in Alaska",
+       "to": "it breeds in large colonies in Alaska"
+      }
+     },
+     {
+      "area": [
+       "sub-central-america",
+       "CHN"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map6",
+       "word": "range2",
+       "from": "In winter it visits Mexico, Central America",
+       "to": "China"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "locally distributed throughout the British Islands",
+       "to": "in the Shetlands"
+      },
+      "why": "“the British Islands” is the name of a group of islands that holds more than one area of the map’s set and is the name of none of them; the Outer Hebrides, Orkney and the Shetlands are groups of islands that the set does not have as areas"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "In the Færoes and Iceland",
+       "to": "to the Mediterranean"
+      },
+      "why": "of the first two the book says the bird had not been obtained there; “the Continent” is the mainland of Europe between two limits (“from … to”), and the only Europe of the map’s set holds the Færoes and Iceland as well"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "range1",
+       "from": "the northern districts of Africa",
+       "to": "the northern districts of Africa"
+      },
+      "why": "a part of a continent, told by a direction and not by the name of a land"
+     },
+     {
+      "word": {
+       "id": "nd9",
+       "word": "range1",
+       "from": "Palestine",
+       "to": "Palestine"
+      },
+      "why": "the book does not say here how far its Palestine reaches, so the name is not matched to one area of the map"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "to Kamchatka",
+       "to": "to Kamchatka"
+      },
+      "why": "a limit (“to”): how far east across Asia the book follows the bird; Kamchatka lies inside the filled Asia"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "up to 68° N. lat. on the Mackenzie River",
+       "to": "traced to Newfoundland"
+      },
+      "why": "limits (“up to”, “traced to”): how far north and how far east the book follows the bird in America, and the first is a river"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "the valley of the Amazon",
+       "to": "the valley of the Amazon"
+      },
+      "why": "the valley of a river; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range2",
+       "from": "the Indian region",
+       "to": "down to Zanzibar"
+      },
+      "why": "a region wider than India and a part of Africa told by a direction, neither of them the name of an area of the map’s set; Zanzibar is a limit (“down to”)"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "canary",
+       "from": "Occasionally it wanders to the Canary Islands",
+       "to": "Occasionally it wanders to the Canary Islands"
+      },
+      "why": "the book has the bird there only as an occasional wanderer"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Every area is filled whole: the main part of Norway for “some parts of Norway”, all of Asia for “across Asia”. Mexico is drawn as part of the map’s Central America. “About this map” lists the places the book names that are not drawn, the British Islands among them.",
+    "on": [
+     "nest1",
+     "nest5",
+     "range1",
+     "habitat2",
+     "range2",
+     "canary"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-ENG",
+      "su-SCT",
+      "su-WLS"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Ecology/p2/s1",
+      "from": "Britain"
+     }
+    },
+    {
+     "area": [
+      "sub-eastern-africa",
+      "sub-southern-africa",
+      "sub-southern-asia",
+      "con-south-america"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "eastern and southern Africa",
+      "to": "South America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899; sentences of Wikipedia’s add England, Scotland and Wales (for “Britain”) and four winter lands: South America, Southern Asia, and the regions Eastern Africa and Southern Africa. The first line below takes in Europe and all of North America; of Europe the map fills only those three and Norway, and of North America, as a summer land, only Alaska. Asia is filled whole. Egypt is filled as a breeding land for the book’s words; the lines below do not speak of breeding in Africa.",
+    "of": [
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "map6",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its summer range is wide. It takes in practically the whole Holarctic: Europe, Asia as far as the Pacific Ocean, and all of North America.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "For the winter it goes to the east and south of Africa, to southern Asia and to South America.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "All year round it is generally found near larger waters: a river, a lake, even the ocean.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2",
+      "say": "For nesting it has been seen to favour loess, a particular kind of ground.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Canada’s Species at Risk Act lists the bird as Threatened (in its Schedule 1).",
+      "on": [
+       "wp:Ecology/p5/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Across the world the bird is not rare, but its numbers are noted to be going down.",
+      "on": [
+       "wp:Ecology/p5/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Canada’s sand martins lost in 40 years",
+       "stat": {
+        "id": "can98",
+        "fig": "98",
+        "unit": "%",
+        "as": "98%",
+        "on": [
+         "wp:Ecology/p5/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Some populations have shrunk, or are under threat because their habitat is being lost and broken up. That is why the bird has some national and local protection.",
+      "on": [
+       "wp:Ecology/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In some parts of Norway, an 1899 book says, sand martins burrow into the turf roofs of peasants’ houses.",
+      "on": [
+       "nest5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The same book knows of nests in holes in old walls, in the cracks of a ruin, and even in huge heaps of sawdust.",
+      "on": [
+       "nest5",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book says overbearing house sparrows often turn small colonies out. Where large numbers gather, the sand martins are able to defy intruders.",
+      "on": [
+       "ousted"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "By mid-April sand martins are back in numbers in northern Ohio: about 10 days sooner than a hundred years ago.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People in the Americas know it as the bank swallow. Two more names for the same bird: collared sand martin, and common sand martin.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Of the riverbank”: that is the meaning of the species part of its scientific name. The word is made from ripa, Latin for riverbank.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus first described the bird, in 1758, under the name Hirundo riparia. His whole description: a swallow of ash-grey, white on the throat and belly.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "He already noted how it nests: in Europe, he wrote, it lives in winding holes in steep hills of sand.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book heads its account “The Sand-Martin” and gives the scientific name as Cótile ripária.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book: the flights south begin in August and end in October, though now and then, as an exception, birds have been noticed up to the end of November.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page passed sixty statements; the article’s line on leaving stands, and the doubts say where the two differ"
+  },
+  {
+   "say": "An 1899 book has the young, once they have left the nest, go to places near water and feed there all day on gnats and other insects.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page passed sixty statements; the article’s line on the food says the same of all the birds"
+  },
+  {
+   "say": "An 1899 book counts it among the earliest birds to arrive in spring, often there by the third week of March.",
+   "on": [
+    "first"
+   ],
+   "why": "agrees with the article’s line on Britain, which stands; the book’s dates of leaving are shown"
+  },
+  {
+   "say": "An 1899 book calls it the smallest of its family to visit the islands the book is about.",
+   "on": [
+    "first"
+   ],
+   "why": "the passage says “our islands” and does not name them; the size is shown as figures"
+  },
+  {
+   "say": "An 1899 book: the female’s band across the throat is rather narrower.",
+   "on": [
+    "female"
+   ],
+   "why": "a fine point, and Size and look has its four tiles"
+  },
+  {
+   "say": "Young birds have rufous tips and edges on some feathers of the wing.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "it needs two hard words for kinds of feathers; the book’s line on the young bird goes with the picture"
+  },
+  {
+   "say": "An 1899 book calls the eggs pure white, gives their average size as ·7 by ·48 in., and says two broods are generally raised in a season.",
+   "on": [
+    "nest4",
+    "food1"
+   ],
+   "why": "it agrees with the article’s line on the eggs, which stands; the size is in the book’s own units and is no number of the proved data"
+  },
+  {
+   "say": "An 1899 book: the young roost at night in large numbers in reed-beds and plantations.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page was near its length; the line on the roost in August stands"
+  },
+  {
+   "say": "Groups that come later travel with other kinds of swallow. For a while, depending on the weather, they stay at the big waters and keep away from the nesting places.",
+   "on": [
+    "wp:Ecology/p2/s4"
+   ],
+   "why": "the page was near its length; the line on the first arrivals says where they are"
+  },
+  {
+   "say": "Three or four subspecies are told apart, though only weakly.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "what follows it in the article is a list, not a sentence, and “subspecies” needs explaining"
+  },
+  {
+   "say": "The pale martin of northern India and south-eastern China was once sometimes counted as a sand martin; it is smaller and paler.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "about another bird"
+  },
+  {
+   "say": "Where both nest in central Asia, sand martins and pale martins share colonies and do not interbreed.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "about a second bird that the page does not otherwise name"
+  },
+  {
+   "say": "Africa’s banded martin looks very similar but is clearly larger and weighs almost twice as much.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "about another bird"
+  },
+  {
+   "say": "California counts it as threatened; it has populations there at two places on the coast and in the Sacramento Valley.",
+   "on": [
+    "wp:Ecology/p5/s4"
+   ],
+   "why": "a listing of one state; Conservation shows Canada’s beside the status"
+  },
+  {
+   "say": "Linnaeus gave only Europe as the place his bird came from; later that was narrowed to Sweden, his home country.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a point for specialists"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Sand martin”, the revision of 2 December 2026: its section Description gives a weight in a list that follows the word “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. One sentence there speaks of the weight of another bird, the banded martin. Wikidata, item Q25909, as it stood on 4 December 2026: no mass. Saunders, 1899, pp. 167–168, in the passages held for this page: none.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: the 1899 book’s 4·8 inches (12.2 cm) stands on the face. The article gives a length only in its list of measurements (12–13 cm), which a page does not cite; the two agree.",
+  "The wingspan: Wikidata’s 0.27 metre stands, named as Wikidata’s; its source is a paper on flight speeds. The article’s list has 26.5–29 cm and the card prints 27. The page shows the figure in metres, as the item gives it, so it cannot share a ruler with the book’s length in centimetres; the ruler sets the book’s two measures side by side.",
+  "The wing: the book’s “wing 4 in.” is one wing by the old measure of a skin, not the spread of both; it is named “Its wing” and kept apart from the wingspan.",
+  "The weight: only in the article’s list of measurements; not shown, and the sources say so.",
+  "The clutch: the article has four or five, the 1899 book usually 4–6. Both are shown.",
+  "The band: the article puts it on the breast, the 1899 book across the throat. The page follows the article.",
+  "The young bird: the article gives it rufous tips and edges on wing feathers, the 1899 book dull white tips above and buff below. The book’s stands, with its picture; the article’s is among the candidates.",
+  "The tunnel’s length is told in inches and feet, as the article has it; no source in hand gives it in metric.",
+  "The parasites: the article calls the nest a hotbed of them; the page says the nest is full of them before long. The 1899 book speaks of fleas.",
+  "The leaving: the article has the birds as good as gone from the breeding range when September ends; the 1899 book lets the flights south from the British shores end in October, with a few birds noticed up to the end of November. The article’s stands; the book’s is among the candidates.",
+  "The article’s words on loess and on the waters are one item of the pinned reading, which did not cut the two sentences apart; both lines of the page cite that item.",
+  "The map, Europe: the 1899 book has the bird all over “the Continent” in summer, from 70° N. to the Mediterranean, but not in the Færoes or Iceland. The map’s set has Europe only whole, with both, so the mainland is not drawn from the book. The article’s sentence that names Europe cannot fill it either: the generator refuses a fill of Wikipedia’s that would paint over the book’s Norway. So of Europe only Norway (the book) and England, Scotland and Wales (the article) are filled, and the line under the map says so.",
+  "The map, the British Islands: first filled as “Lives” for the United Kingdom and Ireland, as the guide says of a name that holds several areas. The second reader doubted both (the name is that of neither land), so the book’s words are listed as not drawn. England, Scotland and Wales are filled as “Breeds” for the article’s sentence on Britain (clause “named”); Ireland and Northern Ireland stay plain. Norway is filled as “Lives”: the book tells where the bird burrows there.",
+  "The map, Africa and Palestine: the book’s “northern districts of Africa” was first drawn as the region Northern Africa of the map’s set; the second reader took the words for a direction, not a name, so they are listed as not drawn. Egypt, which the book names outright as a breeding land, is filled. Palestine was first drawn as the State of Palestine; a second reader doubted it in the second round (the Palestine of 1899 was a wider region), so it is listed as not drawn, though it lies inside the filled Asia.",
+  "The map, Asia: filled whole as “Lives” for the book’s “across Asia”; Kamchatka stands after “to”, as an end. Two winter fills lie inside it: China (the book) and Southern Asia (the article).",
+  "The map, America: Alaska is the book’s; the Mackenzie River and Newfoundland are limits. Canada was first added for the article’s sentence on the bird’s numbers there; the second reader doubted it (the sentence is about a listing and a loss), and the fill was taken out. The rest of North America stays plain, though the article has the bird all over it: its sentences name Ohio (the north of one state, for a date of arrival) and California (populations at three sites, which read as cut off), and neither is filled.",
+  "The map, winter: the book’s Mexico and Central America are drawn as the map’s Central America, which holds Mexico; China is the book’s too. The valley of the Amazon, the Indian region and South-eastern Africa are no areas of the set. The article’s sentence adds four areas, each whole (clause “named”): South America, Southern Asia, and the regions Eastern Africa and Southern Africa.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same, names no year, and adds that the numbers are noted as going down. Canada’s own listing as Threatened is shown beside the status; California’s is named in status_read and among the candidates.",
+  "The lead: the tunnel in the bank is taken as what the bird is known for; the colonies and the kinds of bank stand under it.",
+  "Food pictures: only pairs that a reader has already held are used (a fly under “flies”, a beetle as a stand-in under “insects”); no picture was tried for gnats.",
+  "Not used from Wikidata: three habitats (river, char, quarry), which name no source, and the range map image.",
+  "The picture: its description and its credit were written with the figure open; no reader of pictures has held them against it yet (that reading is not a writer’s to start).",
+  "Length: 60 statements and about 1,180 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 350 of them. Two lines of the book’s were moved to the candidates when the page passed sixty statements.",
+  "Mended on 7 Dec 2026 for the owner’s ruling of that day: a land of Europe is drawn as its main part where the source speaks of the bird in Europe. Norway, which the book names for where the bird burrows, is drawn as its main part; Svalbard and Jan Mayen are no longer filled."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Ecology/p5/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Ecology/p5/s4",
+   "why": "a listing in one state of the United States, not the Red List; it names no Red List status and no year"
+  }
+ ]
+}

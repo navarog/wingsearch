@@ -1093,6 +1093,55 @@
    "rests_on": [
     "habitat1"
    ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Russia in Asia is filled whole for the book’s Siberia, though the book takes the bird there only as far as Lake Baikal. Its Asia Minor, a land of passage, and its Africa, which has an end in the south, are not filled for the book; the winter lands are drawn for a sentence of Wikipedia’s. “About this map” lists what is not drawn.",
+   "key_sha256": "444b0be82de22df0490eb2429f79937464df9f3b7784fef99263f2949d7c740e",
+   "note": "The book says \"breeds in Siberia as far as Yeneseisk and even Lake Baikal\", \"On migration our species is found in Asia Minor\" and \"In winter it is found in Africa down to Damara Land\". The map shows Russia (in Asia) under Breeds, Africa filled only for Wikipedia's \"southern and eastern Africa\", and these places in the \"not drawn\" list. The line matches all of this.",
+   "rests_on": [
+    "range5",
+    "habitat1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "Hungary and Russia in Asia are filled from a book of 1899; sentences of Wikipedia’s add the rest. Russia in Europe is filled whole, though the first line below names its south, and Serbia, named there too, is not filled.",
+   "key_sha256": "d3503ad38a11094a859540654c5a15909f4aef5f1e6393b84a667c5b57354019",
+   "note": "The legend fills Hungary and Russia (in Asia) from the 1899 book and the rest from Wikipedia. Russia (in Europe) is filled under Lives, though the line below says \"southern Russia\". \"Hungary, Romania and Serbia have it in large numbers\" names Serbia, which the map does not fill.",
+   "rests_on": [
+    "range5",
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Distribution/p1/s11",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Distribution/p1/s11"
+   ]
+  },
+  {
+   "bird": "Falco vespertinus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the areas “Ukraine (main part)” and “Romania” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Ukraine, Romania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "34bb6bd21bb90541550bb692f94e3530b0fd58d63220a2fd3008e6574e361e20",
+   "note": "The sentence says \"a significant amount […]\". This states breeding in both lands with no hedge on either, so Breeds is carried.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
   }
  ]
 }

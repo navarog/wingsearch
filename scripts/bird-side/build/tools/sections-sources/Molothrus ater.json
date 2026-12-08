@@ -1,0 +1,26 @@
+{
+ "bird": "Molothrus ater",
+ "files": {
+  "sections/wikipedia/Brown-headed_cowbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Brown-headed_cowbird",
+   "fetched": "2026-12-06T15:49:49Z",
+   "bytes": 247669,
+   "sha256": "fbf14be75f360adcf655b70bb2028634a340a07842a9d88e48a5327ce26bd33f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q901568.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q901568.json",
+   "fetched": "2026-12-05T02:38:43Z",
+   "bytes": 155004,
+   "sha256": "2ae4216364388846a178571225d05006d5617d473f6675e974f7fcbf7e757296",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q901568.html": {
+   "url": "https://www.wikidata.org/wiki/Q901568",
+   "fetched": "2026-12-06T15:49:59Z",
+   "bytes": 573026,
+   "sha256": "c65d1fe8b6d26980fd709adc57a069542acff15d733de0e8c603315f42108fb5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

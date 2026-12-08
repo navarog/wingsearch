@@ -1,0 +1,803 @@
+{
+ "bird": "Acrocephalus australis",
+ "slug": "australian-reed-warbler",
+ "name": "Australian Reed Warbler",
+ "sources": {
+  "wikipedia": "Australian_reed_warbler",
+  "wikidata": "Q1258056"
+ },
+ "why": [
+  "The lead is the song: Wikipedia’s article calls it loud and varied and tells how the males sing, and the 1865 book sets it above the songs of all but one of the bird’s European relatives. The book’s leaf has no figure of the bird, so the page opens with the lead and goes on to the measures.",
+  "Where the article gives numbers they are drawn: the bill against the tail, the nest’s width against its height, the days on the eggs against the days of feeding, and the nesting success as a share of a hundred. Behaviour is titled “Pairs and young”, since the song is the lead and the migration stands under Range. The map is the 1865 book’s two states, with Australia added from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The loud singer in the reeds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its song is varied and loud. It is described as a sweet, tuneful warble that has rich, flute-like notes and also hard notes with a metallic sound.",
+      "on": [
+       "wp:Song/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "After a gap of 3 to 5 seconds a pattern of sounds comes again, in varied combinations. Sets of such short sequences make up the song.",
+      "on": [
+       "wp:Song/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1865 book says its song is still louder and more melodious than that of any European bird of its genus but one.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "All through the breeding season males sing a great deal. One can be seen perched on the reeds as he sings, his front crown feathers raised and his throat feathers puffed out.",
+      "on": [
+       "wp:Courtship_and_breeding_behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "It is believed that the song tells females and other males how fit a male is, and plays a part in setting up and defending a breeding territory.",
+      "on": [
+       "wp:Song/p1/s3",
+       "wp:Courtship_and_breeding_behaviour/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "15–18",
+        "unit": "cm",
+        "as": "15–18 cm",
+        "on": [
+         "wp:Description_and_field_identification/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Its bill",
+       "stat": {
+        "id": "bill",
+        "fig": "17–23",
+        "unit": "mm",
+        "as": "17-23mm",
+        "on": [
+         "wp:Description_and_field_identification/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Its tail",
+       "stat": {
+        "id": "tail",
+        "fig": "51–71",
+        "unit": "mm",
+        "as": "51–71 mm",
+        "on": [
+         "wp:Description_and_field_identification/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "bill",
+        "label": "The bill"
+       },
+       {
+        "of": "tail",
+        "label": "The tail",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It looks long, slim and plain. Its feathers are a drab brown that changes as they wear.",
+      "on": [
+       "wp:Description_and_field_identification/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Fresh feathers are russet brown from crown to back. Chin and throat are white; underparts and belly are a duller reddish brown than the back.",
+      "on": [
+       "wp:Description_and_field_identification/p1/s6",
+       "wp:Description_and_field_identification/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in wetlands of many kinds, natural ones and ones made by people. Their water may be fresh, brackish or salt.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Both in the breeding season and outside it, the bird frequents dense, upright plants such as reeds, reedmace and rushes.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "It is often seen perched sideways, halfway up a reed stem.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Occasionally it is seen in shrubland and riverside woods around bodies of water, where it can be watched looking for food.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, an 1865 book’s word. “Seeds” is Wikipedia’s word; the article says the bird eats them occasionally."
+    },
+    {
+     "line": {
+      "id": "feed1",
+      "say": "Insects and spiders are its food, with molluscs and seeds occasionally. It looks for them in dense plants, mainly by itself and sometimes in a pair.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "between 2 and 4 eggs",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "four in number",
+         "to": "four in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13–15",
+        "unit": "days",
+        "as": "13 – 15 days",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "n-nest",
+      "say": "A deep cup of plants, some dead and some fresh, makes the nest. It is usually held up by reed stems, fresh or dead, 30 to 200 cm above the ground or the water.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "n-nestb",
+      "say": "An 1865 book has the nest hung from two or three reeds and made of the soft skins of reeds and of dried rushes.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The nest, across",
+        "stat": {
+         "id": "nestw",
+         "fig": "6.4–9",
+         "unit": "cm",
+         "as": "6.4 – 9 cm",
+         "on": [
+          "wp:Breeding/p1/s9"
+         ]
+        }
+       },
+       {
+        "label": "The nest, in height",
+        "other": true,
+        "stat": {
+         "id": "nesth",
+         "fig": "7–18.5",
+         "unit": "cm",
+         "as": "7 – 18.5 cm",
+         "on": [
+          "wp:Breeding/p1/s9"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "n-eggs",
+      "say": "An 1865 book describes the eggs as greyish white, thickly marked all over with blotches of yellowish brown, umber brown and bluish grey.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Pairs and young",
+   "tiles": [
+    {
+     "line": {
+      "id": "pair1",
+      "say": "A male and a female form a pair for one breeding season. Together they build the nest, the female doing more of the work, and feed the chicks.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "pair1b",
+      "say": "In the seasons that follow, the same two typically do not pair again.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Eggs sat on"
+       },
+       {
+        "label": "Chicks fed in nest",
+        "stat": {
+         "id": "nestling",
+         "fig": "10–13",
+         "unit": "days",
+         "as": "10–13 days",
+         "on": [
+          "wp:Breeding/p1/s11"
+         ]
+        }
+       },
+       {
+        "label": "Fed until aged",
+        "other": true,
+        "stat": {
+         "id": "fledged",
+         "fig": "28",
+         "unit": "days",
+         "as": "more than 28 days",
+         "on": [
+          "wp:Breeding/p1/s11"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "The female sits on the eggs. Both parents feed the chicks, in the nest and after they have left it."
+     }
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "South-eastern Australia has its breeding season from October to December. That of southern Australia begins in September and likewise ends in December.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "season1b",
+      "say": "An 1865 book calls it rather a late breeder, which scarcely ever begins before November.",
+      "on": [
+       "late"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "arrive",
+      "say": "The males come first. From July to August on they arrive where they will breed, ahead of the females, and set up a breeding territory.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Courtship_and_breeding_behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "AU-SA",
+       "AU-NSW"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "South Australia and New South Wales",
+       "to": "South Australia and New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "the banks of the rivers to the northward of Liverpool Plains",
+       "to": "the banks of the rivers to the northward of Liverpool Plains"
+      },
+      "why": "the book names rivers, and says where they lie only by a direction from a plain"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "South Australia and New South Wales are filled whole, though the 1865 book speaks of the sides of their rivers and lagoons. Australia as a whole is filled for a word of Wikipedia’s. The rivers north of Liverpool Plains that the book names are not drawn.",
+    "on": [
+     "habitat1",
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Australia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1865, but for Australia as a whole, which a sentence of Wikipedia’s adds. Tasmania lies inside that fill, though the book has the bird not living there. Papua New Guinea, where the first line below says the bird has been observed, is not filled. The map does not tell the breeding lands from the winter lands of the second line.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "No other bird of the genus Acrocephalus is native to Australia. Papua New Guinea, and islands near it, are other places where this one has been observed.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates with the seasons. It goes to the south-west and south-east of Australia to breed, and spends the winter throughout the east and north of the country.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1865 book calls it strictly migratory in South Australia and New South Wales, where it arrived in September and left again before winter began.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The same book says the bird does not live in Tasmania.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "This bird can be harmed by losing the places that suit it: when waters, or the reeds growing round them, are drained, cleared or burnt.",
+      "on": [
+       "wp:Threats_and_human_interaction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Climate change is shifting the dates on which migratory birds of south-east Australia arrive at their breeding grounds and leave them. How far this affects the Australian reed warbler itself is unknown.",
+      "on": [
+       "wp:Threats_and_human_interaction/p1/s2",
+       "wp:Threats_and_human_interaction/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nesting success",
+        "stat": {
+         "id": "succ",
+         "fig": "58",
+         "unit": "%",
+         "as": "58%",
+         "on": [
+          "wp:Breeding/p1/s12"
+         ]
+        }
+       }
+      ],
+      "note": "Predators at the nest are the main cause when nests are lost."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "While courting, a male builds something like a nest that is not fit for eggs and chicks: it lacks the strength and the shape. He makes it before breeding begins.",
+      "on": [
+       "wp:Courtship_and_breeding_behaviour/p1/s4",
+       "wp:Courtship_and_breeding_behaviour/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "This is thought to come from the choosing of a mate, and of a breeding territory, at the time when pairs form.",
+      "on": [
+       "wp:Courtship_and_breeding_behaviour/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Male and female look the same. An 1865 book says they are so exactly alike that one must dissect a bird to tell which it is.",
+      "on": [
+       "wp:Description_and_field_identification/p1/s5",
+       "sexes"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Acrocephalus, the name of its genus, can be translated from Greek as “topmost head”. It points to the peaked crown that the reed warblers of this genus have.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Australis, the second word of its scientific name, means “southern” in Latin. It stands for Australia, where the species has its range.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In the west of its range the bird has another name, “Koordjikotji”, said core'chee'caw'chee. It is the name in the Aboriginal language local to Perth and its surroundings.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1865 book heads its account with the scientific name Calamoherpe australis and the English name Reed-Warbler.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article says that every other species of its genus stays in one place, and that this one alone migrates.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "a statement about all the other birds of the genus, not about this one; the page takes from the sentence only that this bird migrates (see the doubts)"
+  },
+  {
+   "say": "By the most recent study its closest relative is a bird called the Caroline reed warbler; before that the Pitcairn reed warbler of South Polynesia was taken for it.",
+   "on": [
+    "wp:Taxonomy_and_evolution/p1/s5",
+    "wp:Taxonomy_and_evolution/p1/s6"
+   ],
+   "why": "two names of birds a child of ten does not know; not a thing the bird does"
+  },
+  {
+   "say": "Its genus once stood in a catch-all family, the Sylviidae, and now stands in the Acrocephalidae, a family of 7 genera with 60 species between them.",
+   "on": [
+    "wp:Taxonomy_and_evolution/p1/s1"
+   ],
+   "why": "the history of a family’s name; Its names keeps to the bird’s own names"
+  },
+  {
+   "say": "A study of DNA sorts the Pacific reed warblers into two main groups; the Australian species falls in the one with the Micronesian birds.",
+   "on": [
+    "wp:Taxonomy_and_evolution/p1/s3",
+    "wp:Taxonomy_and_evolution/p1/s4"
+   ],
+   "why": "hard for a child of ten, and the two sentences are not easy to read as one"
+  },
+  {
+   "say": "The article says there are two subspecies.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the two are named only in a list, which a page does not cite"
+  },
+  {
+   "say": "The wing tips end before the feathers that cover the base of the tail, so the wings look short; the lower leg and the feet look long.",
+   "on": [
+    "wp:Description_and_field_identification/p1/s2",
+    "wp:Description_and_field_identification/p1/s4"
+   ],
+   "why": "marks for telling the bird in the field, in words of feathers and bones that would need explaining"
+  },
+  {
+   "say": "A faint pale brown stripe runs over the eye, and the slightly longer crown feathers are often raised into a crest in song.",
+   "on": [
+    "wp:Description_and_field_identification/p1/s8"
+   ],
+   "why": "the raised crown feathers of the singing male stand in the lead already"
+  },
+  {
+   "say": "Young birds are much like adults, but yellowish brown below and above the tail; worn feathers turn duller, greyer or more olive.",
+   "on": [
+    "wp:Description_and_field_identification/p1/s9",
+    "wp:Description_and_field_identification/p1/s10"
+   ],
+   "why": "the page ran long; Size and look keeps the fresh colours"
+  },
+  {
+   "say": "An 1865 book gives the colours as olive-brown above and tawny or deep buff below, fading into white on the throat.",
+   "on": [
+    "look"
+   ],
+   "why": "the article’s colours stand on the face; the book’s differ only in the names of the browns (see the doubts)"
+  },
+  {
+   "say": "The article says the birds can have more than one mate, and mate outside the pair.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "not for a child of ten; the line on the pair of one season is enough"
+  },
+  {
+   "say": "It can be seen picking arthropods off the plants, in thick growth by the water and in shrubs and woods round it.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "says little that the first line of Food does not, and “arthropods” is a hard word"
+  },
+  {
+   "say": "An 1865 book gives the egg’s size in lines, and sets the nest at about two feet over the water.",
+   "on": [
+    "nest1",
+    "size1"
+   ],
+   "why": "the book’s measures are no numbers of the proved data; the article’s figures of the nest are drawn, and the old unit of the egg would need explaining"
+  },
+  {
+   "say": "An 1865 book saw it in great abundance on the banks of rivers north of Liverpool Plains.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a place the map cannot draw; it is listed under “About this map”"
+  },
+  {
+   "say": "An 1865 book likens its ways, and its nest, to those of the reed warblers of Europe.",
+   "on": [
+    "voice2",
+    "size1"
+   ],
+   "why": "a comparison with birds the page does not show; the song line keeps the part of it that is about this bird"
+  },
+  {
+   "say": "Long and thin, the bill bends down slightly and ends in a slight hook.",
+   "on": [
+    "wp:Description_and_field_identification/p1/s3"
+   ],
+   "why": "the page ran long; the bill’s length is shown as a figure and on the ruler"
+  },
+  {
+   "say": "An 1865 book found it everywhere along the sedgy edges of rivers and lagoons in South Australia and New South Wales.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page ran long; the two states stand on the map for these words, and the line under the legend names the rivers and lagoons"
+  },
+  {
+   "say": "It is also known to forage, sometimes, on mud in the open, close to rushes and reeds.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the page ran long; Food keeps what it eats and how it looks for it"
+  },
+  {
+   "say": "The same 1865 book also lists the name Acrocephalus australis, citing Gould’s Birds of Australia.",
+   "on": [
+    "syn2"
+   ],
+   "why": "a detail of the old names for a grown reader; Its names says under which name the book has the bird (see the doubts)"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Australian reed warbler”, the revision of 13 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1258056, as it stood on 1 December 2026: no mass. Gould, 1865, vol. 1, p. 402: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Australian reed warbler”, the revision of 13 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q1258056, as it stood on 1 December 2026: no wingspan. Gould, 1865, vol. 1, p. 402: none."
+  }
+ ],
+ "doubts": [
+  "The clutch: Wikipedia has 2 to 4 eggs, the 1865 book four. Both are shown, the article’s as the figure and the book’s words under it. Wikidata’s “litter size” is 2.4, by its look a mean, and is not shown.",
+  "Days on the eggs: Wikipedia has 13 to 15. Wikidata’s 14 days names as its only source the Handbook of the Birds of the World, the printed forerunner of a Cornell Lab site, and is not shown.",
+  "Wikidata’s range map image has no source of its own (it was imported from Wikipedia, and its file name speaks of eBird data); it is not shown and nothing was read from it.",
+  "When it comes: the article has the males arriving to breed from July to August on; the 1865 book has the bird arriving in September in South Australia and New South Wales. Both are shown, each named for its source (Pairs and young; Range).",
+  "When it breeds: the article gives October to December for the south-east and September to December for the south; the 1865 book says it scarcely ever begins before November. Both are shown, one under the other.",
+  "Tasmania: the 1865 book says the bird does not live there; the article does not name Tasmania at all. The map fills Australia whole for the article’s word (the rule of named lands). The area “Australia” of the map’s set holds Tasmania, but the picture is cut for the mainland and ends at 41° S, so that Tasmania all but falls outside it. A first wording of the line under the legend said that Tasmania is filled with the rest; the second reader doubted it, since the legend and the map in words do not show that, and the clause was taken out. What the book says of Tasmania stands as a small line of Range, named as the book’s. A fill of the mainland alone was not possible: it would have painted over the book’s two states.",
+  "Papua New Guinea is not filled. The article’s sentence says the bird has been observed there, which was read as a hedge of the kind of “reported”, not as a statement that it lives there. The line under the map says that it is not filled.",
+  "The parts of Australia that the article names for breeding and for winter (the south-west, the south-east, the east, the north) are directions, not areas of the map’s set; the map shows the whole country as “Lives”, the line under the map says that it does not tell the two apart, and the second line of Range tells the two seasons.",
+  "The first half of the article’s sentence on migration says that all the other species of the genus are sedentary. The writer was not sure of it and could not check it from the sources in hand; the page says of it only that this bird migrates.",
+  "The article’s sentence on threats uses “vulnerable” as an everyday word, not as a Red List category; no sentence of the article speaks of a status. The page’s line avoids the word.",
+  "The colours: the article says russet and rufous brown, the 1865 book olive-brown above and tawny or deep buff below. The article describes fresh and worn feathers apart, and says worn ones have an olive tinge; the two were not taken to disagree. The article’s stand on the face, the book’s among the candidates.",
+  "The nest’s height above water: the 1865 book’s “about two feet” lies inside the article’s 30 to 200 cm. The book’s measure is not shown: its measures are no numbers of the proved data.",
+  "Nesting success: the page keeps the article’s two words as the name of the row and does not say what counts as a success, since the article does not.",
+  "The game card prints a wingspan of 21 cm. A page shows the card’s nest type alone; no source in hand gives a wingspan or a weight.",
+  "The lead: the song is taken as what the bird is known for. That it is the one bird of its genus native to Australia stands under Range.",
+  "The name: the 1865 book places the bird in the genus Calamoherpe and lists Acrocephalus australis as a name from Gould’s folio work; today’s article uses Acrocephalus. Its names shows both, each as its source’s.",
+  "The seeds under the second food picture are, by the article, an occasional food; the line under the pictures says so.",
+  "Length: 54 statements and about 1,190 words on the face, above the guide’s aim. The map with its legend and its three lines, four rulers and the fixed lines of the status take a good part of them. The cuts made for length before the first round are among the candidates.",
+  "Second readings: round 601 read 61 items, 60 true and one doubt (the line under the legend, for its clause on Tasmania); round 602 read the two lines worded anew, both true; round 603 read the line under the map after a sentence was added to it."
+ ],
+ "status_read": []
+}

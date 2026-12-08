@@ -1,0 +1,47 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print begins 'I. gal′bula. (Lat. galgula or galbula, ...' and ends '... Fig. 321.) BALTIMORE ORIOLE. GOLDEN ROBIN. FIRE-BIRD. PEA-BIRD. HAM-MOCK-BIRD. HANGING-BIRD. HANG-NEST.' The vernacular names are in capitals and small capitals (type style), the second halves of the hyphened names in small capitals only. 'Balti-more' and 'Ham-mock' are divided at line ends; 'coat-of-' stands at a line end before 'arms'. Curly double quotation marks around 'Baltimore' in print as in the words (set off by spaces in print). The stress mark after 'gal' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe at the same place.",
+   "words": "I. gal'bula. (Lat. galgula or galbula, some small yellow bird of the ancients. “Baltimore” is not from the city of that name, but from the title of Sir George Calvert, first baron of Baltimore; the colors of the bird being chosen for his livery, or resembling those of his coat-of-arms. Fig. 321.) Baltimore Oriole. Golden Robin. Fire-bird. Pea-bird. Hammock-bird. Hanging-bird. Hang-nest."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points on the baseline; ranges joined by a short dash.",
+   "words": "Length 7.50–8.00; extent 11.50–12.50"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "U. S. and adjoining British Provinces; in the interior N. to Saskatchewan and Keewatin, about lat. 55°; W. in the U. S. nearly or quite to the Rocky Mts. of Montana, Wyoming, and Colorado, and in Brit. Am. to Assiniboia; S. in winter through Mexico and Central Am. to Panama; accidental in Cuba and the Shetland Islands; migratory; breeds nearly throughout its N. Am. range, the Gulf coast region probably only excepted."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It passes N. in late April and May, reaching our northern districts about the middle of the latter month."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "This is one of our famous beauties of bird-life, noted alike for its flash of color, its assiduity in singing, and its skill at the loom; its elaborately fabricated and perfectly pensile nests swaying from the tops of our shade-trees, which have one charm added when fired with such brilliancy as the Oriole brings to contrast with verdure."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'com-position' and 'some-what' are divided at line ends.",
+   "words": "Both sexes work diligently and intelligently at the nest, in the composition of which scarcely anything that can be woven or fitted seems to come amiss, and the materials consequently vary interminably; the shape is pouch-like, with the entrance somewhat contracted; the walls are firm, but thin, so that the cavity is comparatively large."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "'inac-cessible' is divided at the line end.",
+   "words": "The depth of the nest is commonly 5 or 6 inches, sometimes more, the width less; the situation is generally high in large trees, and out at the end of a branch, where it may be quite inaccessible."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Decimal points on the baseline; multiplication signs between the measures; 'Eggs 4-6' joined by a short dash.",
+   "words": "Eggs 4–6, oftenest 4 or 5, from 0.85 × 0.60 to 1.00 × 0.65, thus rather elongate; ground color a shaded white, irregularly spotted, blotched, clouded, and especially scrawled with blackish-brown and other heavy surface colors, together with subdued shell-markings."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The male sign stands after 'Adult'. From the second line on the text runs beside an engraving.",
+   "words": "Adult ♂: Black and orange. Head and neck all round, and back, black; rump, upper tail-coverts, lesser and under wing-coverts, most tail-feathers, and all under parts from throat fiery orange, of varying intensity according to age and season."
+  }
+ }
+}

@@ -1,0 +1,691 @@
+{
+ "bird": "Chalcophaps indica",
+ "slug": "asian-emerald-dove",
+ "name": "Asian Emerald Dove",
+ "sources": {
+  "wikipedia": "Common_emerald_dove",
+  "wikidata": "Q795565"
+ },
+ "why": [
+  "The article is short, and what it tells first of the look is the green of back and wings, which the bird’s English names carry; so the lead is the emerald wings. The 1909 book adds that the green turns to bronze in another light, and heads its account with a name made of that bronze. The packet names no figure of the book, so the page has no picture.",
+  "Where the sources give numbers they are drawn: the length the article gives, against the one male the 1909 book measured and that male’s wing. Habitat was thin and stands with Range under “Where it lives”. The map is the book’s (India’s main part, the Nicobars and Andamans, the Moluccas, Sri Lanka, Celebes), with south-east Asia added for the article’s opening sentence."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The dove with emerald wings",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The back and the wings of this dove are a bright emerald green. It is also called the green dove and the green-winged pigeon.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1909 book describes a male: the green of its wings and back is rich and metallic, and turns to a rich bronze when the specimen is held away from the light.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "That book heads its account “Indian Bronze-winged Dove”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "23–27",
+         "unit": "cm",
+         "as": "typically 23–27 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "One male from Mindoro, in a 1909 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "label": "The wing of that male",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "wing"
+        }
+       }
+      ],
+      "note": "The male that a 1909 book measured lies inside the span that Wikipedia’s article gives for the length."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a stocky pigeon of medium size. Head and underside are a dark, wine-tinted pink that turns greyish low on the belly.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The tail and the flight feathers are blackish. When the bird flies, broad bars of black and white are seen low on its back.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its bill is bright red and its eyes are dark brown; legs and feet are rufous (reddish brown).",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1909 book has the bill coral-red and dark at its base, the legs dark carmine and the feet bluish.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A grey crown marks the male; the female has none. He also has a white patch at the edge of his shoulders. Females tend to look browner and to carry a mark of grey on the shoulder.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "Young birds look like females, but brown scallops mark the feathers of body and wings.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s6",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s6",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is seeds and fruits, and they come from a wide range of plants.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks on the ground for fruit that has fallen. Little of its time is spent up in trees, except when it roosts.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two cream-coloured eggs",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Nest in a tree",
+       "stat": {
+        "id": "nesth",
+        "fig": "5",
+        "unit": "m",
+        "as": "up to five metres",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "court1",
+      "say": "Males do a bobbing dance when they court.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest, set in a tree, is a scant one made of sticks.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are cream-coloured.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The call is soft, low and moaning: a row of roughly six to seven coos that begins quietly and rises.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "Another call is nasal and is written “hoo-hoo-hoon”.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It goes about singly, as a pair, or as a small group.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It flies fast and straight. The wingbeats are regular, and now and then the wings give a sharp flick, as with pigeons in general.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Between patches of thick forest it often keeps low in flight. If something disturbs it, it frequently walks away.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tame",
+      "say": "It is generally tame, and people can come near it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-INX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Indian and Malay Peninsulas",
+       "to": "Indian and Malay Peninsulas"
+      }
+     },
+     {
+      "area": [
+       "su-INN",
+       "su-INA",
+       "ID-MA",
+       "ID-MU",
+       "LKA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "Nicobars, Andamans, Moluccas, Ceylon",
+       "to": "Nicobars, Andamans, Moluccas, Ceylon"
+      }
+     },
+     {
+      "area": [
+       "ID-SA",
+       "ID-GO",
+       "ID-ST",
+       "ID-SR",
+       "ID-SN",
+       "ID-SG"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range",
+       "from": "Celebes",
+       "to": "Celebes"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "Malay",
+       "to": "Malay"
+      },
+      "why": "the Malay Peninsula, the second of the two peninsulas in the book’s words; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "Indo-Chinese countries",
+       "to": "Indo-Chinese countries"
+      },
+      "why": "a group of countries that the book does not name one by one; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "Sunda Islands",
+       "to": "Sunda Islands"
+      },
+      "why": "a group of islands; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range",
+       "from": "New Guinea",
+       "to": "New Guinea"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India’s main part is filled whole for the book’s “Indian … Peninsula”. The book’s Ceylon is drawn as Sri Lanka, its Moluccas as Maluku and Maluku Utara, its Celebes as six areas: the five named Sulawesi, and Gorontalo. “About this map” lists the places the book names without a fill of their own; the fill of south-east Asia as a whole rests on a sentence of Wikipedia’s, not on the book’s words.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-south-eastern-asia",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Southeast Asia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1909, but for south-east Asia, which a sentence of Wikipedia’s adds. India’s main part and south-east Asia are filled whole, though the first line below has the bird only in their tropical and subtropical parts. The Indian subcontinent as a whole, named in that line too, is not drawn: of it the map shows India’s main part and Sri Lanka, from the book. New Guinea, named in the small line below, gets no fill of its own.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "This dove is native to Southeast Asia and the Indian subcontinent, in their tropical and subtropical parts. It stays there all year and breeds there.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1909 book lists the Indian and Malay Peninsulas, the Indo-Chinese countries, the Sunda Islands, the Nicobars, the Andamans, the Moluccas, Ceylon, Celebes and New Guinea.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in tropical forest and in other dense, wet woodland like it, and also on farms and in mangroves.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1909 book on Philippine birds says it may be found on nearly every island that has forest, or even a small growth of trees, to give it sheltered feeding grounds.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article calls this dove widespread, and common in tropical forests and in woodland like them.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A 1909 book on Philippine birds says it is abundant in no place.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Tamil Nadu, one of India’s states, has this dove as its state bird.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A 1909 book says collectors value this dove little, since it is so widely found. Yet its solitary, unobtrusive ways usually lead a beginner to mistake it for a rarity.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Flying through forests, this dove is particularly good at weaving its way.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Wikipedia’s article calls it the common emerald dove, and gives grey-capped emerald dove as one more name.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1743 George Edwards, an English naturalist, pictured and described the dove in a book of his. His English name for it was “Green Wing’d Dove”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "He drew a live bird, which was at a merchant’s home in Rotherhithe, near London. He was told that the East Indies were where it came from.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus, a Swedish naturalist, put the dove among the other pigeons in 1758 and coined the name Columba indica for it. The word indica means “Indian” in Latin; Linnaeus used it for the East Indies.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Today it is placed in the group (genus) Chalcophaps, which John Gould, an English ornithologist, introduced in 1843.",
+      "on": [
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1909 book on Philippine birds gives names for it, each with a place: ba-to ba-tó si-li (Manila), ma-ná-tad (Bohol), ac-bá-on (Ticao), ba-na-tá (Cagayancillo) and li-mú-kin (Calayan).",
+      "on": [
+       "names"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives the habitat as forest.",
+   "on": [
+    "wd:P2974"
+   ],
+   "why": "one word, and the article’s line on where it lives says more"
+  },
+  {
+   "say": "A 1909 book says Oates records two eggs of this dove, collected on Mindoro by the Steere Expedition.",
+   "on": [
+    "nest2"
+   ],
+   "why": "it tells who took two eggs and where, not what a clutch is; the names mean little to a child"
+  },
+  {
+   "say": "A 1909 book: the male’s forehead and the stripe over the eye are white and shade into slate-blue on crown and nape.",
+   "on": [
+    "habits1"
+   ],
+   "why": "feather detail of one specimen; the article’s grey crown stands under Size and look"
+  },
+  {
+   "say": "A 1909 book: the small feathers on the shoulder are tipped with white; the long wing feathers are dull brown.",
+   "on": [
+    "habits1"
+   ],
+   "why": "feather detail; the article’s white shoulder patch stands under Size and look"
+  },
+  {
+   "say": "A 1909 book: the iris is brown and the nails are horn-coloured.",
+   "on": [
+    "size1"
+   ],
+   "why": "the eye colour stands from the article; the nails are too small a thing"
+  },
+  {
+   "say": "A 1909 book gives more measures of the male from Mindoro: tail 92, bill 23, leg 27, middle toe with claw 30 millimetres.",
+   "on": [
+    "size2",
+    "unit"
+   ],
+   "why": "only the length and the wing are numbers of the data; the ruler shows those two"
+  },
+  {
+   "say": "The article counts six subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the sentence heads a list, and a page cites sentences alone; needs “subspecies” explained"
+  },
+  {
+   "say": "Linnaeus described it briefly and pointed to Edwards’s book.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "a detail of how a name was published; Its names keeps the name and what it means"
+  },
+  {
+   "say": "Two other doves, Stephan’s emerald dove and the Pacific emerald dove, were both held to be of the same species.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the sentence does not say with what they were held to be one species; a second reader doubted two wordings (round 601, round 602), and a line that says no more than the sentence tells a child nothing"
+  },
+  {
+   "say": "The name of Edwards’s book of 1743.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the title is six words long, and a line that holds it stands too close to the article by the measure; the line says “a book of his”"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Common emerald dove”, the revision of 23 November 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q795565, as it stood on 1 September 2026: no mass. McGregor, 1909, pp. 59–60, in the passages held for this page: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Common emerald dove”, the revision of 23 November 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q795565, as it stood on 1 September 2026: no wingspan. McGregor, 1909, pp. 59–60, in the passages held for this page: the only measure of a wing is one male’s wing of 152 millimetres; no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. The one ruler stands under Size and look, where its three rows belong.",
+  "The lead: the green of back and wings is taken as what the bird is known for; the English names carry it. That it is a state bird, which the card’s own line tells, stands among the fun facts.",
+  "The length: the article has 23 to 27 cm with “typically”; the 1909 book measured one male from Mindoro at 255 mm, which lies inside that span. Both are on the ruler, with that male’s wing (152 mm, a wing and no wingspan).",
+  "The wingspan: no source in hand gives one; the card prints 44 cm, which is not shown. The weight: none in any source.",
+  "Legs and feet: the article calls both rufous; the 1909 book has the legs dark carmine and the feet bluish. Both are shown, one under the other.",
+  "How common: the article calls the bird common in its habitats; the 1909 book, which treats the Philippines, calls it abundant nowhere. Both are shown under Conservation, the old book named as old.",
+  "The five metres: the article’s sentence can be read of the tree or of how high the nest sits. The figure’s name keeps to the sentence’s own order of words and decides nothing.",
+  "The call: the count of coos stands in a line with the article’s hedge; the build knows no unit word for coos, and none was asked for.",
+  "Hard words: “vinous” is said as wine-tinted, “rufous” is glossed as reddish brown, “genus” as group, “conspecific” as of one species, “immature” as young.",
+  "The two other emerald doves: the article’s sentence does not say with what they were counted as one species. A first wording read it of this bird, a second explained the sentence’s word for it; a second reader doubted both, and the line was dropped (it stands among the candidates).",
+  "The Philippine names: the book’s passage is a bare row of words and places. The page calls them names for the bird, each with a place, as their position under the heading of the account shows.",
+  "The map, the book’s fills: India’s main part for the peninsula the book calls Indian (the islands are named apart, so the main part is taken); the Nicobar and the Andaman Islands; Maluku and Maluku Utara for the Moluccas; Sri Lanka for Ceylon; for Celebes the six provinces that make up the island of Sulawesi (five carry its name, Gorontalo lies on its northern arm). All are “Lives”: the book’s row of names says no more.",
+  "The map, not drawn from the book: the Malay Peninsula, the Indo-Chinese countries and the Sunda Islands (no area of the set has such a name, and the two groups are not named land by land); New Guinea (an island that two lands share, so that no area of the set is the island; the box gives only the reason a second reader could check, that no area has the name).",
+  "The map, from the article: south-east Asia, the set’s subregion South-Eastern Asia, as “Lives” for the opening sentence, by the clause “part” (the sentence speaks of its tropical and subtropical parts). It takes in the Philippines, which the book treats and whose name no passage held for this page gives as a place, and the lands the book names without a fill of their own. The subregion also holds Indonesia’s half of New Guinea, East Timor and two small island territories of Australia in the Indian Ocean.",
+  "The map, not filled from the article: the Indian subcontinent (no area of the set has that name, and the set’s Southern Asia reaches as far as Iran); Tamil Nadu (named for a state’s emblem, not as a place of the bird, and it lies inside the filled India); the East Indies (no area). The article’s list of subspecies names lands too, but a list is no sentence.",
+  "The map, one area’s shape: in the map’s set the Andaman Islands are drawn with the shape of the whole island territory, which reaches over the Nicobars; the book names both groups, so nothing is filled that it does not name.",
+  "The 1909 book’s list reaches New Guinea and the Moluccas. Whether its birds there are today’s Asian emerald dove or one of the doves since split off, the sources in hand do not say; the page tells the list as the book’s.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box says Least Concern as well, and a box is no sentence.",
+  "Not used from Wikidata: the habitat “forest” (among the candidates).",
+  "Food pictures: both pairs were read before for other pages (the grain under “seeds” fits, the cherry under “fruits” is a stand-in)."
+ ]
+}

@@ -1,0 +1,1264 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cathartes aura",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This vulture is a scavenger. Nearly all it eats is carrion: dead animals, which it finds with sharp eyes and by smell.",
+   "key_sha256": "902bebc4d46729ae79ed297026784f98ca80d8b4828b2a76289cd40c0a65a1b1",
+   "note": "\"feeds almost exclusively […]\" and \"using its keen […]\" carry \"nearly all it eats is carrion\" and \"sharp eyes and by smell\".",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few birds can find food by smell. This one often flies low over the ground and picks up the scent of a gas that dead animals give off when they begin to decay.",
+   "key_sha256": "94046e55434a678aa7534f59c59e1bb00ef2c8326b95759614e2e3e9996a9294",
+   "note": "\"an ability that […]\": the hedge \"often\" is kept, and leaving out the gas's name is no fault.",
+   "rests_on": [
+    "wp:Feeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The part of its brain that handles smells is especially large, compared with other animals’.",
+   "key_sha256": "677d5f2af1f82c4d57dd0ba19ac2f9a94c9dce2c3e9d5ad0571fe9f61f7795f3",
+   "note": "\"The olfactory lobe […].\"",
+   "rests_on": [
+    "wp:Feeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its sharp sense of smell lets it search for carrion even under the leafy roof of a forest.",
+   "key_sha256": "894e2cc1488b02f94a96b5a77584038a1be7a9ba9b3450d28a13773ee47d26b4",
+   "note": "\"heightened ability to […]\": \"leafy roof of a forest\" is a plain word for canopy.",
+   "rests_on": [
+    "wp:Feeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Condors, king vultures and black vultures cannot smell carrion from far away. They follow the turkey vulture to a carcass.",
+   "key_sha256": "c35c5704a38f1412c824f51af6e53b4886417505bd9e99abe5310b4272f506ed",
+   "note": "\"King vultures, black […].\"",
+   "rests_on": [
+    "wp:Feeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 62–81 cm",
+   "key_sha256": "2dee1277e493b3f8ef9dc98465f6dabcad0bedbe1ba9bacc05ba99991abe72a2",
+   "note": "\"a length of […]\": the number, the unit and the span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 1.5–2 m",
+   "key_sha256": "0a68bc55d57dccbe7dac91654ab5ff066d5e3266b9b4de2c584fc3c5ea5db126",
+   "note": "\"a wingspan of […]\": it is said of the wingspan, and the number and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 0.8–2.41 kg",
+   "key_sha256": "b23e855bb3c0b206accca7170e9d5066ad1962e2b3b3b712e020c8cb4a20d306",
+   "note": "\"weight of 0.8 […]\": the number, the unit and the span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s head is small for its body, red, and has few feathers or none. The beak is rather short, hooked and ivory-coloured; most body feathers are brownish-black.",
+   "key_sha256": "ceca93bf62b818157f6f6639fe8a4c119a91fe42ecfc111767e79b3e60b6e2a9",
+   "note": "\"The adult's head […]\" and \"body feathers are […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the head as red, “from livid crimson to pale carmine”, the bill as dead white and the feet as flesh-coloured.",
+   "key_sha256": "f918ecc9d648e093101f0e0c0bce813fd4f9736aa540c29b42b679cf923959b4",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which reads \"Head red, from livid crimson to pale carmine ... bill dead white; feet flesh-colored\"; the source kind and year match, and leaving out the specks is no fault.",
+   "rests_on": [
+    "look"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The head of a young bird is gray, and the tip of its beak black. As it grows up, these turn to the adult’s colours.",
+   "key_sha256": "991b18095b8ef0049f2b5b3e382fedb63debd141209f934ccd1e2aeaaa1a6773",
+   "note": "The line follows 'The immature bird […].'",
+   "rests_on": [
+    "wp:Description/p2/s10"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most often it lives in fairly open land with woodland beside it. The woods matter for nesting and for roosting.",
+   "key_sha256": "7e83908896afeac1558338f0326ea5f3642890862692efd2b351169389f91579",
+   "note": "'Most often' keeps the hedge of 'most commonly found'. The rest matches 'relatively open areas […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America it generally keeps away from closed forest, where taking off may be hard. Often it tends to favour hills and low mountains, where getting into the air takes less effort.",
+   "key_sha256": "354ba205866a0e455eb97b90c61a2e7010240d1429d3bf3f24f00111a006a16f",
+   "note": "The hedges 'generally avoid', 'may hamper' and 'tend to […]' are all kept, and the line stays limited to North America.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The evidence points to farmland as a key habitat, mainly pasture and other lightly worked land, where it finds food and roosts.",
+   "key_sha256": "ad5de24b7fbbbb5a8559a5b90ea51d2dbd2b8cc79d0617d388fa374f8f4c320b",
+   "note": "This matches 'Evidence indicates agricultural […]'. Leaving out the row-crop clause is an omission, not an addition.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main food is carrion of many kinds, from shrews and mice up to big grazing animals. It prefers animals that died recently and avoids rotten carcasses.",
+   "key_sha256": "9dae415d739c152d94e3048cd9c23c57a6837a104dc8e3dcd4af850bd2ece2f4",
+   "note": "The line matches 'feeds primarily on […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often seen by roadsides, eating animals killed on the road, and near water, eating fish that washed up.",
+   "key_sha256": "8633bc8661f35c84f71ca3c8c031e8ee0c77e97df5efe2ab3ca39b1595f9e6e4",
+   "note": "'Often' is kept from 'can often be […].'",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It rarely, if ever, kills an animal itself. It may, rarely, eat plants too, such as pumpkin, grapes, juniper and coconut, and live frogs or insects.",
+   "key_sha256": "736859695763b556c6e87bbc6a48b14334324431e1e0225b23ee4109126e5a82",
+   "note": "The line keeps 'They rarely, if […]' and 'They may rarely […]... pumpkin, grape, juniper, coconut... live frogs, live insects'. Both hedges are kept, and the examples are given as examples.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alone, it is unable to tear the tough hide of a large animal. At a carcass the king vulture and the condors drive it off and cut the skin open first; that lets the weaker-billed turkey vulture get at the food.",
+   "key_sha256": "84d2da3cd8a95bfad497e1b0ba1b7a5ccfa673057506b28f4ba80da125f2ffad",
+   "note": "This matches 'is displaced in […]' and 'it cannot tear […].' 'The condors' stands for 'both types of condor'.",
+   "rests_on": [
+    "wp:Feeding/p5/s2",
+    "wp:Feeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "43721bdf73b1438c36fd808f24e985972ec4c98eb7b1d68688095c8c2cea01b3",
+   "note": "'Usually 2 eggs' keeps the hedge of 'Females generally lay […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: 30–40 days",
+   "key_sha256": "b57e3273af32c1edab5f340fcf2171cd69df24ae469526e3cca2de7ba46d453a",
+   "note": "The figure and the name match 'the young hatch […].'",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "care",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks of parents’ care: 10–11 weeks",
+   "key_sha256": "113dae415292841d3a40c5bb14a2a8a0f9e2297f76419e02a0f2c29322571cf2",
+   "note": "The ground says the adults \"care for them […]\"; the figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds little or no nest: the eggs lie on a bare surface, generally in a sheltered spot such as a cave, a cliff, a crack in the rock, a burrow, a hollow tree or a thicket.",
+   "key_sha256": "7ed393ecf28561c6f44b9340928f5aac64d765eee5d209979a3bca84261dc06e",
+   "note": "The line keeps \"little or no […]\", \"bare surface\" and the hedge \"generally\", and lists the same places as the ground.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the nests ordinarily on or near the ground, in hollow stumps or logs, generally in communities; sometimes high up in hollows of dead tree-tops, or on rocky ledges.",
+   "key_sha256": "348d11891fbad11e63c02fa0c1dca2bc15b741282b6f9db457d6ae2bd7d0bc28",
+   "note": "Coues, Key to North American Birds, 1903: \"ordinarily on or near ground, in hollow stumps or logs, generally in communities; but sometimes in hollows of dead tree-tops at a great height, or again on rocky ledges\". The hedges are kept and \"high up\" renders \"at a great height\".",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are the colour of cream, spotted with lavender or brown round the larger end. An egg is 6.5–7.5 cm long and 4.4–5.3 cm wide.",
+   "key_sha256": "7d5d12563eaa019a5748eb7030db8d432e1a8ea9d825686ce06b4dd672cbf834",
+   "note": "The ground gives \"cream-colored, with […]\" and \"6.5–7.5 cm\" long and \"4.4–5.3 cm\" wide; the line matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "chicks1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks hatch helpless. Both parents feed them with food they have swallowed and bring up again. Fledging comes at about 9 to 10 weeks, and family groups stay together until fall.",
+   "key_sha256": "ae2bd96754ee8abddd627f8e885dcdc9b3b91a0c86ca38da366db6c03ddddddb",
+   "note": "The ground gives \"altricial, or helpless […]\" and \"remain together until fall\"; the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s8",
+    "wp:Breeding/p2/s11",
+    "wp:Breeding/p2/s12"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "chicks1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the nestlings are covered with whitish down.",
+   "key_sha256": "96b0f39bf2bc33a4dc31bf80653e2d8502d8814b6bc048470c382ea7a3f965ef",
+   "note": "Coues, 1903, p. 703: \"Nestlings covered with whitish down\".",
+   "rests_on": [
+    "nestlings"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Turkey vultures roost in big groups; several hundred may roost together, sometimes with black vultures among them. By day they split up, and each looks for food on its own.",
+   "key_sha256": "06fabd6db4b8c62e9ff0dd67e8ba770cb84cea738579bf4a6f6144473eca4a7f",
+   "note": "The ground says it \"roosts in […]\" and that \"Several hundred vultures […]\"; the hedges \"may\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s1",
+    "wp:Ecology_and_behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At night it lets its body temperature drop by about 6 °C, to 34 °C.",
+   "key_sha256": "1bc0e503c65b8c24fac2304c3d846131f35a93bdd59fca573b9d06d5a5ca4e68",
+   "note": "The ground says it \"lowers its night […] ... to 34 °C\"; the line keeps \"about\".",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often seen standing with its wings spread wide, more often after a damp or rainy night. This is thought to dry the wings, warm the body and bake off bacteria.",
+   "key_sha256": "03ac85118e48c0893984fb1ddc031345c2b700e722d1113aaca3f31142522e01",
+   "note": "The ground has \"often seen standing […] ... stance\", \"believed to serve\" drying, warming and baking off bacteria, and \"more often following […]\"; the hedges are kept.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p2/s2",
+    "wp:Ecology_and_behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It beats its wings very seldom and uses rising thermals to stay in the air. When it soars, its wings form a shallow V, and it often tips from one side to the other.",
+   "key_sha256": "c207d4eb8c6efb5f148bdf2e32548fe391d4350a6c099f5a152ac9143a0ac364",
+   "note": "The ground says it \"flaps its […]\", and holds \"its wings […]\" while soaring; the line matches.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p4/s3",
+    "wp:Ecology_and_behavior/p4/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has no syrinx, the voice organ of birds. So the only sounds it can make are hisses and grunts.",
+   "key_sha256": "9eb1d8fcb1d29ab39d462ff64726a8ee53234b880020cd8c21937df642d37a0d",
+   "note": "Both grounds carry it: \"Because it lacks […]\" and \"Lacking a syrinx […].\"",
+   "rests_on": [
+    "wp:Description/p6/s2",
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States and Canada are filled whole for the book’s “U. S.” and “British provinces”, though the book has the bird north only to about 55° in Saskatchewan. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "496d23c8b7dcd562294df6561cac84df749bb104f5e71f69e4ab7648a8f5c76f",
+   "note": "The legend fills United States and Canada for the book's \"U. S.\" and \"British provinces\". The line itself admits the book's limit \"N. in Saskatchewan to about 55°\", and the \"Named in the book, not drawn\" list matches what it says \"About this map\" lists.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other New World vulture is so widespread. It lives from the south of Canada all the way to Cape Horn, at the southern tip of South America.",
+   "key_sha256": "30be3ead7a1cafbc5489eb6a9a91bd80a13127174613be23b23beae23ee7a4e5",
+   "note": "\"the most widespread […]\" and \"from southern Canada […]\" carry both sentences.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The southern United States has it all year round. Birds of the north may migrate, even as far as South America.",
+   "key_sha256": "10efde46cefc84044a859ecd7649e50173cddd76f08ec8a9a6c715896815ced7",
+   "note": "\"a permanent resident […]\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it resident north to about 40° on the Atlantic side and a few degrees farther on the Pacific coast; beyond that it migrates, “being starved out in winter”.",
+   "key_sha256": "8fdcc33d35d6b55d486f80183d3f2d04759a9dac3df7c6b4d3e884e9cf484b8d",
+   "note": "Coues, Key to North American Birds, 1903: \"resident N. to about 40° on the Atlantic side, and a few degrees farther on Pacific coast, beyond which migratory, being starved out in winter.\" The kind of source and the year match.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in the world, an estimate: 18,000,000 birds",
+   "key_sha256": "102b783c33d46aae9d7712e4c479555d96b71c5e6c38f5e1c52fe451e1ba1f96",
+   "note": "\"Its global population […]\"; the figure and the hedge \"estimate\" match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers appear to be holding steady. One danger is lead: a vulture that eats meat of an animal shot by hunters can swallow lead pellets with it, and the lead poisons the bird.",
+   "key_sha256": "0fa592d11e30491da889ee58199673684b9167a520425a4a573405ee9910171f",
+   "note": "\"Populations appear to […]\" carries the first sentence. \"ingestion of meat […]\" and \"leaches toxic lead […]\" carry the second.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p3/s4",
+    "wp:Relationship_with_humans/p2/s2",
+    "wp:Relationship_with_humans/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Laws protect it in the United States, Canada and Mexico. In the United States nobody may take, kill or keep one, or its eggs or feathers, without a permit.",
+   "key_sha256": "fd40c4602d9d03caf352c7c4543db20b67a3584cae49a2e28a5e76ca70749ca7",
+   "note": "The Migratory Bird […] in the US and the Conventions in Canada and Mexico carry the first sentence. \"illegal to take […] ... feathers except under permit\" carries the second.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p3/s1",
+    "wp:Relationship_with_humans/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "old-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oldest wild bird on record, at least: 23 years",
+   "key_sha256": "b92bb58ed40260694faaec8c76e8ebccb46a400df1b251506ba321840489cda4",
+   "note": "\"at least 23 […]\"; leaving out the months while keeping \"at least\" says no more than the grounds.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "old-captive",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lord Richard, a captive male, in 2025: 51 years",
+   "key_sha256": "b3bbdfbe0e8ae44def957ff9c9222706c1eed6aa8dacc4fc7807d83f84d52b50",
+   "note": "\"As of 2025 […].\"",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To cool off, it often lets its droppings run onto its own legs: as the water in them dries away, the legs cool. White streaks stay behind.",
+   "key_sha256": "2184a73a254a345831f78d175b7cc9bfb893577d9df5f7eeab495fb865e18fe7",
+   "note": "Grounds: \"often defecates on […]\", which \"causes white uric […].\" The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s5",
+    "wp:Ecology_and_behavior/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main defence is to throw up half-digested meat. The stuff smells foul, and that puts off most animals that come to rob a vulture’s nest.",
+   "key_sha256": "e662a3c81c4e5858fa9b906583e7f4f8659ce8544eba14b1ccc5626fcdff5ee4",
+   "note": "Grounds: \"primary form of […].\" \"Most\" is kept.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p3/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book tells of a curious habit of “playing possum”: wounded and caught, this vulture shams death, very well and often for a long time.",
+   "key_sha256": "41feb27c6c35ab8b8c786a37946d6f85008bdc323947cf84bec66f9536908c3c",
+   "note": "Coues 1903, p. 704: \"curious habit of 'playing possum,' by simulating death when wounded and captured; the feint is admirably executed and often long protracted.\" The book and year match the grounds.",
+   "rests_on": [
+    "possum"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A threatened adult at a nest may also pretend to be dead; or it may flee, or throw up on whoever disturbs it.",
+   "key_sha256": "1c15985b65737ff32d302619236517bfd603915b41a2daad4d33064b723c2f14",
+   "note": "Grounds: \"When adults are […].\" \"May\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its English name comes from a likeness: the grown bird’s dark feathers and red, bald head recall a male wild turkey.",
+   "key_sha256": "c68c6cf55ab1ee0399168959d50d617b8001a771a7bd24d51f97f9f313fe98f4",
+   "note": "Grounds: \"resemblance of the […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some North Americans call it “turkey buzzard” or just “buzzard”. In the Old World the name belongs instead to the genus Buteo and its members.",
+   "key_sha256": "2dae6789d3f606f571695fdeacc5b1eb4fcc5808ac17ab48253648ec06732bcc",
+   "note": "Grounds: \"known in some […]'\", and \"in the Old […].\" \"The name\" is best read as \"buzzard\", as the grounds say.",
+   "rests_on": [
+    "wp:Names/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“John crow” and “carrion crow” are names for it in some Caribbean areas.",
+   "key_sha256": "a53a7f06e0efd39ebb68e51844120c0fabc4beb88358a628986f50251452ebe1",
+   "note": "Grounds: \"In some areas […].'\"",
+   "rests_on": [
+    "wp:Names/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus was the first to describe it formally, in 1758. He named it Vultur aura.",
+   "key_sha256": "e06c575a20e358398e3d7bc47a5b4541beda964d85e485f2152f1fe2ab286684",
+   "note": "Grounds: \"first formally described […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains its genus name, Cathartes, as “kathartes, a purifier”.",
+   "key_sha256": "d01233840a8a25aacf50e6f9ab9164c91ae33933f16747169c426fb70385a703",
+   "note": "Coues 1903, p. 702, under the genus: \"CATHAR'TES. … kathartes, a purifier.\" The line speaks of the genus name, so it claims no more than the book does of the genus.",
+   "rests_on": [
+    "H:g"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s measure is “about 6 feet”; this page turns it into centimetres.",
+   "key_sha256": "2613803c924a30382ea5d16f82c4b4f3f09df91745d3b0c196807754727a3123",
+   "note": "Coues 1903, p. 703 gives \"extent about 6 feet\". The page shows \"about 182.9 cm\", which is the right conversion and keeps the \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "extent"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. in Saskatchewan to about 55°”, and the map does not draw it: a limit (“N. … to about 55°”): how far north the book has the bird; Saskatchewan lies inside Canada, which is filled.",
+   "key_sha256": "bd28599fde22d72f3dad51e2b3a360d926ae5c5ab8b76f17e54590523d8607e1",
+   "note": "The book's \"N. in Saskatchewan to about 55°\" is a northern limit. Saskatchewan lies in Canada, which the map fills under \"British provinces\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “resident N. to about 40° on the Atlantic side, and a few degrees farther on Pacific coast”, and the map does not draw it: limits told by a latitude and by two coasts; no area of the map’s set has these names.",
+   "key_sha256": "30102286359661b5fe1b94452df41771a3f737e9793db780830c43b8e3b24044",
+   "note": "\"resident N. to about 40° on the Atlantic side, and a few degrees farther on Pacific coast\" gives limits by a latitude and by coasts. It names no area of the map's set.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casual in New England”, and the map does not draw it: the book has it there only casually, as a straggler; no area of the map’s set has that name, and the land lies inside the filled United States.",
+   "key_sha256": "54b8dfefd03711e09ebf6625beb6365ad1581cdc4728ff092dfa1f6b0eca0a9c",
+   "note": "The book says \"casual in New England\", so the bird is only a straggler there and the rule does not fill it. New England lies inside the United States, which is filled for \"U. S.\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1903; the southern United States is marked “All year” for a sentence of Wikipedia’s. The first line below says the south of Canada; the map fills Canada whole, and the whole United States.",
+   "key_sha256": "782064c04f2358fe8cb3087e814fa1343c8032ca01be2cf29f669ee498fbabf5",
+   "note": "The book is of 1903, and \"permanent resident in […]\" carries the All year fill. The page's line says \"from the south of Canada\", while the map description lists Canada and the United States filled whole under Lives.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wild bird got its band in 1997 and was sighted once more in 2019, both times in California: at least 23 years and 4 months old.",
+   "key_sha256": "7592c42fb121fe633773e3dd9bc5dc3e434f779ddbf585f4e6f73caf2a634464",
+   "note": "The source says \"at least 23 […]\". The line matches it.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "59da3b7b98b7449a94cf1b57409e4384884f12a5cb6e29b2f6448d4109bd3903",
+   "note": "The book names \"U. S.\" as part of the range, and the bird is found there.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “British provinces”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "52c4122841eae271717b9ea11b322735a926c277c736637708e56b766cce7957",
+   "note": "\"British provinces\" is the older name for British North America, i.e. Canada, and the book has the bird there. The book means only the south of it, up to \"about 55°\" in Saskatchewan, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Lives”, for these words of the book: “S. through Central and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "48ea9446bead46b8ad5b563af90419834247e064f3091784d6ed745aeaeaecec",
+   "note": "The book says \"S. through Central and S. Am.\", but the area as given also holds Mexico. The book does not name Mexico; it is covered only by implication of going south from the U.S., and it is unclear whether \"Central Am.\" in 1903 included Mexico.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “S. through Central and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a8c0dfd49af4fae221393eb48559a2ec671d835e809b8e7412c7697b753a0219",
+   "note": "\"S. through Central and S. Am.\" names South America as range. Any part not meant is covered by the rule.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” is filled and listed under “All year”, for these words of Wikipedia’s: “southern United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "60496b0518b28559d5352d187af50b461ae04a72f33843057a16fe8de7832718",
+   "note": "\"It is a […]\" carries the All year fill without a hedge. The hedge \"may migrate\" is of northern birds only.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "60aeeaf35d7f25ba155582b101176314378967f150535f88c46e746b2ce81093",
+   "note": "The sentence says only \"listed as a […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "31c9b0739fa44781b900a40ad657064a5d4510af03e8d6641215f0d29d67d7b5",
+   "note": "\"Populations appear to […]\" states no other Red List status and no year, and it agrees with least concern.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p3/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food found by smell",
+   "key_sha256": "4d0e8f923d33b856543cffa25f4fdd6e14e4c0258236a3acb3e906dd454cb52a",
+   "note": "\"The turkey vulture […]\" and \"finds its food […]\" carry the title. The title does not say smell is the only way it finds food.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2",
+    "wp:Feeding/p4/s1",
+    "wp:Feeding/p4/s2",
+    "wp:Feeding/p4/s3",
+    "wp:Feeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "dbaca79dfc11e5bc81cb8c87ed19521afadcf5e535b3fe9ff5cbfe3b3ada9267",
+   "note": "The figure 62–81 cm is \"a length of […]\" in the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings spread, in a 1903 book",
+   "key_sha256": "2dff1fe263272bc5c29cfa034009475aed50f73612cfb601c93404fdbaf7d4d5",
+   "note": "Coues' \"extent about 6 feet\" means the spread of the wings. The grounds show the book as Key to North American Birds, 1903.",
+   "rests_on": [
+    "extent"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d4317c7e273dbba3a696719dca29e9d4dd1e31666cdcd17067115a643cc7ffa6",
+   "note": "Everything under the title is length, wingspan, weight and the colours of the head, beak and feathers, so it is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "extent",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "look",
+    "wp:Description/p2/s10"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "93977f63771e75a8b28a2197ea399fe88708242eb4d265c15329b147ec7858ee",
+   "note": "The quotation is from Coues, Key to North American Birds, vol. 2, 1903, which is a book of 1903.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "034996d9d69175fd1e8e147a4022bfdccb17db42bd8881ea19819abb6db94434",
+   "note": "Under the title stand roosting, the night-time temperature drop, the spread-wing stance and flight, which are behaviour, and \"only utter hisses […]\", which is voice.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s1",
+    "wp:Ecology_and_behavior/p1/s2",
+    "wp:Ecology_and_behavior/p1/s5",
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p2/s2",
+    "wp:Ecology_and_behavior/p2/s3",
+    "wp:Ecology_and_behavior/p4/s3",
+    "wp:Ecology_and_behavior/p4/s4",
+    "wp:Description/p6/s2",
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "62abab2d473019fe925d1ad6451ab58b19efddee161b6a90388531fe5a34741f",
+   "note": "Under the title stand the IUCN status, the population, threats and legal protection, which are conservation. The oldest wild bird (\"at least 23 […]\") and the captive bird of 51 years are life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Relationship_with_humans/p3/s4",
+    "wp:Relationship_with_humans/p2/s2",
+    "wp:Relationship_with_humans/p2/s3",
+    "wp:Relationship_with_humans/p3/s1",
+    "wp:Relationship_with_humans/p3/s2",
+    "wp:Description/p4/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United States and Canada are filled whole for the book’s “U. S.” and “British provinces”, though the book has the bird north only to about 55° in Saskatchewan. Central America, which the book also names, is not filled. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "eace9ceb03a3178d08d0aee1e31fdcac3641f6db217c6f4ed4a54822ab4c8ca2",
+   "note": "The legend fills the United States and Canada as \"Lives\" for \"U. S.\" and \"British provinces\". The book's \"N. in Saskatchewan to about 55°\" and \"S. through Central\" both stand under \"Named in the book, not drawn\", and Central America is absent from the filled areas.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “S. through Central”, and the map does not draw it: the book means Central America; the map’s area of that name also holds Mexico, which the book does not name, so it is left plain.",
+   "key_sha256": "c7bec5586e4a382a92d9692db77d020c7c9e9333fcb74e89b43665acf44f9dcf",
+   "note": "The book does say \"S. through Central and S. Am.\" and does not name Mexico. Nothing in the grounds shows that the map's Central America area holds Mexico, and the map fills \"Mexico\" as an area of its own, which suggests it does not.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1903, but for two places from sentences of Wikipedia’s: the southern United States, marked “All year”, and Mexico, filled whole for a sentence that names Baja California. The first line below runs the range from the south of Canada to Cape Horn; the map fills Canada whole and leaves Central America plain.",
+   "key_sha256": "4c6f9358580c6c68e42732c488740ffa91a8db4b88e4e7c7dadb6477c6839dcb",
+   "note": "The legend takes \"southern United States\" (All year) and \"Baja California, Mexico\" (Lives) from Wikipedia and the rest from Coues 1903. The page line \"from the south of Canada all the way to Cape Horn\" matches the article, and the map fills Canada and does not fill Central America.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Feeding/p3/s4",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Baja California, Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f89b998c54b745b303e40cf926a0f5d275be3a2886feed161ed0840fb8fbddda",
+   "note": "The sentence is about diet: \"stable-isotope analysis […]…\". It implies birds are present there, but it names the place in passing while speaking of food, so it is unclear whether it carries a \"Lives\" fill.",
+   "rests_on": [
+    "wp:Feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Food found by smell",
+   "key_sha256": "27368edd53ec4e85bd878cc1b7a480107b33d775153712520afaae5a902d61b3",
+   "note": "\"The turkey vulture […]\" and \"finds its food […]\" carry the title. Leaving out the eyes is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2",
+    "wp:Feeding/p4/s1",
+    "wp:Feeding/p4/s3",
+    "wp:Feeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The United States and Canada are filled whole for the book’s “U. S.” and “British provinces”, though the book has the bird north only to about 55° in Saskatchewan. For its “Central … Am.” seven lands are filled, Belize and Panama among them; Mexico, which the book does not name, is left plain.",
+   "key_sha256": "402023930a977340f9ac1dc8d44d0d61aee38134d53105dff731e9e2a989cedd",
+   "note": "The book gives \"U. S. and British provinces\", \"S. through Central and S. Am.\" and \"N. in Saskatchewan to about 55°\". The legend fills seven Central American lands, Belize and Panama among them, and does not list Mexico. The line reports this correctly.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1903; the southern United States is marked “All year” for a sentence of Wikipedia’s. The first line below runs the range from the south of Canada to Cape Horn; the map fills Canada whole and leaves Mexico plain, which the book does not name.",
+   "key_sha256": "0f43030ae4e74da46585ac092a741b6111cc1e27bc48cf307d65c308f3b451b4",
+   "note": "The grounds show the source as Coues, 1903. \"All year\" for the southern United States rests on Wikipedia's \"permanent resident in […]\". The page line runs \"from the south of Canada all the way to Cape Horn\". The map fills Canada and does not list Mexico, which the book does not name.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “Belize” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through Central and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8ebfb86ce72fc15fa5bdf02a9cc928980d12d930193380e83ab53d2385fc81fc",
+   "note": "The book says \"S. through Central and S. Am.\", which places the bird throughout Central America. But \"Central Am.\" is a larger region, not a name or shorter name of Belize, so the rule's test of naming this area is not clearly met.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “Guatemala” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through Central and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "62c3eb1ea43c18be71df931fb415d1724f814f1ca15ea420d01d412776306e20",
+   "note": "\"S. through Central and S. Am.\" covers Guatemala as part of Central America. It does not name Guatemala, and \"Central Am.\" means a wider land than this one area.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “Honduras” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through Central and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1026a26f5d4067c6ca05b07d730106b0d3f6aa7d5c942a12edbfce08b84d0b87",
+   "note": "\"S. through Central and S. Am.\" covers Honduras only as part of a larger region. The book's words do not name the area itself.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “El Salvador” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through Central and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e620e96b68759bdb9ab756f4af692880c5e13f6264f7e135f4faf6a5aa204384",
+   "note": "\"S. through Central and S. Am.\" covers El Salvador only as part of Central America, a region and not a name of this land.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “Nicaragua” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through Central and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1660f9b3e43ba6d8277d7741f5b76414f4ef6feff9cbbe3e240d6b26e10fd8e5",
+   "note": "\"S. through Central and S. Am.\" covers Nicaragua only as part of a larger region. It is not named.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “Costa Rica” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through Central and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1fe158cba44c9d6989a7d11b4d6f8ed039a49b3bf35e8b7732daaeed65383236",
+   "note": "\"S. through Central and S. Am.\" covers Costa Rica only as part of Central America. The book's words do not name it.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “Panama” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. through Central and S. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4b5671cc0351a3a35ebf6b08f301cefa5f14ff9fc1acf2bc6ba251603e9bf3c9",
+   "note": "\"S. through Central and S. Am.\" does not name Panama. It is covered only as part of the wider region, and since the range runs on into South America, the book's words leave it unclear whether Panama is counted within Central America.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The United States and Canada are filled whole for the book’s “U. S.” and “British provinces”, though the book has the bird north only to about 55° in Saskatchewan. Central America, which the book names only as a whole, is not filled, nor is Mexico, which it does not name.",
+   "key_sha256": "774d3c04774515709c3ece6bdea70d284da15b86535cfa0eecf4a4be3bf048c0",
+   "note": "The map lists \"Lives: United States of America, Canada, South America\" for the book's \"U. S. and British provinces … S. Am.\", and the book gives \"N. in Saskatchewan to about 55°\". \"S. through Central\" is under \"Named in the book, not drawn\", and the book's words do not name Mexico.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “S. through Central”, and the map does not draw it: the book means Central America, named as a whole; it names no land of that region one by one.",
+   "key_sha256": "4d5001980a573d0c3f252cb1a6a89bbdac2ba5542ae10e2124f040beab82405d",
+   "note": "The book says \"S. through Central and S. Am.\", which names Central America only as a whole and none of its lands one by one. The map lists \"S. through Central\" as not drawn.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled from a book of 1903; the southern United States is marked “All year” for a sentence of Wikipedia’s. The first line below runs the range from the south of Canada to Cape Horn; the map fills Canada whole, and leaves plain both Mexico, which the book does not name, and Central America, which it names only as a whole.",
+   "key_sha256": "a94fe09584e0e7019fa38c3727c05af07b9ece522b556b707be2fe0c868ff822",
+   "note": "The book is dated 1903. Wikipedia says \"a permanent resident […]\", matching \"All year: South (United States of America)\". The page line runs \"from the south of Canada all the way to Cape Horn\", Canada is filled under Lives, and neither Mexico nor Central America is filled.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "The United States without Alaska and Hawaii, and Canada, are filled whole for the book’s “U. S.” and “British provinces”, though the book has the bird north only to about 55° in Saskatchewan. Central America, which the book names only as a whole, is not filled, nor is Mexico, which it does not name.",
+   "key_sha256": "a3360de6850a1ff434db281fca283f9370554a91e2501f40506975c583cbe6e5",
+   "note": "The legend fills United States (main part) and Canada for \"U. S.\" and \"British provinces\". The book gives \"N. in Saskatchewan to about 55°\", names Central America only in \"S. through Central and S. Am.\", which is listed as not drawn, and never names Mexico.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Filled from a book of 1903; the southern United States is marked “All year” for a sentence of Wikipedia’s. The first line below runs the range from the south of Canada to Cape Horn; the map fills Canada whole, and leaves plain both Mexico, which the book does not name, and Central America, which it names only as a whole.",
+   "key_sha256": "0a455e5902418b87088f7473f61c66ada585c1691d45834070cc9d7ef14fdf9c",
+   "note": "The book is Coues 1903. \"All year\" for the southern United States rests on \"a permanent resident […]\", and the page's line \"from the south of Canada all the way to Cape Horn\" rests on Wikipedia's \"from southern Canada […]\". Canada is filled whole, Mexico is unnamed and Central America is named only as a whole and not drawn.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cathartes aura",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7daec0a6147d0b20fb654e96b0ed7f0c1542ec458eda55cd3ba2e874d1b5749f",
+   "note": "The book's \"U. S. and British provinces\" says the bird is found in the U. S., and \"breeds in most of range\" fits \"Lives\". \"Casual in New England\" marks only a part of the area, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  }
+ ]
+}

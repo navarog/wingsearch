@@ -393,7 +393,7 @@
    "map": {
     "fills": [
      {
-      "area": "RUS",
+      "area": "su-RUE",
       "kind": "lives",
       "word": {
        "id": "map1",
@@ -404,9 +404,9 @@
      },
      {
       "area": [
-       "ITA",
-       "FRA",
-       "ESP"
+       "su-ITX",
+       "su-FXX",
+       "su-ESX"
       ],
       "kind": "lives",
       "word": {
@@ -510,7 +510,7 @@
    },
    "which": {
     "id": "which",
-    "say": "Each land is filled whole, though the book mostly names a part of it, such as the south of Russia. North Africa, Abyssinia, Burma and Ceylon are drawn as the map’s Northern Africa, Ethiopia, Myanmar and Sri Lanka. “About this map” lists what the book names that is not drawn.",
+    "say": "Each area is filled whole, though the book mostly names a part of it: Russia in Europe for the south of Russia, and the main parts of Italy, France and Spain for the marshy parts of the first, the south of the second and the east of the third. North Africa, Abyssinia, Burma and Ceylon are drawn as the map’s Northern Africa, Ethiopia, Myanmar and Sri Lanka. “About this map” lists what the book names that is not drawn.",
     "on": [
      "range2",
      "habitat1",
@@ -542,7 +542,7 @@
     {
      "area": [
       "SWE",
-      "DNK"
+      "su-DNK"
      ],
      "kind": "breeds",
      "rule": "named",
@@ -846,7 +846,7 @@
   "The nest’s width is given by the article in feet alone (3 feet); the page keeps the feet and adds no metric figure of its own.",
   "The breeding height (3.0 to 12.2 metres): the article’s sentence does not say of what the height is (the nest above the ground, by the look of it); the page calls it the height the bird prefers for breeding and says no more.",
   "One species or two: the article reports that the American Ornithological Society split the bird in October 2026 into an Old World and a New World species, and that other authorities have not followed. The page stays with one bird, as the card, the article and Wikidata’s item do, and tells of the split under Its names. The 1899 book speaks of the Old World bird alone.",
-  "The map, Europe: Russia is filled whole for the book’s “south of Russia”, and Italy, France and Spain for its marshy parts, its south and its east. France and Spain are taken as whole lands, with their islands and far parts, as the rule says where the book names no far part by itself. “It visits” (France, Spain) is read as the bird being there; Sweden, Prussia, Poland (occasional or very rare) and the Azores (wanders) are not drawn from the book.",
+  "The map, Europe: the book’s “south of Russia” fills Russia in Europe, and its marshy parts of Italy, south of France and east of Spain fill the main parts of Italy, France and Spain. Until 7 Dec 2026 Russia, France and Spain were filled as whole lands, with their islands and far parts; the owner ruled that day that a land of Europe is drawn as its main part where the source speaks of the bird in Europe, and that a book’s southern Russia is drawn as Russia in Europe. In the second pass of that day Italy, which has no far part, is drawn as its main part too, by the letter of the ruling: Sardinia and Sicily, which the set has apart, are no longer filled. Denmark, filled for a sentence of the article, is drawn as its main part as well, without Bornholm. “It visits” (France, Spain) is read as the bird being there; Sweden, Prussia, Poland (occasional or very rare) and the Azores (wanders) are not drawn from the book.",
   "The map, Africa and Asia: “North Africa” is taken for the set’s Northern Africa, drawn as Winters for the book’s “principally in winter”; Abyssinia is Ethiopia, where the book says the bird has been found on the high table-lands. “The warmer portions of Asia as far as Burma” is not drawn: a part of a continent with a limit, and filling all Asia would pass the limit the book sets. India, Myanmar and Sri Lanka are drawn as Breeds for Blanford’s nesting months; the Carnatic has no area of its own and lies in the filled India.",
   "The map, from Wikipedia: the Americas are filled whole (clause “named”) for the opening’s list of continents, though the range ends in southern Canada. The same sentence names Africa, Asia and southern Europe; the generator lets no sentence paint over a book’s fill that lies wholly inside, so those three are not added, and the line under the map says that only the book’s lands are drawn there. The UK, Sweden and Denmark are marked Breeds for the sentences on first nestings; Finland (one pair, 2018, told among the fun facts) and Canada (inside the Americas) are not added. Australasia, named for one subspecies, has no area of that name and is not drawn, though the card counts Oceania.",
   "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a status.",

@@ -1,0 +1,26 @@
+{
+ "bird": "Larus argentatus",
+ "files": {
+  "sections/wikipedia/European_herring_gull.html": {
+   "url": "https://en.wikipedia.org/wiki/European_herring_gull",
+   "fetched": "2026-12-06T15:52:35Z",
+   "bytes": 360303,
+   "sha256": "e2911033e14845062d6c99b199991ef86d731679a81df994ebdd3771ee3fd218",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28236.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28236.json",
+   "fetched": "2026-12-05T05:45:51Z",
+   "bytes": 193822,
+   "sha256": "72f0ee26c2ae081af41e3d82363b5ec5e78f5a8e9bfd26a9991262886732e897",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28236.html": {
+   "url": "https://www.wikidata.org/wiki/Q28236",
+   "fetched": "2026-12-06T15:52:45Z",
+   "bytes": 703178,
+   "sha256": "8b10dd192211d9cbcf124f0e100e5b9f889ce9879167cef45c4b8a887fcc2641",
+   "licence": "CC0 1.0"
+  }
+ }
+}

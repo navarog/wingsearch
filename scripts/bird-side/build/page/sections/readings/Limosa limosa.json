@@ -1011,6 +1011,110 @@
     "wp:lead/p1/s3",
     "look"
    ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "key_sha256": "993d14e4f273f9d43b0fe19d5104706ddda8a226f67076a03327c7a71f372b38",
+   "note": "The line only states the owner's ruling for the book's word \"Scandinavia\". The book does use \"in Scandinavia\" of breeding (\"breeds, sparsely, as far north as lat. 64°–65° in Scandinavia\").",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Iceland and Germany are filled whole, though the book means the south-east of Iceland and Northern Germany. The Netherlands stand for its Holland, and the main part of Norway and Sweden, each whole, for its Scandinavia, where the book has the bird breed only sparsely and up to a line of latitude. The Færoes and Silesia are not drawn, and Russia is filled for Wikipedia’s words, not the book’s: “About this map” says why.",
+   "key_sha256": "fcabcdb6066ade72c91fa854c73d61fc70c6416370ae96501398ad292475247f",
+   "note": "The book says \"south-east of Iceland\", \"Northern Germany\", \"Holland\", and \"breeds, sparsely, as far north as lat. 64°–65° in Scandinavia\". The map lists the Færoes and Silesia as named but not drawn, and the legend shows Russia filled for Wikipedia's word \"Russia\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The book names “as far north as lat. 64°–65° in Scandinavia and Russia”, and the map does not draw it: a limit (“as far north as”): the book says how far north it breeds in these lands. For its Scandinavia the main part of Norway and Sweden are filled all the same, each whole; Russia is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "15f566e8554883f3911c8bbebef3a73fbde6ec4b5a79b63eba65c4cba03d7727",
+   "note": "The map text lists \"as far north as lat. 64°–65° in Scandinavia and Russia\" among the book's places that are not drawn. The legend fills Norway (main part) and Sweden for \"in Scandinavia\" and Russia for Wikipedia's \"far east of Russia\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. All of Russia is filled for Russia’s far east, in the first line below. The United Kingdom and Ireland are marked for winter, though the last line has godwits there all year. Central Asia, the Indian subcontinent and New Zealand are not drawn.",
+   "key_sha256": "7dc5579adeeb37ef1799e902cf1e1003c7fc8d20383cde85c085b4d6a94c1e63",
+   "note": "The book is of 1899, and Russia is filled for \"stretching from Iceland […]\". Wikipedia says the UK and Ireland have godwits \"all year-round\", and the map's lists do not include central Asia, the Indian subcontinent or New Zealand.",
+   "rests_on": [
+    "nest2",
+    "nest2",
+    "nest2",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3faf9c6b252ed273b762bcdf666380b69890d907ee9d620ff8e068bb2abe25ba",
+   "note": "The book says it breeds \"where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium\". That names Denmark as a breeding place, and under the rule meaning only part of an area is no fault.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "553e785b39dfc090f36d726eecfd01f0ccaf26a56c2ec7337e6bbceefed0dae1",
+   "note": "The book says it \"breeds, sparsely, as far north as lat. 64°–65° in Scandinavia\", and by the named ruling \"Scandinavia\" fills the main part of Norway. The latitude limit means only part of Norway, which is no fault under the ruling.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "35b20c44ba0e892da6540dff63fbc46f5bf3adfe807982fc4bc3e7d59df220b1",
+   "note": "The book says it \"breeds, sparsely, as far north as lat. 64°–65° in Scandinavia\", and by the named ruling \"Scandinavia\" fills Sweden whole. That the book's words cover only the south of Sweden is allowed by the ruling.",
+   "rests_on": [
+    "nest2"
+   ]
   }
  ]
 }

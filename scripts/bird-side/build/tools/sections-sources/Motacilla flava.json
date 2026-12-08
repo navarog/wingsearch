@@ -1,0 +1,26 @@
+{
+ "bird": "Motacilla flava",
+ "files": {
+  "sections/wikipedia/Western_yellow_wagtail.html": {
+   "url": "https://en.wikipedia.org/wiki/Western_yellow_wagtail",
+   "fetched": "2026-12-06T16:58:37Z",
+   "bytes": 210847,
+   "sha256": "e8bca307a03d5a30bda5a01c4f08f210e5c9db35074e79aa9733800b73893def",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25984.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25984.json",
+   "fetched": "2026-12-05T05:53:14Z",
+   "bytes": 193945,
+   "sha256": "9ebd32e864887a8d7b4d74e00d6e440ec343b7b658bb4bfbb3ff498b425db1ec",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25984.html": {
+   "url": "https://www.wikidata.org/wiki/Q25984",
+   "fetched": "2026-12-06T16:59:03Z",
+   "bytes": 674060,
+   "sha256": "419508c82c6fe07c6315d3c13f2171c88e2b29935a352d95a3ed3faa6c011cf9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

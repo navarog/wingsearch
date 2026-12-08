@@ -1,0 +1,45 @@
+{
+ "bird": "Ammodramus savannarum",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Eastern U. S. and southern Canada",
+   "fact": "map1",
+   "why": "“breeds throughout its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Eastern U. S. and southern Canada",
+   "fact": "map1",
+   "why": "“breeds throughout its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "extends in winter to some of the West India Islands, Mexico, and even Central America",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "extends in winter to some of the West India Islands, Mexico, and even Central America",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "W. to the Plains",
+   "why": "a direction and a limit (“W. to”), and plains are no area of the map’s set",
+   "fact": "nd1"
+  },
+  {
+   "words": "resident in the Southern States",
+   "why": "a group of states that the map’s set does not have under that name; the United States is already filled, as “Breeds”",
+   "fact": "nd2"
+  }
+ ]
+}

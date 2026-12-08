@@ -267,14 +267,24 @@ async function picturesLost(page: Page) {
 /**
  * The boxes that are known to scroll sideways on a phone 390px wide, as their pages were passed: the box behind
  * the wingspan, which holds the address Wikidata names as its source (https://app.bto.org/birdfacts/results/…),
- * a word with no place to break that is wider than the box's line. On five pages it runs through the box's
- * padding to the box's edge; on these two it is 2 and 3px wider than the box, which then scrolls sideways.
+ * a word with no place to break that is wider than the box's line. On other pages it runs through the box's
+ * padding to the box's edge; on these it is 2 or 3px wider than the box, which then scrolls sideways.
+ * The Eurasian Wryneck's box also holds the address of an archived copy of that page, a longer word than any
+ * box is wide: it scrolls sideways by 316px on the phone, and by 124px in a window 1280px wide, where it is the
+ * one box that does (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
  * The pages' own browser tests look at the width of a page and not of a box. Pinned and not mended here: a page
  * is changed where it is made. A pin whose box no longer scrolls fails, so it goes with the correction.
  */
 const KNOWN_TO_SCROLL: Record<string, string[]> = {
   'red-crossbill': ['p-red-crossbill-span'],
   'bearded-reedling': ['p-bearded-reedling-span'],
+  'eurasian-treecreeper': ['p-eurasian-treecreeper-span'],
+  'dartford-warbler': ['p-dartford-warbler-span'],
+  'garden-warbler': ['p-garden-warbler-span'],
+  'eurasian-wryneck': ['p-eurasian-wryneck-span'],
+}
+const KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW: Record<string, string[]> = {
+  'eurasian-wryneck': ['p-eurasian-wryneck-span'],
 }
 
 /**
@@ -461,7 +471,7 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
     // Every "i", and the map's own button, opens its box, whole inside the window, and "Close" closes it.
     const pressed = await boxFaults(page)
     expect(pressed.wrong, `${where}: the boxes, each opened by its button`).toEqual([])
-    expect(pressed.sideways, `${where}: boxes that scroll sideways`).toEqual(isMobile ? KNOWN_TO_SCROLL[slug] ?? [] : [])
+    expect(pressed.sideways, `${where}: boxes that scroll sideways`).toEqual((isMobile ? KNOWN_TO_SCROLL : KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW)[slug] ?? [])
     expect(pressed.openers, `${where}: buttons that open a box`).toBeGreaterThanOrEqual(on.boxes)
 
     expect(await layoutFaults(page), `${where}: the part inside the site’s page`).toEqual([])
@@ -1097,8 +1107,9 @@ const mapLines = (page: Page) => side(page).locator('svg.rangemap').evaluate(svg
   }
 })
 
-// A test for every five birds, in the order of the part's index, so a bird that gets the part adds a
-// map to the last test or a test, and no test grows with the list. The measure is most of the time: it
+// A test for every five birds, in the order of the part's index, with the maps dealt evenly over the
+// tests: four or five maps a test from sixteen birds on. A bird that gets the part adds a map to a test
+// or a test, and no test grows with the list. The measure is most of the time: it
 // takes a second or two a picture, most for a map of the whole world, where a bird's page and the
 // picture of its map take a second. (What is to be compared on a map is worked out by the build's
 // tool from the page's own rules. scripts/bird-side/site-maps.py answers the one question that was
@@ -1109,20 +1120,26 @@ const mapLines = (page: Page) => side(page).locator('svg.rangemap').evaluate(svg
 // for each picture, on the sum) hold for the maps of each test together, where they held for the
 // maps of all the birds together: that asks more. A test whose maps are all of small islands could
 // fall under the floor where the whole list would not, and the fewer maps a test has the sooner
-// that happens. Of today's 110 maps three are under a floor alone at the desktop's size (a map of a
-// coast and a few islands has next to nothing to compare), and of the tests of five the one that
-// comes nearest has 1.14 times what its floor asks. The tests follow the index, so a bird that gets
-// the part moves the birds after it from test to test: of the orders today's birds could stand in,
-// about one in fourteen has a test under a floor at the desktop's size, and none at the phone's,
-// where a map has five times the pixels. A test that falls under a floor with no pixel wrong has
-// small maps that came to stand together; it says nothing against a map.
+// that happens. So no test is what the fives leave over. Cut into plain fives, the last test held the
+// last one, two or three maps of the index, and the last of the index is the Silvereye's, which has a
+// third of a floor alone at the desktop's size: with 193 birds that test had 1.10 times what its floor
+// asks, and with any one bird but the Silvereye taken out it was two maps, the Silvereye's and the
+// one before it, under a floor with no pixel wrong (8 Dec 2026). Of the 193 maps of that day five are
+// under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to
+// compare), and of the tests the one that comes nearest has 1.34 times what its floor asks; with any
+// one bird taken out no test is under a floor. The tests follow the index, so a bird that gets the
+// part moves the birds after it from test to test: of the orders those birds could stand in, about
+// one in seventeen has a test under a floor at the desktop's size, and none at the phone's, where a
+// map has five times the pixels. A test that falls under a floor with no pixel wrong has small maps
+// that came to stand together; it says nothing against a map.
 //
 // A test loads its first bird from the card's address, and the page then goes on to each next bird
 // (e2e/open-page.ts). The pictures of all the maps were the same, byte for byte, taken either way
 // (7 Dec 2026, at both sizes of the window).
 const MAPS_A_TEST = 5
-for (let first = 0; first < BIRDS.length; first += MAPS_A_TEST) {
-  const birds = BIRDS.slice(first, first + MAPS_A_TEST)
+const MAPS_TESTS = Math.ceil(BIRDS.length / MAPS_A_TEST)
+for (let k = 0; k < MAPS_TESTS; k++) {
+  const birds = BIRDS.slice(Math.floor(k * BIRDS.length / MAPS_TESTS), Math.floor((k + 1) * BIRDS.length / MAPS_TESTS))
   const which = birds.length > 1 ? `${birds[0].name} to ${birds.at(-1).name}` : birds[0].name
   const title = `the map on the site draws the coast and no other line, and leaves no seam between two areas (${which})`
   test(title, async ({ page, context, baseURL }) => {
@@ -1173,7 +1190,9 @@ test('the measure of the map’s seams says so when the land of a map is a shade
   test.setTimeout(60_000)
   await visitor(context, baseURL)
   await tallWindow(page)
-  const { id, slug } = BIRDS.at(-1)
+  // A bird that is named, and not the last of the index: a batch gives the index another last bird, and on a map
+  // that is mostly sea a land a shade off is fewer pixels than this test asks for (the Silvereye's: 676).
+  const { id, slug } = THREE[0]
   await open(page, id)
   await allArrives(page)
   await side(page).locator('svg.rangemap').evaluate((svg: SVGElement) => svg.style.setProperty('--map-land', '#e4e1d4'))

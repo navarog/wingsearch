@@ -1,0 +1,25 @@
+{
+ "bird": "Sylvia borin",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf171",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small, plain bird perched on a sloping branch, seen from the side with its head raised to the right. It has a short thin bill, a dark eye, a darker back and wings, pale underparts and a longish tail; grasses and bushes stand behind it.",
+   "agrees": true,
+   "remark": "The figure is a black-on-cream engraved vignette of one small, unmarked bird in side view, perched on a thick sloping bough, its head and short thin bill raised to the upper right, with a dark eye, darker back and wings, pale throat and underparts and a moderately long tail; bushes stand behind it on the left and grasses behind it on the right. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the body lies on a diagonal with the tail pointing down to the lower left, that the perch is a thick bark-covered log or broken bough sloping down to the right which the feet grip, that there is a dark fern-like or heathery plant at the right and more grass in the foreground, and that the figure has no border and no lettering.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf171",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 49, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top of the page is 49, beside the running head SYLVIINAE, and the figure stands in the upper part of the page, above the heading THE GARDEN-WARBLER and the text. I searched all four enlarged quarters and found no name, initials or monogram; the small strokes along the lower edge are grass and hatching, not letters, so the statement that no maker's name was read holds. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

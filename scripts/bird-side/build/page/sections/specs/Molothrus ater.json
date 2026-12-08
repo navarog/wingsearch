@@ -1,0 +1,825 @@
+{
+ "bird": "Molothrus ater",
+ "slug": "brown-headed-cowbird",
+ "name": "Brown-Headed Cowbird",
+ "sources": {
+  "wikipedia": "Brown-headed_cowbird",
+  "wikidata": "Q901568"
+ },
+ "why": [
+  "The lead is the missing nest: the article, the 1903 book and the game card all open with it. The bird lays in nests that other birds built, and the numbers of those birds are drawn on one ruler, with the 1903 book’s count beside them in a line. The page has no picture, because the packet names no figure of the book.",
+  "Nesting keeps its place, though the bird has no nest: it holds the eggs, what the 1903 book says of them, and what the owners of a nest do about a strange egg. Behaviour is what the cowbird does after laying, with one study’s two shares on a ruler. No source gives a clutch, and a note in the sources says so."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "No nest of its own",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird builds no nest. Its eggs are laid in nests made by other small perching birds, particularly by those whose nests are shaped like a cup.",
+      "on": [
+       "wp:Brood_parasitism/p1/s1",
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "The birds that own the nest feed the young cowbird, at the cost of their own young.",
+      "on": [
+       "wp:Brood_parasitism/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "At least this many kinds of bird have had its eggs in their nests",
+        "stat": {
+         "id": "hosts",
+         "fig": "220",
+         "unit": "species",
+         "as": "220 host species",
+         "on": [
+          "wp:Brood_parasitism/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Kinds of bird known to have brought up young cowbirds",
+        "other": true,
+        "stat": {
+         "id": "raised",
+         "fig": "140",
+         "unit": "species",
+         "as": "More than 140 different species",
+         "on": [
+          "wp:Brood_parasitism/p1/s3"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "Hummingbirds and raptors (birds of prey) are among the 220."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book likens it to the European Cuckoo: it lays its eggs “by stealth” in the nests of various other birds, especially warblers, vireos and sparrows.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "By then, the book says, the list of birds whose nests had held a cowbird’s egg stood at about 100: “there seems to be really little choice”.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–22",
+        "unit": "cm",
+        "as": "16–22 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "lenf"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread, on average",
+       "stat": {
+        "id": "span",
+        "fig": "36",
+        "unit": "cm",
+        "as": "36 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ],
+        "others": [
+         {
+          "id": "ext-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "30–60",
+        "unit": "g",
+        "as": "30–60 g",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       },
+       {
+        "label": "A female, on average",
+        "stat": {
+         "id": "w-f",
+         "fig": "38.8",
+         "unit": "g",
+         "as": "38.8 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "A male, on average",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "49",
+         "unit": "g",
+         "as": "49 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown male is black with an iridescent shine, and his head is brown.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book calls the grown male a lustrous green-black, iridescent with steel-blue, purple and violet.",
+      "on": [
+       "male"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The grown female is a little smaller, and dull grey. Her throat is pale, and her underparts have very fine streaks.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The cowbird is an icterid, and typical of one in its general shape. A head and beak like a finch’s, and its smaller size, set it apart.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open country, or in country that is half open.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "People commonly see it at bird feeders in the suburbs.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "As people cleared forested land, cowbirds grew in number and their range grew too.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_habitat/p1/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Distribution_and_habitat/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds and insects are its main food. Berries it eats rarely.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food on the ground. Often it follows grazing animals, horses and cattle for example, and catches the insects that the big animals stir up.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Before settlers came from Europe, it was herds of bison that cowbirds followed across the prairies.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "The number of bison fell dramatically, but the cowbird was able to adapt: it gained from the new grazing animals that settlers brought in across North America.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs from one female in one season",
+       "stat": {
+        "id": "season",
+        "fig": "40",
+        "unit": "eggs",
+        "as": "up to 40 eggs",
+        "on": [
+         "wp:Brood_parasitism/p1/s5"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Days until its egg hatches",
+       "stat": {
+        "id": "hatch",
+        "word": "nest3",
+        "from": "10 or 11",
+        "to": "10 or 11"
+       },
+       "whose": "A 1903 book’s words."
+      },
+      {
+       "kicker": "How often grey catbirds reject its eggs, in experiments",
+       "stat": {
+        "id": "catbird",
+        "fig": "95",
+        "unit": "%",
+        "as": "more than 95%",
+        "on": [
+         "wp:Host_response/p2/s6"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A 1903 book: most often one cowbird egg lies in a nest, but sometimes 2, 3 and even 4 are found.",
+      "on": [
+       "nest7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, in the 1903 book: white or whitish, fully speckled and dashed with browns and neutral tints, in patterns that vary a great deal.",
+      "on": [
+       "nest7"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The same book: the egg hatches sooner than the eggs of most birds, and that is plainly a further advantage.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "host1",
+      "say": "Sometimes the birds whose nest it is notice the cowbird’s egg. What they do then differs from one kind to the next.",
+      "on": [
+       "wp:Host_response/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "host1b",
+      "say": "The blue-grey gnatcatcher abandons its nest, and so loses its own eggs too. The American yellow warbler buries the egg beneath material of the nest, and there it perishes. The brown thrasher throws the egg out of the nest.",
+      "on": [
+       "wp:Host_response/p2/s3",
+       "wp:Host_response/p2/s4",
+       "wp:Host_response/p2/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Cowbirds seem to come back from time to time to check on the eggs and young they have left.",
+      "on": [
+       "wp:Parasite_response/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "If their egg has been taken out, they may strike back: this has been named “mafia behavior”.",
+      "on": [
+       "wp:Parasite_response/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Cowbirds also destroyed nests, which forced the owners to build new ones: a kind of “farming behavior”.",
+      "on": [
+       "wp:Parasite_response/p2/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "After its egg was taken out, it came back and ransacked the nest (one study)",
+        "stat": {
+         "id": "mafia",
+         "fig": "56",
+         "unit": "%",
+         "as": "56%",
+         "on": [
+          "wp:Parasite_response/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "How often it then laid in the newly built nests",
+        "other": true,
+        "stat": {
+         "id": "farm",
+         "fig": "85",
+         "unit": "%",
+         "as": "85%",
+         "on": [
+          "wp:Parasite_response/p2/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It often travels in flocks. Some flocks are mixed: red-winged blackbirds join in (in spring particularly), or bobolinks (in fall particularly), and also European starlings or common grackles.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "Temperate N. Am.",
+       "to": "Temperate N. Am."
+      },
+      "why": {
+       "id": "map1w",
+       "say": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+       "on": [
+        "habits1"
+       ]
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "habits1",
+       "from": "S. in winter through Mexico",
+       "to": "S. in winter through Mexico"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Temperate N. Am.”: the temperate part of North America. For those words the map fills Canada and the main part of the United States, each whole, which is more land than the book means. Mexico is filled whole as a winter land.",
+    "on": [
+     "habits1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1903. It names the temperate part of North America, and Canada and the main part of the United States are filled whole; the first line below adds the subtropical part. The south of the United States, a winter land in the second line, is not marked as one.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "This bird is native to North America, in its temperate and its subtropical parts.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the south of its range it stays all year. Northern birds spend the winter in Mexico and the south of the United States, and go back to their summer homes around March or April.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book gives its range as temperate North America, going south in winter through Mexico, and calls it migratory and abundant.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Because its range has spread and because of its parasitic ways, the cowbird is often looked on as a pest.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Sometimes people run programmes to control cowbirds. Their aim is to protect the species that the cowbird’s way of breeding harms.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Cowbirds have a kind of password. A cowbird’s brain is wired to answer the calls of other cowbirds, and this lets the young find cowbird flocks and join them.",
+      "on": [
+       "wp:Parasite_response/p3/s3",
+       "wp:Parasite_response/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The calls are the same in all cowbird populations. A young cowbird that has not heard them by a certain age will imprint, mistakenly, on the species that raised it.",
+      "on": [
+       "wp:Parasite_response/p3/s4",
+       "wp:Parasite_response/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Young song sparrows that share a nest with a cowbird change their calls, in pitch and in loudness, so that they sound like the cowbird chick. They tend to be fed just as often as nestlings in nests without one.",
+      "on": [
+       "wp:Parasite_response/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The house finch is one host that gives its young a plant diet. For young cowbirds that is unsuitable, and few of them live to fledge.",
+      "on": [
+       "wp:Host_response/p1/s1",
+       "wp:Host_response/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Cowbird” is first recorded as its English name in 1839. The name points to how often this bird is seen near cattle.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book lists many more names for it: Cow Blackbird, Cow-bunting, Cowpen-bird, Buffalo-bird, Lazy-bird, Clodhopper and Shiny-eye among them.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In its scientific name, ater is a Latin word that means “dull black”.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The Frenchman Buffon described the bird in 1775; his specimen had been collected in the Carolinas.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "He gave it no scientific name. In 1783 a Dutch naturalist, Pieter Boddaert, gave it one: Oriolus ater.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Male cowbirds hold aggressive singing contests with other males.",
+   "on": [
+    "wp:Male_behavior_and_reproductive_success/p1/s1"
+   ],
+   "why": "the same sentence has the males form pairs, where the 1903 book says the opposite (told in the doubts); Behaviour is full, and the page had passed 60 statements"
+  },
+  {
+   "say": "A study of the nests of Bell’s vireo showed a possible limit to control programmes: taking cowbirds away from a place may let the remaining ones raise more young there, because fewer nests with cowbird eggs are deserted.",
+   "on": [
+    "wp:Relationship_to_humans/p1/s3"
+   ],
+   "why": "long, and hard for a child of ten; Conservation keeps its two plain lines"
+  },
+  {
+   "say": "The 1903 book translates ater as black.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the article’s “dull black” stands on the face; the page had passed 60 statements"
+  },
+  {
+   "say": "In 2012 cowbirds in the north-west of Riverside County, California, were found to carry the West Nile virus.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ],
+   "why": "one finding in one county; it says little about the bird"
+  },
+  {
+   "say": "The article calls the cowbird’s move from bison to cattle a case of evolutionary anachronism.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "a term the page could not explain from its sources"
+  },
+  {
+   "say": "The common cuckoo has lines of females whose eggs copy those of one host; the cowbird has none.",
+   "on": [
+    "wp:Host_response/p2/s1"
+   ],
+   "why": "needs the cuckoo’s story told first; Nesting is full"
+  },
+  {
+   "say": "Nests of the American redstart that held a cowbird were robbed by predators more often, likely in part because the cowbird nestling begs so loudly.",
+   "on": [
+    "wp:Host_response/p1/s4"
+   ],
+   "why": "two hedged reasons in one long sentence; Nesting is full"
+  },
+  {
+   "say": "For grey catbirds, taking a cowbird’s egg in cost far more than turning it down.",
+   "on": [
+    "wp:Host_response/p2/s7"
+   ],
+   "why": "explains the figure of the catbirds, which is shown; long in the telling"
+  },
+  {
+   "say": "Now and then a cowbird nestling is thrown out of the nest too.",
+   "on": [
+    "wp:Host_response/p2/s8"
+   ],
+   "why": "Nesting is full; the line on the egg tells the like"
+  },
+  {
+   "say": "Young cowbirds grow up without the sights and sounds of their own kind, and still come to sing, flock and breed as cowbirds do.",
+   "on": [
+    "wp:Parasite_response/p3/s1",
+    "wp:Parasite_response/p3/s2"
+   ],
+   "why": "the first fun fact tells how they manage it"
+  },
+  {
+   "say": "In lab experiments, cowbirds that lived in more complex company bred with more success.",
+   "on": [
+    "wp:Male_behavior_and_reproductive_success/p2/s1"
+   ],
+   "why": "a finding of the laboratory, hard to put plainly"
+  },
+  {
+   "say": "Three subspecies are counted.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "a bare count; the article names the three in a list, which a page does not cite"
+  },
+  {
+   "say": "Its genus, Molothrus, was set up in 1832 by the English naturalist William Swainson; the name is made of Greek words for a struggle and for siring.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "hard words for a child of ten; Its names has four tiles"
+  },
+  {
+   "say": "Martinet engraved a plate of the bird, coloured by hand, to go with Buffon’s text.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "about a book more than about the bird"
+  },
+  {
+   "say": "A 1903 book calls it gregarious, polygynous, polyandrous and parasitic, and an exception to the faithfulness of birds to their mates.",
+   "on": [
+    "habits1",
+    "nest1"
+   ],
+   "why": "against the article’s sentence on pairs (told in the doubts), and in hard words"
+  },
+  {
+   "say": "The 1903 book’s list of hosts takes in finches, warblers, chats, greenlets, wrens, larks, thrushes, gnatcatchers and flycatchers.",
+   "on": [
+    "nest4"
+   ],
+   "why": "a list of families; the book’s count of about 100 is shown"
+  },
+  {
+   "say": "The 1903 book measures the egg at 0.75–1.00 by 0.60–0.70, with 0.85 by 0.65 as the average.",
+   "on": [
+    "nest7"
+   ],
+   "why": "the passage gives the figures without a unit; a page cannot show them as a measure"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the eggs of one clutch. Wikipedia counts this bird’s eggs twice, and neither count is a clutch: the eggs a female can lay in a season, a figure this page shows under Nesting, and a single cowbird egg named under a photograph.",
+   "looked": "Wikipedia, “Brown-headed cowbird”, the revision of 3 November 2026: the section Brood parasitism has one sentence with a count of eggs, for a female’s whole season, and a caption there names a nest of an eastern phoebe that holds a single cowbird egg; no sentence, list, table, caption or box gives a clutch. Coues, 1903, vol. 1, p. 467: how many cowbird eggs are found in a nest, which the page gives in a line; no clutch, for the bird builds no nest. Wikidata, item Q901568, as it stood on 20 September 2026: no clutch.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The lead: the missing nest is taken as what the bird is known for; the article, the 1903 book and the game card (nest: none) all say it first. The brown head of the name stands under Size and look.",
+  "The hosts: the article counts at least 220 kinds of bird with cowbird eggs in their nests, the 1903 book about 100. They do not disagree: the list has grown since 1903. The article’s two counts stand on a ruler; the book’s stands in a line, because the book gives it in words and the data file holds it as a passage, not as a number.",
+  "The length: Wikipedia gives 16–22 cm. The 1903 book’s 7.00–7.50 inches (17.8–19.1 cm; a female’s, by the data file’s label) lies inside that span and stands behind the “i”. The passage’s own words do not say whose length it is, so the page does not say it either.",
+  "The wingspan: Wikipedia gives 36 cm as an average. The 1903 book’s extent of 13.50 inches (34.3 cm; a male’s, by the data file’s label) is a little less and stands behind the “i”. The game card prints 30 cm, which no source in hand carries; a page shows only the card’s nest.",
+  "The weights: the article’s sentence gives a range and the averages of females and of males; all three stand on one ruler. The range is given with the words “can range”, which the generator does not know as a hedge; the figure stands without one.",
+  "How it pairs: the article has the males bond with females in pairs and names monogamy; the 1903 book calls the bird polygynous and polyandrous and an exception to the faithfulness of birds. The two cannot be ranked from what is in hand, and neither is shown; the singing contests of the article’s sentence went to the candidates with it.",
+  "The bison: the article’s sentence puts the great fall in their numbers in the 20th century (with a misprint in the word before the century). No source in hand gives another date, and the page leaves the century out.",
+  "The clutch: no source in hand gives one, for the bird builds no nest. The generator searches the article by words and finds two counts of eggs (a female’s eggs of one season, and a single egg in the caption of a photograph), so the note in the sources must stand under “Not shown:” and not under “Looked for, and not found:”. The note says that neither count is a clutch. A request is written.",
+  "The 1903 book’s count of eggs found in one nest (usually one; sometimes 2, 3 and even 4) is not set under “Eggs in a clutch”: it counts the cowbird eggs in a nest of another bird, which is no clutch. It stands in a line of Nesting.",
+  "Days to hatching: only the 1903 book gives them (10 or 11); they stand as the book’s words. The article gives none.",
+  "The two shares under Behaviour: the article gives the first (56%) as one study’s; the sentence with the second (85%) follows it and names no study of its own, so only the first row says “one study”. The share of the grey catbirds (more than 95%) is of experiments and stands under Nesting.",
+  "Plainer words for the article’s: “raptors” stands with “birds of prey” beside it; the frequency and amplitude of the song sparrows’ calls are told as pitch and loudness; “semiopen” as half open.",
+  "The map, North America: the 1903 book’s words are “Temperate N. Am.”. They hold the name of the continent, so by the rule of names the continent of the map’s set is filled whole as “Lives”: from Greenland to Panama, with the islands of the Caribbean. That is far more land than the book means, and the two lines by the map say so. The first layout filled Canada and the main part of the United States for the same words on the Red-winged Blackbird’s page; a writer may not make such a ruling, and a request for one is written. A first wording of the line under the legend named Greenland, Panama and the Caribbean; a second reader doubted it, because what the reader is given names only North America, and the three names were taken out.",
+  "The map, Mexico: “Winters”, for the book’s words that the bird goes south in winter through Mexico. It lies inside the filled continent and is drawn over it.",
+  "The map, not added from Wikipedia: the south of the United States as a winter land (the main part of the country would be drawn whole in the colour of winter, though the same sentence has birds there all year); Mexico in winter (the book’s map shows it already); the Carolinas (where a specimen was got in 1775) and California (one county, in a sentence on a virus), each named in passing. The lands of the three subspecies stand in a list, which a page does not cite.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box names the same one, and a page cites no box.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s). The item gives nothing else but the status.",
+  "Length: 60 statements and about 1,190 words on the face, above the guide’s aim: the map’s legend and its lines, three rulers and the long line on what three hosts do take many of them. Three statements were cut for it and are among the candidates.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. The book’s “Temperate N. Am.” now fills Canada and the main part of the United States (ruled) in place of the whole continent."
+ ],
+ "status_read": []
+}

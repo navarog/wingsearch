@@ -1,0 +1,62 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "erythro'melas",
+     "picture_has": "erythro′melas",
+     "class": "accent"
+    }
+   ],
+   "note": "Only the form of the stress mark differs: the print has a slanting stress stroke (like a prime) after the o, the words give a straight upright apostrophe. The two Greek words agree letter for letter with an acute on the omicron and on the epsilon of the second word; the breathing over the first epsilon is very small in the print and looks like a smooth breathing, as given, but I cannot be fully certain of its direction. SCARLET TANAGER. BLACK-WINGED REDBIRD. are in capitals and small capitals (w of winged a small capital).",
+   "words": "P. erythro'melas. (Gr. ἐρυθρός, eruthros, red, and μέλας, melas, black.) Scarlet Tanager. Black-winged Redbird.",
+   "then": "kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Adult ♂ in summer: Crimson or scarlet; wings and tail black; bill and feet dark horn-color."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Winter ♂ similar to ♀, but wings and tail black."
+  },
+  "size2-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "6.75–7.00",
+     "picture_has": "6.75–7.90",
+     "class": "figure"
+    }
+   ],
+   "note": "Not certain. The first figure after the point in the second number is broken type: what is left reads as a 9, or as a 0 that has lost its left side. The same line shows the same broken figure in the cut-out odd-1.png. All other figures, points, dashes and the semicolon agree.",
+   "words": "Length 6.75–7.00; extent 11.00–12.00",
+   "then": "kept: enlarged to 300 %, the figure after the point in “7.00” is a 0 whose left side did not print: what is left is the right curve, as tall as the whole 0 beside it, with the thin turn at its top, and no closed bowl as a 9 has; the text layer and the first reading on the page's picture read “7.00” too; that reading is not certain"
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The t of Cent. is a little worn but readable.",
+   "words": "Eastern U. S. and adjoining British Provinces; W. to Kansas, Indian Ter., and Texas; not common N. of Massachusetts; breeds nearly through U. S. range; winters in W. Indies, E. Mexico, Cent. Am., and northern S. Am."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "This brilliant creature nests in woods, groves, and orchards, upon the horizontal bough of a tree, building a rather loose and shallow fabric of twigs, fibres, rootlets, etc."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Eggs 3–5, 0.95 × 0.65, dull greenish-blue, fully spotted with brown and lilac."
+  },
+  "female-1": {
+   "same": true,
+   "note": "greenish-/yellow stands across a line end in the print.",
+   "words": "Adult ♀: Above, clear olive-green; below, clear greenish-yellow; wings and tail dusky, glossed with color of back."
+  },
+  "odd-1": {
+   "same": true,
+   "note": "flame-/color stands across a line end in the print, so its hyphen cannot be told apart from a dividing hyphen.",
+   "words": "Adult males often show abnormal coloring, the body being yellow, orange, or flame-color; or red patches appearing on wing-coverts."
+  }
+ }
+}

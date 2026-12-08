@@ -1,0 +1,928 @@
+{
+ "bird": "Anas crecca",
+ "slug": "common-teal",
+ "name": "Common Teal",
+ "sources": {
+  "wikipedia": "Eurasian_teal",
+  "wikidata": "Q25700"
+ },
+ "why": [
+  "The lead is the colour: Wikipedia has the colour teal, a blue-green, named after this duck, the one thing a child may know of it without knowing the bird. Under it stand the green patch on the male’s head and how small the duck is, by the article and by the 1899 book.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, and an average male and female against a duckling at hatching. Habitat was thin (two sentences of the article) and stands with Range under “Where it lives”. The map is the 1899 book’s by the rule of names, with the United Kingdom, Japan and Taiwan added as winter lands from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf689",
+  "alt": "An old black-and-white engraving of two ducks at the edge of water, with grass and a leafy bush behind them. The nearer one stands in the shallows and is seen from the side, with a dark band around its eye and a spotted breast; the one behind rests on the bank with its head turned back over its body.",
+  "credit": "From Saunders, 1899, p. 431, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The duck that named a colour",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The blue-green colour called teal has its name from this duck.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "On a male in breeding plumage a wide patch of shimmering dark green curves back from just in front of the eye. The rest of his head, and his upper neck, are chestnut.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Among the dabbling ducks alive today it counts as one of the smallest. An 1899 book calls it the smallest native duck of the British Islands.",
+      "on": [
+       "wp:Description/p1/s1",
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "34–43",
+        "unit": "cm",
+        "as": "34–43 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "53–59",
+        "unit": "cm",
+        "as": "53–59 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "wm",
+         "fig": "360",
+         "unit": "g",
+         "as": "360 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "other": true,
+        "stat": {
+         "id": "wf",
+         "fig": "340",
+         "unit": "g",
+         "as": "340 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A duckling, at hatching",
+        "stat": {
+         "id": "wduck",
+         "fig": "15",
+         "unit": "g",
+         "as": "15 g",
+         "on": [
+          "wp:Description/p4/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Seen from far off, a male in his breeding feathers looks grey. His head is dark, his rear end yellowish, and a white stripe runs along his flanks.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The female is yellowish-brown, a little darker on her wings and back. At rest she looks much like a tiny female mallard.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "grain",
+        "to": "grain"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "While it breeds, most of its food is water animals without a backbone, such as worms, molluscs, crustaceans, and insects with their larvae.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Seeds make up most of what it eats in winter: seeds of grasses and of water plants, sedges and grains among them.",
+      "on": [
+       "wp:Behaviour/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It usually feeds by dabbling, by tipping up or by grazing. It may put its head under water, and now and then it even dives for its food.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "8–11",
+        "unit": "eggs",
+        "as": "eggs, but usually numbers 8–11",
+        "on": [
+         "wp:Behaviour/p3/s6"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "8–10 and even 15 eggs",
+         "to": "8–10 and even 15 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "21–23",
+        "unit": "days",
+        "as": "21–23 days",
+        "on": [
+         "wp:Behaviour/p3/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the mother tends her young",
+       "stat": {
+        "id": "tend",
+        "fig": "25–30",
+        "unit": "days",
+        "as": "about 25–30 days",
+        "on": [
+         "wp:Behaviour/p3/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nst1",
+      "say": "The nest is on the ground, under cover and close to water: a deep hollow among thick plants, lined with down feathers and dry leaves.",
+      "on": [
+       "wp:Behaviour/p3/s1",
+       "wp:Behaviour/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "nst1b",
+      "say": "An 1899 book finds it in tufts of heather or under low bushes, at the edges of bogs and pools.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "egg1",
+      "say": "A clutch may hold as few as 5 eggs or as many as 16. An 1899 book calls them buffish- or creamy-white with a faint tinge of green, usually laid early in May.",
+      "on": [
+       "wp:Behaviour/p3/s6",
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Outside the breeding season teal are highly sociable and gather in large flocks.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A flying flock is fast and twisting, like a flock of waders. On the ground the teal is rather nimble for a duck.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p7/s2",
+      "from": "whistles resemble",
+      "to": "\"creelycc.\""
+     },
+     "lead_in": "The male’s voice, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "pairs",
+      "say": "A male and a female pair up while still in their winter quarters, and the two turn up together where they will breed, from about March on.",
+      "on": [
+       "wp:Behaviour/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "ISL",
+       "con-europe"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "nest3",
+       "from": "During summer the Teal is common in Iceland and the north of Europe",
+       "to": "During summer the Teal is common in Iceland and the north of Europe"
+      }
+     },
+     {
+      "area": "con-asia",
+      "kind": "lives",
+      "word": {
+       "id": "map7",
+       "word": "range4",
+       "from": "It is distributed over Asia",
+       "to": "It is distributed over Asia"
+      }
+     },
+     {
+      "area": "su-ENG",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "it nests, sparsely, throughout the south of England",
+       "to": "along the valley of the Thames"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest2",
+       "from": "it is a widely distributed breeding-species in Scotland",
+       "to": "including the Orkneys and Shetlands"
+      }
+     },
+     {
+      "area": [
+       "IRL",
+       "su-NIR"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "It breeds in every county of Ireland",
+       "to": "It breeds in every county of Ireland"
+      }
+     },
+     {
+      "area": [
+       "su-PMD",
+       "su-ESC",
+       "EGY"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map6",
+       "word": "range3",
+       "from": "it visits Madeira",
+       "to": "is numerous in Egypt"
+      },
+      "why": {
+       "id": "map6w",
+       "quote": "range3",
+       "from": "In cold weather it is found",
+       "to": "In cold weather it is found"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd7",
+       "word": "nest1",
+       "from": "chiefly between September",
+       "to": "abundant throughout the British Islands"
+      },
+      "why": "the lands of this group are drawn for other words: England, Scotland and Ireland as “Breeds”, for the book’s own words on each, and the United Kingdom as “Winters”, for a sentence of Wikipedia’s"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest2",
+       "from": "Except in the Outer Hebrides",
+       "to": "rare even in winter"
+      },
+      "why": "the book says the bird is rare there, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest3",
+       "from": "a few pairs nest locally",
+       "to": "even in the Azores"
+      },
+      "why": "a limit (“as far south as”) that is a sea, and islands where the book has only a few pairs, far from the rest"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "it is found all over the Continent",
+       "to": "for any length of time"
+      },
+      "why": "“the Continent” is the mainland of Europe; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "range3",
+       "from": "North Africa",
+       "to": "North Africa"
+      },
+      "why": "a part of a continent, told by a direction; Egypt, which the book names next, is drawn"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range3",
+       "from": "goes as far south as the highlands of Abyssinia",
+       "to": "goes as far south as the highlands of Abyssinia"
+      },
+      "why": "a limit (“as far south as”): the book says how far south it goes"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range4",
+       "from": "from 70° N. in summer",
+       "to": "obtained in Alaska in June"
+      },
+      "why": "two limits (“from … to”), then a guess of the book’s (“in all probability”) and a record that it was obtained in June; none is a land where the book says the bird lives"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range5",
+       "from": "our Teal is an occasional wanderer",
+       "to": "has been obtained in Greenland"
+      },
+      "why": "the book has it there only as an occasional wanderer, or as a bird that has been obtained"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "England, Europe and Asia are each filled whole, though the book names only the south of England, the north of Europe, and Asia from 70° N. to Siam. The book’s Ireland is the whole island, and fills two areas: Ireland and Northern Ireland. “The British Islands” and “North Africa” are not filled under those names; England, Scotland, Ireland and Egypt are, for the book’s own words on each.",
+    "on": [
+     "nest1",
+     "nest2",
+     "range2",
+     "nest3",
+     "range3",
+     "range4",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "GBR",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "United Kingdom"
+     }
+    },
+    {
+     "area": [
+      "JPN",
+      "TWN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Japan and Taiwan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for the United Kingdom, Japan and Taiwan, which sentences of Wikipedia’s add as winter lands. Most of Europe and of Asia is filled as “Lives” only: where in them the teal breeds and where it winters, as the lines below tell, the map does not show.",
+    "of": [
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "map6",
+     "map7",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The teal breeds across the temperate lands of Europe and Siberia. Most spend the winter well to the south of where they breed.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "South Asia, Japan and Taiwan, and the lands around the Mediterranean, with the whole Iberian Peninsula, hold very many teal in winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "At breeding time it is commonly found on freshwater wetlands that are sheltered and have some tall plants: taiga bogs, say, or little lakes and ponds with wide reedbeds.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Winter often finds it on brackish water, and even on sheltered lagoons and inlets at the seashore.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its American counterpart is much the commoner bird; even so, this teal is still very plentiful.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Teal are counted mostly in winter. Each year such counts record, around the Mediterranean and the Black Sea, some 750,000 birds, and in Japan more than 110,000.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "For now it appears to hold its own. In the 1990s its numbers went down slowly, by maybe 1–2% a year, presumably mainly because wetlands were drained and polluted.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In summer a teal moults: it sheds all its flight feathers at the same time, and cannot fly for as long as 4 weeks.",
+      "on": [
+       "wp:Description/p6/s1",
+       "wp:Description/p6/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book says a mother teal has even been known to follow her ducklings into captivity.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Once the females have begun to lay, the males go away and gather in flocks on certain lakes to moult. They will usually meet their own young only in the winter quarters.",
+      "on": [
+       "wp:Behaviour/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Often it is called just “the teal”, since over much of its range it is the only small dabbling duck of this sort. Other names for it are Eurasian teal and Eurasian green-winged teal.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus gave the bird its scientific name in 1758. Anas is Latin for “duck”; crecca comes from kricka, its name in Swedish, a word that copies the sound of the male’s call.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p4/s1",
+       "wp:Taxonomy/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The green-winged teal of North America was once counted as a subspecies of this bird, and sometimes still is. An 1899 book, headed “The Teal”, already gives the American bird a name and an account of its own.",
+      "on": [
+       "wp:lead/p2/s3",
+       "H:s",
+       "range5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "While breeding it feeds by day; in winter often at twilight or even at night. An 1899 book has its food got by night.",
+   "on": [
+    "wp:Behaviour/p2/s4",
+    "food1"
+   ],
+   "why": "the page ran long; Food keeps what it eats and how it gets it"
+  },
+  {
+   "say": "Eleazar Albin called the bird simply “the teal”; the fuller name “common teal” may have been formally brought in by John Ray.",
+   "on": [
+    "wp:Taxonomy/p3/s5"
+   ],
+   "why": "two old naturalists a child does not know; Its names keeps the call behind the name"
+  },
+  {
+   "say": "One wing measures 17.5–20.4 cm, the bill 3.2–4 cm and the lower leg 2.8–3.4 cm.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ],
+   "why": "the ruler keeps the length and the spread wings; more rows made the page long"
+  },
+  {
+   "say": "An 1899 book measures one bird: 14·5 inches long (36.8 cm), the wing 7·25 inches (18.4 cm).",
+   "on": [
+    "number1",
+    "number2"
+   ],
+   "why": "both lie inside the article’s spans, which stand on the face; left out to keep the page at its length (told in the doubts)"
+  },
+  {
+   "say": "After breeding the male wears a plainer plumage and looks more like the female, though darker above and with a grey bill.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p6/s2"
+   ],
+   "why": "needs “eclipse plumage” explained; the look has two lines"
+  },
+  {
+   "say": "The downy young are brown on top and yellow underneath, as in other dabbling ducks.",
+   "on": [
+    "wp:Description/p4/s2"
+   ],
+   "why": "said of dabbling ducks in general; the duckling’s weight is shown"
+  },
+  {
+   "say": "It is known as a louder species than others; the female’s call is a quack.",
+   "on": [
+    "wp:Description/p7/s1",
+    "wp:Description/p7/s3"
+   ],
+   "why": "the male’s whistle stands in the marked block; the page ran long"
+  },
+  {
+   "say": "A breeding male is told from his green-winged American cousin by a white stripe that lies level along his side, with no upright white bar at the side of the breast.",
+   "on": [
+    "wp:Description/p8/s1"
+   ],
+   "why": "a mark for telling two birds apart, and the other bird is not on this page"
+  },
+  {
+   "say": "In the Caucasus, in the west of Asia Minor, by the Black Sea’s northern shore and even on Iceland’s south coast it can be met all year.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a list of places; Range has its lines"
+  },
+  {
+   "say": "In the milder parts of temperate Europe its ranges of summer and of winter overlap: Ireland and the United Kingdom have a small breeding population, and far more arrive from Siberia for the winter.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the map marks the United Kingdom as a winter land for this sentence, and Ireland as a breeding land by the 1899 book’s words; Range ran long"
+  },
+  {
+   "say": "More winter places: the valley of the Nile nearly from end to end, the lands of the Near East and of the Persian Gulf, and the mainland of East and Southeast Asia.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "a list of places; the line on winter keeps the three the article names first"
+  },
+  {
+   "say": "Teal tracked from their winter in Italy mostly set off between the middle of February and March and were on their breeding grounds by May; long early stops, mainly in the south-east of Europe, make the journey slow.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "a good fact, but long to tell; the three fun facts were chosen before it"
+  },
+  {
+   "say": "A fuller count in 1990 and 1991 found some 37,000 wintering in India, some 109,000 in Pakistan and, in Iran, over 287,000.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ],
+   "why": "a count of one winter thirty-five years ago; the yearly counts stand"
+  },
+  {
+   "say": "Each year some 250,000 are also on record in the temperate west of Europe.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ],
+   "why": "the line on the counts keeps the largest figure and Japan’s"
+  },
+  {
+   "say": "It is one of the birds covered by AEWA, an agreement between states on the migratory waterbirds of Africa and Eurasia.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ],
+   "why": "a treaty’s name; it says nothing a child can picture"
+  },
+  {
+   "say": "Breeding begins some weeks after the pairs arrive, and in the far north not before May.",
+   "on": [
+    "wp:Behaviour/p3/s3"
+   ],
+   "why": "Nesting is full; the book’s line has the eggs usually laid early in May"
+  },
+  {
+   "say": "Males, and females with their young, generally travel to the winter quarters apart.",
+   "on": [
+    "wp:Behaviour/p3/s8"
+   ],
+   "why": "the third fun fact says as much: the males meet their young only in winter"
+  },
+  {
+   "say": "The oldest on record lived over 27 years.",
+   "on": [
+    "wp:Behaviour/p3/s10"
+   ],
+   "why": "the article itself is unsure whether the record belongs to this teal or to its American cousin; a record by itself is no fun fact"
+  },
+  {
+   "say": "Linnaeus’s short Latin description speaks of a green wing patch and of a white line over and under the eyes; older writers had called the bird a small duck or a lesser teal, in Latin.",
+   "on": [
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s4"
+   ],
+   "why": "old Latin names; hard for a child of ten"
+  },
+  {
+   "say": "The bird’s names in Norwegian, Danish and German go back to the male’s call as well.",
+   "on": [
+    "wp:Taxonomy/p4/s2"
+   ],
+   "why": "three words in other languages; the line on the scientific name tells the call behind it"
+  },
+  {
+   "say": "Mallards and their relatives seem to have come from a true teal.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "said of a group of ducks, not of this species"
+  },
+  {
+   "say": "An 1899 book: the nest is of dry grass and leaves, and a lining of down is added while the eggs are sat on.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the article’s line names nearly the same stuff; the book’s places for the nest are shown"
+  },
+  {
+   "say": "An 1899 book: the eggs measure 1·8 by 1·2 inches.",
+   "on": [
+    "nest5"
+   ],
+   "why": "no proved number of the book’s; Nesting is full"
+  },
+  {
+   "say": "An 1899 book lists its food: chiefly the seeds of water grasses, grain, rice in warm countries, worms, slugs and insects.",
+   "on": [
+    "food1"
+   ],
+   "why": "three of the book’s words stand under the pictures; the article’s lines name the foods by season"
+  },
+  {
+   "say": "An 1899 book: in Ireland a great influx takes place in the cold season.",
+   "on": [
+    "range2"
+   ],
+   "why": "the map draws Ireland as “Breeds” by the same passage’s first words; one area has one kind"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 34–43 cm; the 1899 book measures 14·5 inches, which is 36.8 cm and lies inside that span. Wikipedia’s stands on the face; the book’s is among the candidates, left out for the page’s length, not for a disagreement.",
+  "The wingspan: Wikipedia’s 53–59 cm stands alone. Wikidata’s 0.59 metre (its source is a paper on the flight speeds of birds) is the upper end of that span and is not shown; the card prints 61 cm, above both.",
+  "The weight: the article gives averages only, 360 g for males and 340 g for females; the rows of the ruler say “on average”. The 15 g of a hatchling is said of the downy young.",
+  "The clutch: Wikipedia has a clutch of 5 to 16 that is usually 8 to 11; the 1899 book has 8–10 and even 15. The usual clutch is the figure, the book’s words stand under it, and the line on the eggs gives the widest span. The figure’s words begin at the unit word, so that they hold the unit, the hedge and the two numbers of the usual clutch and no others.",
+  "When it feeds: the article has it feeding by day while breeding and often at twilight or by night in winter; the 1899 book says only that the food is got by night. Neither is shown (the page ran long); both are among the candidates.",
+  "The male’s head: “shimmering” stands for the article’s “iridescent”. The page does not say that the colour teal is the colour of this patch: the article says only that the bird gives the colour its name.",
+  "Wikidata’s nine statements “endemic to” (reserves and parks of India, each with a web address as its reference) are not shown: a bird that the article and the book spread over Europe and Asia is endemic to none of them, and the statements look like records of where it was seen.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The map, the British Islands: the book’s words on winter (abundant throughout the British Islands, chiefly from September to spring) are listed as not drawn. By the guide’s rule of names such a name fills each area it holds, and that was tried twice: first as the United Kingdom alone, then (round 901) as the United Kingdom and the Isle of Man, with Ireland left to the book’s own sentence on it. Each time a second reader doubted the fill: the name of a group of islands is not the name of any one land of the map’s set, and the book never names the Isle of Man. No other words of the book name those lands, so the fill was taken out again; the reason given on the page for not drawing the name says how the lands of the group are drawn instead. The United Kingdom is marked “Winters” for a sentence of Wikipedia’s, which has far more teal arriving there in winter than breed there (clause “named”). Ireland, which that sentence names beside it, stays “Breeds” by the book’s own sentence on it, though the same sentence of the book has many more arriving in the cold season: a sentence of Wikipedia’s does not paint over a fill of the book’s. The Isle of Man keeps the “Lives” of the filled Europe. England, Scotland and Northern Ireland are “Breeds” inside the United Kingdom, so Wales alone shows the winter colour.",
+  "The map, Ireland: the book of 1899 has the teal breed in every county of Ireland, which is the whole island. The map’s set has the island as two areas, Ireland and Northern Ireland (there a part of the United Kingdom); by the rule of names a name that holds several areas fills each of them, so both are “Breeds”, and a second reader passed each. The guide also says that an island which two lands share is not filled; here the two parts of the island are areas of their own, and nothing beyond the island is filled for the name.",
+  "The map, Europe: the book’s “north of Europe” fills Europe whole, as “the south of England” fills England: a part named by the whole. The set also has a sub-region called Northern Europe, but that holds Iceland and the British Islands, which the book treats apart. The kind is “Lives” (the book says common in summer, not that it nests). The book’s “all over the Continent” in cold weather is not drawn as a place of its own. So the map does not tell breeding lands from winter lands in Europe; the line under the map says so.",
+  "The map, Asia: filled whole as “Lives” for the book’s “distributed over Asia”; its limits (70° N. in summer, Siam in winter) are listed as not drawn.",
+  "The map, Africa and the islands: “North Africa” is listed as not drawn. It was first drawn as the set’s Northern Africa, and a second reader doubted it: that area also holds Sudan and Western Sahara, which the book’s words may not cover. Egypt, Madeira and the Canaries are “Winters” for the book’s “numerous” and “visits”, said under “In cold weather”. The Azores (a few pairs nesting, far from the rest) and Abyssinia (a limit) are not drawn.",
+  "The map, America and Greenland: the book has the bird there only as a wanderer, a guess (the Aleutian chain) and single birds taken (Alaska, Greenland); nothing is filled. The article agrees: it calls the birds seen on North America’s coasts and on Greenland vagrants.",
+  "The map, Wikipedia: the United Kingdom, Japan and Taiwan are added as “Winters” (clause “named” each; the words “west to” before Japan in its sentence belong to Mauretania). Not added: Iran, Pakistan, India and the other lands of the count of 1990–91 (one winter’s count); Italy (named in a sentence on tracked birds); Ireland (the book’s fill stands); the Iberian Peninsula and South Asia (no area of the set has either name); Mauretania (an end of a range that would stand apart); Iceland as “All year” (the article means its south coast, and the book’s fill stands).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. Another sentence of the article (Taxonomy, second paragraph, first sentence) names the IUCN in full for how it splits the two teals; it speaks of no status and is not among the status sentences the generator finds.",
+  "The American bird: the opening of the article says the American bird was once, and now and then still is, counted a subspecies; its part on taxonomy says the two are currently counted as species while one society still reviews the matter. The page keeps the opening’s hedged wording. The 1899 book already has the American bird under a name and an account of its own.",
+  "The names: the card says Common Teal, the article’s title is Eurasian teal, and the 1899 book heads its account “The Teal” with the scientific name Nettion crecca, which the page does not show.",
+  "The decline: the article’s sentence is of the 1990s and full of hedges (maybe, presumably, mainly); the line keeps them and says “for now” for the article’s “currently”, which is as old as its sources.",
+  "Food pictures: only pairs of picture and word that a reader has already held are used (a beetle for “insects”, grain for “seeds”, wheat for “grain”, all three words the 1899 book’s). Crustaceans, molluscs and worms, the main food while breeding, have no picture in the build and are said in a line.",
+  "The lead: the colour’s name is taken as what the bird is known for; that it is the smallest duck of the British Islands, the 1899 book’s point, stands third in the lead.",
+  "Length: 60 statements and about 1,150 words on the face, above the guide’s aim; the map’s legend, which keeps the book’s own words for six places, and its two lines take about 300 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p4/s5",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

@@ -418,18 +418,19 @@
        "from": "The extensive lakes of Switzerland",
        "to": "The extensive lakes of Switzerland"
       }
+     },
+     {
+      "area": "su-WLS",
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "south",
+       "from": "comparatively scarce along the west coast of England and Wales",
+       "to": "comparatively scarce along the west coast of England and Wales"
+      }
      }
     ],
     "not_drawn": [
-     {
-      "word": {
-       "id": "nd1",
-       "word": "south",
-       "from": "Wales",
-       "to": "Wales"
-      },
-      "why": "the book says only that the bird is comparatively scarce along its west coast"
-     },
      {
       "word": {
        "id": "nd2",
@@ -497,7 +498,7 @@
    },
    "which": {
     "id": "which",
-    "say": "England and Scotland are filled whole, though the book speaks of their eastern side, and India is filled whole for “Northern India”. Siberia is drawn as the part of Russia that lies in Asia, Northern Russia as the part in Europe. Wales and Ireland are named in the book and not drawn.",
+    "say": "England and Scotland are filled whole, though the book speaks of their eastern side, and India is filled whole for “Northern India”. Siberia is drawn as the part of Russia that lies in Asia, Northern Russia as the part in Europe. Wales is filled whole, as “Lives”, though the book calls the bird comparatively scarce along its west coast and names no season there. Ireland is named in the book and not drawn.",
     "on": [
      "redheads",
      "siberia",
@@ -520,7 +521,7 @@
     },
     {
      "area": [
-      "NLD",
+      "su-NLD",
       "BEL",
       "LUX"
      ],
@@ -541,6 +542,7 @@
      "map3",
      "map4",
      "map5",
+     "map6",
      "mapw1",
      "mapw2",
      "rng1",
@@ -818,10 +820,10 @@
   "Days on the eggs: Wikipedia’s span stands; Wikidata’s 27 days (British Trust for Ornithology) lies inside it and is not shown.",
   "Wikidata says “endemic to” of two single places, each with an eBird hotspot as its reference. That is a Cornell Lab site, and a migrant of two continents is endemic to neither place. Not shown.",
   "The eclipse plumage: the article sets it in the later part of summer and in autumn; the 1899 book says the female plumage is put on in June and kept until autumn. The article’s stands on the face, the book’s among the candidates.",
-  "The map, Britain: England and Scotland are filled whole as “Winters” for the book’s words on their eastern side, where young birds and females are not uncommon in winter. Wales is not filled: the book says only that the bird is comparatively scarce along the west coast of England and Wales, and gives no season in those words. By the letter of the rule of names a scarce bird is still a bird that is there; the writer left Wales out because no word of the book carries “Winters” for it, and “Lives” beside a wintering England would mislead. Ireland is not filled: an irregular visitor. The Inner Hebrides lie inside the filled Scotland.",
+  "The map, Britain: England and Scotland are filled whole as “Winters” for the book’s words on their eastern side, where young birds and females are not uncommon in winter. Wales was not filled until 7 Dec 2026: the book says only that the bird is comparatively scarce along the west coast of England and Wales, and gives no season in those words. The owner ruled that day that a land the book calls rare or scarce for the bird is filled (rare is not a straggler). Wales is filled as “Lives”, since no word of the book carries “Winters” for it; the line under the legend says so. Ireland is not filled: an irregular visitor. The Inner Hebrides lie inside the filled Scotland. Second pass of 7 Dec 2026 (the three rulings of that day): Wales, green as “Lives” beside a blue England, can be read as if the bird lived there the year round. “Winters” was tried for it, on the ground that the book names winter for the eastern side of England and Scotland and the cold season for Ireland, and no other season for the British Islands; the second reader of round 961 read that false (the book gives winter only for the eastern side), and Wales stays “Lives”.",
   "The map, the north: Northern Russia is drawn as Russia in Europe (“Breeds”), Siberia as Russia in Asia (“Lives”: the book finds the bird there in summer and does not say in those words that it nests). Finnish Lapland is not filled: the book gives it as a limit and with “appears”, though it says in the same sentence that the first eggs were got there. The article has the bird breeding from the north of Scandinavia to Chukotka; Norway, Sweden and Finland stay plain (the book says the bird is seldom found on the coasts of the first two even in winter).",
   "The map, Asia and Switzerland: Japan, China and India are filled whole as “Winters” for “in cold weather it visits”. The book says Northern India and the article says that only a small number get that far; the article says eastern China. Switzerland is “Lives”: the book names no season for its lakes.",
-  "The map, from Wikipedia: Germany is added as a winter land (the sentence says its north; clause “part”), and the Netherlands, Belgium and Luxembourg for the name the sentence gives to the three together (clause “named”). Not added: Korea (one name for two areas of the set), Great Britain (no area of that name; England and Scotland are the book’s), the seas, and the lands of stray birds.",
+  "The map, from Wikipedia: Germany is added as a winter land (the sentence says its north; clause “part”), and the Netherlands, Belgium and Luxembourg for the name the sentence gives to the three together (clause “named”); the Netherlands are drawn as their main part (ruled on 7 Dec 2026), so the islands in the Caribbean are no longer filled. Not added: Korea (one name for two areas of the set), Great Britain (no area of that name; England and Scotland are the book’s), the seas, and the lands of stray birds.",
   "The Mediterranean: the 1899 book says the bird is generally distributed there in winter and reaches Morocco; the article’s list of winter places does not name the Mediterranean and has northern Africa only for stray birds. The page’s Range lines are the article’s; the book’s are among the candidates and in the box “About this map”.",
   "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says in other words that the bird is not threatened, and names no year; the page takes from that sentence only that the numbers are falling.",
   "The picture is an unsigned woodcut without lettering. The book does not say which bird is the male; the description says only what can be seen.",

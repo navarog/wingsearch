@@ -1,0 +1,95 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals as given. Second line in small capitals with acute accents on the Y and the U (SÝRNIUM ALÚCO), taken as type style; (Linnæus) with the ligature.",
+   "words": "THE TAWNY OWL. Sýrnium alúco (Linnæus)."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Curly double quotation marks in the print, as in the words.",
+   "words": "The Tawny, Brown, or Wood-Owl familiarly called “the Hooter,” is tolerably abundant in England and Wales, wherever there are woods or crags suited to its habits; it is in fact commoner in some places than the White or Barn-Owl, though decreasing in others."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The o of 'Moray' looks a little small; read as o.",
+   "words": "In the south of Scotland it is well-known, while it is quite the most numerous Owl in the Moray basin, and has extended its range on the mainland to Caithness and Sutherland; in the west, it occurs in Skye and several of the Inner Hebrides."
+  },
+  "ireland-1": {
+   "same": true,
+   "words": "In Ireland its presence has not yet been authenticated."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "com- / mon is divided at a line end.",
+   "words": "In Norway it is numerous up to the Trondhjemsfjord, above which it becomes rare; but in Sweden its northern range is less extensive, though the bird is common in the southern parts of that country."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Degree signs after 60 and after 61 with a short dash between.",
+   "words": "Below 60°–61° N. lat. in Russia it is generally distributed as far as the western slopes of the Ural Mountains, but on the east side it is scarce, and is as yet"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "unknown in Siberia."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Throughout temperate Europe the Tawny Owl is found in suitable localities, but in the south it is very local, being almost confined to the higher wooded districts in the Spanish Peninsula and Italy, while it has not yet been obtained in Corsica or Sardinia."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In North Africa and Asia Minor it is known to breed in small numbers, and Canon Tristram met with it among the cedars of Lebanon."
+  },
+  "early-1": {
+   "same": true,
+   "words": "The Tawny Owl breeds early, sometimes having eggs at the end of February and often by the middle of March in England, though later in the north of Scotland."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "A faint speck stands at the foot of the line after 'hollow'; it looks like a stain, not a full stop.",
+   "words": "A hollow in the trunk of some decayed tree, especially when covered with ivy, is a favourite site; but old nests of Rooks (even in frequented rookeries), Crows, Magpies and other birds are often occupied, and ruins, barns, out-buildings, disused chimneys &c. are occasionally resorted to; while instances of eggs being laid in rabbit-burrows, on ledges of root-trellised crags, or on the bare ground under shelter of fir-branches, are common."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Raised points in 1·8 and 1·5; a short dash between 3 and 4.",
+   "words": "The 3–4 and even 6 white eggs are rather smooth in surface and nearly round in shape: measurements 1·8 by 1·5 in."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "No comma is visible after 'to-who' at the line end, as in the words.",
+   "words": "The clicking note of the young resembles the word kee-wick; the old birds may be heard to utter their loud hoo-hoo, whoo-it, or tu-whit, to-who as it is rendered by Shakespeare, chiefly in the evening, but also shortly before dawn."
+  },
+  "day-1": {
+   "same": true,
+   "note": "con- / cealed is divided at a line end.",
+   "words": "During the day this species remains concealed, and appears to dislike the sunlight more than any other British Owl; while it depends largely upon its sense of hearing."
+  },
+  "bold-1": {
+   "same": true,
+   "words": "Some bold individuals resent an approach to their nest, and cases are known of distinct aggressiveness."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists chiefly of voles, rats, mice, shrews, squirrels, moles, and occasionally of small birds, insects, and surface-swimming fishes."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length about 15 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 10 in."
+  },
+  "female-1": {
+   "same": true,
+   "words": "The female is much larger, and often more rufous in plumage."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "The dash after 'phases' is printed in two pieces (looks like a long dash and a short one); read as one dash. indepen- / dent is divided at a line end.",
+   "words": "This species is, however, subject to dichromatism, and there are two distinct phases—a red and a grey—the colour of which is independent of sex; the ruddy form being, perhaps, the more common in this country."
+  }
+ }
+}

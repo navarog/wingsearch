@@ -1,0 +1,117 @@
+{
+ "bird": "Tetrax tetrax",
+ "fills": [
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "it has greatly increased of late years on the undulating plains which stretch across France from Marne to La Vendée",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "In the Spanish Peninsula it is very common",
+   "fact": "map2",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “the Spanish Peninsula” the main parts of Spain and Portugal are filled",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-PRX",
+   "kind": "lives",
+   "words": "In the Spanish Peninsula it is very common",
+   "fact": "map2",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “the Spanish Peninsula” the main parts of Spain and Portugal are filled",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "to the north of Italy it is only a visitor, though resident in the south as well as Sicily and Sardinia",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ITY",
+   "kind": "lives",
+   "words": "to the north of Italy it is only a visitor, though resident in the south as well as Sicily and Sardinia",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ITD",
+   "kind": "lives",
+   "words": "to the north of Italy it is only a visitor, though resident in the south as well as Sicily and Sardinia",
+   "fact": "map3"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Turkey, Greece, and Southern Russia",
+   "fact": "map4"
+  },
+  {
+   "area": "GRC",
+   "kind": "lives",
+   "words": "Turkey, Greece, and Southern Russia",
+   "fact": "map4"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "Turkey, Greece, and Southern Russia",
+   "fact": "map4"
+  },
+  {
+   "area": "DZA",
+   "kind": "lives",
+   "words": "In Africa north of the Sahara it is abundant, being well known in Algeria and Tunisia",
+   "fact": "map5"
+  },
+  {
+   "area": "TUN",
+   "kind": "lives",
+   "words": "In Africa north of the Sahara it is abundant, being well known in Algeria and Tunisia",
+   "fact": "map5"
+  },
+  {
+   "area": "EGY",
+   "kind": "lives",
+   "words": "it is, however, rare in Egypt",
+   "fact": "map6"
+  },
+  {
+   "area": "DEU",
+   "kind": "winters",
+   "words": "chiefly a winter-visitor to Germany",
+   "fact": "map7"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "its winter-quarters in North-western India",
+   "fact": "map8"
+  },
+  {
+   "area": "sub-central-asia",
+   "kind": "breeds",
+   "words": "Central Asia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "along the valley of the Danube, as well as in the Balkan Peninsula",
+   "why": "the valley of a river, and a peninsula that many lands share, with no settled edge; no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "Eastward it extends to Turkestan, and on migration it is known to cross the lofty Pamir plateau",
+   "why": "a direction with a limit (“eastward … to”), and a high plateau that the bird crosses on migration; no area of the map’s set has either name",
+   "fact": "nd2"
+  },
+  {
+   "words": "never more than a wanderer to the British Islands",
+   "why": "the book has the bird there only as a wanderer, which the page takes for a straggler",
+   "fact": "nd3"
+  }
+ ]
+}

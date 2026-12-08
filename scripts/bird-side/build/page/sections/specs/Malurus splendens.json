@@ -1,0 +1,856 @@
+{
+ "bird": "Malurus splendens",
+ "slug": "splendid-fairywren",
+ "name": "Splendid Fairywren",
+ "sources": {
+  "wikipedia": "Splendid_fairywren",
+  "wikidata": "Q850528"
+ },
+ "why": [
+  "The lead is the male’s shining blue: the bird is called splendid in English and splendens, shining, in Latin; the 1865 book begins with its lustre, and the article tells what makes the feathers shine. The pairing habits, which the article’s opening also calls notable, stand under Behaviour and voice, and the petals a male shows among the fun facts.",
+  "The packet names no figure of the book, so the page has no picture; the colour comes with no number, so the lead has lines and no ruler. Numbers are drawn where the sources give them: the days on the eggs against the days the nestlings are fed, on one ruler, and the size of a group and of a territory as figures. The map is the 1865 book’s: the mainland of Australia, filled whole for the book’s words on the western coast."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The shining blue",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In his breeding feathers the male is mostly bright blue and black: a small bird with a long tail.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1865 book says it may very justly be thought more gorgeous than any other of its race: its whole plumage sparkles with a beautiful, shining metallic lustre.",
+      "on": [
+       "habitat2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The word splendens in its name is Latin for “shining”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s4",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A breeding male’s blue feathers are highly iridescent, his ear feathers most of all. The cause is the flattened, twisted surface of their barbules.",
+      "on": [
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The blue reflects ultraviolet light strongly, too. Other fairywrens see into that part of the spectrum, so to them it may stand out even more.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14",
+        "unit": "cm",
+        "as": "14 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A breeding male’s throat is violet; his forehead and ear feathers are bright blue. Tail, chest, wings and back are a deeper, rich blue; bill, chest band and eye band are black.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male that is not breeding is brown, with a bluish tail and blue in his wings. A female looks like him, but her bill and eye-patch are chestnut.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "After breeding, in autumn, both sexes moult; males then wear a non-breeding plumage called eclipse. In winter or spring comes another moult, into nuptial plumage, as the male’s blue breeding plumage is often called.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "Some older males have stayed blue the whole year, moulting straight from the nuptial plumage of one year into that of the next.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It typically lives in dry, shrubby country. In the drier parts of Australia that takes in mulga and mallee; in the southwest, forested areas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1865 book found it in scrubby places covered with underwood, in the Swan River settlement.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Whether in forest or in dry scrub, it generally has plenty of vegetation to shelter in.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p3/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:lead/p3/s3",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mostly insects. All sorts of small creatures are on its menu, most of them arthropods such as bugs, spiders, crickets, grasshoppers and ants.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It adds small amounts of fruit, flowers and seeds.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Most of its foraging is done on the ground itself, or in shrubs less than 2 m up. The name for this is hop-searching.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It moves in jaunty hops and bounces. Its tail, large for its body, helps its balance; it is rarely still and usually held upright.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In winter finding food is harder, and they must spend the day foraging without a break. Ants then become important as a last resort, making up a much higher share of the diet.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s8",
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four dull white eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "generally four in number",
+         "to": "generally four in number"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "14–15",
+         "unit": "days",
+         "as": "14 or 15 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Days fed in the nest",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "10–13",
+         "unit": "days",
+         "as": "10–13 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "The female sits on the eggs. After hatching, the whole group feeds the young until they are fledged."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest: round or domed, with a side entrance, loosely woven of grasses and spider webs. It sits close to the ground, well hidden in thick, often thorny plants.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1865 book describes a dome-shaped nest of dried, soft grasses, lined with hair, wool or feathers, “about six or eight inches in height”, its top like the peak of a cap.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "It breeds from late August right through to January; heavy August rain may delay that. The eggs are dull white, spotted and splotched with reddish brown, and measure 12 mm by 16 mm.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1865 book has it breed in September and the three months after, and calls the eggs flesh-white, thickly blotched and freckled with reddish brown.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Birds in a group",
+       "stat": {
+        "id": "group",
+        "fig": "2–8",
+        "unit": "birds",
+        "as": "two to eight splendid fairywrens",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "A woodland-heath territory, on average",
+       "stat": {
+        "id": "terr",
+        "fig": "4.4",
+        "unit": "ha",
+        "as": "4.4 ha",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A group stays on its territory and defends it all year. It is a pair with one or more helpers that hatched there, though the main pair may not be their parents. Helpers help defend the territory and feed and rear the young.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s3",
+       "wp:Behaviour_and_ecology/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Fairywren pairs bond for life, yet they regularly mate with other birds. In this species each partner mates with others, and over a third of the young come from such matings.",
+      "on": [
+       "wp:Courtship/p2/s4",
+       "wp:Behaviour_and_ecology/p2/s4",
+       "wp:Behaviour_and_ecology/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court1",
+      "say": "Males have several courtship displays. In the “sea horse flight”, named for its seahorse-like movements, a male flies in exaggerated waves, his neck stretched out and his head feathers raised.",
+      "on": [
+       "wp:Courtship/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "People describe its call as a gushing reel, louder and harsher than that of other fairywrens. It varies from one bird to the next.",
+      "on": [
+       "wp:Description/p1/s12"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "Birds foraging together keep in contact with a single soft “trrt”. As an alarm they call “tsit”, and a brooding female gives a purr.",
+      "on": [
+       "wp:Description/p1/s13",
+       "wp:Description/p1/s15"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "an inhabitant of the western coast of Australia",
+       "to": "an inhabitant of the western coast of Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "the Swan River settlement",
+       "to": "the Swan River settlement"
+      },
+      "why": "a settlement, named for a river; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the book speaks of its western coast. The Swan River settlement, which the book also names, is not drawn.",
+    "on": [
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1865, for one name: Australia. It shows the whole mainland, more land than the first line below gives the bird.",
+    "of": [
+     "map1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found over a large part of the Australian continent. The range runs from the centre-west of New South Wales and Queensland’s south-west across to the coast of Western Australia.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It lives mainly in arid and semi-arid regions, and is widely spread there.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Unlike the superb fairywren of the east, it has not adjusted well to people occupying the landscape. From some urbanised areas it has disappeared.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Major predators at its nests include Australian magpies, butcherbirds, the laughing kookaburra, currawongs, crows, ravens and shrike-thrushes, and also introduced mammals such as cats, black rats and red foxes.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In the breeding season a male plucks petals and shows them to females. Most are purple or pink, colours that stand out against his plumage.",
+      "on": [
+       "wp:Courtship/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To draw a predator away from a nest with young, it may put on a “rodent-run”. Head, neck and tail lowered, wings held out and feathers fluffed, it runs fast and keeps up an alarm call.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s2",
+       "wp:Behaviour_and_ecology/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Australia Post meant to picture this bird on a 45-cent prestamped envelope that came out on 12 August 1999. By mistake a superb fairywren was pictured instead.",
+      "on": [
+       "wp:Cultural_depictions/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names: splendid wren for short and, in everyday talk in Western Australia, blue wren. Like other fairywrens, though, it is no relative of the true wren.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Taxonomy_and_systematics/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1865 book heads its account “Banded Superb Warbler”, and gives two names used by Aboriginal people: Djur-jeel-ya in the lowland, and Jeer-jal in the mountain districts of Western Australia.",
+      "on": [
+       "H:s",
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Two French naturalists, Quoy and Gaimard, described it in 1830 as Saxicola splendens.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Three years on, John Gould named it Malurus pectoralis, the banded superb-warbler. His genus was right, but the earlier species name took priority.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s2",
+       "wp:Taxonomy_and_systematics/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Four subspecies are accepted today. Three were once counted as separate species, and recent genetic evidence suggests that was right after all.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Subspecies/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1865 book gives the male in summer dress a crown and back of deep metallic blue, a throat and underside of deep shining violet-blue, and a deep velvet-black crescent across the chest.",
+   "on": [
+    "size2"
+   ],
+   "why": "agrees with the article’s line on the breeding male; the book’s words on the lustre stand in the lead"
+  },
+  {
+   "say": "An 1865 book gives the female a reddish-brown bill and a reddish-brown circle round the eyes; her tail, it says, is like the male’s but paler, with a slight white tip.",
+   "on": [
+    "female"
+   ],
+   "why": "the page ran long; the article’s line on the female says much the same"
+  },
+  {
+   "say": "A young male moults into breeding plumage in his first breeding season, though it may be patchy, with brownish feathers left, and may need a year or two more to be perfect.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long; the moult has two lines already"
+  },
+  {
+   "say": "Because every dull bird was taken for a female, people at first thought the males had several mates.",
+   "on": [
+    "wp:lead/p1/s6"
+   ],
+   "why": "a story about early observers that needs the word polygamous explained"
+  },
+  {
+   "say": "Pine and eucalypt plantations grown for forestry do not suit it either, since they have no undergrowth.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the page ran long; Habitat keeps to where the bird does live"
+  },
+  {
+   "say": "Now and then it may also look for food in the canopy of gum trees in flower, which is unusual for a fairywren.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "the page ran long; Food has four tiles"
+  },
+  {
+   "say": "In spring and summer the birds feed in bursts over the day and sing as they forage; insects are many and easily caught, so there is time to rest between forays.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s6"
+   ],
+   "why": "the page ran long; the line on winter, when food is short, is the more telling"
+  },
+  {
+   "say": "Adults feed nestlings differently: they bring them larger items, such as grasshoppers and caterpillars.",
+   "on": [
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "the page ran long; the sentence speaks of fairywrens at large"
+  },
+  {
+   "say": "They forage in groups and keep fairly close to cover, since feeding this way leaves them open to several sorts of predator.",
+   "on": [
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Its short, rounded wings give good lift at the start and suit short flights, not long ones; even so it flies more strongly than most other fairywrens.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ],
+   "why": "the page ran long; the line on its hops and its tail says how it moves"
+  },
+  {
+   "say": "When the day is hottest the group often rests together in shelter; at roost its birds sit in dense cover, side by side, and preen one another.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s7",
+    "wp:Behaviour_and_ecology/p2/s7"
+   ],
+   "why": "Behaviour and voice has four tiles; the line on the group says who belongs to it"
+  },
+  {
+   "say": "A territory is smaller where the vegetation is denser, and larger where the group has more males.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ],
+   "why": "the page ran long; the average is shown as a figure"
+  },
+  {
+   "say": "Young birds stay on with their family as helpers, a year or longer. Then they move to another group, usually a neighbouring one, or take the leading place in their own.",
+   "on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "Behaviour and voice has four tiles; the line on the group says that helpers hatched on the territory"
+  },
+  {
+   "say": "With fast wingbeats the male in a sea horse flight can come down slowly, and he springs up again once he has landed.",
+   "on": [
+    "wp:Courtship/p1/s1"
+   ],
+   "why": "the page ran long; the line on the flight stops at how he flies"
+  },
+  {
+   "say": "In the “face fan” display a male flares his blue ear tufts by raising the feathers; it may be part of aggressive or of sexual display.",
+   "on": [
+    "wp:Courtship/p1/s2"
+   ],
+   "why": "the page ran long; one courtship display is told"
+  },
+  {
+   "say": "Sometimes a male may still do it when it is not the breeding season, showing petals to females of other territories; presumably he is promoting himself.",
+   "on": [
+    "wp:Courtship/p2/s3"
+   ],
+   "why": "the page ran long; the fun fact on the petals stands without it"
+  },
+  {
+   "say": "Carrying petals might strengthen the bond of a pair, or might help other males to mate with the female; the data tie it only weakly to a mating soon after.",
+   "on": [
+    "wp:Courtship/p2/s6",
+    "wp:Courtship/p2/s7",
+    "wp:Courtship/p2/s8"
+   ],
+   "why": "two guesses and a caution; not for a child of ten"
+  },
+  {
+   "say": "When a predator calls, a male answers with a song like a display; females, made alert by the predator, respond to it more strongly then.",
+   "on": [
+    "wp:Courtship/p3/s1",
+    "wp:Courtship/p3/s2"
+   ],
+   "why": "hard to say plainly without the article’s terms; the rodent-run is the plainer fact about predators"
+  },
+  {
+   "say": "Horsfield’s bronze cuckoo, a brood parasite, commonly uses it as a host; the shining bronze cuckoo has been recorded too.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the page ran long, and the sentence’s terms, a brood parasite and its host, cannot be explained from it"
+  },
+  {
+   "say": "A cuckoo or another intruder may be met by a posture of threat and a churring.",
+   "on": [
+    "wp:Description/p1/s14"
+   ],
+   "why": "the page ran long; the calls have two lines"
+  },
+  {
+   "say": "An 1865 book finds its song very like that of a Tasmanian species, Malurus longicaudus.",
+   "on": [
+    "voice1"
+   ],
+   "why": "a likeness to another bird that the page does not describe"
+  },
+  {
+   "say": "An 1865 book found nests in varied places: sometimes among the hanging clusters of the stinkwood tree, sometimes among upright reeds just above the water’s edge, by lakes and rivers.",
+   "on": [
+    "nest1"
+   ],
+   "why": "Nesting has four tiles; the book’s words on the build of the nest stand under the article’s"
+  },
+  {
+   "say": "An 1865 book gives the size of an egg as “eight and a quarter lines long by six and a quarter lines broad”.",
+   "on": [
+    "size1"
+   ],
+   "why": "a line is an old measure that no source in hand explains, and the data holds no conversion; the article’s millimetres stand"
+  },
+  {
+   "say": "The thick, thorny plants that hide a nest may be Acacia pulchella or a kind of Hakea.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "two plant names that say little to a child; the line on the nest ran long"
+  },
+  {
+   "say": "A breeding season may bring one brood or two.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Wikidata: litter size 3.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it lies inside Wikipedia’s span of two to four; the 1865 book’s count stands under the figure instead"
+  },
+  {
+   "say": "Two of its subspecies, the western one and the black-backed fairywren of the east, largely stay where they are; a third, the turquoise fairywren, is thought to be partly nomadic.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page ran long, and the line needs three subspecies told apart"
+  },
+  {
+   "say": "The first specimens were gathered at King George Sound.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "the page ran long; the line keeps to who named the bird and when"
+  },
+  {
+   "say": "In 1975 the three were made subspecies of this bird, once it was clear that they interbreed where their ranges meet.",
+   "on": [
+    "wp:Subspecies/p1/s2",
+    "wp:Subspecies/p1/s3"
+   ],
+   "why": "the page ran long; the line on the subspecies says that they were once counted apart"
+  },
+  {
+   "say": "Malurus has twelve species, this one among them; its nearest relative in the genus is the superb fairywren.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "Its names keeps to the bird’s own names and its subspecies"
+  },
+  {
+   "say": "Its family, the Maluridae, was newly recognised in 1975; before that the bird had been placed with the Old World flycatchers and then with the warblers. DNA has since shown that the family and the honeyeaters are related.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s6",
+    "wp:Taxonomy_and_systematics/p2/s7"
+   ],
+   "why": "a history of classification; not for a child of ten"
+  },
+  {
+   "say": "A study of 2017 put the split between the ancestors of this bird and of the superb fairywren at some 4 million years back.",
+   "on": [
+    "wp:Evolutionary_history/p1/s7"
+   ],
+   "why": "the whole section is about a hypothesis and its revision; hard for a child of ten"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Splendid fairywren”, the revision of 12 October 2026: no sentence, list or caption gives one. Wikidata, item Q850528, as it stood on 14 November 2026: no mass. Gould, 1865, vol. 1, pp. 323–324, in the passages held for this page: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Splendid fairywren”, the revision of 12 October 2026: no sentence, list or caption gives one. Wikidata, item Q850528, as it stood on 14 November 2026: no wingspan. Gould, 1865, vol. 1, pp. 323–324, in the passages held for this page: no measure of the bird."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. The lead has lines and no ruler: what the bird is known for, its colour, comes with no figure.",
+  "The lead: the male’s shining blue is taken as what the bird is known for (its English name and the Latin word in its scientific name both say it, and the 1865 book begins with it). The article’s opening also calls the bird notable for how its pairs live; that stands under Behaviour and voice in one plain line, and the petals among the fun facts.",
+  "The map, the book’s fill: the 1865 book places the bird on the western coast of Australia and in the Swan River settlement. By the rule of names the first words hold the name Australia, and a part fills the land whole, so the mainland (the area “Australia (main part)”) is filled, as it is for the same book’s Wedge-tailed Eagle. The main part and not the whole country: the coast is the mainland’s, and the book names Tasmania’s fairywren as another species (passage voice1). A reader may rule that this fills too far.",
+  "The map, the Swan River settlement: it was an early name for the colony that is now Western Australia, but no area of the map’s set has the name, and the state lies inside the filled mainland, where a second fill would change nothing. It is listed as not drawn. A reader may rule that Western Australia alone should be filled for it, in place of the mainland; the map would then need New South Wales and Queensland from Wikipedia’s sentence, with a gap between them and the west that no sentence fills.",
+  "The map and Wikipedia: the article has the bird over a large part of the continent, between the centre-west of New South Wales, the south-west of Queensland and the coast of Western Australia. All three states lie inside the filled mainland, so no place rests on a sentence (the generator refuses a fill on land the book’s map already shows). The map therefore shows more land than the article gives the bird, and the line under it says so. No sentence says where the bird is missing, so nothing is taken out.",
+  "The clutch: Wikipedia has two to four, the 1865 book generally four, and Wikidata’s “litter size” is 3 (its source is a paper on clutch sizes). The first two are shown; Wikidata’s lies inside Wikipedia’s span and stands among the candidates.",
+  "Days on the eggs: one sentence of the article says about two weeks, the next 14 or 15 days; the second is the figure. Wikidata’s 14 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The egg’s size: Wikipedia gives 12 mm by 16 mm, and that is shown. The 1865 book measures in lines, an old unit that its passages do not explain, and the data holds no conversion; the book’s measure stands among the candidates, and the page does not say whether the two agree.",
+  "The nest: the article’s sentence can be read to put either the nest or its entrance close to the ground; the page says it of the nest. The 1865 book’s nest (its height, its lining, its top) is told as the book’s, in its own inches.",
+  "The breeding season: the article has late August to January, the 1865 book September and the three months after. Both are shown.",
+  "The female’s bill: chestnut in the article, reddish brown in the 1865 book. The article’s is shown; the book’s stands among the candidates.",
+  "Pairs: the article calls the birds monogamous in their social life and promiscuous in mating. The page says it in one line. That a pair bonds for life, and that its birds regularly mate with others, the article says of fairywrens as a group, and the line names them so (a correction after the second reading); that each partner mates with others it says of this species. The share of the young, over a third, stands in the sentence right after that one, which names no bird; the line gives it to this species. It is not drawn as a figure.",
+  "Names: the 1865 book’s heading has “Banded Superb Warbler” under Malurus splendens; the article gives the banded superb-warbler as Gould’s English name for his Malurus pectoralis. The book’s two Aboriginal names are spelt as the book spells them; its sentence can be read to set only the second in Western Australia, and the line keeps the book’s order of words.",
+  "Weight and wingspan: no source in hand gives either. The card prints a wingspan of 15 cm, which a page does not show. Two notes in the sources say what was read.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box gives the same status, and a box is not cited.",
+  "Not used from Wikidata: “endemic to: Australia” (no source) and the range map image (a file of someone else’s).",
+  "Food pictures: three pairs, each read before for other pages (a beetle for “insects” as a stand-in; the ant, and the sack of grain for “seeds”, as fitting). The three words are Wikipedia’s. The other small creatures the article lists are said in a line.",
+  "Mulga and mallee are kept as the article’s words for the dry scrub; no source in hand says what they are."
+ ],
+ "status_read": []
+}

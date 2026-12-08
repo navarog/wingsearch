@@ -1,0 +1,1157 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1987 the last wild California condors were caught, and none was left in the wild. They were bred in captivity, and since 1991 condors have been set free again.",
+   "key_sha256": "71d7b2eccbf20dba1e9d964e0448cc1ac7d1a49d12943474846a149e4c95d608",
+   "note": "The grounds say it 'became extinct […]', that 'Numbers rose through […] that 'beginning in 1991 […].'",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Easter Sunday 1987 the last condor still wild was caught. For the number alive at that time the article has two counts: 22 in one place and 27 in another.",
+   "key_sha256": "71fb039c7fe3f51e9ddf59b2dce82ff9170fa89e72403c32463f0a9eee1f629e",
+   "note": "The grounds say capture 'was completed on […]'. The two counts are 'only 22 surviving […]' at that point and 'a total population […]' by 1987.",
+   "rests_on": [
+    "wp:Recovery_plan/p1/s4",
+    "wp:Recovery_plan/p1/s5",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "low22",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Left alive, all in captivity: 22 birds",
+   "key_sha256": "b268b77df50215537b7643f2fe1c801be115585f3801671d437b5e6b54cc536a",
+   "note": "The grounds say 'there were only […].'",
+   "rests_on": [
+    "wp:Recovery_plan/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "all27",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Total count, by 1987: 27 birds",
+   "key_sha256": "40b5475e222adccf2ba12a72766146ed6bdda03deedcdac2e3ba77e2eca3558c",
+   "note": "The grounds say 'by 1987, with […].'",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "y2012",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alive in May 2012: 405 birds",
+   "key_sha256": "52f4c4f0a2c095dfdae255f81d695e47a34b36c179862f12bb268da306a79df6",
+   "note": "The grounds say 'In May 2012 […].'",
+   "rests_on": [
+    "wp:Population_growth/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By December 2025 there were 607 condors in the world, by the Fish and Wildlife Service’s count. Even so, few kinds of bird on Earth are rarer.",
+   "key_sha256": "40e9b819a3df6b9d4ab70937af78eb827e86198c68db587e2895a7b3b908e814",
+   "note": "The grounds say 'In December 2025 […]' and that it 'remains one of […]'. 'Few kinds are rarer' says no more than that.",
+   "rests_on": [
+    "wp:lead/p3/s6",
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 2.49–3 m",
+   "key_sha256": "4ef1e0550c1457fb16f4a663f47e99ff09adfafb9b92e473c6fe3c657eb9568d",
+   "note": "The grounds say 'wingspan from 2.49 […]'.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 109–140 cm",
+   "key_sha256": "f9ac47b2f71a69d0a733a94240fd4af54f284c9bb855e353e21a1c96a46e4fe5",
+   "note": "The grounds say 'Overall length ranges […]'.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 7–14.1 kg",
+   "key_sha256": "feb4eef13e094b5f43d869b9ba7fae206cf9d4927e036fb5c1208481408c4dec",
+   "note": "The grounds say 'Their weight ranges […]'. The line gives the full range, not the average estimate.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the largest land bird of North America, and no bird of that continent has a wider wingspan.",
+   "key_sha256": "672f27ef7bafed39868cc2747e70c038ec3cb89a3971d0b3081fd34a10689952",
+   "note": "The grounds call it 'the largest North […]' and say it has 'the largest wingspan […].'",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is black all over, except for big white patches or bands, shaped like triangles, under the wings. Most of its head is bald; the skin there is grey on young birds, and bright orange and yellow on adults that are breeding.",
+   "key_sha256": "fbc2f47bbd3bd2081b377179afcfb5eb49514341991508ee990aa7d963cfd38b",
+   "note": "The grounds say 'a uniform black […]'. They also say 'the head is […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in conifer forest, oak savanna and rocky shrubland. It is often near cliffs or big trees, where it nests.",
+   "key_sha256": "5fe52359ff759fd139b25d03443e72e3cef02b7e0d8504df6f63682f16ed1006",
+   "note": "The grounds say 'lives in rocky […]' and 'often found near […]'. The line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "far",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far one may travel for food: up to 250 km",
+   "key_sha256": "130ac0569c815c12b920e13cbd0d4d96685d484247accf65507382d6d5a41107",
+   "note": "The grounds say 'have been known […]'. The number, the unit and 'up to' match, and the name fits.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A condor is a scavenger. Carrion, the meat of animals already dead, is what it eats, and in large amounts.",
+   "key_sha256": "42828236b9eda77bd0d678aa2552515b68840a04e71ceaf2410661f30c722366",
+   "note": "The grounds say 'The condor is […]'. The line only adds a plain gloss of 'carrion'.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book thought it strong enough to kill young or helpless animals as big as itself, though carrion was its usual food.",
+   "key_sha256": "83459deee93dda25df89a7425445c8340b9570bf2bf550f138a52325b03fba6d",
+   "note": "The ground is Coues, Key to North American Birds, 1903, a book. It says the bird is 'powerful enough to destroy young or otherwise helpless animals as large as itself, though its usual food is carrion'.",
+   "rests_on": [
+    "food"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Best liked are the carcasses of big land mammals, among them cattle, deer, horses, sheep, goats, pigs, donkeys, bears and cougars.",
+   "key_sha256": "7f8c25d9d0496e2efd228207d4b8f2fa0adab253865e694337b6c3a857741b2c",
+   "note": "The grounds say 'prefer to feast […]'. The line lists the same animals.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may also feed on the dead bodies of salmon, of California sea lions and whales, and of smaller mammals, coyotes, squirrels and rabbits for example.",
+   "key_sha256": "47dc271f468145af40e5f84d9d7013f54e1c47182f9db8a8e7638f685cf74181",
+   "note": "The grounds say 'they may feed […]'. The line keeps 'may'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "meal",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Meat gorged in one meal: 1–1.5 kg",
+   "key_sha256": "311b2bbf5146281d03a87a2f2595329ac0a97a82ca5010809f08c89a1194a2f7",
+   "note": "The grounds say 'gorging themselves on […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has no sense of smell. It finds a carcass by looking out for other scavengers, such as eagles and smaller vultures.",
+   "key_sha256": "164ea55c9b8e8a480b5aae9938034e68b94992344620494999490dc7bc5be9b7",
+   "note": "The grounds say 'they do not […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "6aaecf610f02af8d7da57de7d0744d6fc58dd44e082f416107a613d569dbd22d",
+   "note": "The grounds say 'Its low clutch […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 53–60 days",
+   "key_sha256": "a669349cecc51655792182041b35b133de9040e4788bccc965ea052025174e1c",
+   "note": "\"The eggs hatch […]\" gives the same span and unit, and the name fits incubation.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female with a mate lays a single bluish-white egg, and only every second year. The egg comes in January at the earliest and in April at the latest.",
+   "key_sha256": "c4066460f46eadad41658f5a9479a4aded777123b3e585e302d6db71cca954ee",
+   "note": "\"A mated female […]\" and \"as early as […]\" carry the line; \"only every second year\" adds nothing beyond \"every other year\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is simple. A pair makes it in a cave or in a cleft of a cliff, best of all where there are trees to roost in close by and open ground to land on.",
+   "key_sha256": "b7ff10ab1613a0f827cad4e657963b18780f64b3e4e012060759ac7021bf869f",
+   "note": "\"simple nest in […]\" carries it, and \"best of all\" keeps the sense of \"especially\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once a female has accepted a male, the two are mates for life.",
+   "key_sha256": "68a5b2bc0dbc427743a1fca6c07740abe23fc23e734554481f7826d467f7a83c",
+   "note": "\"If the female […]\": the line leaves out the gesture but adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the egg. At 5 to 6 months the chick can fly, yet it still roosts and looks for food with its parents until its second year.",
+   "key_sha256": "69e8e1a09c6711fea7c327ebea592d3c6754fcbf9e0bee8ac86189b60d9aeeee",
+   "note": "\"incubation by both parents\" and \"able to fly […]\" match the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Speed in flight: up to 90 km/h",
+   "key_sha256": "4d597dc7a1790fb96f2239689471fc5ab5f8248e0a31a0ccb9f2c66041e7ea7c",
+   "note": "\"known to fly […]\" gives the same figure, and the line keeps \"up to\".",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height in flight: up to 4,600 m",
+   "key_sha256": "fbd40f55cdb55aa46eacbdb8ad7cd3e1d9d29bc7f5772f8a1759e8f608ca72e2",
+   "note": "\"as high as […]\" gives the same figure, and the line's \"up to\" keeps the bound.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mainly a soaring bird. It flaps its wings to leave the ground, and once it is fairly high it mostly glides, at times for miles with not one wingbeat.",
+   "key_sha256": "1aa0491a96413d40b0181f1c67cd59ae4b3c6ee54e846a6defe8aad07116179d",
+   "note": "\"primarily soarers\", \"flap their wings […]\": the hedges are kept as \"mainly\", \"mostly\" and \"at times\".",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s1",
+    "wp:Ecology_and_behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A condor lacks a syrinx, so its voice is limited to a few grunts and hisses, which are heard only from very close.",
+   "key_sha256": "c0f7cb916ffcb2d1d0a3b416c1a47e0e6d0e7f9d356b0b276e19355ab9a416d8",
+   "note": "\"Because they lack […]\" and \"a few hissing […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p2/s5",
+    "wp:Ecology_and_behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "cool",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To cool its body down, a condor lets its droppings fall on its own legs.",
+   "key_sha256": "b1cb8042b959d85cc96bcecea1b1f838910ae32b0f82340112385c16cd643f67",
+   "note": "\"urohidrosis, defecation on […]\": the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Oregon and California are filled whole, though the book finds the bird only locally there and breeding in one part of California. “Lower California” is drawn as the two states of Baja California, both whole, for the book’s “some parts”. The lands of its former range are not drawn.",
+   "key_sha256": "bd3ed889010496d9b0f446ac0add38923409ff55e48597ebbffdd5575805f03c",
+   "note": "The map rows fit the book's words: Oregon under Lives, California and both Baja California states under Breeds for “some parts of Lower California”. But “the lands of its former range are not drawn” overstates: the book's former range runs “E. to Arizona … probably to some little portion of Utah”, and Arizona and Utah are drawn, though from Wikipedia's words.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today wild condors live where they have been set free again: in southern Utah and northern Arizona, in California’s coastal mountains, and in the north of Baja California, in Mexico.",
+   "key_sha256": "8fed8dc68a6f13be90ce76d73e09d78be217e435180f9071d914cf8d1903636a",
+   "note": "Matches “reintroduced to northern […].”",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five centuries ago it ranged over the West Coast and the American Southwest.",
+   "key_sha256": "ad91472f01f4c3c843e1d765b918430200ed016e7d8d06c2628a69840e78d2ad",
+   "note": "Matches “Five hundred years […].”",
+   "rests_on": [
+    "wp:Historic_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it once lived along the whole Pacific coast region, from British Columbia to Lower California, and east to Arizona.",
+   "key_sha256": "ed3a6471d79297c7d9a857c2bf12210a842f78ff8064121025096746cfb88bef",
+   "note": "Coues 1903: “formerly inhabited the whole of the Pacific coast region from British Columbia to Lower California, E. to Arizona”. The source kind and year are right.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In May 2026 a condor was sighted in flight over southern Oregon: the first wild condor seen in that state in over 120 years.",
+   "key_sha256": "8f8a386b37699edd8c9c191ed403592f30dd4b0db298e2add12accb2b56ded24",
+   "note": "Matches “seen flying in […].”",
+   "rests_on": [
+    "wp:Expanded_range/p3/s6"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN lists the species as critically endangered, and NatureServe counts it as Critically Imperiled.",
+   "key_sha256": "5efa88ebde2a17d0e4d9886d06a6a0062f08ec561c2f48a23f973836bfbc224e",
+   "note": "Matches “listed by IUCN […].”",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the twentieth century its numbers fell sharply. The causes named are lead poisoning, poaching, farm chemicals (DDT) and the destruction of its habitat.",
+   "key_sha256": "4f89e37f6912f04cc735b48907585724e25dc6db2e422e30d471712f77c1b289",
+   "note": "Matches “dramatically declined in […].”",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1903 a book judged that poison and other dangers were not likely to wipe condors out soon: they were shy, and bred in the roughest country.",
+   "key_sha256": "1f548afe891c50664be48c151eb952046c737d566380654457014346f7fa4df1",
+   "note": "Matches “not likely to be soon exterminated, by poison or otherwise, as they are shy and sensible enough to betake themselves to the roughest country to breed”. The source is Coues 1903.",
+   "rests_on": [
+    "shy"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Years it may live: up to 60 years",
+   "key_sha256": "11b468dd864e44e2f4c04c7b5d141fbc5b3e24eb9fcd2897565824ebc450e738",
+   "note": "Matches “reaching up to […]”, and the hedge is kept.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "leadshare",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lead’s share of wild deaths with a known cause, 1992 to 2013, chicks and fledglings left out: over 60%",
+   "key_sha256": "06a75c5e6857e5537f05fe586e7c7654083102992d8fc96fd85ba9b58cbf4e44",
+   "note": "Matches “Among wild deaths […]) … lead poisoning.”",
+   "rests_on": [
+    "wp:Lead_poisoning/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lead poisoning, from lead shot in the carcasses they eat, kills more young and grown condors than anything else. Nestlings die most often of trash that their own parents feed them.",
+   "key_sha256": "2ea65db5613bee2abc3d66683c80784efe2e7068dee81274199d9c86f2d265ff",
+   "note": "The grounds say lead poisoning \"from […]\" among juveniles and adults. They say \"the leading cause […].\" The line says the same.",
+   "rests_on": [
+    "wp:Obstacles_to_recovery/p1/s4",
+    "wp:Obstacles_to_recovery/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since July 2008 a California law has made hunters use ammunition without lead where condors range.",
+   "key_sha256": "b17bc2bdf6839fb5e4ce38a728b09bb6bc8fdba53e8b0871230c93f66fc2f3c8",
+   "note": "The Ridley-Tree […].\" The line's month, year and scope match this.",
+   "rests_on": [
+    "wp:Lead_poisoning/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A condor is so big that, far off, it can be taken for a small aeroplane.",
+   "key_sha256": "c33292dde53c1a2b8bed7259ded756b29d078aa60b924f816f278d7eea46fc8b",
+   "note": "The grounds say condors \"can be mistaken […].\" The line keeps \"far off\" and \"small\", and keeps the hedge with \"can be\".",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Take a condor pair’s first egg away, and the pair lays another. Breeders use this: they raise the first chick with puppets, and the parents lay a second egg, or even a third.",
+   "key_sha256": "d80e84fc1e70fcc45bfb37003cfc07f7fc4e9af3430604655b6dba5279d11f47",
+   "note": "The grounds say if the egg is \"lost […]'\". Breeders take \"the first egg […]\", which \"induces the parents […].\" The line adds nothing to this.",
+   "rests_on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two chicks of the San Diego Zoo’s breeding programme hatched, in 2001 and 2009, from eggs that were never fertilised, the zoo reported in 2021: each had a mother and no father.",
+   "key_sha256": "a2e23b2ccea746ae7d171f4df9ee4b6f5bbfef4c9eda3cdbce724a15dcbb452a",
+   "note": "The grounds say: \"In 2021, the […].\" This carries \"a mother and no father\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gymnogyps is built from two Greek words: gyps, “vulture”, and gymnos, “bare” or “naked”. The second name, californianus, comes from California, where it is found.",
+   "key_sha256": "0b6da897d9791dad11e2d14009a5d2167bbfc51ad9a8b49d7bed8c03941b251f",
+   "note": "The grounds give Gymnogyps from Greek gymnos \"naked […]\". They say californianus \"comes from […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "George Shaw, an English naturalist, described the bird in 1797. His name for it was Vultur californianus.",
+   "key_sha256": "c6f513d71960aa2ac0c668696695fc85a7f80e926d568f7161a4216545e2d4e6",
+   "note": "The grounds say the bird \"was described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account “Californian Condor” and sets the name “Queleli” after it.",
+   "key_sha256": "0655e5c683b44021dbe0c3e4fd15740189f613aad2ff15aef8f7535becac185f",
+   "note": "The 1903 Coues Key prints \"Californian Condor. Queleli.\" after the species heading. The source is a book and the year 1903 is shown.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Yurok tribe has its own name for the condor: prey-go-neesh. The tribe heads an effort to bring the bird back to the redwoods on the coast of northern California.",
+   "key_sha256": "e62201bbed7c775a41a6f96fbdc8bb86d8293388f7547ca50e52fde265f7a981",
+   "note": "The grounds speak of \"an effort […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Expanded_range/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "By these figures the spread wings are more than twice as long as the bird.",
+   "key_sha256": "6b17615d111838c16a558165c7ff108c02853eab6e0e195a234ca919a4557100",
+   "note": "The page shows \"How long: 109–140 cm\" and the 1903 book's wingspan of \"about 289.6 cm\". The book's figure against the longest bird gives just over twice. But the article's own span of \"2.49 to 3 m\" against a length up to 140 cm can give less than twice (249 < 280), so \"more than twice\" is not clearly carried. The book's \"about\" is also lost.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "extent"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from British Columbia to Lower California”, and the map does not draw it: the two ends of a stretch of coast (“from … to …”): limits, and of a range that the book calls former.",
+   "key_sha256": "2e35189f805cbaf4df571e478878717d998136e6a6982eb2be9ef055e99a8b79",
+   "note": "The book says \"It formerly inhabited ... from British Columbia to Lower California\". These are the two ends of a stretch of a former range, so the note's \"limits\" and \"former\" fit.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “E. to Arizona, where I saw it at Fort Yuma (mouth of the Gila) in 1865, and probably to some little portion of Utah”, and the map does not draw it: limits of that former range (“E. to”, “to”), a fort where the writer met the bird in 1865, and a guess (“probably”).",
+   "key_sha256": "bd711fb26687a4449dbf4863f1f898709ef49ff40c643d8b393f9aaa7d8d54bb",
+   "note": "\"E. to Arizona\" and \"to some little portion of Utah\" are limits of the same former range. \"where I saw it at Fort Yuma ... in 1865\" is the writer's own sighting, and \"probably\" is a guess, all as the note says.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “known to have occurred in Arizona (Auk, July, 1899, p. 272). Casual in Alberta”, and the map does not draw it: two records from a journal of birds met there, the second called “casual”, a straggler; the book does not say that it lives in either land.",
+   "key_sha256": "2e92c4073d6a401f36652bb26c1853dd75c78ae38adade88c0938a4652f0c5a0",
+   "note": "\"known to have occurred in Arizona (Auk, July, 1899...)\" and \"Casual in Alberta (Auk, Jan. 1897...)\" both cite the Auk. Neither says the bird lives there, and \"Casual\" marks a straggler.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it abounded on the Columbia river”, and the map does not draw it: a river, not a land.",
+   "key_sha256": "261518104450704018435464c9a9b0e9fa92482e5542882c2e1ce517160c0e3f",
+   "note": "\"it abounded on the Columbia river\" names a river, not a land of the map.",
+   "rests_on": [
+    "columbia"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oregon, California and the two states of Baja California are filled from a book of 1903; Arizona and Utah for a sentence of Wikipedia’s, which names the north of the first and the south of the second. In Oregon, by the last line below, the first wild condor in over 120 years was seen in 2026.",
+   "key_sha256": "77df988720098f9e31aa4c8de498568475760a23fcc9277d33398bf73a108410",
+   "note": "The map lists Oregon, California, Baja California and Baja California Sur from the 1903 Coues book, and Arizona and Utah from \"reintroduced to northern […]\" carries the last sentence.",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Expanded_range/p3/s6"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oregon” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “only locally distributed in Oregon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "95fb1fc6e3438e1c313d6e535f3400a776843e7f9f4d8e73020243993832c99f",
+   "note": "\"now much decreased in numbers, only locally distributed in Oregon\" says the bird is found in Oregon. The book means only parts of the state, which is no fault under the rule.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “restricted in the breeding season to California W. of the Sierras Nevadas S. of lat. 37°, including some parts of Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ce9e66bfb69e2ee681b6d6052569a1a7e9c3046b4c670418747c4a7b36834628",
+   "note": "\"restricted in the breeding season to California W. of the Sierras Nevadas S. of lat. 37°\" says it nests in California. The book means only part of the state, which is no fault under the rule.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Baja California” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “restricted in the breeding season to California W. of the Sierras Nevadas S. of lat. 37°, including some parts of Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "71a37e54d131267b18b954fc6266b2f79786df72d0252f5568a4fabc99c14430",
+   "note": "\"including some parts of Lower California\" names the whole peninsula, which covers two areas of the map. The words \"some parts\" do not say which part is meant, so it is unclear that the state of Baja California is covered.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Baja California Sur” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “restricted in the breeding season to California W. of the Sierras Nevadas S. of lat. 37°, including some parts of Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cab22defc37a4fcc2cfd69a0b4d314ecfd5fa8a4923e59cb9f659deae010939d",
+   "note": "\"some parts of Lower California\" names a land that holds both Baja California and Baja California Sur. The book does not say that the breeding parts lie in the southern state, so the fill of Baja California Sur is not clearly carried.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Arizona”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "520466825c34571076c250ebdcd44b4f2616234fe25b849cbf189b6c2b9b3c7d",
+   "note": "\"has since been […]\" names a part of Arizona where the bird now lives. By the page's clause, a part fills the land whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Utah” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Utah”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f38e11b200d94d57158193a2f3730e6fe6d4f43090bb3e6c97ea361f610e5dc3",
+   "note": "The sentence says the bird \"has since been […] … southern Utah\", so it lives there now. Under the rule, a named part fills the whole land.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1ae741cb3b1c10704782ef6c2c0cd09ada64f616785d850d61ac0e27291a3a4d",
+   "note": "\"the endangered species\" is a loose word about 1970s birding, not a Red List status, and the sentence gives no year for any status.",
+   "rests_on": [
+    "wp:Historic_range/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e22c22427b34ca24c15080d164e823b00a18a29057a6f45246169705dd8db3d1",
+   "note": "\"Due to the […]\" names a status without saying which list it is on. It could be read as a Red List \"Endangered\", which differs from \"critically endangered\".",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8e2bbd07a38d0d9a0ac0e4dd5eaed3027c8ccb30762fcfb3ad9c9167fa297577",
+   "note": "\"which birds are […]\" speaks of no Red List status or year.",
+   "rests_on": [
+    "wp:Condor_Watch/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gone from the wild, and back again",
+   "key_sha256": "389df1feec1e2eea65acef75845ceecab1c0984bb80e9eb185ab016512f3ab8d",
+   "note": "\"became extinct in […]\" carry the title.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p3/s4",
+    "wp:Recovery_plan/p1/s4",
+    "wp:Recovery_plan/p1/s5",
+    "wp:lead/p3/s2",
+    "wp:Recovery_plan/p1/s5",
+    "wp:lead/p3/s2",
+    "wp:Population_growth/p2/s3",
+    "wp:lead/p3/s6",
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "659f8b22aee5d46f1b7cf9df1408b82bd5a3a51d36cc9c522fa26142c579e46c",
+   "note": "\"Overall length ranges […]\" is the bird's length, as the row name says.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, in a 1903 book",
+   "key_sha256": "055c4075672ec3945de9c1b808033cc4479aa61bf6523b6f33e9114af98c73d1",
+   "note": "Coues's \"extent about 9½ feet\" is the spread of the wings. The book is shown as Key to North American Birds, 1903.",
+   "rests_on": [
+    "extent"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8ff1bf2b293719c9a008b451e378c7496dc2bf865653b954ecd505f262c9e3f9",
+   "note": "Under the title stand length, wingspan, weight, \"largest North American […]\" and the plumage and head colours. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "extent",
+    "wp:lead/p1/s1",
+    "wp:Description/p4/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f7d01ac46cb43c8491cab1d2149466e695d5203f3c76e7bbec770b3f54bfddd2",
+   "note": "Flight speed and height, soaring and gliding, and urohidrosis are behaviour. The grunts and hisses \"because they lack […]\" are voice.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s3",
+    "wp:Ecology_and_behavior/p1/s3",
+    "wp:Ecology_and_behavior/p1/s1",
+    "wp:Ecology_and_behavior/p1/s2",
+    "wp:Description/p2/s5",
+    "wp:Ecology_and_behavior/p2/s3",
+    "wp:Ecology_and_behavior/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "d8b15a24765c472eb873316d102bc3951c7a2800ca32435693c7723a6e308472",
+   "note": "The title fits what stands under it: the Red List and NatureServe status, the 20th-century decline, lead poisoning and the 2008 lead-ammunition law are conservation, and 'reaching up to […]' is the life span. The title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wd:P141",
+    "wp:lead/p1/s4",
+    "wp:lead/p3/s1",
+    "shy",
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Lead_poisoning/p2/s2",
+    "wp:Obstacles_to_recovery/p1/s4",
+    "wp:Obstacles_to_recovery/p1/s3",
+    "wp:Lead_poisoning/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Oregon and California are filled whole, though the book finds the bird only locally there and breeding in one part of California. Nothing is filled for the book’s words on Lower California or on its former range; “About this map” lists them.",
+   "key_sha256": "cfb7ab39e1b348969caa2084ebfff61a97b94b48ae4cc8401f317971427163bb",
+   "note": "The book has \"only locally distributed in Oregon and California\" and \"restricted in the breeding season to California W. of the Sierras Nevadas S. of lat. 37°\". The map lists \"from British Columbia to Lower California…\" and \"including some parts of Lower California\" as \"Named in the book, not drawn\". Baja California is filled, but for Wikipedia's words and not the book's, so the line holds.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The IUCN lists the species as critically endangered, and NatureServe counts it as Critically Imperiled. Another sentence speaks more loosely of its “endangered status”, without naming a list.",
+   "key_sha256": "a839d1759ad4d6fccf1b14aabc6775fadc54559be207d6df4703b64e2cb2bee2",
+   "note": "\"listed by IUCN […]\". The other sentence says \"Due to the […] names no list.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “from British Columbia to Lower California, E. to Arizona, where I saw it at Fort Yuma (mouth of the Gila) in 1865, and probably to some little portion of Utah”, and the map does not draw it: the limits of a range that the book calls former (“from … to …”, “E. to”), with a fort where the writer met the bird in 1865 and a guess (“probably”).",
+   "key_sha256": "26e08f436698b94d4a3d5060c682cfe0816ac90765561bab7242323d8e482bd3",
+   "note": "The book says \"It formerly inhabited … from British Columbia to Lower California, E. to Arizona, where I saw it at Fort Yuma … in 1865, and probably to some little portion of Utah\". These are the limits of a former range, a fort where the writer saw the bird, and a hedge (\"probably\"), as the note says.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “including some parts of Lower California”, and the map does not draw it: an old name for a peninsula that is two states of the map’s set today, and “some parts” does not tell which of the two is meant.",
+   "key_sha256": "9637ef18a7944c3db7beb999e4a0953362ef22a43a0e99d505ade6c9aa21f936",
+   "note": "The book's words are only \"including some parts of Lower California\". Nothing in the grounds says that this peninsula is two states of the map's set today, so that claim goes beyond them.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Oregon and California are filled from a book of 1903; Arizona, Utah and Baja California for a sentence of Wikipedia’s, which names only a part of each. In Oregon, by the last line below, the first wild condor in over 120 years was seen in 2026.",
+   "key_sha256": "d4d5c07f6cd79ce3e4109f9c7f9ff47d780e8b72bbd4f86166d4670bdfece979",
+   "note": "Oregon and California rest on the 1903 book. Arizona, Utah and Baja California rest on \"northern Arizona and […] … and northern Baja California\". B9 was […].\"",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Expanded_range/p3/s6"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “restricted in the breeding season to California W. of the Sierras Nevadas S. of lat. 37°”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8036c0c08b1fd3cb86d7d47779f8d62cc08b14ed3ef849c73ea95b21fc3b3bd0",
+   "note": "The book says \"restricted in the breeding season to California W. of the Sierras Nevadas S. of lat. 37°\", so the bird nests there. The book means only a part of California, which is no fault under the rule.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Baja California” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Baja California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0bec771f4a71732ccb6b65beac970793eeda9e43dc70101cc7bda7fe064070b5",
+   "note": "The sentence says the bird \"has since been […]\", so it lives there. The page fills the whole area by its stated clause that a part fills the land.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "8d2b1469bce6071e6578b4b4d22b8d0c2f855a943dab284d6f5ba135051759c9",
+   "note": "Under the title stand the IUCN status, the causes of decline, lead poisoning, the lead law, and \"reaching up to […]\". These are conservation and life span, and the title claims nothing more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:lead/p1/s4",
+    "wp:Breeding/p4/s3",
+    "wp:lead/p3/s1",
+    "shy",
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Lead_poisoning/p2/s2",
+    "wp:Obstacles_to_recovery/p1/s4",
+    "wp:Obstacles_to_recovery/p1/s3",
+    "wp:Lead_poisoning/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “including some parts of Lower California”, and the map does not draw it: no area of the map’s set has that name, and the book does not say where the “some parts” lie.",
+   "key_sha256": "e2911f863a29444a49122483e149aafd0babdd44fb0d6a7d7efe1c881d0c2e51",
+   "note": "The book does say \"including some parts of Lower California\" in the breeding-season range without saying which parts, so that part of the note holds. The grounds do not give the map's set of area names, so the claim that no area has that name cannot be checked; a set could hold Baja California, which is the same land under another name.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “including some parts of Lower California”, and the map does not draw it: the book speaks only of “some parts” of that land and does not say which.",
+   "key_sha256": "2412897e44bcbaf48477ae6b804151547dcb81c01e917199e933d2d894a614f6",
+   "note": "The book does say \"including some parts of Lower California\" for the breeding range and does not say which parts, so the note's account of the words matches the grounds. Whether the map rule (a part of an area is no fault) should still have filled the land is a question about the map, not about the truth of this note.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "0c132450f3188d1a3c8903c9ed5e82859b955d3f0e29dfa7f8250e7577bf46d5",
+   "note": "The grounds cite Coues, Key to North American Birds, vol. 2, 1903, which says \"extent about 9½ feet\". \"Extent\" is the spread of the wings, so \"A 1903 book says:\" rightly heads \"about 9½ feet\" under \"Wings spread\".",
+   "rests_on": [
+    "size"
+   ]
+  },
+  {
+   "bird": "Gymnogyps californianus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "86e09e0311232a46d24ceac9a4347946e5c26f18053c77428a004e29f6926e07",
+   "note": "Everything under the title is size (length 109–140 cm, wingspan 2.49–3 m, weight 7–14.1 kg, \"largest North American […]\") or look (black plumage, white patches under the wings, largely bald head). The title \"Size and look\" claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "size",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:lead/p1/s1",
+    "wp:Description/p4/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  }
+ ]
+}

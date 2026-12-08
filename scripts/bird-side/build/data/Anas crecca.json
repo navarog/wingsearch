@@ -1,0 +1,774 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anas crecca",
+ "common": "Common Teal",
+ "card": {
+  "id": 375,
+  "common": "Common Teal",
+  "set": "asia",
+  "points": 0.0,
+  "wingspan_cm": 61,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This small migratory duck has a range that covers much of the northern hemisphere.",
+  "power": "For every 3 [egg] in your [wetland], draw 1 [card] from the deck. You may tuck up to 2 [card] from your hand behind this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 689,
+   "page": "431",
+   "lines": [
+    [
+     689,
+     4
+    ],
+    [
+     689,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 689,
+     "page": "431",
+     "text_layer": "THE TEAL. Nettion crecca (Linnaeus).",
+     "text": "THE TEAL. Nettion crécca (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Nettion crecca (Linnaeus)",
+       "scan": "Nettion crécca (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Teal”, Nettion crecca (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n688/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 689,
+   "page": "431",
+   "lines": [
+    [
+     689,
+     6
+    ],
+    [
+     689,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 689,
+     "page": "431",
+     "text_layer": "It is chiefly between September and the following spring that this, the smallest of our indigenous Ducks, is really abundant throughout the British Islands; but it nests, sparsely, throughout the south of England, and even occasionally along the valley of the Thames.",
+     "text": "It is chiefly between September and the following spring that this, the smallest of our indigenous Ducks, is really abundant throughout the British Islands; but it nests, sparsely, throughout the south of England, and even occasionally along the valley of the Thames.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n688/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n688/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 689,
+   "page": "431",
+   "lines": [
+    [
+     689,
+     13
+    ],
+    [
+     689,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 689,
+     "page": "431",
+     "text_layer": "Except in the Outer Hebrides, where it is rare even in winter, it is a widely distributed breeding-species in Scotland, including the Orkneys and Shetlands.",
+     "text": "Except in the Outer Hebrides, where it is rare even in winter, it is a widely distributed breeding-species in Scotland, including the Orkneys and Shetlands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n688/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n688/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 689,
+   "page": "431",
+   "lines": [
+    [
+     689,
+     15
+    ],
+    [
+     689,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 689,
+     "page": "431",
+     "text_layer": "It breeds in every county of Ireland, where a great influx takes place during the cold season.",
+     "text": "It breeds in every county of Ireland, where a great influx takes place during the cold season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n688/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n688/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 689,
+   "page": "431",
+   "lines": [
+    [
+     689,
+     17
+    ],
+    [
+     689,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 689,
+     "page": "431",
+     "text_layer": "During summer the Teal is common in Iceland and the north of Europe, while a few pairs nest locally as far south as the Mediterranean, and even in the Azores.",
+     "text": "During summer the Teal is common in Iceland and the north of Europe, while a few pairs nest locally as far south as the Mediterranean, and even in the Azores.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n688/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n688/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 689,
+   "page": "431",
+   "lines": [
+    [
+     689,
+     19
+    ],
+    [
+     690,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 689,
+     "page": "431",
+     "text_layer": "In cold weather it is found all over the Continent wherever fresh-water does not freeze for any length of time; it visits Madeira, the Canaries and North Africa; is numerous in Egypt; and goes as far south as the highlands of",
+     "text": "In cold weather it is found all over the Continent wherever fresh-water does not freeze for any length of time; it visits Madeira, the Canaries and North Africa; is numerous in Egypt; and goes as far south as the highlands of",
+     "differences": []
+    },
+    {
+     "leaf": 690,
+     "page": "432",
+     "text_layer": "Abyssinia.",
+     "text": "Abyssinia.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n688/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n688/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 690,
+   "page": "432",
+   "lines": [
+    [
+     690,
+     2
+    ],
+    [
+     690,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 690,
+     "page": "432",
+     "text_layer": "It is distributed over Asia, from 70° N. in summer to Siam in winter; in all probability it breeds on the islands of the Aleutian chain, and it has been obtained in Alaska in June.",
+     "text": "It is distributed over Asia, from 70° N. in summer to Siam in winter; in all probability it breeds on the islands of the Aleutian chain, and it has been obtained in Alaska in June.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 690,
+   "page": "432",
+   "lines": [
+    [
+     690,
+     5
+    ],
+    [
+     690,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 690,
+     "page": "432",
+     "text_layer": "Throughout North America, however, its representative is N. carolinense, the subject of the next article; but our Teal is an occasional wanderer to the eastern seaboard, from Labrador down to North Carolina; and has been obtained in Greenland.",
+     "text": "Throughout North America, however, its representative is N. carolinense, the subject of the next article; but our Teal is an occasional wanderer to the eastern seaboard, from Labrador down to North Carolina; and has been obtained in Greenland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 690,
+   "page": "432",
+   "lines": [
+    [
+     690,
+     9
+    ],
+    [
+     690,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 690,
+     "page": "432",
+     "text_layer": "The nest — placed in tufts of heather or herbage, or under low bushes on the borders of morasses and pools — is composed of dry grass and leaves, to which a lining of down is added during the progress of incubation.",
+     "text": "The nest—placed in tufts of heather or herbage, or under low bushes on the borders of morasses and pools—is composed of dry grass and leaves, to which a lining of down is added during the progress of incubation.",
+     "differences": [
+      {
+       "text_layer": "The nest — placed",
+       "scan": "The nest—placed"
+      },
+      {
+       "text_layer": "pools — is",
+       "scan": "pools—is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 690,
+   "page": "432",
+   "lines": [
+    [
+     690,
+     12
+    ],
+    [
+     690,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 690,
+     "page": "432",
+     "text_layer": "The 8-10 and even 15 eggs, usually laid early in May, are buffish- or creamy-white with a faint tinge of green: measurements I \"8 by I \"2 in.",
+     "text": "The 8–10 and even 15 eggs, usually laid early in May, are buffish- or creamy-white with a faint tinge of green: measurements 1·8 by 1·2 in.",
+     "differences": [
+      {
+       "text_layer": "8-10",
+       "scan": "8–10"
+      },
+      {
+       "text_layer": "I \"8 by I \"2 in",
+       "scan": "1·8 by 1·2 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 690,
+   "page": "432",
+   "lines": [
+    [
+     690,
+     14
+    ],
+    [
+     690,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 690,
+     "page": "432",
+     "text_layer": "Many instances are on record of the affection of this bird for its brood, and a female has even been known to follov,' her ducklings into captivity.",
+     "text": "Many instances are on record of the affection of this bird for its brood, and a female has even been known to follow her ducklings into captivity.",
+     "differences": [
+      {
+       "text_layer": "follov,' her",
+       "scan": "follow her"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 690,
+   "page": "432",
+   "lines": [
+    [
+     690,
+     16
+    ],
+    [
+     690,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 690,
+     "page": "432",
+     "text_layer": "The food, obtained by night, on or near fresh-water, consists chiefly of the seeds of aquatic grasses, grain, rice (in warm countries), worms, slugs and insects.",
+     "text": "The food, obtained by night, on or near fresh-water, consists chiefly of the seeds of aquatic grasses, grain, rice (in warm countries), worms, slugs and insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 690,
+   "page": "432",
+   "lines": [
+    [
+     690,
+     34
+    ],
+    [
+     690,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 690,
+     "page": "432",
+     "text_layer": "Length 14*5 in.; wing 7-25 in.",
+     "text": "Length 14·5 in.; wing 7·25 in.",
+     "differences": [
+      {
+       "text_layer": "14*5",
+       "scan": "14·5"
+      },
+      {
+       "text_layer": "7-25",
+       "scan": "7·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 690,
+   "page": "432",
+   "lines": [
+    [
+     690,
+     34
+    ],
+    [
+     690,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 690,
+     "page": "432",
+     "text_layer": "Length 14*5 in.",
+     "text": "Length 14·5 in.",
+     "differences": [
+      {
+       "text_layer": "14*5",
+       "scan": "14·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up"
+   ],
+   "label": "Length",
+   "value": "14·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "36.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 690,
+   "page": "432",
+   "lines": [
+    [
+     690,
+     34
+    ],
+    [
+     690,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 690,
+     "page": "432",
+     "text_layer": "wing 7-25 in.",
+     "text": "wing 7·25 in.",
+     "differences": [
+      {
+       "text_layer": "7-25",
+       "scan": "7·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n689/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "7·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "18.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "nest2",
+     "range2",
+     "nest3",
+     "range3",
+     "range4",
+     "range5",
+     "nest4",
+     "nest5",
+     "nest6",
+     "food1",
+     "size1",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 689,
+   "parts": [
+    [
+     "In the eastern",
+     "and Cumberland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 690,
+   "parts": [
+    [
+     "The Teal has",
+     "some authors."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 690,
+   "parts": [
+    [
+     "The North American",
+     "sometimes shot."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "nest2",
+  "range2",
+  "nest3",
+  "range3",
+  "range4",
+  "range5",
+  "nest4",
+  "nest5",
+  "nest6",
+  "food1",
+  "size1",
+  "number1",
+  "number2"
+ ]
+}

@@ -1,0 +1,638 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Crotophaga ani",
+ "common": "Smooth-Billed Ani",
+ "card": {
+  "id": 678,
+  "common": "Smooth-Billed Ani",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 44,
+  "egg_limit": 6.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This species often lays eggs in a communal nest.",
+  "power": "If at least 1 [platform] bird is adjacent to this bird, lay 1 [egg] on this bird. If at least 3 [platform] birds are adjacent to this bird, lay 1 additional [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 84,
+   "page": "604",
+   "lines": [
+    [
+     84,
+     26
+    ],
+    [
+     84,
+     27
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "C. a'ni. (The Brazilian name. Fig. 415.) Ani. Black Witch. Tick-bird. Savanna Blackbikd.",
+     "text": "C. a'ni. (The Brazilian name. Fig. 415.) Ani. Black Witch. Tick-bird. Savanna Blackbird.",
+     "differences": [
+      {
+       "text_layer": "Blackbikd",
+       "scan": "Blackbird"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. ani, “Ani”, “Black Witch”, “Tick-bird”, “Savanna Blackbird”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "coues1903-2",
+   "leaf": 84,
+   "page": "604",
+   "lines": [
+    [
+     84,
+     7
+    ],
+    [
+     84,
+     7
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "CKOTO'PHAGA.",
+     "text": "CROTO'PHAGA.",
+     "differences": [
+      {
+       "text_layer": "CKOTO'PHAGA",
+       "scan": "CROTO'PHAGA"
+      }
+     ]
+    },
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "kroton, a bug;",
+     "text": "kroton, a bug;",
+     "differences": []
+    },
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "phagos, eating.",
+     "text": "phagos, eating.",
+     "differences": []
+    },
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "Anis.",
+     "text": "Anis.",
+     "differences": []
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Crotophaga, “Anis”: the genus of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up",
+   "of": "of the genus Crotophaga (the Anis), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "g_look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 84,
+   "page": "604",
+   "lines": [
+    [
+     84,
+     12
+    ],
+    [
+     84,
+     14
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "Plumage uniform (black), lustrous; feathers of head and neck lengthened, lanceolate, distinct, with scale-like margins; face naked.",
+     "text": "Plumage uniform (black), lustrous; feathers of head and neck lengthened, lanceolate, distinct, with scale-like margins; face naked.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up"
+   ],
+   "of": "of the genus Crotophaga (the Anis), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_ground",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 84,
+   "page": "604",
+   "lines": [
+    [
+     84,
+     15
+    ],
+    [
+     84,
+     15
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "Terrestrial. Nest in trees and buslies.",
+     "text": "Terrestrial. Nest in trees and bushes.",
+     "differences": [
+      {
+       "text_layer": "buslies",
+       "scan": "bushes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up"
+   ],
+   "of": "of the genus Crotophaga (the Anis), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 84,
+   "page": "604",
+   "lines": [
+    [
+     84,
+     15
+    ],
+    [
+     84,
+     23
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "According to the concurrent testimony of various independent observers, the cuculine irregularity of nesting is expressed in a very curious manner, in the case of C. ani at least; several birds forming a sort of colony of Communists uniting to build a large nest to be used in common.",
+     "text": "According to the concurrent testimony of various independent observers, the cuculine irregularity of nesting is expressed in a very curious manner, in the case of C. ani at least; several birds forming a sort of colony of Communists uniting to build a large nest to be used in common.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up"
+   ],
+   "of": "of the genus Crotophaga (the Anis), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 84,
+   "page": "604",
+   "lines": [
+    [
+     84,
+     23
+    ],
+    [
+     84,
+     25
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "The indefinitely numerous eggs are greenish-blue, overlaid with a white chalky substance, easily rubbed off when fresh.",
+     "text": "The indefinitely numerous eggs are greenish-blue, overlaid with a white chalky substance, easily rubbed off when fresh.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up"
+   ],
+   "of": "of the genus Crotophaga (the Anis), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bill",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 84,
+   "page": "604",
+   "lines": [
+    [
+     84,
+     27
+    ],
+    [
+     84,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "Bill smooth or with a few transverse wrinkles; culmen regularly curved.",
+     "text": "Bill smooth or with a few transverse wrinkles; culmen regularly curved.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 84,
+   "page": "604",
+   "lines": [
+    [
+     84,
+     28
+    ],
+    [
+     84,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "Adult $ 9 '■ Black, with violet and steel-blue reflections, duller below; lanceolate feathers of head and neck with bronze borders. Iris brown.",
+     "text": "Adult ♂ ♀: Black, with violet and steel-blue reflections, duller below; lanceolate feathers of head and neck with bronze borders. Iris brown.",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9 '■",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 84,
+   "page": "604",
+   "lines": [
+    [
+     84,
+     28
+    ],
+    [
+     84,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "Adult $ 9 '■",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9 '■",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "Length 13.00-15.00; wing 6.00; tail 8.00; tarsus 1.50.",
+     "text": "Length 13.00–15.00; wing 6.00; tail 8.00; tarsus 1.50.",
+     "differences": [
+      {
+       "text_layer": "13.00-15.00",
+       "scan": "13.00–15.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "length",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 84,
+   "page": "604",
+   "lines": [
+    [
+     84,
+     28
+    ],
+    [
+     84,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "Adult $ 9 '■",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9 '■",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "Length 13.00-15.00",
+     "text": "Length 13.00–15.00",
+     "differences": [
+      {
+       "text_layer": "13.00-15.00",
+       "scan": "13.00–15.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up"
+   ],
+   "label": "Length",
+   "value": "13.00–15.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "33.0–38.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 84,
+   "page": "604",
+   "lines": [
+    [
+     84,
+     32
+    ],
+    [
+     84,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "Eggs very variable in size and shape, about 1.35 X 1-00.",
+     "text": "Eggs very variable in size and shape, about 1.35 × 1.00.",
+     "differences": [
+      {
+       "text_layer": "1.35 X 1-00",
+       "scan": "1.35 × 1.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 84,
+   "page": "604",
+   "lines": [
+    [
+     84,
+     33
+    ],
+    [
+     84,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "604",
+     "text_layer": "Tropical America; West Indies; Florida and Louisiana; accidental near Philadelphia.",
+     "text": "Tropical America; West Indies; Florida and Louisiana; accidental near Philadelphia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "g_look",
+     "g_ground",
+     "g_nest",
+     "g_eggs",
+     "bill",
+     "look",
+     "size",
+     "length",
+     "eggs",
+     "range"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "cap415",
+   "leaf": 84,
+   "parts": [
+    [
+     "Fig. 415. —Ani,",
+     "(From Brehm.)"
+    ]
+   ],
+   "why": "the caption of a figure that the page does not show: the band of the page without a line holds only the middle of the cut; its head and its tail stand beside the lines"
+  }
+ ],
+ "uses": [
+  "g_look",
+  "g_ground",
+  "g_nest",
+  "g_eggs",
+  "bill",
+  "look",
+  "size",
+  "length",
+  "eggs",
+  "range"
+ ]
+}

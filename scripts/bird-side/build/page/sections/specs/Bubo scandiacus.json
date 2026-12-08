@@ -1,0 +1,932 @@
+{
+ "bird": "Bubo scandiacus",
+ "slug": "snowy-owl",
+ "name": "Snowy Owl",
+ "sources": {
+  "wikipedia": "Snowy_owl",
+  "wikidata": "Q170177"
+ },
+ "why": [
+  "The article opens with it: no owl but this one is mainly white, and it is among the largest. So the lead is the white owl of the Arctic, with two things a child can look for: the whiter male, and an owl that is awake in daylight.",
+  "Where the sources give numbers they are drawn: the two sexes on one ruler of length and wings and on one of weight, the usual clutch beside the largest on record, the world’s owls as once estimated beside the newer figure. The map is the 1899 book’s for the Old World (Russia, Svalbard and Jan Mayen). The book’s passage on America and Greenland cannot be shown (see the doubts), so sentences of Wikipedia’s add Alaska, Canada and Greenland."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white owl",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No other owl is mostly white. The snowy owl is, and it is one of the biggest owls of all.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A male tends to be the purer white; a female tends to carry more flecks of dark brown.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Most owls sleep by day and hunt by night. This one is often up and about in daylight, above all in summer.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length",
+        "stat": {
+         "id": "len-m",
+         "fig": "52.5–64",
+         "unit": "cm",
+         "as": "52.5 to 64 cm",
+         "on": [
+          "wp:Size/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "54–71",
+         "unit": "cm",
+         "as": "54 to 71 cm",
+         "on": [
+          "wp:Size/p3/s3"
+         ]
+        }
+       },
+       {
+        "label": "A male’s wings, spread, may range",
+        "kind": "span",
+        "stat": {
+         "id": "span-m",
+         "fig": "116–165.6",
+         "unit": "cm",
+         "as": "116 to 165.6 cm",
+         "on": [
+          "wp:Size/p3/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s wings, spread, as reported",
+        "kind": "span",
+        "stat": {
+         "id": "span-f",
+         "fig": "146–183",
+         "unit": "cm",
+         "as": "146 to 183 cm",
+         "on": [
+          "wp:Size/p4/s1"
+         ]
+        }
+       }
+      ],
+      "note": "On both counts the females reach the higher figures."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "995 males wintering in North America, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "1,636",
+         "unit": "g",
+         "as": "1,636 g",
+         "on": [
+          "wp:Size/p4/s6"
+         ]
+        }
+       },
+       {
+        "label": "1,189 females wintering in North America, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "2,109",
+         "unit": "g",
+         "as": "2,109 g",
+         "on": [
+          "wp:Size/p4/s6"
+         ]
+        }
+       }
+      ],
+      "note": "From 995 males and 1,189 females, weighed where they winter in North America."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Eyes bright yellow, claws black. Thick white feathers cover the toes: the longest toe feathers known on any owl, 33.3 mm on average.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p6/s1",
+       "wp:Description/p6/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Out in the open it can often look like a lump of snow, or like a pale rock.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is the open Arctic tundra, where it often prefers ground that rises a little: ridges, knolls, hummocks.",
+      "on": [
+       "wp:Habitat/p1/s1",
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "When not breeding it may live in almost any open country: coasts, lake shores, moors, steppes, prairies. Open land made by people, often farm fields, is used perhaps even more.",
+      "on": [
+       "wp:Habitat/p1/s8",
+       "wp:Habitat/p2/s2",
+       "wp:Habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "rodents",
+        "to": "rodents"
+       }
+      },
+      {
+       "icon": "delapouite/duck",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Summer_diet/p7/s1",
+        "from": "waterfowl"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents”, a word of an 1899 book; “waterfowl” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It mainly hunts mammals, lemmings most of all: it often lives off them. Voles and mice are sometimes frequent in its food too.",
+      "on": [
+       "wp:Prey_spectrum/p1/s1",
+       "wp:Prey_spectrum/p1/s2",
+       "wp:Prey_spectrum/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It commonly takes birds too: ducks, ptarmigan and northern seabirds may be regular prey. Fish, crustaceans or beetles are reported only now and then.",
+      "on": [
+       "wp:Prey_spectrum/p1/s5",
+       "wp:Prey_spectrum/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1899 book names Arctic hares, grouse, little auks and carrion as food too, and calls the owl an expert catcher of fish.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:lead/p2/s5",
+        "from": "often from about 5 to 11"
+       }
+      },
+      {
+       "kicker": "The most eggs on record, in extreme cases",
+       "stat": {
+        "id": "clutch-max",
+        "fig": "15–16",
+        "unit": "eggs",
+        "as": "up to 15 or 16 eggs",
+        "on": [
+         "wp:Eggs/p1/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female scrapes a shallow, roundish bowl in the ground with her claws, which takes about three days. The nest usually lies on a windswept rise of open tundra.",
+      "on": [
+       "wp:Nest_sites/p2/s4",
+       "wp:Nest_sites/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: the eggs lie on bare ground or in a mere hollow scraped in the reindeer-moss, and 10 have been found together.",
+      "on": [
+       "nest3",
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pure, glossy white, normally laid two days apart. The female alone sits on them, while her mate feeds her.",
+      "on": [
+       "wp:Eggs/p1/s8",
+       "wp:Eggs/p2/s3",
+       "wp:Eggs/p2/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It generally hunts from a rise, or now and then from a perch, sitting rather low and still for a long spell. It is thought to find prey usually by sight and movement.",
+      "on": [
+       "wp:Hunting_techniques/p2/s5",
+       "wp:Hunting_techniques/p2/s7",
+       "wp:Hunting_techniques/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A nomad, it rarely nests in the same place from one year to the next, or keeps the same mate. When prey is lacking it often does not breed at all.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "People near the nest usually get a mild answer, but at times they are dive-bombed with force. Run-ins with angry parents are said to be truly dangerous.",
+      "on": [
+       "wp:Parental_behavior/p2/s2",
+       "wp:Parental_behavior/p2/s3",
+       "wp:Parental_behavior/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The main call is a string of rough notes, normally 2 to 6, in a rhythm like a dog’s barking. The owl is vocal largely in the breeding season only.",
+      "on": [
+       "wp:Vocalizations/p1/s3",
+       "wp:Vocalizations/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book gives the cry as a loud and repeated krau-au.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-RUE",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "In Russia it inhabits the tundras",
+       "to": "nesting"
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range6",
+       "from": "it is found across Siberia",
+       "to": "it is found across Siberia"
+      }
+     },
+     {
+      "area": "su-NSV",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range4",
+       "from": "is only absent for a few months in winter from Spitsbergen",
+       "to": "is only absent for a few months in winter from Spitsbergen"
+      }
+     },
+     {
+      "area": "su-NJM",
+      "kind": "all-year",
+      "word": {
+       "id": "map4",
+       "word": "range4",
+       "from": "it is resident on Jan Mayen",
+       "to": "it is resident on Jan Mayen"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range4",
+       "from": "To the Færoes and Iceland the Snowy Owl is only a straggler",
+       "to": "To the Færoes and Iceland the Snowy Owl is only a straggler"
+      },
+      "why": "the book calls it only a straggler there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "food1",
+       "from": "on the fells of Scandinavia",
+       "to": "on the fells of Scandinavia"
+      },
+      "why": "the book names the fells of a wide region here, and no single land in it"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range1",
+       "from": "to which, as well as to the Orkneys",
+       "to": "is by no means unusual"
+      },
+      "why": "the book speaks of visits in the cold season and of occurrences there, no more"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Russia’s part in Europe is filled whole for the book’s “Russia”, its part in Asia for “Siberia”. “About this map” lists places that the book names and the map does not draw.",
+    "on": [
+     "nest1",
+     "range6"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-USK",
+      "CA-region-northern-canada"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding_range/p1/s4",
+      "from": "Alaska, Northern Canada"
+     }
+    },
+    {
+     "area": "CAN",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Regular_wintering_range/p2/s2",
+      "from": "southern Canada"
+     }
+    },
+    {
+     "area": "GRL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Breeding_range/p2/s5",
+      "from": "northern Greenland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for Alaska, Canada and Greenland, which sentences of Wikipedia’s add. Each of these is filled whole, though its sentence says less: the far north of Alaska and of Northern Canada for nesting, the south of Canada for the winter, the north of Greenland. Siberia keeps the book’s “Lives”, though the first line below has the owl nesting in the northernmost parts of the Euro-Siberian region. The British Isles, where the small line below has a rare winter visitor, are not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3b",
+     "mapw3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It nests on Arctic tundra, in the northernmost parts of Northern Canada, of Alaska and of the Euro-Siberian region.",
+      "on": [
+       "wp:Breeding_range/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter many leave the dark Arctic for lands further south, though many quite often stay in the Arctic. Much of southern Canada has them fairly steadily in winter.",
+      "on": [
+       "wp:Regular_wintering_range/p1/s1",
+       "wp:Regular_wintering_range/p1/s3",
+       "wp:Regular_wintering_range/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In some years the owls come further south than their usual range, in large numbers: an irruption. About 90% of those seen in irruption years between 1991 and 2016 whose age could be told were young.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:Irruptive_range/p1/s2",
+       "wp:Migration/p5/s11"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The British Isles know it as a rare winter visitor, in Shetland, the Cairngorms and the Outer Hebrides. From 1967 to 1975 some bred on Fetlar, a remote Shetland island.",
+      "on": [
+       "wp:Breeding_range/p2/s2",
+       "wp:Breeding_range/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN moved it up to Vulnerable in 2017, for its small, fast-falling population. In Europe it is classed as Least Concern, an assessment not brought up to date since 18 December 2020.",
+      "on": [
+       "wp:Status/p5/s1",
+       "wp:Status/p2/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "The world’s snowy owls, as once estimated",
+       "stat": {
+        "id": "pop-then",
+        "fig": "200,000",
+        "unit": "birds",
+        "as": "over 200,000 individuals",
+        "on": [
+         "wp:lead/p3/s4"
+        ],
+        "q": "over"
+       }
+      },
+      {
+       "kicker": "By data of the 2010s and 2020s: probably fewer than",
+       "stat": {
+        "id": "pop-now",
+        "fig": "100,000",
+        "unit": "birds",
+        "as": "fewer than 100,000 individuals",
+        "on": [
+         "wp:lead/p3/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The owl is declining steeply, data of the 2020s suggest. Nobody understands the causes well; probably foremost are many tangled changes in its surroundings that often go together with global warming.",
+      "on": [
+       "wp:lead/p3/s3",
+       "wp:lead/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It has been recorded where the cold went down to minus 62.5 degrees Celsius, and showed no clear discomfort.",
+      "on": [
+       "wp:Behavior/p2/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In winter it can plunge into snow at least 20 cm deep to catch the prey underneath.",
+      "on": [
+       "wp:Hunting_techniques/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A snowy owl once landed on a steamship’s rigging more than 800 km from the nearest land: in February 1886, at the rim of the Grand Banks off Newfoundland.",
+      "on": [
+       "wp:Regular_wintering_range/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "An 1899 book tells of a flock that perched on a ship’s spars and rode from Labrador half way to Ireland.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People also call it the polar, the Arctic or the white owl.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book calls it Nyctea scandiaca. As late as the 21st century it was counted as the single member of that genus; DNA then showed it to be very close kin of the horned owls, genus Bubo.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its home is the Arctic, where most breed on the open tundra.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "Habitat and Range say it; the lead keeps three lines"
+  },
+  {
+   "say": "Chicks start out greyish white and soon turn dark grey-brown, which hides them among the lichens of the tundra.",
+   "on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ],
+   "why": "the page ran long; Size and look keeps to the grown bird"
+  },
+  {
+   "say": "The short ear tufts, some 20 to 25 mm long, usually do not show.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Its flight can be heard a little from close by, though most owls fly without a sound.",
+   "on": [
+    "wp:Description/p7/s1",
+    "wp:Description/p7/s2"
+   ],
+   "why": "the page ran long, and the silent flight of other owls would need a line first"
+  },
+  {
+   "say": "An 1899 book measured a male at 22 inches and a female at 25, which is 55.9 and 63.5 cm.",
+   "on": [
+    "lenm",
+    "lenf"
+   ],
+   "why": "both lie inside the article’s spans, which stand on the ruler; told in the doubts"
+  },
+  {
+   "say": "An 1899 book gives the wing as 15·5 inches in the male and 17·5 in the female.",
+   "on": [
+    "number1",
+    "number2"
+   ],
+   "why": "the folded wing, not the spread of both wings; the ruler shows the wingspan"
+  },
+  {
+   "say": "In North America today, airports may be the places that draw wintering owls most reliably: flat, grassy, and holding many kinds of prey in winter.",
+   "on": [
+    "wp:Habitat/p4/s1"
+   ],
+   "why": "the page ran long; Habitat keeps two lines"
+  },
+  {
+   "say": "Experiments indicate that it can make out prey 1.6 km off.",
+   "on": [
+    "wp:Hunting_techniques/p2/s4"
+   ],
+   "why": "the page ran long; the hunting line says that it finds prey by sight"
+  },
+  {
+   "say": "Living on their fat, some can go about 40 days at most without food.",
+   "on": [
+    "wp:Hunting_techniques/p5/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It eats carrion not rarely, and has followed polar bears to feed on what they killed.",
+   "on": [
+    "wp:Hunting_techniques/p7/s1"
+   ],
+   "why": "the 1899 book’s line already names carrion"
+  },
+  {
+   "say": "A grown red fox of about 6 kg, taken in Saskatchewan, may be its largest prey on record.",
+   "on": [
+    "wp:Interspecific_predatory_relationships/p7/s1"
+   ],
+   "why": "one record; Food has four tiles"
+  },
+  {
+   "say": "On a bitterly cold winter day it would presumably need up to seven rodents.",
+   "on": [
+    "wp:Behavior/p2/s9"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The young leave the nest on foot by 18 to 28 days, still unable to fly; by 50 to 60 days they fly well and hunt for themselves.",
+   "on": [
+    "wp:Development_of_young/p2/s5",
+    "wp:Development_of_young/p3/s4"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "A store of more than 80 lemmings may lie around one nest.",
+   "on": [
+    "wp:Development_of_young/p2/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1899 book, passing on a professor’s account: the male feeds the female and the young, and is bold, even ferocious, when someone nears the nesting-place.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the article says as much; the lines on the eggs and on the defence of the nest rest on it"
+  },
+  {
+   "say": "A courting male often brings a lemming, held in his bill, and bows with his tail cocked.",
+   "on": [
+    "wp:Pair_bond_and_breeding_territory/p3/s7"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "Ducks, geese and waders of the shore that nest close to snowy owls gain some protection, though the owls sometimes eat them.",
+   "on": [
+    "wp:Nest_sites/p3/s3",
+    "wp:Nest_sites/p3/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Its calls may carry more than 3 km through the thin Arctic air, and maybe 10 to 11 km.",
+   "on": [
+    "wp:Vocalizations/p2/s1"
+   ],
+   "why": "a strong fun fact; the three chosen are things done or dated, and the “maybe” makes this one harder to say"
+  },
+  {
+   "say": "Among birds its feathers let perhaps the second least heat through, on average; only the Adelie penguin’s let less.",
+   "on": [
+    "wp:Behavior/p2/s8"
+   ],
+   "why": "hard to say plainly; the cold it was recorded in is the fact a child would repeat"
+  },
+  {
+   "say": "Northern Alaska and northern Canada form the core of where it breeds, along with several stretches of Russia’s north and north-east; in northern Europe it breeds very little.",
+   "on": [
+    "wp:Breeding_range/p4/s4"
+   ],
+   "why": "the first line under the map names the same lands"
+  },
+  {
+   "say": "The first snowy owls that Florida had seen for decades came in the winter of 2013/2014.",
+   "on": [
+    "wp:Irruptive_range/p1/s6"
+   ],
+   "why": "one winter in one land; the irruption line keeps to what the years have in common"
+  },
+  {
+   "say": "An 1899 book: first noticed in Britain in 1811, on Unst in the Shetland Islands.",
+   "on": [
+    "range1"
+   ],
+   "why": "a note on Britain’s records; the small line under the irruptions has Britain today"
+  },
+  {
+   "say": "On the northern Great Plains 71 owls were found dead in winter: 86% had died of injuries of various kinds, only 14% apparently of hunger.",
+   "on": [
+    "wp:Longevity/p3/s3",
+    "wp:Longevity/p3/s4"
+   ],
+   "why": "the page ran long; Conservation keeps the status, the numbers and the causes"
+  },
+  {
+   "say": "In the wild a life typically reaches about 10 years; the oldest wild bird known was found dead nearly 24 years (23 years, 10 months) after it was ringed.",
+   "on": [
+    "wp:Longevity/p1/s3",
+    "wp:Longevity/p1/s4"
+   ],
+   "why": "a record is no fun fact by itself, and the page ran long"
+  },
+  {
+   "say": "In Sweden no nest has been seen since 2015.",
+   "on": [
+    "wp:Status/p2/s1"
+   ],
+   "why": "the sentence is about a proposal for one country’s list; it is named in status_read"
+  },
+  {
+   "say": "Trade in snowy owls between countries is regulated under the treaty called CITES.",
+   "on": [
+    "wp:Status/p5/s4"
+   ],
+   "why": "the page ran long; the sentence is named in status_read"
+  },
+  {
+   "say": "During the ice age it lived much further south: fossils are known from France, Spain and Italy among other lands.",
+   "on": [
+    "wp:Taxonomy/p4/s2",
+    "wp:Taxonomy/p4/s3"
+   ],
+   "why": "a fact of the far past; no part of the page is its place"
+  },
+  {
+   "say": "The Latin word Bubo means a horned owl; scandiacus says the bird is of Scandinavia.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "Its names has three tiles; the story of the two genus names is the fuller one"
+  },
+  {
+   "say": "It is known to have caught more than 200 kinds of animal around the world.",
+   "on": [
+    "wp:Prey_spectrum/p1/s8"
+   ],
+   "why": "the page ran long; Food keeps the pictures and three lines"
+  },
+  {
+   "say": "The eggs are sat on for 31.8 to 33 days.",
+   "on": [
+    "wp:Parental_behavior/p1/s3"
+   ],
+   "why": "the page ran long; the clutch and the largest clutch on record are the figures kept"
+  },
+  {
+   "say": "Carl Linnaeus described it in 1758 and took the differing plumages for two species: the males were his Strix scandiaca, the likely females his Strix nyctea.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page ran long; Its names keeps the names in use and the two genus names"
+  },
+  {
+   "say": "On its breeding grounds lichens, mosses and some rocks frequently cover the earth.",
+   "on": [
+    "wp:Habitat/p1/s2"
+   ],
+   "why": "the page ran long; Habitat keeps the open tundra and the rises"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The passage of the 1899 book on America and Greenland (habitat1) holds a sign that no font of the page carries: the prime after “82° 33”. The generator refuses every statement that rests on that passage. So the book’s “it inhabits Greenland”, its stretch “from Alaska to Labrador” and its nest on Grinnell-Land are not on the page, neither filled nor listed as not drawn; Greenland, Alaska and Canada are filled for sentences of the article instead.",
+  "The map, Russia: the book says “In Russia” and, in its next sentence, “In Asia … across Siberia”. Its Russia is taken as the part in Europe (the governments it names lie there) and filled whole as “Breeds”; Siberia is taken as the part of Russia in Asia and filled whole as “Lives”, as an earlier page from the same book fills it. The governments of St. Petersburg, Livonia and Orenburg are the southern limit of nesting and stand in the legend’s words only; the Caspian and Azov Seas (a winter limit) and the one bird from Mardán are not listed.",
+  "The map, Scotland: the book has the owl as an almost annual visitor to the Shetland Islands and the Orkneys in the cold season, and calls its occurrence in the Hebrides and on the mainland of Scotland by no means unusual. A first build filled Scotland as “Lives” for those words; the second reader doubted that occurrences are more than straggling, so Scotland is not filled and the words stand under “About this map”. The article’s rare winter visitor of today stands in the small line under the irruptions.",
+  "The map, not drawn and not listed: Turkestan, which the book has the owl visiting regularly in winter, is an old name of a wide region and was not matched to the set’s Central Asia; Franz Josef Land, Novaya Zemlya, Vaigatch and the Kola Peninsula are no areas of the set and lie inside the filled part of Russia. A second reader would not take either reason from the book’s words alone, so neither is listed under “About this map”. Scandinavia, listed there, is no area of the set. Texas and the Bermudas, where the book has winter occurrences, stand in the passage that also tells of the flock on a ship; they are not listed.",
+  "The map, from Wikipedia: Alaska and Northern Canada (the set’s region of the three territories) are filled as “Breeds” for the sentence on the Arctic tundra (clause “part”); Canada as “Winters” for the sentence on its south (clause “part”; the finer Northern Canada keeps “Breeds”); Greenland as “Lives” for the sentence that has the owl ranging in its north (clause “part”). Not added: Norway, Sweden and Finland (small and unsteady breeding; Sweden perhaps none since 2015), Iceland (said with “rarely”), the winter lands of Eurasia (the article hedges that list), the United States (irruptions, and said with “reported”).",
+  "The lengths: the article’s spans (male 52.5 to 64 cm, female 54 to 71 cm) stand on the ruler. The 1899 book’s male of 22 inches (55.9 cm) and female of 25 inches (63.5 cm) lie inside them and are not shown. The book’s “wing” (15·5 and 17·5 inches) is the folded wing, not the wingspan, and is not shown either. The card prints a wingspan of 138 cm, inside the article’s span for males.",
+  "The weight: the article gives several sets of figures (spans of averages, medians, full spans, weights of starving birds). The page shows the two averages of the largest sample: 995 males and 1,189 females weighed at six wintering sites. The rows are named for that sample, since a second reader doubted them as averages of the sexes at large.",
+  "The clutch: the opening of the article has often about 5 to 11 eggs; its part on the eggs has an average of about 7 to 9 and, in extreme cases, 15 or 16 at the most; the 1899 book has 10 found together. The first stands in the article’s own words, which keep its “often” (as a figure it lost that word, and the second reader doubted it); the extreme stands beside it as a figure, the book’s in the small line under the nest.",
+  "Fish: the article calls fish rare prey; the 1899 book calls the owl an expert catcher of fish. Both stand in Food, the book’s named as the book’s.",
+  "The name: the 1899 book has Nyctea scandiaca; the article has Bubo scandiacus and says that some authorities still prefer Nyctea. Its names tells both and whose each is. The book prints stress marks on the name (Nýctea scándiaca); the page writes it without them.",
+  "The status: Wikidata’s Vulnerable is of the Red List’s edition 2021.3. The article gives the year of the uplisting, 2017, and a Least Concern for Europe alone with the day that assessment dates from; both stand in the second line of the status tile. Sweden’s proposal for its own list of 2025 is named in status_read and not shown.",
+  "The numbers: the opening of the article has over 200,000 once and probably fewer than 100,000 now, with 28,000 successful pairs or far fewer; its part on the status has 200,000 to 290,000 for the 2000s, 14,000 to 28,000 pairs, and a world total under a tenth of the old estimate. The page shows the opening’s two figures, which do not quite agree with “under a tenth”.",
+  "A line left out because of a word: the article names a small falcon among the birds that mob the owl. That falcon’s English name may not stand on a page (the checker takes it for the name of a site that is only linked), so the mobbing is not told.",
+  "Wikidata: the item’s only other statement in the packet is a range map image that names no source of its own; it is not shown. No statement of the item gives as its source a site that this build only links.",
+  "The card’s line about an owl in a story is the game’s and is not used; only the nest type is taken from the card.",
+  "The figure for the wings of females keeps the article’s “reportedly” in the name of its row; the figure for the wings of males keeps the article’s “may” there, after a second reader’s doubt.",
+  "Length: 55 statements and about 1,140 words on the face, above the guide’s aim. The map’s legend has seven places under four kinds, three of them marked as Wikipedia’s, and with its two lines takes about 200 of the words. The cuts made for length are among the candidates.",
+  "The first line under the map keeps the article’s “Euro-Siberian region” as it stands: a first wording (“across the far north of Europe and Siberia”) was doubted, since it could be read as nesting all through that span."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p2/s1",
+   "why": "a proposal for one country’s own list (Sweden’s, for 2025) to class the owl as gone from that country; not the Red List of the IUCN, and no status of the bird as a whole"
+  },
+  {
+   "on": "wp:Status/p4/s4",
+   "why": "names the IUCN only as one of two bodies behind an older estimate of numbers; no status and no year of one"
+  },
+  {
+   "on": "wp:Status/p5/s4",
+   "why": "names the appendix of a treaty on trade (CITES), not a Red List status"
+  }
+ ]
+}

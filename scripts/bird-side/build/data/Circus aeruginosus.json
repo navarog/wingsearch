@@ -1,0 +1,671 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Circus aeruginosus",
+ "common": "Eurasian Marsh-Harrier",
+ "card": {
+  "id": 385,
+  "common": "Eurasian Marsh-Harrier",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 130,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Harriers perform “sky dances” in which they show off for mates by swooping, tumbling, and diving.",
+  "power": "Up to 3 times, draw 1 [card] from the deck. When you stop, if the birds' total wingspan is less than 110 cm, tuck them behind this bird. If not, discard them.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 398,
+   "page": "387",
+   "lines": [
+    [
+     398,
+     2
+    ],
+    [
+     398,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "387",
+     "text_layer": "1237. Circus aeruginosus. The Marsh-Harrier .",
+     "text": "1237. Circus æruginosus. The Marsh-Harrier.",
+     "differences": [
+      {
+       "text_layer": "aeruginosus. The Marsh-Harrier .",
+       "scan": "æruginosus. The Marsh-Harrier."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Circus æruginosus, “The Marsh-Harrier”: the card's bird, as found in British India",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "names",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 398,
+   "page": "387",
+   "lines": [
+    [
+     398,
+     14
+    ],
+    [
+     398,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "387",
+     "text_layer": "Kutar, Kulesir , H.; Mat-chil, B.",
+     "text": "Kutar, Kulesir, H.; Mat-chil, B.",
+     "differences": [
+      {
+       "text_layer": "Kulesir , H.",
+       "scan": "Kulesir, H."
+      }
+     ]
+    },
+    {
+     "leaf": 398,
+     "page": "387",
+     "text_layer": "Kuralagoya, Cing.; Frandu, Tam. (Ceylon).",
+     "text": "Kuralagoya, Cing.; Prandu, Tam. (Ceylon).",
+     "differences": [
+      {
+       "text_layer": "Frandu",
+       "scan": "Prandu"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 398,
+   "page": "387",
+   "lines": [
+    [
+     398,
+     27
+    ],
+    [
+     398,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "387",
+     "text_layer": "Females are dark brown except the crown, nape, chin, and more or less of the throat, which are buff with brown stripes.",
+     "text": "Females are dark brown except the crown, nape, chin, and more or less of the throat, which are buff with brown stripes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "soft",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 398,
+   "page": "387",
+   "lines": [
+    [
+     398,
+     35
+    ],
+    [
+     398,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "387",
+     "text_layer": "Bill black; cere and base of bill greenish yellow; iris yellow, brownish yellow in females and young; legs and feet rich yellow (Hume).",
+     "text": "Bill black; cere and base of bill greenish yellow; iris yellow, brownish yellow in females and young; legs and feet rich yellow (Hume).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 398,
+   "page": "387",
+   "lines": [
+    [
+     398,
+     38
+    ],
+    [
+     398,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "387",
+     "text_layer": "Length of males 21; tail 9*5; wing 16; tarsus 3*4: length of females 22*5; tail 9*75; wing 16*5; tarsus 3*5.",
+     "text": "Length of males 21; tail 9·5; wing 16; tarsus 3·4: length of females 22·5; tail 9·75; wing 16·5; tarsus 3·5.",
+     "differences": [
+      {
+       "text_layer": "9*5",
+       "scan": "9·5"
+      },
+      {
+       "text_layer": "3*4",
+       "scan": "3·4"
+      },
+      {
+       "text_layer": "22*5",
+       "scan": "22·5"
+      },
+      {
+       "text_layer": "9*75",
+       "scan": "9·75"
+      },
+      {
+       "text_layer": "16*5",
+       "scan": "16·5"
+      },
+      {
+       "text_layer": "3*5",
+       "scan": "3·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 398,
+   "page": "387",
+   "lines": [
+    [
+     398,
+     40
+    ],
+    [
+     398,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "387",
+     "text_layer": "Common in suitable localities throughout India, Ceylon, and Burma from September or sometimes earlier, till April or May.",
+     "text": "Common in suitable localities throughout India, Ceylon, and Burma from September or sometimes earlier, till April or May.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 398,
+   "page": "387",
+   "lines": [
+    [
+     398,
+     42
+    ],
+    [
+     398,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "387",
+     "text_layer": "Beyond Indian limits the Marsh-Harrier ranges over the greater part of Asia, Europe, and Africa.",
+     "text": "Beyond Indian limits the Marsh-Harrier ranges over the greater part of Asia, Europe, and Africa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 398,
+   "page": "387",
+   "lines": [
+    [
+     398,
+     44
+    ],
+    [
+     398,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "387",
+     "text_layer": "The Marsh-Harrier is commonly found about swampy plains or on tlm edges of large pieces of water, sometimes it may be met with hunting over dry grass plains.",
+     "text": "The Marsh-Harrier is commonly found about swampy plains or on the edges of large pieces of water, sometimes it may be met with hunting over dry grass plains.",
+     "differences": [
+      {
+       "text_layer": "tlm edges",
+       "scan": "the edges"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 398,
+   "page": "387",
+   "lines": [
+    [
+     398,
+     46
+    ],
+    [
+     398,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "387",
+     "text_layer": "Though a more powerful bird its movements are very similar to those of the smaller Harriers, but it occasionally flies at considerable elevations like a Buzzard.",
+     "text": "Though a more powerful bird its movements are very similar to those of the smaller Harriers, but it occasionally flies at considerable elevations like a Buzzard.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 398,
+   "page": "387",
+   "lines": [
+    [
+     398,
+     49
+    ],
+    [
+     398,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "387",
+     "text_layer": "It lives on frogs, fish, insects, small or weakly birds, and eggs, and often carries off wounded snipe or teal, or makes a meal off a wounded duck that is too heavy for it to carry",
+     "text": "It lives on frogs, fish, insects, small or weakly birds, and eggs, and often carries off wounded snipe or teal, or makes a meal off a wounded duck that is too heavy for it to carry",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 399,
+   "page": "388",
+   "lines": [
+    [
+     399,
+     1
+    ],
+    [
+     399,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "388",
+     "text_layer": "This bird, though migratory as a rule, appears occasionally to breed in India: eggs believed to belong to this species were obtained by Mr. \"Rhodes Morgan in the Kurnool district, and other writers have noticed the bird in Northern India in the hot season and rains.",
+     "text": "This bird, though migratory as a rule, appears occasionally to breed in India: eggs believed to belong to this species were obtained by Mr. Rhodes Morgan in the Kurnool district, and other writers have noticed the bird in Northern India in the hot season and rains.",
+     "differences": [
+      {
+       "text_layer": "\"Rhodes",
+       "scan": "Rhodes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n399/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n399/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 399,
+   "page": "388",
+   "lines": [
+    [
+     399,
+     5
+    ],
+    [
+     399,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "388",
+     "text_layer": "Like other Harriers, it makes its nest of grass or straw on the ground or amongst reeds, and lays 4 or 5 eggs, which are either pure white or slightly spotted and measure about 2 by 1*5 inches.",
+     "text": "Like other Harriers, it makes its nest of grass or straw on the ground or amongst reeds, and lays 4 or 5 eggs, which are either pure white or slightly spotted and measure about 2 by 1·5 inches.",
+     "differences": [
+      {
+       "text_layer": "1*5",
+       "scan": "1·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n399/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n399/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "names",
+     "female",
+     "soft",
+     "size2",
+     "range1",
+     "habitat1",
+     "habitat2",
+     "habits1",
+     "food1",
+     "nest1",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 398,
+   "parts": [
+    [
+     "Circus aeruginosus, Blyth,",
+     "314; id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 398,
+   "parts": [
+    "S. F. i, p. 160; ii, p. 160; xi, p. 14; id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 398,
+   "parts": [
+    [
+     "Birds Burm. p.",
+     "Hume & Dav."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 398,
+   "parts": [
+    [
+     "S. F. vi, p.",
+     "Bom. p. 52."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 398,
+   "parts": [
+    [
+     "Bill black; cere",
+     "yellow (Hume)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "names",
+  "female",
+  "soft",
+  "size2",
+  "range1",
+  "habitat1",
+  "habitat2",
+  "habits1",
+  "food1",
+  "nest1",
+  "size3"
+ ]
+}

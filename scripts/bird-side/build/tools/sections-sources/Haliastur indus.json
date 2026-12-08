@@ -1,0 +1,26 @@
+{
+ "bird": "Haliastur indus",
+ "files": {
+  "sections/wikipedia/Brahminy_kite.html": {
+   "url": "https://en.wikipedia.org/wiki/Brahminy_kite",
+   "fetched": "2026-12-06T15:52:30Z",
+   "bytes": 231232,
+   "sha256": "f901544438bb89c75a0b367291db1a74f9220004cebb75f11fdf5e22a761e851",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q645755.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q645755.json",
+   "fetched": "2026-12-05T05:22:45Z",
+   "bytes": 149142,
+   "sha256": "1da97bfb0386949076f895f6945657c57052c15a8e21ff140ae8253f6bdc12fc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q645755.html": {
+   "url": "https://www.wikidata.org/wiki/Q645755",
+   "fetched": "2026-12-06T15:52:40Z",
+   "bytes": 530767,
+   "sha256": "55163af0b3bd25829bc8f0dba42e66a76fd250aca6c7c7bdaa518c5bd317e442",
+   "licence": "CC0 1.0"
+  }
+ }
+}

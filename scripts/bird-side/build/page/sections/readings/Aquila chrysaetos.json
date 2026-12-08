@@ -1,0 +1,1105 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The golden eagle hunts with speed and agility. Strong feet and big, sharp talons let it take many kinds of prey.",
+   "key_sha256": "29a17116f4479c16baf498373f502a8a6068d6de802c0899a504bbc4906a3781",
+   "note": "Matches \"use their agility […]\"; leaving out the list of prey is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "claw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hind claw: 4.5–6.34 cm",
+   "key_sha256": "cacbf9ca8802900e9d27607ce1cd789a067573447bc3028f9f00da2d951c5372",
+   "note": "\"hallux-claw (hind […]\". The figure, unit, span and the part measured all match.",
+   "rests_on": [
+    "wp:Size/p3/s4"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill, from the gape: about 6 cm",
+   "key_sha256": "e82fdf1edf7c2cf441e841bca2234b5230e4e672c9a28a67e696c11d557186ee",
+   "note": "\"The bill length […]\". \"About\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Size/p3/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Soaring at ease, it typically flies at around 45 to 52 kilometres an hour. In a fast glide, when it hunts or displays, it can get up to 190, and a dive after prey can take it to 240 to 320.",
+   "key_sha256": "ed82cce1b57fcffd86ecbed45acb9e67c2f3c5e83f4513a897d8996e50d898cf",
+   "note": "The line keeps \"typical, unhurried soaring speed ... around 45–52 […]\", \"up to 190\" when hunting or displaying, and \"240 to 320\" when diving after prey, with their hedges. The km/h unit carries over from the first figure.",
+   "rests_on": [
+    "wp:Flight/p2/s1",
+    "wp:Flight/p2/s2",
+    "wp:Flight/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In diving and gliding speed it apparently equals the peregrine falcon and may even beat it. That puts it among the two fastest animals alive.",
+   "key_sha256": "8b121db7c9ca69412c54029cdfdc8e0d74a90423c277d06cbbcfa3febf95607b",
+   "note": "\"apparently quite the […]\" keeps both hedges. \"one of the […]\" matches \"among the two fastest animals alive\".",
+   "rests_on": [
+    "wp:Flight/p2/s5",
+    "wp:Flight/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For centuries falconers have counted it among the birds they prize most. Some ancient, tribal cultures hold it in great mystic reverence for its skill at hunting.",
+   "key_sha256": "7d1bbdde16fe492f85dc1d2742f9346fedaa444a0d832f425f67c359dfbfd8c2",
+   "note": "\"For centuries ... one of the […]\" and \"Because of its […]\" carry the line, including \"some\".",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 66–102 cm",
+   "key_sha256": "069cd687da7c09cb030e6067b21cd3efdb1912835c29d71e681b50f5705bc29d",
+   "note": "\"66 to 102 centimetres ... in length\".",
+   "rests_on": [
+    "wp:Size/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 1.8–2.34 m",
+   "key_sha256": "d74575945d965c363d8f01faab887aadd86c9cc65bdc4b523302616c0549303c",
+   "note": "\"the wingspan is […]\". The figure is given for the wingspan, as the label says.",
+   "rests_on": [
+    "wp:Size/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight, on average: about 3.6 kg",
+   "key_sha256": "e7386e6c0bcaa46bd4095770d810788ab2e4b269de085ba5c99e1bfeb91f54a4",
+   "note": "\"males average around […]\". \"On average: about\" keeps the hedge.",
+   "rests_on": [
+    "wp:Size/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight, on average: about 5.1 kg",
+   "key_sha256": "3509c05bcd0f9fd2dbcfaaab2e21fb334f283ed849b2ca25fc5ac6403b797e3e",
+   "note": "\"females around 5.1 kg\". The figure is given for females, and the hedge is kept.",
+   "rests_on": [
+    "wp:Size/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike: mostly dark brown, with paler, typically golden feathers on the nape and the rear of the crown. The bird is named for that gold.",
+   "key_sha256": "453415ce12b9c559bb0bcdb1a6f02729224b55e4c308c769bf3add22d4a6c214",
+   "note": "The grounds say \"Adults of both […]\" and give \"a paler, typically […]\". Leaving out the grey on the […] is no fault.",
+   "rests_on": [
+    "wp:Colour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About two-thirds of a young bird’s tail is white, and it ends in a broad black band. The full adult plumage is not complete until the bird is between five and a half and six and a half years old.",
+   "key_sha256": "caea8dfc298381180615971f8c250b2c534c5138c8eddddc05a8bba0c3f9deab",
+   "note": "The line matches \"white for about […]\" and \"not fully attained […]\".",
+   "rests_on": [
+    "wp:Colour/p2/s3",
+    "wp:Colour/p2/s13"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is best at hunting over open or half-open country, and seeks such places out all year round. It typically keeps away from towns, farmland and thick forest.",
+   "key_sha256": "7d7ae241893b15adf4046e8b38d411ff6019b695c099653825855e76b4d72bbd",
+   "note": "The line rests on \"best suited to […]\" and \"typically avoid developed […]\". \"Typically\" is kept.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today the greatest numbers are found in mountain regions, where many eagles hunt and nest mostly on rock formations. Yet the bird is not bound to the heights alone: where the local habitat suits it, it can breed in the lowlands too.",
+   "key_sha256": "d8426bcdd0aafa5417c9f5e565ba103b524d270b3c1fb7168b4be7f1db2d1985",
+   "note": "The line matches \"largest numbers ... in mountainous regions […]\" and \"not solely tied […]\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s5",
+    "wp:Habitat_and_distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives primarily on small mammals such as marmots, prairie dogs, ground squirrels, hares and rabbits.",
+   "key_sha256": "00f7949a5481e457127687b140c44150aa128ec948e95fdb9460f6aa6ffe4481",
+   "note": "The grounds say \"composed primarily of […]\"; the line keeps \"primarily\" and \"such as\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In smaller numbers it also takes reptiles, fish and other birds; the birds are usually of middle size, gamebirds for instance.",
+   "key_sha256": "7f9ee1221c3eb4172ec53da8313a83d00a74c39cea5a2df61e129e9f10ccdbbc",
+   "note": "The grounds say \"other birds (usually […]\"; the hedges \"usually\" and \"in smaller numbers\" are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "food-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in Scotland it fed to a great extent on mountain hares, and on the Continent on marmots and animals like them. It also took grouse and other birds, lambs and, when pressed by hunger, carrion.",
+   "key_sha256": "d8a87024edc7d5f97a37478a17fa17ede406e795210a63a470fb33ac13d6aff9",
+   "note": "The grounds are Saunders' Manual of British Birds, 1899, which says \"feeds to a great extent upon mountain-hares, while on the Continent it eats marmots and similar animals; it also takes grouse and other birds, lambs ... when pressed by hunger, it does not refuse carrion\". Leaving out the fawns is no fault.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "eat-day",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food a full-grown eagle needs in a day: about 230–250 g",
+   "key_sha256": "4158ea7bbb8bf494a759fed1c4372c91705d07096d1922d2dede9faad160c1f0",
+   "note": "The grounds say \"A fully-grown […] ... of food per day\"; the number, the unit and \"about\" all match.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "eat-gorge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "One sitting, after going without food: up to 900 g",
+   "key_sha256": "f3fa6cbf6c40bf003ff63accd89116c856a080ceb94bf099061d3d5ff5d222a4",
+   "note": "The figure \"up to 900 g\" matches, but the source frames it as \"eagles have been […]\". The name drops the \"have been known to\" hedge and the week, so it can read as a regular figure.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: up to 4 eggs",
+   "key_sha256": "7e2b9b956f3cce1a543ef501046f718c6a5eb93f0ff0d3b56a8f0d936afa9e09",
+   "note": "The grounds say \"Females lay up […]\"; the figure and \"up to\" match.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the eggs are sat on: 6 weeks",
+   "key_sha256": "0460953b10ca753093abc313da1d90875d65c7e8a8439e73ef21b6689b9a22fc",
+   "note": "\"incubate them for […]\" gives 6 weeks, and the name fits incubation.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is large and stands on a cliff or in some other high place. A pair typically builds several within its territory, cliffs for choice, and uses them by turns for several years.",
+   "key_sha256": "e9ed8de8ba1a51d9c50ce6762d96e3064bfd683e1569e840bfb5f6c1f62c826c",
+   "note": "\"large nests in […]\" and \"typically build several […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the nest as usually a large platform of sticks with a softer lining, on a ledge of a crag in the mountains, but often in a tree and occasionally on the ground.",
+   "key_sha256": "08fdd421dd23705d5e217925e44cf3a3c8029dbfdfbcb43ef0128229823772a1",
+   "note": "Saunders 1899 gives \"usually a large platform of sticks, lined with softer materials\", placed \"on the ledge of a crag in mountainous regions, but often in a tree, and occasionally on the ground\". The book and year match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick may be heard inside its egg when hatching is still 15 hours away.",
+   "key_sha256": "d0338d352a60d7ebe5202985e206c5c7aa798109f32a707a0fff405140de3a1c",
+   "note": "\"may be heard […]\" keeps the hedge and the figure.",
+   "rests_on": [
+    "wp:Reproduction/p1/s10"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At about three months the young fledge; typically one or two live that long.",
+   "key_sha256": "2000e1eef222b0b52922d60b7c2f379292b8839e7f924658a0f36738f7c496b5",
+   "note": "\"Typically, one or […]\" keeps both 'typically' and 'about'.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair usually stays together for life.",
+   "key_sha256": "1d82acc0df328c0412b13de1b0578082c9c733217deb379a7c6c8e31cc3a0163",
+   "note": "\"usually mate for life\" keeps the hedge.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often flies with its wings held in a slight, upward V. Flapping is rarer than soaring or gliding; when it flaps, it usually gives 6 to 8 deep wing-beats and then glides for 2 to 3 seconds.",
+   "key_sha256": "3c6d9c6383b22cf49811549424444a00c07af16a5e5714208c536bd88daae42e",
+   "note": "\"often fly in […]\", flapping \"less common than […]\", and \"usually consists of […]\" carry the line with its hedges.",
+   "rests_on": [
+    "wp:Flight/p1/s3",
+    "wp:Flight/p1/s4",
+    "wp:Flight/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eagle that holds a home range is usually aggressive toward birds that are not breeding. It normally chases them to what seems the edge of its range, but without touching them.",
+   "key_sha256": "830d31d0c4be5385fb5a10d1f9ec13271493fa3d4fa0dcd9dacb6c58dc1cb605",
+   "note": "\"Usually, non-breeding […]\" matches the line, hedges included.",
+   "rests_on": [
+    "wp:Territoriality/p2/s7"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Golden eagles tend to keep silent, even while breeding. Their voice is thought weak, high and shrill, and has been likened to a puppy’s.",
+   "key_sha256": "2ea202f1aa15164b4e0294c402695ad2667719576985c918f79d37512a6fe821",
+   "note": "\"particular tendency for […]\" and \"considered weak, high […] ... 'puppy-like'\" carry the line.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls its note a shrill squeal that ends in an abrupt bark.",
+   "key_sha256": "e39769dce374f72d00d8c9393227c070ea34c8c38c0b4830dfbb94f9c7ad0049",
+   "note": "Saunders 1899: \"Its note is a shrill squeal, ending in an abrupt bark.\" The book and year match.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scotland is filled whole, though the book has the bird breeding only in the Highlands and on islands off the west coast. Central Asia is filled whole for its lofty ranges. “About this map” lists what the book names and the map does not draw: four continents named in part, Ireland’s few pairs, the Orkneys and the Shetlands.",
+   "key_sha256": "d9faba927fe7e681d1c8a7eb0c96a347e722cabf31850e1a189352ccdfc4eb02",
+   "note": "The book says 'present breeding-places are confined to the Highlands and to the islands off the western coast', and the legend fills Scotland and Central Asia ('the lofty ranges of Central Asia'). The 'not drawn' list holds Europe, North Africa, Asia and America, each named in part, plus Ireland's 'few pairs', the Orkneys and the Shetlands, as the line says.",
+   "rests_on": [
+    "food1",
+    "habitat1",
+    "range4",
+    "habitat2",
+    "habits1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other eagle species is spread so widely. It is still found across large stretches of North America and Eurasia, and in parts of North Africa.",
+   "key_sha256": "ab83c9e067f0e19dc1d7df0884b069100cf78430384746f363bfc7c4e4bc46f3",
+   "note": "'the most widely […]' and 'present in sizeable […]' carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most populations stay put all year, but the species migrates in part. Eagles raised north of 60° N are usually migrants, and the whole population of northern Canada and of Alaska’s north and centre goes south.",
+   "key_sha256": "a4ab9c1f857734b28c6a21328d003a7dfb336193718f3303b60795a2c476f1ae",
+   "note": "'most populations ... are sedentary, the […]' (the hedge is kept) and 'entire population ... from northern and […]'.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "mig-den",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From Denali, Alaska, where they hatched, to the winter range: 818–4,815 km",
+   "key_sha256": "34d89b7d9391339fab86d111790e997b6e6c751afbbd80d5979a09fb965d45ac",
+   "note": "'Birds hatched in […] ... to their winter ranges': the number, the span, the unit and the name all match.",
+   "rests_on": [
+    "wp:Migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By estimate there are between 170,000 and 250,000 golden eagles across the range, and from 60,000 to 100,000 breeding pairs.",
+   "key_sha256": "42f23c4b5b521cb313adb6b9b69196f7db1d8f08a6b74b9f74a76b503d161076",
+   "note": "'estimated to be […]' and 'estimates of breeding […]'; the hedge is kept as 'By estimate'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where people live thickly, it has vanished from many areas.",
+   "key_sha256": "a251c3b05e197c8bc2ec17a0f4bda16e7321d6d792bb0d64a93e813c4f8b4268",
+   "note": "'it has disappeared […]'.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before the Industrial Revolution people did not widely see the golden eagle as a danger to their living. Then hunting for sport became widespread, and so did raising livestock for trade; guns and factory-made poisons made the birds easy to kill.",
+   "key_sha256": "f4745d3f00f21c5cac7172b52d94f53d0dc8e0e8c0d9865099c207a19a5d35a2",
+   "note": "'only after the […]' and 'the firearm and […]'.",
+   "rests_on": [
+    "wp:In_human_culture/p3/s1",
+    "wp:In_human_culture/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in the Highlands and on islands off the west coast its numbers had recovered to some extent, as many owners of deer forests protected it. In Ireland a few pairs remained, but, it says, their years were numbered.",
+   "key_sha256": "41ef9db0af779ccba0910eade8058171a85195a8488e83702df0c64d6ec5c3bd",
+   "note": "The 1899 Saunders manual says 'owing to the protection afforded by many of the proprietors of deer-forests, its numbers have, to some extent, recovered' and 'In Ireland a few pairs remain ... but their years are numbered'.",
+   "rests_on": [
+    "habitat1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "life-de",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Germany: life expectancy, on average: 13 years",
+   "key_sha256": "723ce06b506661cfbd70079d7204103bd7c11f67b3ef5a8069064a8cec9f7926",
+   "note": "'The average life […]'.",
+   "rests_on": [
+    "wp:Longevity/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "life-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oldest wild eagle known: from banding to recovery, in Sweden: 32 years",
+   "key_sha256": "621a290728a5f7f32d24717b615921c29da40cb4b9e3d4dd8b0459065227295f",
+   "note": "'The oldest known […]'.",
+   "rests_on": [
+    "wp:Longevity/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In courtship the male picks up a small stick or a bit of rock, drops it, dives steeply after it and catches it in mid-air, three times or more. The female does the same with a clump of earth.",
+   "key_sha256": "9528aafffc3c3c152bae5581e85411bb3c8b5425907a5847ea3291fa74e5940f",
+   "note": "The grounds say the male picks up \"a piece […]\", dives steeply to catch it in […] \"three or more times\", and the female does the same with \"a clump of earth\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Golden eagles were trained by France’s army in 2017. Their task: catching drones.",
+   "key_sha256": "00a8c97cd66b9ff2ca4daddec1d49e4f67000a8c83c6169916ccbb727fc33de9",
+   "note": "The line matches \"In 2017 the […].\"",
+   "rests_on": [
+    "wp:In_human_culture/p4/s1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On one bitterly cold winter night in eastern Idaho, 124 golden eagles sat close together along a row of 85 power poles: the largest gathering of them known.",
+   "key_sha256": "f7444fb506077533dc3507189bf4e61254c6095f68d78bdf471278f309cf1156",
+   "note": "The grounds give \"largest known congregation\", \"extremely cold winter's […]\", and 124 individuals \"perched closely along […]\"; the line keeps all of these.",
+   "rests_on": [
+    "wp:Activity_and_movements/p2/s7"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Aquila is the Latin word for eagle. Chrysaetos was the golden eagle’s name in Ancient Greek, built from the words for gold and for eagle.",
+   "key_sha256": "8d0d0f0ea7a511135a9fdbc0ac09e322f4ba1886cc65d1b94c012b16355480ff",
+   "note": "The grounds say \"Aquila is Latin […]'\". Leaving out the hedged derivation from aquilus is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in Scotland it is called the Black Eagle, and that some name of that kind is used wherever the bird is known.",
+   "key_sha256": "6bca042ec23c3d42a9119069b9e45c2b0a5ea4cddb80e0dd3fbb6abd040bbd7e",
+   "note": "Saunders's 1899 Manual says: In Scotland the \"Black Eagle,\" as it is called (\"and some equivalent of that name prevails wherever the bird is known\"). The source kind and year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bald eagle’s hind claw is about one centimetre shorter.",
+   "key_sha256": "248460faff3f51ba4149eedf95e6c8185912cd88230f8a370cefeb0d3318b2c3",
+   "note": "The grounds say the golden eagle's hind claw is \"about one centimetre […]\", so the bald eagle's is about one centimetre shorter, with the hedge kept.",
+   "rests_on": [
+    "wp:Size/p3/s4",
+    "wp:Size/p3/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, and a snake for “reptiles”.",
+   "key_sha256": "78159d2b88288c1587c9efb9aabb91261a10ff879e0bf9d2c67a38fd2aea4e1d",
+   "note": "Both pictures are held against their words as \"stand-in\": a rodent that \"could be a mouse or a rat\" for \"small mammals\", and a snake for \"reptiles\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most eagles’ lives feast and famine take turns: eagles are known to have eaten nothing for as much as a week.",
+   "key_sha256": "88c7d96c2222cf0ee33ffa8e7bf14eeeea0abaea70f58d4cbb0c0a786c7e41e2",
+   "note": "The grounds say \"in the life […]\". \"As much as a week\" keeps the \"up to\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the mountains as well as some of the forests of Europe, from Lapland to the Mediterranean; North Africa; Asia, as far east as the Amur and Southern Japan, and southward to the Himalayas; and also America north of lat. 35°; but it is unknown in Iceland or Greenland”, and the map does not draw it: four continents, each named only in part, by limits (“from … to”, “as far east as”, “southward to”, “north of”) or by a direction (“North”); the map fills whole areas, and its Europe would take in Iceland, where the book says the bird is unknown, and its Asia the lands south of the Himalayas.",
+   "key_sha256": "bc58305117a860098712771d51414e69b73a3c99bc90261543fa7c5695f4c420",
+   "note": "The quoted words match Saunders 1899. They name parts of Europe, Africa, Asia and America only by limits and directions (\"from Lapland to the Mediterranean\", \"North Africa\", \"as far east as\", \"southward to\", \"north of lat. 35°\") and set apart Iceland and Greenland, so whole areas cannot be filled.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Ireland a few pairs remain in the north and west”, and the map does not draw it: only a few pairs, in two corners of an island that two lands of the map’s set share.",
+   "key_sha256": "d5f526bdfa49221571e1b34cf265ce327397b99dbb54b20a84c5ef5158f41f86",
+   "note": "The book says \"In Ireland a few pairs remain in the north and west\", which is only parts of the island. The claim that the island is shared by two lands of the map's set fits Ireland and Northern Ireland, though the set itself is not among the grounds.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It no longer, however, nests in the Orkneys, and has never been known to do so in the Shetlands”, and the map does not draw it: the book says the bird does not nest there, and no area of the map’s set has either name.",
+   "key_sha256": "aece9ff4f77e73758063ddfad313b300c9d8618bf35653185520237b9a320de6",
+   "note": "The book says \"It no longer, however, nests in the Orkneys, and has never been known to do so in the Shetlands\", so it denies nesting in both, and the map lists them as named and not drawn. The map's set is not among the grounds, so the claim that neither name is in it rests on the map's legend.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scotland and Central Asia are filled from a book of 1899. Russia, Alaska, Canada, the main part of the United States and Mexico are filled for sentences of Wikipedia’s, each land whole. The first line below also has the bird in other parts of Eurasia and in parts of North Africa: those are not drawn, and the map does not tell the eagles that stay from those that migrate.",
+   "key_sha256": "de195bcc3b08a36ff032c8c20b0bea2f0c36039fd975ca1b7f35e58de21c7144",
+   "note": "The map's legend lists Scotland and Central Asia from the 1899 book, and Russia, Alaska, Canada, the main part of the United States and Mexico from sentences of the article. The ground's \"sizeable stretches of […]\" covers the parts not drawn. The map has only \"Lives\", so it does not separate resident from migrant eagles.",
+   "rests_on": [
+    "food1",
+    "range4",
+    "wp:Eurasia/p1/s6",
+    "wp:North_America/p1/s2",
+    "wp:North_America/p1/s2",
+    "wp:North_America/p1/s7",
+    "wp:North_America/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p3/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d8ed2187f6fe2334b8038d62f6ccd86982d513aedbc69e7049fc51c4f536d9c4",
+   "note": "\"In Scotland the 'Black Eagle,' as it is called … feeds to a great extent upon mountain-hares\": the book has the bird present in Scotland, which carries \"Lives\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Central Asia” (a subregion of the map’s set; it holds: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan) is filled whole and listed under “Lives”, for these words of the book: “the lofty ranges of Central Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d3d8dbbb2c1d9fcf1e57d56ebb387ecf58449f9f34e5a00a3890c315c220cce6",
+   "note": "\"The maximum of size appears to be attained in the lofty ranges of Central Asia\" speaks of mountain ranges, which the rule does not fill, and of size rather than presence. The book's 1899 \"Central Asia\" may also not be the five-state subregion, so it is unclear the words carry filling it.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a0446b9eea4a50a4434dec4e68bc5953b623f1ec031fa8ca990c1c657ebd8fcd",
+   "note": "\"almost the entire […]\": the bird lives in Russia. \"Sparsely\" speaks of density, not presence.",
+   "rests_on": [
+    "wp:Eurasia/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "cf183bb5a4c61222d888d2aec199ebf137d1a526c50e47fa787451569c9f18e2",
+   "note": "\"In western and […]\": this is a part of Alaska, which by the rule fills the whole land under \"Lives\".",
+   "rests_on": [
+    "wp:North_America/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "838c7b798726117856dfcd0ad2ea40859689ac91007030d0fd9f83b63adc1416",
+   "note": "\"northern Canada to […]\": this is a part of Canada, which by the rule fills it under \"Lives\".",
+   "rests_on": [
+    "wp:North_America/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3a0c332356aa6bd530856320c9b197bc668cf59a46af9230d9a38457b632073a",
+   "note": "\"In the foothills […] … golden eagles are widespread\": this is a part of the land, so the rule fills it under \"Lives\".",
+   "rests_on": [
+    "wp:North_America/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "373e3a156904cfade5684fdb84c0f21afdeab926504cdba8d34b536cafb442d9",
+   "note": "\"similar habitat is […]\": the sentence names Mexico as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:North_America/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d613539659f7f32df82be5cf773387cd69fed484e2e528f2778c36719f57b799",
+   "note": "The sentence speaks only of range (\"extirpated from or […] … still widespread\"). It states no Red List status and no year.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "cc01146cc3e3d6a38fffd8cd6f683bad820c8d8d262d42bb11a863000a8a8401",
+   "note": "The sentence speaks only of population declines and extirpation (\"sharp population declines … extirpated from some areas\"). It names no Red List status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "17847496b6617a2a9979bf6f8a3947eac056bb594e9c0ce585f941f778a3ea16",
+   "note": "\"Not considered threatened […]\" agrees with least concern. It states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The swift hunter",
+   "key_sha256": "bad5709bc5dc5eb16ae6166483da979d30d9702c272662f9be80690a27cb6cf4",
+   "note": "The grounds say it hunts with \"agility and speed\" and is \"one of the […]\", so \"swift hunter\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:Size/p3/s4",
+    "wp:Size/p3/s3",
+    "wp:Flight/p2/s1",
+    "wp:Flight/p2/s2",
+    "wp:Flight/p2/s4",
+    "wp:Flight/p2/s5",
+    "wp:Flight/p2/s6",
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3f86e2a856be2c58263338657bc57a254bb7e935b9b1db8b911d30b8b2843b1d",
+   "note": "What stands under the title is length, wingspan, weights and plumage, which is size and look.",
+   "rests_on": [
+    "wp:Size/p1/s1",
+    "wp:Size/p1/s2",
+    "wp:Size/p1/s8",
+    "wp:Size/p1/s8",
+    "wp:Colour/p1/s1",
+    "wp:Colour/p2/s3",
+    "wp:Colour/p2/s13"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "f67e08dc55b3ec83871638bc081d71368fd1e3b693de790b1cb0c9f47c15556a",
+   "note": "The quotation is cited as Howard Saunders, An Illustrated Manual of British Birds, 1899. A book of 1899 is the right kind of source and year.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c7fec7d45384eb8485f531a61cd3f9d436efa5ea90f038580330aac547632fc0",
+   "note": "What stands under the title is pair bonds, flight, territorial behaviour and voice (\"usually mate for life\", \"tendency for silence\", \"shrill squeal\"). Both behaviour and voice are covered.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Flight/p1/s3",
+    "wp:Flight/p1/s4",
+    "wp:Flight/p1/s5",
+    "wp:Territoriality/p2/s7",
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s3",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "89ff8ec9dbfe355f3c82a48988f89cdb9c4b0626c9e800679c38aa9a42af43dd",
+   "note": "What stands under the title is range, habitat, the map and migration (\"most widely distributed […]\", \"partial migrant\"). These are all about where it lives; the title claims nothing more.",
+   "rests_on": [
+    "food1",
+    "range4",
+    "wp:Eurasia/p1/s6",
+    "wp:North_America/p1/s2",
+    "wp:North_America/p1/s2",
+    "wp:North_America/p1/s7",
+    "wp:North_America/p2/s3",
+    "habitat2",
+    "habits1",
+    "nest1",
+    "food1",
+    "habitat1",
+    "range4",
+    "habitat2",
+    "habits1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p3/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s8",
+    "wp:Migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "333e8b2551e4f02327c3f12f112f7bb8d882b648db654295e7d93fc2f077a49e",
+   "note": "Under the title stand conservation matters (Least Concern, the estimated population, declines, the 1899 book on protection) and life span (\"average life expectancy … in Germany is […]\", oldest wild bird recovered \"32 years later\").",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status_and_conservation/p1/s3",
+    "wp:lead/p3/s1",
+    "wp:In_human_culture/p3/s1",
+    "wp:In_human_culture/p3/s2",
+    "habitat1",
+    "habits1",
+    "wp:Longevity/p2/s6",
+    "wp:Longevity/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "eat-gorge",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "One sitting, as known after up to a week without food: up to 900 g",
+   "key_sha256": "3af38e63509a3814bccf4c4586d9a238c6344b8cfacdfe555997071e8bc5e8d7",
+   "note": "The source says eagles \"have been […] … in one sitting\". The figure, its unit, the hedge \"up to\" and the name given to it all match.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scotland is filled whole, though the book has the bird breeding only in the Highlands and on islands off the west coast. “About this map” lists what the book names and the map does not draw: four continents named in part, Ireland’s few pairs, the Orkneys and the Shetlands. The lofty ranges of Central Asia and the Himalayas, where by the book the largest birds appear to live, are not drawn either.",
+   "key_sha256": "c0bc3815035b7e551e05ddc36a4bd62105b81fba8751a1c5a939f6b8954c9b33",
+   "note": "The book confines the breeding places \"to the Highlands and to the islands off the western coast\". It names Europe, North Africa, Asia and America each in part, plus Ireland's \"few pairs\", the Orkneys and the Shetlands, and says the \"maximum of size appears to be attained in the lofty ranges of Central Asia and the Himalayas\". None of these is drawn on the map, and the hedge \"appears\" is kept.",
+   "rests_on": [
+    "food1",
+    "habitat1",
+    "range4",
+    "habitat2",
+    "habits1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "In most eagles’ lives feast and famine take turns: eagles are known to have eaten nothing for as much as a week.",
+   "key_sha256": "fdeada6b496be5ade65520ce431fb8a2ffbdb351e544dbac50fe8973fe76ac1b",
+   "note": "This matches \"in the life […]\". \"As much as a week\" keeps the \"up to\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scotland is filled from a book of 1899. Russia, Japan, Alaska, Canada, the main part of the United States and Mexico are filled for sentences of Wikipedia’s, each land whole. The first line below also has the bird in other parts of Eurasia and in parts of North Africa: those are not drawn, and the map does not tell the eagles that stay from those that migrate.",
+   "key_sha256": "46df9afbcc6d40764ddb589313f312a0f69a81a729e301f48a44b9af3f8563f3",
+   "note": "Scotland comes from Saunders 1899, and the other six lands rest on the named Wikipedia sentences. The first line below rests on \"present in sizeable […]\", and those other parts are not among the filled lands. The map's single \"Lives\" kind does not separate the sedentary birds from the partial migrants.",
+   "rests_on": [
+    "food1",
+    "wp:Eurasia/p1/s6",
+    "wp:Eurasia/p3/s5",
+    "wp:North_America/p1/s2",
+    "wp:North_America/p1/s2",
+    "wp:North_America/p1/s7",
+    "wp:North_America/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p3/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Japan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ea327b7a8864c9de344815b48737c88853c7bf7b5d54ca48ad99f229350ae9e0",
+   "note": "\"In the mountains […]…\" says the bird lives in a part of Japan. Under the stated clause a part fills the land whole.",
+   "rests_on": [
+    "wp:Eurasia/p3/s5"
+   ]
+  },
+  {
+   "bird": "Aquila chrysaetos",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "22c5b0b142f7a7149de940918a62bbf90b943d5484ad666147e05c3a0b13d4c5",
+   "note": "The title stands over the map, its legend, the range lines and the migration lines, all of which say where the bird is found. \"Where it lives\" claims nothing beyond them.",
+   "rests_on": [
+    "food1",
+    "wp:Eurasia/p1/s6",
+    "wp:Eurasia/p3/s5",
+    "wp:North_America/p1/s2",
+    "wp:North_America/p1/s2",
+    "wp:North_America/p1/s7",
+    "wp:North_America/p2/s3",
+    "habitat2",
+    "habits1",
+    "nest1",
+    "food1",
+    "habitat1",
+    "range4",
+    "habitat2",
+    "habits1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p3/s2",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s8",
+    "wp:Migration/p2/s1"
+   ]
+  }
+ ]
+}

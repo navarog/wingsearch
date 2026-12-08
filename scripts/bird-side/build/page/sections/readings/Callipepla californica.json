@@ -1,0 +1,871 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Callipepla californica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It wears a curving crest, also called a plume or a topknot. The male’s is longer than the female’s.",
+   "key_sha256": "0988dd0d7c4e35e081145f48b93f35ba65f68ba73c92c4e3ea807c0cae0ad7c9",
+   "note": "Grounds: \"a curving crest […].\" The line says the same in other words.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: usually 24–27 cm",
+   "key_sha256": "225352fbf4b95cfb6423438e479fd3b3e4ce86930a29f94ebfd2de2196b25934",
+   "note": "Grounds: \"typically measures 24 […] ... in length\". The number, unit and span match, and \"usually\" keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings spread, typically: 32–37 cm",
+   "key_sha256": "5eed277c9e7c416d22574921b172ea40119d80040ac634cbd9612fc59a3bd632",
+   "note": "Grounds: \"typically ... 32–37 cm ... in wingspan\". The figure is the wingspan, as the name says, and the hedge is kept.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small bird that lives on the ground, one of the family of New World quails. Its home is much of the west of North America.",
+   "key_sha256": "85075311945f18dbcb11677bfed1c071d8293b3c37d5aeab6fc72d93521fa239",
+   "note": "Grounds: \"small ground-dwelling […].\" The line keeps \"much of\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the Californians called it the Valley Quail or the Top-knot Quail.",
+   "key_sha256": "ec46e3273157f90e4539b58a1ffe08c680a21a38e3c90aa290afe4a2209a8723",
+   "note": "Grounds: \"Valley Quail or Top-knot Quail of the Californians\" in Coues, Key to North American Birds, 1903. The source is a book and the year is right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, typically: 140–230 g",
+   "key_sha256": "3cc04f78dd124955e9b83741d2c328c434a286cd7866fded3f5d702bc231802d",
+   "note": "Grounds: \"typically ... weigh 140–230 g\". The number, unit and hedge all match.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is grey and brown. His face is black, with white stripes around its edge.",
+   "key_sha256": "e2f12b05e10b38bb1266193aee1a9f8c1454f598b99ebddbcebcc0752730a068",
+   "note": "Grounds: \"Adult males are […].\" \"Around its edge\" is a plain rewording of \"outlined\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is a plainer brown, and her face has no stripes.",
+   "key_sha256": "5fb16f55aa9f281cab8b550b6f9d01c5d40dc5561c2dff1bea9343f4a1357b97",
+   "note": "Grounds: \"Females are a […].\"",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gambel’s quail is its nearest relative. That bird’s crest is longer and its head brighter, and it has no scaly look, as the California quail has.",
+   "key_sha256": "40a2c2f29aca8a9b0e509e0a6db6554a0624cf8edc2b9e10c1728c631e0d33e4",
+   "note": "Grounds: \"closest relative is […] ... a longer crest ... a brighter head […].\" The line leaves out the southerly range and the crest length, which is allowed.",
+   "rests_on": [
+    "wp:Related_species/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is about 1 to 2 million years since the two parted into separate species.",
+   "key_sha256": "ea9c10a3f6e13a91e6a5f25483d80ce63ae893e32e8f0418b5f7b4821a235d4f",
+   "note": "Grounds: \"separated about 1 […]\". The line keeps the hedge \"about\" and the span.",
+   "rests_on": [
+    "wp:Related_species/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in places with shrubs and in open woodland, in the west of North America.",
+   "key_sha256": "41326eb7b27e5dbecde9e71d1801fc915cb05ba2447a1f398c72321e35bcd23a",
+   "note": "The grounds say \"breeding habitat is […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the edges of towns and cities it gets on well.",
+   "key_sha256": "de33ae85a4101a8e229c6da3f78bbedbecde51eaa71db16b740f4df2ee803581",
+   "note": "The grounds say \"coexists well at […]\". The line leaves out the decline, which is an omission, not an addition.",
+   "rests_on": [
+    "wp:Behavior_and_population/p5/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because it long lived in deserts, it can adapt to a short rise in its body temperature: as much as four degrees centigrade over the levels it normally tolerates.",
+   "key_sha256": "98d5099833026ae2a4aff55cd71f4fefd6b569b90ac3b6e27f9a7d32c8a394c1",
+   "note": "The grounds say \"Due to their […]\" and \"short term body […]\". The line's \"as much as\" keeps the \"up to\".",
+   "rests_on": [
+    "wp:Behavior_and_population/p7/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is mainly seeds and leaves. It also eats some insects and berries; the berries of the toyon are one common food.",
+   "key_sha256": "e1a11866eadbb01ceb1bdbc4b3e0e0c0697b5432042d99febd899d43961d7cae",
+   "note": "The grounds say \"mainly seeds and leaves\", \"some berries and insects\" and \"Toyon berries are […]\". The line keeps the hedges \"mainly\" and \"some\", and calls toyon berries one common food, as the grounds do.",
+   "rests_on": [
+    "wp:Behavior_and_population/p3/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food on the ground, and it often scratches at the soil.",
+   "key_sha256": "e7bb4290d15a56f471d8dad378fac2ce5e2b8bd907a17a859e8e63469374f571",
+   "note": "The grounds say \"forages on the […]\", and the line keeps \"often\".",
+   "rests_on": [
+    "wp:Behavior_and_population/p3/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 12–16 eggs",
+   "key_sha256": "b3603741b4a7d9d43829ccae2240a0e535496adcafa6250a9c09b27e3928b976",
+   "note": "The grounds say \"The female usually […]\". The line has the same span and keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: 3.2 cm",
+   "key_sha256": "2e3179c68a9afb3628fd3d3f54a4ab7e1d6df2bdb757b777e955af7369c384ea",
+   "note": "The grounds say the eggs measure \"3.2 cm (1.3 […]\", which matches the line.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "egg-wid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s width: 2.5 cm",
+   "key_sha256": "fb19ca9df028f678e9f4e531020c7c5a2665e1614f80900708ef73267b701e67",
+   "note": "The grounds say the eggs measure \"2.5 cm (0.98 […]\", which matches the line.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it makes a shallow scrape on the ground and lines it with plants, under a shrub or some other cover.",
+   "key_sha256": "25fb258525916a13834426e54233559030bcd03e1c9bbf500dfdbd146dcf9440",
+   "note": "The grounds say \"a shallow scrape […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the nest is normally on the ground, and only as an exception in a bush or even in a tree.",
+   "key_sha256": "3f40825b438f35b0c1ab9cec06f776740edbbc2261a0ed1c302aa7ecbb52403c",
+   "note": "Coues' Key to North American Birds (1903) says \"Nest normally on the ground... exceptionally in a bush or even a tree\". The line names the right kind of source and year.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs as creamy or buff, well marked all over with small round spots and larger blotches of golden brown, chestnut and drab.",
+   "key_sha256": "c439a4a3947ee448192182d8ccf5c47bb321c20a1c62bdd9c2884b450a845288",
+   "note": "The 1903 Coues text says 'creamy or buff, well marked all over with small rounded spots and larger blotches of rich golden brown, chestnut, and drab'. Dropping 'rich' and writing 'round' for 'rounded' only plainens it.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "tries",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding months, from spring into late summer, a quail will probably make as many as three attempts at nesting.",
+   "key_sha256": "252f8bb90d02da6c6f4523a0971a8d9a0f54e056fa99e270a58fa5ce4c6abd22",
+   "note": "The line keeps the source's hedges: 'it is probable' becomes 'probably' and 'up to three' becomes 'as many as three'. It also keeps the span 'spring all the […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "male1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male often helps to sit on the eggs before they hatch, also when the female cannot help.",
+   "key_sha256": "f5234f5e0f56781c1369f2a952cb603c736a2a94e8896c29b746c995f2944eef",
+   "note": "The ground says 'often aids in […]'. The line keeps 'often' and the condition.",
+   "rests_on": [
+    "wp:Breeding/p7/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young keep a bond with their parents from the time they emerge until they can breed themselves.",
+   "key_sha256": "d1e6d55de6124b0390c30625f12f1b574b5e96819b5128904a146d8c77a87146",
+   "note": "This matches 'When the young […]'.",
+   "rests_on": [
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A very sociable bird: in autumn and winter it usually gathers in “coveys” and in flocks of 40.",
+   "key_sha256": "6a9f7c68c995e3620faa357c70832efc43ba6911755475bb4868acd7b6278a32",
+   "note": "The ground says 'highly sociable bird […]'. The line keeps 'usually' and the season.",
+   "rests_on": [
+    "wp:Behavior_and_population/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When startled, the birds burst into a short, rapid flight. This is called “flushing”.",
+   "key_sha256": "0f40e5538cf8098797f98ba9140f9abf0d2e0915c33c07d428fa70ad2f4aedff",
+   "note": "This matches 'If startled, these […]\"'.",
+   "rests_on": [
+    "wp:Behavior_and_population/p2/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When they have the choice, though, they normally get away on foot.",
+   "key_sha256": "b3f517925e563530b0951dca478384f363bdecef5993173f2560f406e71cabe8",
+   "note": "This matches 'Given a choice […]'.",
+   "rests_on": [
+    "wp:Behavior_and_population/p2/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This quail has 11 separate calls, and they serve different situations.",
+   "key_sha256": "a790d5db2e1626a50ad03c500156ecde52a106dd5650290f3e498d3b3656a665",
+   "note": "This matches '11 distinct bird […]'.",
+   "rests_on": [
+    "wp:Behavior_and_population/p2/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "call1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of them, “Mo-mo-mo”, is a parent’s call to chicks that have scattered.",
+   "key_sha256": "fe0bc3bb333317c3a4933492a408120e498a4e44a7ab3634babfd652213f6078",
+   "note": "This matches 'Parental calls include […])'.",
+   "rests_on": [
+    "wp:Behavior_and_population/p2/s7"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "California, Oregon, Washington and British Columbia are each filled whole, though the book speaks only of their lower portions. Monterey and the Pacific coast region, which the book names too, are not drawn.",
+   "key_sha256": "9c00a7f7349a18f3744c255e1733e82066aa5de9fa5695c0b075115e286ed7c2",
+   "note": "The book says the bird is found in the 'Lower portions of California, Oregon, Washington, and British Columbia', so filling each land as Lives is right; that the book means only part of each is no fault under the rule, and the line says so. 'S. to Monterey' is only a limit and 'the Pacific coast region' is not a land of the map, so the line rightly says they are not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At first it was found mainly in the south-west of the United States.",
+   "key_sha256": "f5a658b7a5962ae8174a2ea5b536b0c0a4383e19bf75d4f41fea22899281eef2",
+   "note": "The ground says \"originally found mainly […]\". The line keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Behavior_and_population/p6/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its ancestral range is vast: a little over 1,300 miles from its north end to its south, and 300 miles across from west to east.",
+   "key_sha256": "aa31ff3adab6f61b558e51d94eb9604367be548bcee32ba323616a9f157645de",
+   "note": "The ground says \"vast ancestral range ... just above 1300 […]\". The figures, units and \"just above\" (a little over) all match.",
+   "rests_on": [
+    "wp:Behavior_and_population/p6/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "rng5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been introduced to other areas. Among them are British Columbia, Hawaii, Chile, Peru, Argentina, Brazil, Uruguay, South Africa and New Zealand, and in Australia the islands King Island and Norfolk Island.",
+   "key_sha256": "ff889823cef9cc2db6f5ad1ff273b9c820e0b8caf3685e4d0ce60bf2461896bf",
+   "note": "The ground's list \"introduced into other […]\" is given in full. \"Among them\" keeps the sense of \"including\".",
+   "rests_on": [
+    "wp:Behavior_and_population/p6/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "rng5b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says its range to the north was, in part at least, due to introduction.",
+   "key_sha256": "6ad635ed51e2c7bc80edaa1b308d730b7a59af4763b80331858fd2f488d85283",
+   "note": "The 1903 Coues Key reads \"S. to Monterey, N., in part at least, due to introduction\", which says the northern range is partly due to introduction. The line names the source and year correctly and keeps the hedge \"in part at least\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a resident: it stays all year round where it lives.",
+   "key_sha256": "60a87c8685981536bfcf9bbb034c8894bfe17e4df54da5e5ede3bf09798ee3d4",
+   "note": "The ground says \"These quails are […]\".",
+   "rests_on": [
+    "wp:Behavior_and_population/p5/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is mainly found scattered across North America, in the lands with a more temperate climate.",
+   "key_sha256": "ed4ef1536a5b7d83dec93f73627881ab32cfcfd5b1a0b4ff58eb42b3c553f180",
+   "note": "The ground says \"now mainly found […]\". The line keeps \"mainly\".",
+   "rests_on": [
+    "wp:Behavior_and_population/p6/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has long been hunted. For that reason it is now less common than before the 1970s.",
+   "key_sha256": "ed27e98c7704e78d69e6ab463ae98ee5b8cc46f7c626de970b0c63aba728a856",
+   "note": "The ground says \"historically hunted, and […])\". \"Has long been hunted\" and \"for that reason\" follow from it.",
+   "rests_on": [
+    "wp:Behavior_and_population/p5/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book called it abundant in the region of the Pacific coast.",
+   "key_sha256": "dc7ec6f364761d2c403112c7add61971e0ff5391281d98e047bdcb359f695540",
+   "note": "The 1903 Coues Key reads \"characteristic of the Pacific coast region, where abundant\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some areas it is declining as the number of people grows.",
+   "key_sha256": "cdcbdb35942c061e8adc750a4f75d484e949d689cc53d103eb92cf10e16ad867",
+   "note": "The ground says \"it is declining […]\". The line keeps \"some areas\".",
+   "rests_on": [
+    "wp:Behavior_and_population/p5/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "San Francisco once had plenty of these quail. By 2017 a single one was left in the city.",
+   "key_sha256": "06661c4cb626aac7d37ce0bbf47d20aeab43ab6046b8fb184bf103d656d11281",
+   "note": "The ground says \"Once plentiful in […]\".",
+   "rests_on": [
+    "wp:State_bird/p2/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Local birders named him Ishi, for the last person known to belong to the Yahi, a Native American tribe of California.",
+   "key_sha256": "a496cc61cac23ed3c7591034598db3c363c71bda42c8559b4acdcc986b897da0",
+   "note": "Grounds: \"named the male […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:State_bird/p2/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A California quail can survive without water for any length of time, if most of what it eats is juicy.",
+   "key_sha256": "963e82da4b3fc9a7f44d6cdf9cb72ba28af8edc411cd80999e9a9a620768a202",
+   "note": "\"can survive indefinitely […]\" is rendered as \"for any length of time\" and \"most of what it eats is juicy\".",
+   "rests_on": [
+    "wp:Behavior_and_population/p4/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eating dried seeds all the time, though, may make it lose weight.",
+   "key_sha256": "7985224826faa3783c4142a1c130c739e5267134162c12bf531b7f4aa75b63be",
+   "note": "\"consistent consumption of […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Behavior_and_population/p4/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 12,000 years ago, Native Americans probably brought quail to the island of Santa Catalina.",
+   "key_sha256": "329640d40ce231061244616a845026cd429f8033e081414db5ff69073715d5f0",
+   "note": "\"likely introduced to […]\". The line keeps both hedges as \"probably\" and \"About\".",
+   "rests_on": [
+    "wp:State_bird/p2/s4"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the pairs have formed, there are often males left over without a mate. That is why they call a loud “cow”.",
+   "key_sha256": "170739d8d78a8034fbfd3ae2edc296deb3bab8321a56e2f53b4f1646c27b779e",
+   "note": "\"Excess unmated males […]\". The line keeps \"often\", and \"so\" is rendered as \"That is why\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are the California valley quail and, shorter, the valley quail.",
+   "key_sha256": "bfeb1b4d0f04ddbe10d7b298513c977e900290cc8ccf3945b1c2f851e707e76b",
+   "note": "\"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book names it the Californian Partridge, and explains its Latin name as “Californian”.",
+   "key_sha256": "7c8ce7c5f50f12e16d3b72b28cf5588613add06f3f328031190ec6aae7d70342",
+   "note": "The 1903 Coues book reads \"L. califor'nica. (Lat. Californian.) Californian Partridge\". The kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An older scientific name for it was Lophortyx californicus californicus. After 1973 the American Ornithologists’ Union changed the name to Callipepla californica.",
+   "key_sha256": "0bbb6ca05a2e9cc42b014cb4efb38a57080bde5b72b157abfb37e855a51aa79d",
+   "note": "\"former trinomial latin […]\" and \"changed to Callipepla […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It became California’s state bird in 1931.",
+   "key_sha256": "048899ea63dfd99c341265dfeb7a11ddc4add432fb8ef98e94f755e8f5077240",
+   "note": "\"established as the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two sources do not give quite the same length; both are shown.",
+   "key_sha256": "4bb166f17a2c8455fe6acbf6b0ab63a3ad1f1c17c55489417c2cf374296abceb",
+   "note": "Wikipedia gives \"typically measures 24 […]\" and Coues gives \"Length 10.00–11.00\" (about 25.4–27.9 cm). The two lengths differ slightly and both are shown on the page.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "len",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s. Leaves, a main food too, have no picture.",
+   "key_sha256": "0f290906232f9fcb4902fbb94cafd93699fd7855a7d00f5d19b786a132381a72",
+   "note": "The beetle picture is marked a stand-in for \"insects\". \"seeds\", \"berries\" and \"insects\" are the sentence's words, and \"mainly of seeds […]\" makes leaves a main food that has no picture.",
+   "rests_on": [
+    "wp:Behavior_and_population/p3/s3",
+    "wp:Behavior_and_population/p3/s3",
+    "wp:Behavior_and_population/p3/s3"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. to Monterey”, and the map does not draw it: a limit (“S. to”): the book says how far south the bird goes, and no area of the map’s set has that name.",
+   "key_sha256": "64a78ab23de954d79681e324e659fc009feb557ca830a224ca5058d6a01b769f",
+   "note": "\"S. to Monterey\" is a southern limit in the book's words. It is not an area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Pacific coast region”, and the map does not draw it: a stretch of coast, told by its sea; no area of the map’s set has that name.",
+   "key_sha256": "3933953f1ad91983d0c94d4dbb58f7e527e0b6fea118e6e38b6900f393262706",
+   "note": "\"characteristic of the Pacific coast region\" names a coastal stretch by its sea. It is not an area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The four fills are from a book of 1903. Of the lands of introduction that a line below lists, only British Columbia is filled. The south-west of the United States, named in the first line below, is not drawn as a land of its own.",
+   "key_sha256": "a1d665c79f8b0ecdaadc7cf683014a7d17cd71972e49159ca7f2628550deeb93",
+   "note": "The map fills California, Oregon, Washington and British Columbia from Coues 1903. Of the introduced lands listed (\"British Columbia, Hawaii, Chile…\"), only British Columbia is among the fills, and the south-western United States is not drawn as an area.",
+   "rests_on": [
+    "range1",
+    "wp:Behavior_and_population/p6/s1",
+    "wp:Behavior_and_population/p6/s1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Lower portions of California, Oregon, Washington, and British Columbia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "da3748f73ecb3cf8404300e7f6fa24ead0bb67536ca776f4ab28e8943fa513bc",
+   "note": "\"Lower portions of California\" says the bird is found in California. The book means only the lower part, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oregon” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Lower portions of California, Oregon, Washington, and British Columbia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4c09bb695b65817acdecbf04f0e6e48f2e77813e3cc900d6b8494491192fbee6",
+   "note": "\"Lower portions of … Oregon\" says the bird is found there. The book means only part of Oregon, and in the north possibly through introduction (\"N., in part at least, due to introduction\"), but it is still found there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Washington” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Lower portions of California, Oregon, Washington, and British Columbia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8c3047ca1f2981a8be633119b5cdb747f949afa38ad619c0809fc18357462e1f",
+   "note": "\"Lower portions of … Washington\" says the bird is found there. The book means only part of the state, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Lower portions of California, Oregon, Washington, and British Columbia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "48515e72dd8a53645bb822ef6f686088a8547ab02668ea033cc17582097f82ba",
+   "note": "\"Lower portions of … British Columbia\" says the bird is found there, and the book means only part of it. The line calls British Columbia a \"state\", though it is a province; it is still an area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in a 1903 book",
+   "key_sha256": "05363a34a8ea7786fbe768399349ec515fc710cd6438c048c784e6d217fa8329",
+   "note": "The row stands over \"Length 10.00–11.00\" from Coues's 1903 Key, and 10–11 in converts to 25.4–27.9 cm. The grounds do not print the unit.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The topknot",
+   "key_sha256": "9c555d942e5ee23affb3139260292d4d36e885e24a172172cd312b2b5ac2bf1f",
+   "note": "The part says \"a curving crest […]\" and gives the old name \"Top-knot Quail\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "len",
+    "wp:Description/p2/s4",
+    "wp:lead/p1/s2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "99946faaccebeb74922bb403a23517e1a7d0db6e3a8a39518814198a347c909d",
+   "note": "The part holds size, weight, plumage of male and female, and the comparison with Gambel's quail ('longer crest', 'brighter head', 'lacks the scaly appearance'). The line on when the two species separated is not size or look, but the title claims nothing false of it.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Related_species/p1/s1",
+    "wp:Related_species/p1/s2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "c6f7aa7aa94fed7241061e853108f6c1bc18e9b2d12ae0c993a5f37b69e00626",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 759, a book of 1903. It gives 'eggs 10–20'.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Calls for gathering and for keeping in touch, as Wikipedia writes them",
+   "key_sha256": "8119b4e385b4cbc338647a0280a6304c0b534abff34590e647a96c17ec114c6f",
+   "note": "Wikipedia's 'Aggregation and contact […]:' matches 'Calls for gathering and for keeping in touch'. The food call stands in that same list in the source.",
+   "rests_on": [
+    "wp:Behavior_and_population/p2/s4"
+   ]
+  },
+  {
+   "bird": "Callipepla californica",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "130c4bd2194646980ca528b1767b81f569d25a57012960f72165369c5723c870",
+   "note": "What stands under the title is behaviour (flocking, 'flushing', escape on foot) and voice (11 distinct calls, parental, aggregation and contact calls), all from the grounds.",
+   "rests_on": [
+    "wp:Behavior_and_population/p1/s1",
+    "wp:Behavior_and_population/p2/s1",
+    "wp:Behavior_and_population/p2/s2",
+    "wp:Behavior_and_population/p2/s3",
+    "wp:Behavior_and_population/p2/s7",
+    "wp:Behavior_and_population/p2/s4"
+   ]
+  }
+ ]
+}

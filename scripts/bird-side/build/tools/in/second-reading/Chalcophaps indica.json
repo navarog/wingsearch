@@ -1,0 +1,70 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Both lines in capitals as given; (Linnæus) with the ligature.",
+   "words": "50. CHALCOPHAPS INDICA (Linnæus). INDIAN BRONZE-WINGED DOVE."
+  },
+  "p-1": {
+   "same": true,
+   "note": "Running head; the page figure 3 follows on the same line and was not compared.",
+   "words": "PREFACE."
+  },
+  "names-1": {
+   "same": true,
+   "note": "Acute accents seen on ba-tó, ma-ná-tad, ac-bá-on, ba-na-tá, li-mú-kin; none on Ba-to or si-li. Cagayan-cillo is divided at a line end.",
+   "words": "Ba-to ba-tó si-li, Manila; ma-ná-tad, Bohol; ac-bá-on, Ticao; ba-na-tá, Cagayancillo; li-mú-kin, Calayan."
+  },
+  "range-1": {
+   "same": true,
+   "words": "Indian and Malay Peninsulas, Indo-Chinese countries, Sunda Islands, Nicobars, Andamans, Moluccas, Ceylon, Celebes, New Guinea."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The print sets 'Adult male.—Forehead' with no space on either side of the dash; the words have spaces there (spacing only, not counted). The second slate-blue is divided at a line end (slate- / blue); the first stands within a line with its hyphen.",
+   "words": "Adult male. — Forehead and superciliary stripe white, shading into slate-blue on crown and nape; upper back and neck washed with slate-blue; primaries, primary-coverts, and alula dull brown; small lesser coverts on shoulder tipped with white; rest of wings and back rich metallic green, changing to rich bronze when specimen is held away from the light;"
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Iris brown; bill coral-red, dark at base; legs dark carmine; feet bluish; nails horn."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "A specimen from Mindoro measures: Length, 255; wing, 152; tail, 92; culmen from base, 23; tarsus, 27; middle toe with claw, 30."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "len-2": {
+   "same": true,
+   "words": "A specimen from Mindoro measures: Length, 255"
+  },
+  "wing-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "wing-2": {
+   "same": true,
+   "words": "A specimen from Mindoro measures: Length, 255; wing, 152"
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "The bronze-winged dove, because of its wide distribution, is a species little valued by the collector but its solitary and unobtrusive habits usually lead the novice to mistake it for a rarity."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "In no place abundant, the species may be found in nearly every island where forest, or even a small growth of trees, exists to afford protected feeding grounds."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Oates records two eggs of this species which were collected in Mindoro by the Steere Expedition."
+  },
+  "unit-1": {
+   "same": true,
+   "note": "A small dark speck touches the tail of the y of 'carefully'; it looks like a stain on the paper, not a comma.",
+   "words": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances."
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals, THE TREE-CREEPER. with hyphen and full stop. Second line: the Latin name is set in small capitals with the acute accents on the e of Cérthia and the second a of familiáris, then a comma, then Linnæus. with the æ ligature and no brackets.",
+   "words": "THE TREE-CREEPER. Cérthia familiáris, Linnæus."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "No hyphen can be seen between Tree and Creeper in the first line, as the words have it; but the gap there is much narrower than the other word spaces of the line, so a hyphen that failed to print cannot be ruled out. A small speck stands low after 'seeking'; it looks like a spot on the paper, not a stop. 'fre-quently' is divided at a line end.",
+   "words": "Although tolerably numerous, the Tree Creeper is not very frequently observed, owing to its small size, modest colours, and the quickness with which it shifts its position on the trunk or branch of the tree where it is seeking for spiders and other insects that lurk in the crevices of the bark."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "It is generally distributed throughout Great Britain from Cornwall to Caithness, occasionally wandering to the Orkneys and Shetlands, and residing in Skye, though not found in the Outer Hebrides."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In Ireland it is common in every county where timber prevails."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The hyphen of 'conifer-woods' stands at a line end (conifer- / woods), so the print cannot show whether the compound has a hyphen of its own. 'Tree-Creeper' and 'Trondhjems-fjord' have clear hyphens inside the line.",
+   "words": "In Norway the Tree-Creeper is abundant in all the lower conifer-woods up to Trondhjems-fjord; while eastward it occurs in Sweden, Russia, and across Siberia, as far north as trees flourish, to the Pacific."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "The print reads 'and central it is distributed', letter for letter as the words have it. A faint speck stands in the space after 'central'; it looks like a spot, not a mark of punctuation.",
+   "words": "Southward, it is found in Japan, Northern China, and Asia down to the Himalayas, in and south of which several distinct species replace it; westward, it inhabits Persia, Asia Minor, Tunisia, Algeria, and the basin of the Mediterranean generally as far as the Spanish Peninsula; and central it is distributed throughout Europe in suitable localities."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Towards the middle of April the Tree-Creeper makes its nest; usually selecting a crevice between the partially detached bark and the trunk of a tree, or a narrow cleft in the bole; but not unfrequently placing it behind loose plaster, or under the eaves of a shed or dwelling; sometimes in the foundations of the nests of Birds of prey and Rooks, and in piles of timber or bricks."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The hyphen in 'birch-tree' is printed very short, almost like a point at mid height; read as a hyphen. The dash in 'bark—often' is a clear long dash.",
+   "words": "Fine straw or twigs, roots, grass and moss are the materials employed, with a lining of wool, feathers, and strips of inside bark—often that of the birch-tree."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Old-style figures. Both decimal points are raised points standing before the figures (·62 and ·47), with no figure before them. Between 6 and 9 a short dash.",
+   "words": "The 6–9 eggs are white, spotted, zoned and blotched with reddish-brown and dull purple, especially towards the larger end: measurements ·62 by ·47 in."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "A speck stands over the l of 'slipping'; the word itself is clear. 'per-formed' is divided at a line end.",
+   "words": "Incubation is assiduously performed by the female, who is, however, rather shy, slipping off her nest if she sees an intruder; but sometimes when the young are fledged, even though still in, or close to their home, the parents show remarkable indifference."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Two broods are often reared in the season."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "The food, as already observed, consists principally of insects, and occasionally of seeds of the Scotch fir."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Granáda has the acute accent on the second a in the print.",
+   "words": "The song of this little bird is shrill, but rather pleasing; and I have noticed that in the bright climate of the south of Europe, in the gardens of the Alhambra at Granáda, for instance, it is much more prolonged and joyous than in the north."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "'cheep, cheep.' is in italics.",
+   "words": "The call-note is a feeble cheep, cheep."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "When climbing, the stiff-pointed feathers of the tail are depressed; the bird ascending by their assistance and by that of its long curved claws, with a short jerking movement, and generally in spiral curves."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "In winter the Tree-Creeper may often be observed in company with various species of Titmouse, or with Golden- and Fire-crested Wrens."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 4·75; old-style figures. The print goes on with ' ; wing' after 'in.'",
+   "words": "Length about 4·75 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 2·5; small letter w in 'wing'.",
+   "words": "wing 2·5 in."
+  }
+ }
+}

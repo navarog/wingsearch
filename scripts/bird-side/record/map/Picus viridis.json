@@ -1,0 +1,129 @@
+{
+ "bird": "Picus viridis",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "occurs in most of the wooded districts of England as far north as Lancashire and Yorkshire",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "In Wales it is abundant in Pembrokeshire",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "In Norway the Green Woodpecker breeds up to about 63° N. lat.",
+   "fact": "map3"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "in Russia",
+   "fact": "map5"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "lives",
+   "words": "In Denmark it is scarce, and in Heligoland it has only once been taken",
+   "fact": "map6"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Asia Minor and North Persia",
+   "fact": "map7"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Asia Minor and North Persia",
+   "fact": "map7"
+  },
+  {
+   "area": "GRC",
+   "kind": "lives",
+   "words": "very local in Greece, unknown in Sardinia and Corsica, and rare in Sicily, though common on the mainland of Italy",
+   "fact": "map8"
+  },
+  {
+   "area": "su-ITY",
+   "kind": "lives",
+   "words": "very local in Greece, unknown in Sardinia and Corsica, and rare in Sicily, though common on the mainland of Italy",
+   "fact": "map8"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "very local in Greece, unknown in Sardinia and Corsica, and rare in Sicily, though common on the mainland of Italy",
+   "fact": "map8"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "France and Germany, with substantial numbers also in United Kingdom, Sweden, Russia, Croatia, Romania and Bulgaria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "France and Germany, with substantial numbers also in United Kingdom, Sweden, Russia, Croatia, Romania and Bulgaria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "France and Germany, with substantial numbers also in United Kingdom, Sweden, Russia, Croatia, Romania and Bulgaria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HRV",
+   "kind": "lives",
+   "words": "France and Germany, with substantial numbers also in United Kingdom, Sweden, Russia, Croatia, Romania and Bulgaria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ROU",
+   "kind": "lives",
+   "words": "France and Germany, with substantial numbers also in United Kingdom, Sweden, Russia, Croatia, Romania and Bulgaria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGR",
+   "kind": "lives",
+   "words": "France and Germany, with substantial numbers also in United Kingdom, Sweden, Russia, Croatia, Romania and Bulgaria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "In Ireland—where all the Woodpeckers are uncommon—this species has only twice been obtained up to 1898",
+   "why": "the book knew of only two birds ever got there, which the page takes for a straggler",
+   "fact": "nd1"
+  },
+  {
+   "words": "in Sweden and in the islands of the Baltic it does not range so far north",
+   "why": "a limit: the book says only that the bird does not range so far north there as in Norway",
+   "fact": "nd4"
+  },
+  {
+   "words": "generally distributed throughout most of Europe down to Turkey",
+   "why": "a part of a continent, told with a limit (“down to”); the book sets several lands of Europe apart, so the lands it names one by one are drawn and not the continent",
+   "fact": "nd2"
+  },
+  {
+   "words": "in the Caucasus",
+   "why": "a range of mountains and the country about it; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

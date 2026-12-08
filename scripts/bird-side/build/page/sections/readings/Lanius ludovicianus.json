@@ -1,0 +1,905 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This hunting bird is small and its talons are weak. So it relies on spiking its prey on thorns or barbed wire, which makes the eating easier.",
+   "key_sha256": "e164fa41989c2845003d7e2717563e127efabd8c3ab5d55320e5ea6cf6e0198b",
+   "note": "Matches \"Due to its […].\"",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nickname is the butcherbird, because it eats flesh: small birds and small mammals, lizards, amphibians and insects, for example.",
+   "key_sha256": "5f35cc5681592a87d11453ba9c3f79470da1b1017b47e678e4a46ef25dc2193e",
+   "note": "The ground says it is \"nicknamed […]\" and lists insects, amphibians, lizards […]. The line keeps \"for example\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of all true shrikes, not of this one alone, that the most remarkable fact about them is their habit of impaling prey on thorns or sharp twigs.",
+   "key_sha256": "96952e69f9b0a533b91e30d8e2c42b63cbf7cb7055cc7c3bdc5859cf7a5514b1",
+   "note": "The ground is Coues, Key to North American Birds, 1903, writing of the subfamily Laniinæ (\"True Shrikes\"). It says \"the most remarkable fact in the natural history of Shrikes is their habit of impaling their prey on thorns or sharp twigs\".",
+   "rests_on": [
+    "impale"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A healthy adult weighs: 45–60 g",
+   "key_sha256": "d95a5fa0a4f842efff88111b4bbcf88d1ee168d12ea3efd84eb8d82e0aaa3ada",
+   "note": "The ground gives \"a range of […]\". The figure, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "wingtail",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing is about 9.70 cm long, and its tail about 9.83 cm.",
+   "key_sha256": "6d412ff8c968f966e284afbaae3a922eaf091b10f210069bb754cfec11a0a8e5",
+   "note": "The ground has \"about 3.82 in […]\". The hedge and the figures are kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has “length 8.00–8.50; wing and tail each 4.00 or little more”, and names no unit beside the numbers.",
+   "key_sha256": "94b86f481526a4431a716a504b7fe66f400b1f1cb1ae2a45aaf32ee113bf9676",
+   "note": "The 1903 Coues passage reads \"length 8.00–8.50; wing and tail each 4.00 or little more\" with no unit beside the numbers. Leaving out the leading \"Smaller:\" adds no claim.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown bird is grey on top; its breast is white to pale grey. A black mask runs across its eyes as far as the bill.",
+   "key_sha256": "223b7f9848e18f05d12be01bf60fd0fcdf42abc22a5eb5c8da0a55cb71564c9d",
+   "note": "The grounds say \"grey above with […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its black wings carry a clear white patch, and its black tail has white edges. The short black bill ends in a hook.",
+   "key_sha256": "29718547045c05e7d7804ce8e59a3b743b39b1e4c26db1f4dfac861a18a08920",
+   "note": "The grounds say \"black with a […] \"short, black, and hooked\". The line only drops detail.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It needs open country: room to look for food, high perches, and places for a nest. It prefers open pasture and grassland where the plants are short.",
+   "key_sha256": "e0ce0a4d6b7a07ae9b3f80687647542f2f708922bfc69635314415a43049eb39",
+   "note": "The grounds say \"requires an open […]\" and \"Open pastures and […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For nesting it seems to like hawthorn and red-cedar trees best. Hawthorn has thorns and cedar has needles like pins: they guard the shrike and hide it from predators.",
+   "key_sha256": "d415093d637df71ac3610ea66831f2a81ec0b99bcf687f06cd6839e7a03dff96",
+   "note": "The ground's \"appear to prefer […]\" is kept as \"seems to like\". The ground also says \"thorns and the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its main food. It also eats arachnids, small birds, bats, rodents, amphibians and reptiles.",
+   "key_sha256": "202c540173d402970c29a72c6ffc0cdb82be86a672853d224d59817e79f2d043",
+   "note": "'primarily eat insects […]': the line keeps the hedge as 'main food' and lists the same prey.",
+   "rests_on": [
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "prey-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its heaviest prey: 25 g",
+   "key_sha256": "f45bb59dbd76892a2225975a6b80bda30ab0f4a847cbb2a0459e3a698a33ffb6",
+   "note": "'The size of […]': the upper end of a size given in grams is the heaviest prey.",
+   "rests_on": [
+    "wp:Diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Again and again it has been seen to kill prey bigger than itself: it spears the animal’s neck or head, and twists.",
+   "key_sha256": "374dbc168cc4f47d89386cda32f4d1ddbce2691c4d8e94d4d5c3e276f7815fac",
+   "note": "'have been repeatedly […]' is rendered faithfully.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–8 eggs",
+   "key_sha256": "b08225ea37ff43433d3257b6e62603dafeefc0543f707cc038e743d01a6b3219",
+   "note": "'The female lays […]' matches 4–8 eggs.",
+   "rests_on": [
+    "wp:Reproduction/p2/s6"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, on average: 16 days",
+   "key_sha256": "876bd477ff84e0bcd536d0327ad83cbbf3527e9c470a274157189d43ddfa0bd7",
+   "note": "'Incubation, on average […]' matches, and the hedge 'on average' is kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to fledging, on average: about 19 days",
+   "key_sha256": "3cb5373e05510eb257485464f83606407f812c2660e1b3b2e1fee501ece7f65f",
+   "note": "'Average fledging period […]' matches, with both 'average' and 'about' kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s8"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a bulky cup built from grass and twigs.",
+   "key_sha256": "a96a86924a78884e4928f479ac5a6b561b3f7fc7d4757aa6a12724b948d0f631",
+   "note": "'a bulky cup […]' matches the line.",
+   "rests_on": [
+    "wp:Reproduction/p2/s6"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is usually placed in dense trees and shrubs that stand alone or in small clusters, anywhere from near the ground to more than 4 m up.",
+   "key_sha256": "8bff719e7068da5bc3e057457a6aa12564fe078c6946e8fc69047c710b545d73",
+   "note": "'typically nests in […]': 'usually' renders 'typically'. The man-made sites are left out, which is allowed.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs begins when the last egg but one has been laid, so the young do not all hatch at the same time.",
+   "key_sha256": "4a09025fc6d71767a889936375d2413c4a3ad7abbd2d156448791d7e3508ee61",
+   "note": "'begin incubation after […]' matches the line.",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Father and mother both feed the nestlings. After fledging, the young may stay close by and rely on the adults for another 3 to 4 weeks.",
+   "key_sha256": "4b91f9b75487cb854367037d1382c25ac4879ec88b9b2bf4b634bd4239af12a2",
+   "note": "'fed by both […]' and 'Young may then […]', where 'then' follows the fledging period. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s7",
+    "wp:Reproduction/p2/s8",
+    "wp:Reproduction/p2/s9"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sit-and-wait hunter. From a high perch it scans its surroundings, then hawks or dives after prey; searching this way, without flying, does not use up its energy.",
+   "key_sha256": "08df854d9dbe8b285685f1b87aa8d659be71f0d5719c26bc85c0bd3985a636eb",
+   "note": "Matches \"sit-and-wait […]\" and \"By scanning their […].\"",
+   "rests_on": [
+    "wp:Diet/p3/s2",
+    "wp:Diet/p3/s3"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The perches it likes best are about 4.0 m above the ground: usually the outer branches of a tree, or telephone wires.",
+   "key_sha256": "11f95fac4ce9c9f1cba09440477701ab38280ad05559323e9f9a7f4877c0cc77",
+   "note": "\"Preferred perches are […]\". The line keeps both hedges, \"about\" and \"usually\".",
+   "rests_on": [
+    "wp:Diet/p3/s4"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its strong, hooked bill can cut through the neck of small animals with a backbone. Bigger prey it pushes down onto something sharp, barbed wire or a thorn for example; then it can tear off flesh, with the spike as its anchor.",
+   "key_sha256": "7f68a67f0ec113e011792270ad0da124fef0aa6fa6f796ee5695e72a03758210",
+   "note": "\"sever the neck […]\" and \"tear off flesh […]\" are all carried. The line only uses plainer words.",
+   "rests_on": [
+    "wp:Diet/p3/s8",
+    "wp:Diet/p3/s9",
+    "wp:Diet/p3/s10"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An alarmed shrike spreads out its tail feathers and gives a shriek written “schgra-a-a”.",
+   "key_sha256": "9b7c9cb32c964970aa6e24768de8d9b4ce03e3c0e9c19e83ceeeae6fa1d55bbb",
+   "note": "\"When alarmed, a […].\"",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “Eastern and Southern U. S.”; the map fills the United States whole, without Alaska and Hawaii, as “All year” because the book calls the bird resident. Mexico is filled for words the book says of one form of the bird, its White-rumped Shrike. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "01de124cadf5e9a9616b6054cadd8dc13ff023ea3fa936a06345659edd7cce7a",
+   "note": "The legend shows All year for \"Eastern and Southern U. S.\" on the United States (main part), resting on the book's \"resident\". Mexico is filled as Lives from the excubitorides words, which the book names \"White-rumped Shrike\". The \"Named in the book, not drawn\" list matches the line. The grounds give the year as 1903.",
+   "rests_on": [
+    "habitat1",
+    "frange",
+    "H:f"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in half-open country from the south of Ontario, from Quebec and from Canada’s prairie provinces southward to Mexico.",
+   "key_sha256": "8f250134de638d8b401822514497d109a4c36a4264d041a7f4a77fe8129bb704",
+   "note": "\"breeds in semi […].\"",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once it was widespread across the south of Canada, Mexico and the contiguous United States.",
+   "key_sha256": "8c7de785c7995cc7225dca5b9360d4b18ba0f27f92d28f6c5a1bc5722d4cc8db",
+   "note": "\"once widely distributed […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is missing from most of the north-eastern United States. It has died out in every state of New England, and in Nova Scotia and New Brunswick too.",
+   "key_sha256": "a58ab64c3c69ea02c1b74e5b5064b8a092632988d94efa0020280a80ebd43a73",
+   "note": "\"no longer occurs […].\"",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In Canada the eastern subspecies counts as critically endangered. So does the subspecies of San Clemente Island, the only one that the United States lists by law as endangered.",
+   "key_sha256": "b6e9c6d346944b3b1f02939aa18c8da0f5d41923ed30520c7253ed1e390a6874",
+   "note": "The grounds give the San Clemente shrike as simply \"critically endangered\" and do not place that status in Canada. The line's \"So does\" can be read as saying it counts as critically endangered in Canada too. The legal US listing (\"only this island […]\") is carried.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s4",
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since the 1960s there have been fewer and fewer of these shrikes in North America. Why is still unclear; loss of habitat, contamination by pesticides and disturbance by people have been suggested.",
+   "key_sha256": "db95125f9dfd0d67b4edc7189b1f2a872e3006e9b9a599516cbc8bb2a8d6c60b",
+   "note": "\"decreasing in North […]\" and \"Reasons behind the […].\"",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Canada, fewer than 35 pairs of the eastern subspecies are known to breed.",
+   "key_sha256": "0ba82b3a527440d22124305fb9608f3d5710068de62f39312f4310aeb574c02a",
+   "note": "The grounds say \"fewer than 35 […]\" of L. l. migrans, the eastern subspecies. Leaving out \"critically endangered\" is no fault.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An experimental programme begun in 2001 moves captive pairs into large enclosures in Ontario, set in shrike habitat. There they nest and bring up their young; the young are set free at the time they would naturally leave their parents.",
+   "key_sha256": "91a174398584dfb5c9b2a966e58aaaac3d511c2d97bc6dcbc78868bc1c809d30",
+   "note": "The grounds give: \"In 2001, an […]\", and young \"released to the […]\". The line only leaves details out.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s7",
+    "wp:Conservation_status/p1/s8",
+    "wp:Conservation_status/p1/s9"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "released",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young set free each year, since 2004: over […]",
+   "key_sha256": "674f09427a6b7bffc480341e775ad1559d270f72758db0b1086e05cb0062e934",
+   "note": "The grounds say \"Since 2004, over […]\". The number, the hedge \"over\" and the span all match.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s10"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "returned",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Share that came back to breed a year later: 2–6.5%",
+   "key_sha256": "2f0e16881452fcbbdce04dbc599dbac5b5b24c97df5dd6e4914ff13afbd7d380",
+   "note": "The grounds say \"between 2% and […]\". The span and its subject match.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s10"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Parent shrikes do not show their nestlings how to impale prey; the movement seems to be inborn.",
+   "key_sha256": "ca48f7c24552fb37113f871d9889d8de9d4a2807b022a4e363ee4e2979d329d2",
+   "note": "The grounds say impalement \"appears to […]\". The hedge is kept as \"seems\".",
+   "rests_on": [
+    "wp:Diet/p4/s1"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet a young shrike must try it on a real spike during one key stretch of its growing up; otherwise it never learns to use the movement on one.",
+   "key_sha256": "5fd092a4b29154180db0698e9030033a0b7acc12864e45f93733d46ed87586ff",
+   "note": "The grounds say \"must experience impaling […]\". \"Real spike\" is a plain word for \"actual projection\".",
+   "rests_on": [
+    "wp:Diet/p4/s2"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shrike has been seen chasing down another bird and stealing the prey that bird had just caught.",
+   "key_sha256": "30c77c4da12cf1783062d6dc6d95cfbea26918b9a913f1b4b507042f1da42146",
+   "note": "The grounds say \"the shrike chased […]\", observed in nature.",
+   "rests_on": [
+    "wp:Diet/p4/s3"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests have been recorded on things people built: utility poles, houses, a movable cattle pen, even a cable line of a solar farm.",
+   "key_sha256": "d76a67eabc602a584d860a1a5293635cb07a70096c689302eb9d84ac9a562bbf",
+   "note": "The grounds say the shrikes \"have been […]\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Loggerhead” is a word much like “blockhead”. It points to the bird’s head, which is unusually large for its body.",
+   "key_sha256": "97cf0f7da66b3c693b7fe504b19ff593bd4ad7fb80d4a0454ddfb9be1e6248d6",
+   "note": "The grounds say \"a similar word […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s9",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brisson, a French zoologist, described it in 1760 from a Louisiana specimen and used the Latin name Lanius ludovicianus. Linnaeus adopted that name in 1766.",
+   "key_sha256": "28245d0f64c4dccb17d2cec3942cdd9aa7935cef15cbfa582e97002343f792a0",
+   "note": "The grounds say \"In 1760 the […]\" described it \"based on a […]\" using \"the Latin Lanius ludovicianus\". They also say Linnaeus in 1766 \"adopted the binomial […])\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article reads the scientific name as something like “Louis’ butcher”. A 1903 book explains ludovicianus as “of Louisiana”.",
+   "key_sha256": "7d8637bca6299515cc26c6095b848a5ebf24455961e8c92aabc566ca1c5be87d",
+   "note": "Wikipedia says the name means \"something […]'\", and Coues 1903 glosses \"Lat. ludovicianus, of Louisiana\". The line matches both, with the right kind of source and year.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a rat for “rodents”, a snake for “reptiles” and a frog for “amphibians”. The four words are Wikipedia’s.",
+   "key_sha256": "d4276836d5138078c0f3eb3304d71767862f728015e61a9f7dcb524ac5ce539a",
+   "note": "All four words stand in Wikipedia's sentence \"primarily eat insects […] ... reptiles, amphibians, rodents\". The pictures are a beetle, a rat (delapouite/rat, read as mouse or rat), a snake and a frog.",
+   "rests_on": [
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The heaviest prey are mice or reptiles. The lightest are insects of 0.001 g.",
+   "key_sha256": "2bc727efdf21374697b642e49d02b8a962e4afc68e306946a85132bcc97651bc",
+   "note": "The grounds say \"The size of […] ... insects to 25 g ... mice or reptiles\". The line keeps those ends and what each end is.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the S. Atlantic States”, and the map does not draw it: a group of states told by a direction; no area of the map’s set has that name, and it lies inside the filled United States.",
+   "key_sha256": "d948c913fb402bc15c597b359083195a9d9b6c2c43e4c636bb8e17834e97294a",
+   "note": "The book says the form is \"characteristic of the S. Atlantic States\". That is a group of states named by a direction, not an area of the set, and it lies within the U.S. the map fills.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to New England and W. to the Great Plains”, and the map does not draw it: limits (“N. to”, “W. to”): the book says how far such birds reach, not that they fill those lands; and neither name is an area of the map’s set.",
+   "key_sha256": "f50f23a6c00d2fa49c9a562747246f963fbf94d941bc4b83e20bc73bf937657c",
+   "note": "\"occur N. to New England and W. to the Great Plains\" is worded as limits of reach. The line reads it so.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Middle and Western N. Am.”, and the map does not draw it: parts of a continent, told by directions; no area of the map’s set has that name.",
+   "key_sha256": "a4fba90da48b326cec677284a42e0378c9b5cf0c450e2c1a1663a340abd28e67",
+   "note": "\"Middle and Western N. Am.\" names parts of a continent by direction, so no area of the map's set is meant.",
+   "rests_on": [
+    "frange"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to the Saskatchewan, E. to Ohio, New York, Canada, and even New England”, and the map does not draw it: limits (“N. to”, “E. to”): the book says how far north and east this form reaches, not that it fills those lands.",
+   "key_sha256": "f5fbd4348128598c5c4dec8d98b7f888e237f84f4ce98202b8142082aa96d611",
+   "note": "\"N. to the Saskatchewan, E. to Ohio, New York, Canada, and even New England\" is a list of limits of the form excubitorides, not a list of lands it fills.",
+   "rests_on": [
+    "frange"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States without Alaska and Hawaii, the Bahamas and Mexico are filled from a book of 1903; Ontario, Quebec and Canada’s three prairie provinces for a sentence of Wikipedia’s. Each land is filled whole. New England is filled with the rest of the United States, though the last line below says the bird has died out there.",
+   "key_sha256": "8a807881dcffe7321978cf88f206ff10a7780d1e570b74a648df8269235faa7f",
+   "note": "The map's own words list the U.S. (main part), the Bahamas and Mexico from Coues 1903, and Ontario, Québec, Alberta, Saskatchewan and Manitoba under Breeds for Wikipedia's sentence. The line rightly owns that each land is filled whole (Wikipedia says only \"southern Ontario\") and that New England is filled though Wikipedia says the bird \"is extirpated from […]\".",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "frange",
+    "wp:Reproduction/p2/s1",
+    "wp:Reproduction/p2/s1",
+    "wp:Reproduction/p2/s1",
+    "wp:Reproduction/p2/s1",
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Eastern and Southern U. S.”. The legend’s word rests on: “resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f0613f3ac057cf2cf4402e2ee344bdc385290f4846251031640b58d07fcb0f9c",
+   "note": "\"Eastern and Southern U. S., resident\" names the United States and says the bird stays there all year. The book means only a part of the U.S., which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “The Bahamas” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “known to occur in the Bahamas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bd7e02aaa58cf4bd0f71da05e7123f73eacdafeb5ce7a10de2682b358af66e16",
+   "note": "\"is known to occur in the Bahamas\" names the area and says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "28e0eb92abb8e918bd08fe1b4fa1fbee824b9f716a8978a8a327b6b4d9b2fb44",
+   "note": "The book says \"Middle and Western N. Am. and Mexico\", so the bird is found in Mexico, which carries \"Lives\". The book says this of the form excubitorides; the rule does not set subspecies apart.",
+   "rests_on": [
+    "frange"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Ontario”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e8932002c331d1f46235e1e37c4082d2dc788adf339b02482ead26c7acd9b26e",
+   "note": "\"The bird breeds […]\" says it breeds there. The words name only the south of Ontario, and the page's part clause fills the whole province.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Québec” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Quebec”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ec3e0b81b00c011a6768bae6faf95d9e2b7c1dca9322cb6a1d288909b424716b",
+   "note": "\"breeds in semi […] ... Quebec\" names Quebec as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Alberta”, “Saskatchewan” and “Manitoba” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Canadian prairie provinces”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "84de69ea7ca4dccadf930790a3fc781e4fa0c855760eeee190dedfc47e5b32de",
+   "note": "\"breeds in ... the Canadian prairie provinces\" is a plain breeding statement. \"Canadian prairie provinces\" means Alberta, Saskatchewan and Manitoba.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The butcherbird",
+   "key_sha256": "aabd9c95412018da0ce2ba26cd0bc32f6065e32dc96af36c9e47a84678e415f2",
+   "note": "\"It is nicknamed […]\" carries the title over the part on what the bird is known for.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3",
+    "impale",
+    "cap235"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "e59e850067b4cc673682f250afb108ba299d42ded0f09a27c6dc1652be175da3",
+   "note": "Wikidata gives \"wingspan: 32 centimetre\", so \"Wings spread\" names the right measure.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "1de4c98230e7c12bb0dbfa3e9157932805fdb5d0377d1b5b0e610c6c42bc94fb",
+   "note": "The 32 cm figure comes from Wikidata's item Q430863, as the line says.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "056ce9ba6f70704126e291d01226db481943f9acb300204353abfa206d52c166",
+   "note": "What stands under the title is weight, wingspan, wing and tail lengths, and plumage, mask, wing, tail and bill. That is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wd:P2050",
+    "wp:Description/p1/s3",
+    "size1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A healthy adult shrike",
+   "key_sha256": "d63770987777b2297668b1794c34b654fe89a764f28bde7ea091202d716989d4",
+   "note": "\"a range of […]\" ties the row's name to that range.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting and voice",
+   "key_sha256": "3ac16bb96b9e10b195f9f9e0336abc37f41c6f03917a28e1c95c7213386a08a7",
+   "note": "The part covers hunting (\"sit-and-wait […]\", perches, the beak, impaling) and a call (\"will produce a […]\"). \"Voice\" is carried by that one alarm call, and the title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Diet/p3/s2",
+    "wp:Diet/p3/s3",
+    "wp:Diet/p3/s4",
+    "wp:Diet/p3/s8",
+    "wp:Diet/p3/s9",
+    "wp:Diet/p3/s10",
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Two subspecies are called critically endangered: the eastern one, in Canada, and the one of San Clemente Island. The island’s is the only one that the United States lists by law as endangered.",
+   "key_sha256": "a7c1c7816a0334d00804746692bde90ec816f9fe2e65343987144450782ba3ec",
+   "note": "The grounds say L. l. migrans […]\" and L. l. mearnsi […]\". The line's last sentence matches \"only this island […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s4",
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "prey-max",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Prey size, top of the range: 25 g",
+   "key_sha256": "9ff554ce02a1296ef94bbdd0e23ee43bcb697cc9c2ded37f600bfaff44f2e349",
+   "note": "The grounds say prey sizes range \"to 25 g […]\". The top of the range is 25 g, the same number and unit.",
+   "rests_on": [
+    "wp:Diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Yet again and again it has been seen to kill prey bigger than itself: it spears the animal’s neck or head, and twists. Wikipedia’s article gives both: a range of prey sizes that ends at 25 g, and this.",
+   "key_sha256": "55c8aece0be47e699e11feb62afd0a532efbfc56d4f548bca31ec67e5bba9259",
+   "note": "\"Repeatedly observed killing […]\" carries \"again and again it has been seen\". The range \"ends at 25 g\" matches \"to 25 g\".",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lanius ludovicianus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives prey as a range of sizes: from insects of 0.001 g to mice or reptiles of 25 g.",
+   "key_sha256": "836d0bad0abc4e879673a0fbce6f7a4a0a3ddbfebf8c76ab206c23f390580b4f",
+   "note": "\"The size of […] ... insects to 25 g ... mice or reptiles\" is stated exactly as the note gives it.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Diet/p2/s4"
+   ]
+  }
+ ]
+}

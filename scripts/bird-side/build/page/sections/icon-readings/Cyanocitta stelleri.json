@@ -1,0 +1,14 @@
+{
+ "bird": "Cyanocitta stelleri",
+ "readings": [
+  {
+   "icon": "lorc/acorn",
+   "word": "Acorns",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "one acorn seen from the side, lying tilted: a smooth pointed nut, a cross-hatched cup on top and a short curved stalk (could also be: a hazelnut or another nut in its cup; acorn is likelier)",
+   "verdict": "fits",
+   "note": "The picture is a clear acorn with pointed nut, hatched cup and stalk.",
+   "round": "icons-701"
+  }
+ ]
+}

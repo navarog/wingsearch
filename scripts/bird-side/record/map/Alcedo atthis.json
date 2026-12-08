@@ -1,0 +1,56 @@
+{
+ "bird": "Alcedo atthis",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Throughout Europe and Asia",
+   "fact": "map1"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "Throughout Europe and Asia",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "breeds",
+   "words": "It breeds in India",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "winters",
+   "words": "North Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MAR",
+   "kind": "breeds",
+   "words": "Morocco and Tunisia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUN",
+   "kind": "breeds",
+   "words": "Morocco and Tunisia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "extending to the Malay Archipelago",
+   "why": "a limit (“extending to”): the book says how far the range reaches",
+   "fact": "nd1"
+  },
+  {
+   "words": "only wanting in the Himalayas",
+   "why": "the book says the bird is wanting there, and the Himalayas are a range of mountains",
+   "fact": "nd2"
+  }
+ ]
+}

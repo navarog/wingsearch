@@ -1,0 +1,26 @@
+{
+ "bird": "Spatula clypeata",
+ "files": {
+  "sections/wikipedia/Northern_shoveler.html": {
+   "url": "https://en.wikipedia.org/wiki/Northern_shoveler",
+   "fetched": "2026-12-06T15:50:30Z",
+   "bytes": 238517,
+   "sha256": "abbf97fbb976d8aca0ccab1ed81dac3a3a1583bcde1ef71b92541398386cc4a7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28106731.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28106731.json",
+   "fetched": "2026-12-05T02:44:19Z",
+   "bytes": 133679,
+   "sha256": "cd274bce847a39fabe0522c824695ad106b7aaea2a88be11d84f50e6657dd865",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28106731.html": {
+   "url": "https://www.wikidata.org/wiki/Q28106731",
+   "fetched": "2026-12-06T15:50:40Z",
+   "bytes": 508660,
+   "sha256": "3ea7489721d45886e84b8f32d9db9a13d913fa1c79d0b83c55de009dab26b374",
+   "licence": "CC0 1.0"
+  }
+ }
+}

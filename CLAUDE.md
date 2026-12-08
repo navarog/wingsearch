@@ -1378,9 +1378,10 @@ and some go on from one look to the next inside an open page (`e2e/open-page.ts`
 where that was measured to be the same look as a load.
 By the same runs' times the slowest of nineteen shards takes a little over 7 minutes of tests and most of the others under 5.
 That was with the part about the bird on twenty birds.
-With 110 the list is a quarter longer,
-and one machine's times laid on both lists make the slowest shard a quarter longer too:
-about 9 minutes of tests,
+The list grows with the birds that have the part: with 110 it was a quarter longer, and with 193 it is a fifth longer again.
+One machine's times laid on the lists make the slowest shard longer by a quarter and then by half on that machine.
+By the most the workflow's machines were measured to take over such tests,
+that is about 11 minutes of tests,
 with three more shards near it (`e2e/README.md` has that reckoning, which no run of the workflow has timed).
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
@@ -1391,7 +1392,7 @@ and before the number of shards is changed.
 `test/slow-browser-tests.test.mjs` holds it to a log the test makes up.
 The shard that holds those files' tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
 On master the `deploy` job runs as soon as the build job and every shard have passed,
-so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 8 to 10 minutes, then the deploy):
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 10 to 12 minutes, then the deploy):
 nothing in the workflow waits for an approval.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).
@@ -3629,11 +3630,11 @@ A bonus card keeps its dialog.
 
 ### The bird side of a bird's page
 
-Some birds' pages end with "The bird" (110 of the 707 on 7 December 2026; `src/assets/data/bird-side/index.json` says which):
+Some birds' pages end with "The bird" (193 of the 707 on 8 December 2026; `src/assets/data/bird-side/index.json` says which):
 the bird itself,
 after everything the card says,
 in ten sections in one order (a lead, size and look, habitat, food, nesting, behaviour, range with a map, conservation, fun facts, its names) and then the sources.
-Some have nine sections, because their sources say nothing for one (18 of the 110).
+Some have nine sections, because their sources say nothing for one (33 of the 193).
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
@@ -3726,8 +3727,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 110 birds it is 4.8 kB,
-  and the first load is 3.3 kB more than it was at twenty birds (1.6 kB gzipped),
+  at 193 birds it is 8.3 kB,
+  and the first load is 3.2 kB more than it was at 110 birds (1.3 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (57 to 120 kB, 9 to 20 kB gzipped) is fetched when its page opens,
@@ -3797,8 +3798,15 @@ The pages come in batches, and nothing here is written for a number of them: a t
   And a press beside an open box that lands on the page's ground closes the box and not the page (`boxOpen()` in `BirdCardDetailComponent`).
   A browser that does not know the popover (Firefox before 125) gets the part without the boxes and their "i"; every source is still named in the list at the end.
   **On a phone the box behind a wingspan can be narrower than a word in it**: the address that Wikidata names as its source, which has no place to break.
-  On two pages the box then scrolls sideways by 2 and 3px (the Red Crossbill's and the Bearded Reedling's, at 390px).
-  That is the pages' own style, so it is not mended on the site: `e2e/bird-side.spec.ts` pins the two boxes by name (`KNOWN_TO_SCROLL`), fails on a third, and fails on a pin whose box no longer scrolls.
+  On some pages the box then scrolls sideways by 2 or 3px (the Red Crossbill's and the Bearded Reedling's first, at 390px).
+  On the Eurasian Wryneck's page the box also holds the address of an archived copy of that source,
+  a word that is longer than a box is wide on any screen:
+  it scrolls sideways by 316px at 390px and by 124px in a window 1280px wide.
+  That is the pages' own style,
+  so it is not mended on the site:
+  `e2e/bird-side.spec.ts` pins each such box by name (`KNOWN_TO_SCROLL`, and `KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW` for the one that scrolls there too),
+  fails on a box that is not pinned,
+  and fails on a pin whose box no longer scrolls.
   **The CDK's overlay itself carries `popover`**, so a test that looks for a box asks for `app-bird-side [popover]`: `closest('[popover]')` is true of every element of a card's page.
 - **A page with the part has three `navigation` landmarks.**
   A passed page ends, before its sources, with its own row of links to eBird, All About Birds and Wikipedia, under the name the species links under the card have.
@@ -3842,7 +3850,9 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and `test_site_maps.py` holds its answer to the build's.
   The measure's floors,
   so many pixels compared for each picture,
-  hold for the five maps of a test together:
+  hold for the maps of a test together,
+  four or five of them,
+  because the maps are dealt evenly over the tests:
   a batch can bring small maps to stand together in a test,
   which then falls under a floor with no pixel wrong and says nothing against a map (`e2e/README.md` has the numbers).
   It tries the measure with a land a shade off its colour, never with a drawn line, and the look at the lines with a stroke as clear as glass.
@@ -3852,16 +3862,16 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 110 birds of 7 December 2026,
+  For all 193 birds of 8 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   15 to 26 kB;
   read to the end,
-  260 to 399 kB,
-  with a book's picture of up to 132 kB.
+  260 to 404 kB,
+  with a book's picture of up to 134 kB.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same number of files as before there were 110: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 193 birds as with 110: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,

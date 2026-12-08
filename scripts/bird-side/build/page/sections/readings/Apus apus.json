@@ -1,0 +1,1366 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Apus apus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No bird spends more of its life flying than the swift. Away from its nest it lives in the air: there it feeds and drinks, and often mates and sleeps.",
+   "key_sha256": "02660a7ecfc50fb7ab05c29f2f25d80186ddb5a784859e15a58ffc5343b16f46",
+   "note": "Matches 'No other bird […]' and 'Except when nesting... they drink, feed […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Behaviour/p4/s3",
+    "wp:Behaviour/p4/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "months",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A swift that is not breeding may fly without a stop for: up to 10 months",
+   "key_sha256": "9dd131e8e058abc01c55b69d2260b05e2ddbfbe2f1a2b9253bc36852f5ae1557",
+   "note": "The source says 'non-breeding individuals […]'. The line keeps 'may' and 'up to'.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fastest level flight: 111.6 km/h",
+   "key_sha256": "4322cdc87fbc64686066502afb6d7942c7a9a0212b4a9ced3265c67cda0eca3a",
+   "note": "'Their maximum horizontal […]': 'fastest level flight' is a fair name for maximum horizontal speed, with the same number and unit.",
+   "rests_on": [
+    "wp:Behaviour/p4/s5"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It never lands on the ground by choice. Down there it could easily come to harm in an accident, or be caught by a hunting animal.",
+   "key_sha256": "ed565e37ace7e29a557a5972ee786e6378e80f82ab35a1ec1405d1e476b46e6b",
+   "note": "'They never settle […]': 'by choice' renders 'voluntarily', and 'caught by a hunting animal' renders 'predation'. 'Easily come to harm' is a close paraphrase of 'vulnerable'.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many people believe a swift cannot take off from flat ground. It can.",
+   "key_sha256": "9055589ff91ae9013d9e80fe2930860a640b4e0ea3451c7135abf25d964567f2",
+   "note": "'Contrary to common […].'",
+   "rests_on": [
+    "wp:Behaviour/p4/s4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 16–17 cm",
+   "key_sha256": "9bc6c0731e8410a9f20b6c0e748ad8a7b57f7e1eb9ae651ab7293d896ac82a2b",
+   "note": "'Common swifts are […] ... long'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 38–40 cm",
+   "key_sha256": "c1596636cb0bf6b37261dcb071958050e464a10731c11d1cb1a4be3f40df2297",
+   "note": "'with a wingspan […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is blackish-brown all over, apart from a little patch on the chin that is white or pale grey. From far away the patch cannot be seen.",
+   "key_sha256": "136b62a629697983aed820db24c89cef87f4300803ca7fd47047368379be33ef",
+   "note": "'entirely blackish-brown […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail is short and forked. Its wings are very long and swept back, in the shape of a boomerang or a crescent.",
+   "key_sha256": "6c861cb5fa79dcfdbf6abb21fcbe29fe3a88b208c98b6444d533f3c6aec17d3f",
+   "note": "'a short forked […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks a bit like a barn swallow or a house martin, only somewhat bigger, yet it does not descend from them. The swifts’ closest relatives are the hummingbirds of the New World and the treeswifts of Southeast Asia.",
+   "key_sha256": "254987f76967779e8a51f35be3fda46ece63a9aee14e6f1d01ad72543e2acfc2",
+   "note": "Rests on 'superficially similar to […]' and 'nearest relatives are […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats insects, which it catches as it flies.",
+   "key_sha256": "be7b2a0f27a65f570b3d3cb3ffa15a3d4043bb146408c917eee283a112a4e991",
+   "note": "The grounds say \"living on the […]\" and \"Insects taken on the wing form the food\"; the line says no more than that.",
+   "rests_on": [
+    "wp:Behaviour/p4/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Swifts feeding over lakes and such places, in reports: up to 2,000 birds",
+   "key_sha256": "4a6812737cb5c06bbe26393c4e95a5f6d6dde1ccff1e2b7386207f1bde1e57d0",
+   "note": "\"Reports of as […]\" carries \"in reports: up to 2,000 birds\" over \"lakes and such places\".",
+   "rests_on": [
+    "wp:Behaviour/p5/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "radius",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "They may gather from this far around: up to 100 km",
+   "key_sha256": "b4a0685f70ad014f557ed90ac03b4da4ca4e78f9dddad5567c61c8a4ef3bf81c",
+   "note": "\"may represent an […]\": the line keeps both the \"may\" and the \"up to\", and the unit and figure match.",
+   "rests_on": [
+    "wp:Behaviour/p5/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is built of things that float in the air, caught as the bird flies and stuck together with its saliva.",
+   "key_sha256": "d9522a72af484d8768f2b25a5a490b1deec7e180446e62017ffe98df7f0468c3",
+   "note": "\"build their nests […]\" is said plainly in the line.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually nests in buildings: most typically under the eaves and inside gables, but also under tiles and in gaps below window sills. Cliffs, crevices, tree holes and even nest boxes serve as well.",
+   "key_sha256": "a00c4e412d368dabb01acc0eac05645125baaf246160ac21ae48b75704d234d5",
+   "note": "\"usually nest in buildings\", \"most typically under […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually flies straight into its nest hole. Leaving, it starts with a free fall.",
+   "key_sha256": "c37be5d034f7855e28bf9bc1ac5fb06b45995c3b654a635fa51d4b50dd1245c2",
+   "note": "\"usually enter their […]\" keeps its \"usually\", and \"take-off […]\" carries the line's free fall on leaving.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the eggs: oval, rough to the touch and dead-white, laid late in May or early in June.",
+   "key_sha256": "3e07ad0124d755b01ece51154547a3bfb359b1f16c923a2fe813f1330fed6bee",
+   "note": "The 1899 book (Saunders) says \"laid late in May or early in June\" and \"oval, rough in texture, and dead-white\"; the year and the kind of source are right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls with a loud scream. There are two pitches, and the female’s is the higher.",
+   "key_sha256": "c623925f94d559abe3d80ee9e8eb1129c43648e3babeafffed59a4f0dff18a30",
+   "note": "\"a loud scream […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the note wild and screeching, and says the swift seems to delight in a storm.",
+   "key_sha256": "c3e4bada9afea184ad1d5823279145e702c4e4608e857d3e2ce338dbe8bfac5f",
+   "note": "The 1899 book says \"The wild, screeching note\" and \"the Swift seems to revel in the storm\"; \"delight in\" is a plain word for \"revel in\", and the hedge \"seems\" is kept.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "party",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Swifts in one “screaming party”: 10–20 birds",
+   "key_sha256": "96884d8258bb7fc808880135d43094fc0b7bf073ea26a3f42b3552953e24b4c5",
+   "note": "\"screaming parties ... when 10–20 […]\": the figure, the span and the name of the figure match the sentence.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "party1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On summer evenings swifts often gather in “screaming parties”: they fly round the place where they nest and call, and swifts on their nests answer them.",
+   "key_sha256": "95890f179a6d35fb92fe34ca0f75d9f9923631e8f3e2c07c09257d6ac9c1160c",
+   "note": "Matches \"They often form […]\". The line leaves out the 10–20 count, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair may stay together for years. Often the two come back to the same nesting place year after year and repair what has worn out during their 40 weeks away on migration.",
+   "key_sha256": "aeb172064567ae3109a73a05be7f01ef460c221f9915c5585cddb15fd5577f2d",
+   "note": "Keeps the hedges \"may couple for […]\", and the figure \"40-week migratory absence\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole. The book says less of the Færoes: there the bird is an occasional visitor. Russia is filled whole, though the book finds the bird there as far as Archangel. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "5a5682a1f168e802246d7216d2d26ca8ee7df54f214e13b6e47d00214611dc9a",
+   "note": "The line describes the legend correctly. Europe and Russia are filled whole, and it says honestly that the book calls the Færoes only \"an occasional visitor\" and reaches Russia only \"as far as Archangel\". The legend's not-drawn list does carry \"as far as Archangel\" and the other places the book names.",
+   "rests_on": [
+    "range7",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its summer home, where it breeds, stretches from Ireland and Portugal in the west as far as Siberia and China in the east.",
+   "key_sha256": "8093733f5e02a2e79073fb7bb2cc1717857b4b69195b78b25dc51a6342d15dcc",
+   "note": "Matches \"summer breeding range […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To the south it breeds as far as Morocco and Algeria in northern Africa, and it is found in Israel, Lebanon, Syria and Turkey. It breeds in all of Europe, north to Finland and Norway, and over most of Russia’s sub-Arctic lands.",
+   "key_sha256": "520a043ca8456d0c77b8e2fb1570b41557bda0adddf2b0163f0d90106dab55f8",
+   "note": "Matches \"breed as far […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The common swift is a migrant. It flies to Africa by a number of routes and ends the journey in the equatorial and sub-equatorial parts of that continent, though not at the Cape.",
+   "key_sha256": "a321f736c7560a8714b6c8059b49040da046cee9a280680739ba4838ba4f8f6f",
+   "note": "Matches \"Common swifts are migratory\" and \"by a variety […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tracking study showed that swifts which breed in Sweden spend the winter in Africa, in the region of the Congo.",
+   "key_sha256": "05a677075c37464f25dc918b48a9b88e0acee9fe10d24115c1abaf6f10977474",
+   "note": "Matches \"a geolocator tracking […]\".",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A swift stays in Africa for between three months and three and a half, and its breeding takes about as long. For the rest of the year it is on its way, flying out or home.",
+   "key_sha256": "3d80d712123345034d068a981858457b0f662c0004a28beb41bd9bcac2f08bdb",
+   "note": "Matches \"three to three […]\".",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it is the light that tells them when to go: the leaving starts on the first day with under 17 hours of it.",
+   "key_sha256": "98b714a47bd8b6f44aa17ef2136e258d8d2f557da3099d4cba02b0381b1bc5d7",
+   "note": "Keeps the hedge \"often determined by […] the figure \"first day of […]\".",
+   "rests_on": [
+    "wp:Migration/p1/s6"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Long ago its nesting places may have been cliffs and tree holes. Almost all the ancient forest of the lands where it nests has been cleared, and the swift has turned to places made by people.",
+   "key_sha256": "283449d92556183455e967ea8952ee5e360e4395f88b9324a22693b03294568a",
+   "note": "Keeps the hedge \"may have comprised […]\" and matches \"almost complete removal […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In medieval Italy people helped swifts to settle in buildings and towers: they left holes in the wall and made special structures under the eaves.",
+   "key_sha256": "a7395c98f0af62451cd3680db9a04a053339f7d7d9d11e9d296533d8993488f7",
+   "note": "Matches \"In medieval Italy […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young swifts were taken to be eaten, but rules said that at least one young bird must stay in the nest.",
+   "key_sha256": "cd41fc02599141171991c33c6aeefef2d375c3566224d90796bd8bc4c5b8b67d",
+   "note": "Matches \"Young birds were […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over its whole life a swift can fly millions of kilometres.",
+   "key_sha256": "7f4d8052bc4df3f130d026810cee2f3495e8e33085f8c79bfbd693a74edca348",
+   "note": "The line keeps the hedge \"can\" of \"Over a lifetime […])\".",
+   "rests_on": [
+    "wp:Behaviour/p4/s5"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young swift in the nest can live through a few days with no food. It lets its body grow cooler and work more slowly, and lies torpid.",
+   "key_sha256": "30a7346b0e5a2f74aaa7fa9a2f0bdf661acc3e2651c38501d9af52575221a66e",
+   "note": "Matches \"survive for a […]\".",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the swift sometimes robs other birds of their homes: martins, house sparrows and even starlings.",
+   "key_sha256": "db912bb53e61801f1ba8b4bf7f8dc50b5b149d7d02246729dedd52cc57b898e3",
+   "note": "Saunders 1899, p. 262: \"it sometimes robs of their dwellings Martins, House-Sparrows, and even Starlings\". The source kind and year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says that “backward young” are abandoned by their parents when the time comes to migrate.",
+   "key_sha256": "80c8f4840f7b00df3cb39ddc3e31f0a2bd28cbe13261044ac66f1c864ebf49cf",
+   "note": "The same 1899 book, p. 262: \"backward young being abandoned by their parents when the time arrives for emigration\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Latin, apus means a swift, and the bird’s scientific name comes from that. The word was made from Ancient Greek for “without” and “foot”.",
+   "key_sha256": "bed5b1e9f6f9471a5ea9d7b8393896ff43288119e60125835835f2a64fd686f3",
+   "note": "Matches \"The word apus […]\" and \"derived from the […]'\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behind it lies an old belief: swifts were taken for a footless kind of swallow.",
+   "key_sha256": "e8faf611eb4153af0f2d44b6bdca17a0188bdaee74ef3b10770877aa4c26c506",
+   "note": "Matches \"thought by the […]\" and \"based on the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does have legs, but very short ones, used mostly for clinging to upright surfaces. Hence its German name, Mauersegler: “wall-glider”.",
+   "key_sha256": "1050ecaa35ee85825e159b204dfa5d9506e71b7c421e244217e1705e82f0a4c0",
+   "note": "Keeps \"primarily\" as \"mostly\" in \"very short legs […]')\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Swift” and says the bird was often called “Screecher” and “Deviling”.",
+   "key_sha256": "13b5abad3206f3dcc0ead147e463d4a97eb0401e148c9fda8152f1aeb8805727",
+   "note": "Saunders 1899, p. 261 has the heading \"THE SWIFT\" and the words \"often called 'Screecher' and 'Deviling'\".",
+   "rests_on": [
+    "H:s",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Common swift”, the revision of 18 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q25377, as it stood on 1 December 2026: its only mass is 3.5 gram, marked “birth weight”. Saunders, 1899, pp. 261–262: the passages of the bird’s account give no weight.",
+   "key_sha256": "cb28f9ed4a38e7cec466bbda43c8da0b106d2a9a07b924800161bd55f7052774",
+   "note": "No sentence, list, caption or box of the article gives a weight. Wikidata's only mass is 'mass: 3.5 gram; marked: ... role: birth weight', and the book's passages (pp. 261–262) give no weight."
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the 1899 book’s two measures, one wing is a little longer than the whole bird.",
+   "key_sha256": "640519729c6f33d76c030a2869b6d4478e85e1bee9c7b8105c4a1068f8b12850",
+   "note": "The book has 'Length (to the tip of the tail) 6·75 in.' and 'wing 6·8 in.', which are 17.1 cm and 17.3 cm. The wing is the longer by a little.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The word is Wikipedia’s.",
+   "key_sha256": "60268e81014203793a1b59e616d6fa636e7d568451872baccd706ffb1aba7276",
+   "note": "The word 'insects' is Wikipedia's ('living on the […]'). The reader judged the beetle picture a stand-in for it.",
+   "rests_on": [
+    "wp:Behaviour/p4/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far as Archangel”, and the map does not draw it: a limit (“as far as”): how far in Russia the book has the bird.",
+   "key_sha256": "0e74306de683356095048accc7c1b6af1a7a671bfb4c1f9fac1f33df24c313b2",
+   "note": "'in Russia as far as Archangel' is a limit of how far the bird goes in Russia, and a limit is not drawn.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Asia it breeds to the north of the Western Himalayas; while on migration it visits the Punjab and has occurred in the Andaman Islands”, and the map does not draw it: a part of a continent, told by a direction from a range of mountains, and the map draws whole areas; the Punjab is named for birds on migration, which the page takes for birds on their way; of the Andaman Islands the book says that the bird “has occurred” there, which the page takes for a straggler.",
+   "key_sha256": "0b61064a7e81d37949f7d0b26d198881d6eead967e5fd8a266a888b7b29df6e5",
+   "note": "The book has 'breeds to the north of the Western Himalayas' (a direction from a range), 'while on migration it visits the Punjab' and 'has occurred in the Andaman Islands'. The note describes each as the book words it.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on migration it visits Madagascar and the extreme south of Africa, and is said to breed in Natal”, and the map does not draw it: Madagascar and the far south of Africa are named for birds on migration, which the page takes for birds on their way, and the far south of Africa is a part of a continent, told by a direction; of Natal the book only passes on what is said (“is said to breed”).",
+   "key_sha256": "6c143877c60cc2edcc0aff4f7dfbceb2741d97b40d994611a23bc6ccaf440596",
+   "note": "The book has 'on migration it visits Madagascar and the extreme south of Africa' and 'is said to breed in Natal'. The note describes these faithfully.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and Russia are filled from a book of 1899, as “Lives”; the lines below say that it breeds in all of Europe and in most of Russia’s sub-Arctic lands. The places marked “Wikipedia” are filled for sentences of the article. Of the African lands where the swifts end their journey, only the two Congos are drawn.",
+   "key_sha256": "0d486df7de3f5865ba7a4b77515eef252cc74ec940e15b6483c5a939db6329b7",
+   "note": "The map lists Europe and Russia under Lives from the 1899 book. The Wikipedia sentences give 'the whole of Europe ... and most of […]' as breeding range. Of Africa's wintering lands, only the Congos are drawn, for 'winter in the […]'.",
+   "rests_on": [
+    "range7",
+    "range4",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Migration/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Throughout Europe our Swift is abundant in summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fc0b0377bb718a7e8ccaa408a9bb33eb15a1afd8f9882908cf76ad39fb0a159c",
+   "note": "'Throughout Europe our Swift is abundant in summer' carries Lives for Europe. But the area holds the Faroe Islands, of which the book says 'To the Færoes the Swift is an occasional visitor', which reads as a straggler.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "762db415fed301bf150328f63507ed565510350a3f463f08c27fc9a65f49daeb",
+   "note": "'it is found ... in Russia as far as Archangel' says the bird is found in Russia. 'As far as Archangel' only limits the extent, and the book likely means only a part of Russia (European Russia), which the rule allows.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Morocco” and “Algeria” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Morocco and Algeria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6ad1c64a33841cfe7423cdfdd3edeea670d7489db03b14b584a49f38c5cef318",
+   "note": "'They breed as […])' names both lands as places where the bird breeds, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” is filled and listed under “Breeds”, for these words of Wikipedia’s: “China”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "28f9878e5493f203c64783c515f95a2ee60284ba5ccc3a3a311b3b5cf77d4f5e",
+   "note": "The sentence says the \"summer breeding range […]\", so China is named as part of the breeding range and \"Breeds\" fits.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Israel”, “Lebanon”, “Syria” and “Turkey” are filled and listed under “Lives”, for these words of Wikipedia’s: “Israel, Lebanon and Syria, the Near East across Turkey”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "65eaa1a22b5e3e07c6e033604bd5783cb04c449d9241e77b0c4ec4398200de73",
+   "note": "The sentence names \"a presence in […]\" without a hedge. \"Lives\" is carried, and the context of breeding would even support more.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Democratic Republic of the Congo” and “Republic of the Congo” are filled and listed under “Winters”, for these words of Wikipedia’s: “the Congo region”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "206632118f5fc3a0a6d2cc69263480ad348a81eac132f67e9da49a659ef0ed45",
+   "note": "\"the Congo region […]\" is a loose region, not a named country. It is unclear whether it means both Congos, only one, or a wider basin that takes in other lands. The finding is also said only of \"swifts breeding in Sweden\".",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A life in flight",
+   "key_sha256": "719511fc7f540f22a32910f809b9ff76e8143b41c56f8c56cdb511c8da739bb4",
+   "note": "\"No other bird […]\" and \"Except when nesting […]\" carry the title \"A life in flight\". The page lines beneath it keep the hedges \"often\" and \"up to ten months\".",
+   "rests_on": [
+    "wp:Behaviour/p4/s3",
+    "wp:Behaviour/p4/s1",
+    "wp:lead/p3/s2",
+    "wp:Behaviour/p4/s5",
+    "wp:lead/p3/s2",
+    "wp:Behaviour/p4/s4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "cdb4c11bce4b09fe0a58edaffcb994dde17f0c944a69019661130c86c91f79b0",
+   "note": "\"Common swifts are […] ... long\": the row name \"Its length\" matches the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "b132630ca7ccf56654d8d5dce09f494b54c5e8bbcea528ab2c1d07ff518edaaa",
+   "note": "\"with a wingspan […]\": \"Its wings, spread\" is a plain word for wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole bird, in an 1899 book",
+   "key_sha256": "e70fa554c949fdda29178e41a9d8f87f96752cf4d781155b7cb778814e7e458c",
+   "note": "\"Length (to the tip of the tail) 6·75 in.\" (17.1 cm) is from Saunders, An Illustrated Manual of British Birds, 1899, so \"The whole bird, in an 1899 book\" is right in kind and year.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One wing, same book",
+   "key_sha256": "31b6a36822f3af8bcca40eafa61afc79b1356c48975d21f800b19f59ede9ed5c",
+   "note": "\"wing 6·8 in.\" (17.3 cm) is from the same 1899 Saunders book, so \"One wing, same book\" names the figure rightly.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "615d064a74186ff3903eda236e592719b1f11c34fe28b9de365347d39cde7f4d",
+   "note": "Under \"Size and look\" stand the length, the wingspan, the colour (\"entirely blackish-brown […]\") and the shape (\"short forked tail ... swept-back wings\"). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "e235742693cda21fafc50cec0e4916a98e866840e4a512fdd759edb851b72e0a",
+   "note": "Wikidata gives \"litter size: 3\", stated in \"The worldwide variation in avian clutch size across species and space\", so \"Eggs in a clutch\" fits the figure.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "4725209563f9149bf11622e05ccb813739571256957664fbf5e3bf90873b44de",
+   "note": "The figure 3 rests on Wikidata's \"litter size: 3\", so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "2ac6fd5fd1ea995fbb416cc245f7e880109c79c8b1656b1582fc63dc6180cf42",
+   "note": "The quotation \"2 in number\" is from Howard Saunders, An Illustrated Manual of British Birds, 1899. That is a book of 1899.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "61c8d90d7800a4fe63f4a9ac0c7f3dc7a503ad5719c0a48303e731e4bd4bce69",
+   "note": "Wikidata's \"egg incubation period: 20 day\" is the number of days the eggs are sat on.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "cc8ede32879590592bb82466065153662391d52ba8af5802f15953de00363ec5",
+   "note": "The 20 days rests on Wikidata's \"egg incubation period: 20 day\".",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "6c49b94aefad20c64101303d395f8e3069272a1edc6041792a136c5c29be8ace",
+   "note": "\"Incubation lasts eighteen days\" is from Saunders' manual of 1899, a book.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "908e0ac6b3287d2f4979bd927851817cb6990617143becc65a585ab3f59dfdb7",
+   "note": "What stands under the title is the call (\"loud scream in […] \"screaming parties\" and the pairing and return to the same site. These are behaviour and voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "voice3",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "label-15",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and people",
+   "key_sha256": "96e640591cc9ffacb22fab496aadd99326f431a0c5832a090c07526f412a6eeb",
+   "note": "Under the title stand the IUCN status \"least concern\", the move to \"man-made sites\" after forest removal, and the medieval Italian rondonare and harvest of young. These are conservation and people.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Behaviour/p1/s2",
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book’s “Throughout Europe” is not drawn for the book: the map’s Europe holds the Færoes, where the book has the bird as an occasional visitor. Europe is filled for a sentence of Wikipedia’s; the British Islands and Ireland, which the book names, lie inside it. Russia is filled whole for the book, which finds the bird there as far as Archangel.",
+   "key_sha256": "41630d556e5e1c2dab5c1c69d235e17a6b6e7d24cf4e50dba922e0f4041fa7c6",
+   "note": "The book's \"found ... in Russia as far as Archangel\" carries Russia as Lives (part of the area is no fault), and Europe is filled for Wikipedia's \"the whole of Europe\". But the grounds do not show which lands the map's Europe holds, so the claims that it holds the Færoes and the British Islands and Ireland cannot be checked.",
+   "rests_on": [
+    "range7",
+    "range4",
+    "voice2",
+    "range3",
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Throughout Europe our Swift is abundant in summer”, and the map does not draw it: the Europe of the map’s set holds the Færoes, and of them the book says that the bird is an occasional visitor, which the page takes for a straggler; the book’s words do not carry the whole area.",
+   "key_sha256": "ab193e6ed873680fb4f2e5e15522f658a4592b8f5c37e92a3ee281434b212e9a",
+   "note": "The book does say \"To the Færoes the Swift is an occasional visitor\". That the map's Europe holds the Færoes is not shown in the grounds.",
+   "rests_on": [
+    "range7",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Russia is filled from a book of 1899, as “Lives”; Europe and the other places marked “Wikipedia” are filled for sentences of the article. The lines below say more of Russia: the bird breeds in most of its sub-Arctic lands. The African lands where the swifts end their journey, named in the second line below, are not drawn.",
+   "key_sha256": "07f3ee95f7de9d5b330396a974d35520a1409ecaa18f386cd57e11f8cdca1c39",
+   "note": "Russia as Lives from the 1899 book and \"most of […]\" are carried. But the second of the page lines listed after the note is \"To the south it breeds as far as Morocco and Algeria…\"; the African end of the journey (\"Equatorial and Sub […]\") stands in the third, so \"named in the second line below\" is unclear.",
+   "rests_on": [
+    "range4",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Breeds”, for these words of Wikipedia’s: “the whole of Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e27d41b19987200085f19c6c1b15f7981e9f4a1e444e7e7ec6d4deee7160b31b",
+   "note": "\"They breed … the whole of […]\" says that the bird breeds in Europe as a whole, without a hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book’s “Throughout Europe” is not drawn for the book, which says less of the Færoes: there the bird is an occasional visitor. Europe is filled for a sentence of Wikipedia’s. Russia is filled whole for the book, which finds the bird there as far as Archangel.",
+   "key_sha256": "7b7b9c739cff86a07fc9fc5111068dc3c1161a30a8f3297f2518710e34fc4c90",
+   "note": "The book says \"To the Færoes the Swift is an occasional visitor\" and \"in Russia as far as Archangel\", and the legend shows Russia filled as Lives from the book and Europe from Wikipedia's \"the whole of Europe\". The book means only part of Russia, which the rule allows, and the line itself names the Archangel limit.",
+   "rests_on": [
+    "range7",
+    "range4",
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Throughout Europe our Swift is abundant in summer”, and the map does not draw it: the book says less than its word “Throughout”: to the Færoes, it says, the bird is an occasional visitor, which the page takes for a straggler; so its words are not taken to fill the whole continent.",
+   "key_sha256": "7f9ba3d66d82530fa852daaf7e74d4b5f11e53a4ad3281ed0256e9678e164d66",
+   "note": "The book gives \"Throughout Europe our Swift is abundant in summer\" beside \"To the Færoes the Swift is an occasional visitor\", and the map lists the first words as not drawn. Reading the visitor as a straggler is put as the page's own reading.",
+   "rests_on": [
+    "range7",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Russia is filled from a book of 1899, as “Lives”; Europe and the other places marked “Wikipedia” are filled for sentences of the article. The lines below say more of Russia: the bird breeds in most of its sub-Arctic lands. The African lands where the swifts end their journey, which the lines below tell of, are not drawn.",
+   "key_sha256": "632b4dc5eb5c90984d382ee5787138bb13c750c2f7f8673b00905bbdc2c6fb42",
+   "note": "The legend fills Russia as Lives from the 1899 book, and the other places from Wikipedia's sentences. Wikipedia's \"most of sub […]\" carries the breeding line, and no African winter land (\"Equatorial and Sub […]\", \"the Congo region\") is filled on the map.",
+   "rests_on": [
+    "range4",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "which",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "The book’s “Throughout Europe” is not drawn for the book, which says less of the Færoes: there the bird is an occasional visitor. Europe is filled for a sentence of Wikipedia’s. Russia is filled whole for the book, which finds the bird there as far as Archangel.",
+   "key_sha256": "513168e720e3862e578625c2c3dbb04fbe804757c92e548989fe96322237dca2",
+   "note": "The book's words \"To the Færoes the Swift is an occasional visitor\" and \"in Russia as far as Archangel\" carry the line. The legend shows Europe as Breeds for Wikipedia's \"the whole of Europe\", and Russia (in Europe and in Asia) as Lives for the book.",
+   "rests_on": [
+    "range7",
+    "range4",
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "Russia is filled from a book of 1899, as “Lives”; Europe and the other places marked “Wikipedia” are filled for sentences of the article. The lines below say more of Russia: the bird breeds in most of its sub-Arctic lands. The African lands where the swifts end their journey, which the lines below tell of, are not drawn.",
+   "key_sha256": "cfa573967dff002e3b0a1eef4c2db02281e70bc6efa2a80157a8d25c6f2ebc4f",
+   "note": "The legend shows Russia as Lives from the 1899 book, and the other places from Wikipedia's sentences. \"most of sub […]\" carries the line on Russia, and the map draws no area for \"Equatorial and Sub […]\" or the Congo region.",
+   "rests_on": [
+    "range4",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "27eb733f4b2f7bf0f71a454edc8ebce9ececbd5f7385c726ed06584dde17f96c",
+   "note": "\"it is found ... in Russia as far as Archangel\" says the bird is found in Russia, and Archangel lies in European Russia. Only the limit \"as far as Archangel\" is excluded by the rule, not the name Russia itself.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "612",
+   "verdict": "doubt",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "887f3b0fa2d908febef7a15b8e0fbde94ebb8c93d21af403911a1e78962e80b5",
+   "note": "\"in Russia as far as Archangel\" stands among European places (the Færoes, Scandinavia, Archangel), and the book treats Asia apart (\"In Asia it breeds to the north of the Western Himalayas\"). It is unclear that its \"Russia\" covers the Asian part of Russia.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "which",
+   "kind": "say",
+   "round": "613",
+   "verdict": "true",
+   "line": "The book’s “Throughout Europe” is not drawn, as the book says less of the Færoes: there the bird is an occasional visitor. For the book’s “in Russia” the part of Russia that lies in Europe is filled whole: the book finds the bird there as far as Archangel, and tells of Asia in a sentence of its own.",
+   "key_sha256": "98f6f7161b453c484ff23d9f6e462a79d32a563ec5101bf6220e3d39156da10c",
+   "note": "The book says \"To the Færoes the Swift is an occasional visitor\", which sets that land apart from \"Throughout Europe\". It also says \"in Russia as far as Archangel\" and treats Asia in its own sentence (\"In Asia it breeds…\"), so the Lives fill on European Russia is carried, though Archangel only marks how far the bird reaches within that area.",
+   "rests_on": [
+    "range7",
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "613",
+   "verdict": "true",
+   "line": "The part of Russia in Europe is filled from a book of 1899, as “Lives”; the places marked “Wikipedia” are filled for sentences of the article. Most of the summer home is not drawn: the lines below have the bird breed in all of Europe, and east as far as Siberia and China. The African lands where the swifts end their journey, which the lines below tell of, are not drawn either.",
+   "key_sha256": "6d4023ea87ca55eebd667ea1ac0e5ed84aa780d9d04c4c1d55c7b2f8dc07799d",
+   "note": "Wikipedia says \"the whole of Europe\" and \"from Portugal and […]\", and swifts end up \"in Equatorial […]\". The map's list draws none of these, and it shows European Russia as Lives from the 1899 book, as the note says.",
+   "rests_on": [
+    "range4",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "which",
+   "kind": "say",
+   "round": "615",
+   "verdict": "true",
+   "line": "The book’s “Throughout Europe” is not drawn, as the book says less of the Færoes: there the bird is an occasional visitor. For “the British Islands” the United Kingdom and Ireland are filled, and for “Scandinavia” Norway and Sweden, each whole, though the book has the bird in Scandinavia only up to 70° N. For the book’s “in Russia” the part of Russia that lies in Europe is filled whole: the book finds the bird there as far as Archangel, and tells of Asia in a sentence of its own.",
+   "key_sha256": "ef86f7c18b16ed635f096ac56baf80774faa5068a1bf40391d09a24917cb22fc",
+   "note": "The book says the Swift is \"an occasional visitor\" to the Færoes, which justifies not drawing \"Throughout Europe\". It has the bird \"in Scandinavia up to 70° N. lat.\" and \"in Russia as far as Archangel\", and gives Asia its own sentence (\"In Asia it breeds to the north of the Western Himalayas\"), so the line's account of what is filled matches the legend.",
+   "rests_on": [
+    "range7",
+    "range4",
+    "voice2",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "615",
+   "verdict": "true",
+   "line": "The book names “up to 70° N. lat.”, and the map does not draw it: a limit (“up to”): how far north in Scandinavia the book has the bird.",
+   "key_sha256": "6845468ed3ee8a313b2418bbfd0a5527072a06a76a06a362615d32ecc89563fb",
+   "note": "\"it is found in Scandinavia up to 70° N. lat.\" is a northern limit within Scandinavia, and the map's list of what is named but not drawn includes \"up to 70° N. lat\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "615",
+   "verdict": "true",
+   "line": "The United Kingdom, Ireland, Norway, Sweden and the part of Russia in Europe are filled from a book of 1899, as “Lives”; the places marked “Wikipedia” are filled for sentences of the article. Much of the summer home is not drawn: the lines below have the bird breed in all of Europe, and east as far as Siberia and China. The African lands where the swifts end their journey, which the lines below tell of, are not drawn either.",
+   "key_sha256": "670d389c5d06afa141f304158b1ecbb1e49f87ac12824e43c9f0078ea2a77ac7",
+   "note": "The legend fills the UK, Ireland, Norway, Sweden and Russia (in Europe) from the 1899 book as Lives. The article says they breed in \"the whole of Europe\" and range \"across to China […]\", and that they end up \"in Equatorial […]\". None of those lands are among the filled areas.",
+   "rests_on": [
+    "voice2",
+    "range4",
+    "range4",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "615",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “an abundant migrant to the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c71c71f6040e34d095606e8d67fda113dfe67006db9d611f1334df1fc3de7e59",
+   "note": "\"an abundant migrant to the British Islands\" says the bird is found throughout the British Islands, a name that takes in the whole of the United Kingdom. The book's name is wider than the area, but it covers all of it, and \"abundant migrant\" carries Lives.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "615",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “an abundant migrant to the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d79218b750d3ba47acb19f5035e3a8691339248d043b207753ec99d8fc4deab6",
+   "note": "\"an abundant migrant to the British Islands\": the British Islands take in the whole of Ireland, and the book says the bird is found there, which carries Lives.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "615",
+   "verdict": "true",
+   "line": "On the map the area “Norway” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is found in Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "41c78096be035b8f2a61fb250a61672e553e25d0fd4160edfe0ce489f3110e91",
+   "note": "\"it is found in Scandinavia\" covers Norway, which carries Lives. The book has the bird only \"up to 70° N. lat.\", so it means only part of Norway; under the rule that is no fault.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "615",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is found in Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1d6d0171124744736726dcf075a6a01a601d41b97a2d35234077900662cd4d36",
+   "note": "\"it is found in Scandinavia\" covers Sweden, which carries Lives. The limit \"up to 70° N. lat.\" does not cut off any of the area named.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "which",
+   "kind": "say",
+   "round": "618",
+   "verdict": "true",
+   "line": "The book’s “Throughout Europe” is not drawn, as the book says less of the Færoes: there the bird is an occasional visitor. For “the British Islands” the United Kingdom and Ireland are filled, and for “Scandinavia” the main part of Norway and Sweden, each whole, though the book has the bird in Scandinavia only up to 70° N. For the book’s “in Russia” the part of Russia that lies in Europe is filled whole: the book finds the bird there as far as Archangel, and tells of Asia in a sentence of its own.",
+   "key_sha256": "a6d4d1f30cfed9d20bfb3cbe7c1b07fb2b9e94deb14a26d96e4c25365c7f8d78",
+   "note": "The book does call the Færoes only an \"occasional visitor\" and has the bird \"in Scandinavia up to 70° N. lat., and in Russia as far as Archangel\". Asia gets its own sentence (\"In Asia it breeds to the north of the Western Himalayas\"), so the line's account of what is and is not drawn matches the grounds and the legend.",
+   "rests_on": [
+    "range7",
+    "range4",
+    "voice2",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "618",
+   "verdict": "true",
+   "line": "The United Kingdom, Ireland, the main part of Norway, Sweden and the part of Russia in Europe are filled from a book of 1899, as “Lives”; the places marked “Wikipedia” are filled for sentences of the article. Much of the summer home is not drawn: the lines below have the bird breed in all of Europe, and east as far as Siberia and China. The African lands where the swifts end their journey, which the lines below tell of, are not drawn either.",
+   "key_sha256": "ac9154210ffaa840c26cc9b18d178d4910972a74250b908220296ff33ddd49a0",
+   "note": "The legend shows the 1899 book's areas under \"Lives\" and the Wikipedia ones for its sentences. The article says \"the whole of Europe\", \"across to China […]\" and \"ending up in […]\", and none of those areas is on the map.",
+   "rests_on": [
+    "voice2",
+    "range4",
+    "range4",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "618",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is found in Scandinavia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9e4375e27bd8bf1d5c43c62d3b0056207c895606c758c63df6e5cccc02ec4395",
+   "note": "\"It is found in Scandinavia\" names a land that holds Norway and says the bird is found there, which fits \"Lives\". The book means only the part up to 70° N, so it does not cover the far north of Norway, but the rule allows that.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Europe is filled whole for the book’s “Throughout Europe”. The Faroe Islands lie inside it, though to them, the book says, the bird is an occasional visitor; so do Scandinavia, where the book has it up to 70° N., and Russia, where it has it as far as Archangel. The book tells of Asia in a sentence of its own, which is not drawn.",
+   "key_sha256": "a4e067a649656f5139546e5cb7680f9d0ffad59c48521b5e4a9f3da687611bb4",
+   "note": "The grounds carry each claim: “To the Færoes the Swift is an occasional visitor”, “in Scandinavia up to 70° N. lat., and in Russia as far as Archangel”, and the Asia sentence stands among the map's “Named in the book, not drawn”. Europe being filled for “Throughout Europe our Swift is abundant in summer” matches the legend.",
+   "rests_on": [
+    "range7",
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "620",
+   "verdict": "false",
+   "line": "Europe is filled from a book of 1899, as “Lives”; the places marked “Wikipedia” are filled for sentences of the article. The Faroe Islands are filled with Europe, though the book calls the bird only an occasional visitor there. East of Europe the summer home is not drawn: the lines below have the bird breed as far as Siberia and China. The African lands where the swifts end their journey, which the lines below tell of, are not drawn either.",
+   "key_sha256": "693f4e1b581265740b0d0339577b506d54388d491556e0d6a58dc7015fc1089e",
+   "note": "The 1899 Lives fill, the Wikipedia fills, “China and Siberia […]” and the undrawn “Equatorial and Sub […]” are all carried by the grounds. But this item's grounds hold only the book's “Throughout Europe…” sentence, and nothing in them says the book calls the bird an occasional visitor to the Faroe Islands.",
+   "rests_on": [
+    "range7",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Throughout Europe our Swift is abundant in summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fc0b0377bb718a7e8ccaa408a9bb33eb15a1afd8f9882908cf76ad39fb0a159c",
+   "note": "The book's words “Throughout Europe our Swift is abundant in summer” name Europe and say the bird is found there, which carries the Lives fill of the whole area. The only ground given is that sentence; the book's separate remark that the Faroes see only an occasional visitor is not among these grounds, so I could not weigh it here.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Apus apus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "Europe is filled from a book of 1899, as “Lives”; the places marked “Wikipedia” are filled for sentences of the article. The Faroe Islands are filled with Europe, though the book calls the bird only an occasional visitor there. East of Europe the summer home is not drawn: the lines below have the bird breed as far as Siberia and China. The African lands where the swifts end their journey, which the lines below tell of, are not drawn either.",
+   "key_sha256": "45a8935e82b32e287a9f7328c778d3316ab09b94cf44c77b25b7687e7ad81038",
+   "note": "The map lists \"Lives: Europe\" from Saunders 1899 (\"Throughout Europe our Swift is abundant in summer\"), and the book says \"To the Færoes the Swift is an occasional visitor\". The map does not draw China/Siberia (\"from Portugal and Ireland ... to China and Siberia\") or the equatorial African wintering lands. The grounds do not themselves show that the Europe area takes in the Faroes, but nothing stands against it.",
+   "rests_on": [
+    "range7",
+    "range4",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Migration/p1/s1"
+   ]
+  }
+ ]
+}

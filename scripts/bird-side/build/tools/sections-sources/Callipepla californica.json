@@ -1,0 +1,26 @@
+{
+ "bird": "Callipepla californica",
+ "files": {
+  "sections/wikipedia/California_quail.html": {
+   "url": "https://en.wikipedia.org/wiki/California_quail",
+   "fetched": "2026-12-06T16:54:17Z",
+   "bytes": 205624,
+   "sha256": "da7367fa712dd0a0efb099f949fdf1969e2cb408cf061ace0a4c3bf06f026500",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q830385.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q830385.json",
+   "fetched": "2026-12-05T02:39:04Z",
+   "bytes": 158823,
+   "sha256": "4b90e0393189451f4d52514afb921c85dbfa696eb5895213bab105c672871bdd",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q830385.html": {
+   "url": "https://www.wikidata.org/wiki/Q830385",
+   "fetched": "2026-12-06T16:54:33Z",
+   "bytes": 570979,
+   "sha256": "479841d7bf2f6e2d4aa943a6844ed404e60e6d92fd1646678f84f6d0a391eae7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

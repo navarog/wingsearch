@@ -1,0 +1,438 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Malurus splendens",
+ "common": "Splendid Fairywren",
+ "card": {
+  "id": 344,
+  "common": "Splendid Fairywren",
+  "set": "oceania",
+  "points": 1.0,
+  "wingspan_cm": 15,
+  "egg_limit": 5.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These birds make dome-shaped nests with a side opening, often in a low bush.",
+  "power": "Lay 1 [egg] on each of your birds with a wingspan less than 30cm, including this one.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 337,
+   "page": "323",
+   "lines": [
+    [
+     337,
+     16
+    ],
+    [
+     337,
+     17
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 337,
+     "page": "323",
+     "text_layer": "Sp. 188. MALURUS SPLENDENS. BanbDED SupeRB WARBLER.",
+     "text": "Sp. 188. MALURUS SPLENDENS. Banded Superb Warbler.",
+     "differences": [
+      {
+       "text_layer": "BanbDED SupeRB WARBLER.",
+       "scan": "Banded Superb Warbler."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Banded Superb Warbler”, Malurus splendens",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n336/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the headings of the same book’s other birds in this build are.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 337,
+   "page": "323",
+   "lines": [
+    [
+     337,
+     21
+    ],
+    [
+     337,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 337,
+     "page": "323",
+     "text_layer": "Djur-jeel-ya of the Aborigines of the lowland, and Jeer-jal of the Aborigines of the mountain districts of Western Australia.",
+     "text": "Djur-jeel-ya of the Aborigines of the lowland, and Jeer-jal of the Aborigines of the mountain districts of Western Australia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n336/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n336/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 337,
+   "page": "323",
+   "lines": [
+    [
+     337,
+     24
+    ],
+    [
+     337,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 337,
+     "page": "323",
+     "text_layer": "The Malurus splendens, which may very justly be cousidered more gorgeous than any other of its race, its whole plumage sparkling with beautiful shining metallic lustre, is an inhabitant of the western coast of Australia, and is, I believe, very generally distributed over the Swan River settlement, where it inhabits scrubby places covered with underwood.",
+     "text": "The Malurus splendens, which may very justly be considered more gorgeous than any other of its race, its whole plumage sparkling with beautiful shining metallic lustre, is an inhabitant of the western coast of Australia, and is, I believe, very generally distributed over the Swan River settlement, where it inhabits scrubby places covered with underwood.",
+     "differences": [
+      {
+       "text_layer": "cousidered",
+       "scan": "considered"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n336/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n336/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 337,
+   "page": "323",
+   "lines": [
+    [
+     337,
+     30
+    ],
+    [
+     337,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 337,
+     "page": "323",
+     "text_layer": "Its song very nearly resembles that of the Tasmanian species, MW. longicaudus.",
+     "text": "Its song very nearly resembles that of the Tasmanian species, M. longicaudus.",
+     "differences": [
+      {
+       "text_layer": "MW. longicaudus",
+       "scan": "M. longicaudus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n336/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n336/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 337,
+   "page": "323",
+   "lines": [
+    [
+     337,
+     31
+    ],
+    [
+     338,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 337,
+     "page": "323",
+     "text_layer": "It breeds in September and the three | following months: the nest is constructed of dried, soft grasses, and lined either with hair, wool, or feathers, is of a dome",
+     "text": "It breeds in September and the three following months: the nest is constructed of dried, soft grasses, and lined either with hair, wool, or feathers, is of a dome-",
+     "differences": [
+      {
+       "text_layer": "three | following",
+       "scan": "three following"
+      },
+      {
+       "text_layer": "of a dome",
+       "scan": "of a dome-"
+      }
+     ]
+    },
+    {
+     "leaf": 338,
+     "page": "324",
+     "text_layer": "shape, the cover of the top resembling the peak of a cap, and is about six or eight inches in height: the eggs are generally four in number, of flesh-white, thickly blotched and freckled with reddish brown, especially at the larger end; eight and a quarter lines long by six and a quarter lines broad.",
+     "text": "shape, the cover of the top resembling the peak of a cap, and is about six or eight inches in height: the eggs are generally four in number, of flesh-white, thickly blotched and freckled with reddish brown, especially at the larger end; eight and a quarter lines long by six and a quarter lines broad.",
+     "differences": [],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n336/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n336/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n337/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 338,
+   "page": "324",
+   "lines": [
+    [
+     338,
+     5
+    ],
+    [
+     338,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 338,
+     "page": "324",
+     "text_layer": "The situation of the nest is much varied, being sometimes built among the hanging clusters of the stmkwood tree, at others among the upright reeds growing just above the water’s edge on the borders of Jakes and the banks of rivers.",
+     "text": "The situation of the nest is much varied, being sometimes built among the hanging clusters of the stinkwood tree, at others among the upright reeds growing just above the water’s edge on the borders of lakes and the banks of rivers.",
+     "differences": [
+      {
+       "text_layer": "stmkwood",
+       "scan": "stinkwood"
+      },
+      {
+       "text_layer": "Jakes",
+       "scan": "lakes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n337/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n337/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 338,
+   "page": "324",
+   "lines": [
+    [
+     338,
+     10
+    ],
+    [
+     338,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 338,
+     "page": "324",
+     "text_layer": "The male in its summer dress has the crown of the head, back, scapularies, and upper tail-coverts deep metallic blue; ear-coverts verditer-blue; throat and all the under surface deep shining violet-blue; lores, crescent-shaped mark across the chest, and back of the neck deep velvet-black; external edges of the wing-feathers green; tail greenish blue, indistinctly barred with a darker tint; bill black; eyes and feet blackish brown.",
+     "text": "The male in its summer dress has the crown of the head, back, scapularies, and upper tail-coverts deep metallic blue; ear-coverts verditer-blue; throat and all the under surface deep shining violet-blue; lores, crescent-shaped mark across the chest, and back of the neck deep velvet-black; external edges of the wing-feathers green; tail greenish blue, indistinctly barred with a darker tint; bill black; eyes and feet blackish brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n337/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n337/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 338,
+   "page": "324",
+   "lines": [
+    [
+     338,
+     18
+    ],
+    [
+     338,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 338,
+     "page": "324",
+     "text_layer": "The female has the bill, lores, and circle round the eyes reddish brown; crown of the head and all the upper surface brown; the external margins of the wing-feathers slightly tinged with green; tail as in the male, but paler, and slightly tipped with white.",
+     "text": "The female has the bill, lores, and circle round the eyes reddish brown; crown of the head and all the upper surface brown; the external margins of the wing-feathers slightly tinged with green; tail as in the male, but paler, and slightly tipped with white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n337/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n337/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat2",
+     "voice1",
+     "size1",
+     "nest1",
+     "size2",
+     "female"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 337,
+   "parts": [
+    "Zool., tom. i. p. 197, pi. 10. fe."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 337,
+   "parts": [
+    [
+     "Malurus splendens, Gould,",
+     "iii. pl. 21."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat2",
+  "voice1",
+  "size1",
+  "nest1",
+  "size2",
+  "female"
+ ]
+}

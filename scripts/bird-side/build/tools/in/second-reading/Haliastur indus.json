@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "1228. Haliastur indus. The Brahminy Kite. (Fig. 79, p. 312.)"
+  },
+  "adult-1": {
+   "same": true,
+   "note": "Dot of i missing in 'Coloration' and 'like'; first letters of 'shaft-line' and 'webs' at the line starts are worn but legible.",
+   "words": "Coloration. Adult. Whole head, neck, and lower parts down to the middle of the abdomen white, each feather with a dark brown shaft-line; primaries black, except the basal portions of the inner webs, which, like the rest of the plumage above and below, are chestnut"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "mid- stands at a line end and toe begins the next line. Raised points in 8·5, 1·5, 1·4.",
+   "words": "Length of female about 19; tail 8·5; wing 15; tarsus 2; mid-toe without claw 1·5; bill from gape 1·4. Males very little less."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Dot of i missing in 'rivers'.",
+   "words": "Throughout India, Ceylon, and Burma, common on the sea-coast, and near rivers, marshes, and large tanks, rare in the drier parts of the country and in hill forest."
+  },
+  "name10-1": {
+   "same": true,
+   "note": "The italic name reads 'gerrenera' in the print, its second letter shaped like the other e's of the word; this scan drops the dots of i elsewhere, so that letter was looked at twice, and it reads as e. No comma after it at the line end.",
+   "words": "This bird does not range further to the westward; eastward it is found in China, Cochin-China, Siam, and the Malay Peninsula; and closely allied forms or subspecies known as H. intermedius and H. gerrenera with the dark stripes very narrow in the first and wanting in the second, are found throughout the Malay Archipelago and Northern Australia."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The Brahminy Kite shows considerable resemblance to the Common Kite in its flight and habits, especially in seizing its food in its claws during a swoop, but it is rarely seen away from water."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "It abounds in Calcutta and many other ports, perching on the rigging of ships and feeding on refuse thrown overboard."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "It also picks small fish off the surface of the water with its claws, and captures frogs or crabs in paddy-fields and marshes."
+  },
+  "food4-1": {
+   "same": true,
+   "words": "At other times it feeds on insects, or robs Crows or Kites."
+  },
+  "food5-1": {
+   "same": true,
+   "note": "King- / fisher is divided at a line end.",
+   "words": "Small birds are seldom assailed by it unless sickly or weak, but Mr. Rainey saw a Brahminy Kite kill and eat a Kingfisher (Alcedo ispida) that had carried off a small fish on which the Kite was in the act of stooping."
+  },
+  "cry1-1": {
+   "same": true,
+   "words": "The cry is Kite-like, a"
+  },
+  "cry2-1": {
+   "same": true,
+   "words": "peculiar squealing sound, uttered on the wing."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "breeding- stands at a line end and season begins the next line. Dots of i missing in 'in', 'laid', 'sometimes'.",
+   "words": "The breeding-season is from December to February to the southward, later in Northern India, and two eggs, or occasionally three, are laid in a stick-nest placed on a tree and sometimes lined with leaves or other material."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Raised points in 2·02 and 1·65.",
+   "words": "The eggs are greyish white, unspotted or scantily speckled or blotched with reddish brown, and measure about 2·02 by 1·65."
+  },
+  "name11-1": {
+   "same": true,
+   "note": "Dots of i missing in 'with' and 'Vishnu'.",
+   "words": "The name of Brahminy Kite is due to the association of this bird with Vishnu."
+  }
+ }
+}

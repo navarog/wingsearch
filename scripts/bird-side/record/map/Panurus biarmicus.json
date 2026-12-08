@@ -8,7 +8,7 @@
    "fact": "map2"
   },
   {
-   "area": "NLD",
+   "area": "su-NLD",
    "kind": "lives",
    "words": "rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland",
    "fact": "map2"
@@ -50,21 +50,27 @@
    "fact": "map1"
   },
   {
-   "area": "ESP",
+   "area": "LUX",
+   "kind": "winters",
+   "words": "Luxembourg in winter",
+   "fact": "map4"
+  },
+  {
+   "area": "su-ESX",
    "kind": "lives",
    "words": "Spain, France",
    "fact": "mapw1",
    "source": "wikipedia"
   },
   {
-   "area": "FRA",
+   "area": "su-FXX",
    "kind": "lives",
    "words": "Spain, France",
    "fact": "mapw1",
    "source": "wikipedia"
   },
   {
-   "area": "DNK",
+   "area": "su-DNK",
    "kind": "breeds",
    "words": "Denmark and Sweden",
    "fact": "mapw2",
@@ -112,8 +118,8 @@
    "fact": "nd5"
   },
   {
-   "words": "visiting Belgium in autumn and Luxembourg in winter",
-   "why": "the book has the bird only visit these two lands, the one in autumn and the other in winter; the map has no colour for a visit",
+   "words": "visiting Belgium in autumn",
+   "why": "the book has the bird visit this land in autumn, and the legend has no word for that season",
    "fact": "nd6"
   }
  ]

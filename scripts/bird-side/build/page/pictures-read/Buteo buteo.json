@@ -1,0 +1,25 @@
+{
+ "bird": "Buteo buteo",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf535",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird of prey standing on rough grassy ground, its wings half lifted and its head turned to look back over its shoulder. It has a hooked bill, a streaked breast and a barred tail, and under one foot it holds what looks like a small furry animal.",
+   "agrees": true,
+   "remark": "The figure is a black-line wood engraving on aged cream paper of a bird of prey on tufted grassy ground: its tail points down to the left and its breast is to the right, while the head is turned back so the hooked bill points left toward the raised near wing, and both wings are lifted and partly opened. The breast is pale with dark streaks, the tail shows dark and light bands, and the foot on the right grips a small furry animal lying on its back with whiskers showing, so every point of the description can be seen. It leaves out that the raised near wing shows its pale underside while the far wing is a dark shape behind the head, that the scaled legs end in long curved talons, and that a patch of fine horizontal hatching shades the background behind the tail and wing.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf535",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 321, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head FALCONIDAE (printed with the AE ligature) and the page number 321, and the figure sits in the upper part of the page directly under that head and above the heading THE COMMON BUZZARD, so the page number and the place are right. I searched all four quarters and read no name, initials, monogram or title on the figure; the only marks are faint show-through of text from the back of the leaf in the upper left and small squiggles of grass and pebbles along the lower edge, none of which forms letters. The author Saunders and the year 1899 cannot be seen on any of these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

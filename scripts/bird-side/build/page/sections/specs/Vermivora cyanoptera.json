@@ -1,0 +1,848 @@
+{
+ "bird": "Vermivora cyanoptera",
+ "slug": "blue-winged-warbler",
+ "name": "Blue-Winged Warbler",
+ "sources": {
+  "wikipedia": "Blue-winged_warbler",
+  "wikidata": "Q25679108"
+ },
+ "why": [
+  "The lead is the bird’s tie to the golden-winged warbler: the article gives that pair a whole section, with the two named hybrids and the one big figure of how alike their genes are. A child can repeat that two kinds of bird are almost one.",
+  "Wikipedia gives the length, the spread wings and the weight in metric, so the body stands on a ruler with its wings, and the two spans of days at the nest on another. The packet names no figure of the 1903 book, so the page has no picture. The map is the 1903 book’s, with Ontario from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Blue wings meet golden wings",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Where the habitats of golden-winged and blue-winged warblers overlap, the two species can breed with each other freely. That makes hybrids of two types, each with a name of its own: Brewster’s warbler and Lawrence’s warbler.",
+      "on": [
+       "wp:Hybridization_with_golden-winged_warbler/p3/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How alike the two species’ genes are",
+       "stat": {
+        "id": "alike",
+        "fig": "99.97",
+        "unit": "%",
+        "as": "99.97% alike",
+        "on": [
+         "wp:Hybridization_with_golden-winged_warbler/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The two are sister species, as molecular studies confirm. They parted about one and a half million years ago.",
+      "on": [
+       "wp:Hybridization_with_golden-winged_warbler/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Mainly they differ in their looks and in the tones of their songs.",
+      "on": [
+       "wp:Hybridization_with_golden-winged_warbler/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "The more common hybrid is Brewster’s warbler. It is gray on top; underneath, a male is whitish and a female yellow. Lawrence’s warbler is rarer.",
+      "on": [
+       "wp:Hybridization_with_golden-winged_warbler/p4/s2",
+       "wp:Hybridization_with_golden-winged_warbler/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11.4–12.7",
+        "unit": "cm",
+        "as": "11.4–12.7 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "quote": "size2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "17–19.5",
+        "unit": "cm",
+        "as": "17–19.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-inches",
+          "say": "Another sentence of the article gives a lower wingspan, in inches alone: around 5.9 inches.",
+          "on": [
+           "wp:Description/p1/s6",
+           "wp:Description/p1/s1"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "8.5",
+        "unit": "g",
+        "as": "8.5 g",
+        "on": [
+         "wp:lead/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male in breeding plumage is bright yellow on the head, the breast and the underparts, with no streaks below. He has a thin black line through the eyes, and his bluish-gray wings carry two white bars.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book has the adult male’s upper parts yellow-olive, turning slaty-blue on the wings and tail.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is duller all over, with less yellow on her crown. Her eye line is much fainter: it looks mostly light and grey, where the male’s is black.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Young birds are olive green; their wings are much like the adults’. Their bill is pinkish, and their wing bars can hardly be seen.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in open, scrubby places.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is mostly found in fields that people have abandoned, where shrubs and trees grow, with tall deciduous trees along the border.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It is generally found on higher ground, in places with a high percentage of grass cover and canopy cover.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "insect larvae"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is insects and spiders.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Mostly it feeds on insects that it finds on plants of various kinds, walnut trees, apple trees and water hemlock among them.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Sometimes an adult hangs upside down while it picks at leaves and probes them, and gathers insect larvae for its young.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–7",
+        "unit": "eggs",
+        "as": "four to seven eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "eggs 4–5",
+         "to": "eggs 4–5"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the females sit on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "10–11",
+         "unit": "days",
+         "as": "10–11 days",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Days until the young fledge",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "8–10",
+         "unit": "days",
+         "as": "8–10 days",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a cup. It sits low in a bush or on the ground.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has the nest on the ground.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book describes the eggs: white, sprinkled with reddish-brown and blackish dots, most of them near the large end. They are laid late in May and early in June.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It sings a string of buzzing notes, and its call is one sharp “chip”.",
+      "on": [
+       "wp:Description/p6/s1",
+       "wp:Description/p6/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sing1",
+      "say": "These warblers speak to one another by singing. One song is for fighting (a descending “bee-buzz”); there are others for nesting and for breeding.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "arr1",
+      "say": "When the breeding season comes, the males reach the place first and wait there for a possible mate. The females usually follow a week later.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "arr1b",
+      "say": "While they wait for mates, the males sing without stopping.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "Once the females have come, there is less singing, and the tune may possibly change until a partner is found.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "nest1",
+       "from": "breeding in most of range",
+       "to": "breeding in most of range"
+      }
+     },
+     {
+      "area": [
+       "MEX",
+       "sub-central-america"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "wintering extralimital in Mexico and Central America",
+       "to": "wintering extralimital in Mexico and Central America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "N. to Massachusetts and Minnesota",
+       "to": "N. to Massachusetts and Minnesota"
+      },
+      "why": "limits (“N. to”): the book says how far north it goes, not that it fills those lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "W. to Kansas, Indian Territory, and Texas",
+       "to": "W. to Kansas, Indian Territory, and Texas"
+      },
+      "why": "limits (“W. to”): the book says how far west it goes, not that it fills those lands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii. “Breeds” is drawn because the book has it breeding in most of its range. Mexico and Central America are filled whole as “Winters”; the places the book names as its northern and western limits are not drawn as places of their own.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-ON",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "southern Ontario"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States (without Alaska and Hawaii), Mexico and Central America are filled from a 1903 book, each land whole; Ontario is filled whole for a sentence of Wikipedia’s. That is more land than the first line below names: it has the bird breed in the east alone, and winter only in the south of Central America.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a migrant. It breeds in the east of North America, in the eastern United States as well as southern Ontario, and spends the winter in the south of Central America.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book has it winter in Mexico and Central America.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The breeding range begins in the west in east-central Nebraska. Northward it reaches southern Ontario, Michigan, Wisconsin and southern Minnesota; eastward, New England.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "This bird is fairly common.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A 1903 book calls it common.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its breeding range is spreading northward. There it is taking over from the golden-winged warbler, a very close relative.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "One example is central New York State: in the 1980s blue-winged warblers increased greatly there, while golden-winged warblers declined.",
+      "on": [
+       "wp:Hybridization_with_golden-winged_warbler/p2/s2",
+       "wp:Hybridization_with_golden-winged_warbler/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Originally the golden-winged warbler bred nearer the Atlantic coast, and the blue-winged evolved in the continent’s interior. In recent years the habitats of both have changed drastically, through spreading towns, the felling of forests and other causes.",
+      "on": [
+       "wp:Hybridization_with_golden-winged_warbler/p1/s2",
+       "wp:Hybridization_with_golden-winged_warbler/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "According to new studies, the two kinds are able to live side by side in the habitat they have chosen.",
+      "on": [
+       "wp:Hybridization_with_golden-winged_warbler/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "One blue-winged warbler has wandered to Ireland. In western Europe the bird is a very rare stray.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Vermivora, its genus name, is built from two Latin pieces: vermis, “worm”, and -vorus, “-eating”.",
+      "on": [
+       "wp:Taxonomy/p1/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Once blue-winged warblers have mated, their song abruptly gets shorter.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, the Swedish naturalist, gave it a scientific name in 1766: Certhia pinus. He went by the “pine-creeper” that two English naturalists had described and drawn: Mark Catesby (1731) and George Edwards (1760).",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "What Edwards’s etching showed, though, was a blue-winged warbler. The name of Linnaeus therefore covered two birds: this one and the pine warbler.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its present name, Vermivora cyanoptera, was proposed as a replacement in 2009 by James L. Reveal and Storrs L. Olson. Other ornithologists have accepted it.",
+      "on": [
+       "wp:Taxonomy/p1/s7",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Bluish-gray wings gave the bird its English name. They stand out against the bright yellow of the male’s body.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "A 1903 book calls it the Blue-winged Yellow Warbler. It names the species pinus and explains that as Latin for a pine-tree.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A male Lawrence’s warbler is yellow underneath and green and yellow on top, with white bars on the wings and a face patterned like a male golden-winged warbler’s.",
+   "on": [
+    "wp:Hybridization_with_golden-winged_warbler/p4/s4"
+   ],
+   "why": "the page ran long; the lead keeps the look of the commoner hybrid and says that this one is rarer"
+  },
+  {
+   "say": "The female hybrid is gray on top and whitish underneath, with two yellow bars on the wings.",
+   "on": [
+    "wp:Hybridization_with_golden-winged_warbler/p4/s5"
+   ],
+   "why": "the page ran long; and the sentence does not name which hybrid’s female it means"
+  },
+  {
+   "say": "A black stripe through the eye and two white bars on the wing.",
+   "on": [
+    "wp:Hybridization_with_golden-winged_warbler/p4/s3"
+   ],
+   "why": "the sentence says “it” and stands between the two hybrids; the page does not guess which bird is meant"
+  },
+  {
+   "say": "The two hybrids arise around the Great Lakes and in New England, where the ranges of the two species meet.",
+   "on": [
+    "wp:Hybridization_with_golden-winged_warbler/p4/s1"
+   ],
+   "why": "the big line of the lead says where the two breed with each other; the page ran long"
+  },
+  {
+   "say": "Of the two, it is generally the golden-winged that is more easily pushed out.",
+   "on": [
+    "wp:Hybridization_with_golden-winged_warbler/p2/s1"
+   ],
+   "why": "Conservation already has the blue-winged taking over and the example of New York State"
+  },
+  {
+   "say": "Because of that trend many assume that the blue-winged somehow makes the golden-winged die out locally.",
+   "on": [
+    "wp:Hybridization_with_golden-winged_warbler/p2/s4"
+   ],
+   "why": "an assumption that the article itself goes on to set against newer studies; the page shows what the studies say"
+  },
+  {
+   "say": "People often compare the two warblers.",
+   "on": [
+    "wp:Hybridization_with_golden-winged_warbler/p1/s1"
+   ],
+   "why": "says nothing a child could repeat"
+  },
+  {
+   "say": "Southward the breeding range goes as far as southern Missouri, eastern Tennessee, northern Alabama, northern Georgia and western South Carolina.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "a list of five more states; the range line keeps the west, the north and the east, and the map fills the United States whole"
+  },
+  {
+   "say": "A 1903 book gives its range as the eastern United States, north to Massachusetts and Minnesota and west to Kansas, Indian Territory and Texas.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the map’s legend shows the book’s words and the line under it says what is not drawn; the page ran long"
+  },
+  {
+   "say": "The young are altricial.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "a hard word that no source in hand explains; the days until they fledge are shown"
+  },
+  {
+   "say": "In 1810 Alexander Wilson, an American ornithologist, described the bird anew as Sylvia solitaria; John Lewin had used that name in 1808 for the rockwarbler, so it could not stand.",
+   "on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page ran long; Its names keeps the first name and the one of today"
+  },
+  {
+   "say": "Edwards himself doubted that his bird and Catesby’s were one species.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the small line on Edwards’s etching tells the outcome"
+  },
+  {
+   "say": "William Swainson, an English zoologist, set up the genus Vermivora in 1827.",
+   "on": [
+    "wp:Taxonomy/p1/s9"
+   ],
+   "why": "a name and a year more; the fun fact tells what the genus name means"
+  },
+  {
+   "say": "No subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s11"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Nine more New World warblers once stood in the genus. Today it holds three: this bird, Bachman’s warbler (believed extinct) and the golden-winged one.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "about the genus more than about this bird; the page ran long"
+  },
+  {
+   "say": "Researchers often presume that its food and its ways of feeding differ with the season and the habitat; it could be counted as a rather generalist species.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "a presumption and a hard word; Food keeps what the bird is said to eat and do"
+  },
+  {
+   "say": "Larvae of Aphis and Corythucha are among those fed to the young.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "two Latin names that the article does not explain"
+  },
+  {
+   "say": "It is small, well-proportioned in the body, with a bill that is heavy and pointed.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the figures say how small; the page ran long"
+  },
+  {
+   "say": "The black eye line makes a male’s head look more pointed than those of other male warblers.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "hard to picture without a picture, and the page has none"
+  },
+  {
+   "say": "A 1903 book gives the eggs two measures, 0.67 × 0.48, and names no unit.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a measure without a unit; the book’s words on the eggs’ colour are shown"
+  },
+  {
+   "say": "A 1903 book calls it migratory.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the first range line says so from the article"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives it three times. Its opening has 11.5 cm; the Description has a span, 11.4–12.7 cm, and further down a shorter span in inches alone. The span in centimetres stands on the face; the opening’s single figure lies inside it and is not shown; the inches are not shown (a page shows metric figures, and the sentence gives no centimetres).",
+  "The spread wings: the Description gives 17–19.5 cm and, further down the same paragraph, a single lower figure in inches alone (around 5.9). The two do not agree. The span in centimetres stands on the face; the figure in inches is shown in the box behind it, as another source, in a line of the page’s own that rests on both sentences. It is left in inches: its sentence gives no centimetres, and the page does not turn it. The card prints 20.",
+  "The weight: 8.5 g stands in the article’s opening; the Description gives a weight in ounces alone, with a hedge. The gram figure is shown.",
+  "The 1903 book’s measures (a length and an extent) stand in a passage that names no unit, so they are no figures and no rows of a ruler: the passage is shown in the box behind the length, as another source, in the book’s own words. The page does not guess a unit.",
+  "The clutch: the article has four to seven eggs, the 1903 book 4–5. Both are shown.",
+  "The nest: the article has it low in a bush or else on the ground, the 1903 book on the ground alone; the article calls it a cup, the card prints “bowl”. All are shown, each as its source’s.",
+  "The winter: the article says the south of Central America, the 1903 book Mexico and Central America. The map is the book’s and fills both; the first range line is the article’s, the small line under it the book’s, and the line under the map says that the map shows more.",
+  "The map, the book: “Eastern U. S.” fills the main part of the United States whole, as “Breeds” for the book’s words on breeding in most of the range. Its limits to the north and the west (Massachusetts, Minnesota, Kansas, Indian Territory, Texas) are not drawn as places of their own; all but the old Indian Territory are states inside the filled land, and no area of the map’s set has that old name.",
+  "The map, Central America: the area of that name in the map’s set holds Mexico too. The fill for the book’s “Mexico and Central America” names both areas, Mexico and Central America, so that the legend lists Mexico by name; a first form named the one area alone, and a second reader could not see from the legend that Mexico was filled.",
+  "The map, the article: Ontario is filled whole as “Breeds” for the opening’s sentence, which names its south (clause “part”). The states that the long sentence of the Distribution names as the edges of the breeding range lie inside the book’s fill and are not named again. Ireland is not filled: one stray bird. Nothing is taken out of Mexico or Central America, since no sentence says the bird is missing there.",
+  "The line under the map’s legend was reworded three times for its second readers: first Mexico could not be seen in the legend (the fill now names it), then the reason for “Breeds” read as the reason for filling the whole country, then the book’s limits were called states, which Indian Territory was not. It now calls them places.",
+  "The status: Wikidata’s least concern is of the Red List’s edition 2021.3. No sentence of the article speaks of this bird’s status. One sentence has another bird of the genus, Bachman’s warbler, as believed extinct; it is named in status_read.",
+  "The look: the Description’s fourth sentence is garbled (its bluish gray has no noun). The line on the male takes the eye line and the two white bars from it, and the colour of the wings from the sentence on the English name.",
+  "The young: one sentence of the Description has the immatures’ wings like the adults’, another gives young birds wing bars that can scarcely be seen. The small line under the female’s says both, each with its hedge. A second reader of the whole page asked whether that line contradicts itself. It was held against its two sentences again and left as it stands: “much like” is not “the same as”, and the line on the two white bars is of the breeding male.",
+  "The place wp:Food_and_feeding/p1/s4 holds two sentences of the article that the pinned text runs together. Nothing on the face rests on it.",
+  "The names: the 1903 book still has the species as pinus, Linnaeus’s name, and calls the bird the Blue-winged Yellow Warbler; the article tells how that name came to stand for two birds and was replaced in 2009. Both are shown under Its names.",
+  "The lead: the tie to the golden-winged warbler is taken as what the bird is known for. “Sister species” is kept as the article’s term; the page does not explain it.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The card’s line on nesting at the edge between forest and fields is the game’s and is not shown; only the nest type is.",
+  "Length: 60 statements and about 1,130 words on the face, above the guide’s aim; the map with its legend and its two lines takes a good part of them. What was cut for length is among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Taxonomy/p2/s2",
+   "why": "said of another bird, Bachman’s warbler, which the sentence has as believed extinct; it states no status of this bird and no year"
+  }
+ ]
+}

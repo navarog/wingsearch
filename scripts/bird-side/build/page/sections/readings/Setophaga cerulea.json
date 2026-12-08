@@ -1,0 +1,964 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s back is deep cerulean blue all over; underneath he is white.",
+   "key_sha256": "11ba4d29dceb8b15f857019b3aab2eff1984b8577b4573fab9852c4116617881",
+   "note": "The line restates \"Adult males are […].\"",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In full dress, says a 1903 book, this bird is “a perfect little beauty”: it admires “the simple contrast of snowy-white with delicate azure-blue”.",
+   "key_sha256": "e9edbbb94c701d5cd1ac6e613ad439eb7a4137dd0227abc79fb97804dd0bb9f5",
+   "note": "Coues' 1903 Key says \"When in full dress this is a perfect little beauty\" and finds \"something peculiarly tasteful and artistic in the simple contrast of snowy-white with delicate azure-blue\", which is fairly called admiring. The source kind and year match the grounds.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts for prey and builds its nest high up, in the canopy of the forest.",
+   "key_sha256": "19cc177b61530c5eb03faa711564297b6b73424ed1aefd0a78b729c6eb19f54e",
+   "note": "The line restates \"It forages for […].\"",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "nest-high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests are often higher than: 30 m",
+   "key_sha256": "0b8853af55b22947bbac0a57c873e785a4cc9f2444b4d38c613cb3de28b4c26b",
+   "note": "The grounds say \"often above heights […]\". The hedge \"often\", the number and the unit are all kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 11 cm",
+   "key_sha256": "c07653534a5bf36f0afb7c6d056c87f867fa86118706015377dd9fb6b51da1fd",
+   "note": "The grounds say \"about 11 cm […]\". The hedge and the figure are kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 20 cm",
+   "key_sha256": "4fbfd31e63f2473a74f9eefede5e75c9fc65cbae22771429a749c754bc52098b",
+   "note": "The grounds say \"having a wingspan […]\", which is the wingspan and not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 8–10 g",
+   "key_sha256": "f4a1182b19b974a17fbde1c8f2ef27d7c9e7a645f5fad276ffda3a26c4510fd4",
+   "note": "The grounds say \"weighing 8–10 g\"; the span and the unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female or a young bird is bluish-green on top and yellow underneath, unstreaked, with a pale line above the eye.",
+   "key_sha256": "3a819d911bdf3015cd50550a206743749496084c292c5531e9c7f89e67aff290",
+   "note": "The line restates \"Females and immature […].\"",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Old or young, male or female, every fledged bird has white spots in the tail and two bold white wing-bars.",
+   "key_sha256": "90ed91287b60e1d3f3c996f7584dd333aa920fc714d2f4fd3787a66a3f587b85",
+   "note": "The line restates \"All fledged individuals […].\"",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its favourite summer home is forest of deciduous hardwood trees: mature, large, and not broken up into pieces.",
+   "key_sha256": "26863f01cd113185c1ecea87cb178a22489b230599c79b9f0a69a27de7ac52c6",
+   "note": "\"Favourite summer home\" renders \"preferred summer habitat\", and the forest is \"large, unfragmented mature […]\" as in the grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forest that a population generally needs: more than: 700 ha",
+   "key_sha256": "7403c3ac56ec7dfad0ad7330f57ae0b767333515b5b185c04b3bb7040ef32d22",
+   "note": "\"Generally, a forested […]\": the line keeps the hedge \"generally\", the figure and the unit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Altitude, in the range where it does not breed: 500–2,000 m",
+   "key_sha256": "540b72b4077fba39e81286933da8443cfe9c686c79c8936c53c764350f2c8313",
+   "note": "\"altitudes of 500 […]\": the span, the unit and the range where it does not breed all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an insect-eater. Its preferred prey is the larvae of butterflies and moths; it adds winged insects to them.",
+   "key_sha256": "c2b094ff5ebf8661c8fac8dc0dcd4091119c4b005c98d657a2b7616349380a33",
+   "note": "\"insectivorous\" and \"Its preferred prey […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small, soft-bodied insects are what it picks off twigs and leaves, hopping from one branch to the next.",
+   "key_sha256": "f582fdda920dddbb38e38e176061d32fe39b978da878171306b9fd07bcd8ced6",
+   "note": "\"It hops from […]\" says what the line says.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the canopy, males tend to feed somewhat higher than the females; on average the gap is about 2 m.",
+   "key_sha256": "5c05092319564a31c61a5985c59a9c4ff9dc7c72cb4f5f5ae56fb6c2bbd86658",
+   "note": "\"males tend to […]\" and \"The difference in […]\": the hedges \"tend\", \"somewhat\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "a60c77d4d590e13e261dea1044c3ec02fcbb1bd637552a5cd16dd2e103cc7d17",
+   "note": "\"The female lays […]\" matches the figure 3–5 eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 12 days",
+   "key_sha256": "6cb1ad0dad3286a36a2a46b4d114670d0eec4e37ab648331c7f2c5a41d05dcf9",
+   "note": "\"incubation lasts for […]\" matches \"about 12 days\"; the hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female pick the place together and both build the nest. It usually sits on a horizontal branch, high in the canopy, and is usually shaded by plants.",
+   "key_sha256": "d309ae2618ed58ceedf88033ff83a0b24499af32e1b9ce83e859619714fcd2bc",
+   "note": "\"Both males and […]\" and \"usually located on […]\": both \"usually\" hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lichens, grasses and tree bark go into it, woven together with spider thread and the silk of caterpillars.",
+   "key_sha256": "abb5737be9481879e46fa462a5322a771a9829a7fa2bbf29b00f3ca4863dc584",
+   "note": "\"made from tree […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the nest small and neat, and well cupped. Its eggs, the book says, are creamy-white or faintly greenish, with heavy reddish-brown blotches, above all at the larger end.",
+   "key_sha256": "af900656595b1c53d35396f6fd6ff26f5547c6d284ba04f1b5cc97fbf7b04232",
+   "note": "The ground is Coues, Key to North American Birds, 1903, a book of that year. Its words \"Nest small and neat, well cupped\" and \"creamy-white or with a faint greenish tinge, heavily blotched with reddish-brown, especially about the larger end\" carry the line.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male often carries food to his mate and to the young. Brooding the nest is the female’s job alone.",
+   "key_sha256": "38667b7686a5157cecb783fdbab16048f2db0b94301565db18aeaef8235d5465",
+   "note": "\"Only the female […]\" carries both sentences. \"Frequently\" is rendered fairly as \"often\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s song stakes out his territory and is meant to bring in a possible mate.",
+   "key_sha256": "fbd43aa98f04611a3bfd463b6d66794c818bb1f2107f60659385c5f2333fa65a",
+   "note": "\"Males use their […]\" says what the line says, in plainer words.",
+   "rests_on": [
+    "wp:Description/p5/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can also copy what other birds sing, alongside its usual song.",
+   "key_sha256": "47d1a37a3a96e0830a216ddcf789cf6e4717d7c9cb3e166140d9eb9193f33b01",
+   "note": "\"Capable of imitating […]\" is kept as \"can also copy\" with no strengthening.",
+   "rests_on": [
+    "wp:Description/p5/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "terr1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird in the breeding season is very aggressive to any other of its own sex.",
+   "key_sha256": "1561b91fc8f0b08bd97bd026c0a86ae9c32d8aeb3eedae18f64530c3c63b6c90",
+   "note": "\"Very aggressive towards […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "arrive",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males turn up on the breeding grounds first, about one or two weeks ahead of the females.",
+   "key_sha256": "f218fc17935415290f8a5a58aee3fde739bdab846cfd40cbad4f44160e788b59",
+   "note": "\"About one to […]\" keeps the hedge \"about\" and the span.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii. Mexico, Central America and South America are filled whole as “Winters”, though the book says “much of S. America”. Cuba is filled too, though the book calls the bird rare there. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "6db0e285a6ce8c1c97b84b4eb8f75402045498e1fdb531388e0e7b82abadca30",
+   "note": "The legend and map grounds show United States (main part) as Lives, and Mexico, Central America and South America as Winters. They show Cuba as Lives and a \"Named in the book, not drawn\" list; the line states these fills and their gaps from the book's words (\"much of S. America\", \"rare in Cuba\") accurately.",
+   "rests_on": [
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates over long distances. Its breeding forests are hardwood forests in the east of North America; it winters in South America, on the Andes’ eastern slope.",
+   "key_sha256": "40bf4c23eae61dcc2ed3676078786cdf264944f34c1b2c0dae0a293cb643a4ff",
+   "note": "\"Long-distance migrant […]\" is carried. Leaving out the preference for subtropical forests is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range runs from the south of Tennessee up to the south of Ontario. The Atlantic Ocean bounds it in the east, the Great Plains in the west.",
+   "key_sha256": "29d5fdfda2599d30f0e775fd0de36fc5f56e937a9d37c4d489183964697f75be",
+   "note": "\"Extends from southern […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season its range takes in a wide stretch of the north of South America and reaches south along the Andes. It is often found all through Colombia and Venezuela, in the north; individual birds have been found southward as far as Bolivia.",
+   "key_sha256": "267f11595905f2d62da8e5fb1375602d407810a6dbe43829eb3295753a264890",
+   "note": "\"Broad area of […]\" is carried, as is \"Individuals have been […]\" keeps its \"often\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring it travels overland through Central America and crosses water only at the Gulf of Mexico, by the Yucatán Peninsula. In autumn it may fly over the Caribbean Sea, from Florida by way of Cuba to the mainland of South America.",
+   "key_sha256": "799affde103a7177a294a2d787dd730d8cda1553fa9983efcad79dde03ba8d20",
+   "note": "\"Overland route through […]\" matches the spring part. \"May overfly the […]\" keeps its hedge \"may\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "mig-km",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far it migrates between its two ranges: over 5,000 km",
+   "key_sha256": "a514606f19cecfe7a12ab993107e49459b55e9743dda3a0dbb5467494023bfa0",
+   "note": "The source says \"migrates distances of […]\". The line keeps the figure, the unit and the hedge \"over\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "mig-days",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days a migration takes: 40–70 days",
+   "key_sha256": "92c672f5de4b87128b7b8b6ffdb313648f156eb624dc2ca43c4daae6063a21a5",
+   "note": "The source says \"Migration takes from […]\". The line has the same span and unit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers have been falling fast, though the fall has slowed in recent years.",
+   "key_sha256": "d2924f5c65de534ab89dc2e833edb353f9cde3593a368a0d8895cc438afbc361",
+   "note": "The source says \"under rapid decline […]\". The line restates this plainly.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2006 there were fewer than one-fifth as many as 40 years earlier, and no other warbler in the USA is declining faster.",
+   "key_sha256": "bca960973cc63ed17cbc9c5c44191f0d71b593ef2c12b219fbf8dc1dbb93886d",
+   "note": "The source says \"declining faster than […]\" and \"population in 2006 […]\". The line matches both.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of the many threats: in the northern Andes, the habitat where it winters is shrinking quickly.",
+   "key_sha256": "f405817a5634c3a8e6dad31be94ababac411060598f5fe8fb0c42153dc48eded",
+   "note": "The source says \"Among the many […]\". The line matches.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the mature forest it needs, it depends on plantations of shade coffee. Many of these are being changed to sun coffee, which yields more, or to other crops.",
+   "key_sha256": "4acd3a6e9a45103153684db918aa98c9671de27e0d2d89b6be6a30ec40909ffa",
+   "note": "The source says \"depend on shade […]\". Leaving out the price pressure is not a fault.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4",
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A reserve that bears its name, Cerulean Warbler Bird Reserve, was created in 2008. No protected area had been made for a neotropical migrant before it.",
+   "key_sha256": "b6f20ecac6ae621ad4696ca023816277b6384157387ace6ee2651eb9967de278",
+   "note": "The source says \"In 2008, the […]\". \"No protected area had been made ... before it\" says the same as \"first\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been seen to build nests in two storeys: a new nest laid right on top of one that was already there.",
+   "key_sha256": "50c701b5d19bc89ecdad0d59079e5a21f87e3574568da6daed928825ec463d13",
+   "note": "The source says \"have been observed […]\". The line keeps the hedge \"been seen\".",
+   "rests_on": [
+    "wp:Breeding/p5/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each time a nesting female goes off the nest, she gives a chip call. In answer the male comes back to the nest and stands guard on a perch close by.",
+   "key_sha256": "4320f8b4bd0e6795ee78d067ffaf1535e1053e4a13694a12baa23ba985800f8f",
+   "note": "The source says \"the female vocalizes […]\" and \"In response, the […]\". \"Each time\" matches \"whenever\".",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A quarrel is typically fought with song, which marks a territory, but also with the body: in some attacks the birds may fall from a height of 20 m.",
+   "key_sha256": "1e03399a8152e0b11a500cd0027b75f52820e6bec7752bddf2ca0ff244dfbcee",
+   "note": "The source says \"Typical conflict comprises […]\". The line keeps \"typically\" and \"may\", and the figure and unit are the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alexander Wilson, an ornithologist, described it in 1810 under the name Sylvia cerulea.",
+   "key_sha256": "e19aa25d3ebc5d6a8034fe93ae3fa268b0d7a6c78dc3be88f4e5e5c4f4db1b0c",
+   "note": "The line matches \"described in 1810 […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word cerulea is taken from caeruleus, a Latin word for blue or azure.",
+   "key_sha256": "d16543a4e521fa999cf77f35319804e1f2bbc126bede4ceed676b898b7276d39",
+   "note": "The line matches \"derived from caeruleus […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female was at first taken for a species of her own: Wilson named her Sylvia rara in 1811. The two were merged in 1838 by Charles Lucien Bonaparte, a biologist.",
+   "key_sha256": "d78d30be23c3364a093ac32ab3ae1b921a2e5f4270aa68ed3d3bdd22635b0986",
+   "note": "The grounds carry both parts: \"In 1811, Wilson […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists the bird under the name rara, which it explains as the Latin rarus, rare. It gives two English names: Cerulean Warbler and Azure Warbler.",
+   "key_sha256": "96ba55e43d87766527d5bd8d0a629b9d2b2196cc1bd75e6e7c1a24033febe3dd",
+   "note": "Coues' Key (1903) prints \"D. ra'ra. (Lat. rarus, rare.) Cerulean Warbler. Azure Warbler.\" The book kind, the year and both English names match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between 1897 and 1903 the accepted name was Dendroica rara, after the old name of the female. In 1903 that change was found to be invalid, and Dendroica cerulea came back.",
+   "key_sha256": "0eb92f0ec0f4af00586962ecd918b29f4b396fb44f7906eecae0017f1dcba081",
+   "note": "The grounds give \"Between 1897 and 1903 … Sylvia rara, an […]\" and \"in 1903 … the change was […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both are Wikipedia’s words.",
+   "key_sha256": "aa499b90001316dde28c4324b1bf845b4d82a58299e247877c922c5405f22f06",
+   "note": "The reader judged the scarab picture a \"stand-in\" for \"insects\". Both words come from the sentence \"feeds on insect […]\" (\"insectivorous\").",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to the bordering British Provinces, rarely N. to New England, and apparently not common anywhere E. of the Alleghanies”, and the map does not draw it: limits to the north (“to”, “N. to”) and a direction from a range of mountains (“E. of”): the book says how far the bird goes and where it is not common, not that it fills those lands.",
+   "key_sha256": "5968b7a13f5946f571ed830c2c751de16bbd6a37e50ab07a4375db410bc8339c",
+   "note": "\"to the bordering British Provinces\" and \"rarely N. to New England\" are limits, and \"not common anywhere E. of the Alleghanies\" is a direction from a range of mountains. The note describes them rightly.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. ordinarily to the Plains, sometimes to the Rocky Mts. in the latitude of Colorado”, and the map does not draw it: limits (“W. … to”): the book says how far west the bird goes; the Plains and the Rocky Mts. are no areas of the map’s set, and Colorado is named only for its latitude.",
+   "key_sha256": "4f8f88c25881a6ba6ba11b2744694153a35da874ba4e310d41dde00dd3d52d6c",
+   "note": "\"W. ordinarily to the Plains, sometimes to the Rocky Mts. in the latitude of Colorado\" is a western limit, and Colorado is named only for its latitude, as the note says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Mississippi Valley at large”, and the map does not draw it: the valley of a river, not the state that has the river’s name.",
+   "key_sha256": "e9e947d93a600dd79ecc1d555344d4c231e257a40f5cf67041cd199e7921e3ca",
+   "note": "\"Mississippi Valley at large\" names a river valley, not the state, so leaving it undrawn is rightly explained.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii), Mexico, Central America, South America and Cuba are filled from a book of 1903, each land whole. Ontario is filled whole for a sentence of Wikipedia’s. The lines below name less land: a breeding range between the Great Plains and the Atlantic Ocean, from Tennessee’s south to Ontario’s, and a winter range in the north of South America and along the Andes. They name Central America and Cuba only as places on the bird’s way.",
+   "key_sha256": "fc833b17f593db9cf0446dd25980ca36628ac5bbe293177bc023d7903ecc9183",
+   "note": "The map lists \"Lives: United States (main part), Cuba. Breeds: Ontario. Winters: Mexico, Central America, South America\", drawn from the book's \"Eastern U. S.\", \"in winter S. through Mexico, Central America, and much of S. America\" and \"rare in Cuba\", and from the Wikipedia breeding sentence for Ontario. The lines below do name narrower ranges, and they name Central America and Cuba only on the migration routes.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3ceceaa9d324dd232371a47750a39d61c82b0af9c2ce47e40ca4673aebd8a487",
+   "note": "The book gives the range as \"Eastern U. S.\", so the bird is found in the main part of the United States. The book means only its eastern part, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter S. through Mexico, Central America, and much of S. America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "839bb7a41dec222ddc00e7928c0c736786fd21824d72bbb61667ac612725af59",
+   "note": "\"in winter S. through Mexico\" names Mexico and says the bird spends the winter there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Winters”, for these words of the book: “in winter S. through Mexico, Central America, and much of S. America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9e8be3a69d2010290e55d7453fb989300092b008291c6a1ffe08086d80b6cfa3",
+   "note": "\"in winter S. through Mexico, Central America\" names Central America as a winter place. Mexico, which the subregion holds, is named in the same words, so every land under the area is covered.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Winters”, for these words of the book: “in winter S. through Mexico, Central America, and much of S. America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7bde7e5af7f8f1ad2e76af005bfc418a50200f97af281cb8906214e7aabd0c20",
+   "note": "\"in winter ... much of S. America\" names South America as a winter place. \"much of\" means only a part of the continent, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rare in Cuba”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c7df8ab2ff86b3b155fda28cf4731819edf2251ca8f4e9c9a88fd429c384557c",
+   "note": "\"rare in Cuba\" says the bird is found there, though rarely, which fits \"Lives\". The book does not call it a straggler, and it gives no season.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Ontario”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "764fd062ccfe8217a2eea84fb15450663d9cca4d48f8511571c8b2facb490f8b",
+   "note": "\"The breeding range […]\" names Ontario as an end of the breeding range, which is the clause of the rule cited.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3ac6045dce17b1f1e6fd80ae24cfa186ff1c27f8948f9e8ae9aeb95d04981df6",
+   "note": "The sentence states only \"rated as near […] ... IUCN Red List\" and gives no year.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b2d97363e26279150c709ee4e819738ba58be233d4e2b88749f8eec013ebb344",
+   "note": "The sentence states only \"currently rated a […] IUCN and gives no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "797a8611129a95cb4d23d23e158b290e14d5357f72278236f36af297a49eb673",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which gives the nest \"20–50 feet from the ground\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A little beauty in blue and white",
+   "key_sha256": "d12ffefeb0b6e5204f7c0f886a273772d81cb01acaa1aa297c579b024b0ccaaa",
+   "note": "The book's \"a perfect little beauty\" with \"snowy-white with delicate azure-blue\", and Wikipedia's \"cerulean blue over […]\", carry the title.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "look2",
+    "wp:lead/p3/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "f07a67c658c624fc0cc0d5d82f4b2eb72d3d1472e09dccc296d147bcf5c3d911",
+   "note": "The ground says \"about 11 cm […]\", so \"Its length\" names the figure rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "8ceaa221e95ee42509b979f8d4d787991a5954515fe8e7ecb7000bfdcfd90370",
+   "note": "The ground says \"having a wingspan […]\", so \"Its wings, spread\" is the wingspan and not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "542e14e094c72bc34b9b9aafec980f4b55012709e7fa4dc3edf8f5124e64a9f2",
+   "note": "Under the title stand length, wingspan and weight (\"about 11 cm\", \"20 cm\", \"8–10 g\") and plumage (\"bluish-green upperparts\", \"white wing-bars\"). That is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s3",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "81e85d99af6f86fb8e3e3919c46be8767ebcb23382c098521b7178dbe3cbf365",
+   "note": "The quotation is cited as \"Elliott Coues, Key to North American Birds, vol. 1, 1903\", so it is a book and its year is 1903.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "3a5021ba4b46130c81cfad12c773bd1643630a530e463b387c66226bc87f9907",
+   "note": "Wikidata gives \"mass: 1.49 gram\" with the role \"birth weight\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "d77b31bbf809749b76f6902daf8e7312ddeedbaca3fa23f1217999a53c6dd5cd",
+   "note": "The figure comes from \"Wikidata’s item of the bird (Q25066647)\", so \"Wikidata’s figure\" is right.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song, in Wikipedia’s words",
+   "key_sha256": "db1052e0f96a24ced1b86e65d6456e6fa12f1ce4553506159c611c198bbcbbb8",
+   "note": "Wikipedia's sentence reads \"Their song is […]\", and the page quotes those words.",
+   "rests_on": [
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "3605d7c83d297815d0cdb874ade1213b7ab509a0f5f5be46cf759c503ab920ea",
+   "note": "Under the title stand the song, songs used \"to attract potential […]\", imitation, aggression \"towards others of […]\" and males arriving earlier. All of these are behaviour and voice.",
+   "rests_on": [
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s3",
+    "wp:Description/p5/s4",
+    "wp:Breeding/p1/s3",
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga cerulea",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Range and migration",
+   "key_sha256": "6ee38e3e48fe9dcaa884704b48648ee754f7fe43ec09dc1accd0d8c3c4f2f5aa",
+   "note": "Under the title stand breeding and winter ranges (\"breeding range extends […]\", \"in winter S. through Mexico\") and migration (\"long-distance migrant\", \"over 5,000 km\", \"40–70 days\"). The title claims no more than that.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "habitat1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  }
+ ]
+}

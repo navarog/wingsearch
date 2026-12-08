@@ -1,0 +1,425 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Certhia americana",
+ "common": "Brown Creeper",
+ "card": {
+  "id": 580,
+  "common": "Brown Creeper",
+  "set": "promoUS",
+  "points": 1.0,
+  "wingspan_cm": 19,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Brown creepers defend territory during summer but join mixed-species feeding flocks in winter.",
+  "power": "Play an additional bird in your [forest]. Pay its normal food and egg cost. If it has a “When Activated” (brown) power, you may activate it.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 336,
+   "page": "280",
+   "lines": [
+    [
+     336,
+     1
+    ],
+    [
+     336,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "280",
+     "text_layer": "C. familia'ris americana. (Lat. familiaris, from familia, family; domestic, home-like. Fig. 140.) Brown Creeper.",
+     "text": "C. familia'ris americana. (Lat. familiaris, from familia, family; domestic, home-like. Fig. 140.) Brown Creeper.",
+     "differences": []
+    }
+   ],
+   "level": "form, as a species heading",
+   "speaks_of": "C. familiaris americana, “Brown Creeper”: the card's bird, which the book counts as a form of C. familiaris",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n333/mode/1up",
+   "of": "of the form americana",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "familia'ris",
+        "picture_has": "familia′ris",
+        "class": "accent"
+       }
+      ],
+      "note": "Only the form of the stress mark differs: the print has a slanting stress stroke (like a prime or an acute set after the a), the words give a straight upright apostrophe. The mark is in the right place and nothing is left out. All letters, points and figures agree; BROWN CREEPER is in capitals and small capitals.",
+      "words": "C. familia'ris americana. (Lat. familiaris, from familia, family; domestic, home-like. Fig. 140.) Brown Creeper.",
+      "then": "kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sub",
+   "volume": "coues1903-1",
+   "leaf": 335,
+   "page": "279",
+   "lines": [
+    [
+     335,
+     4
+    ],
+    [
+     335,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "279",
+     "text_layer": "Subfamily CERTHIIN>E: Typical Creepers.",
+     "text": "Subfamily CERTHIINÆ: Typical Creepers.",
+     "differences": [
+      {
+       "text_layer": "CERTHIIN>E",
+       "scan": "CERTHIINÆ"
+      }
+     ]
+    }
+   ],
+   "level": "subfamily",
+   "speaks_of": "the subfamily Certhiinæ, “Typical Creepers”: the group the book puts this bird in",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n332/mode/1up",
+   "of": "of the subfamily Certhiinæ (the book’s “Typical Creepers”), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 336,
+   "page": "280",
+   "lines": [
+    [
+     336,
+     10
+    ],
+    [
+     336,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "280",
+     "text_layer": "Length of (J 5.25-5.75; extent 7.50-8.00",
+     "text": "Length of ♂ 5.25–5.75; extent 7.50–8.00",
+     "differences": [
+      {
+       "text_layer": "(J",
+       "scan": "♂"
+      },
+      {
+       "text_layer": "5.25-5.75",
+       "scan": "5.25–5.75"
+      },
+      {
+       "text_layer": "7.50-8.00",
+       "scan": "7.50–8.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n333/mode/1up"
+   ],
+   "of": "of the form americana",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 300 %, the stroke between “7.50” and “8.00” has the height and the weight of the one in “5.25–5.75” on the same line and is a little shorter, the line being set tight; it is set as the dash between two figures, as every range of figures of this book is set here",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "7.50–8.00",
+        "picture_has": "7.50-8.00",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. The dash between 7.50 and 8.00 looks shorter than the dash in 5.25–5.75 on the same line and reads like a hyphen rather than an en dash; the line is set tight and I cannot decide it from the picture. Figures, baseline decimal points, the male sign and the semicolon agree.",
+      "words": "Length of ♂ 5.25–5.75; extent 7.50–8.00",
+      "then": "kept: enlarged to 300 %, the stroke between “7.50” and “8.00” has the height and the weight of the one in “5.25–5.75” on the same line and is a little shorter, the line being set tight; it is set as the dash between two figures, as every range of figures of this book is set here"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 336,
+   "page": "280",
+   "lines": [
+    [
+     336,
+     12
+    ],
+    [
+     336,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "280",
+     "text_layer": "Eggs 5-9, 0.60 X 0.45; white speckled with reddish-brown, especially about the large end.",
+     "text": "Eggs 5–9, 0.60 × 0.45; white speckled with reddish-brown, especially about the large end.",
+     "differences": [
+      {
+       "text_layer": "0.60 X 0.45",
+       "scan": "0.60 × 0.45"
+      },
+      {
+       "text_layer": "5-9",
+       "scan": "5–9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n333/mode/1up"
+   ],
+   "of": "of the form americana",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 336,
+   "page": "280",
+   "lines": [
+    [
+     336,
+     13
+    ],
+    [
+     336,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "280",
+     "text_layer": "Eastern N. Am., in woodland; migratory to some extent, as it breeds chiefly from northerly or mountainous parts of the U. S. northward, and winters chiefly further S.; abundant, generally seen winding spirally up the trunks and larger branches of trees.",
+     "text": "Eastern N. Am., in woodland; migratory to some extent, as it breeds chiefly from northerly or mountainous parts of the U. S. northward, and winters chiefly further S.; abundant, generally seen winding spirally up the trunks and larger branches of trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n333/mode/1up"
+   ],
+   "of": "of the form americana",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bark",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 335,
+   "page": "279",
+   "lines": [
+    [
+     335,
+     24
+    ],
+    [
+     335,
+     29
+    ]
+   ],
+   "heading": "sub",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "279",
+     "text_layer": "Restless, active, little forest birds that make a living by picking bugs out of cracks in bark. In scrambling about they use the tail as Woodpeckers do, and never hang head downward like Nuthatches.",
+     "text": "Restless, active, little forest birds that make a living by picking bugs out of cracks in bark. In scrambling about they use the tail as Woodpeckers do, and never hang head downward like Nuthatches.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n332/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n332/mode/1up"
+   ],
+   "of": "of the subfamily Certhiinæ (the book’s “Typical Creepers”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lay",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 335,
+   "page": "279",
+   "lines": [
+    [
+     335,
+     29
+    ],
+    [
+     335,
+     31
+    ]
+   ],
+   "heading": "sub",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "279",
+     "text_layer": "Lay numerous white, speckled eggs; are not regularly migratory; have slight seasonal or sexual changes of plumage; are chiefly insectivorous, and not noted for musical ability.",
+     "text": "Lay numerous white, speckled eggs; are not regularly migratory; have slight seasonal or sexual changes of plumage; are chiefly insectivorous, and not noted for musical ability.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n332/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n332/mode/1up"
+   ],
+   "of": "of the subfamily Certhiinæ (the book’s “Typical Creepers”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "nest1",
+     "habitat1",
+     "bark",
+     "lay"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 336,
+   "parts": [
+    [
+     "Bill blackish above,",
+     "dark brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 336,
+   "parts": [
+    "C familiaris fusca Coues, B. N. W., 1874, p. 230; A. 0."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 336,
+   "parts": [
+    "C familiaris of 2d-4th eds. of Key, 1884-90, p. 273."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 336,
+   "parts": [
+    "C. familiaris americana, A. 0."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "nest1",
+  "habitat1",
+  "bark",
+  "lay"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: 'A. tris′tis. (Lat. tristis, sad; from its note. Fig. 257.) AMERICAN GOLDFINCH. YELLOW-BIRD. THISTLE-BIRD. “ WILD CANARY.”' The vernacular names are in capitals and small capitals (type style). 'YELLOW-' stands at the end of the first line and 'BIRD.' begins the second, so the print alone does not show whether the name is 'Yellowbird' or 'Yellow-bird'; the words have 'Yellowbird' (the next name, 'THISTLE-BIRD', has its hyphen within the line). Curly double quotation marks around 'Wild Canary.' in print as in the words, the full stop inside the closing mark. The stress mark after 'tris' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe at the same place.",
+   "words": "A. tris'tis. (Lat. tristis, sad; from its note. Fig. 257.) American Goldfinch. Yellowbird. Thistle-bird. “Wild Canary.”"
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The male sign begins the passage. 'whit-ish' is divided at the line end. 'wing-' stands at a line end (the hyphen is small and faint, close to the engraving) and 'coverts' begins the next line, so the print alone does not show whether the hyphen belongs to the compound; the words have 'wing-coverts'. The text runs beside an engraving from the second line on.",
+   "words": "♂, in summer: Rich yellow, changing to whitish on tail-coverts; a black patch on crown; wings black, more or less edged with white; lesser wing-coverts white or yellow; greater coverts tipped with white; tail black, every feather with a white spot; bill and feet flesh-colored."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'ex-tent' is divided at the line end; decimal points on the baseline; ranges joined by a short dash.",
+   "words": "Length 4.80–5.20; extent 8.75–9.25"
+  },
+  "food1-1": {
+   "same": true,
+   "words": "N. Am., especially Eastern U. S.; an abundant and familiar species, conspicuous by its bright colors, and plaintive lisping notes; in the fall, collects in large flocks, and so remains until the breeding season; irregularly migratory, but winters as far north as New England; feeds especially on seeds of thistle and button-wood; flies in an undulating course."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Decimal points on the baseline; multiplication sign between the measures; 'eggs 3-6' joined by a short dash.",
+   "words": "Nest small, compact, built of downy and other soft pliant substances, placed in a crotch of a low tree, bush, or tall weed; eggs 3–6, usually 4 or 5, faintly bluish-white, normally unmarked, 0.65 × 0.50."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "'whitey-' stands at a line end and 'brown' begins the next line, so the print alone does not show whether the hyphen belongs to the compound or only to the line division; the words have 'whitey-brown'.",
+   "words": "In September, the black cap disappears; the general plumage changes to a pale flaxen-brown above and whitey-brown below, with traces of yellow, especially about head; wings and tail much as in summer; sexes then much alike: this continues until the following April or May."
+  }
+ }
+}

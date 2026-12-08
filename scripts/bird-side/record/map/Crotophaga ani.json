@@ -1,0 +1,42 @@
+{
+ "bird": "Crotophaga ani",
+ "fills": [
+  {
+   "area": "US-FL",
+   "kind": "lives",
+   "words": "Florida and Louisiana",
+   "fact": "map1"
+  },
+  {
+   "area": "US-LA",
+   "kind": "lives",
+   "words": "Florida and Louisiana",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "lives",
+   "words": "West Indies",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ECG",
+   "kind": "lives",
+   "words": "Galápagos",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Tropical America",
+   "why": "a part of the Americas told by its climate, not by the name of a land; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "accidental near Philadelphia",
+   "why": "the book has the bird there only by accident, as a straggler; and Philadelphia is a city, which no area of the map’s set is named for",
+   "fact": "nd2"
+  }
+ ]
+}

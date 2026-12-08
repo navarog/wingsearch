@@ -1,0 +1,137 @@
+{
+ "bird": "Riparia riparia",
+ "fills": [
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "In some parts of Norway the Sand-Martin burrows",
+   "fact": "map2"
+  },
+  {
+   "area": "EGY",
+   "kind": "breeds",
+   "words": "it also breeds sparingly in the northern districts of Africa, and abundantly in Egypt",
+   "fact": "map3"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "it is found across Asia",
+   "fact": "map4"
+  },
+  {
+   "area": "US-AK",
+   "kind": "breeds",
+   "words": "it breeds in large colonies in Alaska",
+   "fact": "map5"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "In winter it visits Mexico, Central America and the valley of the Amazon; and—in the Old World—China",
+   "fact": "map6"
+  },
+  {
+   "area": "CHN",
+   "kind": "winters",
+   "words": "In winter it visits Mexico, Central America and the valley of the Amazon; and—in the Old World—China",
+   "fact": "map6"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "breeds",
+   "words": "Britain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "Britain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "breeds",
+   "words": "Britain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-eastern-africa",
+   "kind": "winters",
+   "words": "eastern and southern Africa, southern Asia, and South America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-africa",
+   "kind": "winters",
+   "words": "eastern and southern Africa, southern Asia, and South America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-asia",
+   "kind": "winters",
+   "words": "eastern and southern Africa, southern Asia, and South America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "eastern and southern Africa, southern Asia, and South America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "locally distributed throughout the British Islands, but upon the whole it is widely diffused, extending regularly to some of the Outer Hebrides and breeding sparingly in Orkney; while in 1887, Mr. A. H. Evans ascertained that it nested near Lerwick in the Shetlands",
+   "why": "“the British Islands” is the name of a group of islands that holds more than one area of the map’s set and is the name of none of them; the Outer Hebrides, Orkney and the Shetlands are groups of islands that the set does not have as areas",
+   "fact": "nd1"
+  },
+  {
+   "words": "In the Færoes and Iceland the Sand-Martin has not yet been obtained, but on the Continent it is generally distributed from 70° N. lat. to the Mediterranean",
+   "why": "of the first two the book says the bird had not been obtained there; “the Continent” is the mainland of Europe between two limits (“from … to”), and the only Europe of the map’s set holds the Færoes and Iceland as well",
+   "fact": "nd2"
+  },
+  {
+   "words": "the northern districts of Africa",
+   "why": "a part of a continent, told by a direction and not by the name of a land",
+   "fact": "nd8"
+  },
+  {
+   "words": "Palestine",
+   "why": "the book does not say here how far its Palestine reaches, so the name is not matched to one area of the map",
+   "fact": "nd9"
+  },
+  {
+   "words": "to Kamchatka",
+   "why": "a limit (“to”): how far east across Asia the book follows the bird; Kamchatka lies inside the filled Asia",
+   "fact": "nd3"
+  },
+  {
+   "words": "up to 68° N. lat. on the Mackenzie River; while it can be traced to Newfoundland",
+   "why": "limits (“up to”, “traced to”): how far north and how far east the book follows the bird in America, and the first is a river",
+   "fact": "nd4"
+  },
+  {
+   "words": "the valley of the Amazon",
+   "why": "the valley of a river; no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "the Indian region, and South-eastern Africa down to Zanzibar",
+   "why": "a region wider than India and a part of Africa told by a direction, neither of them the name of an area of the map’s set; Zanzibar is a limit (“down to”)",
+   "fact": "nd6"
+  },
+  {
+   "words": "Occasionally it wanders to the Canary Islands",
+   "why": "the book has the bird there only as an occasional wanderer",
+   "fact": "nd7"
+  }
+ ]
+}

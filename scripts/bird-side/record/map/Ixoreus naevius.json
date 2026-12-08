@@ -1,0 +1,55 @@
+{
+ "bird": "Ixoreus naevius",
+ "fills": [
+  {
+   "area": "US-AK",
+   "kind": "breeds",
+   "words": "Alaska, Yukon Territory",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-YT",
+   "kind": "breeds",
+   "words": "Alaska, Yukon Territory",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-AB",
+   "kind": "breeds",
+   "words": "Alberta, British Columbia, Washington, and Oregon",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "breeds",
+   "words": "Alberta, British Columbia, Washington, and Oregon",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-WA",
+   "kind": "breeds",
+   "words": "Alberta, British Columbia, Washington, and Oregon",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-OR",
+   "kind": "breeds",
+   "words": "Alberta, British Columbia, Washington, and Oregon",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "winters",
+   "words": "California",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

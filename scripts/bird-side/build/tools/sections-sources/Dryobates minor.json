@@ -1,0 +1,26 @@
+{
+ "bird": "Dryobates minor",
+ "files": {
+  "sections/wikipedia/Lesser_spotted_woodpecker.html": {
+   "url": "https://en.wikipedia.org/wiki/Lesser_spotted_woodpecker",
+   "fetched": "2026-12-06T16:53:35Z",
+   "bytes": 184924,
+   "sha256": "92af3b0886cc4a40135183f884ee6cc19de0ad88177d9eb91743506d06fc0d50",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q184518.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q184518.json",
+   "fetched": "2026-12-05T05:47:55Z",
+   "bytes": 174328,
+   "sha256": "d992e8900cc11fd48df661069b77a1e122fb15c8f80e24210cfdce88ed8b1bd0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q184518.html": {
+   "url": "https://www.wikidata.org/wiki/Q184518",
+   "fetched": "2026-12-06T16:53:51Z",
+   "bytes": 606768,
+   "sha256": "3f9ef2fbb4568808df3033815c9f8bac651739fc13a26cdd5820c940b8762db7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

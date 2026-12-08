@@ -1,0 +1,713 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phasianus colchicus",
+ "common": "Common Pheasant",
+ "card": {
+  "id": 503,
+  "common": "Common Pheasant",
+  "set": "promoEurope",
+  "points": 4.0,
+  "wingspan_cm": 80,
+  "egg_limit": 5.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Fights between male pheasants—typically over females or territory—average 18 minutes.",
+  "power": "If there is a bird with at least 2 [egg] on it in each habitat, lay 3 [egg] on this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 779,
+   "page": "499",
+   "lines": [
+    [
+     779,
+     2
+    ],
+    [
+     779,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 779,
+     "page": "499",
+     "text_layer": "THE PHEASANT. Phasiaxus colchicus (Linnaeus).",
+     "text": "THE PHEASANT. Phasiánus cólchicus (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Phasiaxus colchicus (Linnaeus)",
+       "scan": "Phasiánus cólchicus (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Pheasant”, Phasianus colchicus (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n778/mode/1up",
+   "note": "The print sets the Latin name in small capitals with the stress marks and the ligature æ; given here with small letters.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "intro",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 779,
+   "page": "499",
+   "lines": [
+    [
+     779,
+     4
+    ],
+    [
+     779,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 779,
+     "page": "499",
+     "text_layer": "There is evidence that the Pheasant had become naturahzed in the south of England before the Norman invasion, though there is no mention of its existence in Scotland until 1594, or in Ireland till 15S9.",
+     "text": "There is evidence that the Pheasant had become naturalized in the south of England before the Norman invasion, though there is no mention of its existence in Scotland until 1594, or in Ireland till 1589.",
+     "differences": [
+      {
+       "text_layer": "naturahzed",
+       "scan": "naturalized"
+      },
+      {
+       "text_layer": "15S9",
+       "scan": "1589"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n778/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n778/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "now",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 779,
+   "page": "499",
+   "lines": [
+    [
+     779,
+     7
+    ],
+    [
+     779,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 779,
+     "page": "499",
+     "text_layer": "At the present day, however, it is generally distributed throughout the United Kingdom, and it has even been acclimatized in some of the Outer Hebrides.",
+     "text": "At the present day, however, it is generally distributed throughout the United Kingdom, and it has even been acclimatized in some of the Outer Hebrides.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n778/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n778/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 780,
+   "page": "500",
+   "lines": [
+    [
+     780,
+     6
+    ],
+    [
+     780,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 780,
+     "page": "500",
+     "text_layer": "The Pheasant owes its generic and specific names to its traditional introduction from the banks of the Colchian Phasis — the modern Rion — which enters the Black Sea near Poti; and there the pure breed is still to be found, ^^'estward, it inhabits portions of Asia Minor, Turkey, Greece, Albania and Roumelia, but it may be doubted whether it is indigenous to the northward of the Balkans, though it is found wild in Corsica.",
+     "text": "The Pheasant owes its generic and specific names to its traditional introduction from the banks of the Colchian Phasis—the modern Rion—which enters the Black Sea near Poti; and there the pure breed is still to be found. Westward, it inhabits portions of Asia Minor, Turkey, Greece, Albania and Roumelia, but it may be doubted whether it is indigenous to the northward of the Balkans, though it is found wild in Corsica.",
+     "differences": [
+      {
+       "text_layer": "Phasis — the modern Rion — which",
+       "scan": "Phasis—the modern Rion—which"
+      },
+      {
+       "text_layer": "found, ^^'estward",
+       "scan": "found. Westward"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "europe",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 780,
+   "page": "500",
+   "lines": [
+    [
+     780,
+     12
+    ],
+    [
+     780,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 780,
+     "page": "500",
+     "text_layer": "Under greater or less protection it is met with in nearly every country of Europe, up to the southern districts of Sweden and Norway.",
+     "text": "Under greater or less protection it is met with in nearly every country of Europe, up to the southern districts of Sweden and Norway.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "east",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 780,
+   "page": "500",
+   "lines": [
+    [
+     780,
+     14
+    ],
+    [
+     780,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 780,
+     "page": "500",
+     "text_layer": "Eastward, its range extends along the southern shores of the Caspian about as far as Astrabad, beyond which a desert cuts it off from the various species which inhabit Afghanistan, Turkestan, Mongolia, and China.",
+     "text": "Eastward, its range extends along the southern shores of the Caspian about as far as Astrabad, beyond which a desert cuts it off from the various species which inhabit Afghanistan, Turkestan, Mongolia, and China.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "crow",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 780,
+   "page": "500",
+   "lines": [
+    [
+     780,
+     18
+    ],
+    [
+     780,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 780,
+     "page": "500",
+     "text_layer": "The short crow of the males may be heard in March, when fighting takes place for the possession of the hens, which, as a rule, begin to lay in April.",
+     "text": "The short crow of the males may be heard in March, when fighting takes place for the possession of the hens, which, as a rule, begin to lay in April.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 780,
+   "page": "500",
+   "lines": [
+    [
+     780,
+     20
+    ],
+    [
+     780,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 780,
+     "page": "500",
+     "text_layer": "From 10-14 eggs, measuring about i'85 by I \"45 in., of an olive-brown or sometimes a pale blue colour, are deposited in a slight nest on the ground; but exceptionally squirrels' dreys and former habitations of other birds in trees are selected.",
+     "text": "From 10–14 eggs, measuring about 1·85 by 1·45 in., of an olive-brown or sometimes a pale blue colour, are deposited in a slight nest on the ground; but exceptionally squirrels’ dreys and former habitations of other birds in trees are selected.",
+     "differences": [
+      {
+       "text_layer": "i'85 by I \"45 in.",
+       "scan": "1·85 by 1·45 in."
+      },
+      {
+       "text_layer": "squirrels' dreys",
+       "scan": "squirrels’ dreys"
+      },
+      {
+       "text_layer": "10-14",
+       "scan": "10–14"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "exceptionally squirrels' dreys",
+        "picture_has": "exceptionally squirrels’ dreys",
+        "class": "quotes"
+       }
+      ],
+      "note": "The print has a curly apostrophe after squirrels; the words have a straight one. Everything else agrees: the decimal points of 1·85 and 1·45 are raised points in the print and in the words, and the dash of 10–14 agrees.",
+      "words": "From 10–14 eggs, measuring about 1·85 by 1·45 in., of an olive-brown or sometimes a pale blue colour, are deposited in a slight nest on the ground; but exceptionally squirrels' dreys and former habitations of other birds in trees are selected.",
+      "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "All the words given stand in the picture, from From on the first line to selected. with its full stop, and agree letter for letter and mark for mark. The figures are old-style (the 1 has the form of a small capital I), which is type style. Both decimal marks, in 1·85 and 1·45, stand raised above the line and not on it, as the words have them; they are very small in the cut-out and I read them as raised points, but cannot say for certain that their shape is a round point and not a small tailed mark. The dash in 10–14 is a little longer than the hyphen of olive-brown, so I read it as the short dash the words have. The apostrophe after squirrels is curly in the print and curly in the words.",
+       "words": "From 10–14 eggs, measuring about 1·85 by 1·45 in., of an olive-brown or sometimes a pale blue colour, are deposited in a slight nest on the ground; but exceptionally squirrels’ dreys and former habitations of other birds in trees are selected."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "incubation",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 780,
+   "page": "500",
+   "lines": [
+    [
+     780,
+     24
+    ],
+    [
+     780,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 780,
+     "page": "500",
+     "text_layer": "Incubation lasts 23 days.",
+     "text": "Incubation lasts 23 days.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hens",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 780,
+   "page": "500",
+   "lines": [
+    [
+     780,
+     24
+    ],
+    [
+     780,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 780,
+     "page": "500",
+     "text_layer": "Several hens will sometimes sit amicably on the same nest, as they will do with Partridges and domestic fowls; while in a few instances cock-birds have been seen incubating as well as rearing the brood.",
+     "text": "Several hens will sometimes sit amicably on the same nest, as they will do with Partridges and domestic fowls; while in a few instances cock-birds have been seen incubating as well as rearing the brood.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 780,
+   "page": "500",
+   "lines": [
+    [
+     780,
+     27
+    ],
+    [
+     780,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 780,
+     "page": "500",
+     "text_layer": "The natural food consists of grain, berries, acorns and other vegetable matter, snails, and an enormous number of wire-worms and injurious insects; ants and their larvs forming the chief sustenance of the young.",
+     "text": "The natural food consists of grain, berries, acorns and other vegetable matter, snails, and an enormous number of wire-worms and injurious insects; ants and their larvæ forming the chief sustenance of the young.",
+     "differences": [
+      {
+       "text_layer": "larvs",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cover",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 780,
+   "page": "500",
+   "lines": [
+    [
+     780,
+     30
+    ],
+    [
+     780,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 780,
+     "page": "500",
+     "text_layer": "Water and cover are indispensable, though trees are not absolutely essential, for Pheasants do not constantly roost in them during the summer.",
+     "text": "Water and cover are indispensable, though trees are not absolutely essential, for Pheasants do not constantly roost in them during the summer.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "flight",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 780,
+   "page": "500",
+   "lines": [
+    [
+     780,
+     33
+    ],
+    [
+     780,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 780,
+     "page": "500",
+     "text_layer": "When well on the wing their pace is tremendous, and they have been seen to fly nearly four miles at a stretch; they also swim with considerable facility.",
+     "text": "When well on the wing their pace is tremendous, and they have been seen to fly nearly four miles at a stretch; they also swim with considerable facility.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "weight",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 780,
+   "page": "500",
+   "lines": [
+    [
+     780,
+     40
+    ],
+    [
+     780,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 780,
+     "page": "500",
+     "text_layer": "The average weight of an old cock-bird is from i-^l lbs., and of a hen about 2\\ lbs.",
+     "text": "The average weight of an old cock-bird is from 3–3½ lbs., and of a hen about 2½ lbs.",
+     "differences": [
+      {
+       "text_layer": "from i-^l lbs.",
+       "scan": "from 3–3½ lbs."
+      },
+      {
+       "text_layer": "2\\ lbs.",
+       "scan": "2½ lbs."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n779/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "intro",
+     "now",
+     "name",
+     "europe",
+     "east",
+     "crow",
+     "eggs",
+     "incubation",
+     "hens",
+     "food",
+     "cover",
+     "flight",
+     "weight"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 780,
+   "parts": [
+    [
+     "Fertile hybrids have",
+     "buff-coloured variety."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "intro",
+  "now",
+  "name",
+  "europe",
+  "east",
+  "crow",
+  "eggs",
+  "incubation",
+  "hens",
+  "food",
+  "cover",
+  "flight",
+  "weight"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "bird": "Spinus tristis",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "N. Am.",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "parts of Mexico",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "especially Eastern U. S.",
+   "why": "a part of the United States, told by a direction; the United States lie inside North America, which is already filled, as “Lives”",
+   "fact": "nd1"
+  },
+  {
+   "words": "winters as far north as New England",
+   "why": "a limit (“as far north as”): the book says how far north it winters; and no area of the map’s set has the name New England",
+   "fact": "nd2"
+  }
+ ]
+}

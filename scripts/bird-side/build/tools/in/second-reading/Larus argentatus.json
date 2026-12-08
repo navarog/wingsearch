@@ -1,0 +1,60 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two English headings in capitals as in the words; the two Latin names in small capitals (type style) with the stress marks on the A of argentatus and the I of cachinnans, as in the words.",
+   "words": "THE HERRING-GULL. Larus argentátus, J. F. Gmelin. THE YELLOW-LEGGED HERRING-GULL. Larus cachínnans, Pallas."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Not certain in one place: at the end of the third line the last letter of the word it (while it) is imperfectly printed, the cross-stroke is missing and the letter looks like a dotless i or an iota; all else agrees. The marks round stacks are single curly marks, as in the words; precipitous is divided at a line end.",
+   "words": "The Herring-Gull is the most widely distributed member of its family on the coasts of the British Islands, breeding wherever precipitous rocks or isolated ‘stacks’ afford a suitable refuge, while it is almost the only Gull that nests on the chalk-cliffs of the Channel."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Occasionally it resorts to low marshy ground, and colonies may be found on islets in lochs in some parts of Scotland, though such situations are usually left to the Black-backed and Common Gulls."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The dash between 40,000 and 50,000 stands at the end of a line and is longer than the hyphens of the print, a dash as in the words. A few letters are faintly printed (the second e of especially, the first e of eggs, the g of eating) but can be read.",
+   "words": "It is abundant on the coasts of Scandinavia and the Baltic, and immense numbers nest on some of the low Frisian Islands, especially on Sylt, where from 40,000–50,000 eggs are taken for eating in a season."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Southward it ranges down the western sea-board of Europe, stretching out to the Azores."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Raised points in 2.9 and 1.95, as in the words. The hyphen in ground-colour is short and faint but is there.",
+   "words": "The eggs, often laid by the first week in May, and up to 3 in number, are usually olive-brown, blotched and spotted with dark umber, but the ground-colour is not rarely green, pale blue, or reddish-buff: measurements 2·9 by 1·95 in."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "This species may sometimes be seen inland, searching for worms, slugs, grubs &c., and newly-sown grain; but its principal food is obtained along the shore or on the sea, and its trivial name is supposed to be owing to its habit of following shoals of herring-fry."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "Not certain in one place: a faint speck stands low after the word large, before Gulls; it is much fainter and smaller than the commas of the print and looks like a blemish of the paper rather than a mark of punctuation, but a comma cannot be ruled out for certain.",
+   "words": "Like other large Gulls, it is a great robber of eggs, and it has largely contributed to the decrease of the Gannets on Lundy Island."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The print goes on with a comma after in., which lies after the last word given.",
+   "words": "Length 24 in."
+  },
+  "america-1": {
+   "same": true,
+   "note": "Not certain in one place: the mark after waters at the end of the first line is small and faint; it looks like a comma with a weak tail. Degree signs after 75, 40 and 20 as in the words.",
+   "words": "In America it has been found on the coasts and inland waters, from the Parry Islands (lat. 75° N.) down to about 40° (breeding), and in winter to 20° N."
+  },
+  "nestform-1": {
+   "same": true,
+   "words": "The nest, formed of herbage, is usually on the ledges of cliffs,"
+  },
+  "nestform-2": {
+   "same": true,
+   "words": "but may be on flat ground, or even on trees, as in some parts of North America, where the bird has been plundered by fishermen."
+  }
+ }
+}

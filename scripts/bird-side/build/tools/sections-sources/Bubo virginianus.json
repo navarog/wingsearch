@@ -1,0 +1,26 @@
+{
+ "bird": "Bubo virginianus",
+ "files": {
+  "sections/wikipedia/Great_horned_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_horned_owl",
+   "fetched": "2026-12-06T15:51:48Z",
+   "bytes": 1096718,
+   "sha256": "5f680f902189ab6bf7824f6e088c10a393b296b5a97c199119d3a26d2ab169e0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q81515.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q81515.json",
+   "fetched": "2026-12-05T02:42:04Z",
+   "bytes": 157377,
+   "sha256": "3f00316b8ef5ed54a3dbba19f69ae542c38a09b8dadf0b05e4b8ac176b8a72b9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q81515.html": {
+   "url": "https://www.wikidata.org/wiki/Q81515",
+   "fetched": "2026-12-06T15:51:59Z",
+   "bytes": 578943,
+   "sha256": "1e4f8a679829b438fb842615f0551bb62bb545b3db42dac0863e98db8b0f1f56",
+   "licence": "CC0 1.0"
+  }
+ }
+}

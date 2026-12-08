@@ -1,0 +1,25 @@
+{
+ "bird": "Galerida cristata",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf445",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird standing on a wooden rail, seen from the side and facing left. It has a short pointed crest at the back of its head, dark streaks on its breast and a pale belly, and a leafy plant grows at the left end of the rail.",
+   "agrees": true,
+   "remark": "The figure is a black-ink wood engraving on cream paper of a single bird standing on a weathered wooden rail, in side view with its head to the left; a short pointed crest juts backwards from the rear of the crown, the throat and breast carry dark streaks, the belly is plain and pale, and a twining leafy plant clusters round the left end of the rail. Everything the line says can be seen and it adds nothing that is not there. It leaves out the pale stripe over the eye, the slender slightly down-curved bill, the pale-edged scaly look of the wing feathers, the long legs and toes, the post, slanting brace and riveted metal strap under the rail, and the faint flat open country and line-shaded sky behind the bird.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf445",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 253, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top of the page reads 253 (the 2 is set a little small and faint but is clear), beside the running head ALAUDIDAE, and the figure sits in the upper part of the page directly under that head and above the heading THE CRESTED LARK. I searched all four quarters and read no name, initials or monogram: the only letter-like marks are the rough hatching along the lower edge of the rail and a few grass squiggles at the lower right, which do not form readable letters. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "familia'ris",
+     "picture_has": "familia′ris",
+     "class": "accent"
+    }
+   ],
+   "note": "Only the form of the stress mark differs: the print has a slanting stress stroke (like a prime or an acute set after the a), the words give a straight upright apostrophe. The mark is in the right place and nothing is left out. All letters, points and figures agree; BROWN CREEPER is in capitals and small capitals.",
+   "words": "C. familia'ris americana. (Lat. familiaris, from familia, family; domestic, home-like. Fig. 140.) Brown Creeper.",
+   "then": "kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "sub-1": {
+   "same": true,
+   "words": "Subfamily CERTHIINÆ: Typical Creepers."
+  },
+  "size2-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "7.50–8.00",
+     "picture_has": "7.50-8.00",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. The dash between 7.50 and 8.00 looks shorter than the dash in 5.25–5.75 on the same line and reads like a hyphen rather than an en dash; the line is set tight and I cannot decide it from the picture. Figures, baseline decimal points, the male sign and the semicolon agree.",
+   "words": "Length of ♂ 5.25–5.75; extent 7.50–8.00",
+   "then": "kept: enlarged to 300 %, the stroke between “7.50” and “8.00” has the height and the weight of the one in “5.25–5.75” on the same line and is a little shorter, the line being set tight; it is set as the dash between two figures, as every range of figures of this book is set here"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Eggs 5–9, 0.60 × 0.45; white speckled with reddish-brown, especially about the large end."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Eastern N. Am., in woodland; migratory to some extent, as it breeds chiefly from northerly or mountainous parts of the U. S. northward, and winters chiefly further S.; abundant, generally seen winding spirally up the trunks and larger branches of trees."
+  },
+  "bark-1": {
+   "same": true,
+   "note": "Rest-/less, scram-/bling and Nut-/hatches are divided at line ends in the print. The cut-out also shows part of the caption of Fig. 140 beside the lines; not compared.",
+   "words": "Restless, active, little forest birds that make a living by picking bugs out of cracks in bark. In scrambling about they use the tail as Woodpeckers do, and never hang head downward like Nuthatches."
+  },
+  "lay-1": {
+   "same": true,
+   "words": "Lay numerous white, speckled eggs; are not regularly migratory; have slight seasonal or sexual changes of plumage; are chiefly insectivorous, and not noted for musical ability."
+  }
+ }
+}

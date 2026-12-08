@@ -1,0 +1,765 @@
+{
+ "bird": "Rallus limicola",
+ "slug": "virginia-rail",
+ "name": "Virginia Rail",
+ "sources": {
+  "wikipedia": "Virginia_rail",
+  "wikidata": "Q747837"
+ },
+ "why": [
+  "The lead is the hidden life: the article calls the bird secretive and says people hear it more than they see it, and it gives the build that goes with that, a body made for getting through thick plants. No figure of the book is set for this bird, so the lead carries a ruler: the two muscle shares the article gives for rails as a group, legs against flight.",
+  "Where the sources give numbers they are drawn: the length and the spread wings of today against a 1903 book’s, which lie inside them. The map is that book’s (the United States, and its South for the winter) with two breeding lands added from one sentence of Wikipedia’s. Its names ends with what the gunners of 1903 took the bird for."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Heard more than seen",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small waterbird is secretive by nature. People hear it more often than they see it.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "For walking through thick plants its body is flattened from side to side. The feathers of its forehead are strong: they are made to stand the wear of pushing through.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Leg muscles, of a rail’s weight",
+        "stat": {
+         "id": "leg",
+         "fig": "25",
+         "unit": "%",
+         "as": "25%",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Flight muscles, of a rail’s weight",
+        "other": true,
+        "stat": {
+         "id": "flight",
+         "fig": "15",
+         "unit": "%",
+         "as": "15%",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Of all birds, rails have the most leg muscle for their flight muscle. The article says this of rails as a group."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It seldom takes to the air unless it is migrating.",
+      "on": [
+       "wp:Movement/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20–27",
+        "unit": "cm",
+        "as": "20–27 cm",
+        "on": [
+         "wp:Description/p1/s11"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "32–38",
+        "unit": "cm",
+        "as": "32–38 cm",
+        "on": [
+         "wp:Description/p1/s12"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "85",
+        "unit": "g",
+        "as": "about 85 g",
+        "on": [
+         "wp:Description/p1/s11"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "Wikidata has, for an adult:",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067:2"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Length in a 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Wings spread, 1903 book",
+        "other": true,
+        "kind": "span",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      ],
+      "note": "Both measures of the 1903 book lie inside the spans that Wikipedia gives."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is mainly brown, and darker on its back and on the top of its head. Its legs are orange-brown, its tail is short, and its reddish bill is long and slim.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look-book",
+      "say": "A 1903 book says its colours are exactly those of a bird it calls elegans, of which it is a perfect miniature.",
+      "on": [
+       "look"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It has grey cheeks and a whitish throat, and a light stripe runs above the eye.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "sexes",
+      "say": "Male and female look very much alike; the female is slightly smaller.",
+      "on": [
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is the marsh: freshwater marshes and brackish ones. In winter it is sometimes found in salt marshes.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2",
+      "say": "A 1903 book found it abundant in fresh marshes and in salt marshes alike.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "With its long toes it walks on floating plants.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s4",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The two words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It pokes its bill into mud or into shallow water.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds mainly on worms, insects and other invertebrates: animals without a backbone.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food3",
+      "say": "In the breeding season it feeds mainly on animals. Outside that season, seeds and water plants turn up more often in what it eats.",
+      "on": [
+       "wp:Diet/p1/s3",
+       "wp:Diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–13",
+        "unit": "eggs",
+        "as": "4 to 13 white or buff eggs",
+        "on": [
+         "wp:Reproduction/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "20–22",
+        "unit": "days",
+        "as": "20 to 22 days",
+        "on": [
+         "wp:Reproduction/p2/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Can fly at the age of",
+       "stat": {
+        "id": "fly",
+        "fig": "4–7",
+        "unit": "weeks",
+        "as": "4–7 weeks",
+        "on": [
+         "wp:Reproduction/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a basket woven of plants such as grasses, reeds and cattails. Both parents build it, and they do so as the first of the eggs is laid.",
+      "on": [
+       "wp:Reproduction/p1/s6",
+       "wp:Reproduction/p1/s7",
+       "wp:Reproduction/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "nest2",
+      "say": "Both parents sit on the eggs, and all that while they keep adding material to the nest to hide it.",
+      "on": [
+       "wp:Reproduction/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white or buff, with a thin scatter of grey or brown spots.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs2",
+      "say": "An egg generally measures 32 millimetres by 24, and weighs about 9 grams.",
+      "on": [
+       "wp:Reproduction/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chicks1",
+      "say": "The chicks are black. Almost as soon as they hatch they can walk, and once they are dry they can swim.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Reproduction/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "chicks2",
+      "say": "Before three to four days are over they have left the nest. After 7 days a chick can find food for itself.",
+      "on": [
+       "wp:Reproduction/p2/s9",
+       "wp:Reproduction/p2/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is able to dive and to swim under water. It likely does so only to get away from an animal that hunts it.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court1",
+      "say": "Courting begins around May. The male lifts his wings and runs to and fro beside the female. Both of them bow, and he feeds her.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A grown bird has four main calls. There are also several quiet, low-pitched calls, which it uses around the nest and directs at its brood.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "USA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "chiefly eastern U. S.",
+       "to": "chiefly eastern U. S."
+      }
+     },
+     {
+      "area": "US-region-south",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "winters in Southern States chiefly",
+       "to": "winters in Southern States chiefly"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "Temperate North America",
+       "to": "Temperate North America"
+      },
+      "why": "a part of a continent, told by its climate and not by the name of a land; the book’s next words say which land it chiefly means"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "Breeds commonly in New England and corresponding latitudes",
+       "to": "Breeds commonly in New England and corresponding latitudes"
+      },
+      "why": "a region of several states under one name, and beside it a belt told by its latitude; the book names no single state or country here"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "S. to Cuba and Guatemala",
+       "to": "S. to Cuba and Guatemala"
+      },
+      "why": "a limit (“S. to”): the book says how far south it goes in winter, not that it fills those lands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States is filled whole, though the book says chiefly its eastern part. Its South is drawn as a winter land for the book’s “Southern States”. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-NS",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat_and_distribution/p1/s4",
+      "from": "Nova Scotia"
+     }
+    },
+    {
+     "area": "CA-BC",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat_and_distribution/p1/s4",
+      "from": "Southern British Columbia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States and its South are filled from a book of 1903; Nova Scotia and British Columbia as breeding lands, for a sentence of Wikipedia’s. British Columbia is filled whole, though the sentence says its south. Central America, named in the first two lines below, is not drawn, and California and North Carolina are not marked as breeding lands. Cuba and New England, named in the last line, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Central America, and in marshes that reach from Nova Scotia to North Carolina, California and the south of British Columbia.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Birds of the north migrate: they go to Central America and to the south of the United States.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Some of those on the Pacific coast stay there all year.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book says it breeds commonly in New England and winters chiefly in the Southern States, going south as far as Cuba and Guatemala.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is still fairly common, even though the places where it lives keep being lost.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In some states and provinces it counts as a game bird, yet it is rarely hunted.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It has a claw on its wing, right at the tip. It occasionally climbs plants and shrubs when it looks for food, but rarely uses the claw.",
+      "on": [
+       "wp:Movement/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It can carry eggs in its bill, and so move its clutch to another nest.",
+      "on": [
+       "wp:Reproduction/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Around the marsh they also put up nests that are only dummies.",
+      "on": [
+       "wp:Reproduction/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book names it the Virginia Rail, and also the Little Red-breasted Rail and the Small Mud-hen.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In a 1903 book its scientific name is printed “R. virginia'nus”. Wikipedia’s article has Rallus limicola.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book says gunners knew the bird well. Sometimes they called it by the King Rail’s name with a word added, and sometimes they stoutly maintained that it was the male of the Carolina Rail.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A young bird is blackish brown above with rufous feather edges, dark brown to black below, and greyish brown in the face.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ],
+   "why": "the look has four lines already; the grown bird and the chick are told"
+  },
+  {
+   "say": "Many count the rail of Ecuador as a form of this bird, though some authorities keep the two apart.",
+   "on": [
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "It belongs to Rallus, a genus of long-billed rails, and is thought to be near two other species of it.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "two scientific names and no more; Its names keeps the old book’s names"
+  },
+  {
+   "say": "Two subspecies are recognised today, though often only one.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the sentence ends in a list that is no sentence, and the word needs explaining"
+  },
+  {
+   "say": "A pair is monogamous, and the territory is defended by the male alone.",
+   "on": [
+    "wp:Reproduction/p1/s5",
+    "wp:Reproduction/p1/s6"
+   ],
+   "why": "the page ran long; the courting and the shared nest-building are told"
+  },
+  {
+   "say": "The nest stands near the foot of plants, where plants make a canopy over it.",
+   "on": [
+    "wp:Reproduction/p1/s10"
+   ],
+   "why": "Nesting has four tiles already"
+  },
+  {
+   "say": "For four to seven days after hatching the chicks are brooded by the parents, and less so in the week after.",
+   "on": [
+    "wp:Reproduction/p2/s7"
+   ],
+   "why": "the page ran long; the chicks have two lines"
+  },
+  {
+   "say": "Learning to fly may be the point at which the young become independent; young and parents kept in captivity turned on each other at 4–8 weeks.",
+   "on": [
+    "wp:Reproduction/p2/s10"
+   ],
+   "why": "a hedged remark and a note from captivity; the age of flying stands as a figure"
+  },
+  {
+   "say": "A 1903 book calls it a regular migrant along the Atlantic coast, never in such immense numbers as the Carolina Rail.",
+   "on": [
+    "range2"
+   ],
+   "why": "a comparison with another bird that the page does not tell of; Range has three lines"
+  },
+  {
+   "say": "A 1903 book gives more measures: wing, tail, bill, tarsus, middle toe and claw.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage names no unit, and only the length and the extent are proved as numbers; they stand on the ruler"
+  },
+  {
+   "say": "A 1903 book says the eggs are coloured like those of elegans but much smaller, about 1.25 by 0.95.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the passage names no unit; the article’s egg in millimetres stands in a line"
+  },
+  {
+   "say": "Wikidata has a second mass, 10.5 gram, marked as the weight at birth.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "a hatchling’s weight that no other source speaks of; the adult’s stands under Wikipedia’s"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 20–27 cm; the 1903 book 8.50–10.50 inches, which is 21.6–26.7 cm and lies inside. Wikipedia’s stands as the figure, and both stand on the ruler.",
+  "The wingspan: Wikipedia gives 32–38 cm; the 1903 book “extent about 14.00”, which is about 35.6 cm; the card prints 35. The book’s word “extent” is taken for the spread of the wings, as on the other pages made from this book; the passage itself does not say what the word measures.",
+  "The weight: Wikipedia says about 85 g on average; Wikidata has 89 gram, marked as the adult weight, from a paper on avian body sizes. Both are shown, Wikidata’s under Wikipedia’s and named. Wikidata’s other mass, 10.5 gram, is marked as the weight at birth and is not shown.",
+  "The clutch: Wikipedia’s 4 to 13 stands. Wikidata’s “litter size” is 7.2, a number with a fraction and by its look a mean; it is not shown.",
+  "The eggs: the article gives 32 by 24 millimetres and about 9 g; the 1903 book “about 1.25 × 0.95” with no unit in the passage. The book’s measure is not shown; in inches it would agree with the article’s.",
+  "The muscles: the article gives the shares of leg muscle and flight muscle for rails as a group, in the account of this bird’s body. The ruler’s rows and its note say “a rail” and “rails”, not this species.",
+  "The marshes: the 1903 book has the bird in fresh and in salt marshes alike; the article names marshes of fresh and of brackish water, and salt marshes sometimes, in winter. Each is told as its source’s.",
+  "The winter: the 1903 book has it wintering chiefly in the Southern States and south to Cuba and Guatemala; the article sends the northern birds to Central America and the south of the United States, and does not name Cuba. Each is told as its source’s, in lines of their own.",
+  "The names: the 1903 book’s scientific name is R. virginianus, printed with a stress mark after “virginia”, which the page shows as the passage has it; the article’s is Rallus limicola. Both are told, each as its source’s.",
+  "The book’s heading names a figure (Fig. 598); the packet sets no figure for this bird, so the page has no picture and opened no file of one.",
+  "The map, the United States: the book’s “chiefly eastern U. S.” fills the country whole, Alaska and Hawaii with it, since the book does not name those far parts by themselves; the line under the legend says that the book means chiefly the east. The South of the United States is drawn as “Winters” for the book’s “Southern States”, read as an older name of that group of states.",
+  "The map, not drawn: “Temperate North America” (a part of a continent told by its climate; no ruling fills it), New England with “corresponding latitudes” (the map’s set has no area called New England; its Northeast of the United States is a wider land), and Cuba and Guatemala, which the book gives as the southern limit.",
+  "The map, from Wikipedia: Nova Scotia (clause “end”: only the sea lies between it and the filled United States) and British Columbia (the sentence says its south; clause “part”, and it is an end that touches the filled United States as well), both as “Breeds”, from the one sentence on the breeding marshes.",
+  "The map, Central America: the same sentence names it as a breeding land, and another sends the northern birds there. A first map filled the seven lands from Belize to Panama for those two words; a second reader doubted that the words carry seven whole countries. The map’s own area of that name takes in Mexico as well, which the usual sense of the words does not, so that area was not put in its place. Central America is left off the map, and the line under the map says so. Guatemala and Cuba, the 1903 book’s southern limits, are not drawn either.",
+  "The map, not added: California and North Carolina, which the sentence names as ends of the breeding marshes, lie inside the book’s fills and would change only the legend’s word there; the Pacific coast, where some stay all year, is a coast and no land of the set; the southern United States as a winter land agrees with the book’s fill.",
+  "The status: Wikidata’s Least Concern, from the Red List’s edition 2021.3. No sentence of the article names a status; the opening says the bird is still fairly common while its habitat goes on shrinking, which stands as a line.",
+  "Wikidata: no statement of the item rests only on an address of one of the sites this page links and never copies. Not used: the range map image (no source, and a file of someone else’s), the litter size and the birth weight (above).",
+  "The figure for flying rests on a sentence that says “they” of the chicks spoken of in the sentence before it; the name over the figure therefore names no one, and the figure stands under Nesting.",
+  "“Invertebrates” is explained in the food line as animals without a backbone, and “laterally compressed” is said as flattened from side to side: glosses of the page’s own, not the article’s words.",
+  "Length: 57 statements and about 1,050 words on the face, above the guide’s aim of 800; the map with its legend and the two lines about it, and the two rulers, take about a third of them. The cuts made for length are among the candidates."
+ ]
+}

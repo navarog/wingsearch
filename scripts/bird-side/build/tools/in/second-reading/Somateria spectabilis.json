@@ -1,0 +1,63 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "specta'bilis",
+     "picture_has": "specta′bilis",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark after 'specta' is printed as a slanting accent stroke (like a prime, ′); the words put a straight typewriter apostrophe (U+0027) in that place. The mark is there in both and at the same place; only its form differs. All else agrees; KING EIDER. is in capitals and small capitals (type style).",
+   "words": "S. (E.) specta'bilis. (Lat. spectabilis, conspicuous, spectacular. Fig. 660.) King Eider.",
+   "then": "kept: the mark after “specta” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The lines run beside a drawing of the head; 'breed-/ing', 'de-/pend', 'devel-/opment' and 'forma-/tion' are divided at line ends. The male sign is in the print.",
+   "words": "In adult ♂, in breeding season, the bill develops immense rounded or squarish lateral frontal processes, bulging high out of line with rest of bill; these processes are soft, and moreover depend for their prominence upon development of a mass of fatty substance upon which they are supported; they shrink and become more depressed in winter, when the general formation of the parts is not very different from that of other Eiders."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "This beautiful Eider is circumpolar, abounding at various points along the shores of the"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "Arctic Ocean, thence S. in winter on the Pacific side in great numbers to the Aleutian Islands and beyond, though rare on the Alaskan coast of Bering’s Sea; on the Atlantic side S. rarely but regularly to New York, exceptionally to Georgia, and in the interior to the Great Lakes, though it is a thoroughly maritime bird, sometimes found far at sea, and much attached to its Arctic waters; individuals found far south are mostly stray young ones."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The mark after 'about 6' is faint: it looks like a comma with a very short tail and could be taken for a full stop. The decimal points are full stops on the line and the signs between the figures are multiplication signs, as in the words.",
+   "words": "Breeds north from Labrador; eggs about 6, their variation in number not well ascertained; smaller than those of other Eiders, commonly 2.75 × 1.80 or less, down to 2.45 × 1.70; color dull greenish-gray; laid mostly in July."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length about 22.00"
+  },
+  "male-1": {
+   "same": true,
+   "words": "Adult ♂: Black; neck and fore part of body, most of the wing-coverts and lining of wings, and spot on each side of rump, white; white of breast tinged with creamy-brown; curly inner secondaries black (white in other Eiders)."
+  },
+  "head-1": {
+   "same": true,
+   "words": "Top of head and nape beautiful pearl-gray; sides of head washed with sea-green; eyelids and spot below eye black; processes of bill framed about with glossy black."
+  },
+  "bill-1": {
+   "same": true,
+   "note": "The mark after 'webs' is ill-printed: it looks like a comma with a small blot above it, which I take for a semicolon whose upper point is smeared.",
+   "words": "Bill reddish-orange; feet reddened, with dusky webs; iris yellow."
+  },
+  "female-1": {
+   "same": true,
+   "note": "Both female signs are in the print.",
+   "words": "Adult ♀: Hardly distinguishable from other ♀ Eiders in plumage, but readily recognized by the bill, as above said."
+  },
+  "eclipse-1": {
+   "same": true,
+   "note": "Curly double quotation marks round 'eclipse' in the print, as in the words.",
+   "words": "As usual, the drake moults to an “eclipse” plumage which in a general way is like that of the duck."
+  }
+ }
+}

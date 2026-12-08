@@ -1,0 +1,43 @@
+{
+ "bird": "Anas platyrhynchos",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "Wild in abundance nearly throughout North America",
+   "fact": "map1"
+  },
+  {
+   "area": "USA",
+   "kind": "breeds",
+   "words": "breeding in much of U. S.",
+   "fact": "map2"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Northern Hemisphere",
+   "why": "the book gives a half of the globe here and names no land in it",
+   "fact": "nd1"
+  },
+  {
+   "words": "uncommon in New England, and not known to breed",
+   "why": "the book calls the bird uncommon there and says it is not known to breed",
+   "fact": "nd2"
+  }
+ ]
+}

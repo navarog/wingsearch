@@ -1,0 +1,530 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Perisoreus canadensis",
+ "common": "Canada Jay",
+ "card": {
+  "id": 475,
+  "common": "Canada Jay",
+  "set": "promoCA",
+  "points": 3.0,
+  "wingspan_cm": 45,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Cree tradition identifies this daring “scatterhoarder” corvid with the trickster hero Wisakedjak.",
+  "power": "Cache 1 [wild] from your personal supply on this bird and/or gain 1 food of a type cached on this bird from the general supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 556,
+   "page": "500",
+   "lines": [
+    [
+     556,
+     50
+    ],
+    [
+     556,
+     51
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 556,
+     "page": "500",
+     "text_layer": "P. canadensis. (Of Canada. Fig. 337.) Canada Jay. Whiskey John. Whiskey Jack. Moose-bird. Grease Bird. Meat Hawk. Carrion Bird. Camp Robber.",
+     "text": "P. canaden'sis. (Of Canada. Fig. 337.) Canada Jay. Whiskey John. Whiskey Jack. Moose-bird. Grease Bird. Meat Hawk. Carrion Bird. Camp Robber.",
+     "differences": [
+      {
+       "text_layer": "canadensis",
+       "scan": "canaden'sis"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. canadensis, “Canada Jay”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n553/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 557,
+   "page": "501",
+   "lines": [
+    [
+     557,
+     25
+    ],
+    [
+     557,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 557,
+     "page": "501",
+     "text_layer": "The \" Wisskachon \" (whence \" Whiskey John \" and then \" Whiskey Jack '') is noted for the fiimiliarity and impudence with which it hangs about the hunter's camp to steal provisions, for consorting with moose, and for nesting in late winter or early spring, Feb.- March.",
+     "text": "The “Wisskachon” (whence “Whiskey John” and then “Whiskey Jack”) is noted for the familiarity and impudence with which it hangs about the hunter’s camp to steal provisions, for consorting with moose, and for nesting in late winter or early spring, Feb.–March.",
+     "differences": [
+      {
+       "text_layer": "\" Wisskachon \"",
+       "scan": "“Wisskachon”"
+      },
+      {
+       "text_layer": "\" Whiskey John \"",
+       "scan": "“Whiskey John”"
+      },
+      {
+       "text_layer": "\" Whiskey Jack ''",
+       "scan": "“Whiskey Jack”"
+      },
+      {
+       "text_layer": "fiimiliarity",
+       "scan": "familiarity"
+      },
+      {
+       "text_layer": "Feb.- March",
+       "scan": "Feb.–March"
+      },
+      {
+       "text_layer": "hunter's",
+       "scan": "hunter’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 557,
+   "page": "501",
+   "lines": [
+    [
+     557,
+     28
+    ],
+    [
+     557,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 557,
+     "page": "501",
+     "text_layer": "Young birds may be found flying early in April in the U. S., though eggs may be taken in May in arctic regions.",
+     "text": "Young birds may be found flying early in April in the U. S., though eggs may be taken in May in arctic regions.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 557,
+   "page": "501",
+   "lines": [
+    [
+     557,
+     29
+    ],
+    [
+     557,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 557,
+     "page": "501",
+     "text_layer": "Nest usually on the bough of a spruce or other conifer, a large substantial structure, of twigs, grasses, mosses, plant down, and feathers, measuring 7 or 8 inches across outside by 4 deep, with a cavity about 3.00 X 2.50; eggs 3-4, rarely 5, 1.15 X 0.85, yelldwish-gray to pale green, finely dotted and blotched with brown and slate, or lavender, especially about the larger end; others more uniformly and largely blotched; variation wide, as in other Jays, both in size and coloration, the range in length from 1.05 to 1.20.",
+     "text": "Nest usually on the bough of a spruce or other conifer, a large substantial structure, of twigs, grasses, mosses, plant down, and feathers, measuring 7 or 8 inches across outside by 4 deep, with a cavity about 3.00 × 2.50; eggs 3–4, rarely 5, 1.15 × 0.85, yellowish-gray to pale green, finely dotted and blotched with brown and slate, or lavender, especially about the larger end; others more uniformly and largely blotched; variation wide, as in other Jays, both in size and coloration, the range in length from 1.05 to 1.20.",
+     "differences": [
+      {
+       "text_layer": "3.00 X 2.50",
+       "scan": "3.00 × 2.50"
+      },
+      {
+       "text_layer": "1.15 X 0.85",
+       "scan": "1.15 × 0.85"
+      },
+      {
+       "text_layer": "yelldwish",
+       "scan": "yellowish"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 557,
+   "page": "501",
+   "lines": [
+    [
+     557,
+     4
+    ],
+    [
+     557,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 557,
+     "page": "501",
+     "text_layer": "Adult $ 9- Gray, paler below than above, whitening on head, neek, and breast; a dark cap on crown, hind head and nape, separated by a gray cervical collar from the ashy-plumbeous back; wings aud tail dark plumbeous, the feathers obscurely tipped with whitish.",
+     "text": "Adult ♂ ♀: Gray, paler below than above, whitening on head, neck, and breast; a dark cap on crown, hind head and nape, separated by a gray cervical collar from the ashy-plumbeous back; wings and tail dark plumbeous, the feathers obscurely tipped with whitish.",
+     "differences": [
+      {
+       "text_layer": "$ 9-",
+       "scan": "♂ ♀:"
+      },
+      {
+       "text_layer": "neek",
+       "scan": "neck"
+      },
+      {
+       "text_layer": "wings aud tail",
+       "scan": "wings and tail"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 557,
+   "page": "501",
+   "lines": [
+    [
+     557,
+     16
+    ],
+    [
+     557,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 557,
+     "page": "501",
+     "text_layer": "Length 11.00-12.00",
+     "text": "Length 11.00–12.00",
+     "differences": [
+      {
+       "text_layer": "11.00-12.00",
+       "scan": "11.00–12.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up"
+   ],
+   "label": "Length",
+   "value": "11.00–12.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "27.9–30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 557,
+   "page": "501",
+   "lines": [
+    [
+     557,
+     17
+    ],
+    [
+     557,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 557,
+     "page": "501",
+     "text_layer": "extent about 16.00",
+     "text": "extent about 16.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "16.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 557,
+   "page": "501",
+   "lines": [
+    [
+     557,
+     20
+    ],
+    [
+     557,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 557,
+     "page": "501",
+     "text_layer": "Subarctic Am. to the limits of trees, S. into the N. States, X. W. to Alaska;",
+     "text": "Subarctic Am. to the limits of trees, S. into the N. States, N. W. to Alaska;",
+     "differences": [
+      {
+       "text_layer": "X. W.",
+       "scan": "N. W."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "resident",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 557,
+   "page": "501",
+   "lines": [
+    [
+     557,
+     24
+    ],
+    [
+     557,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 557,
+     "page": "501",
+     "text_layer": "breeds in Maine and northward; resident, and seldom seen south of its breeding range.",
+     "text": "breeds in Maine and northward; resident, and seldom seen south of its breeding range.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n554/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest2",
+     "nest3",
+     "size2",
+     "look",
+     "len",
+     "ext",
+     "range",
+     "resident"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 557,
+   "parts": [
+    "501 Fig. 3o7. —Canada Jay, reduced."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 557,
+   "parts": [
+    [
+     "Length 11.00-12.00; extent",
+     "a Titmouse's."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 557,
+   "parts": [
+    [
+     "Subarctic Am. to",
+     "breeding range."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest2",
+  "nest3",
+  "size2",
+  "look",
+  "len",
+  "ext",
+  "range",
+  "resident"
+ ]
+}

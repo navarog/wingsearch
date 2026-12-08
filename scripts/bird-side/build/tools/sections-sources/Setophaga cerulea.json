@@ -1,0 +1,26 @@
+{
+ "bird": "Setophaga cerulea",
+ "files": {
+  "sections/wikipedia/Cerulean_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Cerulean_warbler",
+   "fetched": "2026-12-06T17:01:24Z",
+   "bytes": 387870,
+   "sha256": "4e312b5d8560f24a63c435114252d6f3140a3e4359cba8e3bcc5b78b32589fb1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25066647.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25066647.json",
+   "fetched": "2026-12-05T02:39:45Z",
+   "bytes": 127332,
+   "sha256": "db8eecc3f6a41ed7630f7b6574c32bf7693aa670989a9c0e1718b45350da286b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25066647.html": {
+   "url": "https://www.wikidata.org/wiki/Q25066647",
+   "fetched": "2026-12-06T17:01:50Z",
+   "bytes": 470321,
+   "sha256": "a05bf681dabc2ad43669a1821de59a616d49bffcd44bfc8286fc8f81162182b7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

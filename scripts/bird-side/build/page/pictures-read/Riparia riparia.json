@@ -1,0 +1,35 @@
+{
+ "bird": "Riparia riparia",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf329",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two small birds on a rough bank of earth. The nearer one lies low, seen from the side and facing right, with long pointed wings, a short bill and a white throat and belly, and a dark hollow opens in the bank just in front of it; the other sits higher up, facing left, and the feathers of its back and wings have pale edges.",
+   "agrees": true,
+   "remark": "The figure is a black-line wood engraving on cream paper of two small swallow-like birds on a rough bank of earth or sand: the front one crouches low in side view with its head to the right, long pointed wings reaching back past the tail, a short bill, a white throat and belly, and a black hole in the bank directly in front of its breast; the upper one sits higher with its head to the left, and its back and wing feathers are scalloped with pale edges. Everything the line says can be seen, and it says nothing that is not there. It leaves out that the upper bird bows its head with the bill pointing down, that the nearer bird's feet show under its body and its tail shows between the long wing tips, that a tuft of grass grows at the lower left of the bank, and that the figure carries no lettering.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "611"
+  },
+  {
+   "figure": "saunders1899-leaf329",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two small birds on a rough bank of earth. The nearer one lies low, seen from the side and facing right, with long pointed wings and a short bill; its throat and belly are white, and a dark hollow opens in the bank just in front of it; the other sits higher up, facing left, and the feathers of its back and wings have pale edges.",
+   "agrees": true,
+   "remark": "The figure is a black-line wood-engraving of two small swallow-like birds on a rough earthen bank: the lower one crouches low in side view facing right, with long pointed wings reaching back to the left, a short bill, a white throat and white belly, and a dark hole in the bank directly in front of its breast; the upper one sits on a higher hummock with its head turned to the left, and its back and wing feathers are pale-edged, giving a scaly look. Everything the line says can be seen, and it names nothing that is not there. It leaves out that the upper bird bows its head with the bill pointing down and is also white beneath, that the lower bird's feet show under its body and its wingtips cross beyond the tail, and that there is a tuft of grass at the lower left and a line-shaded sky behind.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "622"
+  },
+  {
+   "figure": "saunders1899-leaf329",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 167, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page shows the running head HIRUNDINIDÆ and the printed number 167, and the figure stands in the upper half of the page, above the heading THE SAND-MARTIN, so the page number and the place on the page are right. I searched all four enlarged quarters and found no name, initials, monogram or title on the figure; the only small marks are loose squiggles of ground texture at the lower left edge and along the bank, which do not form readable letters. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "622"
+  }
+ ]
+}

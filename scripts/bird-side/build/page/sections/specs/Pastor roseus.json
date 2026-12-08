@@ -1,0 +1,781 @@
+{
+ "bird": "Pastor roseus",
+ "slug": "rosy-starling",
+ "name": "Rosy Starling",
+ "sources": {
+  "wikipedia": "Rosy_starling",
+  "wikidata": "Q20823352"
+ },
+ "why": [
+  "The lead is the locust: the article has the bird of great use to farmers because it hunts locusts and grasshoppers, and tells of the farms of Xinjiang that took it in place of insecticide; the 1899 book has it follow the flights of locusts into Italy in 1875. The pink and black look, which gave the bird its names, stands under Size and look and under Its names.",
+  "Where the sources give numbers they are drawn: the weight as the article’s span and, from Wikidata, for a male and for a female. The clutch is the 1899 book’s, since no sentence of the article gives one. The map is the 1899 book’s (Bulgaria, Russia, India), with Ukraine and six lands of Central Asia from one sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf415",
+  "alt": "An old black-and-white engraving of a bird standing on the ground among grasses and small flowers, seen from the side. Its head, neck, wings and tail are dark, its back and belly are pale, and long feathers hang down from the back of its head.",
+  "credit": "From Saunders, 1899, p. 229, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The locust eater",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Rosy starlings hunt locusts and grasshoppers, which are pests. That keeps these insects’ numbers down and is a great help to farmers.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Farmers in Xinjiang, China, once fought locusts with insecticide, which is costly and pollutes. Experts found in the 1980s that starlings coming to the farms to feed on locusts could do the job instead.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The experts began building artificial nests to attract them. That is reported to have worked so well that there were too few locusts for the birds, and many young ones died of hunger.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book tells of 3 June 1875, when flock after flock began to pour into Italy behind great flights of locusts. Some twelve or fourteen thousand soon took over a ruined castle at Villafranca.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "19–22",
+        "unit": "cm",
+        "as": "19–22 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "60–88",
+        "unit": "g",
+        "as": "60–88 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "How heavy"
+       },
+       {
+        "label": "How heavy, a male",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        },
+        "other": true
+       },
+       {
+        "label": "How heavy, a female",
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        },
+        "other": true
+       }
+      ],
+      "note": "The first row is Wikipedia’s range. The two below are Wikidata’s weights of a grown male and a grown female: the male is the heavier."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is about as big as a common starling. In breeding plumage the body is pink, while head, wings and tail are glossy black. Its legs go from pink to pale orange; the bill has a bright pink tip and a black base.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In winter plumage the bill is grey, and the feathers of the body are a rather dull greyish-pink; the crest is shorter then.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In the breeding season a male has long head feathers that make a wispy crest. It is fluffed up, and stands out more, when he gets excited.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A female’s crest is shorter, and her pink and black are not so sharply divided.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in steppe, in semi-desert and in desert, and it is a bird of open farmland too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Flowering trees draw these birds strongly.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "locusts",
+        "to": "locusts"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "“Locusts” is an 1899 book’s word; “grain” and “berries” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In summer it lives chiefly on insects. In winter, cereal grain, berries, fruit and the nectar of flowers matter more.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book says that in India it does harm to grain in the cold season and also eats mulberries; in captivity it will eat cockroaches.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest4",
+        "from": "5–6 eggs",
+        "to": "5–6 eggs"
+       },
+       "whose": "An 1899 book’s words."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1899 book: the nest is of dry grass with a few feathers, and generally lies in a crevice in ruins, railway cuttings, quarries and cliffs, or among loose stones on the side of a ravine.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book calls the eggs glossy and bluish-white.",
+      "on": [
+       "nest4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The female sits very closely, it says, and the male feeds her with locusts.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "col1",
+      "say": "Rosy starlings nest in tight colonies. Their breeding season is very short, and it is timed for the peak of the grasshoppers, between May and June.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3",
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "col1b",
+      "say": "An 1899 book: a place where thousands live one year may be wholly deserted the next.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "These starlings are very sociable: they often form big, noisy flocks, and large flocks in winter too.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Such flocks can now and then be a pest to people who grow cereal crops or keep orchards.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is a mix of squeaks and rattles, as starling songs usually are, sung with much trembling of the wings.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "An 1899 book calls its note a harsh, continuous babble, which a Canon Tristram found deafening from dense flocks in fast flight.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "BGR",
+       "su-RUE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest2",
+       "from": "In Bulgaria, the Dobrudscha, Southern Russia",
+       "to": "In Bulgaria, the Dobrudscha, Southern Russia"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "nest2",
+       "from": "large colonies have been found nesting, though not regularly",
+       "to": "large colonies have been found nesting, though not regularly"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "numbers winter in India",
+       "to": "numbers winter in India"
+      }
+     },
+     {
+      "area": "su-ITX",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "name1",
+       "from": "an almost annual summer-visitor to Italy",
+       "to": "an almost annual summer-visitor to Italy"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "a visitor to the British Islands",
+       "to": "a visitor to the British Islands"
+      },
+      "why": "the book has it there as a visitor that has occurred at intervals, which the page takes for a straggler"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "Over the rest of Europe",
+       "to": "near Seville in Spain"
+      },
+      "why": "the book has the bird there as an irregular migrant, and names Spain for a find near Seville; the page takes that for a straggler"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest2",
+       "from": "the Dobrudscha",
+       "to": "the Dobrudscha"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest2",
+       "from": "the vicinity of Smyrna in Asia Minor",
+       "to": "the vicinity of Smyrna in Asia Minor"
+      },
+      "why": "the country round one town: one district of the land, which is not filled for it"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat2",
+       "from": "extends through Turkestan to Lake Saisan",
+       "to": "extends through Turkestan to Lake Saisan"
+      },
+      "why": "a direction and a limit (“through … to”); no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "habitat2",
+       "from": "vast flocks traverse Palestine in spring",
+       "to": "at intervals in North Africa"
+      },
+      "why": "birds on their way, by the book: flocks that cross Palestine in spring, and a bird met at intervals in North Africa on migration"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Bulgaria and the part of Russia in Europe are filled whole, though the book has large colonies nesting there “not regularly” and names only the south of Russia. Of Italy the main part is filled, for a visitor that the book knew there in almost every summer. India is filled whole. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "nest2",
+     "habitat2",
+     "name1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "KAZ",
+      "CN-XJ",
+      "UZB",
+      "KGZ",
+      "TKM",
+      "TJK"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Xinjiang",
+      "to": "Turkmenistan"
+     }
+    },
+    {
+     "area": "su-UKR",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Ukraine"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899, but for the places marked “Wikipedia”; of Ukraine the main part is drawn. Mongolia, Armenia and Azerbaijan, named in the first line below, are not drawn; nor are Romania, Ireland, the United Kingdom and France, which the other lines name.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range lies in Central Asia and the south-east of Europe. It is found from north-western Mongolia to Ukraine, southern Russia, Armenia and Azerbaijan, by way of Xinjiang, Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In some years it also nests outside that range, westward as far as Romania and Bulgaria, though not regularly.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A strong migrant, it spends the winter in India, where it then often seems to outnumber the starlings and mynas that live there.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In years rich in grasshoppers and other insects it bursts far beyond its main range, and significant numbers reach Ireland, the United Kingdom and France.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1899 book calls locusts apparently the favourite food of old and young, and says the bird was protected for that reason in the Caucasus and other districts.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Xinjiang, where artificial nests were built to attract the starlings, many farms had greatly cut their use of insecticide by the 2000s.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A small party of these bright birds can suddenly almost vanish, says an 1899 book: they drop among oleander bushes, whose pink flowers exactly match the colour of their breasts.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "At a ruined castle in 1875, an 1899 book says, the first eggs were laid about 17 June; by 10 July the young were fledged, and by the 14th all the birds had left.",
+      "on": [
+       "name1",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A young bird is pale buffy brown. A female wears her adult plumage only when nearly one year old, and a male needs nearly two years.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the rose-coloured starling; an 1899 book heads its account “The Rose-coloured Starling”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The Latin word pastor means “shepherd”: from it come the genus name, Pastor, and the bird’s old English name. Roseus means “rose-coloured” in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus, a Swedish naturalist, described it formally in 1758. He counted it among the thrushes and gave it the name Turdus roseus.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book gives the grown male a glossy violet-black head, neck and throat, wings and tail of a metallic greenish-black, and a rose-pink back, shoulders, breast and belly.",
+   "on": [
+    "adult"
+   ],
+   "why": "the article’s colours stand on the face; where the book differs from them (bill and legs) the doubts say so"
+  },
+  {
+   "say": "Southward the range reaches northern Afghanistan and northern Iran.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page ran long; the range line names the lands from east to west"
+  },
+  {
+   "say": "It will eat plants and animals alike, though insects are what it likes best.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the food line says insects first; the sentence leans on the one before it for whose diet it shares"
+  },
+  {
+   "say": "Until 2008 it was counted in a widely drawn genus Sturnus; then it was given back a genus of its own.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "needs “genus” explained; not for a child of ten"
+  },
+  {
+   "say": "Its nearest relative, as is thought today, is the wattled starling, which lives in tropical Africa.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps the names"
+  },
+  {
+   "say": "The genus Pastor, set up by a Dutch zoologist in 1815, now holds this one species and no other; no subspecies are told apart.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the page ran long, and it needs “genus” and “subspecies” explained"
+  },
+  {
+   "say": "Linnaeus named Lapland and Switzerland as the places his bird came from.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "odd, since neither land is in the range the article gives, but the page could not explain it from its sources"
+  },
+  {
+   "say": "A young bird is told from a young common starling by its plainly paler feathers and its short yellow bill.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "needs the common starling’s look, which the page does not have"
+  },
+  {
+   "say": "In late autumn the young moult into a duller form of the adult’s dress, still without a crest; that is about 2–3 months after young common starlings do.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the page ran long; the fun fact gives the ages at which the adult plumage comes"
+  },
+  {
+   "say": "A male in his second year looks much like a grown female, but has a longer crest.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the sentence is hard to follow in its second half; the fun fact says how long a male needs"
+  },
+  {
+   "say": "After the autumn moult the black feathers have paler edges.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "a fine point of the winter look; the small line on winter has three things already"
+  },
+  {
+   "say": "An 1899 book: it was first recognised as a visitor to the British Islands in 1742, when one killed near Norwood was figured.",
+   "on": [
+    "range1"
+   ],
+   "why": "a note on Britain; Range is full, and its last line has the years of plenty that bring the bird so far west"
+  },
+  {
+   "say": "An 1899 book: the starlings at the castle of Villafranca speedily turned out the birds that had lived there before.",
+   "on": [
+    "name1"
+   ],
+   "why": "the page ran long; the lead and one fun fact tell of the castle already"
+  },
+  {
+   "say": "The article lists foods by name under Food and feeding (beetles of six families, figs, grapes, dates, two millets and more).",
+   "on": [
+    "wp:Food_and_feeding/p1/s2"
+   ],
+   "why": "the list is no sentence of the article and cannot be cited; the sentence before it gives the kinds of food"
+  },
+  {
+   "say": "The game card prints a wingspan of 35 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "only the nest is shown from the card; no source in hand gives a wingspan"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Rosy starling”, the revision of 18 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q20823352, as it stood on 16 November 2026: no wingspan. Saunders, 1899, pp. 229–230: the folded wing only (“wing 5 in.”)."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 19–22 cm, the 1899 book 8·5 inches, which is 21.6 cm and lies inside Wikipedia’s span. Wikipedia’s stands on the face; the book’s is behind the “i”.",
+  "The weight: Wikipedia gives 60–88 g. Wikidata has 79.6 g for a male and 66.9 g for a female, both marked “adult weight” and both inside the span; they stand on the ruler as Wikidata’s. Wikidata’s third mass, 6.6 g, is marked “birth weight” and is not shown.",
+  "The clutch: no sentence of the article gives one. The 1899 book’s “5–6 eggs” stands as the figure, in the book’s words. Wikidata’s “litter size” is 4.2, from a paper on clutch sizes: a number with a fraction, by its look a mean, which a page may not show as a count; it lies below the book’s figure.",
+  "The wingspan: no source in hand gives one (the card prints 35 cm; the book has the folded wing, 5 inches). A note in the sources says so.",
+  "Bill and legs: the article has the legs between pink and pale orange, and the bill bright pink at its tip, black at its base; the 1899 book has the bill yellowish-pink, black at the base, and the legs yellowish-brown. The article’s colours stand on the face; the book’s are among the candidates.",
+  "The voice: the article describes the song (squeaks and rattles), the 1899 book the note (a harsh continuous babble). Both are shown, each as its source’s.",
+  "The first sentence of Description, as the tool cuts it, holds two sentences of the article (the size and weight, and the breeding plumage): the figures and the line on the look rest on the same place.",
+  "The article’s line on the shared diet says “other species’” and means the other starlings of the sentence before; the page does not show it (candidates).",
+  "Xinjiang: the article’s sentence on the nests is in the present tense and says the success was reported; the page keeps “reported”. The line under Conservation joins three sentences: the farms of Xinjiang, the nests, and the drop in insecticide by the 2000s; the article does not say in so many words that the one caused the other, and the line does not either.",
+  "The colony of 1875: the 1899 book gives the dates of laying, fledging and leaving in the sentence after the one on the castle of Villafranca; the fun fact reads them as that colony’s.",
+  "The map, the book’s fills: Bulgaria and Russia are filled as “Breeds” for the book’s large colonies found nesting “though not regularly”; the hedge stands in the legend and in the line under it. “Southern Russia” fills Russia whole, by the rule of names (a part fills the land); the Russia of 1899 was not today’s. India is filled as “Winters”.",
+  "The map, not drawn from the book: the British Islands and the rest of Europe (a visitor, an irregular migrant), Italy (a summer visitor in most years and the one irruption of 1875; a reader may hold that an almost annual visitor is more than a straggler), the Dobrudscha and Turkestan (no areas of the set), the country round Smyrna (one district of Asia Minor), Palestine and North Africa (birds on passage). The Caucasus, where the book has the bird protected, is a range of mountains and is not listed.",
+  "The map, from Wikipedia: one sentence names eleven lands from Mongolia to Armenia. Filled as “Lives”: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan and Xinjiang (named outright on the way; clause “named”) and Ukraine (an end that joins the filled Russia; clause “end”). Not added, to keep to about six areas: Mongolia (a part, named as the other end), Azerbaijan and Armenia (small lands at the same end as Ukraine), Afghanistan and Iran (the north of each, an end), Romania (irregular breeding in some years: a hedge), Ireland, France and the United Kingdom (reached in years of plenty). Russia and India are the book’s already. The sentence writes “Dzungarei, Xinjiang”: read as two names, of which the map’s set has the second; if it means Dzungaria in Xinjiang the land is filled whole all the same.",
+  "Bulgaria: the book fills it; the article has breeding there irregular and in some years only. The two agree, and the line under the map says “not regularly”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box names the same status, and a box is not cited.",
+  "The lead: eating locusts is taken as what the bird is known for; the card’s own line tells of the farms of China too. The pink colour stands under Size and look, among the fun facts and under Its names.",
+  "The food pictures: the picture of a cricket under the book’s word “locusts” is a new pair, not yet read by a reader of pictures; if it is read as a stand-in, the line under the pictures should say so.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Length: 58 statements and about 1,115 words on the face, above the guide’s 900 to 1,000 for a page with a map; the map’s legend, with its two rows of lands and the two lines beside it, takes about 270 of them. The cuts made for length are among the candidates.",
+  "The map, the order of six lands: the areas filled for one sentence of the article are not listed in the sentence’s order. In that order the map’s words ran five words alongside it, which the checker does not let a text of a page do; the builder changed the order after the first proof run.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. “Southern Russia” now fills the part of Russia in Europe (ruled) in place of all of Russia; the book’s summer visitor to Italy is filled (ruled), as the main part of Italy (map ruling 1); Wikipedia’s Ukraine is drawn as its main part (map ruling 1)."
+ ],
+ "status_read": []
+}

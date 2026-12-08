@@ -1,0 +1,25 @@
+{
+ "bird": "Phasianus colchicus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf779",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two birds with long, pointed, barred tails. The upper one stands on a sloping branch and bends its head down, its tail reaching far below its feet; the lower one sits low among ferns with its head raised.",
+   "agrees": true,
+   "remark": "The figure is black line work of two pheasants: the upper one grips a thick sloping branch with both feet, its dark head bowed so that the bill points down at its breast, and its long, tapering, cross-barred tail slants down to the lower right and ends well below its feet. The lower bird lies low behind fern fronds and grass with its legs hidden, neck upright and head lifted, its boldly barred, tapering tail running out to the right. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the upper bird has a dark glossy head and neck above a scale-patterned body while the lower one is finely mottled all over (cock and hen), that the lower bird's head is at the left with the bill pointing up to the right, and that the upper bird's tail crosses in front of the lower bird's tail.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "611"
+  },
+  {
+   "figure": "saunders1899-leaf779",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 499, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head PHASIANIDÆ. and the printed number 499, and the figure stands directly under it, filling roughly the upper two-thirds of the page above the heading THE PHEASANT. and the text, so the page number and the place are right. I searched all four quarters and read no name, initials or monogram: the small marks along the lower edge are grass and root strokes, and the zigzag on the cut knot of the branch is wood grain, not lettering. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "611"
+  }
+ ]
+}

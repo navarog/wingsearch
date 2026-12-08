@@ -1,0 +1,414 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Motacilla alba",
+ "common": "White Wagtail",
+ "card": {
+  "id": 243,
+  "common": "White Wagtail",
+  "set": "european",
+  "points": 2.0,
+  "wingspan_cm": 28,
+  "egg_limit": 5.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "The white wagtail is the national bird of Latvia.",
+  "power": "If you used all 4 types of actions this round, play another bird. Pay its normal food and egg cost.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 357,
+   "page": "301",
+   "lines": [
+    [
+     357,
+     7
+    ],
+    [
+     357,
+     7
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "301",
+     "text_layer": "M. al'ba. (Lat. alha, white.) White Wagtail.",
+     "text": "M. al'ba. (Lat. alba, white.) White Wagtail.",
+     "differences": [
+      {
+       "text_layer": "alha",
+       "scan": "alba"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "M. alba, “White Wagtail”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "al'ba (straight upright apostrophe as stress mark)",
+        "picture_has": "al′ba (slanting stress mark, a prime-like stroke after the syllable)",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark stands at the same place as in the words; only its form differs (print: slanting stroke like a prime; words: straight apostrophe). Everything else agrees. The English name is set in capitals and small capitals (large W, W), which agrees with the capitals of the words.",
+      "words": "M. al'ba. (Lat. alba, white.) White Wagtail.",
+      "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 357,
+   "page": "301",
+   "lines": [
+    [
+     357,
+     7
+    ],
+    [
+     357,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "301",
+     "text_layer": "$, in summer: Head black, with a broad mask of white across forehead and along sides; black extending on fore breast; wings blackish, with much white edging and tipping of quills and greater coverts; tail black, the two lateral feathers on each side mostly white; back and sides ashy; lower parts mostly white; bill and feet black.",
+     "text": "♂, in summer: Head black, with a broad mask of white across forehead and along sides; black extending on fore breast; wings blackish, with much white edging and tipping of quills and greater coverts; tail black, the two lateral feathers on each side mostly white; back and sides ashy; lower parts mostly white; bill and feet black.",
+     "differences": [
+      {
+       "text_layer": "$, in summer",
+       "scan": "♂, in summer"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 357,
+   "page": "301",
+   "lines": [
+    [
+     357,
+     11
+    ],
+    [
+     357,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "301",
+     "text_layer": "In winter the black more restricted, that on the fore breast forming a crescent.",
+     "text": "In winter the black more restricted, that on the fore breast forming a crescent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 450 %, the letter is closed at the foot and open at the top, like a u; the n of this book's type prints so in many words (the text layer reads “iu”, “aud”, “ou” there), and it is read as n here as in every passage of this book; the sense leaves no other word",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "In winter",
+        "picture_has": "Iu winter (the second letter looks like a u)",
+        "class": "letter"
+       }
+      ],
+      "note": "The second letter of the first word looks like a 'u', as an 'n' set upside down or badly printed would; I cannot read it for certain and do not decide for 'n'. The sense is plainly 'In'. Everything else agrees; 'form-ing' is divided at a line end.",
+      "words": "In winter the black more restricted, that on the fore breast forming a crescent.",
+      "then": "kept: enlarged to 450 %, the letter is closed at the foot and open at the top, like a u; the n of this book's type prints so in many words (the text layer reads “iu”, “aud”, “ou” there), and it is read as n here as in every passage of this book; the sense leaves no other word"
+     }
+    ]
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 357,
+   "page": "301",
+   "lines": [
+    [
+     357,
+     14
+    ],
+    [
+     357,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "301",
+     "text_layer": "A species of wide distribution in Europe, Africa, and Asia, occasional in Greenland.",
+     "text": "A species of wide distribution in Europe, Africa, and Asia, occasional in Greenland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 357,
+   "page": "301",
+   "lines": [
+    [
+     357,
+     15
+    ],
+    [
+     357,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "301",
+     "text_layer": "Nest on the ground; eggs 3-5, 0.80 X 0.60, white, fully speckled with brown.",
+     "text": "Nest on the ground; eggs 3–5, 0.80 × 0.60, white, fully speckled with brown.",
+     "differences": [
+      {
+       "text_layer": "0.80 X 0.60",
+       "scan": "0.80 × 0.60"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 357,
+   "page": "301",
+   "lines": [
+    [
+     357,
+     13
+    ],
+    [
+     357,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "301",
+     "text_layer": "Length about 7.00",
+     "text": "Length about 7.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up"
+   ],
+   "label": "Length",
+   "value": "7.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tail",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 357,
+   "page": "301",
+   "lines": [
+    [
+     357,
+     14
+    ],
+    [
+     357,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "301",
+     "text_layer": "tail 3.7.5",
+     "text": "tail 3.75",
+     "differences": [
+      {
+       "text_layer": "3.7.5",
+       "scan": "3.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n354/mode/1up"
+   ],
+   "label": "Tail",
+   "value": "3.75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "9.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "range2",
+     "nest1",
+     "len",
+     "tail"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 357,
+   "parts": [
+    [
+     "Length about 7.00;",
+     "bill 0.50."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "range2",
+  "nest1",
+  "len",
+  "tail"
+ ]
+}

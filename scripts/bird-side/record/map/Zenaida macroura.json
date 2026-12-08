@@ -1,0 +1,140 @@
+{
+ "bird": "Zenaida macroura",
+ "fills": [
+  {
+   "area": "US-AZ",
+   "kind": "lives",
+   "words": "Arizona",
+   "fact": "map1"
+  },
+  {
+   "area": "US-region-midwest",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-region-northeast",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-region-south",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CO",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ID",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-MT",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NV",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NM",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-OR",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-UT",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-WA",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-WY",
+   "kind": "all-year",
+   "words": "Continental United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "all-year",
+   "words": "most of Mexico",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "all-year",
+   "words": "southern Canada",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BMU",
+   "kind": "all-year",
+   "words": "Bermuda",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Temperate N. Am.",
+   "why": "the book names only the temperate part of a continent, not the whole continent and no land inside it",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. to southern British provinces",
+   "why": "a limit (“N. to”): the book says how far north the bird is found",
+   "fact": "nd2"
+  },
+  {
+   "words": "S. to the West Indies and Panama",
+   "why": "a limit (“S. to”): the book says how far south the bird is found",
+   "fact": "nd3"
+  }
+ ]
+}

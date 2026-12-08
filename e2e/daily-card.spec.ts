@@ -367,7 +367,7 @@ test('a page loaded again with a card open shows the card over the day\'s guesse
   expect(await stored(page)).toBe(kept)
   await expect(page.locator('app-daily-help dialog')).toBeHidden()
 
-  await cardPage(page).getByRole('button', { name: 'Close' }).click()
+  await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
   await expectNoCard(page)
   expect(await place(page)).toEqual({ ...start, of: start.at + 2 })
   await expect(opener(page, guesses[1])).toBeFocused()
@@ -447,7 +447,7 @@ test('a finished game stays finished: the reveal\'s card and the bird\'s row ope
   const atTheFirst = await game(page)
   await opener(page, first).click()
   await expectCard(page, first)
-  await cardPage(page).getByRole('button', { name: 'Close' }).click()
+  await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
   await expectNoCard(page)
 
   expect(await game(page)).toEqual(atTheFirst)
