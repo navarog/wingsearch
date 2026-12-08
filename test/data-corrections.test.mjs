@@ -245,9 +245,9 @@ test('a translation that keeps the English bird counts keeps the English points'
 //   Commit f5c20d0c (12 January 2025) made it 3, and its message says of the card: "in the game it
 //   scores 3 when played instead of 2". Commit f2399b4862 (14 October 2025) brought the fan-designed
 //   promo packs and a spreadsheet that was changed in many places, and with it the 2 came back.
-//   The commit's message has no word on it, and of the 441 birds the data had before and after
-//   that commit this is the one whose points changed. The data said 2 from then until December
-//   2026.
+//   The commit's message has no word on it. All 446 birds the data had before that commit are in
+//   the data after it, five of them under a name that is written another way, and this is the
+//   one whose points changed. The data said 2 from then until December 2026.
 // So a spreadsheet that is brought in whole can bring the 2 once more, and this test is what says
 // so then. Whoever reads another number on the printed card changes the cell (the sheet Birds of
 // scripts/transform/wingspan-card-list.xlsx), makes the data again, and writes here where the
