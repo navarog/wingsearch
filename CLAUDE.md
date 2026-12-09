@@ -3478,6 +3478,10 @@ No language file of the site has such a text today, so no card of today's eleven
   and a press or the keyboard moves the page for it (below):
   by 179px at 1536×730 and by 29px at 1920×880 for that bird.
   The holder of a bonus card's texts stands alone in its half of the dialog, so that box stands beside its mark as it did.
+  There it stands in the dialog's other half:
+  over the empty room beside the carousel of compatible bonus cards,
+  and in a window narrower than 1400px over part of that carousel as well (190 of its 200px at 1000×800, 72 of its 256px at 1280×800),
+  which holds no control.
   So does the box of a bird's page that has no plate's column,
   in a window from 1960px wide that is too low for it under its mark:
   after the column of the card's texts there is the sheet's own margin and then the window's ground beside the sheet,
