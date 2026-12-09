@@ -1382,6 +1382,20 @@ describe('DailyPageComponent', () => {
       expect(games).toEqual([tried(1), tried(2), tried(3)])
     })
 
+    // A page that has told nothing of a puzzle knows its game by the record alone. Where another
+    // tab played and then cleared the results, the record is gone as it is after results cleared
+    // and a page loaded again, and this page's game is told from its first guess.
+    it('is told a game from its first guess where another tab played and cleared the results before this page told anything', () => {
+      open({ accepted: false })
+      otherTab(progress => withGuess(withGuess(progress, TODAY, wrong(2)[0], answer()), TODAY, wrong(2)[1], answer()))
+      expect(element.querySelectorAll('app-daily-row').length).toBe(2)
+      expect(games).toEqual([])
+      otherTab(() => emptyProgress())
+      expect(element.querySelectorAll('app-daily-row').length).toBe(0)
+      guess(wrong(1)[0])
+      expect(games).toEqual([tried(1)])
+    })
+
     // Both sheets say what is counted of a game. The sentence about the count without cookies
     // is there wherever this build counts visits, and the sheets are what they were otherwise.
     it('is spoken of in the results and in how to play wherever visits are counted, and nowhere else', () => {

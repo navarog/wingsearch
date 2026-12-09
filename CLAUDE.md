@@ -5349,6 +5349,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and so is a game in a browser that refuses storage once the page is loaded again:
   the record is what could say,
   and it is gone.
+  So is a game on a page that had told nothing of the puzzle when another tab played it and cleared the results.
   **The counter counts visitors, not requests.**
   With "Sessions" on it counts a name once for one browser name behind one internet address in eight hours.
   So its figures say how many such visitors made a first guess, a fourth, or gave up, and not how many guesses were made: a name that such a visitor sends again in that time adds nothing.
