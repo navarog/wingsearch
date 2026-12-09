@@ -1,0 +1,506 @@
+{
+ "bird": "Cyanocorax formosus",
+ "slug": "white-throated-magpie-jay",
+ "name": "White-Throated Magpie-Jay",
+ "sources": {
+  "wikipedia": "White-throated_magpie-jay",
+  "wikidata": "Q28823117"
+ },
+ "why": [
+  "The article’s description begins with two marks of the bird, a tail of unusual length and a curved crest, so the lead is these two, in two lines. The length and the weight, the colours, and what differs between the subspecies and between the sexes follow under Size and look.",
+  "The bird has no book and no picture, and its article is short (25 sentences): the page rests on it and on the item’s status. The article tells nothing of a nest, so Nesting is left out, and the card’s nest with it. The two heights of one sentence stand on a ruler; the map is filled for Jalisco alone, the one land of the map’s set that a sentence names outright as a place of the bird."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long tail and the crest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This large magpie-jay’s tail is particularly long. On its head it wears a crest of feathers, slightly curved.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "crest1",
+      "say": "One of the three subspecies has a black crest. The two others have margins of blue or white on theirs.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "43–56",
+        "unit": "cm",
+        "as": "between 43 and 56 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "205–213",
+        "unit": "g",
+        "as": "205 to 213 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "White: the breast, the belly and under the rump. Blue: the mantle, the wings and the tail, which has whitish edges.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its bill is grey; its eye and its legs are black.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The black-crested subspecies is called the nominate race. Its face is white; the crown is black, and so is the rim of the face, which makes a narrow band round the throat. Below the eye sits a small drop.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The other subspecies have less black.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fem1",
+      "say": "Females look mostly like males. But they are duller on top, the band across their chest is narrower, and their tail is shorter.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of habitat, from arid country to woodlands that are semi-humid.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Height above the sea",
+        "stat": {
+         "id": "alt-top",
+         "fig": "1,250",
+         "unit": "m",
+         "as": "up to 1,250 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Only now and then above",
+        "other": true,
+        "stat": {
+         "id": "alt-usual",
+         "fig": "800",
+         "unit": "m",
+         "as": "higher than 800 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is common where thorn forest or gallery forest grows, in deciduous woodland, at the edges of forests, and on farmed land such as coffee plantations.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "It rarely occurs in forest of columnar cacti.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an omnivore: it eats many kinds of food, from animals and from plants.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats lizards, grain, insects and other invertebrates, and takes the nestlings and eggs of other birds.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Magpie-jays are noisy, and they like company.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Often they travel in flocks that are easy to find, mobbing the people who watch them.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It does not migrate.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "But males leave the territory where they hatched, a few years after they fledge.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MX-JAL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Taxonomy/p3/s1",
+      "from": "Jalisco"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Jalisco is filled whole, though the range is said to lie in thorn forest on the Pacific slope.",
+    "on": [
+     "wp:Taxonomy/p3/s1",
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s, which has the bird hybridize in Jalisco. Of Mexico no other part is filled, and Central America is not filled as a whole. Costa Rica is left plain: the line below names only the north of Puntarenas there, as the far end of the range, and on the map it would stand apart from Jalisco. That line names no land between the two ends, so the map shows less than the range.",
+    "of": [
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "This Central American bird ranges along the Pacific slope, in thorn forest. Jalisco in Mexico is one end of its range; the north of Puntarenas, in Costa Rica, is the other.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "All through its range the bird is common.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Human activities are not thought to threaten it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A young bird needs several years to learn all the food-finding skills its parents have.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Jalisco, white-throated and black-throated magpie-jays hybridize: birds of the two species breed with each other.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Nectar is part of its diet too. It comes from balsa blossoms.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "William Swainson, an English naturalist, formally described the bird in 1827.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "He worked from a specimen that William Bullock, another naturalist, had collected at Temascaltepec in Mexico.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The scientific name Swainson gave it was Pica formosa.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The species part of the name is from formosus, a Latin word that means “beautiful”.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It was formerly placed with black-throated magpie-jays in a genus of their own, Calocitta.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Molecular studies of how the birds are related then brought a change: both species were put into the genus Cyanocorax.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Recognised forms",
+       "stat": {
+        "id": "subsp",
+        "fig": "3",
+        "unit": "subspecies",
+        "as": "Three subspecies",
+        "on": [
+         "wp:Taxonomy/p2/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "With its black-throated relative it forms a superspecies.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a word a child of ten does not know; the fun fact already tells that the two hybridize"
+  },
+  {
+   "say": "The genus Cyanocorax was found not to hold together as one branch while Calocitta stood outside it.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the reason for the move is told in words of the trade; the line under Its names says only that studies led to it"
+  },
+  {
+   "say": "Its length, 43 to 56 cm, as a bar on a ruler of its own.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "a ruler of one row adds nothing to the figure; the page’s ruler is that of the two heights, which share a unit"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays.",
+   "looked": "Wikipedia, “White-throated magpie-jay”, the revision of 1 December 2026: no sentence, list, table or caption speaks of the bird’s own eggs or of its nest; eggs are named once, as food, those of other birds. Wikidata, item Q28823117, as it stood on 1 December 2026: no statement on a clutch."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “White-throated magpie-jay”, the revision of 1 December 2026: no sentence, list, table or caption gives one. Wikidata, item Q28823117, as it stood on 1 December 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree (the card writes capitals). The card’s scientific name is the article’s; the article tells of the older genus Calocitta, and the page tells it under Its names.",
+  "Nesting is left out: no sentence tells of a nest, of the bird’s own eggs or of a clutch. The card’s nest type (a bowl) is therefore not shown: its line belongs to Nesting. The card’s wingspan (59 cm) is the game’s and is not shown either.",
+  "The length and the weight stand in one sentence and are shown as written; the weight’s span is narrow (205 to 213 g). Wikidata gives neither.",
+  "The heights: one sentence has the bird from the level of the sea to 1,250 m at most, and only occasionally above 800 m. Both stand on one ruler; the hedge of the second is in its row’s name, since the generator knows no such hedge.",
+  "The noisy flocks: the article’s opening says this of magpie-jays, the two species together, not of this bird alone. The page says it of magpie-jays, under Behaviour, and not as a fun fact.",
+  "The subspecies: the sentences name one of the three (the nominate race) and no other. Their names and their lands stand in a list of the article, which a page does not cite; the page gives the number and the differences that the sentences tell. Whether the small drop under the eye is black the sentence does not say outright, and the page gives it no colour.",
+  "“Central American”: the article’s opening calls the bird so, and its next sentence begins the range in Jalisco, Mexico. The page repeats both as the article has them.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. One sentence of the article calls the bird common and not held to be in danger from people; it names no status and no year (status_read). The box of the article gives the same status as Wikidata.",
+  "The map rests on sentences alone. Filled: Jalisco, as “Lives”, by the clause “named”, for the sentence that has the bird hybridize there. Mexico is not filled whole: sentences name a part of it that the set has (Jalisco), and by the guide such a land is filled in its parts only. The sentence on the first specimen names a town, Temascaltepec, with Mexico; no area of the set has the town’s name, and the page fills no state for it.",
+  "The map, Costa Rica: the one sentence of the range names it as the far end, and names only a part that the set lacks (the north of Puntarenas). By the guide an end of a range that would stand apart from the other fills is not filled; by the answer of 7 Dec 2026 a land named for a part the set lacks is filled whole by the clause “part”, or may stay unfilled where the part is small. The two meet here. The page leaves Costa Rica plain and says the part in the line under the map. Put to the builder as a decision.",
+  "The map, Central America: the set has an area of that name, and the opening sentence calls the bird Central American. It is not filled whole: the next sentence names the parts (Jalisco at one end, Costa Rica at the other), and by the guide parts are filled where parts are named. Put to the builder as a decision.",
+  "The map, the lands of the list: the article’s list of subspecies names Colima, Michoacán, Puebla, Oaxaca, Chiapas, Guatemala and Costa Rica, and two captions name Honduras and Costa Rica. A list and a caption are no sentences; a page cites none, and the map of a bird without a book is filled for sentences only. These lands stay plain, so the map shows far less than the range. Put to the builder as a decision.",
+  "The food pictures: caterpillars, frogs, fruits (a cherry as a stand-in) and seeds. The pair of the frog with “frogs” is new and has yet to be held by a reader of pictures; the build has no picture of a lizard, a nestling or a flower, and those foods are said in lines.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Wikipedia’s own words: the article has 490 words, so the page may show 24 of them. They are spent on five figures, four food words and one land’s name."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p1/s4",
+   "why": "it names no Red List status and no year: it calls the bird common and not held to be in danger from what people do, which fits Wikidata’s least concern"
+  }
+ ]
+}

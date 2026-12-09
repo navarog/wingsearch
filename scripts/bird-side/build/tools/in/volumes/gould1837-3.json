@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "birdsEuropeIIIGoul",
+  "server": "ia601406.us.archive.org",
+  "dir": "/23/items/birdsEuropeIIIGoul",
+  "work": "gould1837",
+  "volume": "vol. 3",
+  "text_file": "birdsEuropeIIIGoul/birdsEuropeIIIGoul_djvu.xml",
+  "scandata_file": "birdsEuropeIIIGoul/birdsEuropeIIIGoul_scandata.xml",
+  "record_file": "birdsEuropeIIIGoul/record.json"
+ },
+ "files": {
+  "birdsEuropeIIIGoul/birdsEuropeIIIGoul_djvu.xml": {
+   "url": "https://ia601406.us.archive.org/23/items/birdsEuropeIIIGoul/birdsEuropeIIIGoul_djvu.xml",
+   "sha256": "cacfd8e2f9fadbd850a716ee065c5122a0d3e1a2b431d20349022636546f45ee",
+   "bytes": 5738322,
+   "fetched": "2026-12-07T00:08:29Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7721 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "birdsEuropeIIIGoul/birdsEuropeIIIGoul_scandata.xml": {
+   "url": "https://ia601406.us.archive.org/23/items/birdsEuropeIIIGoul/birdsEuropeIIIGoul_scandata.xml",
+   "sha256": "69a83228739de57dfc2015a621a9b7e60c84f0a88ff8e18ddc23d8aaaafb5484",
+   "bytes": 184052,
+   "fetched": "2026-12-07T00:08:35Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7722 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "birdsEuropeIIIGoul/record.json": {
+   "url": "https://archive.org/metadata/birdsEuropeIIIGoul",
+   "sha256": "04aa4fda4d2bf9e7e00c10e90bbc900337481540aa57644f41a7537c99337615",
+   "bytes": 64458,
+   "fetched": "2026-12-04T17:41:46Z",
+   "kind": "record",
+   "log": "fetch-log line 3844 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

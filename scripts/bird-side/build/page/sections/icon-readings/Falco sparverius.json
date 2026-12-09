@@ -1,0 +1,23 @@
+{
+ "bird": "Falco sparverius",
+ "readings": [
+  {
+   "icon": "delapouite/rat",
+   "word": "mice",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a rat or mouse seen from the side, sitting up on its hind legs with front paws held up; round ear, pointed snout with a small dot at the nose, long thin curled tail (could also be: a mouse (the heavy body and thick long tail make rat likelier))",
+   "verdict": "stand-in",
+   "note": "The sitting rodent with its heavy body and thick long tail reads as a rat rather than a mouse, so a visitor sees the right kind of food (a small rodent) but not exactly a mouse.",
+   "round": "620"
+  },
+  {
+   "icon": "delapouite/cricket",
+   "word": "grasshoppers",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a grasshopper seen from the side, head to the right; eye, short feelers, folded wings along the back, short front legs, big bent jumping leg at the back; drawn in broken stencil-like strokes (could also be: a cricket or locust (same sort of insect); at a very quick look the broken strokes could pass for a fly or a jumble of lines, grasshopper is likelier)",
+   "verdict": "fits",
+   "note": "On a closer look the picture shows a grasshopper from the side with wings, feelers and the big bent jumping leg, which is the thing the word names, though the broken strokes make it a little slow to read.",
+   "round": "620"
+  }
+ ]
+}

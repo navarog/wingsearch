@@ -1,0 +1,27 @@
+{
+ "bird": "Houbaropsis bengalensis",
+ "fills": [
+  {
+   "area": "IN-UP",
+   "kind": "lives",
+   "words": "Uttar Pradesh",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Terai of Nepal",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KHM",
+   "kind": "lives",
+   "words": "Cambodia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

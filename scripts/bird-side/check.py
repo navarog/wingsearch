@@ -83,6 +83,9 @@ STYLE_OF_AN_ELEMENT = re.compile(r'(?:(?:left|width):[\d.]+%|opacity:[\d.]+|whit
 # rule begins at a map (the map's class, the group of its lands, the id of a bird's own lands) and goes down from
 # there, and sets nothing but how a land or a mark is filled and stroked and how the map lies in its place.
 NEVER_IN_A_STYLE = r'[<@\\]|url|expression|import|behavior|binding'
+# A map's own id is made of its bird's name, and a name is no word of a style: “url” stands in “curlew”. The words above are
+# looked for in the style with those ids read as “#map”; an id is small letters, figures and hyphens and ends at its “-b”.
+MAP_ID = re.compile(r'#map-[a-z0-9-]+-b(?![A-Za-z0-9_-])')
 MAP_SELECTOR = re.compile(r'(?:\.rangemap|\.rm-b|#map-[a-z0-9-]+-b)(?![A-Za-z0-9_-])(?:[ .#:A-Za-z0-9_-]|\([ .#:,A-Za-z0-9_-]*\))*')
 MAP_PROPERTIES = {'background', 'display', 'fill', 'height', 'shape-rendering', 'stroke', 'stroke-linejoin', 'stroke-width', 'vector-effect', 'width'}
 MAP_VALUE = re.compile(r'[A-Za-z0-9_ .,#%()-]+')
@@ -188,7 +191,7 @@ HOSTS = set()
 
 def map_style_problems(css):
     """What is wrong with a map's own style sheet, as the app's gate reads it (bird-side-markup.ts)."""
-    never = re.search(NEVER_IN_A_STYLE, css, re.I)
+    never = re.search(NEVER_IN_A_STYLE, MAP_ID.sub('#map', css), re.I)
     if never:
         return ['the map’s style holds more than rules of fill and stroke: %s' % never.group(0)]
     bad = []

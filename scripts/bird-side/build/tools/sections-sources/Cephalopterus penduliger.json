@@ -1,0 +1,26 @@
+{
+ "bird": "Cephalopterus penduliger",
+ "files": {
+  "sections/wikipedia/Long-wattled_umbrellabird.html": {
+   "url": "https://en.wikipedia.org/wiki/Long-wattled_umbrellabird",
+   "fetched": "2026-12-07T12:57:02Z",
+   "bytes": 147813,
+   "sha256": "013302229f1f3c80aa4ee3e935272422e9aa50d8ea9ebc226e514eb3bc9d0a5f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q908238.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q908238.json",
+   "fetched": "2026-12-05T05:33:14Z",
+   "bytes": 118841,
+   "sha256": "3c27786cf0bf6fd4122b5cef4b3f22b3106b986e553039cfc168d60656fd6840",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q908238.html": {
+   "url": "https://www.wikidata.org/wiki/Q908238",
+   "fetched": "2026-12-07T12:57:33Z",
+   "bytes": 425990,
+   "sha256": "4945de8368bc10ea8abcc847233dbfac480b2abc920040cd4c036eed941864a9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

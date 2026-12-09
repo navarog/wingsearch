@@ -1,0 +1,93 @@
+{
+ "bird": "Pernis apivorus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "distributed throughout Europe during the summer",
+   "fact": "map1"
+  },
+  {
+   "area": "TUN",
+   "kind": "lives",
+   "words": "a regular migrant in Tunisia, less frequent in Egypt",
+   "fact": "map2"
+  },
+  {
+   "area": "EGY",
+   "kind": "lives",
+   "words": "a regular migrant in Tunisia, less frequent in Egypt",
+   "fact": "map2"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "Eastern Siberia, where it becomes rare, as it is also in China and Japan",
+   "fact": "map4",
+   "why": "the book calls the bird rare in these lands: found there, though seldom",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "Eastern Siberia, where it becomes rare, as it is also in China and Japan",
+   "fact": "map4",
+   "why": "the book calls the bird rare in these lands: found there, though seldom",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "Eastern Siberia, where it becomes rare, as it is also in China and Japan",
+   "fact": "map4",
+   "why": "the book calls the bird rare in these lands: found there, though seldom",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "ZAF",
+   "kind": "winters",
+   "words": "visits South Africa and Madagascar in winter",
+   "fact": "map3"
+  },
+  {
+   "area": "MDG",
+   "kind": "winters",
+   "words": "visits South Africa and Madagascar in winter",
+   "fact": "map3"
+  },
+  {
+   "area": "KAZ",
+   "kind": "lives",
+   "words": "Kazakhstan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "between 43° N. lat. and the Arctic circle",
+   "why": "limits told by a line of latitude and by the Arctic circle; the map draws whole areas and no such line",
+   "fact": "nd1"
+  },
+  {
+   "words": "to Bulgaria, Italy as far as the Adriatic, the Pyrenees, and the mountain forests of Northern Spain",
+   "why": "limits (“to”, “as far as”): the book says how far south the bird is spread in summer",
+   "fact": "nd2"
+  },
+  {
+   "words": "throughout the Mediterranean basin",
+   "why": "the basin of a sea, not an area of the map’s set; the book knows the bird there mainly on passage",
+   "fact": "nd3"
+  },
+  {
+   "words": "traversing the Straits of Gibraltar from Morocco",
+   "why": "a strait, and a direction (“from”): the book tells where the flocks cross on passage",
+   "fact": "nd4"
+  },
+  {
+   "words": "through Turkestan",
+   "why": "a direction (“eastward … through”), and no area of the map’s set has that name",
+   "fact": "nd5"
+  }
+ ]
+}

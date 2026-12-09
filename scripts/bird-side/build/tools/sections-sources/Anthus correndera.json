@@ -1,0 +1,26 @@
+{
+ "bird": "Anthus correndera",
+ "files": {
+  "sections/wikipedia/Correndera_pipit.html": {
+   "url": "https://en.wikipedia.org/wiki/Correndera_pipit",
+   "fetched": "2026-12-07T12:50:00Z",
+   "bytes": 149026,
+   "sha256": "fddd5c2c4c2c8a2e67885a6db87f5d2f50fcaecf9c2d2e955bd4361fa4318470",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1589993.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1589993.json",
+   "fetched": "2026-12-05T05:31:10Z",
+   "bytes": 118971,
+   "sha256": "e2c930adc0424b989b0bfede3ab54542ccc69307cd1da420a01c983280add35f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1589993.html": {
+   "url": "https://www.wikidata.org/wiki/Q1589993",
+   "fetched": "2026-12-07T12:50:27Z",
+   "bytes": 430896,
+   "sha256": "b701e2a8f4e8eaf56c1c18e308641fbc93b571d09bc7155b4a3e786ff24b8ec1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

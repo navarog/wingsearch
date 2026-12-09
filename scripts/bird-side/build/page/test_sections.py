@@ -79,6 +79,7 @@ import overlap  # noqa: E402
 import sections_readings  # noqa: E402
 import sections_texts  # noqa: E402
 import wikidata_entity  # noqa: E402
+import ties  # noqa: E402
 import wikipedia_read  # noqa: E402
 from proof import prove_file  # noqa: E402
 
@@ -159,6 +160,14 @@ def plain(markup):
     t = re.sub(r'<(sup|style|script)\b.*?</\1>', '', markup, flags=re.S)
     t = re.sub(r'<[^>]+>', '', t)
     return first.norm(html.unescape(t))
+
+
+def raw_item(b, ref='wd:'):
+    """(the reading, the entity as the pinned bytes have it, the words of its item page) of the item a statement of
+    Wikidata's is read in: the page's item; for a bird taken by its row of the list of ties, the item the row names
+    for the status when the statement is the status."""
+    wd, files = b.wd_of(ref[3:])
+    return wd, json.loads(slurp(os.path.join(SRC, files[0])))['entities'][wd['item']], wikidata_entity.labels_of(slurp(os.path.join(SRC, files[1])))
 
 
 def article(b):
@@ -408,6 +417,9 @@ class ThePage(unittest.TestCase):
         lines = (list(sections.LICENCE_NOTE.values()) + list(sections.LICENCE_NOTE_NO_BOOK.values()) + list(sections.MAP_WITHOUT_A_BOOK.values())
                  + [sections.MAP_LINE_WIKIPEDIA_ALONE, sections.NO_STATUS, sections.NO_STATUS_FROM])
         self.assertEqual(len(lines), 11)
+        # the build of 7 Dec 2026: the fixed words of a bird taken by its row of the list of ties (the names stand as “%s”)
+        lines += list(sections.TIE_WORDS.values()) + [sections.WD_LINE_TIED]
+        self.assertEqual(len(lines), 19)
         for line in lines:
             got = read.get(hashlib.sha256(line.encode('utf-8')).hexdigest())
             self.assertIsNotNone(got, 'no reader has read the fixed line “%s” as it stands' % line[:80])
@@ -675,6 +687,7 @@ class TheSources(unittest.TestCase):
                         continue
                     who = '%s %s (%s)' % (b.slug, f['id'], ref)
                     st = b.entry(ref)['st']
+                    entity, labels = raw_item(b, ref)[1:]            # the item the statement is read in (a tied bird's status: the item its row names)
                     raw = [c for c in entity['claims'].get(st['property_id'], []) if c['id'] == st['statement']]
                     show(len(raw) == 1, '%s: the entity data has no statement %s' % (who, st['statement']))
                     if len(raw) != 1:
@@ -699,13 +712,13 @@ class TheSources(unittest.TestCase):
         self.assertIn('P7725', sections.WD_COUNTS)
         show, seen = Shown(self), 0
         for b, _ in built():
-            entity = json.loads(slurp(os.path.join(SRC, b.wd_files[0])))['entities'][b.wdr['item']]
             for f in b.facts:
                 for ref in f['refs']:
                     if not (ref.startswith('wd:') and ref[3:].partition(':')[0] in sections.WD_COUNTS):
                         continue
                     seen += 1
                     st = b.entry(ref)['st']
+                    entity = raw_item(b, ref)[1]
                     raw = [c for c in entity['claims'].get(st['property_id'], []) if c['id'] == st['statement']]
                     show(len(raw) == 1, '%s %s: the entity data has no statement %s' % (b.slug, f['id'], st['statement']))
                     for c in raw:
@@ -716,7 +729,7 @@ class TheSources(unittest.TestCase):
     def test_the_status_is_wikidatas_with_the_year_of_its_reference(self):
         for b, page in pages():
             status = [f for f in b.facts if f['kind'] == 'wd' and f.get('wd') == 'P141']
-            entity = json.loads(slurp(os.path.join(SRC, b.wd_files[0])))['entities'][b.wdr['item']]      # the bytes, read without the reader tool
+            wd, entity, labels = raw_item(b, 'wd:P141')      # the bytes of the item the status is read in, read without the reader tool
             claims = [c for c in entity['claims'].get('P141', []) if c.get('rank') != 'deprecated']
             best = [c for c in claims if c['rank'] == 'preferred'] or claims
             if not (len(best) == 1 and best[0].get('references')):
@@ -725,7 +738,7 @@ class TheSources(unittest.TestCase):
                 none = [f for f in b.facts if f['kind'] == 'none' and f.get('what') == 'status']
                 self.assertEqual((len(status), len(none)), (0, 1), '%s: the item has no status with a reference; the page says so once and shows none' % b.slug)
                 self.assertEqual((none[0]['shown'], none[0]['part']), (sections.NO_STATUS, 'conservation'), b.slug)
-                self.assertIn(none[0]['looked'], [sections.NO_STATUS_LOOKED['bare' if best else 'none'] % (b.wdr['item'], b.wd_day())], b.slug)
+                self.assertIn(none[0]['looked'], [sections.NO_STATUS_LOOKED['bare' if best else 'none'] % (wd['item'], b.wd_day(wd))], b.slug)
                 tile = re.search(r'<div class="sx-tile sx-status" data-status="none">.*?</div>', page, re.S)
                 self.assertIsNotNone(tile, '%s: no tile that says no status was found' % b.slug)
                 self.assertIn('data-fact="%s">%s</span>' % (none[0]['id'], html.escape(sections.NO_STATUS)), tile.group(0), b.slug)
@@ -741,7 +754,7 @@ class TheSources(unittest.TestCase):
             year, how = wikidata_entity.reference_year(st)
             raw = next(c for c in entity['claims']['P141'] if c['id'] == st['statement'])
             in_bytes = json.dumps(raw['references'], ensure_ascii=False)
-            self.assertIn(str(year), in_bytes + ' '.join(wikidata_entity.labels_of(slurp(os.path.join(SRC, b.wd_files[1]))).get(q, '') for q in re.findall(r'Q\d+', in_bytes)),
+            self.assertIn(str(year), in_bytes + ' '.join(labels.get(q, '') for q in re.findall(r'Q\d+', in_bytes)),
                           '%s: the year %s is not in the statement’s reference' % (b.slug, year))
             p = first.Page(page_path(b))
             self.assertIn(('wd:P141:year', sections.STATUS_WHEN[how] % year), p.of('data-wd'), '%s: the page does not give the year of the status' % b.slug)
@@ -980,6 +993,34 @@ class TheRecord(unittest.TestCase):
                 a = answers[b.name].get('%s-%d' % (e['id'], k + 1))
                 show(a is not None and part['text'] in (a.get('words'), (a.get('read_again') or {}).get('words')),
                      '%s: part %d of the passage %s has no answer of a second reading for its present words (tools/in/second-reading/%s.json)' % (b.slug, k + 1, e['id'], b.name))
+        show.done()
+
+    def test_no_difference_that_a_second_reading_found_is_left_open(self):
+        """A second reader who finds the print other than the words leaves an answer that somebody has to look at. Until
+        then the merge keeps “NOT YET LOOKED AT” beside it (tools/second_merge.py), the data file carries those words
+        after “read against the picture a second time”, and the passage is not read twice: it is mended and read
+        again, or what was seen on the picture is written in the place of those words. Read in the record on the disk
+        (no row that rests on a book carries them), and behind it in the list of the answers themselves
+        (tools/in/second-reading/<Scientific name>.json), for every part of a passage that a page rests on."""
+        show = Shown(self)
+        on_books = [r for r in rows('FACTS.tsv') if r['source_kind'] == 'book']
+        birds = {b.name: b for b, _ in built()}
+        if any(rests_on_a_book(b) for b in birds.values()):
+            self.assertGreater(len(on_books), 0)
+        answers = {}
+        for r in on_books:
+            show(sections.OPEN_ANSWER not in r['second_reading'], '%s %s: a difference that the second reading found in the passage %s has not been looked at (the record says: “%s”)' % (
+                r['bird'], r['fact'], r['entry'], r['second_reading']))
+            b = birds[r['bird']]
+            if b.name not in answers:
+                path = os.path.join(HERE, '..', 'tools', 'in', 'second-reading', b.name + '.json')
+                answers[b.name] = json.loads(slurp(path))['entries'] if os.path.exists(path) else {}
+            e = b.entry(r['entry'])
+            for k in range(len(e['parts'])):
+                a = answers[b.name].get('%s-%d' % (e['id'], k + 1)) or {}
+                show(sections.OPEN_ANSWER not in (a.get('then') or ''),
+                     '%s: the answer of the second reading for part %d of the passage %s is a difference that nobody has looked at yet (tools/in/second-reading/%s.json: “%s”)' % (
+                         b.slug, k + 1, e['id'], b.name, a.get('then')))
         show.done()
 
     def test_the_notes_of_a_spec_hold_no_row_of_wikipedias_words(self):
@@ -1479,8 +1520,8 @@ class TheFamily(unittest.TestCase):
             sources = re.search(r'<section class="part p-sources.*?</section>', face, re.S).group(0)
             if any(r.startswith('wp:') for f in b.facts for r in f['refs']):
                 self.assertIn(html.escape(b.wp['permalink']), sources)
-            if any(r.startswith('wd:') for f in b.facts for r in f['refs']):
-                self.assertIn(html.escape(b.wdr['permalink']), sources)
+            for ref in [r for f in b.facts for r in f['refs'] if r.startswith('wd:')]:
+                self.assertIn(html.escape(b.wd(ref[3:])['permalink']), sources, '%s: the item %s rests on is not among the sources' % (b.slug, ref))
 
 
 class ThePictures(unittest.TestCase):
@@ -1586,6 +1627,217 @@ class NothingFromOutside(unittest.TestCase):
             m = bad.search(text)
             shown(m is None, '%s: %r' % (name, m and text[max(0, m.start() - 40):m.end() + 20]))
         shown.done()
+
+
+class TheTies(unittest.TestCase):
+    """The 44 birds whose Wikidata item is odd (ruled 6 Dec 2026). A bird that has a row in the list of ties
+    (tools/in/ties.json, made by tools/ties.py from the list of the 44 and the answers) is built by that row: its status
+    and its article may come from another item than the card's own. Its page says under which name Wikidata holds what
+    it took, in the build's fixed words (sections.TIE_WORDS), and shows the tie itself nowhere as a fact. A bird without
+    a row shows none of it. Everything is read here from the row and from the pinned bytes, not from the generator."""
+
+    def raw(self, q):
+        return json.loads(slurp(os.path.join(SRC, 'sections/wikidata/%s.json' % q)))['entities'][q]
+
+    def names(self, q):
+        return [c['mainsnak']['datavalue']['value'] for c in self.raw(q)['claims'].get('P225', []) if c.get('rank') != 'deprecated']
+
+    def tied(self):
+        return [(b, page, ties.rows()[b.name]) for b, page in pages() if ties.rows().get(b.name, {}).get('kind', 'NONE') != 'NONE']
+
+    def test_the_list_of_ties_is_what_the_list_of_the_44_and_the_answers_make(self):
+        self.assertEqual(slurp(ties.LIST), ties.text_of(ties.make()), 'tools/in/ties.json is not what tools/ties.py makes of lists/THE-44.tsv and lists/THE-44-ANSWERS.md')
+        doc = json.loads(slurp(ties.LIST))
+        self.assertEqual(doc['from'], {'lists/THE-44.tsv': sha(ties.THE_44), 'lists/THE-44-ANSWERS.md': sha(ties.ANSWERS)})
+        self.assertEqual(len(doc['birds']), 44)
+        for name, row in doc['birds'].items():
+            self.assertLessEqual(set(row['says']), set(ties.SAYS), name)
+        # every fixed word a row can ask for is a line of the generator's, and none of the generator's is asked for by no row
+        asked = {k for row in doc['birds'].values() for k in row['says']}
+        have = {k if not k.startswith('subspecies-') or k == 'subspecies-held' else 'subspecies' for k in sections.TIE_WORDS}
+        self.assertEqual(asked, have)
+
+    def test_a_bird_without_a_row_shows_no_word_of_a_tie(self):
+        seen = 0
+        for b, page in pages():
+            row = ties.rows().get(b.name)
+            if row is not None and row['kind'] != 'NONE':
+                continue
+            seen += 1
+            self.assertIsNone(b.tie, b.slug)
+            self.assertIs(b.wds, b.wdr, '%s: the status is read in another item than the page’s, and the bird is not taken by a row of the list of ties' % b.slug)
+            self.assertNotIn('wikidata_status', b.spec['sources'], b.slug)
+            self.assertNotIn('data-wd="tie:', page, '%s: a word of a tie on the page of a bird that is not taken by a row of the list of ties' % b.slug)
+            self.assertNotIn('sx-tie', page, b.slug)
+            text = plain(page)
+            for key, words in sections.TIE_WORDS.items():
+                frame = [w for w in re.split(r'%s|“%s”', words) if len(w.strip()) > 12]
+                for w in frame:
+                    self.assertNotIn(first.norm(w), text, '%s: the fixed words of a tie (“%s”) on the page of a bird without a row' % (b.slug, w.strip()))
+            # the opening of a box that reads another item (“Wikidata’s item Q…, under the name …, says:”); the words
+            # “under the name” alone may stand in any page's own lines
+            opening = re.escape(first.norm(sections.WD_LINE_TIED.split('%s')[0])) + r'\s*Q\d+' + re.escape(first.norm(sections.WD_LINE_TIED.split('%s')[1]))
+            self.assertNotRegex(text, opening, '%s: a box says that it reads another item under a name, and the bird is not taken by a row' % b.slug)
+            self.assertEqual([r for r in rows('PAGE-TEXTS.tsv') if r['page'] == 'sections/%s.html' % b.slug and r['key'].startswith('tie:')], [], b.slug)
+        self.assertEqual(seen + len(self.tied()), len(pages()))
+
+    def test_a_tied_bird_says_under_which_name_wikidata_holds_what_it_took(self):
+        for b, page, row in self.tied():
+            p = first.Page(page_path(b))
+            said = [(k, t) for k, t in p.of('data-wd') if k.startswith('tie:')]
+            own, status_item, article_item = row['card_item'], row['status_item'], row['article_item']
+            # the names, read in the pinned bytes of the items: what the row says, and what the page says
+            self.assertIn(row['status_held_under_the_name'], self.names(status_item), '%s: the status item does not carry the name the row says' % b.slug)
+            self.assertEqual([row['article_held_under_the_name']], self.names(article_item), b.slug)
+            want = []
+            # at the status: the Conservation part's tile
+            want.append(('tie:status:status-name', sections.TIE_WORDS['status-name'] % row['status_held_under_the_name']))
+            if status_item != own and 'subspecies-held' in row['says']:
+                want.append(('tie:status:subspecies-held', sections.TIE_WORDS['subspecies-held'] % b.name))
+            if status_item != own and 'subspecies' in row['says']:
+                want.append(('tie:status:subspecies-status', sections.TIE_WORDS['subspecies-status'] % b.name))
+            if status_item != own and 'site-link' in row['says']:
+                want.append(('tie:status:site-link', sections.TIE_WORDS['site-link']))
+            n_status = len(want)
+            # at the article: the Sources
+            if article_item != own:
+                want.append(('tie:article:article-name', sections.TIE_WORDS['article-name'] % row['article_held_under_the_name']))
+            if 'title' in row['says']:
+                pinned_page = slurp(os.path.join(SRC, b.wp_file))
+                came = re.search(r'"wgRedirectedFrom":"((?:[^"\\]|\\.)*)"', pinned_page)
+                self.assertIsNotNone(came, '%s: the row takes a link to a redirect as it stands, and the pinned page was not reached under another title' % b.slug)
+                linked = json.loads('"%s"' % came.group(1)).replace('_', ' ')
+                self.assertEqual(linked, self.raw(article_item)['sitelinks']['enwiki']['title'], b.slug)
+                self.assertNotEqual(article(b)['title'], linked, b.slug)
+                want.append(('tie:article:title', sections.TIE_WORDS['title'] % (linked, article(b)['title'])))
+            if article_item != own and 'subspecies-held' in row['says']:
+                want.append(('tie:article:subspecies-held', sections.TIE_WORDS['subspecies-held'] % b.name))
+            if article_item != own and 'subspecies' in row['says']:
+                want.append(('tie:article:subspecies-article', sections.TIE_WORDS['subspecies-article'] % b.name))
+            if article_item != own and 'site-link' in row['says']:
+                want.append(('tie:article:site-link', sections.TIE_WORDS['site-link']))
+            self.assertEqual(said, want, '%s: the page does not say of its tie what its row of the list of ties asks for, word for word and in its place' % b.slug)
+            tile = re.search(r'<div class="sx-tile sx-status" data-status="[^"]*">.*?</div>', page, re.S)
+            self.assertIsNotNone(tile, '%s: a tied bird without a status tile' % b.slug)
+            self.assertNotEqual(tile.group(0).split('"')[3], 'none', '%s: the row names a status with a reference, the page shows none' % b.slug)
+            sources = re.search(r'<section class="part p-sources.*?</section>', page, re.S).group(0)
+            item = re.search(r'<li><span data-source="wikipedia">.*?</li>', sources, re.S)
+            self.assertIsNotNone(item, '%s: the Sources do not name the article' % b.slug)
+            for k, (key, text) in enumerate(want):
+                where = tile.group(0) if k < n_status else item.group(0)
+                self.assertIn('data-wd="%s">%s</span>' % (key, html.escape(text)), where, '%s: “%s” does not stand %s' % (b.slug, text, 'at the status' if k < n_status else 'at the article, in the Sources'))
+            # and they are texts of the page, for the sheet for translation
+            mine = {(r['key'], r['text']) for r in rows('PAGE-TEXTS.tsv') if r['page'] == 'sections/%s.html' % b.slug and r['mark'] == 'data-wd'}
+            for key, text in want:
+                self.assertIn((key, text), mine, '%s: “%s” is no row of PAGE-TEXTS.tsv' % (b.slug, text))
+            # in the sheet they are translated in part, by a rule of their own: what stays is a scientific name or a title,
+            # and no label that Wikidata has in the language (the sheet has a text once a page, however often the page says it)
+            sheet = {r['text']: (r['translate'], r['rule']) for r in sections_texts.rows_of(b) if r['mark'] == 'data-wd' and r['key'].startswith('tie:')}
+            self.assertEqual(set(sheet), {text for _, text in want}, '%s: the words of the tie in the sheet for translation are not the ones on the page' % b.slug)
+            for key, text in want:
+                how, why = sheet.get(text, ('no row', ''))
+                self.assertEqual(how, 'part', '%s: “%s” in the sheet for translation' % (b.slug, text))
+                self.assertIn('the scientific name', why, '%s: the sheet’s rule for “%s” does not say that the scientific name stays' % (b.slug, text))
+                self.assertNotIn('label', why, '%s: the sheet’s rule for “%s” speaks of Wikidata’s labels in the language: the name in these words is no label' % (b.slug, text))
+            # the site's own species link is the tie of a bird that no statement ties: the bird's links name the article
+            if 'site-link' in row['says']:
+                self.assertEqual(sections.LINKS['birds'][b.name].get('w', '').replace('_', ' '), row['article'], b.slug)
+                self.assertEqual(row['tie_statements'], [], b.slug)
+
+    def test_what_a_tied_bird_takes_is_what_its_row_names_and_stands_in_the_pinned_items(self):
+        for b, page, row in self.tied():
+            read, why = ties.hold(row, lambda q: (self.raw(q), ''), b.name)
+            self.assertIsNotNone(read, '%s: the row does not hold against the pinned files: %s' % (b.slug, why))
+            self.assertEqual(b.wdr['item'], row['article_item'], '%s: the page’s item is not the one whose link gives the article' % b.slug)
+            self.assertEqual(b.wds['item'], row['status_item'], '%s: the status is not read in the item the row names' % b.slug)
+            st = b.entry('wd:P141')['st']
+            self.assertEqual(st['statement'].lower(), row['status_statement'].lower(), '%s: the status shown is not the statement the row names' % b.slug)
+            raw = [c for c in self.raw(row['status_item'])['claims']['P141'] if c['id'] == st['statement']]
+            self.assertEqual([c['mainsnak']['datavalue']['value']['id'] for c in raw], [row['status_id']], b.slug)
+            status = [f for f in b.facts if f['kind'] == 'wd' and f.get('wd') == 'P141']
+            self.assertEqual(len(status), 1, b.slug)
+            # the article is the one the row's item links: the pinned page carries that title, or was reached under it
+            link = self.raw(row['article_item'])['sitelinks']['enwiki']
+            self.assertEqual(link['title'], row['article'], b.slug)
+            self.assertEqual(sections.SOURCES[b.wp_file]['url'], link['url'], '%s: the pinned article is not the one the row’s item links' % b.slug)
+            # every statement of the tie stands in the pinned data of its item, by its id, and is not deprecated
+            for s in row['tie_statements']:
+                hit = [c for c in self.raw(s['on'])['claims'].get(s['property'], []) if c['id'].lower() == s['statement'].lower()]
+                self.assertEqual(len(hit), 1, '%s: the statement of the tie %s does not stand in the pinned data of %s' % (b.slug, s['statement'], s['on']))
+                self.assertNotEqual(hit[0]['rank'], 'deprecated', b.slug)
+                self.assertEqual(hit[0]['mainsnak']['datavalue']['value']['id'], s['names'], b.slug)
+            # the box of a statement read in an item that is not the card's own names that item with its name
+            for f in b.facts:
+                for ref in [r for r in f['refs'] if r.startswith('wd:')]:
+                    wd = b.wd(ref[3:])
+                    line = b.wd_line(b.entry(ref)['st'])
+                    if wd['item'] != row['card_item']:
+                        name = row['status_held_under_the_name'] if wd['item'] == row['status_item'] else row['article_held_under_the_name']
+                        self.assertTrue(line.startswith('Wikidata’s item %s, under the name %s, says: ' % (wd['item'], name)), '%s %s: %s' % (b.slug, f['id'], line))
+                        self.assertIn(name, self.names(wd['item']), b.slug)
+                    else:
+                        self.assertTrue(line.startswith('Wikidata’s item of the bird (%s) says: ' % wd['item']), '%s %s: %s' % (b.slug, f['id'], line))
+                    self.assertIn(html.escape(line), page, '%s %s: the box does not carry the line' % (b.slug, f['id']))
+
+    def test_the_tie_is_nowhere_shown_as_a_fact(self):
+        """The statements that tie two items (a synonym, an original combination, a parent taxon) are the ground on which a
+        status or an article is taken from the other item. Most have no reference; none is shown. Held on the page and in its
+        record: no statement rests on one, no id of one and none of Wikidata's words for their properties stands anywhere, and an
+        item of the row from which nothing is shown (the card's own, the one a tie goes through) is not named."""
+        properties = sorted({s['property'] for row in ties.rows().values() for s in row['tie_statements']})
+        self.assertTrue(properties)
+        self.assertEqual([p for p in properties if p in wikidata_entity.PROPS], [], 'a property of a tie is one the reader tool reads: a statement could rest on it')
+        for b, page, row in self.tied():
+            text = re.sub(r'data:[a-z/+-]+;base64,[A-Za-z0-9+/=]+', '', page)
+            mine = '\n'.join('\t'.join(r.values()) for name in ('FACTS.tsv', 'PAGE-TEXTS.tsv') for r in rows(name) if b.name in (r.get('bird'), ) or r.get('page') == 'sections/%s.html' % b.slug)
+            words = set()
+            for q in row['items']:
+                labels = wikidata_entity.labels_of(slurp(os.path.join(SRC, 'sections/wikidata/%s.html' % q)))
+                words |= {labels[p] for p in properties if p in labels}
+            self.assertTrue(words or not row['tie_statements'], '%s: the pinned item pages have no words for the properties of the tie' % b.slug)
+            for where, hay in (('the page', text), ('the record', mine)):
+                for s in row['tie_statements']:
+                    self.assertNotIn(s['statement'].lower(), hay.lower(), '%s: %s carries the id of a statement of the tie' % (b.slug, where))
+                for w in sorted(words):
+                    self.assertNotRegex(first.norm(plain(hay)) if where == 'the page' else hay, r'(?i)\b%s\b' % re.escape(w), '%s: %s carries Wikidata’s words for a property of the tie (“%s”)' % (b.slug, where, w))
+                for p in properties:
+                    self.assertNotRegex(hay, r'\b%s\b' % p, '%s: %s names the property %s of the tie' % (b.slug, where, p))
+                shown = {b.wd(r[3:])['item'] for f in b.facts for r in f['refs'] if r.startswith('wd:')}
+                for q in row['items']:
+                    if q not in shown:
+                        self.assertNotRegex(hay, r'\b%s\b' % q, '%s: %s names %s, an item of the row from which the page shows nothing' % (b.slug, where, q))
+            for f in b.facts:
+                self.assertFalse(any(r.startswith('wd:') and r[3:].partition(':')[0] in properties for r in f['refs']), '%s %s rests on a statement of the tie' % (b.slug, f['id']))
+
+
+class APageWithoutANumber(unittest.TestCase):
+    """A book whose text pages carry no number (a folio of plates). The pick says of such a page “unnumbered page”
+    (tools/batch_choose.py read … --page), and the page says it in those words where it would say “p. 41”."""
+
+    def test_an_unnumbered_page_is_said_in_its_own_words_and_a_numbered_one_as_before(self):
+        self.assertEqual(make.page_word('41'), 'p. 41')
+        self.assertEqual(make.page_word('unnumbered page'), 'unnumbered page')
+        self.assertEqual(make.pages_word(['41', '42']), 'pp. 41–42')
+        self.assertEqual(make.pages_word(['41', '43']), 'pp. 41, 43')
+        self.assertEqual(make.pages_word(['unnumbered page']), 'unnumbered page')
+        self.assertEqual(make.pages_word(['41', 'unnumbered page']), 'p. 41, unnumbered page')
+        volume = sorted(make.BOOKS)[0]
+        work = make.work_of(volume)
+
+        class Stub:
+            def __init__(self, pages):
+                self.facts = [{'refs': ['e%d' % k for k in range(len(pages))]}]
+                self.entries = {'e%d' % k: {'volume': volume, 'parts': [{'page': p}]} for k, p in enumerate(pages)}
+
+            def entry(self, ref):
+                return self.entries[ref]
+
+        self.assertEqual(make.Bird.pages_of(Stub(['unnumbered page', 'unnumbered page']), work), 'Unnumbered page',
+                         'the list of sources: a book of which only unnumbered pages are used')
+        self.assertEqual(make.Bird.pages_of(Stub(['41', '43', '42']), work), 'pp. 41–43')
+        self.assertEqual(make.Bird.pages_of(Stub(['41']), work), 'p. 41')
+        self.assertEqual(make.Bird.pages_of(Stub(['41', 'unnumbered page']), work), 'p. 41; unnumbered page')
+        self.assertTrue(make.cite_long(volume, 'unnumbered page').endswith(', unnumbered page.'), make.cite_long(volume, 'unnumbered page'))
 
 
 if __name__ == '__main__':

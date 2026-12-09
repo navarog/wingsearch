@@ -1,0 +1,35 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print and words agree. The common names stand in small capitals (type style, compared as initial capital plus small letters); CLUCK-/ING-HEN is divided at a line end and read as one word with its own hyphen before HEN. The stress mark after 'gigan' is printed as a short slanted tick (prime-like, not a curly apostrophe); the words give it as a straight apostrophe in the same place.",
+   "words": "A. gigan'teus. (Lat. giganteus, gigantic. The bird would be a giant if it were a Rail, but is a pygmy among Cranes.) Greater Courlan or Courliri. Crying-bird. Clucking-hen. Carau. Limpkin."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All figures, semicolons, commas and the range dashes agree; decimal points stand on the line as full stops.",
+   "words": "Length 24.00–28.00; extent 40.00–44.00; wing 12.00–14.00; tail 6.00–7.00; bill and tarsus, each, 3.50–5.00."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "All five lines agree, including the multiplication sign in 2.30 x 1.70 and the two semicolons.",
+   "words": "This remarkable bird lives in marshes like a Rail, and is noted for its hoarse vociferation; the nest is built on the ground or near it, in masses of reeds, grassy hummocks, or low thick bushes; the eggs are indefinitely numerous, like those of some Rails, about a dozen, subelliptical, 2.30 × 1.70 on an average but varying much, drab or buffy, spotted and splashed with brown and neutral tints."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The words run over a line end (West / Indies); all agree.",
+   "words": "Florida, some of the West Indies, and S. to Central America."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Print reads: Length 24.00–28.00; (full stops on the line as decimal points; the mark between the two numbers is a short dash, read as an en dash, a little longer and thinner than a hyphen).",
+   "words": "Length 24.00–28.00"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "Print reads: extent 40.00–44.00; (same short dash between the numbers as in the length; the figures are a little lighter here but all legible).",
+   "words": "extent 40.00–44.00"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Vireo olivaceus",
+ "files": {
+  "sections/wikipedia/Red-eyed_vireo.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-eyed_vireo",
+   "fetched": "2026-12-07T12:37:54Z",
+   "bytes": 168703,
+   "sha256": "ae62366a81963d19d5b8183c33f209fc3bd5b1128b01e384b996b5ae78accb6a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q582976.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q582976.json",
+   "fetched": "2026-12-05T02:45:41Z",
+   "bytes": 153859,
+   "sha256": "5083d42249a4429b06e0e086d5eaffe97fc0c40dd6b3983a0b6df8a3d392e0a7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q582976.html": {
+   "url": "https://www.wikidata.org/wiki/Q582976",
+   "fetched": "2026-12-07T12:38:31Z",
+   "bytes": 561722,
+   "sha256": "a294ef07309b32d21ff3f94ab79c0961b9a6825d413eb6696e2329c39fc4b7d3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

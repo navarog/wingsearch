@@ -1,0 +1,26 @@
+{
+ "bird": "Cardinalis sinuatus",
+ "files": {
+  "sections/wikipedia/Pyrrhuloxia.html": {
+   "url": "https://en.wikipedia.org/wiki/Pyrrhuloxia",
+   "fetched": "2026-12-07T12:28:03Z",
+   "bytes": 148374,
+   "sha256": "cdfaf9bfb3dc62cb2b048af38e243d94056f58afafc643c5c4276e8439d10817",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q166985.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q166985.json",
+   "fetched": "2026-12-05T05:50:24Z",
+   "bytes": 123343,
+   "sha256": "8010aec0417bbac1d4d89ad169f8fb1ae21349c06951876a243d0f0c642d94a8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q166985.html": {
+   "url": "https://www.wikidata.org/wiki/Q166985",
+   "fetched": "2026-12-07T12:28:19Z",
+   "bytes": 452197,
+   "sha256": "67bb1b1433db1f59b21b5dae066fefb9e3cbd8da5be655daf6f8008bb15d5074",
+   "licence": "CC0 1.0"
+  }
+ }
+}

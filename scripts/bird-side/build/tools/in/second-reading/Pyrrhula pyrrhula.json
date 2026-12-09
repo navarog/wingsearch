@@ -1,0 +1,69 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE BULLFINCH. Second line in capitals and small capitals as type style: Pýrrhula europæa, Vieillot. The stress mark on the y is clear. Not read for certain: the stress mark on the æ of europǽa. A very small stroke appears to sit on top of the small-capital Æ, touching the letter, so it looks like Ǽ, but at the size of the cut-out I cannot tell it for certain from a blemish; the ligature itself is clear.",
+   "words": "THE BULLFINCH. Pýrrhula europǽa, Vieillot."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Two long dashes round in the male, the first standing at the start of a line; as in the words.",
+   "words": "During the greater portion of the year the Bullfinch is a frequenter of wooded districts, in which, unless the white rump and—in the male—the bright colour of the breast should catch the eye, the bird may often escape notice, and thus be considered rarer than is really the case."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "In spring, however, it frequently attracts the attention of the gardener by its visits to his fruit-trees, and although the damage done to the young buds may sometimes be over-estimated, it cannot be denied that there is apparent ground for complaint."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "south-eastern is divided in the print at a line end after south-, so the print cannot show whether the hyphen belongs to the word; the words have south-eastern.",
+   "words": "Throughout suitable localities in England and Wales the Bullfinch is generally distributed, especially on dry, sandy soils; and, although rather more local in Scotland, it has of late years spread to some of the Hebrides—especially to the south-eastern part of Skye, but to the Orkneys and Shetlands it is a rare visitor."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In Ireland it is common, except in treeless districts, and in the south is increasing."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "south-ward is divided at a line end; the words have southward, one word.",
+   "words": "In Northern and Eastern Europe and in Siberia, migrating southward in winter, is found a large and brilliant race, which has been separated by Brehm as P. major, and this has been freely imported and has been taken in Yorkshire; but our smaller bird inhabits"
+  },
+  "range3-2": {
+   "same": true,
+   "words": "the countries south of the Baltic and west of Central Russia, as far as the northern portions of the Spanish Peninsula, while in Italy it reaches Naples and Sicily; wandering occasionally to several islands in the Mediterranean, and even to Algeria."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The unmistakable nest of the Bullfinch is a platform of fine twigs of the birch, beech, fir &c., surmounted by fine roots and a little hair woven into a shallow cup for the eggs."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "dog-rose is divided in the print at a line end after dog-, so the print cannot show whether the hyphen belongs to the word; the words have dog-rose. con-sumed is divided at a line end. larvæ with the ligature, as in the words.",
+   "words": "The young are fed partly on insects and their larvæ, and partly on seeds softened by the parent; but later in the year I have seen both old and young birds feeding upon the berries of the rowan-tree, dog-rose, hawthorn &c., while the seeds of such weeds as the dock, thistle, ragweed, groundsel, chickweed and plantain, are largely consumed."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "Curly apostrophe in Bullfinch’s, as in the words.",
+   "words": "It is open to doubt whether the Bullfinch’s destructiveness to buds in spring may not originate in a search for concealed insects, but in any case a charge of shot fired into the tender branches of a fruit-tree does far more damage than the depredations of the bird."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The call-note is a soft wheou."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Print: Length 6 in. ; wing 3·25 in. with a raised point in 3·25; the space before the semicolon is only spacing.",
+   "words": "Length 6 in.; wing 3·25 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 6 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 3·25, as in the words.",
+   "words": "wing 3·25 in."
+  }
+ }
+}

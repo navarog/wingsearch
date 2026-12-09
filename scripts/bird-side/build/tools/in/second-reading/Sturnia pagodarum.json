@@ -1,0 +1,91 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "STURNIA PAGODARUM. (THE BRAHMINY MYNA.)"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Distribution.—This pretty bird is not very well known in Ceylon, being confined to the dry parts of the island, in which it is somewhat local."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "I am not aware that it inhabits the interior, as I have never met with it many miles from the sea-shore."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'Ramisserum' is divided at a line end (Ramis-/serum).",
+   "words": "It is, however, found in Ramisserum Island and on the coast of the Carnatic, in parts of which territory it is abundant; but Jerdon remarks that it is rare on the Malabar sea-board."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "Its range extends far towards the north-west, for it is found in the Mount Aboo, Guzerat, and Sambhur-Lake districts, and has lately been procured at Trainhee in Sindh; in Kattiawar and about Kutch it is scarce."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "In the lower regions of Nepal and Cashmere, and also in the lesser ranges of the latter province, it is likewise, according to Jerdon, found."
+  },
+  "range8-1": {
+   "same": true,
+   "note": "Single curly quotation marks round Stray Feathers in print, as in the words.",
+   "words": "In Burmah it is replaced by S. burmanica and S. nemoricola; but Jerdon states that it is found in Assam and Arrakan, whether correctly or not I am unable to say, as the above-mentioned species, together with S. malabarica, are the only members of the genus recorded in ‘Stray Feathers’ from that side of the bay."
+  },
+  "habitat5-1": {
+   "same": true,
+   "words": "Habits.—The Brahminy Myna frequents open bushy plains, bare fields, low scrubs, clearings in the jungle, &c."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It feeds on the ground, associating in moderately sized flocks, which alight on the tops of bushes or small trees when disturbed."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "In Ceylon I never saw it in company with the Acridotheres about cattle; but in India it is said to have this habit."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "I have found its food to consist chiefly of insects and Coleoptera of various kinds; but it also feeds on seeds, buds, and small fruits."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "Its ordinary note is a rather mellow whistling call, which it utters both on the wing and when feeding in company."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Jerdon remarks that it has a variety of calls and a rather pleasing song, and that it is frequently caged and domesticated, imitating any other bird placed near it."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nidification.—In the northern parts of Ceylon this Myna breeds in July and August, and nests, I am informed, in holes of trees; the same is the case in Northern India; but in Madras it is said by Jerdon to build about large buildings, pagodas, houses, &c., although some correspondents of Mr. Hume testify to its preferring trees to these latter situations."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'oologist' stands without a diaeresis in print, as in the words.",
+   "words": "Mr. Blewitt, an experienced Indian oologist, has found the nest in mango-, tamarind-, and jamun-trees from May until July, and says that feathers, grass, and sometimes an odd piece of rag are loosely placed on the bottom of the hole for the eggs to repose on."
+  },
+  "size9-1": {
+   "same": true,
+   "note": "Raised points in 0·97 and 0·75. The words begin with a small t after a closing quotation mark in print (before the first word given, not compared).",
+   "words": "they average in size, according to Mr. Hume, 0·97 inch in length by 0·75 inch in breadth."
+  },
+  "name8-1": {
+   "same": true,
+   "note": "Small italic type; 'Kelaart' is divided at a line end. 'Martintro' is read with -tr-, but in this small italic 'tr' against 'h' cannot be told for certain. A small speck stands after 'Monghyr' at the foot of the r; it looks like the tail of the letter or a blemish, not a comma, but is not certain.",
+   "words": "The Black-headed Myna, Jerdon, B. of India; The Pagoda Starling, Pagoda Myna (Kelaart). Popoya Maina, Hind. (Jerdon); Monghyr Pawi, Bengal.; Puhaia, Upper Provinces of India (Blyth); Martintro, Portuguese in Ceylon."
+  },
+  "size10-1": {
+   "same": true,
+   "note": "All decimal points are raised points in print, as in the words.",
+   "words": "Adult male and female. Length 8·0 to 8·3 inches; wing 4·1 to 4·3; tail 2·3 to 2·7; tarsus 1·05 to 1·2; middle toe and claw 1·1; bill to gape 1·05."
+  },
+  "range9-1": {
+   "same": true,
+   "words": "On the mainland it is by no means restricted to maritime districts, occurring throughout the Indian peninsula, particularly where there are temples and other large buildings."
+  },
+  "range10-1": {
+   "same": true,
+   "words": "In the N.W. Provinces it is a common resident, and to Lower Bengal it is a casual visitor at the end of the hot season, being, as Blyth says, often procurable from Calcutta bird-catchers."
+  }
+ }
+}

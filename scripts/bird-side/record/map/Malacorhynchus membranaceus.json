@@ -1,0 +1,29 @@
+{
+ "bird": "Malacorhynchus membranaceus",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "Although this is by no means a common bird in any part of Australia that I have visited, it is very generally distributed over the southern portion of that country",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "in New South Wales during the rainy season",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "it also occasionally visits Tasmania; its occurrence there, however, is very irregular",
+   "why": "the book says the bird visits it occasionally, and that its coming there is very irregular; a land of such visits is not filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "the northern shores of that country",
+   "why": "the book says the bird had never yet been seen there; and shores told by a direction are no area of the map’s set",
+   "fact": "nd2"
+  }
+ ]
+}

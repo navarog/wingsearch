@@ -1,0 +1,14 @@
+{
+ "bird": "Sterna hirundo",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "shrimp",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled: a pointed head with a round eye and long feelers, a ringed (segmented) back, small legs underneath and a tail fan (could also be: a crayfish or small lobster, though it has no big claws; a shrimp is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a curled shrimp from the side with feelers, ringed back, small legs and tail fan, exactly the animal the word names.",
+   "round": "701"
+  }
+ ]
+}

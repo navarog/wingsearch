@@ -1,0 +1,849 @@
+{
+ "bird": "Pitangus sulphuratus",
+ "slug": "great-kiskadee",
+ "name": "Great Kiskadee",
+ "sources": {
+  "wikipedia": "Great_kiskadee",
+  "wikidata": "Q202804"
+ },
+ "why": [
+  "The lead is the call: the article has the bird named after it in more than one language, and the old book on Argentina’s birds knows the bird under one of those names, Bienteveo. The page has no picture, since the packet names no figure of the book.",
+  "The old book is at its best on how the bird hunts and on how a pair call to each other, so Food and Behaviour lean on it, every such line named as the book’s and told of the bird in Argentina. The map fills the four lands the book lists by name; Texas and Central America come from the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A name from its call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its call is a lively BEE-tee-WEE. In different countries and languages, the bird’s name copies that sound.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Spanish speakers often say bien-te-veo, which means “I see you well”. In Brazil people call it bem-te-vi, meaning “I saw you well”.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1888–89 on the birds of Argentina calls this bird Pitangus bolivianus, the Bienteveo Tyrant. That book tells of the bird as it lives in Argentina.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "voice1",
+      "from": "a powerful three-syllabled cry",
+      "to": "the words Bien-te-veo"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "25–28",
+        "unit": "cm",
+        "as": "25 to 28 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "53–71.5",
+        "unit": "g",
+        "as": "53 to 71.5 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "weight-wd",
+          "wd": "P2067:2"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "Among the tyrant flycatchers, its family, a grown great kiskadee ranks with the largest.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "size-book",
+      "say": "A book of 1888–89 makes it nine and a half inches long with the beak. Its wings, spread, measure fourteen inches.",
+      "on": [
+       "size2",
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its black head has a strong white eyebrow stripe, and a yellow stripe on the crown that stays hidden.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A book of 1888–89: the brilliant yellow crest shows only when the bird is excited.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It is brown above; tail and wings usually have strong reddish-brown (rufous) edges.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Underneath it is sulphur-yellow all over, a book of 1888–89 says.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It makes its home in many kinds of country, from open grassland dotted with trees to towns and cities.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For breeding it chooses open woodland that has some tall trees. Farmland and the surroundings of people’s homes count too.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A book of 1888–89 says it is found in every orchard and plantation in Buenos Ayres.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "large insects",
+        "to": "large insects"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s3",
+        "from": "small snakes"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "word": "habits7",
+        "from": "frogs",
+        "to": "frogs"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “large insects”. Those words and “frogs” are from a book of 1888–89; “small snakes” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats animals and plants alike. From a perch in the open, high in a tree, it darts out to catch insects on the wing, or drops on rodents and other small backboned animals.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Now and then it dives into shallow water for fish, tadpoles or freshwater snails: it is one of the few passerines (perching birds) that fish.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "A book of 1888–89: it may be seen perched by the hour beside a stream, watching the water like a kingfisher.",
+      "on": [
+       "habits5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A book of 1888–89 says that with a small snake, frog, mouse or lizard it always flies to the nearest stone or branch and beats it to death there.",
+      "on": [
+       "habits7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "3 to 4 eggs",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days until eggs hatch",
+        "stat": {
+         "id": "hatch",
+         "fig": "16–17",
+         "unit": "days",
+         "as": "16–17 days",
+         "on": [
+          "wp:Breeding/p1/s11"
+         ]
+        }
+       },
+       {
+        "label": "Days until chicks fledge",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "17–18",
+         "unit": "days",
+         "as": "17–18 days",
+         "on": [
+          "wp:Breeding/p1/s12"
+         ]
+        }
+       }
+      ],
+      "note": "Both parents feed the chicks."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female build the nest together: a big one with a domed roof and its doorway in the side.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is mostly grass and small twigs, and the pair will rob other nests for material.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are a light yellowish cream, spotted with purplish brown and purplish black.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Only the female sits on the eggs. While she is away feeding, her mate stands guard at the nest.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "This is a common bird, a noisy one, and easy to notice.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Great kiskadees have one mate each (they are monogamous), and they defend a territory.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A book of 1888–89 tells how a pair call to each other: one gives a very long, clear call, and its mate, perhaps a quarter of a mile away, answers with one just as strong.",
+      "on": [
+       "voice3",
+       "voice4"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Back together, the book goes on, the two perch close, raise their crests, beat the branch with their wings and scream their loudest notes together.",
+      "on": [
+       "voice6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Its flight is strong and nimble, and it uses it well when birds of prey annoy it. It attacks even birds much larger than itself, usually by diving at them or flying straight at them in mid-air.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "BOL",
+       "BRA",
+       "URY",
+       "ARG"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "hab1",
+       "from": "Bolivia",
+       "to": "Argentina"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "a wide range in South America",
+       "to": "a wide range in South America"
+      },
+      "why": "the words give the bird a wide range in a continent, not the whole of it, and name no land of their own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "down to Buenos Ayres",
+       "to": "down to Buenos Ayres"
+      },
+      "why": "a limit (“down to”): it tells how far the bird goes in the Argentine country"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each of the four lands is filled whole, though the book names only the south of Brazil and has the bird in the Argentine country down to Buenos Ayres. “About this map” says what is not drawn.",
+    "on": [
+     "hab1",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-TX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "southern Texas"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Four lands of South America are filled from a book of 1888–89; the book’s wider words, “a wide range in South America”, are not drawn. Central America and Texas (Wikipedia names only its south) are filled for a sentence of Wikipedia’s. The rest of the United States is plain, and so are Chile, Bermuda, Tobago, Trinidad and Venezuela, which lines of this page name.",
+    "of": [
+     "map1",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "ff1",
+     "nam1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home stretches from the far south of the United States, where it starts in the south of Texas, through Central America and on to the south of Argentina.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Chile it does not turn up regularly.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "People brought it to Tobago about 1970 and, earlier, to Bermuda, in 1957.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1888–89 gives it a wide range in South America, lists Bolivia, the south of Brazil, Uruguay and Argentina as its home, and calls it very common at Buenos Ayres.",
+      "on": [
+       "range1",
+       "hab1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "People do not prize its song, so it is not usually kept in a cage. That has spared it from being poached for the pet trade.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 1957 two hundred kiskadees were brought from Trinidad to Bermuda to keep down the lizards there. By 1976 there were around 60,000 of the birds, and they have failed to keep the lizards down.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A writer of a book of 1888–89 once saw one carry a little wriggling snake, about eight inches long, to a gate. At the first blow on the wood the snake flew into two pieces.",
+      "on": [
+       "size4",
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It comes to feeding stations too, for bananas, bread, dog food and a mix of peanut butter and seed.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Venezuelans call it cristofué, “Christ did it”. In some regions of Argentina it goes by bichofeo, “ugly bug”.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A German naturalist, Georg Marcgrave, described the bird in 1648, with a picture. He called it Pitangua-guaçu, which in the Tupi language means a large flycatcher.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Sulphuratus, in its scientific name, is Latin for “sulphur”. Brisson, a French zoologist, had used the word for the yellow of the bird’s underparts.",
+      "on": [
+       "wp:Taxonomy/p2/s4",
+       "wp:Taxonomy/p2/s5",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Because it feeds on whatever chance offers, it is among the commonest birds of towns and cities around Latin America.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ],
+   "why": "the page ran long; Habitat already says that it lives in towns and cities"
+  },
+  {
+   "say": "A book of 1888–89: it always beats a large beetle or grasshopper against a branch before eating it.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page ran long; the line on snakes, frogs, mice and lizards tells the same habit"
+  },
+  {
+   "say": "A book of 1888–89: it often carries off the fledglings of smaller birds from their nests.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long, and it is hard reading for a child"
+  },
+  {
+   "say": "A book of 1888–89: even in summer, when insects are most plentiful, it prefers a more substantial diet when it can get one.",
+   "on": [
+    "diet1"
+   ],
+   "why": "an old writer’s judgement; the food lines show the bigger prey"
+  },
+  {
+   "say": "A book of 1888–89, after Darwin: it is often seen hovering over the grass like a kestrel, then dashing down on its prey.",
+   "on": [
+    "food5"
+   ],
+   "why": "the page ran long; the kingfisher’s way of fishing is the more surprising"
+  },
+  {
+   "say": "A book of 1888–89: in shallow pools where there are tadpoles it stands belly-deep in the water and watches for prey.",
+   "on": [
+    "food4"
+   ],
+   "why": "the page ran long; the fishing stands in Food already"
+  },
+  {
+   "say": "A book of 1888–89: a mouse cannot be eaten until repeated blows have made a soft pulp of it.",
+   "on": [
+    "food6"
+   ],
+   "why": "the line on how it kills its prey says enough for a child"
+  },
+  {
+   "say": "A book of 1888–89 calls it the most interesting of its family in its habits, and versatile to an extraordinary degree.",
+   "on": [
+    "intro1",
+    "versatile1"
+   ],
+   "why": "a writer’s praise; the lines on its hunting show the same"
+  },
+  {
+   "say": "A book of 1888–89: except when breeding it is a peaceful bird, but cunning, bold and fierce when it is after prey.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "A book of 1888–89 calls the pair always faithful; still, the two do not hunt in company, but part and meet again at times during the day.",
+   "on": [
+    "habits3",
+    "apart1"
+   ],
+   "why": "the page ran long; the line on how a pair call to each other shows that they part"
+  },
+  {
+   "say": "A book of 1888–89: for half an hour, perhaps, the two birds answer each other every half minute.",
+   "on": [
+    "voice5"
+   ],
+   "why": "the line on the pair’s calls is long enough"
+  },
+  {
+   "say": "A book of 1888–89: male and female are coloured alike, but her yellow crest is less developed; the body is stout and the wings are blunt and rather short.",
+   "on": [
+    "look1",
+    "female1",
+    "size2",
+    "size3"
+   ],
+   "why": "the page ran long; the look has four lines already"
+  },
+  {
+   "say": "From plants it also picks lizards, spiders, land snails and insects, with some seeds and fruit.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "a long list; the pictures and the first food line name the main kinds"
+  },
+  {
+   "say": "The bill is black, short and thick.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A nest often sits high in a tree, in an exposed spot, or on something people built; now and then in a cavity. Lichen, string and plastic can go into it.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "Nesting has four tiles; the shape of the nest and the robbing of other nests are the better lines"
+  },
+  {
+   "say": "The eggs shine moderately; an average egg measures 27.9 mm by 20.0 mm.",
+   "on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "the page ran long; the colour of the eggs is told"
+  },
+  {
+   "say": "It is extremely hard to keep in captivity, since most of what it eats is prey caught alive.",
+   "on": [
+    "wp:Status/p1/s2"
+   ],
+   "why": "the page ran long; the line before it says that it is not usually caged"
+  },
+  {
+   "say": "A small mammal, the common marmoset, will try to rob the nests, at least in the dry season when fruit is scarce.",
+   "on": [
+    "wp:Food_and_feeding/p2/s2"
+   ],
+   "why": "the page ran long; Conservation keeps the general line on its enemies"
+  },
+  {
+   "say": "Its harsh calls in an attack warn the animals around that a hunter is near, and a bird of prey that is not very hungry will probably go.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "the page ran long; the attack itself is told"
+  },
+  {
+   "say": "It likes to hunt alone or as a pair, and seems to join mixed flocks of birds only seldom.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An older name for it was the Derby flycatcher, and Spanish speakers sometimes shorten bien-te-veo to benteveo.",
+   "on": [
+    "wp:Taxonomy/p3/s4",
+    "wp:Description/p2/s1"
+   ],
+   "why": "names without a story; the page keeps the names that mean something"
+  },
+  {
+   "say": "No other bird shares its genus, Pitangus. The lesser kiskadee once stood there too and was moved out in 1984, a change not every ornithologist accepts.",
+   "on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "needs “genus” explained, and half of it is about another bird"
+  },
+  {
+   "say": "Linnaeus gave it the scientific name Lanius sulphuratus in 1766.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the page ran long; Its names keeps the oldest name and what sulphuratus means"
+  },
+  {
+   "say": "The boat-billed flycatcher looks much the same, with a more massive bill and an olive-brown back.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "it would need the other bird explained"
+  },
+  {
+   "say": "In a national park of Colombia, one bird out of two that were studied carried a parasite in its blood.",
+   "on": [
+    "wp:Food_and_feeding/p2/s3"
+   ],
+   "why": "one bird in one study"
+  },
+  {
+   "say": "A book of 1888–89 calls it loud-voiced and garrulous, with sounds from grating screams to long, clear, almost mellow call-notes.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the page ran long; the lead and the line on a pair’s calls carry the voice"
+  },
+  {
+   "say": "In general, birds of prey tend to keep clear of an alert kiskadee; mammals and scaled reptiles that can creep up on a nesting or sleeping bird are a greater danger to it.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p2/s1"
+   ],
+   "why": "the page ran long; Behaviour tells how it drives off birds of prey"
+  },
+  {
+   "say": "Rodents are named among its prey, and the build has a rat’s picture read for that word.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ],
+   "why": "three pictures are enough; the first food line names the rodents"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s bird: Sclater and Hudson call it Pitangus bolivianus, the Bienteveo Tyrant, and treat it as a species of the south of South America. The page takes it for the Great Kiskadee as it lives in Argentina (the packet says so) and tells every line of the book as the book’s. A first wording said in so many words that the book’s bird is the Great Kiskadee; a second reader found no ground for that in the book’s heading, so the lead now says that the book calls this bird by that name and tells of it as it lives in Argentina. The year is written “1888–89”, as the citation has it.",
+  "The length: Wikipedia gives 25 to 28 cm. The book has two figures: 8·0 inches (20.3 cm) in its short description, which stands behind the “i” of the length, and nine and a half inches with the beak (about 24 cm) in its account of the habits, which stands on the face in the book’s own words. Neither reaches Wikipedia’s span.",
+  "The weight: Wikipedia gives 53 to 71.5 g. Wikidata’s 74 gram, marked “adult weight” (its source is a paper on the body sizes of birds), lies just above that span; it stands behind the “i” of the weight. Wikidata’s other mass, 6.85 gram, is marked “birth weight” and is not shown.",
+  "The wingspan: no sentence of the article gives one. The book’s fourteen inches (about 36 cm) are told in a line, in the book’s words; the card prints 38 cm, which a page does not show.",
+  "The clutch: Wikipedia’s 3 to 4 eggs stands. Wikidata’s “litter size” is 3.9, a number with a fraction, and is not shown. Wikidata’s 16 days on the eggs rest on the Handbook of the Birds of the World, a work this site links and never copies; the figure lies inside Wikipedia’s 16–17 days and is not shown.",
+  "The underparts: the article’s description names no colour for them; it speaks of yellow underparts only where it explains the name sulphuratus. The page takes the sulphur-yellow from the book. The book also says the female’s yellow crest is less developed, of which the article says nothing; that stands among the candidates.",
+  "“Passerines” is glossed as perching birds, “supercilium” is said as “eyebrow stripe”, “rufous” as reddish-brown and “squamates” as scaled reptiles: plainer words for a child, not the article’s.",
+  "The map, South America: the book says the bird has a wide range in South America, and lists Bolivia, the south of Brazil, Uruguay and Argentina. The four lands are filled, each whole (Brazil though the book names its south; Argentina though the book has the bird down to Buenos Ayres). The continent is not filled: a wide range in a continent is a part of it named by the continent, a kind of word that fills too far and that no ruling covers here. A first draft filled the continent by the rule of names and a second reader passed that fill; it was taken out when the reader would not have Chile left plain, since the continent would then colour a land where the article says the bird is no regular bird. Put to the builder as a question in the hand-back. Paraguay and the north of the continent stay plain: the map shows less than the range line says.",
+  "The map, Chile: not filled, and no “not here”. A second reader doubted that a land where the bird does not occur regularly is a land where it is missing; the line under the map names Chile.",
+  "The map, the north: Texas is filled whole for the article’s southern Texas (clause “part”), and Central America, which in the map’s set takes in Mexico, for the same sentence (clause “named”: the range runs through it). The United States is filled in Texas only, since a sentence names that state. Argentina, the southern end in both sentences, is filled for the book already.",
+  "The map, the islands: Bermuda and Tobago are not filled. The article names them only as places the bird was brought to, which the rule counts with the cut-off populations. Trinidad is named only as the place the Bermuda birds came from, Brazil and Venezuela only for the bird’s names there, Colombia for one study and French Guiana for an old specimen: none is a fill of its own.",
+  "The book’s “down to Buenos Ayres” is a limit and is not drawn; Argentina is filled whole. The book calls the bird resident; the article says nothing of migration, and the page draws no “All year”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s one sentence on it says the IUCN does not count the bird as threatened and names no category and no year; the box of the species has Least Concern, which is no sentence.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The lead: the call and the names made from it are taken as what the bird is known for; its many ways of hunting, which the book praises most, stand under Food."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "it says only that the IUCN does not count the bird as threatened, which agrees with Wikidata’s Least Concern; it names no category and no year"
+  }
+ ]
+}

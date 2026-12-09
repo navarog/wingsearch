@@ -1,0 +1,86 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals: POGONORNIS CINCTA. and (STITCH-BIRD.).",
+   "words": "POGONORNIS CINCTA. (STITCH-BIRD.)"
+  },
+  "name4-1": {
+   "same": true,
+   "note": "'Native names.' stands alone as a centred italic line with its full stop; the names follow on the next line. The print goes on with a semicolon after Kotihewera; not compared.",
+   "words": "Native names. Ihi, Hihi, Tihe, Kotihe, and Kotihewera"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised points in the print (12·5, ·60, ·75, ·75), as in the words; 'the lower mandible' has the article here.",
+   "words": "Total length 8 inches; extent of wings 12·5; wing, from flexure, 4; tail 3; bill, along the ridge ·60, along the edge of the lower mandible ·75; tarsus 1; middle toe and claw 1; hind toe and claw ·75."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 8 inches"
+  },
+  "number2-1": {
+   "same": true,
+   "words": "Total length 8 inches; extent of wings 12·5"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The one word 'Female.' in italics with its full stop, at the start of the line.",
+   "words": "Female."
+  },
+  "size2-2": {
+   "same": true,
+   "note": "Raised points in the print (7·25, 3·75, 2·75, ·55), as in the words.",
+   "words": "Total length 7·25 inches; wing, from flexure, 3·75; tail 2·75; culmen ·55; tarsus 1."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It is comparatively common in the southern parts of the North Island, and may be met with as far north as the wooded ranges between Waikato Heads and Raglan, beyond which it is extremely rare."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Curly double marks round 'not uncommon'; the year is 1868.",
+   "words": "It is never found in the country north of Auckland, with the exception of one locality, the Barrier Islands, where Captain Hutton records it “not uncommon” in December 1868."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "I have never heard of its occurrence anywhere in the South Island."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "It affects deep wooded gullies, and is seldom found on the summits of the ranges."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Its food consists of insects, the honey of various bush-flowers, and the smaller kinds of berries."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "The male bird erects the tail and spreads the ear-tufts when excited or alarmed; but the female habitually carries the tail perfectly erect."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The sexes vary so much in appearance that many of the natives regard them as distinct species, and call them by different names. The male bird utters at short intervals and with startling energy a melodious whistling call of three notes."
+  },
+  "name3-1": {
+   "same": true,
+   "note": "A colon after 'together'; the comma stands inside the closing quotation mark (stitch,”), as in the words.",
+   "words": "At other times he produces a sharp clicking sound like the striking of two quartz stones together: the sound has a fanciful resemblance to the word “stitch,” whence the popular name of the bird is derived."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "A nest assigned to it,"
+  },
+  "nest4-2": {
+   "same": true,
+   "note": "'Kai-warawara' is printed with its hyphen within the line (it is the last word of the line, undivided).",
+   "words": "and I believe correctly, was discovered about three years ago in the bush above the Kai-warawara stream, in the vicinity of Wellington, and is still preserved in the Colonial Museum."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Raised points in the print (4·75, 2·35, 1·35, ·75, ·6), as in the words.",
+   "words": "It is a shallow structure, with thin walls, and measures 4·75 inches across the top, with a cavity of 2·35 by 1·35. It is built of sprays, above which are laid fibres and dry rootlets of tree-fern; and the cavity is formed of fine grass, lined with cow-hair. This nest contained a single egg, of a narrow ovoid form, measuring ·75 inch in length by ·6 in breadth, of a yellowish-white colour, thickly spotted and clouded with pale rufous."
+  }
+ }
+}

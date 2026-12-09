@@ -1,0 +1,685 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Grus virgo",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Among all the kinds of crane, this one is the smallest.",
+   "key_sha256": "bd8d8f2d89fa8251ca4ecc55026c23816ee0efa5e7ca945bd601a21fbe887e79",
+   "note": "Grounds: \"It is the […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "3121",
+   "verdict": "true",
+   "line": "How tall: 76 cm",
+   "key_sha256": "6e943664345999ad7240e24f2a49a24378f7f46969802c8783d6003396f33dbe",
+   "note": "Grounds: \"76 cm (30 […]\". The number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "len",
+   "kind": "fig",
+   "round": "3121",
+   "verdict": "true",
+   "line": "How long: 85–100 cm",
+   "key_sha256": "aa6e32db46e462c692b229ba03aa4b06d87111eb1cfb8ad061e0daf172ce816e",
+   "note": "Grounds: \"85–100 cm […]\". The span, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "The common crane is slightly bigger, and the two birds have similar feathers.",
+   "key_sha256": "dcd81e73268bb211eaec79e5dd0e558143fa57b8803864ab3fa6346ea1deffe1",
+   "note": "Grounds: \"slightly smaller than […]\". The line reverses the comparison correctly and keeps \"slightly\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "span",
+   "kind": "fig",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Wings, tip to tip: 155–180 cm",
+   "key_sha256": "fd0336471d2f284aba34502932863507e533a16bb92a3dba13804a1ea0fabe8e",
+   "note": "Grounds: \"has a 155 […]\". The wingspan is correctly given as tip to tip.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "3121",
+   "verdict": "true",
+   "line": "How heavy: 2–3 kg",
+   "key_sha256": "7e83a4fe763afd33aaebc5cddc6051183e19df11431f526c52c9456e8e55a380",
+   "note": "Grounds: \"It weighs 2 […]).\" The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "look1",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "A long white stripe runs along its neck. The black of the front of the neck reaches down over the chest as a plume.",
+   "key_sha256": "ca14c0b515f0aadddd0499258f0a0b90b853b1a1fe428385a1d6f43706f4b110",
+   "note": "Grounds: \"a long white […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "A chick is greyish white underneath, and pale brown on its upper side.",
+   "key_sha256": "18e887eb042df696275c979f102c127bb2faaf7b01840604a1ffe473785629dc",
+   "note": "Grounds: \"The chicks are […].\" The line swaps the order but keeps the meaning.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Its breeding grounds are open land with few plants, usually close to water.",
+   "key_sha256": "6d4e8b82047d4c482142d3b67f861c56d048ee12bb17cd0bb83bd8ba82cafffc",
+   "note": "Grounds: \"breeds in open […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Shallow open water is its roost for the night.",
+   "key_sha256": "aec1254b93821d3b112cbdb00a48c1d96cd23e99f9b85cb09b8e855adf9c11e2",
+   "note": "Grounds: \"It roosts at […].\" The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "firstbreed",
+   "kind": "fig",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Age at first breeding: 2 years",
+   "key_sha256": "70694c5f3ffd17f017f0263dee6b2b6d505dd74048c038844d94af25bb2d571e",
+   "note": "\"They first breed […]\" gives the figure and what it measures.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "The nest is as simple as a nest can be. It is placed on bare ground or on grass, in an open patch.",
+   "key_sha256": "501741ae34fd6dabd0b3641d9e7d258451d28b14971bd5af5ec34c5aceced475",
+   "note": "\"The minimal nest […]\": \"as simple as a nest can be\" is a plainer wording of \"minimal\", and nothing is added.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "The eggs are laid in April and May, a day apart. Sitting on them starts once the first egg is laid; both parents sit, but mainly the female.",
+   "key_sha256": "a28d786f03fbe01baee1b8791d56c234e3628a0958585456267e97d3f40eaa28",
+   "note": "The grounds carry each part: \"between April and May\", \"at daily intervals\", \"incubation begins after […]\" and \"both sexes but […]\", with the hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "The chicks do not all hatch at once. Both parents feed them and look after them.",
+   "key_sha256": "9daa3a6015e6998728dd0b320b54af08748a34a003e072a3b0462641af76d863",
+   "note": "\"hatch asynchronously\" and \"fed and cared […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Until the eggs hatch: 27–29 days",
+   "key_sha256": "27d1c3eb28fe6d85981d0b1361596dc29557b41c977f29fb952cd244b46854c3",
+   "note": "\"The eggs hatch […]\": the span, unit and name all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "3121",
+   "verdict": "true",
+   "line": "The fledgling period: 55–65 days",
+   "key_sha256": "629e53e58f9821f561fe31279cf228086e63812eee980894945d3c68e174849b",
+   "note": "\"The fledgeling period […]\": the span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Its call is a loud trumpeting, higher in pitch than the common crane’s.",
+   "key_sha256": "5e7ca8f4232731f00c6e0ac44deba855e3018828f147729453db1e137b39d4b1",
+   "note": "\"a loud trumpeting […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "It has a dance for display, as other cranes have. Its dance is more like ballet than the common crane’s, with less leaping.",
+   "key_sha256": "e1ee29df45413de10e3de0652a7547bf1a38953a78bea3de9c1c4ed0c39181c9",
+   "note": "\"Like other cranes […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "On its winter grounds in India it forms big flocks, which gather on farmland.",
+   "key_sha256": "b4c81d1993c0b268ce2b9000896b13ea5d7c2df9ef71f75ddbd89a1d3b7a7166",
+   "note": "\"On its Indian […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "which",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "doubt",
+   "line": "Mongolia is filled whole, and so is India, for a sentence on the bird’s Indian winter grounds. China is filled in its north-east only, the part that a sentence names.",
+   "key_sha256": "a7913ae1b885ddf98c39756a8ec15cf4d549b1f001cbf29578196141440bafaa",
+   "note": "The line can be read to say that Mongolia is filled for the sentence on the \"Indian wintering grounds\". In fact its fill (Lives) rests on \"ranging from the […]\", and those words are a limit of the range. The India and Northeast China parts agree with the legend.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "It breeds across the middle of Eurasia. The range starts at the Black Sea and runs east as far as Mongolia and the north-east of China.",
+   "key_sha256": "bfb4887fd73fff826df2125545e4e612ecc14431ecc0899c2e2b48a64a410a96",
+   "note": "Matches \"breeds in central […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "These cranes migrate. For the winter they go one of two ways: to Africa’s Sahel, from Lake Chad east to the south of Ethiopia, or to western parts of the Indian subcontinent.",
+   "key_sha256": "855f4aba5ccffd15e514388809b2347f189bfaba51396dbfb478c672f1791004",
+   "note": "Matches \"migratory birds\" and \"either to the […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Africa is for the birds of western Eurasia. The Indian subcontinent is for those that come from Mongolia, China and Asia.",
+   "key_sha256": "47680154ba9fbf7128ca6544bd48d84db9fd95b121a9eff7959cdcef14a7f290",
+   "note": "Restates \"Birds from western […].\"",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Of Turkey the article says two things. One sentence says that a small group breeds there; another, that the small group once found there has died out.",
+   "key_sha256": "72862806ee2c846e0011c25eba9da640f0699466476441e6d216c7e44ed213c4",
+   "note": "Reports both sentences as they stand: \"a small breeding […]\" and \"previously a small […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "con1",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "North-west Africa’s Atlas Mountains once had a group of these cranes that stayed all year, cut off from the rest. That group has died out.",
+   "key_sha256": "f05db7142b149c1406737d2aa21b9faa2423a313b6e713c0bd8e9f491be886db",
+   "note": "Matches \"an isolated resident […]\" and \"These are both […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "An ancient story claims that the poet Valmiki, who composed the Ramayana, made his first verse after he saw a hunter kill a male demoiselle crane that was courting. The female circled and cried in grief, and in verse Valmiki laid a curse on the hunter.",
+   "key_sha256": "9b850c6df2964413b43fb7ba59aa1db56b67ebac2312f14e7cea11c75e41a0ec",
+   "note": "Keeps the hedge \"it is claimed\" and follows \"a hunter kill […]\" and \"lovelorn female circling […].\"",
+   "rests_on": [
+    "wp:In_culture/p2/s2",
+    "wp:In_culture/p2/s3"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Tradition held that all earlier poetry was revealed, not made by people. So this verse about the cranes counts as the first metre composed by a human.",
+   "key_sha256": "516c66bca7d642ec01fc19b4ba2ac05d8c9e4bda0df42da08b8b554c78f6662b",
+   "note": "Matches \"tradition held that […]\" and \"regarded as the […].\"",
+   "rests_on": [
+    "wp:In_culture/p2/s4"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "In North India this crane is the koonj. The way koonj fly in formation on migration inspired how foot soldiers were drawn up in ancient India. In the Mahabharata epic, both armies take up the koonj formation on day two of the Kurukshetra War.",
+   "key_sha256": "ddf8cbc0570d76cb4fc191a0aec7d783bc44b6fa37ede75a2f58cc10070c8c6c",
+   "note": "Matches \"known as the […]\" and \"both warring sides […].\"",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p3/s1",
+    "wp:In_culture/p3/s2"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "People who have gone far from home, or made a dangerous journey, are often likened to the koonj.",
+   "key_sha256": "8d0fb517d532ba16555d6b5a2006e4fa4db6af5218f92e8506171a765a70629f",
+   "note": "Keeps \"often\" from \"often made to […].\"",
+   "rests_on": [
+    "wp:In_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Its long, thin shape is thought graceful, and a beautiful woman is often compared to it.",
+   "key_sha256": "38805eacbdd3a3f6435181a9213260007c6c1163346c58e722b9268cfda6ffe8",
+   "note": "Matches \"Beautiful women are […].\"",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "North India’s languages call it the koonj or kurjan, and it has a big place in the region’s literature, poems and sayings.",
+   "key_sha256": "63c10bf9320abec88e557a461dd477ef4e011fd20eb473d18b912aaaf1abb820",
+   "note": "The source says it \"is known as […]\". \"Has a big place\" is a plain wording of \"figure prominently\".",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "The word koonj comes from kraunch in Sanskrit, which is a related Indo-European word for a crane.",
+   "key_sha256": "1005b5893ab2ccd1620851bc676fd15134daa4184193b73b3e61c7e31e1aaa1b",
+   "note": "The source says it \"is derived from […]\". \"Related\" is a plain rendering of \"cognate\".",
+   "rests_on": [
+    "wp:In_culture/p2/s1"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Eleazar Albin, an English naturalist, described and drew it in 1738 as the Numidian crane. He explained the name demoiselle: in some of its ways the bird seems to copy a woman who puts on grace as she walks, bows and dances.",
+   "key_sha256": "ced85dcde887b5e53745e0bed008c420c65d59ba1684e8ccff1c47a6fc128a79",
+   "note": "The source has \"English naturalist Eleazar […]\". The paraphrase follows his quoted explanation of \"Gestures of a […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "In 1676 Claude Perrault, a French naturalist, had already written of la demoiselle de Numidie.",
+   "key_sha256": "c7f50886debe671a68ddddf8a45e8f0db5ac658759b4e2624e7295861781caf0",
+   "note": "The source says the name \"had been used […]\". \"Already\" fits, since the line comes after Albin's 1738.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758. He named it Ardea virgo, in a genus that held both herons and cranes.",
+   "key_sha256": "c0897921b91fa977b484753a69d0c8f4e0e559e31e58c4cfbabf41a7a6afb0c4",
+   "note": "The source says \"formally described in […]\" and \"placed it with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Its genus today is Grus. In Latin, grus means crane and virgo means maiden.",
+   "key_sha256": "ea4633ec2926ceb1c9aa7fc2239de5208520449a23edb9c3853dd4aea2476704",
+   "note": "The source says it is \"now placed […]'\", and that virgo \"is Latin […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s9",
+    "wp:Taxonomy/p1/s11",
+    "wp:Taxonomy/p1/s12"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "3121",
+   "verdict": "true",
+   "line": "It has no subspecies that scientists recognise. The blue crane is a close relative.",
+   "key_sha256": "2fff3dfe067b3465915b163c574128792fc73ef11386d8876fddcbe33d5756c3",
+   "note": "The source says \"no subspecies are recognised\" and speaks of \"the closely related […])\". Leaving out the Anthropoides placement is not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s10",
+    "wp:Taxonomy/p1/s13"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "3121",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s. Of the breeding range in the first line below, the map shows only its eastern end, Mongolia and the north-east of China: no sentence names a land between there and the Black Sea. India is filled whole as a winter land, though the second line speaks of western parts of the Indian subcontinent. Africa is not filled: the Sahel has no area of its own on this map, and Ethiopia is named only as the far end of the winter range. Turkey is not filled either: the third line says why.",
+   "key_sha256": "815ffd07cb039a6765afa49ceddf0ce719fd72583487cbb92f6902b86ed70e36",
+   "note": "Most of the note matches the grounds, including the Turkey sentences and India being filled for \"western regions of […]\". But \"to southern Ethiopia\" puts part of Ethiopia inside the winter range, so calling it \"only the far end\" weakly justifies leaving it unfilled, and the claim that the Sahel has no area of its own on the map cannot be checked because the map's set of names is not given.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "3121",
+   "verdict": "true",
+   "line": "On the map the area “Mongolia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mongolia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8d049247070606e1c75f47ade1f45f42254b01feeeb784b250a58d579c076590",
+   "note": "The sentence speaks of \"the birds from […]\", naming Mongolia as a land the birds come from, so they are found there. That carries \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "3121",
+   "verdict": "true",
+   "line": "On the map the area “Northeast China (People's Republic of China)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Northeast China”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "79f43aeea3600297c67a6f5de17f2653f70336f6f588436e36bd75013235318c",
+   "note": "The sentence says the bird is \"found in central […]\", naming Northeast China as part of its range. That carries \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "3121",
+   "verdict": "true",
+   "line": "On the map the area “India” is filled and listed under “Winters”, for these words of Wikipedia’s: “Indian”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5e29d7f1dfacf5d415384525c50edbaf71b39c04b2d08d2897c3484fe7c1f924",
+   "note": "\"On its Indian […]\" says the bird winters in India, with no hedge, so the fill under \"Winters\" holds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "3121",
+   "verdict": "true",
+   "line": "The smallest crane",
+   "key_sha256": "3759d4dc49d5d14f3d93e73d546547c8644ccc9f06e5c9e995fec55447864ceb",
+   "note": "\"It is the […]\" carries the title; the figures and the comparison with the common crane under it do not go against it.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Length",
+   "key_sha256": "3308f0a3f79c6727a983f28c7825b37fd5af3309cd8c5eefc373c9b631a55d01",
+   "note": "\"85–100 cm […]\" is a length, so the row name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Height",
+   "key_sha256": "638bdd21f0941e5c3f36adff01222108fb41e311fd671a1a891a08e5d2c3e63a",
+   "note": "\"76 cm (30 […]\" is a height, so the row name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "56830fe93ffc623d10e2991932b418b4a9c47076f3ad1d283e228eac96cf435f",
+   "note": "Under the title stand the wingspan, the weight (\"weighs 2–3 kg\"), the neck stripe and plume, and the chick's colours; all of these are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "3121",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "12703cff31129d6043e299b27befeff89755a718542773f729223f8ccff299d3",
+   "note": "\"The clutch is […]\" is a clutch size, and the figure keeps the hedge \"normally\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "3121",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the page shows \"ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "which",
+   "kind": "say",
+   "round": "3122",
+   "verdict": "true",
+   "line": "Mongolia is filled whole: one sentence names it as a land that the birds come from. India is filled whole as well, for another sentence, on the bird’s Indian winter grounds. China is filled in its north-east only, the part that a third sentence names as an end of the range.",
+   "key_sha256": "607e3098d5debeef933f1b6b284db78f490c808f7a9ec1698f95e7e0b0acd486",
+   "note": "Mongolia is named in \"birds from Asia […]\". India rests on \"On its Indian […]\". North-east China rests on \"ranging from the […]\". The legend fills Mongolia and Northeast China as Lives and India as Winters, as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grus virgo",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "3122",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of the breeding range in the first line below, the map shows only its eastern end, Mongolia and the north-east of China: no sentence names a land between there and the Black Sea. India is filled whole as a winter land, though the second line speaks of western parts of the Indian subcontinent. Africa is left plain, though the second line puts the other winter range in its Sahel, between Lake Chad and the south of Ethiopia. Turkey is not filled either: the third line says why.",
+   "key_sha256": "07f16077c3cccdd7198116ee5e850d43d7907b3c21873310f4ec3df6cec6ead9",
+   "note": "The map fills only Mongolia, Northeast China and India, as the note says. The grounds back each caveat: \"from the Black […]\", and Turkey's conflicting \"small breeding population\" against \"previously a small population ... now extinct\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  }
+ ]
+}

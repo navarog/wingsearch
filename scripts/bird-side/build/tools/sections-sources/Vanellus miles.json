@@ -1,0 +1,26 @@
+{
+ "bird": "Vanellus miles",
+ "files": {
+  "sections/wikipedia/Masked_lapwing.html": {
+   "url": "https://en.wikipedia.org/wiki/Masked_lapwing",
+   "fetched": "2026-12-07T14:20:24Z",
+   "bytes": 188205,
+   "sha256": "2ca7ff163309d8c70b2ef404a6a2ba25d4c403e293311444dc76ef06a83c9b6c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q839366.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q839366.json",
+   "fetched": "2026-12-05T03:04:05Z",
+   "bytes": 135915,
+   "sha256": "88d688fba25b8d280fee3a9b789576ce9a7e30c8353a01e111003c7b7adda6b8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q839366.html": {
+   "url": "https://www.wikidata.org/wiki/Q839366",
+   "fetched": "2026-12-07T14:20:29Z",
+   "bytes": 488267,
+   "sha256": "343bd666474c1b08be7d4d6bd8328534423353bdb0a34019b66cd7cf2089ecd0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

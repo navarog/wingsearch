@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "americanornitho1bona",
+  "server": "ia801601.us.archive.org",
+  "dir": "/26/items/americanornitho1bona",
+  "work": "bonaparte1825",
+  "volume": "vol. 1",
+  "text_file": "americanornitho1bona/americanornitho1bona_djvu.xml",
+  "scandata_file": "americanornitho1bona/americanornitho1bona_scandata.xml",
+  "record_file": "americanornitho1bona/record.json"
+ },
+ "files": {
+  "americanornitho1bona/americanornitho1bona_djvu.xml": {
+   "url": "https://ia801601.us.archive.org/26/items/americanornitho1bona/americanornitho1bona_djvu.xml",
+   "sha256": "937616e047fa0607a862d0ce69cd88e23a4d3348fd0bd9e1fcc8141ad0f48679",
+   "bytes": 2749676,
+   "fetched": "2026-12-04T18:01:15Z",
+   "kind": "text layer",
+   "log": "fetch-log line 4214 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "americanornitho1bona/americanornitho1bona_scandata.xml": {
+   "url": "https://ia801601.us.archive.org/26/items/americanornitho1bona/americanornitho1bona_scandata.xml",
+   "sha256": "4a5ffa851fa5f1131c565f9baa87938bf53492b76d23951998e0c3f24d675f10",
+   "bytes": 86070,
+   "fetched": "2026-12-04T18:01:23Z",
+   "kind": "scan data",
+   "log": "fetch-log line 4216 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "americanornitho1bona/record.json": {
+   "url": "https://archive.org/metadata/americanornitho1bona",
+   "sha256": "e2e37932bb5da84f6f55d537d4ae8c6566858040a6cd0839432ae6ab12929540",
+   "bytes": 9316,
+   "fetched": "2026-12-04T18:00:59Z",
+   "kind": "record",
+   "log": "fetch-log line 4210 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

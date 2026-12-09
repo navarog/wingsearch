@@ -1,0 +1,816 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Diomedea exulans",
+ "common": "Snowy Albatross",
+ "card": {
+  "id": 679,
+  "common": "Snowy Albatross",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 303,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "The snowy albatross has the largest wingspan of any bird on earth.",
+  "power": "Draw the [card] in the bird tray that has the largest wingspan.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 439,
+   "page": "427",
+   "lines": [
+    [
+     439,
+     5
+    ],
+    [
+     439,
+     6
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "427",
+     "text_layer": "Sp. 617. DIOMEDEA EXULANS, Zina. WANDERING ALBATROS.",
+     "text": "Sp. 617. DIOMEDEA EXULANS, Linn. Wandering Albatros.",
+     "differences": [
+      {
+       "text_layer": "Zina.",
+       "scan": "Linn."
+      },
+      {
+       "text_layer": "WANDERING ALBATROS.",
+       "scan": "Wandering Albatros."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Diomedea exulans, Linn., “Wandering Albatros”: the card's bird",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n438/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 439,
+   "page": "427",
+   "lines": [
+    [
+     439,
+     21
+    ],
+    [
+     439,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "427",
+     "text_layer": "It was then that I first had an opportunity of observing in a state of nature the noble bird known as Diomedea exulans, by far the largest and most powerful species of its tribe, and which, from its great strength and ferocious disposition, is held in terror by every other bird with which it is surrounded.",
+     "text": "It was then that I first had an opportunity of observing in a state of nature the noble bird known as Diomedea exulans, by far the largest and most powerful species of its tribe, and which, from its great strength and ferocious disposition, is held in terror by every other bird with which it is surrounded.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n438/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n438/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 439,
+   "page": "427",
+   "lines": [
+    [
+     439,
+     31
+    ],
+    [
+     440,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "427",
+     "text_layer": "The Wandering Albatros is most abundant between the 30th and 60th degrees of south latitude, and",
+     "text": "The Wandering Albatros is most abundant between the 30th and 60th degrees of south latitude, and",
+     "differences": []
+    },
+    {
+     "leaf": 440,
+     "page": "428",
+     "text_layer": "appears to be equally numerous in all parts of the ocean bounded by those degrees, and I feel assured that it is confined to no one part. ‘The open sea is, in fact, its natural home, and this it never leaves except for the purpose of breeding, when it usually resorts to rocky islands the most difficult of access.",
+     "text": "appears to be equally numerous in all parts of the ocean bounded by those degrees, and I feel assured that it is confined to no one part. The open sea is, in fact, its natural home, and this it never leaves except for the purpose of breeding, when it usually resorts to rocky islands the most difficult of access.",
+     "differences": [
+      {
+       "text_layer": "‘The open",
+       "scan": "The open"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n438/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n438/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n439/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 440,
+   "page": "428",
+   "lines": [
+    [
+     440,
+     15
+    ],
+    [
+     440,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "428",
+     "text_layer": "The powers of flight of the Wandering Albatros are much greater than those of any other bird that has come under my observation.",
+     "text": "The powers of flight of the Wandering Albatros are much greater than those of any other bird that has come under my observation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n439/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 440,
+   "page": "428",
+   "lines": [
+    [
+     440,
+     17
+    ],
+    [
+     440,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "428",
+     "text_layer": "Although during calm or moderate weather it sometimes rests on the surface of the water, it is almost constantly on the wing, and is equally at ease while passing over the glassy surface during the stillest calm, or flying with meteor-like swiftness before the most furious gale; and the manner in which it just tops the raging billows and sweeps between the gulfy waves has a hundred times called forth my wonder and admiration.",
+     "text": "Although during calm or moderate weather it sometimes rests on the surface of the water, it is almost constantly on the wing, and is equally at ease while passing over the glassy surface during the stillest calm, or flying with meteor-like swiftness before the most furious gale; and the manner in which it just tops the raging billows and sweeps between the gulfy waves has a hundred times called forth my wonder and admiration.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n439/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 441,
+   "page": "429",
+   "lines": [
+    [
+     441,
+     15
+    ],
+    [
+     441,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "429",
+     "text_layer": "Like the other species of the genus, it is nocturnal as well as diurnal, and no bird with which I am acquainted takes so little repose; it appears to be perpetually on the wing, scanning the surface of the ocean for mollusks and meduse, and the other marine animals that constitute its food.",
+     "text": "Like the other species of the genus, it is nocturnal as well as diurnal, and no bird with which I am acquainted takes so little repose; it appears to be perpetually on the wing, scanning the surface of the ocean for mollusks and medusæ, and the other marine animals that constitute its food.",
+     "differences": [
+      {
+       "text_layer": "meduse",
+       "scan": "medusæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n440/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n440/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 441,
+   "page": "429",
+   "lines": [
+    [
+     441,
+     25
+    ],
+    [
+     441,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "429",
+     "text_layer": "Many exaggerated and marvellous accounts having been published respecting the weight and the dimensions of this bird, particularly of the extent from tip to tip of the wings, I paid much attention to the subject, and, after killing numerous examples of both sexes and of all ages, I found the average weight of the Diomedea exulans to be seventeen pounds, and the extent from tip to tip of the wing ten feet one inch.",
+     "text": "Many exaggerated and marvellous accounts having been published respecting the weight and the dimensions of this bird, particularly of the extent from tip to tip of the wings, I paid much attention to the subject, and, after killing numerous examples of both sexes and of all ages, I found the average weight of the Diomedea exulans to be seventeen pounds, and the extent from tip to tip of the wing ten feet one inch.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n440/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n440/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 441,
+   "page": "429",
+   "lines": [
+    [
+     441,
+     32
+    ],
+    [
+     441,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "429",
+     "text_layer": "Dr. McCormick, R.N., however, informs me that he has met with examples weighing as much as twenty pounds, the extent of whose outstretched wings measured twelve feet.",
+     "text": "Dr. McCormick, R.N., however, informs me that he has met with examples weighing as much as twenty pounds, the extent of whose outstretched wings measured twelve feet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n440/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n440/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 444,
+   "page": "432",
+   "lines": [
+    [
+     444,
+     24
+    ],
+    [
+     444,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "432",
+     "text_layer": "I am indebted to Dr. McCormick for a fine egg of this species, which is four inches and three-quarters long by three and a quarter broad, of a pure white and of the ordinary shape; another, presented by this gentleman to the Royal College of Surgeons, is much longer and nearly equal in size at both ends.",
+     "text": "I am indebted to Dr. McCormick for a fine egg of this species, which is four inches and three-quarters long by three and a quarter broad, of a pure white and of the ordinary shape; another, presented by this gentleman to the Royal College of Surgeons, is much longer and nearly equal in size at both ends.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 445,
+   "page": "433",
+   "lines": [
+    [
+     445,
+     5
+    ],
+    [
+     445,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 445,
+     "page": "433",
+     "text_layer": "The Wandering Albatros varies much in colour at different ages: very old birds are entirely white, with the exception of the pinions, which are black; and they are to be met with in every stage, from pure white, white freckled, and barred with dark brown, to dark chocolate-brown approaching to black, the latter colouring being always accompanied by a white face, which in some specimens is washed with buff; beneath the true feathers they are abundantly supplied with a fine white down; the bill is delicate pinky white inclining to yellow at the tip; irides very dark brown; eyelash bare, fleshy and of a pale green; legs, feet, and webs pinky white.",
+     "text": "The Wandering Albatros varies much in colour at different ages: very old birds are entirely white, with the exception of the pinions, which are black; and they are to be met with in every stage, from pure white, white freckled, and barred with dark brown, to dark chocolate-brown approaching to black, the latter colouring being always accompanied by a white face, which in some specimens is washed with buff; beneath the true feathers they are abundantly supplied with a fine white down; the bill is delicate pinky white inclining to yellow at the tip; irides very dark brown; eyelash bare, fleshy and of a pale green; legs, feet, and webs pinky white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n444/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n444/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 440,
+   "page": "428",
+   "lines": [
+    [
+     440,
+     6
+    ],
+    [
+     440,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "428",
+     "text_layer": "‘To mention particular times and places where I observed this bird would be superfluous, as it was almost daily seen while sailing within the prescribed latitudes; it will not, however, be out of place to mention that I first hailed its presence on the 24th of July 18388, in lat. 30° 38’ south, long. 20° 43! west, and from that day until my arrival at Storm Bay, Tasmania, it was constantly around the ship, but was more abundant off the Cape of Good Hope and the island of St. Paul’s than elsewhere.",
+     "text": "To mention particular times and places where I observed this bird would be superfluous, as it was almost daily seen while sailing within the prescribed latitudes; it will not, however, be out of place to mention that I first hailed its presence on the 24th of July 1838, in lat. 30° 38′ south, long. 20° 43′ west, and from that day until my arrival at Storm Bay, Tasmania, it was constantly around the ship, but was more abundant off the Cape of Good Hope and the island of St. Paul’s than elsewhere.",
+     "differences": [
+      {
+       "text_layer": "‘To mention",
+       "scan": "To mention"
+      },
+      {
+       "text_layer": "18388",
+       "scan": "1838"
+      },
+      {
+       "text_layer": "38’",
+       "scan": "38′"
+      },
+      {
+       "text_layer": "43!",
+       "scan": "43′"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n439/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name3",
+     "nest1",
+     "habits1",
+     "voice1",
+     "food2",
+     "size1",
+     "size2",
+     "size7",
+     "size8",
+     "range9"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 439,
+   "parts": [
+    "Man-of-War Bird, Albin, vol. i. p. 34, pl. 81, head."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 439,
+   "parts": [
+    [
+     "Diomedea exulans, Gould,",
+     "vii. pl. 38."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 440,
+   "parts": [
+    [
+     "“Tt is pleasing,”",
+     "the créature"
+    ],
+    {
+     "leaf": 441,
+     "p": [
+      "elevates itself in",
+      "without repose......"
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 441,
+   "parts": [
+    "The known breeding-places of",
+    {
+     "leaf": 442,
+     "p": [
+      "the Diomedea exulans",
+      "the mountain."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 442,
+   "parts": [
+    [
+     "The sides of",
+     "rocks below."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 442,
+   "parts": [
+    [
+     "By constantly looking",
+     "to behold."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 442,
+   "parts": [
+    [
+     "We proceeded towards",
+     "feet high."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 442,
+   "parts": [
+    [
+     "A deathlike stillness",
+     "our voices"
+    ],
+    {
+     "leaf": 443,
+     "p": [
+      "had a strange",
+      "piercing cold."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 443,
+   "parts": [
+    [
+     "They lay but",
+     "very beautiful."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 443,
+   "parts": [
+    [
+     "As we approached",
+     "to possess."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 443,
+   "parts": [
+    [
+     "I again visited",
+     "from them.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 443,
+   "parts": [
+    [
+     "To this interesting",
+     "and December."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 443,
+   "parts": [
+    [
+     "The grass-covered declivities",
+     "instance only."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 443,
+   "parts": [
+    [
+     "The eggs I had",
+     "colour white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 443,
+   "parts": [
+    [
+     "The Albatros during",
+     "neck, ap-"
+    ],
+    {
+     "leaf": 444,
+     "p": [
+      "pearing above the",
+      "distance off."
+     ],
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 444,
+   "parts": [
+    [
+     "On the approach",
+     "take wing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 444,
+   "parts": [
+    [
+     "Its greatest enemy",
+     "the egg."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 444,
+   "parts": [
+    [
+     "Captain F. W.",
+     "in October."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 444,
+   "parts": [
+    [
+     "The nest, which",
+     "inches high."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 444,
+   "parts": [
+    [
+     "In this nest",
+     "1865, p. 279."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 444,
+   "parts": [
+    [
+     "Mr. Earle states",
+     "recurrence of"
+    ],
+    {
+     "leaf": 445,
+     "p": [
+      "the breeding-season; and",
+      "Captain Ross."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  "food1"
+ ],
+ "uses": [
+  "name3",
+  "nest1",
+  "habits1",
+  "voice1",
+  "food2",
+  "size1",
+  "size2",
+  "size7",
+  "size8",
+  "range9"
+ ]
+}

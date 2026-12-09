@@ -1,0 +1,119 @@
+{
+ "bird": "Nucifraga caryocatactes",
+ "fills": [
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "Scandinavia",
+   "fact": "map1",
+   "why": "the book has the bird breeding “south of lat. 67° in Scandinavia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Scandinavia",
+   "fact": "map1",
+   "why": "the book has the bird breeding “south of lat. 67° in Scandinavia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "West Russia",
+   "fact": "map2",
+   "why": "the book has the bird breeding in “West Russia”; and a ruling of the map’s owner (7 Dec 2026): such a region of Russia, like a book’s “Southern Russia”, is drawn as Russia in Europe, filled whole",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-DNB",
+   "kind": "breeds",
+   "words": "taken on the island of Bornholm, followed by others from Germany, Switzerland",
+   "fact": "map3",
+   "why": "the book tells here of the bird’s eggs: first “obtained in the French Alps”, then “some specimens taken on the island of Bornholm, followed by others from Germany, Switzerland, &c.”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "taken on the island of Bornholm, followed by others from Germany, Switzerland",
+   "fact": "map3",
+   "why": "the book tells here of the bird’s eggs: first “obtained in the French Alps”, then “some specimens taken on the island of Bornholm, followed by others from Germany, Switzerland, &c.”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "CHE",
+   "kind": "breeds",
+   "words": "taken on the island of Bornholm, followed by others from Germany, Switzerland",
+   "fact": "map3",
+   "why": "the book tells here of the bird’s eggs: first “obtained in the French Alps”, then “some specimens taken on the island of Bornholm, followed by others from Germany, Switzerland, &c.”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "In Siberia",
+   "fact": "map4"
+  },
+  {
+   "area": "PRK",
+   "kind": "lives",
+   "words": "in birds from Manchuria, Corea, Japan",
+   "fact": "map5"
+  },
+  {
+   "area": "KOR",
+   "kind": "lives",
+   "words": "in birds from Manchuria, Corea, Japan",
+   "fact": "map5"
+  },
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "in birds from Manchuria, Corea, Japan",
+   "fact": "map5"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "an irregular visitor to England and Wales",
+   "why": "the book calls it an irregular visitor there, with about thirty occurrences on record: a straggler, not a bird that lives there",
+   "fact": "nd1"
+  },
+  {
+   "words": "In Scotland one was shot at Invergarry and one in Orkney, both in October 1868; while Sir Herbert E. Maxwell has recorded an occurrence in Wigtownshire in 1891. As yet there is no evidence that the bird has visited Ireland",
+   "why": "single birds on record in Scotland, which makes it a straggler there; and the book has no evidence of it in Ireland",
+   "fact": "nd2"
+  },
+  {
+   "words": "some of the islands of the Baltic",
+   "why": "the book names no island here, and no area of the map’s set has that name; Bornholm is filled for another passage, which names it",
+   "fact": "nd3"
+  },
+  {
+   "words": "East Prussia, the Hartz Mountains, the Jura, the Black Forest, the French, Swiss and Italian Alps, and eastward, by the Carpathians, to Transylvania",
+   "why": "an old province that no area of the map’s set matches, ranges of mountains, a forest, and a limit told by a direction (“eastward … to”); France and Italy are not filled for their Alps alone",
+   "fact": "nd4"
+  },
+  {
+   "words": "from the Ob and the Yenesei eastward—perhaps to portions of China",
+   "why": "two rivers and a direction, and a limit that the book tells with “perhaps”",
+   "fact": "nd5"
+  },
+  {
+   "words": "Manchuria, Corea, Japan and the Kuril Islands",
+   "why": "Manchuria and the Kuril Islands are names that no area of the map’s set has; Corea and Japan, named between them, are filled",
+   "fact": "nd6"
+  },
+  {
+   "words": "the chief visitor to Western Europe, including Great Britain",
+   "why": "a wanderer that comes at irregular intervals, not a bird that lives there; and “Western Europe” is a part of a continent told by a direction",
+   "fact": "nd7"
+  },
+  {
+   "words": "occurs in the Pyrenees and has been observed in Estremadura; it has also been found in Sicily and Sardinia; but not yet in Greece, Turkey, or the Caucasus",
+   "why": "a range of mountains; then places where the book says only that the bird “has been observed” (Estremadura) or “has also been found” (Sicily and Sardinia): a bird met with, not one that lives there; then lands where it has not been found",
+   "fact": "nd8"
+  }
+ ]
+}

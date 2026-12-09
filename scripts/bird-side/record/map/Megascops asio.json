@@ -1,0 +1,40 @@
+{
+ "bird": "Megascops asio",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "all-year",
+   "words": "Eastern U. S. and Canada",
+   "fact": "map1",
+   "why": "“resident”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CAN",
+   "kind": "all-year",
+   "words": "Eastern U. S. and Canada",
+   "fact": "map1",
+   "why": "“resident”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "from Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "except the range of M. a. floridanus",
+   "why": "the book leaves this out of the bird’s range; it tells it by the name of another form of the owl, and names no land for it",
+   "fact": "nd1"
+  },
+  {
+   "words": "W. to the Great Plains",
+   "why": "a limit (“W. to”); no area of the map’s set is named the Great Plains",
+   "fact": "nd2"
+  }
+ ]
+}

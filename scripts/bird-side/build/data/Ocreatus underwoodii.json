@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ocreatus underwoodii",
+ "common": "White-Booted Racket-Tail",
+ "card": {
+  "id": 2015,
+  "common": "White-Booted Racket-Tail",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Ocreatus underwoodii.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 26,
+  "lines_to_read": 26,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026: every line the look prints, and the leaf of each line that carries the bird’s own genus, its name or its group name. No line is this bird’s. All 26 lines carry the word “tail”: lines of keys, of plumage and of a table of measures (Coues’s Key, vol. 2, leaves 88 and 522; Buller, vol. 1, leaf 351; Audubon, vol. 5, leaf 354; the British Museum’s Catalogue, vols. 7, 10, 12, 14, 19 and 26; Ridgway’s volume of 1914, leaf 824, and his volume of 1901, leaf 300), and the names of other birds: the White-necked Spine-tail (Blanford, leaf 183), the White-throated Spine-tail (Sclater and Hudson, vol. 1, leaf 225) and the White-faced Stiff-tail Duck (Hume and Marshall, vol. 3, leaves 8, 373 to 376 and 544). No heading and no account of a racket-tail was found. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

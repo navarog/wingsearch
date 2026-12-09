@@ -1,0 +1,20 @@
+{
+ "bird": "Ramphodon naevius",
+ "fills": [
+  {
+   "area": "BR-MG",
+   "kind": "lives",
+   "words": "Minas Gerais",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BR-ES",
+   "kind": "lives",
+   "words": "Espírito Santo",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

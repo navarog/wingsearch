@@ -1,0 +1,48 @@
+{
+ "bird": "Merops orientalis",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "breeds in the sand hills at Hambantota and other similar localities in Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "spread all over India, extending into Burmah",
+   "fact": "map2"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "spread all over India, extending into Burmah",
+   "fact": "map2"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "it extends through Beluchistan and Persia",
+   "fact": "map3"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "to Northern Africa, and there is not uncommonly found in Egypt, Nubia, and Abyssinia",
+   "why": "lands of Africa, which the book reaches going westward of India, beyond Persia: another continent than the other lands it names for the bird",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Indo-Chinese countries",
+   "why": "a group of countries, of which the book names none by itself",
+   "fact": "nd2"
+  }
+ ]
+}

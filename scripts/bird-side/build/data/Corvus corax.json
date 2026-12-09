@@ -1,0 +1,1009 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Corvus corax",
+ "common": "Common Raven",
+ "card": {
+  "id": 91,
+  "common": "Common Raven",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 135,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 1,
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Ravens are omnivores whose diet includes insects, rodents, eggs, birds, and carrion.",
+  "power": "Discard 1 [egg] from any of your other birds to gain 2 [wild] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 429,
+   "page": "241",
+   "lines": [
+    [
+     429,
+     2
+    ],
+    [
+     429,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 429,
+     "page": "241",
+     "text_layer": "THE RAVEN. CoRvus coRAX, Linn^us.",
+     "text": "THE RAVEN. Corvus córax, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "CoRvus coRAX, Linn^us",
+       "scan": "Corvus córax, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Raven”, Corvus corax, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 429,
+   "page": "241",
+   "lines": [
+    [
+     429,
+     4
+    ],
+    [
+     429,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 429,
+     "page": "241",
+     "text_layer": "Although a diminishing species, in consequence of the hatred entertained for it by sheep-farmers and the ease with which it can be trapped, the Raven still maintains itself in the British Islands.",
+     "text": "Although a diminishing species, in consequence of the hatred entertained for it by sheep-farmers and the ease with which it can be trapped, the Raven still maintains itself in the British Islands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 429,
+   "page": "241",
+   "lines": [
+    [
+     429,
+     7
+    ],
+    [
+     429,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 429,
+     "page": "241",
+     "text_layer": "In the south its numbers are somewhat influenced by the prices paid for young birds; but even now, from Kent to Cornwall, and along the rocky coasts of North Devon and Wales there is hardly a suitable headland in or near which a pair does not at least attempt to breed annually; while nests built in trees, although far rarer than formerly, are less uncommon than might be supposed at short distances inland.",
+     "text": "In the south its numbers are somewhat influenced by the prices paid for young birds; but even now, from Kent to Cornwall, and along the rocky coasts of North Devon and Wales there is hardly a suitable headland in or near which a pair does not at least attempt to breed annually; while nests built in trees, although far rarer than formerly, are less uncommon than might be supposed at short distances inland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 429,
+   "page": "241",
+   "lines": [
+    [
+     429,
+     13
+    ],
+    [
+     429,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 429,
+     "page": "241",
+     "text_layer": "Not long ago several pairs frequented Essex, but the Raven is now rare in the eastern counties and throughout the interior of England.",
+     "text": "Not long ago several pairs frequented Essex, but the Raven is now rare in the eastern counties and throughout the interior of England.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 429,
+   "page": "241",
+   "lines": [
+    [
+     429,
+     15
+    ],
+    [
+     429,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 429,
+     "page": "241",
+     "text_layer": "On the hills and fells of the west and north it is still to be found; while in Scotland, and especially in the islands, it is by no means uncommon, provided there are cliffs suitable for its protection.",
+     "text": "On the hills and fells of the west and north it is still to be found; while in Scotland, and especially in the islands, it is by no means uncommon, provided there are cliffs suitable for its protection.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 429,
+   "page": "241",
+   "lines": [
+    [
+     429,
+     18
+    ],
+    [
+     429,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 429,
+     "page": "241",
+     "text_layer": "In Ireland it is still resident in the wilder parts, but its numbers have decreased of late years.",
+     "text": "In Ireland it is still resident in the wilder parts, but its numbers have decreased of late years.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 429,
+   "page": "241",
+   "lines": [
+    [
+     429,
+     20
+    ],
+    [
+     430,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 429,
+     "page": "241",
+     "text_layer": "The Raven is stationary in the Faroes, where pied birds (occasionally met with in the British Islands and elsewhere) are rather",
+     "text": "The Raven is stationary in the Færoes, where pied birds (occasionally met with in the British Islands and elsewhere) are rather",
+     "differences": [
+      {
+       "text_layer": "Faroes",
+       "scan": "Færoes"
+      }
+     ]
+    },
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "frequent. It very rarely visits Heligoland.",
+     "text": "frequent. It very rarely visits Heligoland.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n428/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out lacks the first letters of its second line. On the whole lines of the page (leaf 429, lines 19 to 22) one line ends “where pied birds (occa-” and the next begins “sionally met with in the British Islands and elsewhere) are rather”: “occasionally” is whole in the print, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "(occasionally met with",
+        "picture_has": "(occa- / onally met with",
+        "class": "missing from the picture"
+       }
+      ],
+      "note": "The first line ends '(occa-' and the second line of the cut-out begins at its very left edge with 'onally': the letters 'si' of 'occasionally' are not in the picture (cut off at the left edge, it seems), so they could not be compared. Everything else agrees, Færoes with the æ ligature, the brackets, and 'are rather' at the end.",
+      "words": "The Raven is stationary in the Færoes, where pied birds (occasionally met with in the British Islands and elsewhere) are rather",
+      "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out lacks the first letters of its second line. On the whole lines of the page (leaf 429, lines 19 to 22) one line ends “where pied birds (occa-” and the next begins “sionally met with in the British Islands and elsewhere) are rather”: “occasionally” is whole in the print, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     1
+    ],
+    [
+     430,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "In Iceland and Scandinavia the bird formerly sacred to Odin is abundant, and it is said to have been observed once in Spitsbergen; while southward it is distributed all over Europe, especially in the wooded and mountainous districts, and along the sea-coast.",
+     "text": "In Iceland and Scandinavia the bird formerly sacred to Odin is abundant, and it is said to have been observed once in Spitsbergen; while southward it is distributed all over Europe, especially in the wooded and mountainous districts, and along the sea-coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     5
+    ],
+    [
+     430,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "It inhabits the northern half of Asia down to the Himalayas; but between Palestine and the Cape Verde Islands it is represented by the smaller Brownnecked Raven, C. laitbrinus, or by C. affinis, which has the nasal bristles pointing upwards and very long secondaries.",
+     "text": "It inhabits the northern half of Asia down to the Himalayas; but between Palestine and the Cape Verde Islands it is represented by the smaller Brown-necked Raven, C. umbrinus, or by C. affinis, which has the nasal bristles pointing upwards and very long secondaries.",
+     "differences": [
+      {
+       "text_layer": "Brownnecked",
+       "scan": "Brown-necked"
+      },
+      {
+       "text_layer": "laitbrinus",
+       "scan": "umbrinus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     11
+    ],
+    [
+     430,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "In America the Raven is found across the continent from the Pacific to Greenland, and southward to Guatemala, but it is local and not common to the east of the Mississippi Valley.",
+     "text": "In America the Raven is found across the continent from the Pacific to Greenland, and southward to Guatemala, but it is local and not common to the east of the Mississippi Valley.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     15
+    ],
+    [
+     430,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "The nest, often built or repaired early in February, though later on the fells, is generally a bulky structure when placed in a crag, but when in trees it is, according to my experience, smaller and more compact.",
+     "text": "The nest, often built or repaired early in February, though later on the fells, is generally a bulky structure when placed in a crag, but when in trees it is, according to my experience, smaller and more compact.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     20
+    ],
+    [
+     430,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "The eggs, 3-5, rarely 6 or 7 in number, are bluish-green, flecked with olive-brown, sometimes sparingly, but at other times so thickly as to produce an almost uniform ash-brown appearance; exceptionally they are reddish-white, blotched with rufous-brown: average measurements 1-9 by i\"32 in.",
+     "text": "The eggs, 3–5, rarely 6 or 7 in number, are bluish-green, flecked with olive-brown, sometimes sparingly, but at other times so thickly as to produce an almost uniform ash-brown appearance; exceptionally they are reddish-white, blotched with rufous-brown: average measurements 1·9 by 1·32 in.",
+     "differences": [
+      {
+       "text_layer": "1-9 by i\"32 in",
+       "scan": "1·9 by 1·32 in"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     24
+    ],
+    [
+     430,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "In defence of its nest the Raven is very bold, attacking even an Eagle; while its harsh, defiant, barking whow, whozv, when once heard, will never be forgotten.",
+     "text": "In defence of its nest the Raven is very bold, attacking even an Eagle; while its harsh, defiant, barking whow, whow, when once heard, will never be forgotten.",
+     "differences": [
+      {
+       "text_layer": "whozv",
+       "scan": "whow"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     27
+    ],
+    [
+     430,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "It has, however, softer and more musical notes, generally uttered early in the year, while the bird is performing aerial evolutions and frequent somersaults; and its imitative and linguistic powers in confinement are well known.",
+     "text": "It has, however, softer and more musical notes, generally uttered early in the year, while the bird is performing aerial evolutions and frequent somersaults; and its imitative and linguistic powers in confinement are well known.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     30
+    ],
+    [
+     430,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "There is a bold sweep in its flight unrivalled by that of any other Corvine bird.",
+     "text": "There is a bold sweep in its flight unrivalled by that of any other Corvine bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     31
+    ],
+    [
+     430,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "In its food it is omnivorous; and where it is persecuted on account of its supposed depredations among lambs and game it is shy and difficult of approach; but in other places it is very tame, and in Majorca I have seen pairs following the peasants, like Rooks, when the ground under the olive-trees was being ploughed.",
+     "text": "In its food it is omnivorous; and where it is persecuted on account of its supposed depredations among lambs and game it is shy and difficult of approach; but in other places it is very tame, and in Majorca I have seen pairs following the peasants, like Rooks, when the ground under the olive-trees was being ploughed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     37
+    ],
+    [
+     430,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "The plumage of the adult is black, glossed with purplish-blue on the upper parts and the acuminate feathers of the throat; tail slightly rounded; bill, legs and feet black.",
+     "text": "The plumage of the adult is black, glossed with purplish-blue on the upper parts and the acuminate feathers of the throat; tail slightly rounded; bill, legs and feet black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     39
+    ],
+    [
+     430,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "Length about 25 in.; wing 17 in.",
+     "text": "Length about 25 in.; wing 17 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     39
+    ],
+    [
+     430,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "Length about 25 in.",
+     "text": "Length about 25 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "label": "Length",
+   "value": "25",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "63.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     40
+    ],
+    [
+     430,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "wing 17 in.",
+     "text": "wing 17 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "17",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 430,
+   "page": "242",
+   "lines": [
+    [
+     430,
+     40
+    ],
+    [
+     430,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "242",
+     "text_layer": "The female is slightly smaller than the male, the feathers on the throat are less developed, and her plumage, like that of the young, is less lustrous.",
+     "text": "The female is slightly smaller than the male, the feathers on the throat are less developed, and her plumage, like that of the young, is less lustrous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n429/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range6",
+     "nest1",
+     "habits1",
+     "range1",
+     "range2",
+     "range7",
+     "habitat1",
+     "range3",
+     "range5",
+     "nest2",
+     "nest3",
+     "nest4",
+     "voice1",
+     "habits2",
+     "food1",
+     "size1",
+     "size2",
+     "number1",
+     "number2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range4",
+   "leaf": 430,
+   "parts": [
+    [
+     "North-western Africa, the",
+     "C. tingitanus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: a sentence that is only about another species (C. tingitanus of north-western Africa, the Canaries and Madeira)"
+  }
+ ],
+ "uses": [
+  "range6",
+  "nest1",
+  "habits1",
+  "range1",
+  "range2",
+  "range7",
+  "habitat1",
+  "range3",
+  "range5",
+  "nest2",
+  "nest3",
+  "nest4",
+  "voice1",
+  "habits2",
+  "food1",
+  "size1",
+  "size2",
+  "number1",
+  "number2",
+  "size3"
+ ]
+}

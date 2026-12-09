@@ -1,0 +1,25 @@
+{
+ "bird": "Haemorhous purpureus",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf438",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird perched on a thin twig, its head in profile to the right. It has a short, thick bill, a dark wing and tail and a pale breast; leafy sprays stand behind it.",
+   "agrees": true,
+   "remark": "The figure is a black-ink wood engraving of a finch-like bird gripping a slender upright twig, head in profile to the right with a short, thick conical bill, a dark scaled wing, a dark tail and a pale breast, with foliage behind and around it. Nothing in the line is absent from the picture. It leaves out that the bird is seen from behind and the side with its back turned to the viewer, that it has a dark cap on the crown, a dark patch behind the eye and a mottled back, that the twig stands upright, and that the initials \"E. S.\" are cut at the foot.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "620"
+  },
+  {
+   "figure": "coues1903-1-leaf438",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 382, in the upper part of the page. The caption says “Sheppard del. Nichols, sc.”: drawn by Sheppard, engraved by Nichols. The cut has the initials “E. S.” at its foot, lower right.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 382, and the figure sits in the upper part of the page, at the left with the text wrapped round it. The printed caption under it reads \"Fig. 242. - Purple Finch, male sign, reduced. (Sheppard del. Nichols, sc.)\", so the two names are in the caption as spelled, and in the lower right quarter I read the initials \"E. S.\" at the foot of the cut between the twigs, just right of centre; I found no other lettering in the four quarters. The author Coues, the year 1903 and the volume number cannot be seen on these pictures (only the running head \"Systematic Synopsis. - Passeres - Oscines.\"), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "620"
+  }
+ ]
+}

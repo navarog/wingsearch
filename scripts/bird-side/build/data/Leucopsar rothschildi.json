@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Leucopsar rothschildi",
+ "common": "Bali Starling",
+ "card": {
+  "id": 448,
+  "common": "Bali Starling",
+  "set": "promoAsia",
+  "points": 4.0,
+  "wingspan_cm": 28,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "The Bali starling, the sole vertebrate endemic to its namesake island, is critically endangered.",
+  "power": "Draw 1 new bonus card. Then, up to 3 times, discard the most recently drawn bonus card to draw 1 new bonus card.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Leucopsar rothschildi.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 42,
+  "volumes_not_searched": 0,
+  "headings_found": 1,
+  "lines_to_read": 2,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. No heading is this bird’s: “384. PITTA ROTHSCHILDI (Parrot).” in McGregor’s Manual of Philippine Birds, leaf 444, is a pitta of the Philippines, and the line of leaf 784 is a line of that book’s index for another bird. No held book has an account of this bird: it is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

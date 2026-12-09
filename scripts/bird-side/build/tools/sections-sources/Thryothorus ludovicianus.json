@@ -1,0 +1,26 @@
+{
+ "bird": "Thryothorus ludovicianus",
+ "files": {
+  "sections/wikipedia/Carolina_wren.html": {
+   "url": "https://en.wikipedia.org/wiki/Carolina_wren",
+   "fetched": "2026-12-07T12:34:27Z",
+   "bytes": 446795,
+   "sha256": "e81004a83f7fd29b4a0b75bd521330bb3113bb901b593d89ff891d56dffe625e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1585636.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1585636.json",
+   "fetched": "2026-12-05T02:39:24Z",
+   "bytes": 132536,
+   "sha256": "fdaf7994e641ac13d60a7749719173fb0a9ac5249da519b23a8f9ce40c95d3c9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1585636.html": {
+   "url": "https://www.wikidata.org/wiki/Q1585636",
+   "fetched": "2026-12-07T12:34:42Z",
+   "bytes": 484132,
+   "sha256": "c5681d77ea5f87770420cf7325d4edea0927c6a5d9540178c5ab3a24a75b7a25",
+   "licence": "CC0 1.0"
+  }
+ }
+}

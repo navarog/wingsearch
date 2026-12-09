@@ -1,0 +1,26 @@
+{
+ "bird": "Aratinga nenday",
+ "files": {
+  "sections/wikipedia/Nanday_parakeet.html": {
+   "url": "https://en.wikipedia.org/wiki/Nanday_parakeet",
+   "fetched": "2026-12-07T12:59:00Z",
+   "bytes": 152399,
+   "sha256": "f0c37ecb803951a0f341b69c4c653fdc8721c1788b0a77ac5c62d255984770ba",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27074973.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27074973.json",
+   "fetched": "2026-12-05T05:33:39Z",
+   "bytes": 123239,
+   "sha256": "9175f7d133faf34c609948fa39f2241cde9fde7244a7f6a47025c74bbc65530c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27074973.html": {
+   "url": "https://www.wikidata.org/wiki/Q27074973",
+   "fetched": "2026-12-07T12:59:16Z",
+   "bytes": 448833,
+   "sha256": "846a5c78f83ed46835322f6cbcf14bf1ce4ee5f346efed41b626860e77336a4f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

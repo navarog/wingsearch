@@ -1,0 +1,26 @@
+{
+ "bird": "Spatula rhynchotis",
+ "files": {
+  "sections/wikipedia/Australasian_shoveler.html": {
+   "url": "https://en.wikipedia.org/wiki/Australasian_shoveler",
+   "fetched": "2026-12-07T12:35:19Z",
+   "bytes": 129849,
+   "sha256": "04ad23433f46315717ba1be86e6d670132c533367f0b3bac108cbf7a0bde6c6c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28106912.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28106912.json",
+   "fetched": "2026-12-05T02:59:00Z",
+   "bytes": 83912,
+   "sha256": "c32a3450c95ba0051aaacaf2510cee3ff27c057488dc01ba526e1f931d7059b9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28106912.html": {
+   "url": "https://www.wikidata.org/wiki/Q28106912",
+   "fetched": "2026-12-07T12:35:34Z",
+   "bytes": 330465,
+   "sha256": "c086e9696ff68c4b85cb3a2a43d65a4b055b1368d4f958ca143a4d50bd668c6b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

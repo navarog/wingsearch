@@ -11,7 +11,7 @@ import Index from '../../assets/data/bird-side/index.json'
 import Swan from '../../assets/data/bird-side/trumpeter-swan.json'
 import Junglefowl from '../../assets/data/bird-side/red-junglefowl.json'
 import Frogmouth from '../../assets/data/bird-side/sri-lanka-frogmouth.json'
-import { birdCards } from '../store/card-data'
+import { initialState } from '../store/app.reducer'
 
 // Three parts as the site ships them, and a made-up one that is small enough to read: the shape of a
 // part (the row of part names, a statement with its "i", a picture, a map, a link to a scan, a box).
@@ -136,7 +136,8 @@ describe('BirdSideService', () => {
   it('knows the birds by their scientific names, each a bird of the card list', () => {
     const real = TestBed.inject(BIRD_SIDES)
     expect(real).toBeDefined()
-    const names = new Set(birdCards.map(card => card['Scientific name']))
+    // The cards a page opens for: the birds and the hummingbird cards, which are birds too and can have the part.
+    const names = new Set(initialState.birdCards.map(card => card['Scientific name']))
     expect(Object.keys(Index.birds).filter(name => !names.has(name))).toEqual([])
     for (const side of SHIPPED)
       expect((Index.birds as Record<string, string>)[side.bird]).toBe(side.slug)
@@ -180,6 +181,11 @@ describe('the markup of a part', () => {
     ['a style sheet outside the map', '<style>body{display:none}</style>', /a <style> that is not the map’s own/],
     ['a map’s style that fetches a file', '<svg><style>.x{fill:url(https://example.org/x.svg#a)}</style></svg>', /the map’s style holds more/],
     ['a map’s style that brings in another sheet', '<svg><style>@import "x.css";</style></svg>', /the map’s style holds more/],
+    // A map's own id holds its bird's name and may hold such a word ("url" in "curlew"); nothing else of the style may.
+    ['a map’s style that fetches a file in a rule of a map whose bird has “url” in its name',
+      '<svg><style>#map-eurasian-curlew-b .wp{fill:url(https://example.org/x.svg#a)}</style></svg>', /the map’s style holds more/],
+    ['a map’s style with such a word after a map’s id', '<svg><style>#map-made-up-burl{fill:none}</style></svg>', /the map’s style holds more/],
+    ['a map’s style with such a word in a class', '<svg><style>.rangemap .curlew{fill:none}</style></svg>', /the map’s style holds more/],
     // A style in a drawing holds for the whole page: it is read for what it may hold.
     ['a map’s style with a rule for the page around the part', '<svg><style>body{display:none}</style></svg>', /does not begin at a map: body/],
     ['a map’s style with a rule for the page’s bar beside one for the map', '<svg><style>.rangemap .mk,.page-bar{fill:none}</style></svg>',
@@ -222,6 +228,9 @@ describe('the markup of a part', () => {
       + '.rm-b :is(.land,.over) path{fill:none;shape-rendering:crispEdges}.rangemap .mk.all-year{stroke:var(--map-allyear)}'
       + '#map-made-up-b :is(#a-AAA,#a-US-CA,#a-su-NLY){fill:var(--map-lives)}'
     expect(refused(inPart(`<svg><style>${rules}</style></svg>`))).toBeNull()
+    // A map's own id is its bird's name, whatever letters the name has: the Eurasian Curlew's has "url" in it.
+    const curlews = '#map-eurasian-curlew-b :is(#a-GBR,#a-IRL){fill:var(--map-lives)}#map-eurasian-curlew-b #a-FRA{fill:var(--map-winters)}'
+    expect(refused(inPart(`<svg><style>${rules}${curlews}</style></svg>`))).toBeNull()
     // And the rule is not an empty one: what a map may set is a short list that holds nothing of a page's layout.
     expect([...MAP_PROPERTIES].filter(name => /position|inset|top|left|content|font|visibility|opacity|transform|z-index|^--/.test(name))).toEqual([])
   })

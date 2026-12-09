@@ -1,0 +1,988 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People of the 1800s knew this bird as the “bush canary”. The name came from its trilling song.",
+   "key_sha256": "82f57f67ffb7cf0d7313fe23535c0a5cd68df1659649e93e40421f9c0f3c7dcb",
+   "note": "The grounds say \"known in the […]\", and the line says no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book gives “Canary” as the colonists’ name for it, and describes the head and breast of a grown male as bright canary-yellow.",
+   "key_sha256": "eba1a44a05e1926c59496181a95a0c35de1b1f89dbc335b4733bdc1559f71971",
+   "note": "Buller 1873, p. 103 gives \"'Canary' of the colonists\" among the names. It describes the \"Adult male. Head and breast … bright canary-yellow\". Both match the line.",
+   "rests_on": [
+    "name5",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book sets it beside its “northern ally”: the Yellowhead’s notes are louder, it says, and its song is more varied and musical.",
+   "key_sha256": "94d21bdcb92923f42410becf83150ea207a4dc5177660c474ffea26aa171c917",
+   "note": "Buller 1873, p. 104 says \"its notes are louder and its song more varied and musical\" than its \"northern ally\", as the line has it.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small, insect-eating bird found nowhere but on New Zealand’s South Island.",
+   "key_sha256": "206322316a4ae8896d69db30cbbcfd526b85f60b0099f359948f4ee920f3d562",
+   "note": "The grounds say \"small insectivorous passerine […]\". \"Found nowhere but\" is a fair plain rendering of \"endemic to\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a grown male the bright yellow reaches further than the head, an 1873 book says: it covers the breast, the sides of the body and the upper part of the belly too.",
+   "key_sha256": "1d41d28718e7bb9e98649304c7d18d92847ec4a03ada110c7b98bf18e09ed446",
+   "note": "Buller 1873 says \"Head and breast, sides of the body, and upper part of the abdomen bright canary-yellow\" for the adult male. \"Belly\" is a plain word for \"abdomen\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book calls it bigger than its northern ally, and richer in the colour of its plumage.",
+   "key_sha256": "c6cda1d7b0b7299334eecd319ccdf7951df502597755ed5fca5c588c1adce921",
+   "note": "Buller 1873 says \"superior to the latter in size and in the richer colour of its plumage\", which the line renders as bigger and richer in colour.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was once a common bird of the forest. In the 1800s it was abundant, most of all in the southern beech forests of the South Island and of Stewart Island / Rakiura.",
+   "key_sha256": "c6cb4667250912d7f067b6978c00b488f95be8254bdc582f1ac1d24d7774c414",
+   "note": "The grounds say \"Once a common […]\" and \"abundant in the […]\". \"Most of all\" stands for \"particularly\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "up",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Feeding time that wild birds spend in shrubs and canopy: over 99%",
+   "key_sha256": "3e9ef3bc1462421b7c7ca13389b5c551421b763364fc312d33d1031d247bcd3b",
+   "note": "The grounds say that in wild conditions mohua \"spent over […]\". The figure, its hedge and its name match.",
+   "rests_on": [
+    "wp:Foraging/p1/s8"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "hole-low",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lowest nest holes: 1.7 m",
+   "key_sha256": "f46470dee3a3631bf9e1a8a0fbfdae86777e827981445e6683d2852a376e0c29",
+   "note": "The grounds say nest holes are found \"anywhere from 1.7 m\", so 1.7 m is the low end of the span.",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s16"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "hole-high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest nest holes: over 31 m",
+   "key_sha256": "c9698d3f793b5b84d319546662fcc83e6a306c92b3bdd9af080225c4b96d5e90",
+   "note": "The grounds give the span as running \"to over 31 m\". The line keeps both the figure and the hedge \"over\".",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s16"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wild, caterpillars were what it ate most.",
+   "key_sha256": "9cce9fbebeed162211e566aba959d1c09196ae3cc7587ab7c53e4c5e45bda1b7",
+   "note": "The grounds say \"In wild conditions […]\", which the line restates.",
+   "rests_on": [
+    "wp:Foraging/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an insect-eater, yet it has been seen to take other foods when it can, nuts and dried fruits among them.",
+   "key_sha256": "821f8128b45de958b9205ea71f060b8d5430d5faf21070cc105dae03962b6454",
+   "note": "The grounds say \"although mohua are […]\". \"When it can\" fairly renders \"opportunists\".",
+   "rests_on": [
+    "wp:Foraging/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looking for food takes up roughly three-quarters of a Yellowhead’s time.",
+   "key_sha256": "4e62d42854f4b578b77212fa78a05125456a3f95d353e06944d5efa9bccf1889",
+   "note": "The grounds say \"approximately three-quarters […]\", and the line keeps the hedge as \"roughly\".",
+   "rests_on": [
+    "wp:Foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Ulva Island, in podocarp forest, it looked for food mainly on rimu and miro.",
+   "key_sha256": "544dcae26b645f06f37a4b1d354721b4893607d2d1233315e07d4d5993285509",
+   "note": "The grounds say \"Rimu and miro […]\", and the podocarp forest is named there. Leaving out the seasonal variation is an omission, not a fault.",
+   "rests_on": [
+    "wp:Foraging/p1/s10",
+    "wp:Foraging/p1/s13"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–5 eggs",
+   "key_sha256": "498771583099fd3c7612d78341dfed673a7e97b2706606eacb7e9792ff8eecc3",
+   "note": "The grounds say \"clutches of 1 […]\", which matches the figure and its name.",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s19"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in holes in trees. The nest inside is a woven cup of soft things: lichens, filmy ferns, grass and moss, for example.",
+   "key_sha256": "a153c446c3d3ee30082559f53d2c4e90ef0ed536fe21d61af1399c205076bde7",
+   "note": "The grounds say \"build their nests […]\" and \"weave cup-shaped […]\". \"For example\" keeps the open list of \"such as\".",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s14",
+    "wp:Reproduction_and_Incubation/p1/s15"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book tells of one nest, found with two young birds in it near a shepherd’s homestead. It was built of moss, grass and sheep’s wool, with a few feathers mixed in, and sat in a cluster of young shoots on the side of a black birch.",
+   "key_sha256": "a5eeae86c0121b15178d4b42b1a00c1bce06d77c4816adc75f5dd61b77574702",
+   "note": "The source is Buller's book of 1873, and the line matches its words: two young birds, moss, grass and sheep's wool with a few feathers, a cluster of young shoots on a black birch, near a shepherd's homestead.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book describes the eggs: a regular oval, white, with obscure spots of reddish brown over the whole surface.",
+   "key_sha256": "f918a1ccea1e279ea3f0e13fcc215f0e37f9d9f2b0ea1c59b22741a5f737f90b",
+   "note": "The book says the eggs are \"of a regular oval form ... white, with obscure spots of reddish brown over the entire surface\". Leaving out the measurements is no fault.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yellowheads raise their young as a team. A main pair breeds, and other Yellowheads, called secondaries, help it. Some pairs have no helpers.",
+   "key_sha256": "081c895d5e8521c48965ea638b17dcd02ce6dc00e18355bdf4791f16716f80fc",
+   "note": "The grounds say \"cooperative breeders\", \"a primary pair […]\" and \"Not all mohua […]\", which the line follows.",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s1",
+    "wp:Reproduction_and_Incubation/p1/s3",
+    "wp:Reproduction_and_Incubation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Helpers feed the nestlings and help with sitting on the eggs. Male helpers mainly join in the territorial singing; female helpers cannot sing.",
+   "key_sha256": "3da07407d8f829ea37c25cd756655f1fde3b5c9a0721cef8369d138e22ed57de",
+   "note": "The grounds say \"secondary helpers were […]\". The line keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s6",
+    "wp:Reproduction_and_Incubation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only males sing. A male defends his territory in singing duels with the males of the territories next to his.",
+   "key_sha256": "c0a8b32b205db78e1eb8a22015ce3d9a75080f102bc187241f2addbf81856863",
+   "note": "The ground says \"Only male mohua […].\" The line keeps this. It uses the present tense where the source uses the past.",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s10"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Building the nest and sitting on the eggs is the female’s work alone. The male guards her through that time, and feeds her while she sits.",
+   "key_sha256": "d7daca0c38f6ffd0ea22c8aae4c8e1948b150c15a5a484a6c20b53f015863bfc",
+   "note": "The ground says the females \"were exclusively responsible […]\" and that the male \"guarded […]\".",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s12",
+    "wp:Reproduction_and_Incubation/p1/s13"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From January on, outside the time when eggs are sat on, Yellowheads are not territorial and may form flocks of as many as 25.",
+   "key_sha256": "b0fd9d86cf03d70e301c4e521baa673007dcce8a331fa5f159de3438ef7face4",
+   "note": "The ground says \"Flocks of up […].\" The line keeps both \"may\" and \"as many as\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other birds follow such flocks, since they look for similar food in similar places: bellbirds, silvereyes, grey warblers, brown creepers, tomtits, fantails and parakeets.",
+   "key_sha256": "5412a5e9c38d446f9a223919f627454a2b4a3f4d8f8238c2c9196a98e0dfa037",
+   "note": "The ground says the flocks \"attract other […]\". The species it lists match the line; \"parakeets\" stands for yellow, red-crowned and orange-fronted parakeets.",
+   "rests_on": [
+    "wp:Movement/p1/s3",
+    "wp:Movement/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "ha-flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flock’s feeding ground: over 100 ha",
+   "key_sha256": "30d7535cd46ac7f5b01ab4ddb0261890c623d4bec8ef55adc7f62702bd47589a",
+   "note": "The ground says flocks forage so as to allow \"distances of over […]\". The figure, its unit and \"over\" match; the line's name \"feeding ground\" is a plain rendering of the area foraged from.",
+   "rests_on": [
+    "wp:Movement/p1/s7"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "ha-terr",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In territorial times: up to 7 ha",
+   "key_sha256": "c1374c93bdee52fd5f0e773903c23c2dfeaa516fca74f079764c50e8d0fea42c",
+   "note": "The ground says \"during territorial times […]\". The figure, unit and \"up to\" match.",
+   "rests_on": [
+    "wp:Movement/p1/s7"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South Island is filled whole: an 1873 book says that the bird’s range is confined to that island. “The North”, named in the same sentence, is not filled: the book says it of another bird.",
+   "key_sha256": "fed42e0cb8718e837a42ea4a86987abd13136bea522d0122cb247aa91ee48322",
+   "note": "The book says \"Its range is confined to the South Island\", so the South Island is filled under Lives. It names \"the North\" only for \"the preceding species\", not for this bird.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in New Zealand and nowhere else. Its home there is the South Island, with several of the small islands around it.",
+   "key_sha256": "2c1ff6afb61540af03653102030e0cbc1687b42599d04c5b8a13744e5a27690f",
+   "note": "Wikidata gives \"endemic to: New Zealand\", and the article says \"found only on […]\".",
+   "rests_on": [
+    "wd:P183:2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book confines its range to the South Island, and calls it quite as common there as the species before it in the book is in the North.",
+   "key_sha256": "3819fd86f1279b67fdd171dd291ca4258b593c49cefd134359f9265a2ce99a71",
+   "note": "The 1873 Buller book says \"Its range is confined to the South Island, where it is quite as common as the preceding species is in the North.\"",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A narrow neck of sea completely divides the homes of the two birds, the book goes on, and it calls that a very curious and suggestive fact.",
+   "key_sha256": "6f055ab4bbc80ca387f649b50489c0fccf322df04805ce258da43efd7d10a5c8",
+   "note": "Page 104 of the book follows page 103's comparison of the two species and says \"A narrow neck of sea completely divides their natural habitat,—a very curious and suggestive fact\".",
+   "rests_on": [
+    "range2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today nearly all the forests of the South Island are without it. It is left with less than 5% of the range it once had.",
+   "key_sha256": "73e29bdf7af3d82545303b4c426d961b68a52d3e029bcc84b7eb85da1e0103a9",
+   "note": "Matches \"vanished from almost […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the island’s mainland, small numbers live around Arthur’s Pass and in the Marlborough Sounds. The Catlins, with their beech forests, hold a quarter of all Yellowheads.",
+   "key_sha256": "838a963c72fe9eee4c231ef2e92f9a6b2ae15b5c1082be45f4404389885935c7",
+   "note": "\"a quarter of […]\" sits in a sentence about mainland South Island, so it may mean a quarter of the mainland population. \"a quarter of all Yellowheads\" may claim more than that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand it is protected, and it has the status there of a threatened species found in no other country.",
+   "key_sha256": "40580c5c0a5fe305c3727d0edfab96c59a64aa57e5ff473cb6c5fbc68ad59d14",
+   "note": "\"have the status […]\" in New Zealand. \"Endemic\" is rendered plainly as found in no other country.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are about 5,000 Yellowheads. Their numbers fell steeply in the early 1900s, after black rats and stoats had been brought in.",
+   "key_sha256": "38195528635ed9405de8d04e78af790d49cf9c76e7021e728dc34dd62f6686ea",
+   "note": "\"number about 5000\" and \"declined dramatically in […]\". The third ground names \"rats and stoats\", which carries stoats.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest in a tree hole is a danger then: when a stoat or a ship rat gets in, there is no quick way out. The female, who sits on the eggs, is the main target.",
+   "key_sha256": "dbe48ed3c5c714d14ea04c727e1bf2e05bef2976b22988d4a2ef4bbda2323332",
+   "note": "\"nest in tree […]\" from stoats and ship rats. The incubating females \"are the primary target […]\".",
+   "rests_on": [
+    "wp:Conservation/p2/s9",
+    "wp:Conservation/p2/s13"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "dart-yes",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Survival where rats were poisoned: over 80%",
+   "key_sha256": "169bf97c846bd9425e1a2bdbf0d5481b3ec76d9097087835a220fa09715afe31",
+   "note": "\"where biodegradable 1080 […]\". The line leaves out the Dart valley, which is allowed.",
+   "rests_on": [
+    "wp:Conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "dart-no",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Survival in untreated areas: 10%",
+   "key_sha256": "8e6ac7a25dd26cc5e1777b9e441b4849fde1cde3bf39a8b240108cb8e4a9c877",
+   "note": "\"compared with just […]\".",
+   "rests_on": [
+    "wp:Conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "con4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have started new populations on several islands off the coast that have no predators, Ulva Island and Breaksea Island in Fiordland among them.",
+   "key_sha256": "2b9e53a8cf5c2e0d01089ef71b02e5d3a362331cc47446acbe23918a09a19342",
+   "note": "\"established on several […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "con4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2003, 39 Yellowheads were moved from Breaksea Island to Codfish Island / Whenua Hou, which is free of predators. In 2018 more were brought from the Catlins, and the island’s population rose to about 1,000.",
+   "key_sha256": "721fffd69deeac8d642158cfe234295ba3aa31e00cc9e43874a0edd5a55e20c2",
+   "note": "\"In 2003, 39 […] came \"from the Catlins […]\".",
+   "rests_on": [
+    "wp:Conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Yellowhead is pictured on the back of New Zealand’s 100-dollar note. It has been there since the country’s money was redesigned in 1991.",
+   "key_sha256": "c1320f8d676b17a7b2b5ca666f931b583dfc894f7af8505cd44b9e67880577ab",
+   "note": "\"Since the redesign […]\".",
+   "rests_on": [
+    "wp:Popular_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The “holotype” of this species is a picture, not a bird: a watercolour that Georg Forster painted. He sailed with James Cook on Cook’s second voyage, the one to the Pacific Ocean.",
+   "key_sha256": "1fcfe6a322caff008426f65c01e8e0c671113b0b80d39df1ca73ba7a9f83c1bd",
+   "note": "The grounds say Forster 'had accompanied James […]'. The line's 'the one to the Pacific Ocean' can be read to mean that only this voyage went to the Pacific, which the grounds do not say. The rest (watercolour by Forster, holotype) is carried.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Written on it are a place, “Queen Charlotte’s Sound”, and a year, 1774. London’s Natural History Museum keeps it.",
+   "key_sha256": "444b5aeb68bd9d7591a1b3e5e4ae64b4ecb38c1ce4f55af247c7033510b828ee",
+   "note": "The grounds say 'The inscription on […]\"' and that it 'is in the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Long-tailed cuckoos lay their eggs in Yellowhead nests. But the way into the tree hole is usually too small for a grown cuckoo to get through.",
+   "key_sha256": "480fc5b9764e0b4118c73cf482aa6c224ff0db52635e321aa5c73c2db02a7634",
+   "note": "The grounds say long-tailed cuckoos lay 'their eggs within […]' and that the openings 'are usually too […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Conservation/p2/s2",
+    "wp:Conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young cuckoo that hatches in the nest tries to push the Yellowhead chicks out. In a tree hole that works less often than in an ordinary nest, because the edges of the hole generally hold up the nest’s sides.",
+   "key_sha256": "2a3c026a2a0a3760cbf2ffbd4f827431de32697f85ab243b705b19be5c697495",
+   "note": "The grounds say young cuckoos 'will […]'. The line keeps the hedge 'generally'.",
+   "rests_on": [
+    "wp:Conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its other name, mohua, comes from the Māori word mōhoua.",
+   "key_sha256": "4f7a9f04a731a145ab7b330d69944296090e3341744c9d34f7bb91b5852e74fe",
+   "note": "The grounds say 'It is also […].'",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, ochrocephala, comes from Ancient Greek words that mean “pale yellow” and “-headed”.",
+   "key_sha256": "e970e90d759a4979006168f6146cb6df3cb716cb1401ccd0cb956fb260506220",
+   "note": "The grounds say the epithet 'is derived […]\"'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls it “The Yellow-head” and gives it the scientific name Orthonyx ochrocephala. Today its genus is Mohoua, which holds three species.",
+   "key_sha256": "c73a6eb982a74134c74ea92cfefdd89609659e32d8929e5b5c26f39df503e79b",
+   "note": "Buller's 1873 History of the Birds of New Zealand heads its account 'ORTHONYX OCHROCEPHALA. (THE YELLOW-HEAD.)'. The article says the bird 'is now one […]'.",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s9"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Yellowhead (bird)”, the revision of 15 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q1066503, as it stood on 1 November 2026: no wingspan. Buller, 1873, pp. 103–104: the folded wing only (“wing, from flexure, 3·25”).",
+   "key_sha256": "643077d8beeac651a65b40e515d9af492edfc2c3e021e3212195a7e08b39edb0",
+   "note": "No sentence, box row, caption or list item of the article gives a wingspan. The Wikidata statements include no P2050. Buller gives only 'wing, from flexure, 3·25'."
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s: one for a grown male, one for a grown female.",
+   "key_sha256": "de8e1e760da06dbf22c6182ad445b6d8c71298c2b04139c776c8d632d573329d",
+   "note": "Wikidata gives 'mass: 29.5 gram' marked male organism and adult weight, and 'mass: 26 gram' marked female organism and adult weight, matching the page's two weights.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Big, old trees are the only place its nest holes are found.",
+   "key_sha256": "e6da580c666041e0f620bb56e79bccb635a53790422b133b5b0f0e73ab709403",
+   "note": "The grounds say 'Mohua nesting holes […]'. 'Always' carries the line's 'the only place'.",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s16",
+    "wp:Reproduction_and_Incubation/p1/s16"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Caterpillars” is Wikipedia’s word.",
+   "key_sha256": "b53e0b3867666f296d22eacd19259103016c556f279d978d8c4137fd1f32f5fe",
+   "note": "Wikipedia says \"caterpillars (Lepidoptera larvae […]\", so \"caterpillars\" is its word, and the picture was judged to fit.",
+   "rests_on": [
+    "wp:Foraging/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flock feeds over far more ground than the birds do in territorial times.",
+   "key_sha256": "ad4e0e4310aceda11e091cdeb3db425c97e0b55decb23fb7dabf3eaed53e2280",
+   "note": "The source says flock foraging over 100 ha \"is much greater […]\"; \"far more ground\" carries this without adding anything.",
+   "rests_on": [
+    "wp:Movement/p1/s7",
+    "wp:Movement/p1/s7"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as the preceding species is in the North”, and the map does not draw it: the book says this of another bird, the species before this one in its pages, not of the Yellowhead.",
+   "key_sha256": "5896346a6d9d669b3140c8d9ca17eedd32300da62e0a44db9589bc90d4d59306",
+   "note": "In \"quite as common as the preceding species is in the North\", the words about the North are said of the preceding species, not of the Yellowhead, so the map rightly does not draw them.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873 and shows the whole South Island as “Lives”. It does not show what the last line below tells: today nearly all of the island’s forests are without the bird.",
+   "key_sha256": "12d3012722de21af10f25166e4ed4ee61ce731d26cfcac588c7e21b80007874d",
+   "note": "The map rests on Buller 1873, \"Its range is confined to the South Island\", and fills the island as Lives. Wikipedia's \"vanished from almost […]\" supports \"nearly all of the island's forests are without the bird\".",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "This was in the Dart valley; the poison used against the rats there is called 1080.",
+   "key_sha256": "7e598464374589978cf3ce8fcde4e9b2d9adb33081133f41b4b09a9a94ee5308",
+   "note": "The sentence says \"where biodegradable 1080 […]\", which gives both the place and the poison's name.",
+   "rests_on": [
+    "wp:Conservation/p4/s2",
+    "wp:Conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Its range is confined to the South Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "87833c892160a1b17b0b3ae96cab9c48711c1120b68cdc3a8ae174300b69a862",
+   "note": "\"Its range is confined to the South Island\" names the area and says the bird is found there, which is what Lives means. This is not a limit or a direction.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4df3963e1f8de9ca21bc951fe5337df98b9cd7bcde06355345b403f0435fab15",
+   "note": "The sentence states only \"its IUCN conservation […]\", with no other Red List status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bush canary",
+   "key_sha256": "ad00011247be3fdece21d84c5c10e201b8662a4931f1beabebbad08c7d17140d",
+   "note": "Wikipedia says it \"was known in […]\", so the title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "name5",
+    "look1",
+    "habitat1",
+    "voice1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "b8a4c66f299d0db67a8a8027107710453bddd13859b8b985e97d53ff7da051a5",
+   "note": "\"Total length 6 inches\" is a length, and 15.2 cm is 6 inches in metric, so \"How long\" fits.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book’s measure.",
+   "key_sha256": "c5056dee9a501560001d894eb1b852476661cf6f3377184d464adc5b460a5a43",
+   "note": "The figure comes from Buller's 1873 History of the Birds of New Zealand, p. 103, \"Total length 6 inches\", so it is an 1873 book's measure.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight",
+   "key_sha256": "bcd85743586ef41ba2c69b894a086ad45e53affcad26238bd9683995f28056a4",
+   "note": "Wikidata gives mass 29.5 gram, marked male organism with the role adult weight, so \"a grown male's weight\" matches.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight",
+   "key_sha256": "e312fededf30374a62c75ca1b89d8ac2d30557c2207304e3e59eb7838473234c",
+   "note": "Wikidata gives mass 26 gram, marked female organism with the role adult weight, so \"a grown female's weight\" matches.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "44bdd4be22df1c6ec2e34aef291c286b68479b361a15d5872fe76512f5e182ff",
+   "note": "The part holds a total length (6 inches), adult weights and plumage colour (bright canary-yellow; superior in size and richer colour), so \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "number1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "look1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Family and flock",
+   "key_sha256": "6bca2f1e5b845ad020e24260c914b789b79ff359d8e5358e3cc005fb8ba4ce27",
+   "note": "The part covers cooperative breeding with primary pairs and secondaries, nest and incubation roles, territorial singing, and flocks of up […] with other species; \"Family and flock\" fits what stands under it.",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s1",
+    "wp:Reproduction_and_Incubation/p1/s3",
+    "wp:Reproduction_and_Incubation/p1/s4",
+    "wp:Reproduction_and_Incubation/p1/s6",
+    "wp:Reproduction_and_Incubation/p1/s7",
+    "wp:Reproduction_and_Incubation/p1/s10",
+    "wp:Reproduction_and_Incubation/p1/s12",
+    "wp:Reproduction_and_Incubation/p1/s13",
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s3",
+    "wp:Movement/p1/s4",
+    "wp:Movement/p1/s7",
+    "wp:Movement/p1/s7"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the island’s mainland, small numbers live around Arthur’s Pass and in the Marlborough Sounds; of the population, a quarter lives in the Catlins, in beech forests.",
+   "key_sha256": "c673e0b2d3ed390ef72d956e137f3420667f86904da73c140b386799427d337d",
+   "note": "Grounds: 'On mainland South […].' The present tense keeps 'currently', and 'small numbers' is a plain rewording of 'a small population'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The “holotype” of this species is a picture, not a bird: a watercolour that Georg Forster painted. He had gone along with James Cook on Cook’s second voyage, which went to the Pacific Ocean.",
+   "key_sha256": "f888653e88d38b2305a473b2e1209b7d89a16028f1d51a85a89698caeb4f6675",
+   "note": "Grounds: 'a watercolour painting […]' and 'This picture is […].' The words 'not a bird' only restate that the holotype is the picture.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "Helpers feed the nestlings, and female helpers can help with sitting on the eggs. Male helpers mainly join in the territorial singing; female helpers cannot sing.",
+   "key_sha256": "a0eea86410da37f91ad9d5970e7e8c333b86ac5855c20762b2585f55f525f496",
+   "note": "The grounds carry every part of the line: \"secondary helpers were […]\".",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s6",
+    "wp:Reproduction_and_Incubation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "Only females build the nest and sit on the eggs; a female helper can share the sitting. The male guards his female through that time, and feeds her while she sits.",
+   "key_sha256": "08f19cd8cea346b9e3a0af18ab849969abe2e9f61874d0976ebfc4366da3cef5",
+   "note": "The grounds say \"female mohua were […]\", that \"the male guarded […]\", and that \"female secondary helpers ... could assist with incubation\". A female helper is still a female, so 'only females' holds.",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s12",
+    "wp:Reproduction_and_Incubation/p1/s13",
+    "wp:Reproduction_and_Incubation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "con4",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "People have started new populations on several islands off the coast that have no predators. Ulva Island is one of them; Breaksea Island, which lies in Fiordland, is another.",
+   "key_sha256": "085164f241a922fe49f05f96c5f54bc2e7ff10fd303f6c4b669b962b24f4c752",
+   "note": "The ground says \"populations have been […]\". The line keeps the 'several' and gives both islands as examples.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mohoua ochrocephala",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "702",
+   "verdict": "true",
+   "line": "Family and flock",
+   "key_sha256": "72c25e889115634c77a2d9c91ae31b56bca90615ac903b64fa52c403c9a6523b",
+   "note": "The section beneath the title covers cooperative breeding by primary pairs and their helpers (family) and the non-territorial flocks of up […] birds with other species (flock). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Reproduction_and_Incubation/p1/s1",
+    "wp:Reproduction_and_Incubation/p1/s3",
+    "wp:Reproduction_and_Incubation/p1/s4",
+    "wp:Reproduction_and_Incubation/p1/s6",
+    "wp:Reproduction_and_Incubation/p1/s7",
+    "wp:Reproduction_and_Incubation/p1/s10",
+    "wp:Reproduction_and_Incubation/p1/s12",
+    "wp:Reproduction_and_Incubation/p1/s13",
+    "wp:Reproduction_and_Incubation/p1/s7",
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s3",
+    "wp:Movement/p1/s4",
+    "wp:Movement/p1/s7",
+    "wp:Movement/p1/s7"
+   ]
+  }
+ ]
+}

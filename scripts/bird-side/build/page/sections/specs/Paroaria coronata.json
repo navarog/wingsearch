@@ -1,0 +1,674 @@
+{
+ "bird": "Paroaria coronata",
+ "slug": "red-crested-cardinal",
+ "name": "Red-Crested Cardinal",
+ "sources": {
+  "wikipedia": "Red-crested_cardinal",
+  "wikidata": "Q720526"
+ },
+ "why": [
+  "The bird is named for its red crest, and both sources are at their best on it: the article has the bird lifting it in excitement, and the book of 1888–89 calls it the bird’s chief glory. So the lead is the crest. The page has no picture, because the packet names no figure of the book. Its one ruler has one row, the book’s length, because no two figures of the sources share a unit.",
+  "The article is short (23 sentences), so the old book carries much of the page: the nest, the eggs, the song, the flocks, and the trade in caged cardinals of its day, which stands under Conservation beside the life span. The map is the book’s three countries, with Uruguay and one state of Brazil added from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red crest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its head and bib are red, and so is its short crest. The bird lifts the crest when it is excited.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1888–89 calls the crest its chief glory: with the front of the head and the throat, it is “of the most vivid scarlet”.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The book of 1888–89 calls the bird well known, and perhaps the finest finch the Argentines have.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       },
+       "whose": "From a book of 1888–89."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "mass",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is grey on the back, wings and tail, and white on the belly, the breast and under the tail.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A book of 1888–89 adds: the white runs up the sides of the neck, and the nape is spotted with white.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The red-cowled cardinal, a close relative, looks very much like it. It also resembles the yellow-billed cardinal, which has a bright yellow bill, a black throat and darker upper parts.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A young bird looks much like the grown birds, but its head and bib are a dull brownish orange.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its natural home is dry shrubland of the tropics or subtropics, and former forest that has been heavily degraded.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Height above sea level",
+       "stat": {
+        "id": "elev",
+        "fig": "500",
+        "unit": "m",
+        "as": "up to 500 metres",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is often found near lakes, marshes and rivers.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "Cherries stand for “fruits”, and a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds mainly on insects and small arthropods, on seeds and on fruits.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Wikipedia’s article names four plants for the seeds and five for the fruits.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It generally looks for its food on the ground.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest3",
+        "from": "four",
+        "to": "four"
+       },
+       "whose": "The word of a book of 1888–89."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A book of 1888–89 passes on a Mr. Gibson’s report of the nest: shallow, and made of twigs, vine-tendrils and horse-hair.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "By the same report it breeds at the end of October.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "By the book of 1888–89 the eggs have a ground colour of white, or are tinged with faint brown or greenish. Their brown spots lie more densely at the large end.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it looks for food, it generally goes about in small groups or in pairs.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A book of 1888–89 says the cardinals unite in large flocks where they are most abundant.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The book of 1888–89 finds little variety in the song, but calls it remarkably loud, with a cheerful ring.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "BOL",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Bolivia",
+       "to": "Bolivia"
+      }
+     },
+     {
+      "area": "PRY",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "Paraguay",
+       "to": "Paraguay"
+      }
+     },
+     {
+      "area": "ARG",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "Argentina",
+       "to": "Argentina"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "South Brazil",
+       "to": "South Brazil"
+      },
+      "why": "a part of Brazil, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "as far south as the province of Buenos Ayres",
+       "to": "as far south as the province of Buenos Ayres"
+      },
+      "why": "a limit (“as far south as”): the book says how far south the bird is found, and calls it scarce there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Argentina is filled whole. The book finds the bird most abundant in the north-east of that country. It finds it as far south as the province of Buenos Ayres, and says it is scarce there. The book’s “South Brazil” is not drawn: of Brazil the map fills one state, Rio Grande do Sul, for words of Wikipedia’s.",
+    "on": [
+     "range2",
+     "habits1",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "URY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Uruguay"
+     }
+    },
+    {
+     "area": "BR-RS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Rio Grande do Sul"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Bolivia, Paraguay and Argentina are filled from a book of 1888–89; Uruguay and Rio Grande do Sul for a sentence of Wikipedia’s. Of Brazil only that one state is filled: the south of the Pantanal, named in the first line below, is not drawn, nor is the book’s “South Brazil”. Argentina is filled whole, though the sentence names its north. Chile, Hawaii, Puerto Rico and São Paulo, where the bird was introduced, are left plain.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "nd1",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found mainly in Bolivia, Paraguay, Uruguay, the north of Argentina, the south of the Pantanal and, in Brazil, Rio Grande do Sul.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Chile, Puerto Rico and Hawaii have it too: it was introduced there.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Inside Brazil, too, people have put it in several spots beyond its historical range; one is a park in São Paulo, the Tietê Ecological Park.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1888–89 found it wild as far south as the province of Buenos Ayres, but scarce there.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "trade1",
+      "say": "A book of 1888–89 tells of a large supply of caged cardinals, which came from South Brazil, Paraguay and north-eastern Argentina.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "trade1b",
+      "say": "The book guesses that they were probably not snared but taken young from the nest, since most birds on sale were in immature plumage.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Average life span",
+       "stat": {
+        "id": "life",
+        "fig": "3.8",
+        "unit": "years",
+        "as": "about 3.8 years",
+        "on": [
+         "wp:Food_and_feeding/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1888–89 says that a stranger in Buenos Ayres, seeing how many were for sale in the city’s markets, might fancy that every house in the country had to have a cardinal in a cage.",
+      "on": [
+       "habits3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "As a cage bird, the book says, it enjoyed an extraordinary popularity.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The book of 1888–89 has a guess why most people admire a cheerful ring in the song of a caged pet: possibly it gives the listener the idea that the singer is glad to be a prisoner.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "For all its name, the true cardinals are not its close relatives. It belongs to the tanager family.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Frederick Miller, an illustrator and an Englishman, showed the bird in 1776 on a plate coloured by hand. He made up the name Loxia coronata for it.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "“Crowned” is the meaning of coronata, a Latin word.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus, Paroaria, holds six species today. Charles Lucien Bonaparte, a French naturalist, introduced it in 1832.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The word Paroaria comes from Tupi, an extinct language, where “Tiéguacú paroára” named a small bird of yellow, red and grey.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Brazilian cardinal is another name it sometimes goes by.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A book of 1888–89 heads its account “Paroaria cucullata” and gives the English name Cardinal Finch.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The book of 1888–89 measured the wing at 4·0 inches and the tail at 3·5.",
+   "on": [
+    "size1"
+   ],
+   "why": "measures of one bird that the book gives inside its description, in inches; Size and look has its four tiles"
+  },
+  {
+   "say": "The wing coverts are grey; the primaries, the secondaries and the tail feathers are a darker grey.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "needs the names of three groups of feathers explained; the look line has the colours a child can see"
+  },
+  {
+   "say": "The article calls it a medium-sized species.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "says little without a measure; the book’s length and Wikidata’s weight stand as figures"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "needs the word explained; not for a child of ten"
+  },
+  {
+   "say": "The place its first description is tied to was later fixed in the south of Brazil: Rio Grande do Sul.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a term of naming that needs explaining; Range names the state"
+  },
+  {
+   "say": "Among the plants the article names are Chloris virgata for seeds and Morus alba for fruits.",
+   "on": [
+    "wp:Food_and_feeding/p1/s1"
+   ],
+   "why": "nine scientific names, and no source in hand gives an English name for any; the small line under the food gives the counts"
+  },
+  {
+   "say": "The book of 1888–89: the head all round, the crest and the throat are brilliant scarlet, and the scarlet runs down to the chest.",
+   "on": [
+    "size1"
+   ],
+   "why": "the lead has the scarlet in the book’s other words"
+  },
+  {
+   "say": "The book of 1888–89: the whole upper plumage is clear grey and the under surface pure white; wing and tail feathers are blackish grey.",
+   "on": [
+    "size2",
+    "size1"
+   ],
+   "why": "the article’s line gives the same colours in plainer words"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Red-crested cardinal”, the revision of 16 October 2026: no sentence gives one. Wikidata, item Q720526, as it stood on 15 November 2026: no wingspan. Sclater and Hudson, 1888–89, vol. 1, p. 47: the only measure of a wing is “wing 4·0”; no spread of the wings is given."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird today, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Red-crested cardinal”, the revision of 16 October 2026: no sentence speaks of either. Wikidata, item Q720526, as it stood on 15 November 2026: the status, and nothing on either. Sclater and Hudson, 1888–89, vol. 1, p. 47: the trade in caged birds of its own day, which this page tells as the book’s; nothing on today."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. The page’s one ruler stands under Size and look and has one row, the book’s length: no two figures of the sources share a unit. It took the part’s fourth place, so the line on the young bird stands as the smaller line under the line on the look-alikes.",
+  "The book’s year: its citation gives 1888–89, so the page says “a book of 1888–89”. The account stands there under the older name Paroaria cucullata, “Cardinal Finch”; the packet says it is the card’s bird.",
+  "Finch or tanager: the book of 1888–89 calls the bird a finch; the article puts it in the tanager family and says it is no close relative of the true cardinals. The book’s word is told as the book’s (the lead, Its names); the article’s family stands among the fun facts.",
+  "The length: only the book has one (8·0 inches, shown as 20.3 cm, one measure inside the book’s description). The article says only that the bird is of middle size.",
+  "The weight: Wikidata’s 38 g, marked there as an adult’s weight; its source is a paper on the body sizes of birds. Neither the article nor the book gives a weight.",
+  "The clutch: the book’s “four” stands as the figure. The article gives no clutch. Wikidata’s “litter size” of 3 names as its source a work this site links and never copies, so it is not shown; it differs from the book’s four.",
+  "The nest and the breeding time are the book’s alone, and second-hand there: the book passes on a Mr. Gibson’s report. The article has nothing on nesting.",
+  "The cage trade stands under Conservation as the book’s account of its own day. Nothing in the article says whether birds are still taken, and a note in the sources says that no threat of today was found.",
+  "The map, Brazil: the article names Rio Grande do Sul, a state the map’s set has, and the southern Pantanal, which is no area of the set; the book says “South Brazil”. By the guide’s rule of parts (a land of which a sentence names a part that the set has is filled in that part and not whole) only Rio Grande do Sul is filled, for the sentence. By the rule of names the book’s “South Brazil” would fill Brazil whole, as “southern Brazil” did on another page; here it is listed as not drawn, and the lines under the map say so. Put to the builder as a decision.",
+  "The map, Argentina: filled whole for the book’s line of lands, which names it. The article says “northern Argentina”; the book finds the bird most abundant in the north-east and scarce as far south as the province of Buenos Ayres. The set has no province of Argentina; the lines under the map name the parts.",
+  "The map, introduced lands: Chile, Hawaii, Puerto Rico and São Paulo are named by the article only as places people brought the bird to. They are left plain as cut-off populations, and the line under the map says so. Put to the builder as a decision, since an earlier page filled two lands that people brought its bird to.",
+  "The map, Uruguay: the book does not name it; it is filled for the article’s sentence (clause “named”).",
+  "The range lines: “mainly” is the article’s hedge and is kept. The article’s sentence does not say in which land the Pantanal lies, so the line does not either.",
+  "Buenos Ayres is the book’s spelling; the page keeps it where it tells the book’s words.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box gives the same status (IUCN 3.1) and, under it, CITES Appendix II. The page cites sentences alone, so the row on CITES is not shown.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The card prints a wingspan of 28 cm; a page shows only the card’s nest. No source in hand gives a wingspan.",
+  "The line under the legend: a first wording said the bird was scarce as far south as Buenos Ayres, which a second reader took for scarce all the way there. The book calls it scarce in that province; the line now says so.",
+  "Length: 54 statements and about 970 words on the face; the map with its legend and its two lines takes a good part of them."
+ ]
+}

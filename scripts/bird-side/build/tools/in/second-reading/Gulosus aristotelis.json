@@ -1,0 +1,79 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals, as given. Second line is printed in capital and small capitals (PHALACRÓCORAX GRÁCULUS, large initial P only), taken as type style; both acute accents (Ó, Á) and the æ ligature in Linnæus are in the print, as given.",
+   "words": "THE SHAG, OR GREEN CORMORANT. Phalacrócorax gráculus (Linnæus)."
+  },
+  "name1-1": {
+   "same": true,
+   "words": "The Shag, also known as the Scart, Scarf, or Crested Cormorant, may be distinguished from the preceding species by its smaller size, and, when adult, by its prevailing green colour."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The print divides honey-/combed at a line end; the words give honeycombed as one word. The picture alone cannot show whether the hyphen belongs to the word.",
+   "words": "The Shag is essentially marine, and seldom wanders inland, or to fresh water; its favourite haunts being rugged coasts, especially those honeycombed with caves, or shores margined with fallen rocks and large boulders, amongst which it often makes its nest."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Such situations are frequent on the west coast of Scotland and its islands up to the Shetlands, and to a great extent along Ireland, as well as in South Wales, and in England from the Isle of Wight westward; and in these the Shag is, on the whole, more abundant than the Cormorant."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Færoes has the æ ligature, as given. Lap-/land is divided at a line end, given as one word.",
+   "words": "Westward of Iceland the Shag has not yet been found, and, although it is common in the Færoes and on the coast of Norway, as well as on the islands along the Murman coast of Russian Lapland, it is scarcely known to enter the Baltic, and is rare on the German shores of the North Sea."
+  },
+  "name2-1": {
+   "same": true,
+   "words": "It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco; while a somewhat brighter form, found throughout the Mediterranean and known as P. desmaresti, does not appear to me to be specifically distinct."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "fœtid has the œ ligature, as given.",
+   "words": "The nest, formed of sea-weed and grass matted and plastered together, and emitting a horribly fœtid smell, is often placed in cliffs, or among fallen rocks and large boulders; but frequently it is on a ledge near the roof of a cave, and so far in that the sitting bird can scarcely be discerned amidst the gloom and spray-mist."
+  },
+  "nest3-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "The 3–4 eggs",
+     "picture_has": "The 3-4 eggs",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. The mark between the old-style figures 3 and 4 is a short thin stroke that looks about as long as the hyphens in spray-mist and south- on the neighbouring lines, and much shorter than the two long dashes in the same sentence; it looks like a hyphen rather than the en rule the words give, but I cannot measure it and it may be a short en rule. The two long dashes (eggs—like, shape—are) agree. south-/west is divided at a line end, so the picture alone cannot show whether its hyphen belongs to the word; the words give south-west.",
+   "words": "The 3–4 eggs—like those of the Cormorant in colour and texture, but smaller, and more variable in shape—are laid in April on our south-west coasts, and Mr. Ussher has found young birds as early as the 14th of May; but in the north incubation is later.",
+   "then": "kept: looked at on the page’s picture (leaf 592), the line cut out and enlarged to 400 %, and the two marks measured in the picture’s own pixels: the mark between the figures 3 and 4 is about 22 pixels long and one pixel thick, set at the middle of the figures’ height; the hyphen of “spray-mist” in the line above is about 10 pixels long and two thick. The mark is twice the hyphen’s length and thinner: it is the short rule the print sets between two figures and no hyphen, and the first reading (3–4) stands."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The Shag lives principally upon sea-fish, for which it dives; the action beginning with a spring out of the water; and it has the power of descending to a considerable depth, for it has been caught in a crab-pot fixed at twenty fathoms below the surface."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The note is kroak, kraik, kroak."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised point in 10·75, as given.",
+   "words": "Length 27 in.; wing 10·75 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 27 in."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The illustration is taken from a bird in autumn plumage; the crest, which is assumed very early in spring and only retained for a few months, is tuft-shaped and curved forward."
+  },
+  "tail1-1": {
+   "same": true,
+   "words": "The young are not so easily recognized on the wing, but may be distinguished on examination by the tail-feathers, which, in this species, are only twelve in number."
+  },
+  "sexes1-1": {
+   "same": true,
+   "words": "The sexes are alike in plumage, but the male is the larger."
+  }
+ }
+}

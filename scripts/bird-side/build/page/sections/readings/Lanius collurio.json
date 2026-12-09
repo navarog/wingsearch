@@ -1,0 +1,1503 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lanius collurio",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts from perches that stand out, as other shrikes do. The bodies of its prey it spikes on thorns, or on barbed wire: that store is its “larder”.",
+   "key_sha256": "55be91eea160c6770e8f92b9bd9d5ec455d4431ea03c19043b7cf024cefbac39",
+   "note": "The ground says \"Like other shrikes […].'\" The line restates this plainly and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have nicknamed it the “butcher bird” for this habit.",
+   "key_sha256": "9f40bcd17ada669d2146e87e0e3c43b6fcc9e9d716efd24a25f67825e3299b9f",
+   "note": "The ground says \"This practice has […].'\" The line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lanius, the name of its genus, comes from a Latin word that means “butcher”.",
+   "key_sha256": "eab7f1ad504d353bf982ea28498f75764ae6f14d2f3dea43a0a5edaa84468a72",
+   "note": "The ground says \"The genus name […]'\". The line matches it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 16–18 cm",
+   "key_sha256": "8609f10bce2b5c7204332d47612bd6dadc89c6344e478a25061115808d5cc668",
+   "note": "The ground says \"This 16–18 […]\". The number, unit and span all match, and the figure is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is in the main reddish above. His head is grey, with a black stripe running through the eye, typical of a shrike. Below he is tinged with pink.",
+   "key_sha256": "abaaee4ae88b40df901b7f1de2e0c06097473acba02c62724aa83f9146d88de2",
+   "note": "The grounds say \"general colour of […]\" and \"Underparts are tinged pink\". \"In the main\" keeps the sense of \"general\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female and the young are brown above and buff below.",
+   "key_sha256": "51da2398b00d3fc97c9624c1ad9e7ea7a168d1c7a3877e7c7cd8755571a83199",
+   "note": "The grounds say \"In the female […] \"Underparts are buff\". Leaving out \"vermiculated\" is an allowed omission.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the alarm note is a harsh “chack”. The male has a rather sweet song, and is a good mimic as well.",
+   "key_sha256": "26abf4100ef1ddbb94db499d6b46c48331bb1cbdf0515141531e61d156d600da",
+   "note": "The ground is Saunders, 1899, which says \"The alarm-note is a harsh chack, but the male has a rather sweet song, and is also a good mimic.\" The source kind and year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a carnivore. Lizards, rodents, frogs and small birds are all prey, and so are large insects.",
+   "key_sha256": "67cc477b307bcb1f4582d4bdab92530e4ba2687581a9a19a33c5f73b76b3d975",
+   "note": "The grounds say \"a carnivorous passerine […] that it \"eats large insects […]\". The line restates both.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book lists mice, lizards, beetles, humble-bees, wasps and other insects.",
+   "key_sha256": "c3d6eec535add215c26e548db4906128991e646f4b0ff0fbdb3d86da34b46efd",
+   "note": "The ground is Saunders, 1899, which says it \"feeds on mice, lizards, beetles, humble-bees, wasps and other insects\". The list matches.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the nest, large for the bird’s size, is placed in the second half of May in a thick thorn-bush or a strong hedge, usually about five or six feet from the ground.",
+   "key_sha256": "de37e8ca0627de426b8011890003c90464f67e5e717bddb21e6e76da5a881fe1",
+   "note": "The ground is Saunders, 1899, which says \"In the second half of May the nest, large for the size of the bird, is placed usually about five or six feet from the ground, in a thick thorn-bush or strong hedge\". The hedges \"usually about\" are kept.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is made of plant stalks, moss and roots, and lined with bents, wool and hair.",
+   "key_sha256": "4f08e34369ec579a180b63d48c9417f5070c95ef2a4898b50321bb49d9f6a8e5",
+   "note": "The book says the nest 'is made of stalks of plants, moss, and roots, with a lining of bents, wool and hair'. The line matches this.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs vary a good deal, the book says: greenish-white, yellowish clay or salmon in ground colour, spotted with brown, olive or lilac, or blotched with light red and violet-grey.",
+   "key_sha256": "30711347c376e88b41039e1a93f261bfd17a7b51eae4054d1d981ecf4e48e185",
+   "note": "The book says 'vary considerably' and gives greenish-white, yellowish-clay and salmon ground colours, 'spotted and zoned with brown, olive or lilac, or blotched with two shades of light red and violet-grey'. The line leaves out 'zoned' and 'two shades', which is allowed.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "brood1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only one brood is raised in a season, by the same book.",
+   "key_sha256": "d3c042edb6777b5a11163f570a5a5ddbf4cf6e4a8b167a648918433523cc7308",
+   "note": "The book says 'Only one brood is reared in the season'. The 'only' is the book's own.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler",
+   "key_sha256": "3b7b07fc2210d2c1856020aec665d2e90f704eb8fb47c1ac126ba30b7d6eedf4",
+   "note": "The ground only shows the book's words 'beyond the Forth it is rare'. Nothing in the grounds states the claimed ruling of 7 Dec 2026, and it is not among the rulings given to me, so the grounds cannot carry it. Also, 'beyond the Forth' is part of Scotland, not a land of its own.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "key_sha256": "eb04f8490b867ebb61235b5238b0e768c8cccb065ef0234d068d4ed3902729aa",
+   "note": "No ruling of 7 Dec 2026 stands in the grounds, so they do not carry it. The book's words 'Scandinavia and Northern Europe as high as about 64° N. lat.' may limit Scandinavia too, so filling Sweden and Norway's main part each whole can claim more than the book says.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lands are filled whole where the book means less: the south and centre of England, the north of Spain, the high grounds of Lebanon. Norway and Spain are drawn as their main parts. Hermon, a mountain, is not drawn; “About this map” lists what else is not.",
+   "key_sha256": "527b32cb04f4ec75fdabaa59767b44a4292140ff9ad15af4ef504cf30475f143",
+   "note": "The legend fills England from 'the south of England…southern and central portions', Spain (main part) from 'in the north… Catalonia to Santander', and Lebanon from 'the high grounds of Hermon, Lebanon'. Norway is drawn as its main part and Hermon is not drawn. The line leaves out Scotland, filled whole from partial words, which is an omission and not a fault.",
+   "rests_on": [
+    "habitat1",
+    "nest2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests over most of Europe and in western Asia. The breeding range begins in Western Europe and reaches east as far as central Russia.",
+   "key_sha256": "4f2c427335652faa447149a689a5894745394b30ad565d407bef197f6935e2ca",
+   "note": "This matches 'breeds in most […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is a migrant. It winters in tropical Africa; the article’s opening says in the east of tropical Africa, and in southern Africa.",
+   "key_sha256": "1316917631899ce19c4c7b76316f23412bcfc8a5067798d3b5fa6b994bfc01f2",
+   "note": "'winters in the […]' is given, but the grounds do not show it is the article's opening. The other sentence ('winters in tropical Africa') reads like the opening, so the attribution may be wrong.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It now counts in the UK as a ‘Red List’ species.",
+   "key_sha256": "dacded02856eb397e1f9a46806e332919b0e54519ba94ca0bfc04a8dddaabb3e",
+   "note": "The article says 'it is now […]'.",
+   "rests_on": [
+    "wp:Great_Britain/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Numbers have dropped steeply in parts of the bird’s range, so in those places it can be less safe than it is worldwide.",
+   "key_sha256": "fd19636c308599d416916ca8f91983944a8c008a7661264c29f310295b1a6666",
+   "note": "The article says 'least concern… on a global […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1899 a book still called it by far the commonest of Britain’s shrikes, yet found it apparently decreasing in Norfolk.",
+   "key_sha256": "7e50db597f45d5aaa1043110d170c2065b2391b0c91be9c030827d5cb33fab76",
+   "note": "The 1899 book has \"by far the commonest of our British Shrikes\" and \"In Norfolk, however, it appears to be decreasing\", so \"apparently\" keeps the hedge. \"Still\" only marks the contrast with the later decline.",
+   "rests_on": [
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It used to be a common migrant visitor to Great Britain, but its numbers fell sharply in the 20th century. Breckland was its last stronghold: by 1988 only one pair remained, which raised young at Santon Downham. The year after, for the first time, the UK had no recorded nest at all.",
+   "key_sha256": "c551b640c0a3c1ca9164d127c88d2ad96d37c2f629151e81010d7ad867f5402a",
+   "note": "Matches \"Once a common […]\" and \"The following year […]\".",
+   "rests_on": [
+    "wp:Great_Britain/p1/s1",
+    "wp:Great_Britain/p1/s2",
+    "wp:Great_Britain/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since then pairs have bred now and again, chiefly in Wales and Scotland. In 2010 the RSPB announced chicks raised by a pair at a secret place on Dartmoor, where the species had last bred in 1970; in 2011 two pairs there fledged seven young.",
+   "key_sha256": "23d768c9eef738751cb8c4ca4da6257d36b81beaeb83a9d709180bf702127a97",
+   "note": "\"Now and again, chiefly\" renders \"sporadic breeding … mostly in Scotland […]\". The 2010 Dartmoor announcement, the last breeding in 1970, and \"two pairs … fledging seven young\" in 2011 all match the grounds.",
+   "rests_on": [
+    "wp:Great_Britain/p1/s4",
+    "wp:Great_Britain/p1/s5",
+    "wp:Great_Britain/p1/s7"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "con4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding was confirmed in Devon again in 2013, and since then just twice: in 2015 and 2020, both times in Shetland.",
+   "key_sha256": "aa7c7d856bdea5b345bbbe57a9f535ea3cc888833432c12e60649fa461df3472",
+   "note": "Matches \"In 2013 breeding […]\" and \"confirmed on only […]\".",
+   "rests_on": [
+    "wp:Great_Britain/p1/s9",
+    "wp:Great_Britain/p1/s11"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells of one that was seen to strike down a Sand-Martin in flight and carry it off.",
+   "key_sha256": "9ca3f22861d3fc2534f65bd23a7fd5783d15ea229f912e2c9ce4d78491f0f7cd",
+   "note": "Matches the 1899 book's \"it has been seen to strike down and carry off a Sand-Martin on the wing\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says that mature females lose the bars of their plumage, and may even take on a plumage like the male’s.",
+   "key_sha256": "353d48737cca384d2dddd17eac2841aac3b55e16fa6f35bfbdf2d9cdf8451866",
+   "note": "The book says \"mature females lose the bars, and even assume a plumage like that of the male\". \"May even\" softens rather than adds, and the same 1899 book is meant.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the 1899 book most leave in August, in family parties. Yet one young bird was caught on 11 November 1869 while chasing a Wren.",
+   "key_sha256": "2e8e62b6f041147c2f828c74781831bd26df29a84eeda7fae5cbcca0e7b753a8",
+   "note": "Matches \"the majority taking their departure in August in family parties\" and \"the capture of a young bird is recorded on November 11th 1869, when in pursuit of a Wren\".",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Collurio comes from kollurion, an Ancient Greek word for a bird that Aristotle mentions.",
+   "key_sha256": "6c340ff24581e44cadccada736530f82fe20c5c30df78ec9a1900c7ea8c9d27a",
+   "note": "Matches \"from Ancient Greek […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word “shrike” goes back to an Old English word for a shriek. It refers to the shrill call of the bird.",
+   "key_sha256": "937113ef3cd32e38776d3ce45cd02bd45f0f5993c4ba7b92b3aec8f34b050067",
+   "note": "Matches \"from Old English […]\". Leaving out the Middle English step is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives it the name “Flusher”, that is, Flesher, for the way it impales its prey on thorns.",
+   "key_sha256": "2bafb1b768f4551e6a5f31dc7b975d67ac85fd4869ac58845155778d1ad80465",
+   "note": "The book says \"it impales its prey on thorns, whence its trivial name of 'Flusher,' i.e., Flesher\", which carries the reason the line gives.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much a grown bird weighs. Read for it: Wikipedia, “Red-backed shrike”, the revision of 18 November 2026: no sentence gives a weight. Saunders, 1899, pp. 151–152: none. Wikidata, item Q26671, as it stood on 3 December 2026: one mass, 3.15 gram, marked “birth weight”; none of a grown bird.",
+   "key_sha256": "0c43c6b9e56a73da0186ac3dc58d08b72153bd993c14930ca91d4c03b06bb938",
+   "note": "No article sentence, list, table or box row gives a weight, and none of the Saunders passages does either. Wikidata's only mass is \"3.15 gram\", marked \"birth weight\"."
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles” and a rat for “rodents”. “Beetles” is an 1899 book’s word; “rodents” and “frogs” are Wikipedia’s.",
+   "key_sha256": "d2012fae273e367044bc367a9dfeb40ae5900844fe99474efe87497259ec49b0",
+   "note": "\"beetles\" is in Saunders 1899, and \"frogs, rodents\" are in the Wikipedia Description sentence. The readers held the scarab-like beetle and the rat to be stand-ins; the line says nothing of the unread frog picture.",
+   "rests_on": [
+    "food1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “In the Shetlands Saxby says that he shot a young male on October 5th 1866”, and the map does not draw it: the book gives only single dated records there, and no area of the map’s set has that name.",
+   "key_sha256": "2df1906111cbd4579a91c0a5c277b164c2285497981e9334d928093da640b8d3",
+   "note": "The book does give only two dated Shetland records (1866 and 1870), one of them a female with three young. The claim that \"no area of the map's set has that name\" cannot be checked, because the set is not among the grounds.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “In Ireland the only example on record was shot on August 10th 1878, near Belfast”, and the map does not draw it: one bird on record: by the book’s own words a straggler there.",
+   "key_sha256": "945e25259fd3b90b01836fecfc2c999ab2acb910177b4af084c79213e2b0a2f1",
+   "note": "The book says \"the only example on record\" and never uses the word straggler. \"by the book's own words a straggler\" claims a wording the book does not have, though \"one bird on record\" is right.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Northern Europe as high as about 64° N. lat., and southward throughout the greater part of the Continent”, and the map does not draw it: parts of a continent, told by a direction, a limit of latitude and “the greater part”; the book names no single lands here, and its Northern Europe stands beside Scandinavia, which the map’s region of that name holds.",
+   "key_sha256": "624dc1f1e0c1934916261cb3ee60b52a515ef3c1f28628fd5e3e020e2961d53a",
+   "note": "The book's words (\"as high as about 64° N. lat.\", \"the greater part of the Continent\") are a limit and a direction, as the line says. But the map's fills list Norway and Sweden, not a region named Scandinavia or Northern Europe, so \"the map's region of that name\" is unclear and unsupported.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “only once obtained it, with its nest, in the north of Portugal”, and the map does not draw it: one find on record, in the south-west, where the book says the bird appears to be rare.",
+   "key_sha256": "aa752d33e5d624a1eb06ae32342d5067826d740b44915c531f9f0a0a28887794",
+   "note": "The book says \"in the south-west it appears to be rare, for Mr. Tait only once obtained it, with its nest, in the north of Portugal\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the basin of the Mediterranean”, and the map does not draw it: the lands round a sea, which no area of the map’s set names; the book says comparatively few stay to breed there.",
+   "key_sha256": "41d593d9d12c715b069d73afa379196d279daacb5ceb0d451500a18efa9152de",
+   "note": "The book says \"Comparatively few, in fact, remain to breed in the basin of the Mediterranean\", and a sea's basin names no area of the set.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Altai Mountains”, and the map does not draw it: a range of mountains.",
+   "key_sha256": "4458f9d5acb4c119a666dc72e825d460aab489f7b376f01daa194e64dbad1f13",
+   "note": "The book names \"the Altai Mountains\", which is a range of mountains.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its migrations extend to Natal and Cape Colony”, and the map does not draw it: a limit (“extend to”): the book says how far its winter journeys reach.",
+   "key_sha256": "f149caf3381655ae88fe2449571436858d5d6e78a01322a349a0ed1ee8e930e9",
+   "note": "The book says \"In winter its migrations extend to Natal and Cape Colony\", which is a limit of the winter journeys.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book’s fills are of 1899; Western Europe, Russia in Europe and Southern Africa are filled for Wikipedia’s sentences. Only what a source names is filled, though the book has the bird through most of the Continent and the first line below in most of Europe. The sentence names central Russia; only Russia’s European part is filled. Britain is drawn as in 1899: see Conservation. Western Asia and tropical Africa, named below, are not drawn.",
+   "key_sha256": "2af0208e501c38d673a21b39a30c5b1fc05e84f7a815eb4522b12f4cc9c30c46",
+   "note": "The map does breed-fill Western Europe and Russia (in Europe) and winter-fill Southern Africa from Wikipedia's sentences, and the book says \"greater part of the Continent\". But \"Western Asia ... not drawn\" sits against the map's breeding fill of Lebanon, which lies in western Asia and is drawn from the book's \"Hermon, Lebanon\".",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "nest2",
+    "nest2",
+    "nest3",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Great_Britain/p1/s1",
+    "wp:Great_Britain/p1/s2",
+    "wp:Great_Britain/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “arrives in the south of England very early in May”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d68937da69fc2fc845e27fc087fb9a7b1f52aa521172520b1acd66acf00d9510",
+   "note": "The book says the bird 'arrives in the south of England very early in May' and is 'distributed during the summer throughout the wooded districts of the southern and central portions'. That says it is found in England. It means only part of England, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “and in Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "81d99b231652a27d44f64ff39d770ea3b200361157780e1ae86e42e5024af401",
+   "note": "The book says the bird 'is irregularly distributed during the summer … and in Wales'. That says it is found in Wales, which carries 'Lives'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the south-east of Scotland it has occasionally been known to breed, as well as at Cambuslang, Lanarkshire, in 1893; but beyond the Forth it is rare”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c9c6458f7cfe36efd4d164ed8834f4fc80ba3aa33f2a3de7b0f588df25f50746",
+   "note": "The book says 'In the south-east of Scotland it has occasionally been known to breed' and 'beyond the Forth it is rare'. Under the ruling of 7 Dec 2026 rare is filled, so 'Lives' stands. The book means only part of Scotland.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In summer the Red-backed Shrike is found in Scandinavia”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eac8b2e5c015f329f2e69451998e0f73ff2c4e94c6cc5276a075012c69559735",
+   "note": "The book says 'In summer the Red-backed Shrike is found in Scandinavia'. By the ruling of 7 Dec 2026 'Scandinavia' fills the main part of Norway whole. The book's 'as high as about 64° N.' means only part of Norway is covered, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In summer the Red-backed Shrike is found in Scandinavia”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b9ca4c58853006e38ecdafb8f00f20bf475e6ceb8575c9c41fe940185953e32a",
+   "note": "The book says 'found in Scandinavia'. By the ruling of 7 Dec 2026 that fills Sweden whole. The book may mean only part of Sweden, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the only specimen recorded from Southern Spain, though in the north the bird is found from Catalonia to Santander”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a686e40778846bc27474429f010b3f1016dc15e77d07719a010328b15f44c5ef",
+   "note": "The book says 'in the north the bird is found from Catalonia to Santander', so it is found in northern Spain. Southern Spain has only one specimen, but filling the whole area for a part is allowed under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Lebanon” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it is found nesting on the high grounds of Hermon, Lebanon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3ffe9c3e7376704673b27ee7ef2825476cb9e86558e78627e597aa8944a132a7",
+   "note": "The words are 'nesting on the high grounds of Hermon, Lebanon, and the Altai Mountains'. Listed beside Hermon and the Altai Mountains, 'Lebanon' most likely means the Lebanon range of mountains, which the rule does not fill, rather than the land of Lebanon.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Europe” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Western Europe”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "a83270064b2f143b843a79f5a53789f73f454be305ed9800082a5b1735a21bce",
+   "note": "The sentence says 'Its breeding range […]'. That sets Western Europe within the breeding range, so 'Breeds' is carried.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Russia (in Europe)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “central Russia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "951c058335e9ad62aab4b282186b7a507f4e12c2868f9cf4226a50aaa80008ad",
+   "note": "The words 'east to central Russia' give only a limit of the breeding range. They do not say which part of Russia is meant, so it is unclear that they carry the whole of 'Russia (in Europe)'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Africa” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e8b5dd1d42a9653101ba565df5ec6a52da3b2285a7e71bf7e125a3dc7c9e5d04",
+   "note": "The sentence says the bird 'winters in the […]'. It names southern Africa as a wintering place with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c0d7d167ad6fd3ed98c7321628b00c78b3a8aeb0ddb399af19cbd12dbe0799bf",
+   "note": "The sentence names only \"least concern\" (LC) on a global scale and gives no year. \"Locally its status […]\" is not a Red List status.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The butcher bird’s larder",
+   "key_sha256": "99c44e957799222aa719e98a24fa203a31f215a8671606aab30022dec939e686",
+   "note": "The grounds give both parts of the title: impaling corpses \"as a 'larder'\" and the nickname \"butcher bird\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "652ff34ed06da37bcd83a360ef1f2160c53d5d268130388f01aa74e641f08345",
+   "note": "Wikidata's \"wingspan: 26 centimetre\" is what \"Wings spread\" names.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "ffb57f8b01245f772ee49f4c5f7b03887192930a8c25d4cbe9e83a1f54dcb911",
+   "note": "The 26 cm figure comes from Wikidata's item Q26671 (wingspan: 26 centimetre).",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size, look and voice",
+   "key_sha256": "141abbbda8f37bae82c18f0fb1ad20670473ac8a6cc5106f28e3bb24bea4c04f",
+   "note": "What stands under the title is length (16–18 cm), wingspan, plumage of male, female and young, and the 1899 book's alarm note and song. That is size, look and voice.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "688e614bc8347eecfc4c48bec8512527e72505e21d8f7fc2f7be752d0b30a7d4",
+   "note": "Saunders' \"The 4–6 eggs\", given in the account of the nest, is fairly named as the eggs in a clutch.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From an 1899 book.",
+   "key_sha256": "e3ebc0701d9006ca81053d2e3fbd149253373366e5b1f97ab86980b256046633",
+   "note": "The figure rests on Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 152.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "7c199ff8740c2750c261ff71ac6bf500451be1532bc6f912acb319a6dc5c2e39",
+   "note": "Wikidata's \"egg incubation period: 14 day\" is what \"Days the eggs are sat on\" names.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "79011864f61e4b363a5def2344fc27a5f71df3e930666348eb9495e87abff497",
+   "note": "The 14 days figure comes from Wikidata's item Q26671 (egg incubation period: 14 day).",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "891f9e61fa71b35a11cc9a491858130fe874013c8d077ed818a69162983a58f8",
+   "note": "Everything under the title concerns where the bird is found: the book's summer range in Britain and Europe and its nesting on Lebanon and the Altai, and Wikipedia's breeding range from \"Western Europe […]\" and its winters in \"tropical Africa and […]\". \"Where it lives\" claims no more than that, and stray records are listed only as named, not drawn.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "range1",
+    "nest2",
+    "nest2",
+    "nest2",
+    "nest3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range4",
+    "range4",
+    "nest2",
+    "nest2",
+    "nest3",
+    "nest3",
+    "range3",
+    "habitat1",
+    "nest2",
+    "nest3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation, and its story in Britain",
+   "key_sha256": "a1b6e46b85b661429a352f29084c1689fbcd2d7888ada7268a6229e40d010ead",
+   "note": "Under the title stand the global \"least concern\" status, the UK 'Red List' classification and local declines (conservation), and the British history from the 1899 book through Breckland, Dartmoor, Devon and Shetland (its story in Britain). The title claims nothing more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Great_Britain/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "nest1",
+    "wp:Great_Britain/p1/s1",
+    "wp:Great_Britain/p1/s2",
+    "wp:Great_Britain/p1/s3",
+    "wp:Great_Britain/p1/s4",
+    "wp:Great_Britain/p1/s5",
+    "wp:Great_Britain/p1/s7",
+    "wp:Great_Britain/p1/s9",
+    "wp:Great_Britain/p1/s11"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book has it breeding there now and then, and calls it rare beyond the Forth",
+   "key_sha256": "4b16ec3508a45fa9bbaf88f3be408943cb21430b569a63cb68a6d0d85ac981d4",
+   "note": "The book says \"it has occasionally been known to breed\" and \"beyond the Forth it is rare\". The line leaves out \"south-east of Scotland\", which is an omission rather than an addition.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "for the book’s “Scandinavia” the map fills the main part of Norway and Sweden, each whole; the book may mean less, for it adds “as high as about 64° N. lat.”",
+   "key_sha256": "176f8a64f5078fd4acb2f6cd73a8729734e45885337cadb6a3652bb65d472487",
+   "note": "The legend gives \"Norway (main part), Sweden\" for \"found in Scandinavia\". The book's \"as high as about 64° N. lat.\" can bound Scandinavia, so \"the book may mean less\" is fairly hedged.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Lands are filled whole where the book means less: the south and centre of England, the north of Spain. Norway and Spain are drawn as their main parts. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "e5b281a6d849dfe86609561d8bedbb92367fd00c6fc19b66905a6e08a6c26dd3",
+   "note": "The book says \"southern and central portions\" of England and \"in the north the bird is found from Catalonia to Santander\". The legend draws Norway and Spain as \"(main part)\", and the list \"Named in the book, not drawn\" exists.",
+   "rests_on": [
+    "habitat1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is a migrant. It winters in tropical Africa, one sentence of the article says; another says in the east of tropical Africa, and in southern Africa.",
+   "key_sha256": "e3e934f774f963578d07b863562d4875f90f50056ddf83b5d016fc50149e4050",
+   "note": "One sentence says \"winters in tropical Africa\". The other says \"migratory and winters […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “In the Shetlands Saxby says that he shot a young male on October 5th 1866”, and the map does not draw it: the book gives only single dated records there.",
+   "key_sha256": "403dba43b1522a607d031e5e8a6ba818e7bb72fd0e9965cf902deb09e5fbc5dc",
+   "note": "The book gives a young male shot in 1866 and also, in 1870, \"a female Red-backed Shrike followed by three young birds\". Calling these \"only single dated records\" plays down a record that points to breeding.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “In Ireland the only example on record was shot on August 10th 1878, near Belfast”, and the map does not draw it: the book knows of one bird there and no more.",
+   "key_sha256": "edf4c19eb99ac70d0f0ee0a46017f763a00d7beaec2a689d7025ad6879b0b149",
+   "note": "The book says \"In Ireland the only example on record was shot on August 10th 1878, near Belfast\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Northern Europe as high as about 64° N. lat., and southward throughout the greater part of the Continent”, and the map does not draw it: parts of a continent, told by a direction, a limit of latitude and “the greater part”; the book names no single lands here.",
+   "key_sha256": "9e928fa35f6c7dc384a11e954e9a1e9269b4db52170454b567795f02cf43dce7",
+   "note": "The book says \"Northern Europe as high as about 64° N. lat., and southward throughout the greater part of the Continent\". These are a direction, a limit and \"greater part\", with no single land named.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the high grounds of Hermon, Lebanon, and the Altai Mountains”, and the map does not draw it: high grounds: a mountain, a range of mountains, and between them a name that is most likely the range called Lebanon, not the land.",
+   "key_sha256": "0df802ac9fc12f6ffcfc3627bd5964d842bfeb3cbecd3a5065ee4353002bc3d3",
+   "note": "The book says \"nesting on the high grounds of Hermon, Lebanon, and the Altai Mountains\". Reading Lebanon as a range is an interpretation, but the note hedges it with \"most likely\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book’s fills are of 1899; Western Europe and Southern Africa are filled for Wikipedia’s sentences. Only what a source names is filled, though the book has the bird through most of the Continent and the first line below in most of Europe. Central Russia, the eastern end of the range in that line, is not filled; nor is the book’s Lebanon, most likely a range of mountains. Britain is drawn as in 1899: see Conservation. The lines below also name western Asia and tropical Africa; nothing is filled for those words.",
+   "key_sha256": "9c298a26a932ddccbe2310592480edd17450f43a4a14d724fd1a3ff63ca66ea5",
+   "note": "Each claim matches its grounds: the fills are from the 1899 book plus \"Western Europe\" and \"southern Africa\" from Wikipedia, \"greater part of the Continent\", \"most of Europe\", \"east to […]\", and the Conservation lines. The map fills nothing for western Asia or tropical Africa.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "nest2",
+    "nest2",
+    "nest2",
+    "nest3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Great_Britain/p1/s1",
+    "wp:Great_Britain/p1/s2",
+    "wp:Great_Britain/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the south-east of Scotland it has occasionally been known to breed, as well as at Cambuslang, Lanarkshire, in 1893; but beyond the Forth it is rare”. The legend’s word rests on: the book has it breeding there now and then, and calls it rare beyond the Forth. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "da378d3a05d8977def7c85909789a268a15cbf70388ad0825f09d4aa62ea0ecc",
+   "note": "The book says \"In the south-east of Scotland it has occasionally been known to breed\", so the bird is found there. It means only the south-east, which the rule allows, and \"rare beyond the Forth\" does not make it a straggler.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In summer the Red-backed Shrike is found in Scandinavia”. The legend’s word rests on: for the book’s “Scandinavia” the map fills the main part of Norway and Sweden, each whole; the book may mean less, for it adds “as high as about 64° N. lat.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "51f008ea50346a4aa27d587991dd035d49ee1b58800ae61a77b728c6a33b37a6",
+   "note": "The book says only “found in Scandinavia … as high as about 64° N. lat.”. “Scandinavia” is a region that holds several lands, not a name or older or shorter name of Norway, so it is unclear the book's words name this area. The book meaning only the part south of 64° N would be no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In summer the Red-backed Shrike is found in Scandinavia”. The legend’s word rests on: for the book’s “Scandinavia” the map fills the main part of Norway and Sweden, each whole; the book may mean less, for it adds “as high as about 64° N. lat.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "82cb058b4882ef55b844e787bdba4d4f608c8edec357e01fece8cc7b1e9181cd",
+   "note": "As with Norway, the book's “found in Scandinavia” names a wider region, not Sweden by its own or an older name, so it is unclear it carries the fill. The 64° N limit means only part of Sweden, which is no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "18a9da9a67472fcbe5e706b06e35fc6fbf3a0e440aa9f5888d707279c681ee75",
+   "note": "The title “Where it lives” stands over the book's summer range (England, Wales, Scotland, Scandinavia, Spain) and its winter migrations, and over Wikipedia's “breeding range stretches […]” and “winters in … southern Africa”. All of these are where the bird is found, and the title claims nothing more.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "range1",
+    "nest2",
+    "nest2",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range4",
+    "range4",
+    "nest2",
+    "nest2",
+    "nest3",
+    "nest3",
+    "range3",
+    "habitat1",
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Lands are filled whole where the book means less: the south and centre of England, the north of Spain. Spain is drawn as its main part. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "d74d9586bd20072eeffa1ae86bb74254c9b095099b526a886238b5a817c2757a",
+   "note": "The grounds bear out England filled whole for \"the southern and central portions\" and Spain filled whole for \"in the north the bird is found from Catalonia to Santander\". But Scotland is also filled whole while the book means only part of it (\"In the south-east of Scotland it has occasionally been known to breed … beyond the Forth it is rare\"), and the line's list leaves Scotland out.",
+   "rests_on": [
+    "habitat1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “In the Shetlands Saxby says that he shot a young male on October 5th 1866, and that on June 9th (probably a slip for July) 1870, he saw a female Red-backed Shrike followed by three young birds already tolerably strong on the wing”, and the map does not draw it: two dated records, of 1866 and of 1870, and no more; the book does not say that the bird lives there.",
+   "key_sha256": "795a9ad74e3fd9a6674e557a12e108f7eab30a0d396e7ff0da8b85d2f2d0f697",
+   "note": "The book gives a young male shot \"October 5th 1866\" and a female with three young seen \"June 9th (probably a slip for July) 1870\", and does not say the bird lives in the Shetlands. \"And no more\" can be read as saying these were the only records, which the book does not say (unlike Ireland's \"the only example on record\").",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “In summer the Red-backed Shrike is found in Scandinavia”, and the map does not draw it: a region that holds several lands; the book’s words name none of them by itself.",
+   "key_sha256": "be4cb0b7c8378e8ae6b31e1b84d79f7d3c177063249b39e4433fbbbe415bb299",
+   "note": "The book says \"found in Scandinavia\": that names a region, not any single land of the map's set.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book’s fills are of 1899; Western Europe and Southern Africa are filled for Wikipedia’s sentences. The book also has the bird in Scandinavia and through most of the Continent, and the first line below in most of Europe: those words fill nothing, so much of Europe stays plain. Central Russia, the eastern end of the range in that line, is not filled; nor is the book’s Lebanon, most likely a range of mountains. Britain is drawn as in 1899: see Conservation. The lines below also name western Asia and tropical Africa; nothing is filled for those words.",
+   "key_sha256": "093cf130f155011265fcde40fc2e297468dcedd8b82927237707d61f56b580fc",
+   "note": "Most of the note is borne out: \"greater part of the Continent\", \"breeds in most […]\", and the Breckland and UK decline. But that the book's Lebanon is \"most likely a range of mountains\" is the writer's reading; the grounds give only \"the high grounds of Hermon, Lebanon, and the Altai Mountains\".",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "nest2",
+    "nest2",
+    "nest2",
+    "nest3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Great_Britain/p1/s1",
+    "wp:Great_Britain/p1/s2",
+    "wp:Great_Britain/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "d4ba8f047d9dd2e44c82529b807b4e09150b5881b6c2fd7977845b1dae22ce22",
+   "note": "The title stands over the book's and Wikipedia's lines on where the bird is found, breeds and winters (\"found in Scandinavia\", \"breeding range stretches […]\", \"winters in … southern Africa\"). It claims nothing beyond them.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "range1",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range4",
+    "range4",
+    "nest2",
+    "nest2",
+    "nest2",
+    "nest3",
+    "nest3",
+    "range3",
+    "habitat1",
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "England, Scotland and Spain are filled whole though the book means less: the south and centre of England, the south-east of Scotland (beyond the Forth it calls the bird rare), the north of Spain. Spain is drawn as its main part. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "8f4a425c8c9a1a969aebcbea5edb1aa68ba4ca5eaa4517da09e4cd5f44dce645",
+   "note": "The book's 'southern and central portions' of England and 'in the north … from Catalonia to Santander' for Spain support the line, as does 'beyond the Forth it is rare'. But the book names breeding not only in 'the south-east of Scotland' but also 'at Cambuslang, Lanarkshire', so 'the south-east of Scotland' as what the book means is narrower than its words.",
+   "rests_on": [
+    "habitat1",
+    "range1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “In the Shetlands Saxby says that he shot a young male on October 5th 1866, and that on June 9th (probably a slip for July) 1870, he saw a female Red-backed Shrike followed by three young birds already tolerably strong on the wing”, and the map does not draw it: two dated records, of 1866 and of 1870; the book does not say that the bird lives there.",
+   "key_sha256": "0ad7ae14354b8fc0d6eda697236f95575ddfd8ad21e6b32c2f3c03e2a10664c8",
+   "note": "The book gives 'shot a young male on October 5th 1866' and 'June 9th (probably a slip for July) 1870', two dated records. It nowhere says the bird lives in the Shetlands.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book’s fills are of 1899; Western Europe and Southern Africa are filled for Wikipedia’s sentences. The book also has the bird in Scandinavia and through most of the Continent, and the first line below in most of Europe: those words fill nothing, so much of Europe stays plain. Central Russia, the eastern end of the range in that line, is not filled; nor are the high grounds of Hermon, Lebanon and the Altai Mountains, where the book has it nesting. Britain is drawn as in 1899: see Conservation. The lines below also name western Asia and tropical Africa; nothing is filled for those words.",
+   "key_sha256": "44c180b9525a7d46c9ccbf6f24024830480a4a59e7afd1aa7a5bc5b4a7e1c8c8",
+   "note": "The note matches the grounds: the map fills only England, Wales, Scotland, Spain, Western Europe and Southern Africa. The book has 'Scandinavia … greater part of the Continent' and 'found nesting on the high grounds of Hermon, Lebanon, and the Altai Mountains'; Wikipedia has 'most of Europe […]', 'east to […]' and 'tropical Africa', none of which is filled.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "nest2",
+    "nest2",
+    "nest2",
+    "nest3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Great_Britain/p1/s1",
+    "wp:Great_Britain/p1/s2",
+    "wp:Great_Britain/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "a89338eb57384a1abeca78371526989ad926b8c1962506c28944da88126e3428",
+   "note": "The title stands over breeding, wintering and occurrence lines from the book and from Wikipedia, all of which say where the bird is found. It claims nothing beyond them.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "range1",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range4",
+    "range4",
+    "nest2",
+    "nest2",
+    "nest2",
+    "nest3",
+    "nest3",
+    "range3",
+    "habitat1",
+    "range1",
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "England and Spain are filled whole though the book means less: the south and centre of England, the north of Spain. Scotland is filled whole too, though the book says only that the bird has occasionally bred there and is rare beyond the Forth. Spain is drawn as its main part. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "b6f65ecab267dc99ff1f49b6e44a6eb53cda42b99b342074484e31cb879aaca0",
+   "note": "The book says the bird is distributed in the \"southern and central portions\" of England and that \"in the north the bird is found from Catalonia to Santander\" against one specimen from Southern Spain. It says it \"has occasionally been known to breed\" in Scotland and that \"beyond the Forth it is rare\", and the legend draws Spain as \"(main part)\". The list of what is \"named in the book, not drawn\" matches the note's last sentence.",
+   "rests_on": [
+    "habitat1",
+    "range1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "26a2e6777325c204253bc6401b467c7f01f70e936b0565049d16b45d1e9890f9",
+   "note": "The title stands over the map legend, the book's lines on where the bird is found, and the article's lines on breeding (\"Western Europe east […]\") and wintering (\"tropical Africa and […]\"). All of these are about where the bird lives, and the plain title claims nothing beyond them.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "range1",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range4",
+    "range4",
+    "nest2",
+    "nest2",
+    "nest2",
+    "nest3",
+    "nest3",
+    "range3",
+    "habitat1",
+    "range1",
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "The book has it made of stalks, moss and roots, lined with bents, wool and hair.",
+   "key_sha256": "fe8591ff10047134fe1cd7a374636f177b034bbbc21a129723e49875774a3583",
+   "note": "The book says the nest \"is made of stalks of plants, moss, and roots, with a lining of bents, wool and hair\"; the line matches this, shortening \"stalks of plants\" to \"stalks\" without adding anything.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "610",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "0c4881248a5770884baa1426edcd16eb4532c8c340e0904577c8218d83d8be0f",
+   "note": "The sentence reads \"This 16–18 […]\", so \"Its length\" names the figure that stands under it, and it claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "610",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "ccac4d3d04c47c90bfb31cec2cc5043caac7e1ee3a93590738f2b57b0354fb02",
+   "note": "Wikidata gives \"wingspan: 26 centimetre\", and \"Its wings, spread\" is a plain way of saying wingspan; the label does not make it the length of one wing.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "703",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles” and a rat for “rodents”. “Beetles” is an 1899 book’s word; “rodents” and “frogs” are Wikipedia’s.",
+   "key_sha256": "e1ba81e40d120790d00331137a855fbc35e5aa0c4f7e5105fffd7f0bd7a84c74",
+   "note": "“Beetles” is in Saunders’ 1899 Manual (“feeds on mice, lizards, beetles…”), and “frogs, rodents” are in the Wikipedia sentence. The pictures are a winged beetle (delapouite/flying-beetle) and a rodent that could be a rat (delapouite/rat), both used as stand-ins, so the note claims nothing more.",
+   "rests_on": [
+    "food1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "the book’s own words are “In summer the Red-backed Shrike is found in Scandinavia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "key_sha256": "19dde58a6728c99e8b9c8ed5b31b1087d85a0f69848edace813755843f1a9b61",
+   "note": "The quoted words, \"In summer the Red-backed Shrike is found in Scandinavia\", stand exactly so in the 1899 book. The ruling of 7 Dec 2026 is not among the grounds, so I took it as given.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "England and Spain are filled whole though the book means less: the south and centre of England, the north of Spain. Scotland is filled whole too, though the book says only that the bird has occasionally bred there and is rare beyond the Forth. Spain is drawn as its main part. Norway’s main part and Sweden stand for “Scandinavia”. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "7cdc2e485ed787822758ead131c3c5416e71a35327dc92edabe6eb0095a80e58",
+   "note": "The book has the bird in \"the southern and central portions\" of England and \"in the north … from Catalonia to Santander\" of Spain. For Scotland it says \"occasionally been known to breed\" and \"beyond the Forth it is rare\". The places not drawn match the map's \"Named in the book, not drawn\" list.",
+   "rests_on": [
+    "habitat1",
+    "range1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book’s fills are of 1899; Western Europe and Southern Africa are filled for Wikipedia’s sentences. For the book’s “Scandinavia” Sweden and the main part of Norway are filled. The book also has the bird through most of the Continent, and the first line below in most of Europe: those words fill nothing, so much of Europe stays plain. Central Russia, the eastern end of the range in that line, is not filled; nor are the high grounds of Hermon, Lebanon and the Altai Mountains, where the book has it nesting. Britain is drawn as in 1899: see Conservation. The lines below also name western Asia and tropical Africa; nothing is filled for those words.",
+   "key_sha256": "521e4392803f9c962e6eaf862d892fb86b3f7cef0fee1de4e385db62aad263f6",
+   "note": "The note matches its grounds: \"throughout the greater part of the Continent\", \"breeds in most […]\" and \"found nesting on the high grounds of Hermon, Lebanon, and the Altai Mountains\". None of central Russia, those high grounds, western Asia or tropical Africa is among the map's filled areas.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "nest2",
+    "nest2",
+    "nest2",
+    "nest3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Great_Britain/p1/s1",
+    "wp:Great_Britain/p1/s2",
+    "wp:Great_Britain/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In summer the Red-backed Shrike is found in Scandinavia”. The legend’s word rests on: the book’s own words are “In summer the Red-backed Shrike is found in Scandinavia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6b6096caec88e97534e14eb07c4b317e68ef208960180d12d6ea499f882f2bf5",
+   "note": "The book says \"In summer the Red-backed Shrike is found in Scandinavia\", and the ruling of 7 Dec 2026 fills the main part of Norway whole for it. The book may mean only part of Norway (\"as high as about 64° N. lat.\"), which is no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In summer the Red-backed Shrike is found in Scandinavia”. The legend’s word rests on: the book’s own words are “In summer the Red-backed Shrike is found in Scandinavia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d01b5fe3343b749f15829555d9559b1e11567230b9e3a872b7923953b96396e8",
+   "note": "The book says \"In summer the Red-backed Shrike is found in Scandinavia\", and the ruling of 7 Dec 2026 fills Sweden whole for it. That the book may mean only part of Sweden is no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lanius collurio",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "cc356695f47e52aecde985678072cceb76c4693951affc0bf11ae0d3ac70d6e8",
+   "note": "What stands under the title is all about where the bird is found, breeds and winters: the book's places and Wikipedia's breeding and wintering sentences. \"Where it lives\" claims nothing beyond them.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range1",
+    "range1",
+    "nest2",
+    "nest2",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range4",
+    "range4",
+    "nest2",
+    "nest2",
+    "nest3",
+    "nest3",
+    "range3",
+    "habitat1",
+    "range1",
+    "nest2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  }
+ ]
+}

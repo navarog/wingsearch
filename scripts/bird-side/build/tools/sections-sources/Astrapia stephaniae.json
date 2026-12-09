@@ -1,0 +1,26 @@
+{
+ "bird": "Astrapia stephaniae",
+ "files": {
+  "sections/wikipedia/Stephanie%27s_astrapia.html": {
+   "url": "https://en.wikipedia.org/wiki/Stephanie%27s_astrapia",
+   "fetched": "2026-12-07T12:28:55Z",
+   "bytes": 150404,
+   "sha256": "ecb42d57588848010a71893de2a019c693de3f45599ec4ed5ecacc477e72832f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q2214265.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2214265.json",
+   "fetched": "2026-12-05T03:05:02Z",
+   "bytes": 120137,
+   "sha256": "d7a9c7d0ee764e26a54eb0635cf784803464e9d3046b0616c8a0eb9082a312fa",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q2214265.html": {
+   "url": "https://www.wikidata.org/wiki/Q2214265",
+   "fetched": "2026-12-07T12:29:10Z",
+   "bytes": 426691,
+   "sha256": "50e894005c7dc5077a37c141f329d95831db362981fcd04dd283cd4c6f245065",
+   "licence": "CC0 1.0"
+  }
+ }
+}

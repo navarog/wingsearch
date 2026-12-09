@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Meleagris ocellata",
+ "common": "Ocellated Turkey",
+ "card": {
+  "id": 654,
+  "common": "Ocellated Turkey",
+  "set": "americas",
+  "points": 4.0,
+  "wingspan_cm": 165,
+  "egg_limit": 6.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This cousin of North America’s wild turkey is found in the Yucatán, Belize, and Guatemala.",
+  "power": "Lay 1 [egg] on each bird that does not have a brown power.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Meleagris ocellata.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 12,
+  "lines_to_read": 24,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. One heading is this bird’s: “2. Meleagris ocellata.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 3 (the Internet Archive’s item cu31924000110498), leaves 294 and 295, printed pages 285 and 286: the older names, a Latin description, the places it was taken, and then an account of where it lives, with what an observer in Yucatan told of its habits. That volume is a held text and no volume of the build, and it is not this batch’s to bring in: the bird is written without a book, and the account waits for a later batch. “3. Meleagris ocellata.” in the British Museum’s Catalogue of Birds, vol. 22 (leaf 415) is a catalogue’s entry. The other headings are other birds’ (a quail in Gould’s monograph of the partridges of America, leaf 60; the species word under other genera in the Catalogue). The volume the list names, Sclater’s monograph of the jacamars and puff-birds, carries the name on no leaf."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

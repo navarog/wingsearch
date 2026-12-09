@@ -1,0 +1,50 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line of the heading is set in capitals and small capitals (ROYAL SPOONBILL) as type style; 'Gould.' is in italics.",
+   "words": "Sp. 541. PLATALEA REGIA, Gould. Royal Spoonbill."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Print has 'the pairing and breeding season' without hyphens, as the words have; print divides 'speci-mens' at the line end.",
+   "words": "The fine crest which adorns the head is, doubtless, only assumed during the pairing and breeding season, as I have seen adult specimens both with and without these feathers, and this is precisely the case with the European bird."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Royal Spoonbill is tolerably common on the eastern and northern coast of Australia, and I have been informed that, although a rare visitant there, it has been killed within the colony of New South Wales."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "All my specimens were procured at Moreton Bay, and I have seen others from Port Essington."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Print divides 'assimi-lates', 'appear-ance' and 'dis-tance' at line ends.",
+   "words": "In its habits and disposition it as closely assimilates to its European prototype as it does in general appearance, for, like that bird, it takes up its abode on the margin of those marshy inlets of the sea that run for a considerable distance into the interior, and on the banks of rivers and lakes, and feeds upon small-shelled mollusks, frogs, insects and the"
+  },
+  "food1-2": {
+   "same": true,
+   "words": "fry of fish, which are readily taken by its beautifully organized bill."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "But little difference exists in the outward appearance of the sexes, both having the ornamental crest, which at the will of the bird is spread out on all sides, and droops gracefully over the back of the neck."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Print divides 'trian-gular' at the line end.",
+   "words": "The whole of the plumage is white; bill, face, legs, and feet black; on the crown of the head and over each eye a triangular mark of orange; eye red."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The fractions are small stacked figures, each 1 over 2.",
+   "words": "Total length 29 inches; bill 8½; wing 15; tail 5½; tarsi 5½."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 29 inches"
+  }
+ }
+}

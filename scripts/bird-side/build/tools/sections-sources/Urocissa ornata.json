@@ -1,0 +1,26 @@
+{
+ "bird": "Urocissa ornata",
+ "files": {
+  "sections/wikipedia/Sri_Lanka_blue_magpie.html": {
+   "url": "https://en.wikipedia.org/wiki/Sri_Lanka_blue_magpie",
+   "fetched": "2026-12-07T12:36:00Z",
+   "bytes": 208267,
+   "sha256": "e12319b68dff6850630d7db2e1d45e1240b31a85938e9b8dd7b9e675dac0fce8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1315428.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1315428.json",
+   "fetched": "2026-12-05T05:28:15Z",
+   "bytes": 119444,
+   "sha256": "7a922e78ec9e6f392402841b4296255caa047cbb401fe54396d14f1e1387ab45",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1315428.html": {
+   "url": "https://www.wikidata.org/wiki/Q1315428",
+   "fetched": "2026-12-07T12:36:26Z",
+   "bytes": 424430,
+   "sha256": "a28dda91ca5ce1578eb70274f2d07648cbd9cf1b35dbb40903c65d438b6bfab8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

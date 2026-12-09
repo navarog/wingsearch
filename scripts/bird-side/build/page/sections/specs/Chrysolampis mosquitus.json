@@ -1,0 +1,736 @@
+{
+ "bird": "Chrysolampis mosquitus",
+ "slug": "ruby-topaz-hummingbird",
+ "name": "Ruby-Topaz Hummingbird",
+ "sources": {
+  "wikipedia": "Ruby-topaz_hummingbird",
+  "wikidata": "Q1072367"
+ },
+ "why": [
+  "The bird is named for the colours of the grown male, and first of them the ruby red on his head. So the lead is the male: his ruby crown and nape, the gold that his throat and breast usually show, and the rest of him. The plainer female and the young birds stand under Size and look.",
+  "The bird has no book and no picture: the page rests on a short article, on three statements of the item (the status, a clutch, an adult’s weight) and on the card’s nest. The article allows 35 of Wikipedia’s own words; they go to five figures (length, weight, clutch, days on the eggs, days to fledging), to the eleven places of the map’s legend and to one word under a food picture. The heights, the height of the nest, the longest time to fledging and the song are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s ruby crown",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Glossy ruby red covers a male’s crown and his nape.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Usually his breast and throat are golden and iridescent; sometimes they are emerald green.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A male’s upperparts are dark brown and have an olive gloss. His tail is chestnut with a black tip, and what is left of his underparts is brown.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "8–9.5",
+        "unit": "cm",
+        "as": "8 to 9.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "2.5–5",
+        "unit": "g",
+        "as": "2.5 to 5 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "of": "weight"
+       },
+       {
+        "label": "An adult’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-wd",
+         "wd": "P2067"
+        }
+       }
+      ],
+      "note": "The lower row is Wikidata’s figure; the item marks it as an adult’s weight."
+     }
+    },
+    {
+     "line": {
+      "id": "bill1",
+      "say": "Its black bill is almost straight. Next to the bills of most other hummingbirds it is rather short.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "A female is pale grey on her underparts, and her upperparts are bronze-green. Chestnut is the main colour of her tail; near its end runs a dark band, the tip is white, and the middle feathers are olive green.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "Young females look like grown females, except for the tail: it is dusky brown and tipped with white. Young males look like young females, but with some iridescent orange on the throat; how much of it there is varies.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open country that is like savanna, in its inner parts and at its edges, and on dry hillsides where shrubs grow.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Gardens and farmed land are among its places too.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It occurs mostly lower than 500 m of elevation, yet is found as far up as 1,700 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on nectar. It takes it from many kinds of flowering plants: shrubs, trees, cacti, crops and epiphytes.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The ones it catches are small, and it catches spiders too."
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Spiders and small insects are caught in flight; sometimes it picks them from among the leaves.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "15–16",
+         "unit": "days",
+         "as": "15 to 16 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "19–22",
+         "unit": "days",
+         "as": "usually 19 to 22 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ],
+         "q": "usually"
+        }
+       }
+      ],
+      "note": "Sometimes it is as much as 28 days before the young fledge."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a tiny cup. The female builds it of spider silk and fine fibres from plants, and lichens deck its outside.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Its place is a branch, or a fork of one; typically the nest is 1 to 4 metres above the ground.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "When it breeds differs across its range. In the northern part the season runs December to June; for much of Brazil the months are September to March.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "A clutch has two eggs, and they are sat on for 15 to 16 days.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males defend the territories in which they feed.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The song is described as doubled. Usually the bird sings it from a perch high up.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It migrates. But the pattern and the timing of its moves are not well defined, and they vary from one part of its range to another.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Within Brazil its moves seem to go north and south. Along South America’s north coast and the islands off it, they seem to go east and west.",
+      "on": [
+       "wp:Movement/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "GUY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Guyana"
+     }
+    },
+    {
+     "area": "SUR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Suriname"
+     }
+    },
+    {
+     "area": "su-GUF",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p1/s2",
+      "from": "French Guiana"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "TTO",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Trinidad and Tobago"
+     }
+    },
+    {
+     "area": "ABW",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Aruba"
+     }
+    },
+    {
+     "area": "CUW",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw11",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Curaçao"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Panama, Colombia, Brazil and Bolivia are filled whole, though the sentences name only parts of them: eastern Panama, northern Colombia, central and eastern Brazil, eastern Bolivia.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Panama, Colombia, Brazil and Bolivia are filled whole, though the first lines below tell of parts alone: the east of Panama, the north of Colombia, the north-east, centre and east of Brazil, the east of Bolivia. Mato Grosso, the southern end in Brazil, lies inside Brazil’s fill. Bonaire, named in a line below, is not drawn: the map has no area for it. Argentina, Peru and Paraguay stay plain: the bird is on record as a vagrant in the first two, and Paraguay is named for one unconfirmed sighting or more.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "mapw11",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range starts in eastern Panama. From there it runs east across northern Colombia, then through Venezuela and the Guianas, and on into the north-east of Brazil.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Brazil it goes on through the centre and the east, south as far as Mato Grosso, and then west into eastern Bolivia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Inside Colombia the range reaches south between the three ranges of the Andes. The bird lives on the ABC Islands too, and on Trinidad and Tobago.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Its lands by name: Aruba, Bonaire and Curaçao; Trinidad and Tobago; Panama, Colombia, Venezuela, Guyana, Suriname, French Guiana, Brazil and Bolivia.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "As a vagrant it is on record from Argentina and from Peru. For Paraguay there is one unconfirmed sighting at least.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many of these birds there are, or whether they are getting more or fewer.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is called a common resident of the lowlands and of the coastal ranges, and is said to accept habitats made by people readily.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Chrysolampis, the name of its genus, comes from an Ancient Greek word that means “glow-worm”.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Mosquitus, its species name, is a Spanish word for “little fly”.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its favourite flowers are those of the Ixora plant and the samaan tree: they are rich in sugar.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is commonly called just the ruby topaz.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It is a hummingbird of the subfamily Polytminae, which is known as the mangoes.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758. This was in his Systema Naturae, tenth edition, and the name he gave it was Trochilus mosquitus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today no other species is placed in its genus, Chrysolampis. Friedrich Boie, a German zoologist, introduced that genus in 1831.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "No subspecies of it are recognised.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On Trinidad and Tobago some females have a greenish streak on the throat, which may look dark.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "a fine point of the females of two islands; the line on the female under Size and look is long as it is"
+  },
+  {
+   "say": "Suriname is the bird’s type locality.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the term needs a gloss that the sentence does not give, and the page may not give it for the sentence"
+  },
+  {
+   "say": "The two heights could stand as figures on one ruler.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "they would cost eight of Wikipedia’s own words, which the lands of the map need; the first has a hedge that stands before its verb. Both are said in one line of Habitat"
+  },
+  {
+   "say": "The longest time to fledging, 28 days, could be a third row of the ruler of days.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "five more of Wikipedia’s own words than the page may show; it is said in the note under that ruler"
+  },
+  {
+   "say": "The height of the nest above the ground could stand as a figure.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "with its hedge the figure would take six of Wikipedia’s own words; it is said in a line"
+  },
+  {
+   "say": "The song could stand as a block of Wikipedia’s own words.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "the block would take words that the figures and the lands need; and the syllables stand in the article inside quotation marks, as another work’s words"
+  },
+  {
+   "say": "The Greek word behind the genus name is written khrusolampis.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the fun fact is the meaning; the Greek word in Latin letters adds little for a child"
+  },
+  {
+   "say": "The male’s throat and breast are sometimes emerald green: this could be a fun fact.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "it is said in the lead, and a fun fact is not said elsewhere on the page"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Ruby-topaz hummingbird”, the revision of 18 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q1072367, as it stood on 30 September 2026: no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird.",
+   "looked": "Wikipedia, “Ruby-topaz hummingbird”, the revision of 18 November 2026: no sentence names a threat; one says that the bird’s numbers and their trend are not known. Wikidata, item Q1072367, as it stood on 30 September 2026: no statement on a threat."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree on it but for a capital letter; the page’s head is the card’s.",
+  "Whose colours: the sentence on the ruby crown and the golden throat begins with “its”, and the sentence before it is about the male; the lines say “a male” and cite both. The sentence on the tail with a dark band follows the one on the female and is read as the female’s; the line cites both.",
+  "The male’s other underparts (all but throat and breast) are said as “what is left of his underparts”; the line cites the sentence on throat and breast with it.",
+  "The weight: the article’s 2.5 to 5 g stands on the face. Wikidata’s mass of 3.9 gram is marked there as an adult’s weight and has a reference of its own (a paper on hummingbird communities); it stands on one ruler under the article’s span, named as Wikidata’s and as an adult’s weight. The two agree: 3.9 lies inside the span.",
+  "Wikidata’s “litter size” of 2 is a whole number with a reference of its own and agrees with the article’s clutch; it stands under the article’s figure. Wikidata’s 15 days on the eggs cite a handbook of the world’s birds that this site links and never copies, and are not shown; the article’s 15 to 16 days are. Wikidata’s range map image has no source of its own and is a file of someone else’s: not used.",
+  "The heights: the sentence has the bird mostly lower than 500 m and found up to 1,700 m. Both are said in a line and not as figures: the page may show 35 of Wikipedia’s own words, and the figures and the lands take 34.",
+  "“Not well defined” is the article’s phrase for the bird’s movements; the page keeps the phrase rather than turn it into “not well known”, which may be another thing.",
+  "The song stands in the article as a quotation, another work’s words: one syllable written three times, called doubled. The page keeps the word “doubled”, does not explain it, since the grounds do not, and shows none of the written syllables.",
+  "The two phrases on how common the bird is and on habitats made by people stand in the article in quotation marks, with no name of who is quoted; the page says “is called” and “is said”.",
+  "Where the bird is found: the article’s opening lists twelve lands by name; its part on distribution gives the sweep from eastern Panama to north-eastern Brazil and on to Mato Grosso and eastern Bolivia, and names the ABC Islands where the opening names Aruba, Bonaire and Curaçao. The page tells both and does not say that the three islands are the ABC Islands, since no sentence says so.",
+  "The map rests on three sentences. Filled as “lives”, each whole. By the clause “part”: Panama (the sentence has its east), Colombia (its north), Brazil (its centre and east; another sentence has its north-east) and Bolivia (its east): parts that the map’s set does not have, so by the ruling of 7 Dec 2026 each land is filled whole and the line under the map says which part the source names. By the clause “named”, from the opening’s list: Venezuela, Guyana, Suriname, French Guiana, Trinidad and Tobago, Aruba and Curaçao. Eleven places, eleven areas: more than the guide’s six, by the ruling that every named land is drawn.",
+  "Brazil, whole or in a part: two rulings meet. Sentences name parts of Brazil that the set lacks (the north-east, the centre, the east), which fills the land whole; one of them also names Mato Grosso, a state that the set has, and by the rule of 6 Dec 2026 a land of which a sentence names parts of the set is filled in those parts alone. Mato Grosso is named only as the southern end of the range (“as far south as”), not as the part where the bird lives; taken alone it would leave the north-east, the centre and the east of Brazil plain, where the sentences put the bird, and would join Bolivia but not the lands of the north. So Brazil is filled whole, by the clause “part”, and Mato Grosso lies inside that fill; the line under the map says so. Another page of this half (the swallow-tailed hummingbird, with Santa Catarina) decided the same way. The other reading: Mato Grosso alone, by the clause “end”, and Brazil filled in that part only.",
+  "Bonaire is not filled. The set has no area of that name; it has “Caribbean Netherlands”, which holds Bonaire with two islands far to the north, Saba and Sint Eustatius, that no sentence names. Filling it would colour those two. Bonaire is most of that area and no small part of it, so the ruling’s leave for a small part does not quite cover what is drawn; the builder put it to the owner. The line under the map says that the map has no area for it; a line that named the two other islands was doubted in round 620, since a reader is not shown the map’s set. The other reading: the Caribbean Netherlands filled by the clause “part”.",
+  "Not filled, each with its reason. Argentina and Peru: a vagrant (a hedge). Paraguay: one sight record or more, unconfirmed (a hedge). Mato Grosso as an area of its own: inside Brazil’s fill. Suriname as the type locality: a sentence on the name, not on the range; Suriname is filled for the opening’s list. No areas of the set: the Guianas as one name (its three lands are filled from the opening’s list), the ABC Islands (Aruba and Curaçao are filled from the opening’s list), the Andes, South America’s northern coast and its offshore isles.",
+  "Lands the set has twice or in parts. France stands in the set whole, as its main part and with French Guiana as a part of its own: the sentence names French Guiana by itself, and that part alone is filled (su-GUF). Trinidad and Tobago stands whole (TTO) and as two islands: every sentence that names one names both, so the country is filled. The Netherlands stands whole, as its main part and with the Caribbean Netherlands apart; Aruba and Curaçao are areas of their own in the set. None of the lands is Ecuador, Chile or the United States. The page says nothing of this.",
+  "The kind of every fill is “lives”. The article calls the bird migratory and says that its movements are not well defined; one quoted phrase calls it a resident. No sentence says of a named land that the bird breeds there or stays the year, so no land is marked “breeds” or “all year”.",
+  "Conservation: the article states the same status as Wikidata’s, in one sentence that names no year (`status_read`). It names no threat: a note in the sources says that one was looked for and not found. That the numbers and their trend are unknown is told in a line.",
+  "Food pictures: one, a beetle for the article’s word “insects”, a pair that a reader of pictures has already held as a stand-in. The build has no picture of nectar, the main food, nor of a spider: both are said in lines.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s cup nest.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it.",
+  "Wikipedia’s own words: the page may show 35. It shows five figures as written (19 words), eleven names in the map’s legend (14 words) and one word under a food picture: 34.",
+  "Round 601: a reader doubted the lead’s first title (“Ruby red and gold”), which lost the “usually” of the gold and stood over the female’s colours too: the lead is now the male alone, under a title that names his crown, and the female stands with the young under Size and look. A reader doubted “each have records” for the vagrants (a plural the sentence does not carry) and “has only a sighting” for Paraguay in the line under the map (the sentence has one sight record at least): both are worded anew."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

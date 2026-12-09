@@ -1,0 +1,834 @@
+{
+ "bird": "Mohoua ochrocephala",
+ "slug": "yellowhead",
+ "name": "Yellowhead",
+ "sources": {
+  "wikipedia": "Yellowhead_(bird)",
+  "wikidata": "Q1066503"
+ },
+ "why": [
+  "The lead is the name people gave the bird: the article has it known in the 1800s as the “bush canary”, for its song, and the 1873 book gives “Canary” as the colonists’ name and calls the male’s head and breast canary-yellow. The article says nothing of the bird’s colours, so the look stands on the book alone. The page has no picture: the leaves of the book’s account hold no figure.",
+  "Where the sources give numbers they are drawn: male against female on a ruler of Wikidata’s weights, the lowest nest hole against the highest, the ground a flock feeds over against the ground of territorial times, and survival with and without rat control. Counts of birds stand in lines, since their sentences name no unit the build knows. The map is the 1873 book’s, the South Island whole; the line under it says that the bird has since gone from nearly all of the island’s forests."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bush canary",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "People of the 1800s knew this bird as the “bush canary”. The name came from its trilling song.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1873 book gives “Canary” as the colonists’ name for it, and describes the head and breast of a grown male as bright canary-yellow.",
+      "on": [
+       "name5",
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "quote": "habitat1",
+      "from": "A flock of these Canary-like birds",
+      "to": "in the woods."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The same book sets it beside its “northern ally”: the Yellowhead’s notes are louder, it says, and its song is more varied and musical.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "It is a small, insect-eating bird found nowhere but on New Zealand’s South Island.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       },
+       "whose": "An 1873 book’s measure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s weight",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s: one for a grown male, one for a grown female."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "On a grown male the bright yellow reaches further than the head, an 1873 book says: it covers the breast, the sides of the body and the upper part of the belly too.",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The same book calls it bigger than its northern ally, and richer in the colour of its plumage.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It was once a common bird of the forest. In the 1800s it was abundant, most of all in the southern beech forests of the South Island and of Stewart Island / Rakiura.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Feeding time that wild birds spend in shrubs and canopy",
+       "stat": {
+        "id": "up",
+        "fig": "99",
+        "unit": "%",
+        "as": "over 99%",
+        "on": [
+         "wp:Foraging/p1/s8"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Lowest nest holes",
+        "stat": {
+         "id": "hole-low",
+         "fig": "1.7",
+         "unit": "m",
+         "as": "1.7 m",
+         "on": [
+          "wp:Reproduction_and_Incubation/p1/s16"
+         ]
+        }
+       },
+       {
+        "label": "Highest nest holes",
+        "other": true,
+        "stat": {
+         "id": "hole-high",
+         "fig": "31",
+         "unit": "m",
+         "as": "over 31 m",
+         "on": [
+          "wp:Reproduction_and_Incubation/p1/s16"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "Big, old trees are the only place its nest holes are found."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Foraging/p1/s3",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "“Caterpillars” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In the wild, caterpillars were what it ate most.",
+      "on": [
+       "wp:Foraging/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It is an insect-eater, yet it has been seen to take other foods when it can, nuts and dried fruits among them.",
+      "on": [
+       "wp:Foraging/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Looking for food takes up roughly three-quarters of a Yellowhead’s time.",
+      "on": [
+       "wp:Foraging/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "On Ulva Island, in podocarp forest, it looked for food mainly on rimu and miro.",
+      "on": [
+       "wp:Foraging/p1/s10",
+       "wp:Foraging/p1/s13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–5",
+        "unit": "eggs",
+        "as": "1 to 5 eggs",
+        "on": [
+         "wp:Reproduction_and_Incubation/p1/s19"
+        ],
+        "others": [
+         {
+          "id": "clutch-wd",
+          "wd": "P7725"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in holes in trees. The nest inside is a woven cup of soft things: lichens, filmy ferns, grass and moss, for example.",
+      "on": [
+       "wp:Reproduction_and_Incubation/p1/s14",
+       "wp:Reproduction_and_Incubation/p1/s15"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "An 1873 book tells of one nest, found with two young birds in it near a shepherd’s homestead. It was built of moss, grass and sheep’s wool, with a few feathers mixed in, and sat in a cluster of young shoots on the side of a black birch.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The same book describes the eggs: a regular oval, white, with obscure spots of reddish brown over the whole surface.",
+      "on": [
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "quote": "size3",
+      "from": "measuring ·95 inch in length",
+      "to": "by ·7 in breadth"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Family and flock",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Yellowheads raise their young as a team. A main pair breeds, and other Yellowheads, called secondaries, help it. Some pairs have no helpers.",
+      "on": [
+       "wp:Reproduction_and_Incubation/p1/s1",
+       "wp:Reproduction_and_Incubation/p1/s3",
+       "wp:Reproduction_and_Incubation/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Helpers feed the nestlings, and female helpers can help with sitting on the eggs. Male helpers mainly join in the territorial singing; female helpers cannot sing.",
+      "on": [
+       "wp:Reproduction_and_Incubation/p1/s6",
+       "wp:Reproduction_and_Incubation/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Only males sing. A male defends his territory in singing duels with the males of the territories next to his.",
+      "on": [
+       "wp:Reproduction_and_Incubation/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Only females build the nest and sit on the eggs; a female helper can share the sitting. The male guards his female through that time, and feeds her while she sits.",
+      "on": [
+       "wp:Reproduction_and_Incubation/p1/s12",
+       "wp:Reproduction_and_Incubation/p1/s13",
+       "wp:Reproduction_and_Incubation/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "From January on, outside the time when eggs are sat on, Yellowheads are not territorial and may form flocks of as many as 25.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "Other birds follow such flocks, since they look for similar food in similar places: bellbirds, silvereyes, grey warblers, brown creepers, tomtits, fantails and parakeets.",
+      "on": [
+       "wp:Movement/p1/s3",
+       "wp:Movement/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A flock’s feeding ground",
+        "stat": {
+         "id": "ha-flock",
+         "fig": "100",
+         "unit": "ha",
+         "as": "over 100 ha",
+         "on": [
+          "wp:Movement/p1/s7"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "In territorial times",
+        "other": true,
+        "stat": {
+         "id": "ha-terr",
+         "fig": "7",
+         "unit": "ha",
+         "as": "up to 7 ha",
+         "on": [
+          "wp:Movement/p1/s7"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "A flock feeds over far more ground than the birds do in territorial times."
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-NZS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Its range is confined to the South Island",
+       "to": "Its range is confined to the South Island"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "as the preceding species is in the North",
+       "to": "as the preceding species is in the North"
+      },
+      "why": "the book says this of another bird, the species before this one in its pages, not of the Yellowhead"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The South Island is filled whole: an 1873 book says that the bird’s range is confined to that island. “The North”, named in the same sentence, is not filled: the book says it of another bird.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873 and shows the whole South Island as “Lives”. It does not show what the last line below tells: today nearly all of the island’s forests are without the bird.",
+    "of": [
+     "map1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in New Zealand and nowhere else. Its home there is the South Island, with several of the small islands around it.",
+      "on": [
+       "wd:P183:2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1873 book confines its range to the South Island, and calls it quite as common there as the species before it in the book is in the North.",
+      "on": [
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A narrow neck of sea completely divides the homes of the two birds, the book goes on, and it calls that a very curious and suggestive fact.",
+      "on": [
+       "range2",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Today nearly all the forests of the South Island are without it. It is left with less than 5% of the range it once had.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "On the island’s mainland, small numbers live around Arthur’s Pass and in the Marlborough Sounds; of the population, a quarter lives in the Catlins, in beech forests.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In New Zealand it is protected, and it has the status there of a threatened species found in no other country.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "There are about 5,000 Yellowheads. Their numbers fell steeply in the early 1900s, after black rats and stoats had been brought in.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3",
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A nest in a tree hole is a danger then: when a stoat or a ship rat gets in, there is no quick way out. The female, who sits on the eggs, is the main target.",
+      "on": [
+       "wp:Conservation/p2/s9",
+       "wp:Conservation/p2/s13"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Survival where rats were poisoned",
+        "stat": {
+         "id": "dart-yes",
+         "fig": "80",
+         "unit": "%",
+         "as": "more than 80%",
+         "on": [
+          "wp:Conservation/p4/s2"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Survival in untreated areas",
+        "other": true,
+        "stat": {
+         "id": "dart-no",
+         "fig": "10",
+         "unit": "%",
+         "as": "10%",
+         "on": [
+          "wp:Conservation/p4/s2"
+         ]
+        }
+       }
+      ],
+      "note": "This was in the Dart valley; the poison used against the rats there is called 1080."
+     }
+    },
+    {
+     "line": {
+      "id": "con4",
+      "say": "People have started new populations on several islands off the coast that have no predators. Ulva Island is one of them; Breaksea Island, which lies in Fiordland, is another.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con4b",
+      "say": "In 2003, 39 Yellowheads were moved from Breaksea Island to Codfish Island / Whenua Hou, which is free of predators. In 2018 more were brought from the Catlins, and the island’s population rose to about 1,000.",
+      "on": [
+       "wp:Conservation/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A Yellowhead is pictured on the back of New Zealand’s 100-dollar note. It has been there since the country’s money was redesigned in 1991.",
+      "on": [
+       "wp:Popular_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The “holotype” of this species is a picture, not a bird: a watercolour that Georg Forster painted. He had gone along with James Cook on Cook’s second voyage, which went to the Pacific Ocean.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Written on it are a place, “Queen Charlotte’s Sound”, and a year, 1774. London’s Natural History Museum keeps it.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Long-tailed cuckoos lay their eggs in Yellowhead nests. But the way into the tree hole is usually too small for a grown cuckoo to get through.",
+      "on": [
+       "wp:Conservation/p2/s2",
+       "wp:Conservation/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A young cuckoo that hatches in the nest tries to push the Yellowhead chicks out. In a tree hole that works less often than in an ordinary nest, because the edges of the hole generally hold up the nest’s sides.",
+      "on": [
+       "wp:Conservation/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its other name, mohua, comes from the Māori word mōhoua.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The second word of its scientific name, ochrocephala, comes from Ancient Greek words that mean “pale yellow” and “-headed”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1873 book calls it “The Yellow-head” and gives it the scientific name Orthonyx ochrocephala. Today its genus is Mohoua, which holds three species.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p1/s9"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1873 book notes that the shafts of the tail feathers are often found bare at the tips.",
+   "on": [
+    "look2"
+   ],
+   "why": "a small detail of the feathers that the book does not explain; the page ran long"
+  },
+  {
+   "say": "Captive birds mostly looked for food low down, from the ground up to the shrub layer; wild birds kept away from the ground when feeding.",
+   "on": [
+    "wp:Foraging/p1/s7",
+    "wp:Foraging/p1/s8"
+   ],
+   "why": "half of it is about birds kept by people; the figure beside it says where wild birds feed"
+  },
+  {
+   "say": "The share of time spent looking for food is highest before the moult, and lowest while the eggs are being sat on.",
+   "on": [
+    "wp:Foraging/p1/s2"
+   ],
+   "why": "needs “moult” explained; the page ran long"
+  },
+  {
+   "say": "Knot holes in a trunk were its favourite places; rotten wood in dead branches was used as well.",
+   "on": [
+    "wp:Reproduction_and_Incubation/p1/s17",
+    "wp:Reproduction_and_Incubation/p1/s18"
+   ],
+   "why": "the page ran long; the line before it says that the nest is in a tree hole"
+  },
+  {
+   "say": "Johann Friedrich Gmelin, a German naturalist, described the bird for science in 1789; he put it with the flycatchers and named it Muscicapa ochrocephala.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps what the names mean"
+  },
+  {
+   "say": "In a mast year of a beech forest the mice multiply, and with more mice to eat, so do the stoats; once the mice are eaten, the many stoats can turn on native forest birds such as this one.",
+   "on": [
+    "wp:Conservation/p2/s11",
+    "wp:Conservation/p2/s12"
+   ],
+   "why": "a chain of four steps and a hard word (mast) that the article does not explain; Conservation has four tiles already"
+  },
+  {
+   "say": "Captive birds liked mealworms best of the foods they were given; mealworms hold little vitamin A, and captive birds often lacked it.",
+   "on": [
+    "wp:Foraging/p1/s4",
+    "wp:Foraging/p1/s5"
+   ],
+   "why": "about birds kept by people; Food keeps to what the bird does for itself"
+  },
+  {
+   "say": "Gleaning was its preferred way of feeding, in the wild and in captivity; in beech forests ripping was common too, mainly at the trunks of dead beech trees still standing.",
+   "on": [
+    "wp:Foraging/p1/s9",
+    "wp:Foraging/p1/s19"
+   ],
+   "why": "two words of the trade that the article does not explain; not for a child of ten"
+  },
+  {
+   "say": "On Ulva Island it fed more on trunks and big branches in October; in the other months it generally chose twigs, leaves and small branches.",
+   "on": [
+    "wp:Foraging/p1/s11",
+    "wp:Foraging/p1/s12"
+   ],
+   "why": "a detail of one forest and one month; the page ran long"
+  },
+  {
+   "say": "A second clutch may follow when the female has food enough; the first chicks are then fed by the main male and the helpers while she sits again.",
+   "on": [
+    "wp:Reproduction_and_Incubation/p1/s19",
+    "wp:Reproduction_and_Incubation/p1/s21"
+   ],
+   "why": "the page ran long; Nesting has four tiles already"
+  },
+  {
+   "say": "Eggs are sat on between October and December.",
+   "on": [
+    "wp:Reproduction_and_Incubation/p1/s23"
+   ],
+   "why": "the sentence is not clear about what differs; the page ran long"
+  },
+  {
+   "say": "An 1873 book finds more care and finish in this bird’s nest than in the nest of Orthonyx albicilla, though both are made of the same materials.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a comparison with another bird’s nest; the book’s one nest is told in the line before"
+  },
+  {
+   "say": "An 1873 book says its habits are precisely similar to those of its northern ally.",
+   "on": [
+    "voice1"
+   ],
+   "why": "says nothing of the habits themselves"
+  },
+  {
+   "say": "In the Landsborough valley, intensive pest control has made the number of birds four times what it was in 1998; birds from there were to found a population on Resolution Island.",
+   "on": [
+    "wp:Conservation/p4/s3",
+    "wp:Conservation/p4/s4"
+   ],
+   "why": "the page ran long; the ruler of the Dart valley shows what pest control does"
+  },
+  {
+   "say": "Birds have been bred in captivity at Orana Park, Christchurch.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "one plain fact about one park; the page ran long"
+  },
+  {
+   "say": "Gmelin worked from John Latham’s account of 1783, which calls the bird a yellow-headed fly-catcher.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "Its names has its tiles; the story of the painting stands among the fun facts"
+  },
+  {
+   "say": "Recent classification puts it in the family Mohouidae, together with the whitehead, the bird most closely related to it.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "needs “family” explained; not for a child of ten"
+  },
+  {
+   "say": "Grown cuckoos that cannot get into the tree hole to lay also take eggs and nestlings out of the nest.",
+   "on": [
+    "wp:Conservation/p2/s5"
+   ],
+   "why": "the sentence is hard to square with the one that says the hole is usually too small; the fun fact keeps to what is plain"
+  },
+  {
+   "say": "Wikidata gives a weight at birth of 3.55 gram.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the page ran long; the ruler shows the two grown birds"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Yellowhead (bird)”, the revision of 15 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q1066503, as it stood on 1 November 2026: no wingspan. Buller, 1873, pp. 103–104: the folded wing only (“wing, from flexure, 3·25”)."
+  }
+ ],
+ "doubts": [
+  "The look: the article does not describe the bird’s colours anywhere. Everything the page says of them is the 1873 book’s, and the book’s description is of a grown male.",
+  "The length: only the 1873 book gives one, 6 inches for a male, shown as 15.2 cm. The article has no measure of the body.",
+  "The weight: Wikidata’s 29.5 gram for a grown male and 26 gram for a grown female, both from one paper on body sizes, stand on a ruler. Its third mass, 3.55 gram, is marked as a weight at birth and is not shown.",
+  "The wingspan: no source in hand gives one. The card prints 20 cm; a page shows only the card’s nest.",
+  "The clutch: Wikipedia’s span, 1 to 5, is the figure. Wikidata’s “litter size” of 3 lies inside it and stands in the box behind the figure.",
+  "The nest: the article has the bird nesting in tree holes. The 1873 book’s one nest sat in a cluster of young shoots on the side of a black birch, and the book speaks of no hole. Both are shown, each with its source; the book’s is told as one nest that was found.",
+  "The card calls the nest a bowl; the article’s woven cup inside a tree hole fits that.",
+  "The “northern ally”: the 1873 book compares the bird with Orthonyx albicilla, the species before it in the book, which it places in the North. The article names the whitehead as the closest relative. No source in hand says that the two names mean one bird, so the page keeps the book’s own words and names no bird.",
+  "Where it lives: the 1873 book confines the range to the South Island; the article adds several small islands around it and names Stewart Island / Rakiura for the 1800s. Wikidata’s “endemic to: South Island” names no source and is not shown; its “endemic to: New Zealand” has one and stands under the first line of Range.",
+  "The map: the South Island (the area “South Island”, a main part of New Zealand in the map’s set) is filled whole as “Lives” for the 1873 book’s words. The article says the bird is gone today from nearly all of that island’s forests; the fill is the book’s and is not cut back, and the line under the map says so. “The North” of the same sentence is not filled: the book says it of the species before this one.",
+  "The map, the article: no place is added from a sentence. The South Island is the book’s fill already. Stewart Island / Rakiura, Ulva Island, Breaksea Island, Codfish Island and Resolution Island are no areas of the map’s set. The Marlborough Sounds, Arthur’s Pass, the Catlins, Fiordland and the valleys the article names are no areas either; the set has a Marlborough District, but the sentence names the Sounds, and for a small population. Christchurch is named only for a park where birds were bred.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3; the article’s opening says the same and names no year. The article also gives the bird’s standing in New Zealand, protected and threatened; that is a country’s own status and stands as the second line of the status tile.",
+  "Counts of birds (about 5,000 in all; 39 moved in 2003; about 1,000 on one island; flocks of as many as 25) stand in lines and not as figures: their sentences count “mohua” or name no unit, and the build knows no such unit word.",
+  "The 10% of the Dart valley ruler: the sentence says “just” before it, which is no hedge the build knows; the figure stands plain.",
+  "The nest holes’ heights: the sentence gives the two ends without saying from where they are measured; the ruler names them lowest and highest and says no more.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s2",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  }
+ ]
+}

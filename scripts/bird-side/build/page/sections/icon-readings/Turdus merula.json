@@ -1,0 +1,14 @@
+{
+ "bird": "Turdus merula",
+ "readings": [
+  {
+   "icon": "delapouite/cherry",
+   "word": "fruit",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three cherries hanging on long stalks that meet at the top, with one leaf, seen from the side (could also be: other small stalked fruits or berries (small plums, crab apples); cherries is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows three cherries on stalks with a leaf, a plain example of fruit.",
+   "round": "702"
+  }
+ ]
+}

@@ -51,6 +51,11 @@ def copy():
     os.makedirs(build)
     for d in ('page', 'tools', 'data', 'figures'):
         shutil.copytree(os.path.join(WS, d), os.path.join(build, d), ignore=shutil.ignore_patterns('__pycache__', 'second'))
+    if os.path.isdir(os.path.join(WS, 'lists')):             # the two files the list of ties is made from: the checker holds the list against them
+        os.makedirs(os.path.join(build, 'lists'))
+        for name in ('THE-44.tsv', 'THE-44-ANSWERS.md'):
+            if os.path.exists(os.path.join(WS, 'lists', name)):
+                shutil.copy(os.path.join(WS, 'lists', name), os.path.join(build, 'lists', name))
     os.makedirs(os.path.join(top, 'map'))                    # the map base, beside the build as it stands beside this one
     for name in ('base.svg', 'areas.json', 'frames.json', 'ruled-words.json'):
         if os.path.exists(os.path.join(MAP, name)):
@@ -781,6 +786,35 @@ def c_passage_not_read_twice(top):
     spit(path, json.dumps(doc, indent=1, ensure_ascii=False) + '\n')
 
 
+def c_passage_reading_left_open(top):
+    """A passage of the Wrybill's book that its page rests on carries, in the data file, a difference that the second reader found and
+    that nobody has looked at: what tools/build_data.py writes after tools/second_merge.py has taken in such an answer."""
+    path = os.path.join(top, 'build', 'data', W + '.json')
+    doc = json.loads(slurp(path))
+    spec = slurp(os.path.join(top, 'build', 'page', 'sections', 'specs', W + '.json'))
+    hit = [e for e in doc['items'] if '"%s"' % e['id'] in spec]
+    assert hit, 'no passage of the book in the spec'
+    words = hit[0]['parts'][0]['text']
+    answer = {'same': False, 'differences': [{'words_have': words[:20], 'picture_has': words[:19] + '?', 'class': 'letter'}],
+              'note': 'a letter that may be another', 'words': words, 'then': sections.OPEN_ANSWER}
+    hit[0]['checks']['words_second_reading'] = sections.READ_TWICE + '; ' + sections.OPEN_ANSWER
+    hit[0]['checks']['second_reading_found'] = [answer]
+    spit(path, json.dumps(doc, indent=1, ensure_ascii=False) + '\n')
+
+
+def c_second_reading_answer_open(top):
+    """The answer of the second reading for one part of a passage the Wrybill's page rests on, turned in the list of answers into a
+    difference that nobody has looked at (the data file and the page are not made again: the list alone says it)."""
+    path = os.path.join(top, 'build', 'tools', 'in', 'second-reading', W + '.json')
+    doc = json.loads(slurp(path))
+    spec = slurp(os.path.join(top, 'build', 'page', 'sections', 'specs', W + '.json'))
+    keys = [k for k in doc['entries'] if '"%s"' % k.rsplit('-', 1)[0] in spec]
+    assert keys, 'no answer for a passage of the spec'
+    a = doc['entries'][keys[0]]
+    a.update(same=False, differences=[{'words_have': a['words'][:20], 'picture_has': a['words'][:19] + '?', 'class': 'letter'}], then=sections.OPEN_ANSWER)
+    spit(path, json.dumps(doc, indent=1, ensure_ascii=False) + '\n')
+
+
 def c_second_reading_struck(top):
     """The answer of the second reading for one part of a passage the Wrybill's page rests on, taken out of the list of answers."""
     path = os.path.join(top, 'build', 'tools', 'in', 'second-reading', W + '.json')
@@ -1044,8 +1078,12 @@ CHANGES = [
      ['test_every_line_about_a_page_picture_was_held_against_the_picture']),
     ('a passage of the Wrybill’s book said in its data file not to have been read a second time against its picture, made again', c_passage_not_read_twice, True, None,
      'the generator refuses'),
+    ('a passage of the Wrybill’s book that carries in its data file a difference of the second reading that nobody has looked at, made again', c_passage_reading_left_open, True, None,
+     'the generator refuses'),
     ('the answer of the second reading for a passage of the Wrybill’s book taken out of the list of answers', c_second_reading_struck, False, None,
      ['test_every_passage_of_a_book_was_read_a_second_time_against_its_picture']),
+    ('the answer of the second reading for a passage of the Wrybill’s book turned into a difference that nobody has looked at, in the list of answers', c_second_reading_answer_open, False, None,
+     ['test_no_difference_that_a_second_reading_found_is_left_open']),
     # on a build that holds two birds after the twenty (the European Robin, the Pacific Sea-Eagle); left out where it does not
     ('new bird: the readings of the places the Robin’s book fills struck from its file', c_new_birds_fill_unread, False, None,
      ['test_every_line_of_ours_was_read_true_as_it_stands_today']),

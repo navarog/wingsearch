@@ -1,0 +1,37 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines in capitals agree; 'FIG.' is set with a large F and small capitals IG (type style), given in the words as 'Fig.'.",
+   "words": "BUCCO TAMATIA. THE SPECKLED PUFF-BIRD. PLATE XXXI. Fig. 1."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The long dash before 'Chaunornis' is in the print as in the words.",
+   "words": "Gmelin consequently called the present species Bucco tamatia, a name which I continue to use, although many authors have considered it the type of a different genus—Chaunornis sive Nyctactes."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In the adjoining territory of British Guiana Schomburgk found it in the deepest woods"
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "From Guiana B. tamatia extends far into the forests of Lower Amazonia."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "'Para' is printed without an accent, as in the words.",
+   "words": "Mr. Wallace met with it near Para, on the Capim river, and on the Rio Negro."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Natterer describes the bill as black in both sexes, the iris carmine, and the feet olive-grey."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Curly double quotation marks round 'make' in the print, as in the words; 'frequently' is divided at a line end.",
+   "words": "The examples of Bucco tamatia described by Buffon and Levaillant were received from the French colony of Cayenne; and examples of the well-known “make” of that country are frequently to be met with in collections."
+  }
+ }
+}

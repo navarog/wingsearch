@@ -1,0 +1,41 @@
+{
+ "bird": "Passerina leclancherii",
+ "fills": [
+  {
+   "area": "MX-NAY",
+   "kind": "lives",
+   "words": "southern Nayarit",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-JAL",
+   "kind": "lives",
+   "words": "Jalisco",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-MIC",
+   "kind": "lives",
+   "words": "Michoacán",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-GRO",
+   "kind": "lives",
+   "words": "Guerrero",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-PUE",
+   "kind": "lives",
+   "words": "western part of Puebla",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

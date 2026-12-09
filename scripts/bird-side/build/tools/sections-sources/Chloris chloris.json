@@ -1,0 +1,26 @@
+{
+ "bird": "Chloris chloris",
+ "files": {
+  "sections/wikipedia/European_greenfinch.html": {
+   "url": "https://en.wikipedia.org/wiki/European_greenfinch",
+   "fetched": "2026-12-07T12:28:45Z",
+   "bytes": 237871,
+   "sha256": "17c01b47458648ce2a6ed9921c75c6bf264dc08de0621e637e4148d402d9ad56",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27075785.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27075785.json",
+   "fetched": "2026-12-05T05:45:46Z",
+   "bytes": 179027,
+   "sha256": "ed86cee2a8079428e718fc8a467a7f70bd21f5d34f8e28791b2640227ae24da6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075785.html": {
+   "url": "https://www.wikidata.org/wiki/Q27075785",
+   "fetched": "2026-12-07T12:29:00Z",
+   "bytes": 651910,
+   "sha256": "d72e7db7fa03a4242c5796dfc8270b66599611738cac29cb66e469ad3c2035f5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

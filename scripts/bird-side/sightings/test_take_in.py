@@ -34,6 +34,7 @@ import made_up  # noqa: E402
 import made_up_site  # noqa: E402
 import sightings  # noqa: E402
 import sightings_check  # noqa: E402
+import sightings_read  # noqa: E402
 import sightings_rule  # noqa: E402
 import sightings_site  # noqa: E402
 import sightings_take_in  # noqa: E402
@@ -55,6 +56,19 @@ def run_the_tool(counts, out, *more):
         code = sightings.main([counts, '--keys', T.KEYS, '--map', T.MAP, '--out', out, '--cards', 'all', '--index', PARTS_INDEX] + list(more))
     assert code == 0, said.getvalue()
     return said.getvalue()
+
+
+def the_views_with_one_map():
+    """The line the tool says of the four views when one bird that has a page gets a map of sightings and no
+    other bird gets one. How many birds have a page is read from the site's index of its pages, and how many
+    cards there are from the keys: neither is written out here, because the pages come to more birds with
+    every hand-over of pages, and a number of them written here was true of one day's index."""
+    with open(PARTS_INDEX, encoding='utf-8') as f:
+        site = json.load(f)['birds']
+    cards = sightings_read.read_keys(T.KEYS)[0]
+    pages = sum(c['scientific'] in site for c in cards)
+    assert 1 < pages < len(cards), (pages, len(cards))
+    return 'both views, Sightings first: 1; Range only: %d; Sightings alone: 0; neither: %d' % (pages - 1, len(cards) - pages)
 
 
 def a_run(name='download', meta=None, counts=None):
@@ -346,7 +360,7 @@ class TheWayIn(unittest.TestCase):
         lines += ['5229153\tAnarhynchus frontalis\t%d\t%d\t%d\t%d\t1' % s for s in T.row_of_hexagons(7, records=100)]
         run = os.path.join(T.scratch(), 'run')
         said = run_the_tool(a_download_of(lines), run)
-        self.assertIn('both views, Sightings first: 1; Range only: 192; Sightings alone: 0; neither: 554', said)
+        self.assertIn(the_views_with_one_map(), said)
         into = taken_in(run)
         self.assertEqual(json.loads(files_in(into)[INDEX].decode('utf-8'))['birds'], {'Melanerpes formicivorus': 'acorn-woodpecker'})
         self.assertEqual(len(json.loads(files_in(into)[RECORDS + '/acorn-woodpecker.json'].decode('utf-8'))['drawn']), 8)
@@ -365,7 +379,7 @@ class TheWayIn(unittest.TestCase):
         lines += ['5229153\tAnarhynchus frontalis\t%d\t%d\t%d\t%d\t1' % s for s in T.row_of_hexagons(8, records=6) + [(0, 38, 1, 1)]]
         run = os.path.join(T.scratch(), 'run')
         said = run_the_tool(a_download_of(lines), run)
-        self.assertIn('both views, Sightings first: 1; Range only: 192; Sightings alone: 0; neither: 554', said)
+        self.assertIn(the_views_with_one_map(), said)
         into = taken_in(run)
         self.assertEqual(json.loads(files_in(into)[INDEX].decode('utf-8'))['birds'], {'Melanerpes formicivorus': 'acorn-woodpecker'})
         record = json.loads(files_in(into)[RECORDS + '/acorn-woodpecker.json'].decode('utf-8'))

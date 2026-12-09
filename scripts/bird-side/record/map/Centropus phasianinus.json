@@ -1,0 +1,61 @@
+{
+ "bird": "Centropus phasianinus",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "the coast-line of New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-PNX",
+   "kind": "lives",
+   "words": "lowland New Guinea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PA",
+   "kind": "lives",
+   "words": "lowland New Guinea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PB",
+   "kind": "lives",
+   "words": "lowland New Guinea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TLX",
+   "kind": "lives",
+   "words": "eastern Timor",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the eastern, northern and north-western portions of Australia generally",
+   "why": "three parts of the land told by compass directions alone, with no state’s name; filling the whole land for them would also colour its south and its middle, of which the book says nothing",
+   "fact": "nd1"
+  },
+  {
+   "words": "Illawarra",
+   "why": "a part of New South Wales by the book’s own words, and that state is filled; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "Moreton Bay",
+   "why": "a bay, named as the far end of a stretch (“from whence to …”); no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "Port Essington",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

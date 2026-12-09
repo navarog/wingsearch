@@ -1,0 +1,103 @@
+{
+ "bird": "Thalasseus sandvicensis",
+ "fills": [
+  {
+   "area": "GBR",
+   "kind": "lives",
+   "words": "a regular visitor to the British Islands",
+   "fact": "map1"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "a regular visitor to the British Islands",
+   "fact": "map1"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "On migration it visits the shores of France",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "breeds",
+   "words": "in Spain, where some remain to nest, as they do in Sardinia",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ITD",
+   "kind": "breeds",
+   "words": "in Spain, where some remain to nest, as they do in Sardinia",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "breeds",
+   "words": "It nests in the Canaries",
+   "fact": "map4"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "breeds",
+   "words": "Great Britain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "Great Britain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "breeds",
+   "words": "Great Britain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "India",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LKA",
+   "kind": "winters",
+   "words": "Sri Lanka",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in 1898 several pairs bred on an islet near Guernsey",
+   "why": "an islet near the island, not the island itself, and a few pairs in one year: a small flock apart from the rest is not filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "perhaps in Sicily",
+   "why": "a hedge (“perhaps”): the book is not sure that any nest there",
+   "fact": "nd2"
+  },
+  {
+   "words": "frequents the northern waters of Africa",
+   "why": "waters off a part of a continent, told by a direction; the book names no land of the map’s set there",
+   "fact": "nd3"
+  },
+  {
+   "words": "going down the west coast in winter as far as Cape Colony, and reaching Natal on the east",
+   "why": "a direction and two limits (“as far as”, “reaching”): the book says how far along Africa’s two coasts the bird goes in winter, and the two names are the ends of that reach",
+   "fact": "nd4"
+  },
+  {
+   "words": "on Walney Island",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd5"
+  }
+ ]
+}

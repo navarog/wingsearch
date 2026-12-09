@@ -1,0 +1,941 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In harsh sunlight a male can look all black. Seen closer, or in good light, he shines purple.",
+   "key_sha256": "72888cd248d2a7d740c691fb2ea6c4a0061ad032c0c8630a38cf49e8fa779a51",
+   "note": "Matches \"can appear all […]\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: under 10 cm",
+   "key_sha256": "87020158ac55ed35ec5761f5eeaecab36b095260ae851fa1b3117c8e01020cf5",
+   "note": "\"Less than 10 cm\" is given as its length, and \"under 10 cm\" keeps both the number and the bound.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small bird of the sunbird family, and nectar and insects are its main food. It can hover at a flower for nectar, as a hummingbird does, but often it perches at the foot of the flower instead.",
+   "key_sha256": "57a0a3edecb8bb95ee9e1f4f6d96761a1925deab986ce53f6fcb4f53bc4907e9",
+   "note": "Rests on \"small bird in […]\". Leaving out \"especially when feeding young\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says that Europeans there called it the “Purple Humming-bird”.",
+   "key_sha256": "d1bb4e344ebc11aad9846cadc51408c7a89bee410025e93011e51fcb0227004e",
+   "note": "Legge's \"A History of the Birds of Ceylon\" (1880) lists \"Purple Humming-bird, Europeans in Ceylon\". Ceylon is Sri Lanka.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s upper side is a glossy, metallic black with a blue to purple tone, and his wings look dark brown. In breeding dress he is the same purplish black underneath; out of it, he may be yellow below with a black streak down the middle.",
+   "key_sha256": "c2365ddbe351e89ca952ae9117f14adb1b44c9730535580a54c5c8bc05a8b6ab",
+   "note": "Matches \"glossy metallic bluish […]\" and \"non-breeding males […]\", and the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding male also has a bright blue patch on the shoulder, and yellow tufts on his breast that he will sometimes show in display.",
+   "key_sha256": "0e9c4505f8db48fcdd98bf8194e79ffdb5fe921aef25331d5f1d5f7f224c7416",
+   "note": "Matches \"patch of bright […]\" and \"Breeding males will […]\", and the line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "fem",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is olive brown above and yellowish underneath: yellow on the throat and breast, paler further back.",
+   "key_sha256": "09ebbbd811bdc94f22e0294eb1501f7af54f01243944febd70b8ca5de7ee5867",
+   "note": "Matches \"olive brown above […]\" and \"throat and breast […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds wear the female’s colours; young males grow black feathers on the way to becoming adult.",
+   "key_sha256": "e2ba2adb99aebf60c3316848030ac03e50cf9ccb58bd10c12d06b1597218afa3",
+   "note": "Matches \"The young are […]\".",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka measures the grown male in inches, with the length taken to the forehead:",
+   "key_sha256": "8eb58755f6ff0564faf00beb8c0eb5f4b4361631cd27eaefc780c34a3b3a4426",
+   "note": "Legge (1880, Ceylon) gives \"Adult male. Length to forehead 3·7 inches\" and his other measures are in inches too.",
+   "rests_on": [
+    "size8"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It keeps to thin forest and to gardens, even gardens in densely built parts of cities.",
+   "key_sha256": "8d24696be375142c4a24dd377dfeaeff96c0edc68eca72411873fc5212965ca8",
+   "note": "The source says only \"are found in […]\". \"Keeps to\" can be read as saying it lives only in these places, which the source does not say.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "high-s",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In southern India: up to 2,400 m",
+   "key_sha256": "950ff6b2fd4186a57d0b35a29c2bd2f193e86aabdc883cd039f8799d586d1be3",
+   "note": "\"going up to […]\" matches the number, the unit, the hedge \"up to\" and the place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "high-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Himalayas: up to 1,700 m",
+   "key_sha256": "f04d880b1e24991cf52236363ab04c2b7ed0ebbd083b290d052e3ff4c248140a",
+   "note": "\"up to 1,700 […]\" matches the number, the unit, the hedge and the place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar is its main food. It also takes insects and fruit.",
+   "key_sha256": "70221e7654dca601028597f7baaa2cad67f0f2e415c9e63a7e52e55d695ad7a1",
+   "note": "\"feed mainly on […]\" carries both lines, and \"mainly\" is kept as \"main food\".",
+   "rests_on": [
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has it feed on small flies and insects, especially spiders, as well as honey, and describes it fluttering and poising itself over flowers while it extracts the nectar from them.",
+   "key_sha256": "11a76a61b890b4e08663880860df9b7ea53658d2121180e5e08cb0e92ac47955",
+   "note": "Both passages are from Legge's 1880 book, p. 568: \"small flies and insects, especially spiders, as well as honey\" and \"fluttering and poising itself over flowers while it extracts the nectar\".",
+   "rests_on": [
+    "food3",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is rather short and curves downward, and its tongue is a tube with a brush at the tip, which helps it to feed on nectar.",
+   "key_sha256": "03c1080d2cdd8d3778fb50f22c8edd6446f996b5f142bf6a0652b2e4c4993e49",
+   "note": "The line rests on \"relatively short bill\" and \"a down-curved […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "b1e0192981f26aa9e4e4a9e8f419ba3f9358a680073f100cd81e6973a61e77db",
+   "note": "\"Two eggs are […]\" keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s9"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: 15–17 days",
+   "key_sha256": "6940499da90e317d6abceec20e15920c8e17a1c5bd665fe6bc569a862cce6c7a",
+   "note": "\"hatch after 15 […]\" matches the span and the unit.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s11"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it makes a pouch out of cobwebs, lichens, bark and thin strips of plants, usually hung from a branch low down, often on a thorny plant. Nothing in it is woven: cobwebs hold most of it together. The way in is a hole in the side, often shaded by a part that juts out over it.",
+   "key_sha256": "0f6db402f8815119b98facef679a4fe32faacabc7670237324c70572a79d1408",
+   "note": "The grounds carry every part: \"pouch made of […]\" and \"entrance hole on […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s10",
+    "wp:Behaviour_and_ecology/p2/s5",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls the nest pear-shaped, tapering to the point it hangs from, with the opening near the top under a little hood. By the book it is made of grass interwoven with hairs, often covered with spiders’ webs, and lined with cotton and feathers.",
+   "key_sha256": "303e3aa730d9bc1be7009fde74160630d4898e807b16111f8dfd3700290e2dcd",
+   "note": "Legge 1880 says \"pear-shaped, tapering to the point of suspension\", \"opening near the top and shaded with a little hood\", \"grass interwoven with hairs and covered often with spiders' webs\" and \"lined with cotton and feathers\".",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book describes the eggs: greenish white, closely marked with small specks of brownish and greyish brown, which generally almost run together at the large end. It quotes Mr. Hume’s measure:",
+   "key_sha256": "bcd74b211972c7c8565f4052d1191a42d6dba6da621d66b6a91e0a9161e49a0a",
+   "note": "Legge 1880 says \"greenish white ... closely marked with small specks of brownish and greyish brown ... generally almost confluent at the large end\" and \"Mr. Hume gives the average size\". The line keeps the hedge \"generally\".",
+   "rests_on": [
+    "nest13",
+    "size7"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main breeding season falls before the monsoon. Northern India has it from April to June; Sri Lanka, from January to June.",
+   "key_sha256": "c9730784a84c4816b8e50d3ba469d7fe02769343a11793c4a36545129275c729",
+   "note": "\"The primary breeding […]\": the line carries the same months and places.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "season-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka has it breeding in April, May and June in the south of the island, and nesting as late as August in the north.",
+   "key_sha256": "ff334eeee0a7f6514ac906e463c93cbac0ca07d286414191cc61ecd3ff4d121a",
+   "note": "Legge 1880, A History of the Birds of Ceylon: \"In the south of the island ... breeds in April, May, and June, but in the north it nests as late as August.\" The kind of book and the year are right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These are very noisy birds: they call a lot, and will join in mobbing owls or other predators.",
+   "key_sha256": "b2b5156655c2ded6e2999957cfb24d79a48f186d115094f8769f41760f1d89b1",
+   "note": "\"very vociferous and […]\": \"very noisy\" and \"call a lot\" are plainer words for \"vociferous\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song is a quick rattle and then ringing, metallic notes. Among its other calls are a “chwit” or a “chwing!”.",
+   "key_sha256": "7af79bfa91559a50f6acf9755e0d88c8ab875385df6696dece11f983be0c32b6",
+   "note": "\"rapid rattle followed […]\" and \"Other call notes […]!\\\"\" match the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While feeding it flicks its wings. An 1880 book has it constantly opening and closing its wings, both when it flits about the branches in search of food and when it sings, at rest, on some prominent twig.",
+   "key_sha256": "d0542854fca0182681ea88687c6feeebc47d04563860613a64825b9e9a20d6a6",
+   "note": "\"While feeding they […]\" and Legge 1880: \"constantly opening and closing its wings, both when flitting about the branches in search of food and when singing in a state of rest on some prominent twig.\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courting, the male lifts his head, spreads his tail like a fan and flutters, wings partly open, so that the tufts on his breast show; and he sings in front of the female.",
+   "key_sha256": "bded747436a632ee432678a3e60afdcc40157fa77e51b4a347a64cf7a00b50cc",
+   "note": "\"raises his head […]\": the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "care",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds nearly the whole nest, which may take roughly five to ten days, and she alone sits on the eggs. The male helps to feed the chicks, but she does more of it, and makes more trips when the chicks are older.",
+   "key_sha256": "0eb201328efbe4211879f2dfb8436c094d54ed485f2450435dd23ab4f4926b4c",
+   "note": "\"almost entirely by […]\", \"Only the female incubates\" and \"females involve themselves […]\": the hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s6",
+    "wp:Behaviour_and_ecology/p2/s11",
+    "wp:Behaviour_and_ecology/p2/s12"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "India is filled whole for the book’s word that the bird often chooses verandahs there, and Nepal though the book has it there only as a summer visitor, on Blyth’s view. Sindh, Kattiawar and Tenasserim, each named on one observer’s word, are not drawn.",
+   "key_sha256": "9c2bbe650ccc3ec84f29767ba613adae3d375d2c0a8cfc1cf3f8400e765bd8d8",
+   "note": "India (nests on \"verandahs\" there) and Nepal (\"only a summer visitant to Nepal\", on Blyth's view) are found-there statements that fit \"Lives\". But \"Sindh, Kattiawar and Tenasserim ... are not drawn\" can be read as saying those places are left off the map, while the legend fills Pakistan, India and Myanmar, which hold them.",
+   "rests_on": [
+    "nest11",
+    "nest1",
+    "range7",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found from the Arabian peninsula, where it lives in parts, to Indochina. In between, its range takes in the dry zone of Iran, Afghanistan and Pakistan, then India and Sri Lanka, Bangladesh and Myanmar. Over most of the range it stays all year and makes no long journeys.",
+   "key_sha256": "564ece78221bdc7c75defa206201d78e3692c87144da1405720d74f4917e35e6",
+   "note": "\"occurs in parts […]\", the races' ranges (\"dry zone ... Iran, Afghanistan, Pakistan\"; \"India ... and Sri Lanka\"; \"Bangladesh, Myanmar and Indochina\") and \"resident birds in […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka found it common in certain districts of the Western Province, wherever the country is open and bush-covered, and so around Colombo. In the south-west it was rather sparing; in the scrubby country beyond Hambantota, in many parts of the Eastern Province and in the north generally, it was common in spots which suit its habits.",
+   "key_sha256": "cece324ecd4ded44dff82aab3b05aa26a75d2c1e689bb3c690593b02f9f38a52",
+   "note": "Legge 1880: \"common in certain districts in the Western Province wherever the country is open and bush-covered ... environs of Colombo\" and \"In the south-west it occurs rather sparingly; but ... beyond Hambantota ... Eastern Province ... the north generally, it is common in spots which suit its habits.\"",
+   "rests_on": [
+    "habitat2",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the mainland, the same book says, it has a very wide range. It quotes Blyth, by whom the bird arrives at Calcutta in the cool season and leaves before breeding time, and who held it to be only a summer visitor to Nepal.",
+   "key_sha256": "bdb23714f94161f6f44ea4407781f67f02b94d355957fe077ad6b6f60356f362",
+   "note": "Legge 1880 p. 567: 'On the mainland it has a very wide range.' Blyth 'states that it arrives at Calcutta in the cool season, and leaves that district before breeding-time' and 'considered it … to be only a summer visitant to Nepal.' The line's 'by whom' is awkward but adds nothing.",
+   "rests_on": [
+    "range6",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it moves about is not well understood. In north-western India and Pakistan, in the drier parts, they are said to come in large numbers ahead of summer. A male ringed at Bharatpur was found again at Dehra Dun, which lies about 350 km to the north.",
+   "key_sha256": "2025e12a5613a91fcccfca81935c944e0821b290555cbf43a436ec8ae07d7036",
+   "note": "Grounds: 'not well understood'; 'drier parts of […] … to the north.' The hedges 'said to' and 'about' are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an important pollinator of some plants, among them Woodfordia, Acacia, Dendrophthoe and Butea monosperma. But sometimes it steals nectar: it slits a flower at the base, as with those of Hamelia patens.",
+   "key_sha256": "400b5286a8317622f35c01602ab5438a63a6ed3f139ecf47ccc4996115dcbb6b",
+   "note": "Grounds: 'important pollinators of […]' and 'sometimes steal nectar […].' The line keeps 'some' and 'sometimes'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has a remark of Blyth’s: he took so large a spider from this bird’s stomach that he wondered how it could have been swallowed.",
+   "key_sha256": "507df4e2b6bd369613fa746d6092dece745b1be68b19442dfe6be05028b89664",
+   "note": "Legge 1880 p. 568: 'Blyth remarks that he has taken so large a spider from its stomach that he wondered how it could have been swallowed.'",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sri Lanka and southern India it sometimes makes its nest out of a cobweb structure that a colony of social spiders has built, by altering and lining it.",
+   "key_sha256": "4a6d3769b5297c9291859d524abd4f4c53df0a944fcc4923c9b170964d2c2fa8",
+   "note": "Grounds: 'In Sri Lanka […].' Leaving out the spider's species name is no fault.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes the nest is built close to where people live, fastened to a wire or another man-made thing; indoors too, in an unused toilet.",
+   "key_sha256": "6d74b9c9f3e18eacd2b428ca662b32f324759f33c680d9c465869301981c7781",
+   "note": "Grounds: 'sometimes built close […].' The line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s10"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In India, an 1880 book says, verandahs seem to be frequently chosen; and so, being much under observation, few birds have had so much written about their nesting habits.",
+   "key_sha256": "e2d69776c48783354751a9398fa2cf7e6a9afb069445ac739afc34fdb181d518",
+   "note": "Legge 1880 p. 568: 'In India verandahs seem to be frequently chosen; and consequently, being so much under observation, few birds have had so much written concerning their nesting habits.' The line keeps 'seem to be frequently'.",
+   "rests_on": [
+    "nest11"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “Cinnyris asiaticus”, the scientific name the bird still has, and “The Purple Sun-bird”.",
+   "key_sha256": "9f1d05ceb649581f93b2f89eab493b0c9997c29db7d13058551928b426991fe8",
+   "note": "Legge 1880 p. 566 heads the account 'CINNYRIS ASIATICUS. (THE PURPLE SUN-BIRD.)'. Wikipedia gives the bird as 'Cinnyris asiaticus', which carries 'still has'.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book lists names the bird went by. In Sinhalese: Gewàl kurulla. Among the Tamils of Sri Lanka: Tahn-kudi. In English: Purple Indian Creeper, Sugar-Creeper, Mahratta Creeper, Eastern Creeper, the Short-billed Purple Honey-bird and, “of some”, the Purple Honeysucker.",
+   "key_sha256": "d419452d6ac2325d351cefe885c24ce527e093f0673a54ddbb1713823e195632",
+   "note": "Legge 1880 p. 566 lists 'Gewàl kurulla, Sinhalese; Tahn-kudi, Ceylonese Tamils' and the English names Purple Indian Creeper, Sugar-Creeper, Mahratta Creeper, Eastern Creeper, Short-billed Purple Honey-bird and 'The Purple Honeysucker of some'. Leaving out the Yellow-winged Creeper and the Purple Humming-bird is allowed.",
+   "rests_on": [
+    "name8",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Purple sunbird”, the revision of 19 July 2026: no sentence gives one. Wikidata, item Q1797393, revision 2533973975: no mass. Legge, 1880, vol. 1, pp. 566–568, the passages kept: none.",
+   "key_sha256": "350bd411b49073d33d6d6ed02e6a08e16a1f0bf4fb55c315c2c7e5a97edf058d",
+   "note": "No sentence, caption or box row of the article (revision 1364949552, last edited 19 July 2026) gives a weight, and the box gives none. Wikidata has no P2067 mass, and the book's size8 passage gives only lengths and no weight."
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Purple sunbird”, the revision of 19 July 2026: no sentence gives one. Wikidata, item Q1797393, revision 2533973975: no wingspan. Legge, 1880, vol. 1, p. 566: the only measure of a wing is “wing 2·2 to 2·3”, of the grown male; no spread of the wings is given.",
+   "key_sha256": "03eb201819bd0552836dae0aff11a13fe30e34957810fbb4c8417b41373490dd",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan, and Wikidata has no P2050 statement. Legge's only wing measure is \"wing 2·2 to 2·3\" under \"Adult male\", as the line says."
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Purple sunbird”, the revision of 19 July 2026: no sentence speaks of either. Wikidata, item Q1797393, revision 2533973975: the status alone. Legge, 1880, vol. 1, pp. 566–568, the passages kept: nothing on either.",
+   "key_sha256": "51e3a9c5daf92d4623bc85180bea44c0f1ef970714eb1f283916d72e44ae6760",
+   "note": "No sentence of the article speaks of a threat or a rise or fall in numbers; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata gives only P141 least concern, and the kept Legge passages say nothing of either."
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it goes. Its main home is the plains.",
+   "key_sha256": "b9616dbd0ee76864c2b1cb1ebb6fbc421d04d16eaf50e490b1a92053a563dc64",
+   "note": "\"It mainly inhabits […]\" carries \"Its main home is the plains\", and the hedge \"mainly\" is kept as \"main\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”, cherries stand for “fruits”.",
+   "key_sha256": "1ca76ca78ce5ea403b749184ab19e14ec60d7bfec1c06d8bba214f3c8e8274ef",
+   "note": "The words \"insects\", \"fruits\" and \"berries\" are from Wikipedia's sentences. The beetle and cherry pictures are judged stand-ins for \"insects\" and \"fruits\", as the line says.",
+   "rests_on": [
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s8",
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "India and Nepal are filled from a book of 1880, the places marked “Wikipedia” from the article. In Nepal the book has the bird only as a summer visitor, on one writer’s view. Iran, Afghanistan and Pakistan are filled whole, though the article places the bird in their dry zone. The Arabian peninsula and Indochina, the two ends of the range in the first line below, are not filled: no sentence names a land of either.",
+   "key_sha256": "7d38eec77509e0d85bcf33fe67d24bd6303f8ac0185637b3868f35136fc3f225",
+   "note": "The map's Lives list matches the note. The book gives Nepal as \"only a summer visitant\" on Blyth's view. The article puts brevirostris \"in the dry zone ... into Iran, Afghanistan, Pakistan\", and no sentence names a land of the Arabian peninsula or of Indochina; the intermedius sentence lists Myanmar apart from Indochina.",
+   "rests_on": [
+    "nest11",
+    "nest1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In India verandahs seem to be frequently chosen”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "905060b8e16cd03df147c9c96042baa1a2e05fb62d49c9357eb1b01095a4787f",
+   "note": "\"In India verandahs seem to be frequently chosen\" is said of its nests, so the book says the bird is found in India, which carries Lives. Only part of India may be meant, which is no fault under the rule.",
+   "rests_on": [
+    "nest11"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “only a summer visitant to Nepal”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "869d63a21f1c8aa7e9b2eaa4e822f2c4b5df3092c67dfc0e5a869f3a847b3db5",
+   "note": "\"he considered it ... to be only a summer visitant to Nepal\" says the bird is found in Nepal for a season, which carries Lives and is not a straggler. The view is Blyth's as reported by the book.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” is filled and listed under “Lives”, for these words of Wikipedia’s: “Iran”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e5f6e70437a9a8136f154ce2d71b0fa9d637863b79868f5d4e19d0525a77caef",
+   "note": "\"The race brevirostris […]\" names Iran as a place where the bird is found, with no hedge; it is a subspecies' range, but it is the bird's.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Afghanistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "582855d43a1472cb2d366ad1cf8da42109cf5762ec1c57a179a30c4d0d999fed",
+   "note": "The same sentence names \"Afghanistan\" in the range where brevirostris \"is found\", with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "131ff6cc357336e14a6ddfb7863dfb4ebf3412030c9c92976dec0417dc79ed4d",
+   "note": "The same sentence names \"Pakistan\" in the range where brevirostris \"is found\", with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” is filled and listed under “Lives”, for these words of Wikipedia’s: “Sri Lanka”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9321929dffa961caf31e1b85b5cb13800942bbd050686b987663deac848b7cbb",
+   "note": "The sentence says the nominate subspecies […] ... and Sri Lanka\" without a hedge, so the land is named as a place where the bird lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bangladesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bangladesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a3cf083bbdc1fcabab8eca2418b089b444c7ff5ebca92fc13d786dd130e99744",
+   "note": "The sentence says the race intermedius \"extends ... northwards into Bangladesh\", naming the land as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” is filled and listed under “Lives”, for these words of Wikipedia’s: “Myanmar”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "34206f1df2c234d6580552f78c67f70e09a72b2c99df99bccbd33b5a5f77948d",
+   "note": "The sentence says the race intermedius \"extends ... northwards into Bangladesh […]\", naming Myanmar as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Purple in good light",
+   "key_sha256": "582ac5f44b0b636d8015cd15b8ef4e56bf8adc4b22f4bb7885d4830259fa57be",
+   "note": "The grounds say \"the purple iridescence […]\", which carries \"Purple in good light\".",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "937c51a276fe5cf44f2b14457849575d416bb79bc4bc779adb6d2524a2d68448",
+   "note": "Under the title stand plumage descriptions of male, female and young, and Legge's 1880 measurements (\"Length to forehead 3·7 inches\"), so both size and look are covered.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s6",
+    "size8",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says:",
+   "key_sha256": "a01968470e53d4be61d960f8d09e58af212f2d3afe1e3f6f9b58a0ec85cdf951",
+   "note": "The quotation is from W. Vincent Legge, A History of the Birds of Ceylon, 1880, p. 568, so \"An 1880 book\" is the right kind of source and year.",
+   "rests_on": [
+    "nest13"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which matches the label and the shown value.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It lives in thin forest and in gardens, even gardens in densely built parts of cities.",
+   "key_sha256": "2e811bf0ddd6756b52ea3d625cd66612e918de921ffed7726f1955d11e68ec5d",
+   "note": "The grounds say \"found in thin […]\". \"Gardens in densely built parts of cities\" is a plainer wording of the same thing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "India is filled whole for the book’s word that the bird often chooses verandahs there, and Nepal though the book has it there only as a summer visitor, on Blyth’s view. No fill rests on the book’s Sindh, Kattiawar or Tenasserim, each named there on one observer’s word.",
+   "key_sha256": "9dac03276fe9bc9b6fd439b48d983a319db05c351df53b743c0b7ba138ae5938",
+   "note": "The book says \"In India verandahs seem to be frequently chosen\", and the line drops \"seem\" in saying the bird \"often chooses verandahs there\". The rest holds: Nepal is \"only a summer visitant\" on Blyth's view, Sindh (Hume), Kattiawar (Lloyd) and Tenasserim (Davison) each rest on one observer, and the legend fills Pakistan and Myanmar from Wikipedia, not from these words.",
+   "rests_on": [
+    "nest11",
+    "nest1",
+    "range7",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "India is filled whole for the book’s word that verandahs seem to be frequently chosen there, and Nepal though the book has it there only as a summer visitor, on Blyth’s view. No fill rests on the book’s Sindh, Kattiawar or Tenasserim, each named there on one observer’s word.",
+   "key_sha256": "88470f96390f0d30cb934b1ba0c76fad5e0270b6c91139a151878914350ec512",
+   "note": "The legend fills India as Lives for \"In India verandahs seem to be frequently chosen\" and Nepal for \"only a summer visitant to Nepal\", which the book gives as Blyth's view. No legend row rests on Sindh, Kattiawar or Tenasserim (Pakistan and Myanmar come from Wikipedia's words), and each is named on one observer's word: Mr. Hume, Capt. Lloyd and Mr. Davison.",
+   "rests_on": [
+    "nest11",
+    "nest1",
+    "range7",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "It is spread widely, from West Asia across the Indian subcontinent into Southeast Asia: from the Arabian peninsula, where it lives in parts, to Indochina. In between, its range takes in the dry zone of Iran, Afghanistan and Pakistan, then India and Sri Lanka, Bangladesh and Myanmar. Over most of the range it stays all year and makes no long journeys.",
+   "key_sha256": "5e9205d5f683c8c04cfa54d1d863808176bba2e0966a96eea2d9923e79023717",
+   "note": "Each part has a ground: \"distributed widely from […]\", the dry zone \"into Iran, Afghanistan, Pakistan\", India and Sri Lanka, \"Bangladesh, Myanmar and Indochina\", and \"resident birds in […]\". The hedges \"in parts\" and \"most\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "India and Nepal are filled from a book of 1880, the places marked “Wikipedia” from the article. In Nepal the book has the bird only as a summer visitor, on one writer’s view. Iran, Afghanistan and Pakistan are filled whole, though the article places the bird in their dry zone. West Asia, the Indian subcontinent and Southeast Asia, wide regions in the first line below, are not filled as regions: of their lands the map fills only the eight that the book or a sentence names. The Arabian peninsula and Indochina are not filled either: no sentence names a land of them.",
+   "key_sha256": "e9426eb7d0334c66c3decee2eb88565788ee5a33ad309e49f12c8fdb694ef115",
+   "note": "The 1880 book (Legge, Birds of Ceylon) gives \"In India verandahs seem to be frequently chosen\" and Blyth's view that it is \"only a summer visitant to Nepal\", which the note reports as one writer's view. The \"dry zone\" sentence, the eight lands in the map's Lives list, and the sentence that names \"Bangladesh, Myanmar and Indochina\" apart from each other, with no land of Arabia or Indochina named, all match what the note says.",
+   "rests_on": [
+    "nest11",
+    "nest1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "An 1880 book calls the nest pear-shaped, tapering to the point it hangs from, with the opening near the top under a little hood. On the weaving the book does not agree with the line above: there, after Wikipedia’s article, nothing is woven, while by the book the nest is made of grass interwoven with hairs, often covered with spiders’ webs, and lined with cotton and feathers.",
+   "key_sha256": "e2e559cb70763c6b79fe918c3aee7de23106357b9b23bb1db2a5f550326e95fe",
+   "note": "Legge 1880 says the nest is 'made of grass interwoven with hairs and covered often with spiders' webs', 'pear-shaped, tapering to the point of suspension', with 'the opening near the top and shaded with a little hood', and 'lined with cotton and feathers'. Wikipedia says 'The nest material […]', so the stated disagreement holds.",
+   "rests_on": [
+    "nest5",
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "630",
+   "verdict": "doubt",
+   "line": "How high the nominate subspecies goes: the article gives these heights for it. Its main home is the plains.",
+   "key_sha256": "fe7d10a63eda245e9134a2123212b73a19acbdb9b82d148268825d5e4ec63ca2",
+   "note": "The sentence gives 'up to 2,400 m … in southern India […] … in the Himalayas' and 'mainly inhabits the […] of 'It'. The grounds never say the sentence concerns the nominate subspecies rather than the species, so 'the nominate subspecies' is not shown.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "631",
+   "verdict": "doubt",
+   "line": "It lives in thin forest and in gardens, even gardens in densely built parts of cities. The two heights below are what the article says of the nominate subspecies.",
+   "key_sha256": "cb41d96027e77a17bb804969388479c906590ced8cbce2cdab84cba243eedf90",
+   "note": "The first sentence matches \"thin forest and […]\". The claim that the heights are said of the nominate subspecies rests only on \"It mainly inhabits […]…\" following the nominate sentence; \"It\" may mean the subspecies or the whole species, so the grounds do not clearly carry that claim.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris asiaticus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "632",
+   "verdict": "true",
+   "line": "It lives in thin forest and in gardens, even gardens in densely built parts of cities. The two heights below may be those of the nominate subspecies alone: the article says them of “it”, after a sentence on that subspecies.",
+   "key_sha256": "df7b979033d438508687fac7eaa68ceaec105c0b28c686a802ad1b66187b4674",
+   "note": "The line matches \"found in thin […]\". The hedged note (\"may be\") fits the grounds: the heights \"up to 2,400 m\" and \"up to […]\" are said of \"It\" right after the sentence on the nominate subspecies, so whether they hold for the whole species is unclear.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  }
+ ]
+}

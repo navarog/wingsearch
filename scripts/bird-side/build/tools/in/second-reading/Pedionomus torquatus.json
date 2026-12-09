@@ -1,0 +1,58 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line of the heading is set in capitals and small capitals (COLLARED PLAIN-WANDERER) as type style, with full capitals C, P and W as given; 'Gould.' is in italics.",
+   "words": "Sp. 485. PEDIONOMUS TORQUATUS, Gould. Collared Plain-Wanderer."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The structure of this singular little bird is admirably adapted"
+  },
+  "voice1-2": {
+   "same": true,
+   "note": "Print divides 'charac-terize' and 'reason-ably' at line ends; 'Plain-' ends a line and 'Wanderer' begins the next, given as 'Plain-Wanderer'. A new paragraph begins at 'The lengthened'.",
+   "words": "for inhabiting those extensive and arid plains which characterize the central portions of Australia; and we may reasonably suppose, that whenever the vast interior of that country shall be explored, other species of this form will be discovered. The lengthened and courser-like legs of the Collared Plain-Wanderer are admirably suited for running, while its short, round and concave wings are as little adapted for extensive flight."
+  },
+  "size6-1": {
+   "same": true,
+   "note": "A dark speck sits on the l of 'considerably'; the word reads as given.",
+   "words": "Its general contour suggests the idea of a diminutive Bustard. As is the case with the Turnices, the sexes differ considerably both in size and markings, the female being by far the largest and richest in colour."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "Print divides 'secret-ing' at the line end.",
+   "words": "On its native plains this bird has many singular habits, particularly that of secreting itself among the scanty herbage or of remaining quiet on the bare ground until it is nearly trodden upon before it will rise, and when it does take wing its flight is more contracted than that of any bird with which I am acquainted."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Print divides 'con-tracted' at the line end.",
+   "words": "Strange sent me a fully developed egg of this bird which he took from the ovarium of a female; in general character it resembles those of the Turnices; it is somewhat suddenly contracted at the smaller end, the ground-colour is stone-white sprinkled with small blotches of umber-brown and vinous grey, the latter colour appearing as if beneath the surface of the shell, the sprinkled markings predominating at the larger end; the length of the egg is one inch and one-eighth by seven-eighths in breadth."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "The fractions are small stacked figures: 1 over 2, 11 over 16, 1 over 4, 7 over 8.",
+   "words": "Total length 4½ inches; bill ¹¹⁄₁₆; wing 3¼; tarsi ⅞."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The fraction is a small stacked 1 over 2.",
+   "words": "Total length 4½ inches"
+  },
+  "size4-1": {
+   "same": true,
+   "note": "In the print 'crescent-' ends a line and 'shaped' begins the next; given as 'crescent-shaped'.",
+   "words": "The female has the crown of the head reddish brown, speckled with black; sides of the head and neck light buff, speckled with black; neck surrounded by a broad band of white, thickly spotted with black; all the upper surface reddish brown, each feather having several transverse crescent-shaped marks in the centre, and margined with buff; tail buff, crossed by numerous narrow brown bars; centre of the breast rufous, the remainder of the under surface buff; the feathers on the breast marked in a similar manner to those on the upper surface, and the flanks with large irregular spots of black; irides straw-yellow; bill yellow, passing into black at the point; feet greenish yellow."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "The fractions are small stacked figures: 3 over 4, 5 over 8, 3 over 8, 7 over 8. They are very small; the 5 of 5 over 8 and the 3 of 3 over 8 read as given.",
+   "words": "Total length 7 inches; bill ¾; wing 3⅝; tail 1⅜; tarsi ⅞."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "Total length 7 inches"
+  }
+ }
+}

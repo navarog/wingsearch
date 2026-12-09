@@ -1,0 +1,704 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Puffinus puffinus",
+ "common": "Manx Shearwater",
+ "card": {
+  "id": 559,
+  "common": "Manx Shearwater",
+  "set": "promoUK",
+  "points": 8.0,
+  "wingspan_cm": 77,
+  "egg_limit": 1.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America",
+   "Europe",
+   "Africa"
+  ],
+  "fact_line": "These birds engage in a rafting behavior, sitting on the water in groups of more than 10,000.",
+  "power": "For each bird with a [star] nest, including this one, tuck 1 [card] from the deck behind this bird.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 1109,
+   "page": "741",
+   "lines": [
+    [
+     1109,
+     4
+    ],
+    [
+     1109,
+     6
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 1109,
+     "page": "741",
+     "text_layer": "THE MANX SHEARWATER. PuFFiNUS ANGLORUM (Temminck). THE LEVANTINE SHEARWATER.",
+     "text": "THE MANX SHEARWATER. Puffinus anglórum (Temminck). THE LEVANTINE SHEARWATER.",
+     "differences": [
+      {
+       "text_layer": "PuFFiNUS ANGLORUM (Temminck)",
+       "scan": "Puffinus anglórum (Temminck)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Manx Shearwater”, Puffinus anglorum (Temminck): the card's bird under an older name; the chapter's head names a second bird under it, “The Levantine Shearwater”, of which only the chapter's last paragraph tells",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1106/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1109,
+   "page": "741",
+   "lines": [
+    [
+     1109,
+     11
+    ],
+    [
+     1109,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1109,
+     "page": "741",
+     "text_layer": "It owes its trivial name to Ray, who calls it the \" Puffin of the Isle of Man \" in Willughby's ' Ornithology,' and until a comparatively recent date it was abundant on the 'Calf of Man.",
+     "text": "It owes its trivial name to Ray, who calls it the “Puffin of the Isle of Man” in Willughby’s ‘Ornithology,’ and until a comparatively recent date it was abundant on the ‘Calf’ of Man.",
+     "differences": [
+      {
+       "text_layer": "\" Puffin of the Isle of Man \"",
+       "scan": "“Puffin of the Isle of Man”"
+      },
+      {
+       "text_layer": "' Ornithology,'",
+       "scan": "‘Ornithology,’"
+      },
+      {
+       "text_layer": "'Calf of Man.",
+       "scan": "‘Calf’ of Man."
+      },
+      {
+       "text_layer": "Willughby's",
+       "scan": "Willughby’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1106/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1109,
+   "page": "741",
+   "lines": [
+    [
+     1109,
+     14
+    ],
+    [
+     1109,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1109,
+     "page": "741",
+     "text_layer": "Southward it nests on the coast of Wales, notably on Skomer off Pembrokeshire; perhaps also on Lundy, where it is well known as the \"Cuckle\"; and in the Scilly group, off Cornwall, where it is termed \" Skidden \" and \" Crew.\"",
+     "text": "Southward it nests on the coast of Wales, notably on Skomer off Pembrokeshire; perhaps also on Lundy, where it is well known as the “Cuckle”; and in the Scilly group, off Cornwall, where it is termed “Skidden” and “Crew.”",
+     "differences": [
+      {
+       "text_layer": "\"Cuckle\"",
+       "scan": "“Cuckle”"
+      },
+      {
+       "text_layer": "\" Skidden \" and \" Crew.\"",
+       "scan": "“Skidden” and “Crew.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1106/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1109,
+   "page": "741",
+   "lines": [
+    [
+     1109,
+     17
+    ],
+    [
+     1109,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1109,
+     "page": "741",
+     "text_layer": "On the east side of the mainland of Great Britain, though the bird is plentiful, especially near fishing-banks, no nesting-places are known; but there are several in the Orkneys and Shetlands, where the \" Lyrie,\" as the bird is called, is highly appreciated as an article of food by the natives, who are amusingly secretive and even wilfully inaccurate on the subject.",
+     "text": "On the east side of the mainland of Great Britain, though the bird is plentiful, especially near fishing-banks, no nesting-places are known; but there are several in the Orkneys and Shetlands, where the “Lyrie,” as the bird is called, is highly appreciated as an article of food by the natives, who are amusingly secretive and even wilfully inaccurate on the subject.",
+     "differences": [
+      {
+       "text_layer": "\" Lyrie,\"",
+       "scan": "“Lyrie,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1106/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1110,
+   "page": "742",
+   "lines": [
+    [
+     1110,
+     3
+    ],
+    [
+     1110,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1110,
+     "page": "742",
+     "text_layer": "This Shearwater breeds in considerable numbers in the Faeroes, and is met with on the coast of Norway, as well as throughout the North Sea; it is also plentiful in the south-west of Iceland, and has occurred in South Greenland; while it is recorded from the Azores, Madeira and the Canaries.",
+     "text": "This Shearwater breeds in considerable numbers in the Færoes, and is met with on the coast of Norway, as well as throughout the North Sea; it is also plentiful in the south-west of Iceland, and has occurred in South Greenland; while it is recorded from the Azores, Madeira and the Canaries.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1110,
+   "page": "742",
+   "lines": [
+    [
+     1110,
+     13
+    ],
+    [
+     1110,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1110,
+     "page": "742",
+     "text_layer": "The single white egg is deposited in a slight nest of dry grass at the end of a burrow, and is smooth in texture, with little of the musky odour which is so pronounced in that of the Fulmar: measurements 2 \"4 by I \"65 in.",
+     "text": "The single white egg is deposited in a slight nest of dry grass at the end of a burrow, and is smooth in texture, with little of the musky odour which is so pronounced in that of the Fulmar: measurements 2·4 by 1·65 in.",
+     "differences": [
+      {
+       "text_layer": "2 \"4 by I \"65",
+       "scan": "2·4 by 1·65"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1110,
+   "page": "742",
+   "lines": [
+    [
+     1110,
+     19
+    ],
+    [
+     1110,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1110,
+     "page": "742",
+     "text_layer": "The food consists of surface-fish, offal, small cuttle-fish &:c.; the oil vomited by the bird is green, but leaves a yellow stain.",
+     "text": "The food consists of surface-fish, offal, small cuttle-fish &c.; the oil vomited by the bird is green, but leaves a yellow stain.",
+     "differences": [
+      {
+       "text_layer": "&:c.;",
+       "scan": "&c.;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1110,
+   "page": "742",
+   "lines": [
+    [
+     1110,
+     20
+    ],
+    [
+     1110,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1110,
+     "page": "742",
+     "text_layer": "The flight is rapid and skimming, but — contrary to a popular idea — this species often settles on the sea; and it dives freely, remaining under water for about 20 seconds.",
+     "text": "The flight is rapid and skimming, but—contrary to a popular idea—this species often settles on the sea; and it dives freely, remaining under water for about 20 seconds.",
+     "differences": [
+      {
+       "text_layer": "but — contrary to a popular idea — this",
+       "scan": "but—contrary to a popular idea—this"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1110,
+   "page": "742",
+   "lines": [
+    [
+     1110,
+     23
+    ],
+    [
+     1110,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1110,
+     "page": "742",
+     "text_layer": "It is usually nocturnal or crepuscular in its habits, but large flocks may also be seen by •day.",
+     "text": "It is usually nocturnal or crepuscular in its habits, but large flocks may also be seen by day.",
+     "differences": [
+      {
+       "text_layer": "•day.",
+       "scan": "day."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1110,
+   "page": "742",
+   "lines": [
+    [
+     1110,
+     25
+    ],
+    [
+     1110,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1110,
+     "page": "742",
+     "text_layer": "The note is cuck-cuck-do, generally repeated three times.",
+     "text": "The note is cuck-cuck-ōō, generally repeated three times.",
+     "differences": [
+      {
+       "text_layer": "cuck-cuck-do",
+       "scan": "cuck-cuck-ōō"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1110,
+   "page": "742",
+   "lines": [
+    [
+     1110,
+     30
+    ],
+    [
+     1110,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1110,
+     "page": "742",
+     "text_layer": "Total length 15 in.; wing 9-5 in.",
+     "text": "Total length 15 in.; wing 9·5 in.",
+     "differences": [
+      {
+       "text_layer": "9-5",
+       "scan": "9·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 1110,
+   "page": "742",
+   "lines": [
+    [
+     1110,
+     30
+    ],
+    [
+     1110,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1110,
+     "page": "742",
+     "text_layer": "Total length 15 in.",
+     "text": "Total length 15 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "15",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "38.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 1110,
+   "page": "742",
+   "lines": [
+    [
+     1110,
+     30
+    ],
+    [
+     1110,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1110,
+     "page": "742",
+     "text_layer": "wing 9-5 in.",
+     "text": "wing 9·5 in.",
+     "differences": [
+      {
+       "text_layer": "9-5",
+       "scan": "9·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1107/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "9·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "24.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "nest1",
+     "food1",
+     "range2",
+     "nest2",
+     "food2",
+     "habits1",
+     "habits2",
+     "voice2",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 1109,
+   "parts": [
+    [
+     "As regards Ireland,",
+     "Channel may be"
+    ],
+    {
+     "leaf": 1110,
+     "p": "mentioned; and there are probably many others.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 1110,
+   "parts": [
+    [
+     "The adult has",
+     "toes darker."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "nest1",
+  "food1",
+  "range2",
+  "nest2",
+  "food2",
+  "habits1",
+  "habits2",
+  "voice2",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

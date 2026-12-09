@@ -1,0 +1,140 @@
+{
+ "bird": "Dicrurus macrocercus",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "a very singular distribution in Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "throughout the whole of India, extending through Assam and Burmah",
+   "fact": "map2"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "throughout the whole of India, extending through Assam and Burmah",
+   "fact": "map2"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "namely China, Mr. Swinhoe writes (P. Z. S. 1871) that it is found throughout it",
+   "fact": "map3"
+  },
+  {
+   "area": "TWN",
+   "kind": "lives",
+   "words": "the island of Formosa; southward it extends into Siam",
+   "fact": "map4"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "the island of Formosa; southward it extends into Siam",
+   "fact": "map4"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Iran",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Bangladesh",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "Afghanistan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HKG",
+   "kind": "lives",
+   "words": "Hong Kong",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRK",
+   "kind": "lives",
+   "words": "Korea",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KOR",
+   "kind": "lives",
+   "words": "Korea",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BT",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JK",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JB",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JT",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-YO",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JI",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BA",
+   "kind": "lives",
+   "words": "Java and Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

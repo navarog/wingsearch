@@ -1,0 +1,26 @@
+{
+ "bird": "Galerida theklae",
+ "files": {
+  "sections/wikipedia/Thekla%27s_lark.html": {
+   "url": "https://en.wikipedia.org/wiki/Thekla%27s_lark",
+   "fetched": "2026-12-07T14:18:45Z",
+   "bytes": 148384,
+   "sha256": "521a9466e0eba60da711ebf9f6d06e5d63c0d9a5448516696df85014fb578a40",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q851570.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q851570.json",
+   "fetched": "2026-12-05T02:57:26Z",
+   "bytes": 139884,
+   "sha256": "4a2c763c977c90d023f32f643cad69a49c0a19ef32f67fa6134c91d0883a2d03",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q851570.html": {
+   "url": "https://www.wikidata.org/wiki/Q851570",
+   "fetched": "2026-12-07T14:18:51Z",
+   "bytes": 491202,
+   "sha256": "39688f908896c3588fdfe0e0faec7cc0e3fb050cd8abf1b45992d592abfa8098",
+   "licence": "CC0 1.0"
+  }
+ }
+}

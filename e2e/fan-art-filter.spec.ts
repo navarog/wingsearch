@@ -242,7 +242,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await expect(page.getByRole('dialog').locator('app-fan-art')).toHaveCount(1)
     await expect(page.getByRole('dialog').locator('app-fan-art')).not.toContainText('Fan Art Pack')
 
-    const close = page.getByRole('dialog').getByRole('button', { name: 'Close' })
+    const close = page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true })
     await expect(close).toHaveCount(1)
     await close.click()
     await settled(page, '?nest=platform')

@@ -1,0 +1,633 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cacatua galerita",
+ "common": "Sulphur-Crested Cockatoo",
+ "card": {
+  "id": 347,
+  "common": "Sulphur-Crested Cockatoo",
+  "set": "oceania",
+  "points": 6.0,
+  "wingspan_cm": 103,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "While a flock of cockatoos is on the ground to feed, one bird often keeps guard from above.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, all players gain 1 [nectar] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 14,
+   "page": "2",
+   "lines": [
+    [
+     14,
+     18
+    ],
+    [
+     14,
+     19
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "2",
+     "text_layer": "Sp. 391. CACATUA, GALERITA. GREAT SULPHUR-CRESTED CocKATOO.",
+     "text": "Sp. 391. CACATUA GALERITA. Great Sulphur-crested Cockatoo.",
+     "differences": [
+      {
+       "text_layer": "CACATUA, GALERITA.",
+       "scan": "CACATUA GALERITA."
+      },
+      {
+       "text_layer": "GREAT SULPHUR-CRESTED CocKATOO.",
+       "scan": "Great Sulphur-crested Cockatoo."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Cacatua galerita, “Great Sulphur-crested Cockatoo”: the card's bird",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n13/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 14,
+   "page": "2",
+   "lines": [
+    [
+     14,
+     30
+    ],
+    [
+     14,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "2",
+     "text_layer": "Car’away and Cur’riang, Aborigines of New South Wales.",
+     "text": "Car’away and Cur’riang, Aborigines of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n13/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 14,
+   "page": "2",
+   "lines": [
+    [
+     14,
+     32
+    ],
+    [
+     14,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "2",
+     "text_layer": "If we regard the White Cockatoo of Tasmania and that of the adjacent continent as mere varieties of each other, this species has a very extensive range.",
+     "text": "If we regard the White Cockatoo of Tasmania and that of the adjacent continent as mere varieties of each other, this species has a very extensive range.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n13/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 15,
+   "page": "3",
+   "lines": [
+    [
+     15,
+     1
+    ],
+    [
+     15,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 15,
+     "page": "3",
+     "text_layer": "On a close examination of specimens from different parts of Australia, a decided variation is observable in the form of the bill, but of too trivial a character, in my opinion, to warrant their being considered as distinct.",
+     "text": "On a close examination of specimens from different parts of Australia, a decided variation is observable in the form of the bill, but of too trivial a character, in my opinion, to warrant their being considered as distinct.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n14/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n14/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 15,
+   "page": "3",
+   "lines": [
+    [
+     15,
+     31
+    ],
+    [
+     15,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 15,
+     "page": "3",
+     "text_layer": "The crops and stomachs of those killed in ‘Tasmania were very muscular, and contained seeds, grain, native bread (a species of fungus), small tuberous and bulbous roots, and in most instances large stones.",
+     "text": "The crops and stomachs of those killed in Tasmania were very muscular, and contained seeds, grain, native bread (a species of fungus), small tuberous and bulbous roots, and in most instances large stones.",
+     "differences": [
+      {
+       "text_layer": "in ‘Tasmania",
+       "scan": "in Tasmania"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n14/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n14/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 15,
+   "page": "3",
+   "lines": [
+    [
+     15,
+     35
+    ],
+    [
+     16,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 15,
+     "page": "3",
+     "text_layer": "As may be readily imagined, this bird is not regarded",
+     "text": "As may be readily imagined, this bird is not regarded",
+     "differences": []
+    },
+    {
+     "leaf": 16,
+     "page": "4",
+     "text_layer": "with favour by the agriculturist, upon whose fields of newlysown grain and ripening maize it commits the greatest devastation; it is consequently hunted and shot down wherever it is found, a circumstance which tends much to lessen its numbers,",
+     "text": "with favour by the agriculturist, upon whose fields of newly-sown grain and ripening maize it commits the greatest devastation; it is consequently hunted and shot down wherever it is found, a circumstance which tends much to lessen its numbers.",
+     "differences": [
+      {
+       "text_layer": "newlysown",
+       "scan": "newly-sown"
+      },
+      {
+       "text_layer": "its numbers,",
+       "scan": "its numbers."
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n14/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n14/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n15/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 16,
+   "page": "4",
+   "lines": [
+    [
+     16,
+     5
+    ],
+    [
+     16,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 16,
+     "page": "4",
+     "text_layer": "It evinces a decided preference for the open plains and cleared lands, rather than for the dense brushes near the coast; and, except when feeding or reposing on the trees after a repast, the presence of a flock, which sometimes amounts to thousands, is certain to be indicated by their screaming notes, the discordance of which may be easily conceived by those who have heard the peculiarly loud, piercing, grating scream of the bird in captivity, always remembermg the immense increase of the din occasioned by the large number of birds emitting their harsh notes at the same moment",
+     "text": "It evinces a decided preference for the open plains and cleared lands, rather than for the dense brushes near the coast; and, except when feeding or reposing on the trees after a repast, the presence of a flock, which sometimes amounts to thousands, is certain to be indicated by their screaming notes, the discordance of which may be easily conceived by those who have heard the peculiarly loud, piercing, grating scream of the bird in captivity, always remembering the immense increase of the din occasioned by the large number of birds emitting their harsh notes at the same moment",
+     "differences": [
+      {
+       "text_layer": "remembermg",
+       "scan": "remembering"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n15/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n15/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 16,
+   "page": "4",
+   "lines": [
+    [
+     16,
+     14
+    ],
+    [
+     16,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 16,
+     "page": "4",
+     "text_layer": "still I considered this annoyance amply compensated by their sprightly actions and the life their snowy forms imparted to the dense and never-varying green of the Australian forest",
+     "text": "still I considered this annoyance amply compensated by their sprightly actions and the life their snowy forms imparted to the dense and never-varying green of the Australian forest",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n15/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n15/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 16,
+   "page": "4",
+   "lines": [
+    [
+     16,
+     21
+    ],
+    [
+     16,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 16,
+     "page": "4",
+     "text_layer": "The situations chosen for the purpose of nidification vary with the nature of the locality the bird inhabits; the eggs are usually deposited im the holes of trees, but they are also placed in fissures in the rocks wherever they may present a convenient site: the crevices of the white cliffs bordering the Murray, in South Australia, are annually resorted to for this purpose by thousands of this bird, and are said to be completely honeycombed by them.",
+     "text": "The situations chosen for the purpose of nidification vary with the nature of the locality the bird inhabits; the eggs are usually deposited in the holes of trees, but they are also placed in fissures in the rocks wherever they may present a convenient site: the crevices of the white cliffs bordering the Murray, in South Australia, are annually resorted to for this purpose by thousands of this bird, and are said to be completely honeycombed by them.",
+     "differences": [
+      {
+       "text_layer": "deposited im the",
+       "scan": "deposited in the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n15/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n15/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 16,
+   "page": "4",
+   "lines": [
+    [
+     16,
+     28
+    ],
+    [
+     16,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 16,
+     "page": "4",
+     "text_layer": "The eggs are two in number, of a pure white, rather pomted at the smaller end, one inch and seven lines long by one inch two and a half lines broad.",
+     "text": "The eggs are two in number, of a pure white, rather pointed at the smaller end, one inch and seven lines long by one inch two and a half lines broad.",
+     "differences": [
+      {
+       "text_layer": "rather pomted",
+       "scan": "rather pointed"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n15/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n15/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 16,
+   "page": "4",
+   "lines": [
+    [
+     16,
+     32
+    ],
+    [
+     16,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 16,
+     "page": "4",
+     "text_layer": "All the plumage white, with the exception of the elongated occipital crest, which is deep sulphur-yellow",
+     "text": "All the plumage white, with the exception of the elongated occipital crest, which is deep sulphur-yellow",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n15/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n15/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "range3",
+     "food3",
+     "food4",
+     "voice2",
+     "habits1",
+     "nest1",
+     "size1",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 14,
+   "parts": [
+    "The Crested Cockatoo, White’s Journ., pl. at p. 237."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 14,
+   "parts": [
+    [
+     "Cacatua galerita, Gould,",
+     "v. pl. 1."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 15,
+   "parts": [
+    [
+     "The ‘Tasmanian bird",
+     "upper mandible."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 15,
+   "parts": [
+    [
+     "TI find that",
+     "they subsist."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 15,
+   "parts": [
+    [
+     "When feeding on",
+     "and spade-like."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 15,
+   "parts": [
+    [
+     "The cause is",
+     "when drinking.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 16,
+   "parts": [
+    [
+     "All the plumage",
+     "which are"
+    ],
+    {
+     "leaf": 17,
+     "p": [
+      "pale sulphur-yellow; irides",
+      "greyish brown."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "range3",
+  "food3",
+  "food4",
+  "voice2",
+  "habits1",
+  "nest1",
+  "size1",
+  "look1"
+ ]
+}

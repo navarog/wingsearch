@@ -1,0 +1,733 @@
+{
+ "bird": "Sturnia pagodarum",
+ "slug": "brahminy-starling",
+ "name": "Brahminy Starling",
+ "sources": {
+  "wikipedia": "Brahminy_starling",
+  "wikidata": "Q1076571"
+ },
+ "why": [
+  "The article tells what the second word of the scientific name means and why the bird is thought to bear it: it turns up on temples and other buildings in the south of India. The 1880 book has the bird particularly about temples and large buildings and lists two old names with the word Pagoda. So the lead is the name. The page has no picture, because the packet names no figure of the book; the ruler under the lead is the weight Wikidata gives.",
+  "The article has no length, so the book’s measures stand in a line, in the book’s own inches. The book is one of the birds of Sri Lanka, and there the two sources differ: the book has the bird living in the island’s dry parts and breeding in its north, the article only as a visitor in winter. Both are told, and the map is filled from the book for Sri Lanka, India and Nepal and from one sentence of the article for Pakistan."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Of the pagodas",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Pagodarum, the second word of its scientific name, is Modern Latin. It means “of the pagodas”, or “of the temples”.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "It is thought to have got the name because, in southern India, it occurs on temple pagodas and on buildings.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1880 book on the birds of Sri Lanka says that on the mainland it occurs throughout the Indian peninsula, particularly where there are temples and other large buildings. Two of the names the book lists are the Pagoda Starling and the Pagoda Myna.",
+      "on": [
+       "range9",
+       "name8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a grown bird, by Wikidata",
+        "stat": {
+         "id": "weight",
+         "wd": "P2067"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It belongs to the starling family, and brahminy myna is its other name. Usually it is seen as a pair or a small flock, out in open country on the Indian subcontinent’s plains.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a pale, creamy buff, with a loose crest and a cap of black.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The yellow bill has a bluish base. The iris is pale, with a patch of bluish skin round the eye.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The grown male’s crest stands out more than the female’s, and the hackles on his neck are longer. Young birds are duller, with a browner cap.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male and female, in inches:",
+      "on": [
+       "size10"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size10",
+      "from": "Length 8·0 to 8·3 inches",
+      "to": "bill to gape 1·05"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Scrub jungle, dry forest and cultivated land are its typical places, and it is often found near where people live. Marshy or waterlogged land is especially to its liking.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The plains are where it is mainly seen. Yet a few records exist from higher than 3,000 m; Ladakh is the main place of those.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1880 book on the birds of Sri Lanka says it frequents open bushy plains, bare fields, low scrub and clearings in the jungle.",
+      "on": [
+       "habitat5"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "In Sri Lanka, its author had never met with it many miles from the sea-shore, and was not aware of it living in the island’s interior.",
+      "on": [
+       "habitat2",
+       "range2",
+       "range9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are an 1880 book’s. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "As most starlings do, it eats both plants and animals: fruit and insects are its food.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1880 book found its food to be chiefly insects and beetles of various kinds (the book says Coleoptera); it adds seeds, buds and small fruits.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It goes to flowers for nectar as well, particularly Erythrina, Salmalia and Butea monosperma.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "The young are fed insects at first, and grains when they are older.",
+      "on": [
+       "wp:Breeding/p1/s13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It keeps less to the trees than the grey-headed myna does. Small flocks gather on grassy ground, mixed in with other mynas, and sometimes feed beside grazing cattle.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "An 1880 book says it feeds on the ground in moderately sized flocks, which settle on the tops of bushes or small trees when disturbed. In India, the book adds, it is said to go about cattle in company with “the Acridotheres”; in Sri Lanka its author never saw it do so.",
+      "on": [
+       "food1",
+       "habits3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, normally",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "three to four eggs",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ]
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "about 12 to 14 days",
+        "on": [
+         "wp:Breeding/p1/s11"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in a hole in a tree or in a man-made cavity. The male picks the nest, and sometimes has to compete for it with other hole-nesting birds, barbets and sparrows for example.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Male and female both take a share in the building; rags, feathers and grass make the lining of the nest. An 1880 book tells of the nest being found in mango, tamarind and jamun trees, with feathers, grass and sometimes an odd piece of rag placed loosely at the bottom of the hole.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale bluish green. The birds begin to sit only after the second egg is laid; the female broods at night, and the male’s share is only brief spells during the day.",
+      "on": [
+       "wp:Breeding/p1/s8",
+       "wp:Breeding/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The young leave the nest at three weeks old. There may be two or three broods, one raised after another.",
+      "on": [
+       "wp:Breeding/p1/s12",
+       "wp:Breeding/p1/s15"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "Breeding lasts from March to September, earlier in southern India: the months vary from place to place. It falls when many plants are in fruit, and the rains start just as the young hatch.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "season-b",
+      "say": "An 1880 book has it breeding in July and August in the northern parts of Sri Lanka and nesting there, as its author was told, in holes of trees. In Madras, it says on another writer’s word, the bird builds about large buildings, pagodas and houses, though some others reported that it prefers trees.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "call",
+      "say": "Its call notes are musical and long: slurred notes in a series, which stops abruptly.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mimic",
+      "say": "An 1880 book calls its ordinary note a rather mellow whistling call, given both on the wing and when it feeds in company. It repeats another writer, Jerdon: the bird has a variety of calls and a rather pleasing song, is frequently caged, and imitates any other bird placed near it.",
+      "on": [
+       "food3",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "roost",
+      "say": "They roost together in leafy trees, a large number of birds at once, often alongside parakeets and other mynas.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "display",
+      "say": "To display, the male puffs his feathers up, fans his tail, raises his crest and lifts his bill.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "not very well known in Ceylon",
+       "to": "confined to the dry parts of the island"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "nests, I am informed, in holes of trees",
+       "to": "the same is the case in Northern India"
+      }
+     },
+     {
+      "area": "NPL",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range7",
+       "from": "In the lower regions of Nepal",
+       "to": "In the lower regions of Nepal"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range7",
+       "from": "Cashmere, and also in the lesser ranges of the latter province",
+       "to": "Cashmere, and also in the lesser ranges of the latter province"
+      },
+      "why": "the book calls it a province, and has the bird there on another writer’s word"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat3",
+       "from": "has lately been procured at Trainhee in Sindh",
+       "to": "has lately been procured at Trainhee in Sindh"
+      },
+      "why": "named for one record: the book says only that the bird has lately been procured at one place there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range8",
+       "from": "In Burmah it is replaced by S. burmanica and S. nemoricola",
+       "to": "whether correctly or not I am unable to say"
+      },
+      "why": "in Burmah, the book says, two other birds take its place; Assam and Arrakan it has from another writer and cannot say whether he is right"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range10",
+       "from": "to Lower Bengal it is a casual visitor",
+       "to": "at the end of the hot season"
+      },
+      "why": "the book calls the bird a casual visitor there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled whole for the book’s words on Northern India, and Nepal for its lower regions. Sri Lanka is filled whole, though the book confines the bird to the island’s dry parts. Cashmere, Sindh, Assam with Arrakan, Lower Bengal and Burmah, which the book also names, get no fill of their own.",
+    "on": [
+     "nest1",
+     "range7",
+     "range2",
+     "habitat3",
+     "range8",
+     "range10"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Pakistan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka, India and Nepal are filled from a book of 1880, each whole, though the book speaks of the island’s dry parts, of Northern India and of Nepal’s lower regions. Pakistan, marked “Wikipedia”, is filled whole for the article’s words on its plains. In Sri Lanka the book has the bird living; the first line below has it there only as a winter visitor. The Indian subcontinent, named in the lead, is not filled as a region; nor are the Himalayas, a range of mountains. Ladakh, with a few records, has no mark of its own. Of the book’s other places, Sindh (one record), Cashmere (a province), Assam and Arrakan (the book is not sure), Lower Bengal (a casual visitor) and Burma (other birds take its place) get no fill of their own.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3",
+     "lead3",
+     "hab2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The article has it breeding and living all year in India and Nepal, visiting Sri Lanka in winter, and visiting parts of the Himalayas, in the west and the north-east, in summer. On the plains of Pakistan it is seen too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1880 book on the birds of Sri Lanka calls it not very well known on the island: confined to the dry parts, and somewhat local there. Unlike the article, the book has it breeding in the northern parts of the island, in July and August.",
+      "on": [
+       "range2",
+       "nest1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The 1880 book says its range extends far towards the north-west and, on another writer’s word, that it is found in the lower regions of Nepal. In Burma (“Burmah” in the book), it says, two other birds, S. burmanica and S. nemoricola, replace it.",
+      "on": [
+       "habitat3",
+       "range7",
+       "range8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1880 book repeats two other writers on the bird and people: by one it is frequently caged and tamed; by the other it could often be had from the bird-catchers of Calcutta.",
+      "on": [
+       "voice1",
+       "range10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Thevetia peruviana is a plant whose fruits are poisonous to many vertebrates. This starling has been known to eat them.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "After a feed the parents wait until the young pass their droppings, then carefully carry these off and drop them about 20 metres from the nest.",
+      "on": [
+       "wp:Breeding/p1/s14"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Take eggs out of the nest, and the female lays no extra ones to replace them. Put one in artificially, and she does not stop laying.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789. He set it with the thrushes, coining the name Turdus pagodarum for it.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "His account rested on “Le Martin Brame”, a bird that Pierre Sonnerat, a naturalist from France, had described in 1782. Sonnerat had mentioned India’s Malabar and Coromandel coasts as places where it was found.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus used to be Sturnus. A study that came out in 2008 found Sturnus to be polyphyletic. In the reorganization, five starlings, this one among them, went to Sturnia: a genus René Lesson had introduced in 1837, now resurrected. No subspecies of the bird are recognised.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s3",
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1880 book on the birds of Sri Lanka heads its account “Sturnia pagodarum” and, in brackets, “The Brahminy Myna”. It also lists the names Black-headed Myna and Martintro, the second from the Portuguese in Ceylon, today’s Sri Lanka.",
+      "on": [
+       "H:s",
+       "name8"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The tail’s outer feathers have white in them; the wing’s primaries are black and carry no white patch.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "read by nobody yet; cut before the first round to bring the page under 60 statements"
+  },
+  {
+   "say": "The 1880 book gives an average size of 0·97 by 0·75 inch, on Mr. Hume’s word.",
+   "on": [
+    "size9"
+   ],
+   "why": "the kept passage begins in the middle of its sentence and does not itself say what was measured (by its place in the book, the eggs); a second reader could not hold the line against it"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s own figure stands as the clutch"
+  },
+  {
+   "say": "Wikidata has 12 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s span of days stands as the figure"
+  },
+  {
+   "say": "The 1880 book finds it on Ramisserum Island and on the coast of the Carnatic, abundant in parts of that territory, and repeats an earlier writer that it is rare on the Malabar sea-board.",
+   "on": [
+    "range4"
+   ],
+   "why": "places inside India, which the map fills whole; left out for length"
+  },
+  {
+   "say": "The 1880 book names the Mount Aboo, Guzerat and Sambhur-Lake districts for the north-west, and calls the bird scarce in Kattiawar and about Kutch.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "a list of districts is no line for a child; the third line of Range says that the book follows the bird far to the north-west"
+  },
+  {
+   "say": "By the 1880 book it is a common resident in the N.W. Provinces, and a casual visitor to Lower Bengal when the hot season ends.",
+   "on": [
+    "range10"
+   ],
+   "why": "left out for length; Lower Bengal stands in the list of places named in the book and not drawn"
+  },
+  {
+   "say": "The 1880 book lists more names: Popoya Maina, Monghyr Pawi and Puhaia.",
+   "on": [
+    "name8"
+   ],
+   "why": "names without a meaning given are no line for a child; the book marks their languages with short forms only"
+  },
+  {
+   "say": "The game card prints a wingspan of 31 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "of the card only the nest is shown on a page; no source in hand gives a spread of the wings"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Brahminy starling”, the revision of 28 September 2025: no sentence gives one. Wikidata, item Q1076571, revision 2533993724: no wingspan. Legge, 1880, vol. 2, p. 677: the only measure of a wing is “wing 4·1 to 4·3”, of the grown male and female; no spread of the wings is given."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Brahminy starling”, the revision of 28 September 2025: no sentence speaks of either. Wikidata, item Q1076571, revision 2533993724: the status alone. Legge, 1880, vol. 2, pp. 677–679, the passages kept: the bird is caged and can be had from bird-catchers, which the book does not call a threat; it says where the bird is abundant, common or scarce, and nothing on whether its numbers rise or fall."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row (Wikidata’s weight).",
+  "Sri Lanka, a disagreement of the sources: the 1880 book has the bird living in the dry parts of the island, somewhat local, and breeding in its north in July and August; the article calls it a visitor there in winter. Both are told in Range, the second line saying that they differ. The map shows the book’s fill under “Lives”; a fill from the sentence for the same land would paint over the book’s and is not made. Which of the two is right for today I cannot settle from the sources in hand.",
+  "The map, the book’s fills (Legge, 1880; all “Lives”): Sri Lanka for “not very well known in Ceylon, being confined to the dry parts of the island”, filled whole (the set has no part of the island); India for the words that it nests in holes of trees and that “the same is the case in Northern India”, filled whole though the words name the north; Nepal for “In the lower regions of Nepal”, which the book has from Jerdon.",
+  "India’s fill rests on the passage about nesting and not on the book’s plainer statement of range (range9: all through “the Indian peninsula”), because a book’s fill is held to the name of its area: the peninsula’s name is no area’s, and on the Red Junglefowl’s page the words “Malay and Indian Peninsulas” are listed as not drawn for that reason. The lead tells the peninsula in a line.",
+  "Assam lies inside India as filled, though the book cannot say whether Jerdon was right to place the bird there; it stands in the list of places named and not drawn, and the line under the map says so. The same holds for Kashmir and Ladakh as far as the area India holds them: “Cashmere” is a province’s name and gets no fill of its own for the book; Ladakh is named by the article for a few records from high up, a hedge, and gets none either.",
+  "The map, the one place from a sentence: Pakistan (“Lives”), by the clause “part”: the sentence has the bird seen on that land’s plains, a part the set does not have, so the land is filled whole and the line under the map says which part is named. The book’s Sindh (one record) is not filled for the book.",
+  "Not filled: Burma (the book says two others of the genus replace the bird there; the article does not name the land); Lower Bengal (a casual visitor by the book, and a province’s name; the article names neither Bangladesh nor Bengal); Arrakan (the book is unsure); the Himalayas (mountains, where the article has the bird in summer in parts of the west and north-east); the Indian subcontinent (a region the article names whole in its opening; it holds the book’s fills and is left as a region, by ruling B).",
+  "Length: the article gives none. The book’s 8·0 to 8·3 inches stand in a line in the book’s own unit, as the measure of the grown male and female; the passage does not say where the measured birds came from. No figure of length is shown.",
+  "The book’s line of measures names its unit once, after the length; the page says “in inches” of the whole line, as the other pages of this book do.",
+  "Jerdon and Blyth, whom the book cites, are called “another writer” or “other writers” on the page: the kept passages give their names and no dates.",
+  "Length of the page: 58 statements and about 1,550 words on the face. The map’s box lists four entries named in the book and not drawn, and the line under the map has to name three lands filled whole for a part, the two sources’ different word on Sri Lanka, two regions left unfilled and six of the book’s places without a fill of their own.",
+  "Weight: Wikidata’s 49 gram, with the role “adult weight”, from the Handbook of the Birds of India and Pakistan; the article has no weight. It is the one row of the lead’s ruler.",
+  "Wingspan: none in the article, the item or the kept passages (the book measures the folded wing); the card’s 31 cm is not shown. A note in the sources says so.",
+  "Clutch and days on the eggs: the article’s figures stand (its sentence calls the clutch the normal one; the name over the figure carries “normally”). Wikidata’s 3.9 is a mean by its look and its 12 days rest on a link-only work; neither is shown.",
+  "Breeding months: the article’s span for the whole range (the third month of the year to the ninth, earlier in the south of India) and the book’s July and August for the north of Sri Lanka do not contradict each other, but the book’s months stand against the article’s winter visitor. Both are shown in Nesting, each as its source’s.",
+  "Where it nests: the article has tree holes and man-made cavities; the book has tree holes in Sri Lanka and northern India and, from Jerdon, buildings, pagodas and houses in Madras, while others told Hume that it prefers trees. The page keeps each hedge.",
+  "Egg size: the book’s kept passage (size9) starts mid-sentence and does not say what was measured; it is under candidates and not on the page. The article gives no egg size.",
+  "Taxonomy: the article’s sentence on the move to Sturnia says the genera were to be made “monotypic”, which reads like a slip for another word, since five starlings went into one genus; the page says only that the birds were moved in the reorganization. The 1880 book already heads its account with Sturnia pagodarum; the page tells the heading and draws no conclusion from it.",
+  "“Coleoptera”: the page says beetles and gives the book’s word in brackets; that the word means beetles is the writer’s knowledge, as on the Black Drongo’s page.",
+  "“The Acridotheres”: the book’s word for the birds this one is said to join about cattle in India; the passage does not say what they are, so the page quotes the word. The article says it sometimes feeds beside grazing cattle and mixes with other mynas.",
+  "Thevetia peruviana: the article gives only the scientific name; the page calls it a plant, which its having fruits carries.",
+  "The article sets its sentence on the call under distribution and habitat; the page tells it in Behaviour.",
+  "S3: no sentence of the article speaks of a status, so status_read is empty and the status tile has no second line.",
+  "Conservation is thin: the status, and one line of the book on people caging the bird and catching it for sale in Calcutta. No source in hand names a threat or says whether numbers rise or fall; a note in the sources says so, and says that the book does not call the caging a threat.",
+  "Food pictures: both pairs were read before (a beetle under “insects” as a stand-in, grain under “seeds” as fitting), so the page wants no picture read. Fruit, which the article names first, has no picture that was read against the article’s singular word, and is said in a line."
+ ]
+}

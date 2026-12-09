@@ -1,0 +1,855 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Augastes scutatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the subspecies scutatus, a male’s forehead and throat are a shiny golden green and his belly is deep blue.",
+   "key_sha256": "d4f9a8678b359837c237902dfac75b3f01d8eee9831622b5ac9ab76c2c0d12cc",
+   "note": "The grounds say males of the […]. The nominate is A. s. scutatus.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male of scutatus has a purplish-blue “ruff” on each side of his neck.",
+   "key_sha256": "4caf97cfc91d30a8dde7582246597b6f261b73677376e188387247b98d817a33",
+   "note": "\"The sides of […]'\" comes within the description of males of the […], so it is carried for a male of scutatus.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between his green throat and his blue belly, a band of creamy white to pink crosses the chest.",
+   "key_sha256": "9d03612216a91566e5b36754dc06e06c2de6fddaf36567ae6c2f8c5c08a792e3",
+   "note": "The grounds say \"between them is […]\", between the green throat and the deep blue belly.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Apart from the forehead, his upper side is bronze-green, and so is his tail.",
+   "key_sha256": "cc67339282f3093104d36d3f682ad689c4b00184269941169284e8ebed876acd",
+   "note": "The grounds say \"the rest of […]\", the forehead being golden green.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His green throat has a black edge.",
+   "key_sha256": "5906f64ec385826ce1b9678059af20edc88e8d8c108740cb46362e99d5c16ef4",
+   "note": "The grounds say \"The throat is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s green throat has no black edge. Gray and blue-green mottle her blue belly, and the outer feathers of her tail are tipped gray.",
+   "key_sha256": "881f9983ee84885a6cbed2f3a8ab920573d029e12dcf95c835dab201e43f69f5",
+   "note": "The grounds say the female \"lacks […]\", has a blue belly \"mottled with gray […] her outer tail feathers […]\".",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length: 8.1–9.9 cm",
+   "key_sha256": "c66fdaa79257970856ec6a6feea20d592ad3af3d8fbd9c920c781ef8155a19fa",
+   "note": "The grounds say \"males are 8.1 […] ... long\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length: 8–9.7 cm",
+   "key_sha256": "4062f2fd5d2c9e50561aa40c7dfbedafddc1350ef491c9b7e8a6b1d6b96ce6e8",
+   "note": "The grounds say \"Females are 8 […] ... long\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 3–4 g",
+   "key_sha256": "def0620096a43ba1e593b5c4e52e1dd46d2a4c3ddddbb280791b1898cb6675bd",
+   "note": "The grounds say males \"weigh 3 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 2.7–3.8 g",
+   "key_sha256": "6a22bc2ad26912495a90045fa797022321a2cdd9f2375eaf44d61608784b0344",
+   "note": "The grounds say females \"weigh 2.7 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are longer and heavier than females. Their wings and tails are longer too.",
+   "key_sha256": "539b05a90950220e6459b90af220e5db389019a50caebb52d5c105557f9dcc43",
+   "note": "The ground says males are 'longer overall and […]' and 'also have longer […]'; the line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "size1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is short in both sexes, and longer in the male.",
+   "key_sha256": "ce23f74cb3e96269f00acead487088bef8cf4855d3106b1e9ca34b4a3500d5b0",
+   "note": "This matches 'Both sexes have […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the subspecies ilseae the ruffs are dark violet and the belly violet-blue; the tail is bluish green underneath.",
+   "key_sha256": "e9f0d561087c93d848c9f234e17cd9f3b7a29b554c6526a804aa368a5c414cba",
+   "note": "This matches 'dark violet ruffs […].'",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies soaresi is the largest. In its feathers it differs from scutatus in one thing only: on the head, a line of blue runs between the violet part and the green.",
+   "key_sha256": "f4c19eb2bd55e5af9211530739743412bb877184af0a0b96870e1c70c90b998a",
+   "note": "The ground says soaresi 'is the […]' and 'differs from the […]'. The nominate is scutatus, so 'in one thing only' carries 'only by'.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies scutatus typically lives in dry, rocky places where the plants are low. Such places are called campos rupestres.",
+   "key_sha256": "583516ac7f3998b312b290339c0c9d7f34f34fe3da68746bff0f4ead2dfdc61a",
+   "note": "'It typically inhabits […])' follows the sentence on the nominate subspecies, so it speaks of scutatus, and 'typically' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives between roughly 1,000 and 2,000 m above the sea.",
+   "key_sha256": "e9575247f38f3462da7ce346a227aba0fb3885ab17813e287ee30cd73967a782",
+   "note": "The ground gives 'about 1,000 to […]' for the nominate subspecies; 'roughly' keeps the hedge. The line is true if it stands under scutatus, since read alone 'It' could seem to mean the whole species.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gallery forest and bushy places are the usual home of the subspecies ilseae.",
+   "key_sha256": "e1f5e4e2c577451ec5b97bb916580d1dff1e3b06716c289c293df2796d44cd23",
+   "note": "'It is usually […]' follows the ilseae sentence; 'usual home' keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives between roughly 900 and 1,200 m above the sea.",
+   "key_sha256": "fb3ac110ec8a2aa702a9a75eb12ea120390ca7e0b68cd276d0bac12aaf4d2202",
+   "note": "The ground gives ilseae 'elevations between about […]'; 'roughly' keeps 'about'. The line is true if it stands under ilseae.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies soaresi lives in ravines in mountain forest, at roughly 1,000 to 1,600 m.",
+   "key_sha256": "c1bd23c18caf415231933d2e56351be935a01add2fe9157ba57069cfdca03a3e",
+   "note": "The ground says it 'inhabits ravines […]', following the soaresi sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drinks nectar from many kinds of flowering plants. Cacti are among them, and bromeliads that grow on the ground.",
+   "key_sha256": "a51709471c23248610a5e0a0ca380a3620f50d4956c8d8928763618f7373ddd6",
+   "note": "The ground says it takes 'nectar from a […]'. 'Among them' keeps 'including', and leaving out the foraging height is no fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it feeds it is usually 2 to 3 m above the ground.",
+   "key_sha256": "aa9eae3dd60b806d08f77b607cb55f52f6f46a5daf5e86af282b7d3287e109b0",
+   "note": "\"typically forages 2 […] above ground\". 'Usually' keeps the hedge, and the span and unit match.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats small insects too. It flies out from a perch to catch one, and then goes back to the perch.",
+   "key_sha256": "5ff3050f554de4d6799a75d901a84972774cd6544f5b6a8b50606e818a371f94",
+   "note": "\"takes small insects […]\". Leaving out the gleaning is no fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it also picks them up while it stays perched.",
+   "key_sha256": "cb9761a3af6596403ff23bd5d1c97d1f2729dfd942fe4ef73064856fdab5df4e",
+   "note": "\"sometimes gleans them […]\". 'Sometimes' is kept, and 'picks them up' is a plain word for gleans.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "98af7710aa20a0296c5e67acfcd825883a0ab36f93a48500a3357a29702c9e9f",
+   "note": "\"The clutch size […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: 15–16 days",
+   "key_sha256": "3dc6ba93fcbef212ceba9702036cd1de1ce2ae676a347d097e236bf1bd05abca",
+   "note": "\"Incubation ... lasts 15 to […]\". 'Sitting on the eggs' names incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: 19–25 days",
+   "key_sha256": "c0cccc5c142b2fea0c8c538fb457357d17be52bad1b0a9991fb8d08d02f9dcac",
+   "note": "\"fledging 19 to […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, and the female alone sits on them.",
+   "key_sha256": "1fb5e3462f6d737c7625dfea87be1f775e52337baa82e2357cea33f4829aaffb",
+   "note": "\"two white eggs\" and \"Incubation, by the […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems to nest in any month of the year.",
+   "key_sha256": "2696e71d91b2ba1e60c24bed1713918f43f2b2f2546ab28360463f89dd7d6418",
+   "note": "\"appears to nest […]\". The hedge 'appears' is kept as 'seems'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a little cup. It is made of Compositae seeds, the “wool” of cacti and other fibers.",
+   "key_sha256": "2935f3dcf162c8bcd29f7a1fa2ebe0e0456ea742330d4f39d77c5fe300f1a238",
+   "note": "\"a small cup […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically it is set where branches fork upright, between 0.6 and 2 m off the ground.",
+   "key_sha256": "88c3fe28b389bf0850d3039e6e34e869be0645cadc8631f1f136804fbbe6f1e3",
+   "note": "\"typically placed in […] ... above the ground\". The hedge and the span are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the males sing. A male usually has two or three perches in his territory to sing from.",
+   "key_sha256": "931cbad0ce15807c6f38238d13159f6dd70efef35e599b59a540270cd6ac7642",
+   "note": "Grounds: \"Only males sing […].\" The line keeps the \"only\" and the \"usually\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song is made up of notes that are high and dry.",
+   "key_sha256": "ecc1de1f5b5aafa74515c33f94046308e23be356fde7ce9b07f64090f5b7ef3d",
+   "note": "Grounds: \"series of high […]\". The line only leaves out the note names.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males defend the places where they feed, above all where flowering plants grow in groups.",
+   "key_sha256": "ee8d83d0c7be23faffe820213c9270025908324a10bd3b41504ab943b1a64e4b",
+   "note": "Grounds: \"Males defend feeding […]\". \"Above all\" fairly renders \"especially\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females do no defending. They tend to feed where the flowers are more thinly spread.",
+   "key_sha256": "bb2ba4f520f0036af6188c99ac0090dc1c7023102c7135aeacdfc36cd106dedc",
+   "note": "Grounds: \"females tend to […]\". The line keeps the hedge \"tend to\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When something threatens them, males and females alike give calls of various kinds.",
+   "key_sha256": "8579a178ff3790c3f67949352706f28694c41419ea0158cb483cb36e0e8b224b",
+   "note": "Grounds: \"Both sexes make […].\"",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is sedentary: it stays where it lives.",
+   "key_sha256": "ab719363d807cb6ee9827cf634f0a0b9aff47fdae9ee674674d5a47452345a3c",
+   "note": "Grounds: \"The hyacinth visorbearer […].\" The gloss \"it stays where it lives\" adds nothing.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Minas Gerais is filled whole, though other sentences place the subspecies in the state’s central, eastern and south-central parts. Brazil is filled in this one state only, not whole.",
+   "key_sha256": "45d8b6d5709156b0497d51dc61804d103199314d243ec573e1fe2fe1dc5ca476",
+   "note": "Grounds: \"found only in […]\"; the nominate is in \"central and eastern parts\" and soaresi in \"south-central […]\". The legend shows Lives: Minas Gerais, so Brazil is filled in that state only.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Brazil and in no other country. There, the state of Minas Gerais is its only home.",
+   "key_sha256": "dade202b04d3fcf687648846e7eaabdd94e3ef7f413ee964a8879030624bf1fb",
+   "note": "Grounds: \"endemic to Brazil\" and \"found only in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies scutatus lives in the middle and the east of the state. The subspecies ilseae has much the same range.",
+   "key_sha256": "2227fa1a4e9e721c3baf12e1bc182eb76523e8b1b9bd1523669170c4fb3c9465",
+   "note": "Grounds: the nominate is \"in the central […]\", and ilseae \"has essentially […]\". The line leaves out the elevations, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies soaresi lives nowhere but the south-centre of Minas Gerais, in the upper part of the Piracicaba River’s basin.",
+   "key_sha256": "281b0baf97050ac759d768215d2d7cd32455e5ce49909a22aad4f7ab33e4a3a7",
+   "note": "Grounds: \"limited to the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN first judged the bird Threatened. It changed that to Near Threatened in 2004 and to Least Concern in 2018.",
+   "key_sha256": "d8427ff658a09004751568f5153ec1cde44c3af5fde6a29470235e2096bafe3a",
+   "note": "The line matches \"originally assessed ... as Threatened; in […]\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows how many of these birds there are, but their number is believed to be steady.",
+   "key_sha256": "d12ef2838812d54c2c52ad19b65cf54e674dd5d6b0775f5d98414fa0388ec813",
+   "note": "The line matches \"population size is […]\", and the hedge \"believed\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The land it lives on is mostly no good for farming. So mining seems to be the only threat it may face soon.",
+   "key_sha256": "00a82ac580946a8937e7baced990350566f616ac1c46ff15fbd4607540563789",
+   "note": "\"mostly unsuited to agriculture\" and \"mining appears to […]\" are carried by \"mostly no good\", \"seems\", \"may face soon\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is a restricted one.",
+   "key_sha256": "39e33b3785abfde06c2803506c63645e9508087e1502c34f6988f9b7c3562b94",
+   "note": "The line matches \"It has a […]\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several protected areas have it, and in places it is common.",
+   "key_sha256": "e50caf982eb9215b976d6da2d4deb7a37b325205942fc0d507ccc6ecfd5503e5",
+   "note": "\"locally common\" and […]\" are rendered faithfully.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spider web holds bits of leaf and moss on the outside of its nest.",
+   "key_sha256": "6443ab8c7093adaf33d6b65716f205b4c0890c2cbbed67d2a6b40db2ae134358",
+   "note": "The line matches \"leaf and moss […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inside, the nest is lined with something softer.",
+   "key_sha256": "6f1041bb0b6d77f8638d2c4d35f5f46eac305aca11b4827aebac13f9fd054a79",
+   "note": "The line matches \"is lined with […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Written down, some notes of its song read “tjic”, “whi” and “zuzu”.",
+   "key_sha256": "18b4205c65f18e7b720f2443c74e002ef0db417b3741330ca4395cdaaebe46df",
+   "note": "The song is a […]\". The line's \"some notes\" respects the \"other notes\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Augastes scutatus. It is a hummingbird, of the family Trochilidae.",
+   "key_sha256": "42d02505618d815e54b07ca7333fb687b0b81246c7fa49e2dae02cff373bd543",
+   "note": "The line matches \"(Augastes scutatus) is […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Just two birds make up its genus: this one and the hooded visorbearer.",
+   "key_sha256": "d2dfa31648ae65f69a264c376ba655d8f717227c5828d7372b4bd00fdcbaab85",
+   "note": "The line matches \"shares its genus […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its subspecies: 3 subspecies",
+   "key_sha256": "12e955dc60bd03a84396591005a82773b6d22708c76fe66517dbb89bad97f04e",
+   "note": "\"It has three subspecies\" carries the figure 3 subspecies exactly.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The three are named scutatus, ilseae and soaresi.",
+   "key_sha256": "6a80d26bff1aedf2231ae5eb03bd550d72b7024ce530eafb28aa932f49c81d13",
+   "note": "The sentence names \"A. s. scutatus […]\"; the line gives these names without the genus and species.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They are very similar. The species might better be treated as monotypic, the article says: as a bird with no subspecies at all.",
+   "key_sha256": "72ac5bd7a74fe44a013acf3c27c67e91197fcc1ab6a7eaa31117a24fc6f95277",
+   "note": "\"very similar and […]'\": the hedge \"might\" is kept, and \"a bird with no subspecies at all\" only explains what monotypic means.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Hyacinth visorbearer”, the revision of 15 November 2026: nothing in the article gives one; it says only that males have longer wings than females. Wikidata, item Q1039427, as it stood on 21 August 2026: no wingspan.",
+   "key_sha256": "b31b5d66500ffaae2a83819cd470c3773fd45650135a0eb56f31984f093e2540",
+   "note": "No sentence, list or box of the article gives a wingspan; it says only \"males also have […]\". The Wikidata statements include no P2050 wingspan."
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”; those the bird takes are small.",
+   "key_sha256": "fd5486a99b0639fa3f2dad8ce21e00ef6dfb56d0b612b0d454cd02636ac7a5f2",
+   "note": "\"It also takes […]\" carries \"small\". The picture is a scarab beetle, judged a stand-in for the word, which is what the line says.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for a sentence of Wikipedia’s that names the state of Minas Gerais. The state is filled whole, though the lines below place the subspecies in its middle, its east and its south-centre. Brazil is filled in this one part only: the bird is found in no other state.",
+   "key_sha256": "5b16dd1bd004b687d80166bc6066afc68f2affcb5f51c2006381082bb458fa2e",
+   "note": "\"found only in […]\" carries both the fill of the whole state and \"no other state\". The subspecies sentences carry \"central and eastern parts\" and \"south-central Minas Gerais\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Minas Gerais” is filled and listed under “Lives”, for these words of Wikipedia’s: “Minas Gerais”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a01b14fc677ff36ee792be1c4185474de9b5fd7204af61b5a80f6cf2b1bd3ab2",
+   "note": "\"found only in […]\" names the state as the bird's place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shiny green, deep blue",
+   "key_sha256": "6c74a5089358d6358245df2608facc74e620694b7819c7fe9223dfc8c20f9f39",
+   "note": "The lines under the title rest on \"shiny golden green […] green throat and \"the belly […]\". The title claims nothing more than these words.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1918aa0889a8229062e526c42622e5af7ee6d220443b8d5b08189d011cd7ba20",
+   "note": "The part holds lengths, weights and plumage taken from the Description sentences, which is what \"Size and look\" says.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "72f6ea49a5e5a2f8abfe7683013dacdd6154b6c31da1222c49ea4ab1868e08fb",
+   "note": "What stands under the label is Wikidata's statement \"litter size: 2\", with its named source.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The label only introduces what the card prints, and the card prints \"nest: none\". It claims nothing beyond that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Augastes scutatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names and its kin",
+   "key_sha256": "2c03d00f42818c736878f0e6ce4b7fc723d7733650243b93ec7ee6d7c67bda99",
+   "note": "Under the title stand the scientific name, the family Trochilidae, the genus shared with \"only one […]\", and the three subspecies that \"might be better […]\". \"Names and kin\" fits these and claims no more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  }
+ ]
+}

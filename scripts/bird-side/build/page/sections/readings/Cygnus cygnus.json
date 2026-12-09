@@ -1,0 +1,1654 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This swan is named for the sound it makes. An 1899 book knows it as the Whooper Swan and as the Whistling Swan, and says both names come from its peculiar note.",
+   "key_sha256": "14a95e542e1e0deadc52f7468b6371205db4163fcafd691f3d44e5f9a6372dcc",
+   "note": "Saunders 1899 heads the species 'THE WHOOPER SWAN' and says it 'is also called the Whistling Swan, both names referring to the peculiarity of its note'. The source kind and year match.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1899 writes the call down, and says that in flight it often keeps time with the beat of the wings:",
+   "key_sha256": "86e947e14fcffc6d1b0da1eed8483fb210d8dc8532de3271dbe1020ee9001baf",
+   "note": "The 1899 book writes the call as 'whoop, whoop-whoop, whoop' and says that 'when uttered during flight, [it] often forms a rhythmical accompaniment to the strokes of the pinions'. The line keeps the 'often'.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whoopers are very noisy. Their strident calls come three or four together, and are similar to the call of the trumpeter swan, this swan’s counterpart in North America.",
+   "key_sha256": "3f0310a4c378e5e8f6dccdb118c4ff26e31b6790aac5db6b1d0821dc2ea11f9e",
+   "note": "The grounds say 'They are very […]', the call is 'similar to the […]', and it is 'the […]'. The line leaves out the Bewick's swan comparison, which is allowed.",
+   "rests_on": [
+    "wp:Communication/p2/s1",
+    "wp:Description/p1/s8",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 140–165 cm",
+   "key_sha256": "5aa6c30dbca52d211512f9edd8988c06f17a4d0fc6481027f219705b48205a07",
+   "note": "The sentence gives 'a length of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 205–275 cm",
+   "key_sha256": "bfa994431715d8d5985a2e522bb78eb66447b26ad4c1b705c4b0326ca328b8ba",
+   "note": "The sentence gives 'a wingspan of […]', and the figure is named as the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: usually 7.4–14.0 kg",
+   "key_sha256": "f214be04c8f623323657d8869c24793277e5e7bcea019a0af02ac2833e047500",
+   "note": "The sentence says 'The weight is […]'. 'Usually' keeps that hedge.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, on average: 9.8–11.4 kg",
+   "key_sha256": "fbcec3d53a97c747fada3326059972a209c4e37541042be079c031305891014c",
+   "note": "The sentence gives 'an average of […] … for males'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, on average: 8.2–9.2 kg",
+   "key_sha256": "4f2f8547bc5137310fc03293dd12d031fc26770331bb4106c72b9df7ab77ee91",
+   "note": "The sentence gives '8.2–9.2 kg … for females' as the average.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "w-rec",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The verified record: 15.5 kg",
+   "key_sha256": "2b825fb11d1a27e73d52103736d05e16efd46faf05528b969c1e14e62ec892a2",
+   "note": "The sentence says 'The verified record […]' and that this was for a wintering […]. The line leaves out the bird it was, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown whooper is pure white, and its bill always has more yellow on it than black. Birds up to about one year old are greyish brown or pale grey instead, and their bills are pink where a grown bird’s is yellow.",
+   "key_sha256": "6675921cd7d5d934eecac1983c02f3a51b4f213bb40a2333a089a7d6c6cf7ed7",
+   "note": "The grounds give 'The adults are […]' and a bill that 'always shows […]'. The line drops the note that the head and […], which is an omission, not an added claim.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it eats the roots and stems of water weeds, and grass.",
+   "key_sha256": "ddda811bea744efd708b0baf0a1a64694e8f35523d7abcf6476baecba23f4d5b",
+   "note": "The 1899 Saunders book says 'the roots and stems of aquatic weeds, and of grass'. The line renders this plainly and names the right source and year.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whoopers may feed with their heads under water. Where the water holds much tannin or iron, feeding in it often leaves rusty-yellow stains on an adult’s neck and head.",
+   "key_sha256": "c36979222eb71d02611a7720f203b24e693fc4ea7bbbc4cea434477bf266e7db",
+   "note": "'when birds are […]' carries 'may feed with their heads under water'. 'often stained rusty […]' keeps the hedge 'often' and holds it of adults.",
+   "rests_on": [
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–7 eggs",
+   "key_sha256": "c157482936cd8c7cdc07edb9b2e15aaa33da3c86a680a3e32123f8afc150b597",
+   "note": "'will usually lay […]': the number, the span and the hedge 'usually' all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, on average: 35 days",
+   "key_sha256": "179093365d5da3415a6c6b91a372c9583161e4f6ab77e4d4f4395acb0f53e6a9",
+   "note": "'Incubation averages 35 days' matches the name 'on average' and the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is in the water or close to it, among thick cover. Mostly the female builds it, out of the plants growing round about.",
+   "key_sha256": "2bb7e09c490cf9d8f6a175c85c91f42fb1c306bd4fe4baae3c4888af1002157a",
+   "note": "'built in or […]' and 'mostly constructed by […]' are rendered faithfully, with the hedge 'mostly' kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes a large structure of coarse plants, generally set on an island in a lake and hidden among willow or other scrub where there is some.",
+   "key_sha256": "4daa58837c3cab239e39531d77ffa932252a2152ff0f0a3b27f0890f0b84b190",
+   "note": "'a large structure of coarse herbage... generally placed on an island in a lake, concealed in willow- or other scrub where such covert is available' is kept, with the hedges 'generally' and 'where available'. The 1899 source is named correctly.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs; her mate is normally near by, guarding the nest and the territory. In exceptional cases there are 12 eggs.",
+   "key_sha256": "81297c548fea3f329253e831739d393ee12545ff006e62457eca650c75e5a27c",
+   "note": "'The female incubates... the male is […]' and '(exceptionally 12)' match the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the eggs pale yellowish-white and counts up to 7. Sitting, it says, often begins late in May, and it cites a Dr. Palmén: the young grow so slowly that they cannot fly until the end of August, or even later.",
+   "key_sha256": "20637719d8e0b2bdcc9da1f50009bb73d467d36da4b00b3225fd7317f9255a1f",
+   "note": "'up to 7 in number, are pale yellowish-white', 'Incubation often begins in the latter part of May' and the citation of Dr. Palmén ('unable to fly until the end of August, or even later') all match the 1899 book.",
+   "rests_on": [
+    "nest5",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before a flock takes off, the swans signal to each other: they bob their heads, shake their heads and flap their wings. These signals sway whether the flock flies, and which bird leads it.",
+   "key_sha256": "960a8867cceb5e6053b7a2b4b0ec3733e641cadfb85b7b14c3c9ee1b1ce9c662",
+   "note": "'head bobs, head […]' match the line.",
+   "rests_on": [
+    "wp:Communication/p1/s1",
+    "wp:Communication/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "sig-yes",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "The flock followed a signalling swan: 61%",
+   "key_sha256": "766296d7e0c3e867d3294a3cbea1df7350c166ca438afe17b08ac461742b0525",
+   "note": "The sentence gives 61% only for swans that 'signaled […]'. The name 'The flock followed a signalling swan' drops that condition and states the figure of all signalling swans.",
+   "rests_on": [
+    "wp:Communication/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "sig-no",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The flock followed one without signals: 35%",
+   "key_sha256": "df32bd807a814fe6fc1de3a195df7823cb127ef32b467a8d63d58a941ba58fe1",
+   "note": "The ground says 'swans that did […]'. The line gives the same figure for the same thing.",
+   "rests_on": [
+    "wp:Communication/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair stays together for life. The signals may also help two mates keep side by side in flight.",
+   "key_sha256": "15304e69fef5ab6f03b5e69c62120d3896e96f5b5691f45b47e440d891d8b9f1",
+   "note": "'Whooper swans pair […]' and 'this signaling method […]'. The line keeps the 'may' hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Communication/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For all its size it is a powerful flier, and it is counted among the heaviest birds that fly.",
+   "key_sha256": "1c0005e4ea470b6c7b2d54e2098788fff192f09ba961caa986b68b338de34d89",
+   "note": "'despite their size […]' and 'considered to be […]' are rendered faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "fly1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates over long distances, usually 50 to 200 m up but sometimes much higher; its speed can reach 100 km/h.",
+   "key_sha256": "8a5191ca43c8f34f225557af3ba97a968bca7f43609a7516cf5ed77969ca541b",
+   "note": "'long distance migrant, usually flies at […], but sometimes considerably higher'. The line keeps 'usually' and 'sometimes', and 'can reach' matches 'up to'.",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book’s word is “Siberia”; the map fills Russia in Asia whole for it, as the map’s owner ruled on 7 Dec 2026",
+   "key_sha256": "a44fef5f6e6f5ecf541d0b7befd9e3ab5aaeb33312eb122d95cc46d540e0cb04",
+   "note": "The book says 'it can be traced across Siberia to Kamchatka', and the line rightly gives 'Siberia' as its word. The grounds do not show the 7 Dec 2026 ruling itself, but the line presents the whole-area fill as the map owner's ruling, not as something the book says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book speaks of breeding in Norway and of summer in the other three lands; for its “Northern Russia” the map fills Russia in Europe whole, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says",
+   "key_sha256": "2f8262a260d68f3ae7c15d416db34e80dcd4526f446e0bb8de61c2987095c6cc",
+   "note": "The book says 'In Norway it is seldom known to breed…' and 'in Sweden, Finland, and Northern Russia it is found in summer down to lat. 62° N.' The line describes this correctly and marks the whole fill of Russia in Europe as the map's own rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe is filled whole, though the book speaks only of its estuaries and inland waters, visited on migration. Sweden, Finland and Russia in Europe are filled whole though the book finds the bird there down to latitude 62°. The Orkneys, South Greenland, Algeria, Lower Egypt, Palestine and Nepal, which the book names too, are not filled.",
+   "key_sha256": "1a7fcd79eca5845284b4787b74d1fa569f56e9ff53b03a1aa8db0d8537cb693b",
+   "note": "The points about Europe, Sweden, Finland and Russia in Europe match the book and the legend. However, Scotland is filled under 'Winters', and Orkney lies within Scotland, so saying the Orkneys 'are not filled' can be read as wrong. The grounds only say the Orkneys are 'named in the book, not drawn' as a former nesting place.",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "range1",
+    "nest1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the subarctic lands of Eurosiberia, in the taiga zone. Its winter homes lie in eastern Asia and in southern Europe; the flight there can be hundreds of miles long, or even thousands.",
+   "key_sha256": "c447bcf610ef00a3159584996722af2c0deeecedf013207196a06d604f77c3de",
+   "note": "'breed in the […], … in the taiga zone' and 'migrate hundreds or […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whoopers that breed in Iceland spend the winter in Ireland and the United Kingdom.",
+   "key_sha256": "3b05ca3e0350cfab7710816ae688142105d36eadb6550e539b2f7dada3b5df52",
+   "note": "'Icelandic breeders overwinter […]'. The line drops the reserves detail, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it used to nest in the Orkneys not much more than a century before. Now a few pairs breed in the north of Scotland, Orkney above all: no more than five in recent years.",
+   "key_sha256": "803b87c3f528a1871f8dac1ebb7e9124ae1749364b80a1a2fafe2c043a01a1f2",
+   "note": "The 1899 book says 'Not much more than a century ago this fine bird used to nest in the Orkneys'. The article says 'rare breeders in […]'.",
+   "rests_on": [
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book traces it across Siberia to Kamchatka and the Commander Islands, and finds it in Japan, Korea and China during the cold season.",
+   "key_sha256": "c48d592a80f471c388c995e511088ef4acf7172d5aaaf9e2ac66d3cac408b9ca",
+   "note": "Saunders 1899 says it 'can be traced across Siberia to Kamchatka and the Commander Islands' and 'occurs in Japan, Corea and China during the cold season'; the book and year match the grounds.",
+   "rests_on": [
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In severe winters, the same book says, it reaches the lakes of Algeria, Lower Egypt and Palestine.",
+   "key_sha256": "4b7c2bc939cc1cd4c0797bcbbfa034cc5910201fc93dd116c368501fa2b07bc9",
+   "note": "The same book says 'in severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two significant causes of death are lead poisoning and power lines.",
+   "key_sha256": "7b5702382f351e8630f1e43b02e5da99be46f0bcff41f1fd1b1ec43871296c82",
+   "note": "The source says 'Power lines and […]'.",
+   "rests_on": [
+    "wp:Lifespan_and_Mortality/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it lives: usually 10–15 years",
+   "key_sha256": "8af1657e3baff4142fe719ef6f6389399de5ff59a50cc35a138525f918ca3294",
+   "note": "'typically live for […]' carries 'usually 10–15 years'.",
+   "rests_on": [
+    "wp:Lifespan_and_Mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A captive bird lived more than: 25 years",
+   "key_sha256": "adf3d35d396d634f1641c5816f7aa754060d60ffe7b885b490fa4f1b211fc9f2",
+   "note": "'a bird in […]' carries 'more than 25 years'.",
+   "rests_on": [
+    "wp:Lifespan_and_Mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In December 1967 radar picked up some 30 whoopers flying together 8,200 m up, to the west of Scotland. They were bound for Ireland and had set out from Iceland. No bird over Britain has been recorded flying higher.",
+   "key_sha256": "ae45f7faea6b87639f6fc9e0701f5e49e817e64d42ede6c69a0d02e636a69642",
+   "note": "The source says 'a flock of […] ... west of Scotland ... at 8,200 m', which was 'the highest recorded […]'.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study of the weather concluded that the swans were riding a jet-stream wind from the north, blowing at 180 km/h. That shortened their flight over the 1,100 km to about 7 hours. Up there they had to bear a temperature of -48°C.",
+   "key_sha256": "8febc4437a6985bc9186673d3fd18f8faecc1645131effd8d105627af2e54ce5",
+   "note": "The source names 'An analysis of […]) northerly jet stream wind', 'the 1,100 km ... journey to about […]' and 'ambient temperature of […]'.",
+   "rests_on": [
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The legend of the swan song may go back to this bird: it has been suggested that it began with whoopers making musical sounds as they died.",
+   "key_sha256": "61f2d1257af3baf4a85c95ca2713d42a56816c4ef3d2ee2b879ddcb2752a6140",
+   "note": "'have been suggested […]' is kept as a hedge in 'may' and 'it has been suggested'.",
+   "rests_on": [
+    "wp:Influence/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since 1981 it has been Finland’s national bird, and Finland’s 1 euro coin shows it.",
+   "key_sha256": "07ee47e46d7073bd5c7dabfb27055c4f8f9dc491ebb6e0310c54c80dac195fe4",
+   "note": "The source says 'national bird of […]'.",
+   "rests_on": [
+    "wp:Influence/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In their Ornithology of 1676, John Ray and Francis Willughby called this swan the Elk, the Hooper or the wild Swan.",
+   "key_sha256": "4c244cee3a34067dd5a08d85901ed5e39d333d10ab0b6d2ddedb02bfb89c9ace",
+   "note": "The source says 'Willughby and John […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That old name “elk” has nothing to do with the deer of the same name. It comes from an Old Norse word and is related to the Latin for “white”.",
+   "key_sha256": "9db2f5c25f2bc5dccf3870607a50d8da3c8588fece5f6d37b9593d87176b4f67",
+   "note": "The source says 'not related to […]'. The line says only this, in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives its scientific name as Cygnus musicus, and adds that “Wild” is frequently put before the name, to tell this swan from its larger tame relative.",
+   "key_sha256": "ee3418e5f51692a2298ca2c98ddb74b0a99686ce6da3321a6596968dc8919ad5",
+   "note": "The 1899 book (Saunders) gives 'Cýgnus músicus' and says that 'by way of distinguishing it from its larger domesticated congener the prefix Wild is frequently employed'. 'Tame relative' is a fair plainer wording.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average a male is heavier than a female. The record is of a male from Denmark, a wintering bird.",
+   "key_sha256": "dcc89fc1794b42e0ad9263e281dac7e0b282b17b5bb9b211174d3a142d7e006e",
+   "note": "The male average of 9.8 […] is above the female average of 8.2–9.2 kg. The sentence says 'The verified record […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each figure is a share of the time. The larger one was found for swans that signalled in large groups.",
+   "key_sha256": "cf0e458030d9c010c99d5df2af58c9110a426070d682ac7819831b705b195821",
+   "note": "The grounds say 'convince their flock […]' for swans that 'signaled […]', and 'a following 35 […]' for swans that did […].",
+   "rests_on": [
+    "wp:Communication/p1/s3",
+    "wp:Communication/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “used to nest in the Orkneys”, and the map does not draw it: told as a thing of the past (“used to nest”), and no area of the map’s set has that name.",
+   "key_sha256": "a862e3cfbf37d7d1d8cd41a6e5c5bcadb7f98080eb966d7e765a58313bd567bc",
+   "note": "The book says 'Not much more than a century ago this fine bird used to nest in the Orkneys', so it is told as past. The map's set is not among the grounds, so I could not check the claim that no area has that name.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “wanders to South Greenland, where it used to nest up to Godthaab, 64° N., until exterminated by the natives”, and the map does not draw it: the book has the bird only wander there now and then, as a straggler, and tells its nesting there as a thing of the past.",
+   "key_sha256": "9d9b0c571a91bdd08de8587c5c3b624e50dc1ceb92bdd12719f29bfedd1d8d5d",
+   "note": "The book says 'it occasionally wanders to South Greenland, where it used to nest up to Godthaab … until exterminated'. That is an occasional visit now and nesting only in the past.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “to Kamchatka and the Commander Islands”, and the map does not draw it: the names after “to” are the far ends of the stretch across Siberia, not places of their own.",
+   "key_sha256": "553a845adf82368ca7f159be1aaf022e4c8ba1eaa3f923e1b316e1e44535f2bc",
+   "note": "The book says 'it can be traced across Siberia to Kamchatka and the Commander Islands', which reads as the bird being found as far as and in those places. Calling them 'not places of their own' is not clearly carried by the words.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as the Mediterranean, Black and Caspian Seas”, and the map does not draw it: a limit (“as far south as”), and the three names are seas, not lands.",
+   "key_sha256": "2e8e1ba58a31e65637196b59306c3e6a4055c8988bf6e25622b452dd07dfd447",
+   "note": "The words 'as far south as the Mediterranean, Black and Caspian Seas' are a limit, and the three names are seas.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “in severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine”, and the map does not draw it: the book has the bird reach these lakes only in severe winters; and by a ruling of the map’s owner (7 Dec 2026) a far land that only an old book names is not filled, and the book’s words stay as a line under the map.",
+   "key_sha256": "51dcfdd36f5c33327b6eab779403aa23bee9ccaa5b4981663def5bc22a7d6c46",
+   "note": "'In severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine' carries the first reason. The ruling of 7 Dec 2026 cited by the line is not among the grounds or the rulings I was given.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “it has once been obtained in Nepal”, and the map does not draw it: one bird, got there once: a straggler.",
+   "key_sha256": "ba990daa01abb14127e790d84071385801c51c1ecf2a455bb13077615fbc2a22",
+   "note": "'It has once been obtained in Nepal' supports a single occasion and a straggler. 'One bird' adds a count that the words do not state outright.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "false",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Southern Europe, filled whole, as a winter land. Some lands are filled whole though the book says less: of Europe it names the estuaries and inland waters, of Ireland the coasts, and in Norway, drawn as its main part, the bird seldom breeds below the Arctic circle. By rulings of the map’s owner, Russia in Europe stands for the book’s “Northern Russia” and Russia in Asia for its “Siberia”; and Algeria, Lower Egypt and Palestine are left unfilled, because a far land that only an old book names is not filled. Of eastern Asia and of Eurosiberia, named in the first line below, the map fills only lands the book names. Scotland is shown as a winter land only: its few breeding pairs are not marked. Orkney and the Commander Islands have no fill of their own.",
+   "key_sha256": "e68e32f14e6d4b03b99cc67e63569a1ac5fc7be9c1c9e291221c78e3d5552637",
+   "note": "The grounds show no ruling or reason that 'a far land that only an old book names is not filled'. The map leaves Algeria, Lower Egypt and Palestine as 'in severe winters' places only. That reason also clashes with Japan, Korea and China being filled from the book alone. The rest of the note matches the grounds.",
+   "rests_on": [
+    "habitat1",
+    "nest3",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "nest1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "range2",
+    "habitat1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest whooper on record was that captive bird.",
+   "key_sha256": "59661c6987a4002b3603b7c57c9f85d4559a61377a6376587f4b0b2f6e01ac47",
+   "note": "'the maximum recorded […]' carries 'the oldest whooper on record was that captive bird'.",
+   "rests_on": [
+    "wp:Lifespan_and_Mortality/p1/s1",
+    "wp:Lifespan_and_Mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “On migration it visits the estuaries and inland waters of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "11a3f86780f595eb652df9c9118078623f77788b86a9b44b0e73ed4221d1109e",
+   "note": "'On migration it visits the estuaries and inland waters of Europe' says the bird is found in Europe, which fits 'Lives'. The book means only the estuaries and inland waters, a part of the area, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “generally distributed during the breeding-season in Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7514b3e6b061b576db0e892c422d2e50c901183cf4104bfd15bf60c4c4460b74",
+   "note": "'generally distributed during the breeding-season in Iceland' names Iceland as a place where it breeds.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Norway it is seldom known to breed below the Arctic circle, but in Sweden, Finland, and Northern Russia it is found in summer”. The legend’s word rests on: the book speaks of breeding in Norway and of summer in the other three lands; for its “Northern Russia” the map fills Russia in Europe whole, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "223660beda735a59ba5035657067b320972ee855a71dda0b7130377095529085",
+   "note": "'In Norway it is seldom known to breed below the Arctic circle' implies breeding in Norway, mainly above the circle. That is a part of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Norway it is seldom known to breed below the Arctic circle, but in Sweden, Finland, and Northern Russia it is found in summer”. The legend’s word rests on: the book speaks of breeding in Norway and of summer in the other three lands; for its “Northern Russia” the map fills Russia in Europe whole, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9332b6ea3ddce8e4bbf1a937cebe05d741041f0d9075b058ee942b4de44cf12b",
+   "note": "Of Sweden the book says only 'it is found in summer down to lat. 62° N.', not that it nests there. The contrast with Norway's breeding suggests breeding but does not state it, so 'Breeds' is not clearly carried.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Finland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Norway it is seldom known to breed below the Arctic circle, but in Sweden, Finland, and Northern Russia it is found in summer”. The legend’s word rests on: the book speaks of breeding in Norway and of summer in the other three lands; for its “Northern Russia” the map fills Russia in Europe whole, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a3d40402d03667bc30918b6c5404f62d79621d10c7e2925b742112a798333f4a",
+   "note": "Of Finland the book says only 'it is found in summer', not that it nests there. 'Breeds' is implied by the contrast with Norway but not stated.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Norway it is seldom known to breed below the Arctic circle, but in Sweden, Finland, and Northern Russia it is found in summer”. The legend’s word rests on: the book speaks of breeding in Norway and of summer in the other three lands; for its “Northern Russia” the map fills Russia in Europe whole, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4ac1029306e6644bd40918424cf1f94ba62852457b7d17eadef5fea50d9f732c",
+   "note": "The ruling of 7 Dec 2026 covers 'Northern Russia' standing for Russia in Europe. But the book says only 'it is found in summer' there, not that it nests, so 'Breeds' is not clearly carried.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “up to 67°, at which Dr. Theel found it on the Yenesei, it can be traced across Siberia”. The legend’s word rests on: the book’s word is “Siberia”; the map fills Russia in Asia whole for it, as the map’s owner ruled on 7 Dec 2026. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0799baf007be5a862ed4d412ffcf887478fbf576013424e26e63eafec4769018",
+   "note": "'it can be traced across Siberia' says the bird is found there, which fits 'Lives'. Russia in Asia stands for Siberia by the owner's ruling of 7 Dec 2026.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “it is only a migrant or winter-visitor to the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "72e927c591b4221b7611fbda4ed1c70443f65bc1640ff3e992b6d3a8737f54c9",
+   "note": "'only a migrant or winter-visitor to the British Islands' names the British Islands, which hold England, as a place it visits in winter.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “it is only a migrant or winter-visitor to the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5a4d2bcab4b2872376a01ee52447b07ae722f5bfcc3b30413fbdd26084c784f3",
+   "note": "The book says only \"winter-visitor to the British Islands\". That is a group of islands holding several areas, not a name of Wales or an older name of the same land.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “it is only a migrant or winter-visitor to the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3f156c1d7da8325558218dead0fe0681858f9421fcfcb362b8fc6cdb1e51a15d",
+   "note": "\"British Islands\" does not name Scotland. The only Scottish place named, \"the Orkneys\", is given as a former nesting place, not a winter one.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “On the coasts of Ireland the Whooper is an irregular winter-visitor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5bd646695fc0a6bc7475bb485add36747779fe64d0eaaa88792eccfb07442f17",
+   "note": "\"On the coasts of Ireland the Whooper is an irregular winter-visitor\" names Ireland and says the bird winters there. The book means only the coasts, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “On the coasts of Ireland the Whooper is an irregular winter-visitor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8201b8d7a3b140868ecf9e10fae438afc004b2135035b216e7c6669da6d9d224",
+   "note": "The book's \"Ireland\" (1899) means the whole island, which holds Northern Ireland, but it does not name Northern Ireland. No ruling is named in this item for a book's name that covers two areas.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “occurs in Japan, Corea and China during the cold season”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "111a1304aac508c6cd4923b9961e50f6959864d754c61e984bc82c6f4942092d",
+   "note": "\"occurs in Japan ... during the cold season\" names Japan and says the bird is there in winter.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Korea” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “occurs in Japan, Corea and China during the cold season”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f0302689f8351b7851dc1eeef54f1a333c46d7a8f478e40ec00373c69ce6124b",
+   "note": "\"Corea\" is an older spelling of Korea and the bird \"occurs ... during the cold season\". I took the 6 Dec 2026 ruling (Korea counts as both areas) to apply, though the item does not name it and it is written for Wikipedia's sentences, not a book's.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Korea” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “occurs in Japan, Corea and China during the cold season”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "41edf8da4052f5409e9b563810fe9265b6b18a2f86bb6b07b9b337d09ff164ac",
+   "note": "\"Corea\" is an older spelling of Korea, covering South Korea as well, and the bird is there \"during the cold season\". As in map-14, I applied the 6 Dec 2026 ruling by analogy.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-16",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “occurs in Japan, Corea and China during the cold season”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e36b2f48fe38664b481f0123dcd2c86340612cd4b0f761971e9a72e963b625c8",
+   "note": "\"occurs in ... China during the cold season\" names China and says the bird winters there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-17",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f69121693dd75ff9323613b24742c1fb8cd013981c3640801773e41d53ba4643",
+   "note": "\"their wintering sites […]\" names southern Europe as a place where the bird winters. The word \"can\" hedges the distance flown, not the place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whooping call",
+   "key_sha256": "e33a9f55d12bf098c2baba44f49ad9cb537fb6b1943f8c906f986fc7c4e1105f",
+   "note": "The part says the bird is named for its note and quotes \"a loud and trumpet-like whoop, whoop-whoop, whoop\". So \"The whooping call\" claims nothing beyond its grounds.",
+   "rests_on": [
+    "H:s",
+    "voice1",
+    "voice2",
+    "voice2",
+    "wp:Communication/p2/s1",
+    "wp:Description/p1/s8",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book, of a male:",
+   "key_sha256": "55dd85183a34bba6abf3cc2af8910340125df340fb19feb59fca12e7278fb31a",
+   "note": "The grounds cite Howard Saunders, An Illustrated Manual of British Birds, 1899, which gives the 'Whole length of a male 60 in.' So 'An 1899 book, of a male' fits the source kind, the year and the sex.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3917d6da1ce5c4071a0cb332d538272ec7c67e288687c770efbaa7f7a9001a41",
+   "note": "Under the title stand the length, wingspan, weights and record mass, and the description of adult and juvenile plumage and bill. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "0fe8b04dd6b627af25da70815b2560dd827722101a7061f272d4bd356a679fb0",
+   "note": "Under the title stand the IUCN status (Least Concern), the causes of death (power lines, lead poisoning) and the typical and maximum recorded ages. 'Conservation and life span' covers these and claims nothing more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Lifespan_and_Mortality/p1/s3",
+    "wp:Lifespan_and_Mortality/p1/s1",
+    "wp:Lifespan_and_Mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "sig-yes",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "The flock followed swans signalling in large groups: 61%",
+   "key_sha256": "8b0b822cb828986484422a2d5cc78d2a37c37f177a34fb02333b8830941d8d63",
+   "note": "The source says swans signalling in large groups convinced 'their flock to […]', which matches the figure and its name.",
+   "rests_on": [
+    "wp:Communication/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map8w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book’s words for the last of the three are “Northern Russia”; the map fills Russia in Europe whole for them, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says",
+   "key_sha256": "23685516361fb1a5e5d300ee83bb7d60634883e2f6457b08d830c966a8c91c80",
+   "note": "The book's words are 'in Sweden, Finland, and Northern Russia it is found in summer', so 'Northern Russia' is the last of the three. The line marks the whole-area fill as the map's own rule, not the book's; the ruling date cannot be checked from the grounds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book speaks only of its estuaries and inland waters, visited on migration. Sweden, Finland and Russia in Europe are filled whole though the book finds the bird there down to latitude 62°. South Greenland, Algeria, Lower Egypt, Palestine and Nepal, which the book names too, are not filled, and the Orkneys, its old nesting place, have no fill of their own.",
+   "key_sha256": "03992d1d025f91b29160eca90017ab7832d616b12e7f30cb27665ddfca444a5f",
+   "note": "The book gives 'estuaries and inland waters of Europe' on migration and 'found in summer down to lat. 62° N.' for Sweden, Finland and Northern Russia. The map lists South Greenland, Algeria, Lower Egypt, Palestine, Nepal and the Orkneys only as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "range1",
+    "nest1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each figure is a share of the time.",
+   "key_sha256": "03da4b952cd6b92e2df01a989bd95bec3e43e14c698378be84ff349845d0c6ea",
+   "note": "Both figures are given as shares of the time: '61% of the time' and '35% of the time'.",
+   "rests_on": [
+    "wp:Communication/p1/s3",
+    "wp:Communication/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “in severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine”, and the map does not draw it: the book has the bird reach these lakes only in severe winters; and that such far lands are left unfilled, with the book’s words kept as a line under the map, is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says.",
+   "key_sha256": "0df2c6dca657dca1bb17369966c1d590fe420d6e7a68a3050a6e1fb4272419ce",
+   "note": "The book says 'in severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine'. The 'only' fairly restates that condition, and the line marks leaving these lands unfilled as the map's own rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “it has once been obtained in Nepal”, and the map does not draw it: got there once only: a straggler.",
+   "key_sha256": "fa621257abf9a3b8af4ca2805918558839e26305bc0fda813f67bbe530e94c3b",
+   "note": "The book says 'it has once been obtained in Nepal'; a single specimen fairly reads as a straggler.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Southern Europe, filled whole, as a winter land. Some lands are filled whole though the book says less: of Europe it names the estuaries and inland waters, of Ireland the coasts, and in Norway, drawn as its main part, the bird seldom breeds below the Arctic circle. Sweden, Finland and Russia in Europe are marked “Lives”, not “Breeds”: the book finds the bird there in summer and does not say that it nests. By rulings of the map’s owner, Russia in Europe stands for the book’s “Northern Russia” and Russia in Asia for its “Siberia”. Algeria, Lower Egypt and Palestine, which the book has the bird reach in severe winters, are left unfilled; that too is the map’s own rule (a ruling of its owner, 7 Dec 2026) and not something the book says. Of eastern Asia and of Eurosiberia, named in the first line below, the map fills only lands the book names. The United Kingdom is shown as a winter land only: the few pairs that breed in Scotland are not marked.",
+   "key_sha256": "b85c4abf55cb26048ede97185d13ba2eb87c4c95a7b87ab5bbb94895a506bdac",
+   "note": "Each part is borne out by the grounds: 'estuaries and inland waters of Europe', 'coasts of Ireland', 'seldom known to breed below the Arctic circle', 'found in summer', 'southern Europe' (Wikipedia), and 'rare breeders in […]'. The eastern Asian and Eurosiberian fills are all lands the book names.",
+   "rests_on": [
+    "habitat1",
+    "nest3",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "nest1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "range2",
+    "habitat1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Norway it is seldom known to breed below the Arctic circle”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6ce525a12c1a2cfbd6890e3ca3496d7ff9b3aa52132b911f3ddf8f462eee38ac",
+   "note": "'Seldom known to breed below the Arctic circle' implies that it breeds in Norway above the circle, so the fill is carried. The book means only the north of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Sweden, Finland, and Northern Russia it is found in summer”. The legend’s word rests on: the book’s words for the last of the three are “Northern Russia”; the map fills Russia in Europe whole for them, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4b7bd9221fea052c43487b5dddb594cc158309031c0cb42f1723167316808e24",
+   "note": "The book says 'in Sweden… it is found in summer', which carries 'Lives'. It means only the land down to lat. 62° N., which the rule allows; the attached 'Northern Russia' remark does not bear on Sweden.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Finland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Sweden, Finland, and Northern Russia it is found in summer”. The legend’s word rests on: the book’s words for the last of the three are “Northern Russia”; the map fills Russia in Europe whole for them, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "645cf69cac4e26b89737d39b9a2f927de8fb08d54803def18be4440bef72d081",
+   "note": "The book says 'in… Finland… it is found in summer', which carries 'Lives'. It means only the land down to lat. 62° N., which the rule allows; the attached 'Northern Russia' remark does not bear on Finland.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Sweden, Finland, and Northern Russia it is found in summer”. The legend’s word rests on: the book’s words for the last of the three are “Northern Russia”; the map fills Russia in Europe whole for them, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dbe6027921aebfb3ca0ae558ba7d664b1be111c78b6eaadefdf255840e99460b",
+   "note": "The book says \"in Sweden, Finland, and Northern Russia it is found in summer\", which supports \"Lives\". Set beside Sweden and Finland, \"Northern Russia\" means part of European Russia; filling it whole follows the 7 Dec 2026 ruling, and the book means only the north.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “up to 67°, at which Dr. Theel found it on the Yenesei, it can be traced across Siberia to Kamchatka and the Commander Islands”. The legend’s word rests on: the book’s word is “Siberia”; the map fills Russia in Asia whole for it, as the map’s owner ruled on 7 Dec 2026. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "864c048106893627fe54c30fa78e64354234b175e130d8712358436832e105ea",
+   "note": "The book says \"it can be traced across Siberia to Kamchatka and the Commander Islands\", which says the bird is found in Siberia, so \"Lives\" holds. Siberia and Kamchatka are only part of Russia in Asia; filling it whole follows the 7 Dec 2026 ruling.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “it is only a migrant or winter-visitor to the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9fabee8fb73703829b603e27fa3c6d24eaab0ddccb3d40305b6b07ccfec8ab83",
+   "note": "The book says \"it is only a migrant or winter-visitor to the British Islands\"; \"winter-visitor\" carries \"Winters\". \"British Islands\" covers the United Kingdom, though it also takes in Ireland, and the book does not single out a part.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map8w",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "the book’s words are “Northern Russia”; the map fills Russia in Europe whole for them, as the map’s owner ruled on 7 Dec 2026",
+   "key_sha256": "381bbd5a73105214345c934bfee716914ea736d4f9895ee6b48e77b2fcbe6a45",
+   "note": "The book's words are indeed \"in Sweden, Finland, and Northern Russia it is found in summer\". The grounds do not show the 7 Dec 2026 ruling; it is taken as the item names it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book speaks only of its estuaries and inland waters, visited on migration. Sweden, Finland and Russia in Europe are filled whole though the book finds the bird there down to latitude 62°. South Greenland, Algeria, Lower Egypt, Palestine and Nepal, which the book names too, are not filled, and the Orkneys, its old nesting place, have no fill of their own.",
+   "key_sha256": "70a57b452b486dcf09d6be705ecd8a578f0863f796066d6ef91480810eca5694",
+   "note": "The legend fills Europe for \"visits the estuaries and inland waters of Europe\" (\"On migration\") and fills Sweden, Finland and Russia (in Europe) for \"found in summer down to lat. 62° N.\" The map lists the Orkneys, South Greenland, Algeria, Lower Egypt, Palestine and Nepal as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "range1",
+    "nest1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "In severe winters, an 1899 book says, it reaches the lakes of Algeria, Lower Egypt and Palestine.",
+   "key_sha256": "99fed82e65e6fb321c9a4986677666568fb821d3d07ee11b3aba42a34181dcf4",
+   "note": "The 1899 Saunders book says \"in severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine\". The hedge, the places and the year all match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Southern Europe, filled whole, as a winter land. Some lands are filled whole though the book says less: of Europe it names the estuaries and inland waters, of Ireland the coasts, and in Norway, drawn as its main part, the bird seldom breeds below the Arctic circle. Sweden, Finland and Russia in Europe are marked “Lives”, not “Breeds”: the book finds the bird there in summer and does not say that it nests. By rulings of the map’s owner, Russia in Europe stands for the book’s “Northern Russia” and Russia in Asia for its “Siberia”. Algeria, Lower Egypt and Palestine, which the book has the bird reach in severe winters, are left unfilled; that too is the map’s own rule (a ruling of its owner, 7 Dec 2026) and not something the book says. Of eastern Asia and of Eurosiberia, named in the first line below, the map fills only lands the book names. The United Kingdom is shown as a winter land only: the few pairs that breed in Scotland are not marked.",
+   "key_sha256": "2f5b8c718bfd0b45722a0f3fbfda561ac8afa29e569b2fd217a7ba96070343a7",
+   "note": "Most claims match the grounds: Southern Europe from Wikipedia's \"wintering sites in […]\", \"found in summer\" for Sweden, Finland and Russia, and the Scottish breeders unmarked. But nothing in the grounds shows a 7 Dec 2026 ruling that leaves Algeria, Lower Egypt and Palestine unfilled. The page's stated rule leaves out only stragglers and places where the bird is missing, and \"in severe winters it reaches\" is neither.",
+   "rests_on": [
+    "habitat1",
+    "nest3",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "nest1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “it visits the estuaries and inland waters of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4cd5a9ba9ce73ef1851f6b8cac522635b683017a953d3a4962bea7846bbeaf17",
+   "note": "\"On migration it visits the estuaries and inland waters of Europe\" says the bird is found in Europe, which carries \"Lives\". The book means only estuaries and inland waters, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Sweden, Finland, and Northern Russia it is found in summer”. The legend’s word rests on: the book’s words are “Northern Russia”; the map fills Russia in Europe whole for them, as the map’s owner ruled on 7 Dec 2026. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "210517108fd96ec670fac615e2493f0d9dc773acc8bf44ec5100623b88ae8948",
+   "note": "\"in Sweden ... it is found in summer\" names Sweden as a place where the bird is found, which carries \"Lives\" (part of the land only, down to 62° N, allowed by the rule). The appended \"Northern Russia\" ruling concerns Russia, not Sweden.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Finland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Sweden, Finland, and Northern Russia it is found in summer”. The legend’s word rests on: the book’s words are “Northern Russia”; the map fills Russia in Europe whole for them, as the map’s owner ruled on 7 Dec 2026. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "adbb1d1e97f26fddae2e77db41bc842ec8b8d6668241a7416a3bede2229872ef",
+   "note": "\"in ... Finland ... it is found in summer\" names Finland as a place where the bird is found, which carries \"Lives\" (only down to 62° N, allowed by the rule). The \"Northern Russia\" ruling appended to the line does not bear on Finland.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Sweden, Finland, and Northern Russia it is found in summer”. The legend’s word rests on: the book’s words are “Northern Russia”; the map fills Russia in Europe whole for them, as the map’s owner ruled on 7 Dec 2026. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2b96cedce32ea52e81ff4a972137ade9724672fe04d337f5d82142ba5fbb912b",
+   "note": "\"Northern Russia it is found in summer\" fills Russia (in Europe) by the named ruling of 7 Dec 2026. The book means only the north, down to 62° N, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Southern Europe, filled whole, as a winter land. Some lands are filled whole though the book says less: of Europe it names the estuaries and inland waters, of Ireland the coasts, and in Norway, drawn as its main part, the bird seldom breeds below the Arctic circle. Sweden, Finland and Russia in Europe are marked “Lives”, not “Breeds”: the book finds the bird there in summer and does not say that it nests. By rulings of the map’s owner, Russia in Europe stands for the book’s “Northern Russia” and Russia in Asia for its “Siberia”. Algeria, Lower Egypt and Palestine, which the book has the bird reach in severe winters, are left unfilled. Of eastern Asia and of Eurosiberia, named in the first line below, the map fills only lands the book names. The United Kingdom is shown as a winter land only: the few pairs that breed in Scotland are not marked.",
+   "key_sha256": "11b0f61abb53f8d3f089ab5a97db6287bb637cc9784093de37925099f3bf7423",
+   "note": "Each claim matches the map line and the grounds: Southern Europe comes from \"wintering sites in […]\"; Europe is filled whole for \"estuaries and inland waters of Europe\", Ireland for \"On the coasts of Ireland\", and Norway (main part) for \"seldom known to breed below the Arctic circle\". Sweden, Finland and Russia are under Lives for \"found in summer\", Algeria, Lower Egypt and Palestine are \"not drawn\", and the United Kingdom is Winters only although Wikipedia says \"rare breeders in […]\".",
+   "rests_on": [
+    "habitat1",
+    "nest3",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "nest1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Southern Europe, filled whole, as a winter land. Some lands are filled whole though the book says less: of Europe it names the estuaries and inland waters, of Ireland the coasts, and in Norway, drawn as its main part, the bird seldom breeds below the Arctic circle. Sweden, Finland and Russia in Europe are marked “Lives”, not “Breeds”: the book finds the bird there in summer and does not say that it nests. By rulings of the map’s owner, Russia in Europe stands for the book’s “Northern Russia” and Russia in Asia for its “Siberia”. Algeria, Lower Egypt and Palestine, which the book has the bird reach in severe winters, are left unfilled. Of eastern Asia and of Eurosiberia, named in the first line below, the map fills only lands the book names. The United Kingdom is shown as a winter land only: the few pairs that breed in Scotland are not marked. North America, named on this page for another swan, the trumpeter swan, is left plain.",
+   "key_sha256": "40e730ad31c5197c33c748ed5f931796097bf482795dcce2fd70ad4b55756506",
+   "note": "Each claim matches the grounds and the map's own words. The book says \"found in summer\" for Sweden, Finland and Northern Russia, \"seldom known to breed below the Arctic circle\" for Norway, and \"in severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine\" (shown as named, not drawn); the map gives Southern Europe as a Wikipedia winter land, the UK as Winters only, and does not fill North America.",
+   "rests_on": [
+    "wp:Communication/p2/s1",
+    "wp:Description/p1/s8",
+    "wp:lead/p1/s2",
+    "habitat1",
+    "nest3",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "nest1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book speaks only of its estuaries and inland waters, visited on migration. Sweden, Finland and Russia in Europe are filled whole though the book finds the bird there down to latitude 62°. South Greenland, Algeria, Lower Egypt, Palestine and Nepal, which the book names too, are not filled, and the Orkneys, its old nesting place, have no fill of their own.",
+   "key_sha256": "e4a638ab368a58f184eaa262290ef22e02b598f87beff3054a9eaa8859e5d0ed",
+   "note": "The map fills Europe under Lives for \"visits the estuaries and inland waters of Europe\" (on migration), and fills Sweden, Finland and Russia in Europe for \"found in summer down to lat. 62° N.\". It lists the Orkneys, South Greenland, Algeria, Lower Egypt, Palestine and Nepal as \"Named in the book, not drawn\", and \"used to nest in the Orkneys\" carries \"old nesting place\".",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "range1",
+    "nest1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds the south of Europe as a winter land. It is filled land by land, from Portugal to Greece, with Spain and Portugal drawn as their main parts and the Balearic Islands; the Canary Islands, Madeira and the Azores, which lie far out in the Atlantic, are not marked. Some lands are filled whole though the book says less: of Europe it names the estuaries and inland waters, of Ireland the coasts, and in Norway, drawn as its main part, the bird seldom breeds below the Arctic circle. Sweden, Finland and Russia in Europe are marked “Lives”, not “Breeds”: the book finds the bird there in summer and does not say that it nests. By rulings of the map’s owner, Russia in Europe stands for the book’s “Northern Russia” and Russia in Asia for its “Siberia”. Algeria, Lower Egypt and Palestine, which the book has the bird reach in severe winters, are left unfilled. Of eastern Asia and of Eurosiberia, named in the first line below, the map fills only lands the book names. The United Kingdom is shown as a winter land only: the few pairs that breed in Scotland are not marked. North America, named on this page for another swan, the trumpeter swan, is left plain.",
+   "key_sha256": "f927d872e02e54ff9497e745a37ad48592cfff066c4d87adc273a53a0dba95dd",
+   "note": "Most of the note matches the grounds: the 1899 book, \"southern Europe\" from Wikipedia, the Lives/Breeds split, the 7 Dec 2026 rulings, the unfilled Algeria/Lower Egypt/Palestine, Scotland's few pairs and the trumpeter swan. But nothing in the grounds says the Canary Islands, Madeira and the Azores \"lie far out in the Atlantic\", and with Europe filled whole under Lives it is unclear whether they are truly \"not marked\".",
+   "rests_on": [
+    "wp:Communication/p2/s1",
+    "wp:Description/p1/s8",
+    "wp:lead/p1/s2",
+    "habitat1",
+    "nest3",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "nest1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "On the map the areas “Portugal (main part)”, “Spain (main part)”, “Balearic Islands”, “Andorra”, “Corsica”, “Italy”, “San Marino”, “Vatican City”, “Malta”, “Slovenia”, “Croatia”, “Bosnia and Herzegovina”, “Serbia”, “Montenegro”, “Albania”, “North Macedonia” and “Greece” are filled and listed under “Winters”, for these words of Wikipedia’s: “southern Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b0b2b6c7ae60a600c78d40d58d88380ce9987cbfd805dfdb1365a65ca8935e85",
+   "note": "The sentence says only \"wintering sites in […]\", a region rather than any land of the map's list. It does not name Portugal, Serbia, Slovenia or the others, so whether this vague region carries a whole Winters fill for each of these seventeen areas is unclear.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "which",
+   "kind": "say",
+   "round": "802",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book speaks only of its estuaries and inland waters, visited on migration. Sweden, Finland and Russia in Europe are filled whole though the book finds the bird there down to latitude 62°. South Greenland, Algeria, Lower Egypt, Palestine and Nepal, which the book names too, are not filled, and the Orkneys, its old nesting place, have no fill of their own.",
+   "key_sha256": "ae38a5397dcb7f050c8bfe1f0bf2b5bb6bed899bdcfa1145af1285f72a58fc7d",
+   "note": "The legend fills Europe for \"visits the estuaries and inland waters of Europe\" (on migration) and fills Sweden, Finland and Russia in Europe for \"found in summer down to lat. 62° N.\" The map's \"not drawn\" list confirms that South Greenland, Algeria, Lower Egypt, Palestine, Nepal and the Orkneys (\"used to nest\") are left unfilled.",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "range1",
+    "nest1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "802",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds the south of Europe as a winter land. It is filled land by land, from Portugal to Greece, as the legend lists them. Spain and Portugal stand there as their main parts, Spain with the Balearic Islands; the Canary Islands, Madeira and the Azores are not among the lands listed. Some lands are filled whole though the book says less: of Europe it names the estuaries and inland waters, of Ireland the coasts, and in Norway, drawn as its main part, the bird seldom breeds below the Arctic circle. Sweden, Finland and Russia in Europe are marked “Lives”, not “Breeds”: the book finds the bird there in summer and does not say that it nests. By rulings of the map’s owner, Russia in Europe stands for the book’s “Northern Russia” and Russia in Asia for its “Siberia”. Algeria, Lower Egypt and Palestine, which the book has the bird reach in severe winters, are left unfilled. Of eastern Asia and of Eurosiberia, named in the first line below, the map fills only lands the book names. The United Kingdom is shown as a winter land only: the few pairs that breed in Scotland are not marked. North America, named on this page for another swan, the trumpeter swan, is left plain.",
+   "key_sha256": "c9605129f0fa2ae463cdc1beaa29667611a15fa6ae295c77c2e8fc5335b6c3a8",
+   "note": "Each claim matches the grounds: the fills come from the 1899 book plus \"wintering sites in […]\", the lands are listed from Portugal to Greece with Spain's main part and the Balearic Islands, and the 7 Dec 2026 rulings cover Northern Russia and Siberia. Algeria, Lower Egypt and Palestine are left unfilled, the UK is winter only despite the \"rare breeders in […]\", and North America is named only for the trumpeter swan.",
+   "rests_on": [
+    "wp:Communication/p2/s1",
+    "wp:Description/p1/s8",
+    "wp:lead/p1/s2",
+    "habitat1",
+    "nest3",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "nest1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "802",
+   "verdict": "doubt",
+   "line": "On the map the areas “Portugal (main part)”, “Spain (main part)”, “Balearic Islands”, “Andorra”, “Corsica”, “Italy”, “San Marino”, “Vatican City”, “Malta”, “Slovenia”, “Croatia”, “Bosnia and Herzegovina”, “Serbia”, “Montenegro”, “Albania”, “North Macedonia” and “Greece” are filled and listed under “Winters”, for these words of Wikipedia’s: “wintering sites in southern Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "52932062facc31b3c2c77cf7c1b8dc2ab3e64022df8990cec6c7a798857a1722",
+   "note": "\"wintering sites in […]\" names a region, not these lands. Filling each of them whole (Serbia, Slovenia, Andorra, San Marino and so on) says more than the sentence carries: it does not say the bird winters in each one.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "803",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Southern Europe, filled whole, as a winter land. The map’s Southern Europe holds Spain and Portugal whole, so the Canary Islands, Madeira and the Azores are filled with it, though no source here names them. Some lands are filled whole though the book says less: of Europe it names the estuaries and inland waters, of Ireland the coasts, and in Norway, drawn as its main part, the bird seldom breeds below the Arctic circle. Sweden, Finland and Russia in Europe are marked “Lives”, not “Breeds”: the book finds the bird there in summer and does not say that it nests. By rulings of the map’s owner, Russia in Europe stands for the book’s “Northern Russia” and Russia in Asia for its “Siberia”. Algeria, Lower Egypt and Palestine, which the book has the bird reach in severe winters, are left unfilled. Of eastern Asia and of Eurosiberia, named in the first line below, the map fills only lands the book names. The United Kingdom is shown as a winter land only: the few pairs that breed in Scotland are not marked. North America, named on this page for another swan, the trumpeter swan, is left plain.",
+   "key_sha256": "3b23443c2ac43b2bf669b7e6b5de64672522a7f560c18864178f2196b89c5f0e",
+   "note": "The grounds support most of the note: the 1899 book's \"seldom known to breed below the Arctic circle\", \"found in summer\" for Sweden, Finland and Northern Russia, the 7 Dec 2026 rulings, the unfilled Algeria, Lower Egypt and Palestine, and the few pairs that \"have bred\" in northern Scotland. But no ground says that the map's Southern Europe holds Spain and Portugal whole, or that the Canary Islands, Madeira and the Azores are filled with it, so that sentence goes beyond what is given.",
+   "rests_on": [
+    "wp:Communication/p2/s1",
+    "wp:Description/p1/s8",
+    "wp:lead/p1/s2",
+    "habitat1",
+    "nest3",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "nest1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "804",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Southern Europe, filled whole, as a winter land. That fill rests on the two words “southern Europe” alone: no source here names a single land of it, and none names the Canary Islands, Madeira or the Azores. Some lands are filled whole though the book says less: of Europe it names the estuaries and inland waters, of Ireland the coasts, and in Norway, drawn as its main part, the bird seldom breeds below the Arctic circle. Sweden, Finland and Russia in Europe are marked “Lives”, not “Breeds”: the book finds the bird there in summer and does not say that it nests. By rulings of the map’s owner, Russia in Europe stands for the book’s “Northern Russia” and Russia in Asia for its “Siberia”. Algeria, Lower Egypt and Palestine, which the book has the bird reach in severe winters, are left unfilled. Of eastern Asia and of Eurosiberia, named in the first line below, the map fills only lands the book names. The United Kingdom is shown as a winter land only: the few pairs that breed in Scotland are not marked. North America, named on this page for another swan, the trumpeter swan, is left plain.",
+   "key_sha256": "f560f22474d03597a8abf9a466e9d1cdba4cdfdd0bb430d3eae7dd19f9efd236",
+   "note": "Each claim matches the grounds and the map's list. The book's words support it: \"estuaries and inland waters of Europe\", \"coasts of Ireland\", \"seldom known to breed below the Arctic circle\" and \"found in summer\" for Sweden, Finland and Northern Russia. Algeria, Lower Egypt and Palestine are named but not drawn; Wikipedia's \"southern Europe\" winter fill and the Scottish breeders are left unmarked, and North America is named only for the trumpeter swan.",
+   "rests_on": [
+    "wp:Communication/p2/s1",
+    "wp:Description/p1/s8",
+    "wp:lead/p1/s2",
+    "habitat1",
+    "nest3",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "nest1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "which",
+   "kind": "say",
+   "round": "805",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book speaks only of its estuaries and inland waters, visited on migration. Sweden, Finland and Russia in Europe are filled whole though the book finds the bird there down to latitude 62°. South Greenland, Algeria, Lower Egypt, Palestine and Nepal, which the book names too, are not filled, and the Orkneys, its old nesting place, have no fill of their own.",
+   "key_sha256": "0699fd21729f5edeea461725aaa8ca80c311ca67207dd42002a78711e6f217cd",
+   "note": "The map lists Europe and Sweden, Finland and Russia (in Europe) as 'Lives', and the book says it visits 'the estuaries and inland waters of Europe' on migration and is 'found in summer down to lat. 62° N.' The 'Named in the book, not drawn' list holds South Greenland, Algeria, Lower Egypt, Palestine, Nepal and the Orkneys ('used to nest in the Orkneys').",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "range1",
+    "nest1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "805",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Southern Europe, filled whole, as a winter land. That fill rests on the two words “southern Europe” alone: no source here names a single land of it, and none names the Canary Islands, Madeira or the Azores. Some lands are filled whole though the book says less: of Europe it names the estuaries and inland waters, of Ireland the coasts, and in Norway, drawn as its main part, the bird seldom breeds below the Arctic circle. Sweden, Finland and Russia in Europe are marked “Lives”, not “Breeds”: the book finds the bird there in summer and does not say that it nests. By rulings of the map’s owner, Russia in Europe stands for the book’s “Northern Russia” and Russia in Asia for its “Siberia”. Algeria, Lower Egypt and Palestine, which the book has the bird reach in severe winters, are left unfilled. Of eastern Asia and of Eurosiberia, named in the first line below, the map fills only lands the book names. The United Kingdom is shown as a winter land only: the few pairs that breed in Scotland are not marked. North America, named on this page for another swan, the trumpeter swan, is left plain.",
+   "key_sha256": "8dcd700d1d3f2936b02c8d88b1fd66bacebe283753a0f80b8faeb26490345427",
+   "note": "Each claim checks against the grounds: 'wintering sites in […]' is the Wikipedia fill, and the book gives 'coasts of Ireland', 'seldom known to breed below the Arctic circle' and 'found in summer' (no nesting) for Sweden, Finland and Russia. The rulings of 7 Dec 2026 are shown, Algeria, Lower Egypt and Palestine are unfilled, the UK is winter only despite the 'rare breeders in […]', and the trumpeter swan is the 'North American' counterpart.",
+   "rests_on": [
+    "wp:Communication/p2/s1",
+    "wp:Description/p1/s8",
+    "wp:lead/p1/s2",
+    "habitat1",
+    "nest3",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "range2",
+    "nest1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus cygnus",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "805",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” is filled and listed under “Winters”, for these words of Wikipedia’s: “wintering sites in southern Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "48bf88f82448f3cd75fe1ecea618e503d6835ff8062754f9f3e2471d35485632",
+   "note": "The sentence says 'wintering sites in […]' without a hedge, so the 'Winters' fill of Southern Europe is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

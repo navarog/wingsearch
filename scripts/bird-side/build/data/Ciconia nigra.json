@@ -1,0 +1,978 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ciconia nigra",
+ "common": "Black Stork",
+ "card": {
+  "id": 364,
+  "common": "Black Stork",
+  "set": "asia",
+  "points": 3.0,
+  "wingspan_cm": 155,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This shy species builds its large nests primarily in old-growth forests with very large trees.",
+  "power": "Lay 1 [egg] on each of the birds immediately to the left and right of this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 629,
+   "page": "389",
+   "lines": [
+    [
+     629,
+     1
+    ],
+    [
+     629,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 629,
+     "page": "389",
+     "text_layer": "THE BLACK STORK. CicoNiA NIGRA (Liiiiiaeus).",
+     "text": "THE BLACK STORK. Ciconia nígra (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "CicoNiA NIGRA (Liiiiiaeus)",
+       "scan": "Ciconia nígra (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Black Stork”, Ciconia nigra (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n628/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 629,
+   "page": "389",
+   "lines": [
+    [
+     629,
+     3
+    ],
+    [
+     629,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 629,
+     "page": "389",
+     "text_layer": "The Black Stork is a far rarer visitor to England than its congener, and there is no authentic record of its occurrence in Scotland or Ireland.",
+     "text": "The Black Stork is a far rarer visitor to England than its congener, and there is no authentic record of its occurrence in Scotland or Ireland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n628/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n628/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 629,
+   "page": "389",
+   "lines": [
+    [
+     629,
+     5
+    ],
+    [
+     629,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 629,
+     "page": "389",
+     "text_layer": "In May 1814 a bird, disabled by a slight shot-wound, was captured on West Sedgemoor, Somersetshire, and lived in the possession of Montagu for more than twelve months; it is now in the British Museum.",
+     "text": "In May 1814 a bird, disabled by a slight shot-wound, was captured on West Sedgemoor, Somersetshire, and lived in the possession of Montagu for more than twelve months; it is now in the British Museum.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n628/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n628/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 629,
+   "page": "389",
+   "lines": [
+    [
+     629,
+     13
+    ],
+    [
+     629,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 629,
+     "page": "389",
+     "text_layer": "This species is only a straggler to Norway; but it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain.",
+     "text": "This species is only a straggler to Norway; but it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n628/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n628/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 629,
+   "page": "389",
+   "lines": [
+    [
+     629,
+     17
+    ],
+    [
+     630,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 629,
+     "page": "389",
+     "text_layer": "In the rest of Europe it occurs as a migrant,",
+     "text": "In the rest of Europe it occurs as a migrant,",
+     "differences": []
+    },
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "and is even said to visit Madeira.",
+     "text": "and is even said to visit Madeira.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n628/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n628/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     1
+    ],
+    [
+     630,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "Eastward it breeds in Palestine, and can be traced — through Persia, Turkestan, Siberia up to 55° N. lat., and Mongolia — to China, where it nests on cliffs in the mountains near Pekin; while flocks winter in India as far south as the Deccan.",
+     "text": "Eastward it breeds in Palestine, and can be traced—through Persia, Turkestan, Siberia up to 55° N. lat., and Mongolia—to China, where it nests on cliffs in the mountains near Pekin; while flocks winter in India as far south as the Deccan.",
+     "differences": [
+      {
+       "text_layer": "traced — through Persia, Turkestan, Siberia up to 55° N. lat., and Mongolia — to",
+       "scan": "traced—through Persia, Turkestan, Siberia up to 55° N. lat., and Mongolia—to"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     5
+    ],
+    [
+     630,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "It is found throughout Northern Africa, from Morocco to Egypt, Nubia and Abyssinia; and appears to be generally distributed during our cold season down to Cape Colony.",
+     "text": "It is found throughout Northern Africa, from Morocco to Egypt, Nubia and Abyssinia; and appears to be generally distributed during our cold season down to Cape Colony.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     8
+    ],
+    [
+     630,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "Unlike the White Stork, which frequents the society of man, the Black Stork has its breeding-haunts in the most secluded spots, and generally in marshy woods, where it builds its nest in high trees.",
+     "text": "Unlike the White Stork, which frequents the society of man, the Black Stork has its breeding-haunts in the most secluded spots, and generally in marshy woods, where it builds its nest in high trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     11
+    ],
+    [
+     630,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "Mr. H. J. Elwes has described one in Jutland as a large and heavy mass of sticks, lined with tufts of green moss, and situated about thirty-five feet from the ground, in a good-sized beech; another was on an old nest of the White-tailed Eagle, in a smaller tree overlooking a wide swampy valley in the forest; and the late Mr. Seebohm found similar structures in oaks and firs.",
+     "text": "Mr. H. J. Elwes has described one in Jutland as a large and heavy mass of sticks, lined with tufts of green moss, and situated about thirty-five feet from the ground, in a good-sized beech; another was on an old nest of the White-tailed Eagle, in a smaller tree overlooking a wide swampy valley in the forest; and the late Mr. Seebohm found similar structures in oaks and firs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     16
+    ],
+    [
+     630,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "In Spain, Bulgaria and Turkey, clefts and ledges of cliffs are also used.",
+     "text": "In Spain, Bulgaria and Turkey, clefts and ledges of cliffs are also used.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     17
+    ],
+    [
+     630,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "The 4-5 eggs are coarse in texture and of a dull greyish-white colour, while, when the shell is held up to the light the lining membrane shows gree?i, whereas it is yellowish in the egg of the White Stork; the dimensions also are smaller, being about 2*6 by 2 in.",
+     "text": "The 4–5 eggs are coarse in texture and of a dull greyish-white colour, while, when the shell is held up to the light the lining membrane shows green, whereas it is yellowish in the egg of the White Stork; the dimensions also are smaller, being about 2·6 by 2 in.",
+     "differences": [
+      {
+       "text_layer": "gree?i",
+       "scan": "green"
+      },
+      {
+       "text_layer": "2*6",
+       "scan": "2·6"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     21
+    ],
+    [
+     630,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "The male stands by the female whilst she is sitting, and little fear of intruders is shown.",
+     "text": "The male stands by the female whilst she is sitting, and little fear of intruders is shown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     23
+    ],
+    [
+     630,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "Incubation commences in the latter half of April, and, as a rule, the Black Stork arrives at its northern breeding-stations rather earlier than its congener; while it leaves later in the autumn, and has once been obtained in Sweden in winter.",
+     "text": "Incubation commences in the latter half of April, and, as a rule, the Black Stork arrives at its northern breeding-stations rather earlier than its congener; while it leaves later in the autumn, and has once been obtained in Sweden in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     26
+    ],
+    [
+     630,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "Its food consists largely of fish; but frogs, reptiles, small mammals, and aquatic insects are also eaten.",
+     "text": "Its food consists largely of fish; but frogs, reptiles, small mammals, and aquatic insects are also eaten.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     28
+    ],
+    [
+     630,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "The young utter a peculiar guttural note; the adults, however, merely make a clattering noise with their bills.",
+     "text": "The young utter a peculiar guttural note; the adults, however, merely make a clattering noise with their bills.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     30
+    ],
+    [
+     630,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "The illustration was taken from a bird which lived in the gardens of the Zoological Society in the Regent's Park for about thirty years.",
+     "text": "The illustration was taken from a bird which lived in the gardens of the Zoological Society in the Regent’s Park for about thirty years.",
+     "differences": [
+      {
+       "text_layer": "Regent's",
+       "scan": "Regent’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     33
+    ],
+    [
+     630,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "The adult has the head, neck, upper breast and mantle glossy black, with blue, purple, copper-coloured and green reflexions; under parts below the breast white; bill, orbits, pouch, legs and feet coralred.",
+     "text": "The adult has the head, neck, upper breast and mantle glossy black, with blue, purple, copper-coloured and green reflexions; under parts below the breast white; bill, orbits, pouch, legs and feet coral-red.",
+     "differences": [
+      {
+       "text_layer": "coralred",
+       "scan": "coral-red"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     36
+    ],
+    [
+     630,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "Length 38 in.; wing 21 in.",
+     "text": "Length 38 in.; wing 21 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     36
+    ],
+    [
+     630,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "Length 38 in.",
+     "text": "Length 38 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "label": "Length",
+   "value": "38",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "96.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     36
+    ],
+    [
+     630,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "wing 21 in.",
+     "text": "wing 21 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "21",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "53.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 630,
+   "page": "390",
+   "lines": [
+    [
+     630,
+     36
+    ],
+    [
+     630,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 630,
+     "page": "390",
+     "text_layer": "The sexes are alike in plumage. In the young bird the upper feathers are dull metallic-brown, margined with dirty-white; and the bill and legs are olive-green, afterwards turning to orange-red.",
+     "text": "The sexes are alike in plumage. In the young bird the upper feathers are dull metallic-brown, margined with dirty-white; and the bill and legs are olive-green, afterwards turning to orange-red.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n629/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range4",
+     "habitat1",
+     "range2",
+     "nest1",
+     "range3",
+     "nest2",
+     "size1",
+     "nest5",
+     "nest3",
+     "habits1",
+     "nest4",
+     "food1",
+     "voice1",
+     "habits2",
+     "size2",
+     "size3",
+     "number1",
+     "number2",
+     "size4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "range1",
+  "range4",
+  "habitat1",
+  "range2",
+  "nest1",
+  "range3",
+  "nest2",
+  "size1",
+  "nest5",
+  "nest3",
+  "habits1",
+  "nest4",
+  "food1",
+  "voice1",
+  "habits2",
+  "size2",
+  "size3",
+  "number1",
+  "number2",
+  "size4"
+ ]
+}

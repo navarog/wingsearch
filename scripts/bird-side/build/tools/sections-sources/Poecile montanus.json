@@ -1,0 +1,26 @@
+{
+ "bird": "Poecile montanus",
+ "files": {
+  "sections/wikipedia/Willow_tit.html": {
+   "url": "https://en.wikipedia.org/wiki/Willow_tit",
+   "fetched": "2026-12-07T12:38:05Z",
+   "bytes": 215158,
+   "sha256": "51bdf310ce2ebbabb7ff1bdcbea2cb9788db8117eacbc6b34ba9ae815c5f6ec7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q215211.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q215211.json",
+   "fetched": "2026-12-05T05:29:02Z",
+   "bytes": 157202,
+   "sha256": "95b75b3dbaa5198affd110cbef5ecde324a3731bc0c158b5d3b28dfcea9d18f6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q215211.html": {
+   "url": "https://www.wikidata.org/wiki/Q215211",
+   "fetched": "2026-12-07T12:38:41Z",
+   "bytes": 563512,
+   "sha256": "21cdba714c72a48f7042f2ca15e18dd211a912a1ba2dae09f19234ec2a371d00",
+   "licence": "CC0 1.0"
+  }
+ }
+}

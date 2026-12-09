@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: S. mag′na. in bold, then (Lat. magna, large. Fig. 319.), then the three English names in capitals and small capitals as type style; in Old-field the f reads as a small capital, so a small f as in the words. The stress mark after mag is a short straight slanting stroke, not a curly apostrophe; the words give it as a straight apostrophe, the same place and the nearest form.",
+   "words": "S. mag'na. (Lat. magna, large. Fig. 319.) Field Lark. Old-field Lark. Meadow Lark."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All numbers agree figure for figure; decimal points are full stops on the line; male sign after Length of, female sign with a colon before the second Length.",
+   "words": "Length of ♂ 10.00–11.00; extent about 17.00; wing 4.50 or more; tail 3.50; bill 1.35; tarsus 1.40. ♀: Length 9.00–9.50; extent about 15.00; wing 4.25; tail 3.00."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "southern-bred is divided in the print at a line end after southern-, so the print cannot show whether the hyphen belongs to the word; the words have southern-bred. The italic ligature in Agelæus is small; it reads as æ, not œ. The semicolon after it is italic.",
+   "words": "Varies greatly in size, like Agelæus; southern-bred birds much smaller than northern."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "im-perfectly is divided at a line end; U. S. with a space, 54° with the degree sign, as in the words.",
+   "words": "Eastern U. S. and British Provinces; N. to about 54°; mixing in the Upper Mississippi valley with neglecta, and extending to edge of the Plains; everywhere abundant in open country; winters usually from the Middle States southward; imperfectly migratory; partially gregarious when not breeding; strictly terrestrial; an agreeable vocalist."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "A small raised speck stands between of and dried in the print; it looks like a blemish of the type or the paper, not a mark of punctuation. grass-clump, arch-way and thick-walled carry hyphens within the line, as in the words.",
+   "words": "Breeds throughout its range; nest of dried grass, etc., on the ground, usually domed or covered in some way in the grass-clump, occasionally at the end of a long arch-way; the fabric is thick-walled, with comparatively small cavity, measuring usually 6 or 7 inches across outside, and 3 or 4 in depth, with a cavity of only about 3 × 2 inches."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Figures 3–7, 4–6, 5, 0.85 × 0.72, 1.20 × 0.90 and 1.10 × 0.80 all agree.",
+   "words": "Eggs 3–7, usually 4–6, oftenest 5, crystal white, rarely tinged, speckled with reddish and purplish, in endless variation of size, number, and shade of the markings, but neither veined nor clouded; very variable in size, from 0.85 × 0.72 to 1.20 × 0.90, averaging 1.10 × 0.80."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Two or three broods may be reared."
+  },
+  "lenm-1": {
+   "same": true,
+   "words": "Length of ♂ 10.00–11.00"
+  },
+  "extm-1": {
+   "same": true,
+   "words": "Length of ♂ 10.00–11.00; extent about 17.00"
+  },
+  "lenf-1": {
+   "same": true,
+   "words": "♀: Length 9.00–9.50"
+  },
+  "extf-1": {
+   "same": true,
+   "words": "♀: Length 9.00–9.50; extent about 15.00"
+  }
+ }
+}

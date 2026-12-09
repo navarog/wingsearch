@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: Sp. 617. DIOMEDEA EXULANS, Linn. (Linn. in italics). Second line in capitals and small capitals as type style: Wandering Albatros. with one s and a full stop.",
+   "words": "Sp. 617. DIOMEDEA EXULANS, Linn. Wandering Albatros."
+  },
+  "name3-1": {
+   "same": true,
+   "words": "It was then that I first had an opportunity of observing in a state of nature the noble bird known as Diomedea exulans, by far the largest and most powerful species of its tribe, and which, from its great strength and ferocious disposition, is held in terror by every other bird with which it is surrounded."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The Wandering Albatros is most abundant between the 30th and 60th degrees of south latitude, and"
+  },
+  "nest1-2": {
+   "same": true,
+   "words": "appears to be equally numerous in all parts of the ocean bounded by those degrees, and I feel assured that it is confined to no one part. The open sea is, in fact, its natural home, and this it never leaves except for the purpose of breeding, when it usually resorts to rocky islands the most difficult of access."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The powers of flight of the Wandering Albatros are much greater than those of any other bird that has come under my observation."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Although during calm or moderate weather it sometimes rests on the surface of the water, it is almost constantly on the wing, and is equally at ease while passing over the glassy surface during the stillest calm, or flying with meteor-like swiftness before the most furious gale; and the manner in which it just tops the raging billows and sweeps between the gulfy waves has a hundred times called forth my wonder and admiration."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "medusæ is set with the ligature in the print, as in the words.",
+   "words": "Like the other species of the genus, it is nocturnal as well as diurnal, and no bird with which I am acquainted takes so little repose; it appears to be perpetually on the wing, scanning the surface of the ocean for mollusks and medusæ, and the other marine animals that constitute its food."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "mar-vellous is divided at a line end in the print; one word.",
+   "words": "Many exaggerated and marvellous accounts having been published respecting the weight and the dimensions of this bird, particularly of the extent from tip to tip of the wings, I paid much attention to the subject, and, after killing numerous examples of both sexes and of all ages, I found the average weight of the Diomedea exulans to be seventeen pounds, and the extent from tip to tip of the wing ten feet one inch."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The name reads McCormick, with a small c after the M; R.N., with full stops and comma as in the words.",
+   "words": "Dr. McCormick, R.N., however, informs me that he has met with examples weighing as much as twenty pounds, the extent of whose outstretched wings measured twelve feet."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "McCormick as in size2-1; three-quarters with a hyphen in the print.",
+   "words": "I am indebted to Dr. McCormick for a fine egg of this species, which is four inches and three-quarters long by three and a quarter broad, of a pure white and of the ordinary shape; another, presented by this gentleman to the Royal College of Surgeons, is much longer and nearly equal in size at both ends."
+  },
+  "size8-1": {
+   "same": true,
+   "words": "The Wandering Albatros varies much in colour at different ages: very old birds are entirely white, with the exception of the pinions, which are black; and they are to be met with in every stage, from pure white, white freckled, and barred with dark brown, to dark chocolate-brown approaching to black, the latter colouring being always accompanied by a white face, which in some specimens is washed with buff; beneath the true feathers they are abundantly supplied with a fine white down; the bill is delicate pinky white inclining to yellow at the tip; irides very dark brown; eyelash bare, fleshy and of a pale green; legs, feet, and webs pinky white."
+  },
+  "range9-1": {
+   "same": true,
+   "note": "Print has 30° 38′ and 20° 43′ with degree signs and single prime strokes, and a curly apostrophe in St. Paul’s, all as in the words.",
+   "words": "To mention particular times and places where I observed this bird would be superfluous, as it was almost daily seen while sailing within the prescribed latitudes; it will not, however, be out of place to mention that I first hailed its presence on the 24th of July 1838, in lat. 30° 38′ south, long. 20° 43′ west, and from that day until my arrival at Storm Bay, Tasmania, it was constantly around the ship, but was more abundant off the Cape of Good Hope and the island of St. Paul’s than elsewhere."
+  }
+ }
+}

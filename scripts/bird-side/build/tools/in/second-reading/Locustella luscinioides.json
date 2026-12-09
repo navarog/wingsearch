@@ -1,0 +1,122 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "SAVI'S",
+     "picture_has": "SAVI’S",
+     "class": "quotes"
+    }
+   ],
+   "note": "The print has a curly apostrophe in SAVI’S; the words have a straight one. All else agrees: first line in capitals, Latin name in capitals and small capitals (type style only) with the stress mark on the second I of LUSCINIOÍDES, and (Savi) in brackets with a full stop after.",
+   "words": "SAVI'S WARBLER. Locustella luscinioídes (Savi).",
+   "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Two heading lines, clear print. Line 1 is set in full capitals: SAVI'S WARBLER. with a curly (raised comma) apostrophe and a full stop, as given. Line 2 is set in capitals and small capitals: a full-size L, then small capitals OCUSTELLA; LUSCINIOIDES wholly in small capitals with no full-size initial, and an acute accent over the second I (the one after O), agreeing with 'Locustella luscinioídes'; then (Savi). in upper and lower case with round brackets and a closing full stop. The small capitals were taken as type style, so the capital/small-letter pattern of the words agrees with the print.",
+    "words": "SAVI’S WARBLER. Locustella luscinioídes (Savi)."
+   }
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The hyphen of 'summer-visitant' is short and faint, almost a dot; read as a hyphen. Apostrophes in Savi’s and Yarrell’s are curly, as in the words.",
+   "words": "As remarked by Professor Newton, in the best account extant of Savi’s Warbler (Yarrell’s British Birds, 4th Ed., i. p. 389), there can be little doubt that this bird was a regular (though never a very abundant) summer-visitant to England, until the drainage of the fens and meres of the Eastern Counties unfitted large districts for its habitation."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "Not until 1824 was the specific distinctness of Savi’s Warbler recognized by the Italian ornithologist after whom it is named."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "A faint speck stands after 'years' on the first line, at the foot of the letters; it is much paler than the printed full stops and looks like dirt, not a point.",
+   "words": "In after years about six examples of the bird, and one or two of its nests, were taken in Norfolk; while in Cambridgeshire and Huntingdonshire a larger number of both were obtained in fens which are, at the present day, with two exceptions, completely drained."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The last British specimen was obtained at Surlingham, Norfolk, in June 1856; and none are known to be in existence except those from the Eastern Counties,"
+  },
+  "habits1-2": {
+   "same": true,
+   "words": "where the bird used to arrive about the middle of April, and at its first coming was not shy."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In Holland, Savi’s Warbler has become rarer of late years, owing to drainage; so that at the present time it appears to be very local, and almost restricted to the reed-beds of the Maas district."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "Andalucía carries the accent on the i in print, as in the words; Rhone has no accent in print or in the words.",
+   "words": "It is also found in summer in similar localities in the Camargue, at the mouth of the Rhone; in some parts of Andalucía in Spain; the swamps of Massaciuccoli in Tuscany; Austria-Hungary; the Balkan States; Southern Russia as far as the Caspian; and Western Turkestan."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "It has been obtained in Cyprus, and once in Palestine; while it appears to pass the winter in Egypt, where Capt. Shelley found it tolerably abundant and generally distributed, frequenting the most luxuriant growth in the cornfields, as well as the reedy marshes."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Canon Tristram observed it in the oases of the Sahara as far south as 32° N. lat.; while northward, in Algeria, Mr. Salvin met with it breeding in the marshes of Zana; and it has occurred in Morocco."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In the islands of the Mediterranean it appears to be rare, even on migration."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The deep cup-shaped nest, placed in sedges and reed-beds, or in tufts of spiky rushes which flourish in wet ground, is composed of interwoven sedge-blades, and may be compared with that of a Crake in miniature."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "In print 'ashy-' ends a line and 'brown' begins the next, so the cut-out alone cannot show whether the hyphen belongs to the compound (ashy-brown, as the words have it) or only marks the line division. Raised points stand before 78 and 57, as in the words.",
+   "words": "The 4–6 eggs are white or pale buff in ground-colour, thickly freckled, and generally girdled, with ashy-brown and violet-grey spots: measurements ·78 by ·57 in."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "Andalucía carries the accent on the i in print, as in the words.",
+   "words": "In Andalucía nesting begins early in May, but in Galizia and Holland not until the end of that month; both sexes incubating."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "Count Wodzicki says that in the breeding-season the male is excitable and quarrelsome, displaying also much curiosity on the appearance of an intruder; he sings all day in calm clear weather, but seldom at night, and generally at the top of some commanding reed."
+  },
+  "voice4-1": {
+   "same": true,
+   "note": "The two e's of 'reed' in 'reed-wren' are smudged together but readable as 'reed'. Single curly quotation marks in print, as in the words, with the semicolon after the closing mark. Sworr and Schirrvogel are in italics.",
+   "words": "From its monotonous note this Warbler was formerly known to our fen-men by the names of ‘red craking reed-wren’ and ‘reel-bird’; while in Holland it is called Sworr and in Germany Schirrvogel."
+  },
+  "voice5-1": {
+   "same": true,
+   "note": "In print 'call-' ends a line and 'note' begins the next, so the cut-out alone cannot show whether the hyphen belongs to the compound (call-note, as the words have it) or only marks the line division.",
+   "words": "The call-note is a short krr."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "larvæ has the ligature in print, as in the words.",
+   "words": "The food consists of insects and their larvæ."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "In the adult the upper parts are reddish-brown; the fan-shaped tail (of 12 broad feathers) shows in certain lights some faint transverse bars; throat and centre of abdomen white; upper breast, flanks, and under tail-coverts buff; bill brown above, paler below; legs and feet pale brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in 5·7 and 2·6, as in the words.",
+   "words": "Length 5·7 in.; wing to the tip of the 2nd and longest primary 2·6 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 5·7, as in the words.",
+   "words": "Length 5·7 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 2·6, as in the words.",
+   "words": "wing to the tip of the 2nd and longest primary 2·6 in."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The young are slightly paler on the under parts."
+  }
+ }
+}

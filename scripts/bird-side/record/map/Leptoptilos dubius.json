@@ -1,0 +1,20 @@
+{
+ "bird": "Leptoptilos dubius",
+ "fills": [
+  {
+   "area": "IN-AS",
+   "kind": "breeds",
+   "words": "Assam",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KHM",
+   "kind": "breeds",
+   "words": "Cambodia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Pernis apivorus",
+ "files": {
+  "sections/wikipedia/European_honey_buzzard.html": {
+   "url": "https://en.wikipedia.org/wiki/European_honey_buzzard",
+   "fetched": "2026-12-07T12:26:20Z",
+   "bytes": 225283,
+   "sha256": "267af8fd3e29b259f11192d5e353d66c83c3dbf970b736dda642cf3125a8842f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q170466.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q170466.json",
+   "fetched": "2026-12-05T02:52:50Z",
+   "bytes": 204343,
+   "sha256": "6c3b617ae40db7942b8c0818b619a5372fbe31877734184476e74aefa1f86a02",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q170466.html": {
+   "url": "https://www.wikidata.org/wiki/Q170466",
+   "fetched": "2026-12-07T12:26:25Z",
+   "bytes": 717426,
+   "sha256": "13e68976d532e19be0e7c693363f635377dfb21e74feb9963777e2e5406edf2e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

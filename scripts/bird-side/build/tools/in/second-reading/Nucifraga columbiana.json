@@ -1,0 +1,63 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The vernacular names are printed in capitals and small capitals (type style); their large initials agree with the capitals of the words. The apostrophes in CLARK'S are curly in the print, as in the words. 'NUT-/CRACKER' is divided at a line end and compared as one word; the full stop after it is faint but visible. The stress mark in columbia'nus is printed as a slanted prime-like stroke after the a; the words give it as a straight apostrophe in the same place (not counted as a difference).",
+   "words": "P. columbia'nus. (Of the Columbia River. Fig. 331.) Clark’s Crow. Clark’s Nutcracker."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The print has a space before the semicolon after '8.00' (spacing only). Outside the words given, the line begins 'Length about 12 50' with no point visible between 12 and 50.",
+   "words": "extent 22.00; wing 7.00–8.00; tail 4.00–5.00; tarsus 1.35; bill averaging 1.67; feet from 1.25–1.75."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'Mex-/ico' is divided at a line end. The words end with 'foot-' exactly as the last line of the cut-out does; the rest of the word is not in this picture.",
+   "words": "Coniferous belt of the West, N. to northern Alaska, within the Arctic circle, S. to Mexico and Lower California, W. to the Coast Ranges, E. regularly to the eastern spurs and foot-"
+  },
+  "habits1-2": {
+   "same": true,
+   "words": "hills of the Rocky Mts., as the Black Hills of S. Dakota, and casually to Kansas, Nebraska, Missouri, and Arkansas; the only American representative of the European Nutcracker, N. caryocatactes; abundant, imperfectly gregarious."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "A remarkable bird, wild, restless, and noisy, sometimes congregating by thousands in the pineries of the West,"
+  },
+  "food1-2": {
+   "same": true,
+   "words": "roving in search of"
+  },
+  "food1-3": {
+   "same": true,
+   "words": "food."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'north-/erly', 'compara-/tively' and 'sub-/stances' are divided at line ends.",
+   "words": "Breeds in pines, usually on a horizontal bough at no great elevation, in alpine and northerly localities; the comparatively few nests thus far known have been taken in Colorado and Oregon, containing eggs in April and May; nest of sticks as a basis, on which bark-strips, grasses, and other fibrous substances are well matted together."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Eggs 2–3, 1.35 × 0.90, light grayish-green, speckled and blotched with brown and lilac,"
+  },
+  "nest2-2": {
+   "same": true,
+   "words": "especially about the larger end, but often quite evenly over the whole surface; the general effect is of a lighter colored egg than usual in this family."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "I have observed this bird in many parts of the West, from Arizona to the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho, and always found it a striking object, with something in its flight and other actions to remind one of a Woodpecker."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The quotation marks are curly double marks in the print, as in the words; the print sets a space after each opening mark (spacing only). 'Moun-/tain' is divided at a line end.",
+   "words": "I have more than once known it to be mistaken for the Rocky Mountain Jay, Perisoreus canadensis capitalis, whence probably the reason why it shares with the latter the names of “Moose-bird,” “Meat-bird,” and “Camp-robber,” which are stated to be applied to it by Major Bendire in his biography of the bird."
+  },
+  "found1-1": {
+   "same": true,
+   "note": "The print has a space before the colon after '1805' (spacing only).",
+   "words": "The species was discovered by Capt. Wm. Clark near the site of Salmon City, Idaho, Aug. 22, 1805: see my History of the Lewis and Clark Expedition, ii, 1893, p. 530."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Coturnix pectoralis",
+ "files": {
+  "sections/wikipedia/Stubble_quail.html": {
+   "url": "https://en.wikipedia.org/wiki/Stubble_quail",
+   "fetched": "2026-12-07T12:55:02Z",
+   "bytes": 163837,
+   "sha256": "ffad08eb8052dd655cc5c6e90e6356d5034933d4cb48b07bf074b9341e0a570d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q739982.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q739982.json",
+   "fetched": "2026-12-05T03:06:45Z",
+   "bytes": 123249,
+   "sha256": "cd16333e39f44c6d76f03def57e5cda3cc0b62ba17ffd0227a219174a8ae2022",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q739982.html": {
+   "url": "https://www.wikidata.org/wiki/Q739982",
+   "fetched": "2026-12-07T12:55:34Z",
+   "bytes": 438349,
+   "sha256": "bb0b18e805ec02984d27a4029ca3a03b01e6f432945e22fa9836bb4921168209",
+   "licence": "CC0 1.0"
+  }
+ }
+}

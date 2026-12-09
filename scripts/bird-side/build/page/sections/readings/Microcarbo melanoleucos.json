@@ -1,0 +1,793 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is a small cormorant with a short yellow bill and a little crest. Usually it is “pied”: black on its upper side and white underneath.",
+   "key_sha256": "fa79e6d410fecfca56240e8b62f0d944f237e09a69e3510e57a8a18a8affa82b",
+   "note": "The grounds say \"small short-billed […]\". The line keeps the \"usually\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 56–58 cm",
+   "key_sha256": "19b7461951466de1003044222991d0f9d42a31bc896cd498214e6d87e1ec9082",
+   "note": "The grounds say \"measuring 56–58 cm\", the bird's length. The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 3 cm",
+   "key_sha256": "8254852bf277d65b8e44cad1d9e976be7991e329e79790d0427e5ba30f8556aa",
+   "note": "The grounds say \"a shorter 3 […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand another form is the usual one: mostly black, with a white throat.",
+   "key_sha256": "7e2d5c07b3e9ce20046c4f5745fa22cd1cc75772e09ad9ed86d8a18963f3fcb5",
+   "note": "The grounds say \"a mostly black […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pied bird is a rare sight there. It is commonest in Northland, where about one bird in every four is pied.",
+   "key_sha256": "8c5297246cedd44a235a576103b5da956b058ac83f2e23602c36ae4430a9d104",
+   "note": "The grounds say \"The pied form […]\". The line's \"about\" keeps the \"or so\".",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pied bird has a white face, white underparts and white thighs; above, it is glossy black.",
+   "key_sha256": "00e43d83ec3381a202b05f15540392e04dfb1dfaff209366c76ee386cfa0f62e",
+   "note": "The grounds say \"glossy black above […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dark form is black, tinged with green, everywhere but the sides of its head, its chin, its throat and its upper neck.",
+   "key_sha256": "6400d86a84e1cee387fa13bd7a7f285fac3eb0f7d57d121a8b17a6e7447b43dc",
+   "note": "The grounds say \"In this form […]\". Here \"this form\" is the melanistic morph, which the line calls the dark form.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "look4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book finds male and female exactly alike in colour.",
+   "key_sha256": "50a2c9847cd76d1ccdab1f51a6899aa97ad7ce81f07333c174e1cf6e00254048",
+   "note": "Gould's 1865 Handbook says \"The sexes are precisely alike in colouring\". The kind of source and the year are right.",
+   "rests_on": [
+    "sexes1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives near water, such as lagoons and lakes, swamps, estuaries or the sea coast.",
+   "key_sha256": "32e8330bde9caac2918dc0f62cf78191a2d3a97b1efb905843524755c8a18536",
+   "note": "The grounds say \"lives near bodies […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it likes deep little arms of the sea, inland rivers and lagoons better than rocky shores.",
+   "key_sha256": "dd9806f6eed635e5aad542935afe8ef7d637e6f5fcb5073cb76645728be7d54f",
+   "note": "Gould 1865 says \"greater preference for deep armlets of the sea, inland rivers and lagoons, than for the rocky shores of the coast\". \"Little arms of the sea\" is a plain rendering of \"armlets\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches fish of many kinds. More unusual is the large share of crustaceans in its food.",
+   "key_sha256": "3ce12af82ba924e1fd2c2795e48cb50da555b25dd5cdff882b5844a5aed44ac6",
+   "note": "The grounds say 'a variety of […] … of crustaceans'. The line gives both parts faithfully.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "crust-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crustaceans in its food: on average, by weight: nearly 30%",
+   "key_sha256": "4a2cbfc4958f1e9582a4031ffa42910c482c950e534c07227c936df42c419d77",
+   "note": "The grounds say 'nearly 30% by […]'. The number, the hedge 'nearly' and the basis 'by weight' are all kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "crust-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some birds: up to 80%",
+   "key_sha256": "e5042cb4c42c63d136a5bf49f3754de433238f377079c12609d68fa615decc0d",
+   "note": "The grounds say 'up to 80 […]'. The hedge 'up to' and the scope 'some' are kept, and 'birds' is a plain word for individuals.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around New Zealand, people most often see it hunting small flatfish, such as the local flounder.",
+   "key_sha256": "f76ea0c9cadd33c8440df2154eb8630e9bf4eb6b21aaf34e6f42fdec96741a4b",
+   "note": "The grounds say 'In New Zealand […]'. The line keeps 'most often seen' and the prey.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eels are eaten too, and so are the larvae of insects.",
+   "key_sha256": "5209d372683c57c937b72095d72c89c9facae0163293872659a85c4d88a17c48",
+   "note": "The grounds say 'Eels and insect […]'. The line says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–5 eggs",
+   "key_sha256": "74902171d368b5e071c7e22af2a2ff7d43de4a7cbc484d5471637a0bf236208b",
+   "note": "The grounds say 'Four or five … eggs … are laid'. The figure 4–5 matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it builds a platform of sticks and branches, often with green leaves still on them. The nest sits in the fork of a tree, usually a eucalypt that stands in water.",
+   "key_sha256": "1b0b40548b368f866227d9894ebe66074ddbdcbb0a1fd917b8e60e2ef3baaac3",
+   "note": "The grounds say 'platform built of […]'. The hedges 'often' and 'usually' are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are oval and pale blue, 46 by 31 mm. A thin coat of lime makes them look matte white.",
+   "key_sha256": "4f57959c5a52dbb23510a4c0f6a84b25e62078c07439d42aca1718098802180e",
+   "note": "The grounds say 'pale blue oval […]' and 'thin layer of […]'. Both are rendered faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds once a year. In the south of its range that is in spring or in early summer; in the tropics it comes after the monsoon.",
+   "key_sha256": "2f108e97df634b5247232bfcbc15290ddea1ada1af15dc10d7eb3b9c20314457",
+   "note": "The grounds say 'once a year […]'. The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds alone, taking its prey from the bottom of the sea. It normally dives where the water is fairly shallow, often close to the shore.",
+   "key_sha256": "251c0ace8ba75ed538fed81e5a3c33d1b537428bd0a770e3967579aefb2c87c8",
+   "note": "The grounds say 'benthic feeder … finds its prey […]' and 'solitary feeder, normally […]'. The hedges 'normally', 'relatively' and 'often' are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A dive is short, roughly 15 to 20 seconds. Unless it has prey to swallow, it then recovers on the surface for 5 to 10 seconds.",
+   "key_sha256": "099f444de6cabf54b94e7cf4b4dc436bcc9ce1e8fa548a44649c0243f0e98c2f",
+   "note": "\"Dive times are […]\": the figures, the hedge (\"around\" as \"roughly\") and the exception are all kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During courtship it makes a low cooing sound.",
+   "key_sha256": "2d1fd444960ad98fafaab9704c13a6f583fd0ce44c39811a2ebd8d5583fd58c4",
+   "note": "\"makes a low […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "shy1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it shy and very hard to approach.",
+   "key_sha256": "9d00871c0365dce63d1ad5cf4053d53204dac69d3cf026a19b1c0b4b4dac474a",
+   "note": "The book's \"shyness of its disposition renders it very difficult of approach\" is carried, and the grounds show an 1865 book (Gould's Handbook).",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mainland Australia and Tasmania are filled whole, though the book finds the bird only where a place suits it. Port Essington, which the book also names, is not drawn.",
+   "key_sha256": "643d98c1b837dbbac0336d7aad623641007c311be5706424d5bb4f00540a1931",
+   "note": "The legend fills Australia (main part) and Tasmania under Lives. The book's \"wherever a locality suitable for its existence occurs\" carries the limit the line states, and the map grounds say \"Named in the book, not drawn: At Port Essington.\"",
+   "rests_on": [
+    "range2",
+    "food1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It ranges over mainland Australia and Tasmania, though not the dry interior of Australia’s west, and over New Zealand from Northland down to Stewart Island.",
+   "key_sha256": "d8e849a2abb3778bc8eff0033c64091542c6dd07211fa7b8e1d6c338823a4a1c",
+   "note": "\"across New Zealand […]\": the line restates this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found as well in New Caledonia, Vanuatu, the Solomon Islands, Palau, Papua New Guinea and Timor-Leste.",
+   "key_sha256": "9e7913af14520454643e968015bd9df6ee3bf3035bb45979d0293137d4c0ebf5",
+   "note": "The same six places are listed in \"also present in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the east of Indonesia its range takes in Sulawesi, Western New Guinea, the Lesser Sunda Islands and the Maluku Islands.",
+   "key_sha256": "5f8fef87241f75ad3faab5880d330be9d59404601e506297e8c7f95f22a83a36",
+   "note": "\"In eastern Indonesia, the ... range includes Sulawesi […]\": the line leaves out the non-breeding records, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common and widespread.",
+   "key_sha256": "2d99f5faf53564603cf1f85481e297c2d21068b34b85f0ec9f30b08a7d8acc50",
+   "note": "\"Widespread and common\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book found it in every part of Australia, wherever a place suited it, but nowhere very abundant.",
+   "key_sha256": "f00bc410d6452d43c35d263b0be27066d19800471b9436dc473f8e3dcc272b3a",
+   "note": "\"dispersed over every part of Australia, wherever a locality suitable for its existence occurs, but is nowhere very abundant\" is kept, with its limit, and the grounds show an 1865 book.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It brings its catch up to the surface to swallow it. Sometimes it first lays a fish on the water, so as to turn it round and then swallow it head first.",
+   "key_sha256": "dc2e1caf8fc78f6032dddfe813dc1b928050147ceb1be693b24d8b8af0c468fe",
+   "note": "\"brought to the […]\": the line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Red-billed gulls use that habit to rob it of some of its catch.",
+   "key_sha256": "47c63ad8591f75da78032f8a4873b25487a9f6c27a3b25b5fa2d2605af124424",
+   "note": "The grounds say 'Because of this […]'. Kleptoparasitism is the theft of food, and the line keeps the hedge 'some'.",
+   "rests_on": [
+    "wp:Feeding/p1/s7",
+    "wp:Feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells of several feeding on insects and their larvae in a lagoon formed by rain a few days before. The muddy water had so soiled their silvery necks and breasts that they could scarcely be recognised.",
+   "key_sha256": "2dbb629bffd5f50a97d163ffae39ba110e361760fc2f4e20a8e8aa0c3e9899ba",
+   "note": "Gould 1865 says 'I once observed several individuals, on a lagoon formed by the abundance of rain that had fallen a few days before … feeding upon the insects and their larvæ … so soiled their silvery neck and breast as to be scarcely recognizable'. The line tells of one occasion and does not make it a habit.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia its name is the little pied cormorant. New Zealanders say little shag, or kawaupaka, which is its Māori name.",
+   "key_sha256": "caccf38bad57942c24a34e5093740e87c4d2b782c7354dbe59d7fcfaa9fb5862",
+   "note": "The grounds say 'known as the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has it under an older name, Phalacrocorax melanoleucus, and calls it the Little Cormorant. Colonists of Swan River, it adds, called it the Little Shag.",
+   "key_sha256": "fbfcaf6c4704d2c3c1b71b749f93b747499e68c2f4776f2de056c3fb1ea0cda0",
+   "note": "Gould 1865 prints 'PHALACROCORAX MELANOLEUCUS. Little Cormorant' and 'Little Shag, Colonists of Swan River'. Wikipedia says 'older authorities refer […]', which carries 'older name'.",
+   "rests_on": [
+    "H:s",
+    "habitat1",
+    "wp:Taxonomy/p2/s6"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Waray, a now-extinct language of North Arnhem Land that was spoken beside the Adelaide River, the bird was called mawa.",
+   "key_sha256": "53d11499280b1d467a801d3ad0c609ba01ef924ae7c5a3237bf9c155bc0b775e",
+   "note": "The grounds say 'In the now […]'. The line only reorders this.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Little pied cormorant”, the revision of 25 July 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q783177, revision 2565230306: its one wingspan names as its source a work that this site links and never copies, so it is not shown. Gould, 1865, vol. 2, pp. 493–494: the passages in hand give no spread of the wings.",
+   "key_sha256": "3a3c57842d70612fb717a633ed841e09a405e716aca6a2896b2dad4982bda50c",
+   "note": "No sentence, box row, list item or caption of the article gives a wingspan; 'Wing drying pose' is only a caption. Wikidata's P2050 '87.5' is 'stated in: Handbook of the Birds of the World', and none of Gould's passages gives a spread of the wings."
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A shrimp stands for “crustaceans”. Both words are Wikipedia’s.",
+   "key_sha256": "9cd87435a7807e2468abac1df1986f543c878b3f933231e7c2923492b06e8aab",
+   "note": "'crustaceans' and 'insect larvae' are both Wikipedia's words. But 'Both words' can be read as taking in 'shrimp', which is not Wikipedia's. The picture under 'crustaceans' was left unread by the reader ('' / 'unread'), so the grounds do not show that it reads as a shrimp.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “At Port Essington”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "b47ecb482a6266d01dee88ef7578b17a7845b69c4a3ed161aa4ff7c07806e99d",
+   "note": "The map's own listing gives 'Named in the book, not drawn: At Port Essington', and no area of the listed set bears that name.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mainland Australia and Tasmania are filled from a book of 1865, every other place for a sentence of Wikipedia’s. Indonesia is filled only in the four parts named in the third line below. The dry interior of Australia’s west, which the first line below leaves out, is filled all the same: the map’s set has no area for it.",
+   "key_sha256": "f7a03b64ab784f5256084d08e48d68ca692755b88e94392d7e70a4c7cb43ad25",
+   "note": "The map fills 'Australia (main part)' whole, although Wikipedia says 'not in the […]'. In Indonesia it fills only provinces of Sulawesi, Nusa Tenggara, Maluku and Papua/Papua Barat, which match the four parts in the line 'In the east of Indonesia…'. The other filled places stand in Wikipedia's sentences, and Gould names Tasmania as a place where he observed the bird.",
+   "rests_on": [
+    "range2",
+    "food1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “dispersed over every part of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0a01f0a7337b6a09be2730494867524aebaa08bb128f14be560fdb7af1314840",
+   "note": "Gould says 'This Cormorant is dispersed over every part of Australia', which names Australia and says the bird is found there, so 'Lives' fits 'Australia (main part)'. Tasmania is a separate area of the set and is not part of this fill.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7bb733be08d1eff64f59b72a8caf80126aa6027a6be74132dc0a115eea00f1fe",
+   "note": "Gould writes \"Both in Tasmania and New South Wales and also in South Australia, I observed it far inland\". That names Tasmania as a place where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1ef4b4a945a15e8e3d0fb2e1e42c8548647d96b6f3def84b54b92927204486b6",
+   "note": "\"The species ranges […]\" names New Zealand as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Papua New Guinea” is filled and listed under “Lives”, for these words of Wikipedia’s: “Papua New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7b972f9272b41561885b018d2ea2edd9d6632dc41007d5dff805cabd1363aeee",
+   "note": "\"It is also […]\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Palau” is filled and listed under “Lives”, for these words of Wikipedia’s: “Palau”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1156c9d324eaaf9e39b02f00e98e2e1305429138fdd8685ba2441d859fbb97fc",
+   "note": "\"It is also […] ... Palau\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “East Timor” is filled and listed under “Lives”, for these words of Wikipedia’s: “Timor-Leste”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f572402210708a412ba13ffb4f038632957f07dbde23208fa45de4425c41a9cd",
+   "note": "\"It is also […] ... Timor-Leste\". Timor-Leste is another name for East Timor, and the bird is said to be present there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Solomon Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Solomon Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1b4026385888033205ff37b726418e9dea246d2bd33342edf7a46851ace1911e",
+   "note": "\"It is also […] ... the Solomon Islands\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Caledonia” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Caledonia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b8d2507a5ee7dd2dafc88006051a9b7e413548323cc1456705509155db08769c",
+   "note": "\"It is also […] ... New Caledonia\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Vanuatu” is filled and listed under “Lives”, for these words of Wikipedia’s: “Vanuatu”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b70fcea8f43218916f20b29568e293cdd993e83cb1f508c4c655a6a12863e86e",
+   "note": "\"It is also […] ... and Vanuatu\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Sulawesi Utara”, “Gorontalo”, “Sulawesi Tengah”, “Sulawesi Barat”, “Sulawesi Selatan” and “Sulawesi Tenggara” are filled and listed under “Lives”, for these words of Wikipedia’s: “Sulawesi”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "446b1c7d988df72ffd09487ecb2438c3c2c3659c55e7da26fc19047b07e78436",
+   "note": "\"the little pied […]\" names the island as part of the range, with no hedge. The six provinces together make up Sulawesi, and the hedged non-breeding records are of other lands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Nusa Tenggara Barat” and “Nusa Tenggara Timur” are filled and listed under “Lives”, for these words of Wikipedia’s: “Lesser Sunda Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "16082f5a09039418ddbe5ac6e93d1d6e5d21be48a2d99d11e9153ffcbc3d0c0b",
+   "note": "\"range includes ... the Lesser Sunda Islands\" names the islands as part of the range. Nusa Tenggara Barat and Timur lie within the Lesser Sundas, and Bali, named apart for non-breeding birds only, is rightly not filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Maluku” and “Maluku Utara” are filled and listed under “Lives”, for these words of Wikipedia’s: “Maluku Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "52161fcabdf95636c25390f41d4e01a0eaa59c9414a63cf3590725442d18d8dc",
+   "note": "The sentence says \"the little pied […] ... Maluku Islands\" with no hedge. Under the 6 Dec 2026 ruling the name covers both Maluku and Maluku Utara, so both are filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Papua” and “Papua Barat” are filled and listed under “Lives”, for these words of Wikipedia’s: “Western New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ce73bb3d9435e3432d80e3daf418bcb428ed94585f825ef6cd981052c588448d",
+   "note": "The sentence says the range \"includes ... Western New Guinea\" with no hedge. Under the ruling that name holds both Papua and Papua Barat, so both are filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small cormorant in black and white",
+   "key_sha256": "1a848270e6f859fb2293fc8d9b580bc6db8347f8c48ae99ef4f010ca0b6a4340",
+   "note": "The grounds say \"a small cormorant usually black […]\". The lines under the title keep the hedge (\"Usually it is pied\") and note the mostly black white-throated New Zealand form, which is also black and white, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "f2b7ec72d2cb24961a0d71162e136ea613647b59c964daff114102e3526d9e9f",
+   "note": "Everything under the title describes plumage and colour (\"glossy black above […]\"; \"The sexes are precisely alike in colouring\"), which is how the bird looks.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s2",
+    "sexes1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "dab78f44a29c21f8305b848694e40b48657abb6694243788bbc8b118dffdd75f",
+   "note": "The quotation is from John Gould, Handbook to the Birds of Australia, vol. 2, 1865, so \"An 1865 book\" names the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which is what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”. “Crustaceans” and “insect larvae” are Wikipedia’s words.",
+   "key_sha256": "bb1b70bca03b56115b74420251bbaf1d37b9f3c4173425f4fdd3e6ca4dfd1581",
+   "note": "Both words are Wikipedia's: \"an unusually high proportion ... of crustaceans\" and \"Eels and insect […].\" The grounds name the picture under \"crustaceans\" as delapouite/shrimp, so the line is true as written, though the first reader left that picture unread.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Microcarbo melanoleucos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”. “Crustaceans” and “insect larvae” are Wikipedia’s words.",
+   "key_sha256": "124e8bdc44079b98913ffae5b3383e8f7d787e4be5ba89a704c8207eed08b984",
+   "note": "The grounds hold both words: “an unusually high proportion … of crustaceans” and “Eels and insect […].” The picture under “crustaceans” was read as “a shrimp or prawn seen from the side”, so the note's claim that a shrimp stands for crustaceans holds.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s6"
+   ]
+  }
+ ]
+}

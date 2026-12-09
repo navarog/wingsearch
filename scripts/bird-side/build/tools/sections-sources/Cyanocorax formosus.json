@@ -1,0 +1,26 @@
+{
+ "bird": "Cyanocorax formosus",
+ "files": {
+  "sections/wikipedia/White-throated_magpie-jay.html": {
+   "url": "https://en.wikipedia.org/wiki/White-throated_magpie-jay",
+   "fetched": "2026-12-07T13:00:39Z",
+   "bytes": 185083,
+   "sha256": "e61ee912b3bcd8c544c9c0be3e995cdcf86022420d52da618411318ea2c3dca2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28823117.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28823117.json",
+   "fetched": "2026-12-05T05:37:51Z",
+   "bytes": 26787,
+   "sha256": "6c751d1b420e34ffd73790137f13dd3e6f6d0f1ae9a03d46d4998e716f44013c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28823117.html": {
+   "url": "https://www.wikidata.org/wiki/Q28823117",
+   "fetched": "2026-12-07T13:00:44Z",
+   "bytes": 145436,
+   "sha256": "459f7024d782c1de7bf6f72c05a2867ab0b729de6c88d33241fb44dd219157aa",
+   "licence": "CC0 1.0"
+  }
+ }
+}

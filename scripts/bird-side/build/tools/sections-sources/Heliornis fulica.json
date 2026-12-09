@@ -1,0 +1,26 @@
+{
+ "bird": "Heliornis fulica",
+ "files": {
+  "sections/wikipedia/Sungrebe.html": {
+   "url": "https://en.wikipedia.org/wiki/Sungrebe",
+   "fetched": "2026-12-07T12:59:26Z",
+   "bytes": 339505,
+   "sha256": "69180e2079df8a5ec21b7eb05b0f1ad7571fa586ed636a4dc179cfb800a64f95",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1086846.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1086846.json",
+   "fetched": "2026-12-05T05:36:34Z",
+   "bytes": 136484,
+   "sha256": "d05c6357d040e3fdc488437ec3fcfb26be701d16948c7d959db103dd3dae8d8f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1086846.html": {
+   "url": "https://www.wikidata.org/wiki/Q1086846",
+   "fetched": "2026-12-07T12:59:32Z",
+   "bytes": 488441,
+   "sha256": "d51a2873c25b6461247d4be7a7bb7f5ad6052768951795e1efa1f464f23ef0a2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

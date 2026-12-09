@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eubucco bourcierii",
+ "common": "Red-Headed Barbet",
+ "card": {
+  "id": 664,
+  "common": "Red-Headed Barbet",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 26,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This species was Wingspan designer Elizabeth Hargrave’s “spark bird”—it made her want to be a birder.",
+  "power": "From the general supply, gain 1 [wild] of a type in another player’s personal supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Eubucco bourcierii.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 14,
+  "lines_to_read": 21,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. One heading is of a form of this bird: “EUBUCCO BOURCIERI SALVINI (Shelley). SALVIN’S BARBET.” in Ridgway 1914, leaves 342 to 344 (printed pages 317 to 319), a catalogue’s entry (how it differs from the typical form, plumage, measures, a line of where it is found, older names); the genus’s characters and a key stand before it (leaves 339 to 342). Nothing there on how the bird lives. The other headings are other birds’: a quail-dove (“11. Geotrygon bourcieri”, the British Museum’s Catalogue of Birds, vol. 21, leaf 601; Sclater and Salvin 1869, leaf 171) and two other barbets in lines of the key. No account of this bird in a held book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

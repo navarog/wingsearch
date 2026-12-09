@@ -1,0 +1,126 @@
+{
+ "bird": "Puffinus puffinus",
+ "fills": [
+  {
+   "area": "su-WLS",
+   "kind": "breeds",
+   "words": "it nests on the coast of Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "FRO",
+   "kind": "breeds",
+   "words": "breeds in considerable numbers in the Færoes",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "is met with on the coast of Norway",
+   "fact": "map3"
+  },
+  {
+   "area": "ISL",
+   "kind": "lives",
+   "words": "plentiful in the south-west of Iceland",
+   "fact": "map4"
+  },
+  {
+   "area": "IRL",
+   "kind": "breeds",
+   "words": "Ireland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "breeds",
+   "words": "France, the Isle of Man, the Channel Islands, the Azores, Canary Islands, and Madeira",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IMN",
+   "kind": "breeds",
+   "words": "France, the Isle of Man, the Channel Islands, the Azores, Canary Islands, and Madeira",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GGY",
+   "kind": "breeds",
+   "words": "France, the Isle of Man, the Channel Islands, the Azores, Canary Islands, and Madeira",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JEY",
+   "kind": "breeds",
+   "words": "France, the Isle of Man, the Channel Islands, the Azores, Canary Islands, and Madeira",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-PAZ",
+   "kind": "breeds",
+   "words": "France, the Isle of Man, the Channel Islands, the Azores, Canary Islands, and Madeira",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "breeds",
+   "words": "France, the Isle of Man, the Channel Islands, the Azores, Canary Islands, and Madeira",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "breeds",
+   "words": "France, the Isle of Man, the Channel Islands, the Azores, Canary Islands, and Madeira",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "Scotland, and Northern Ireland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "breeds",
+   "words": "Scotland, and Northern Ireland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "perhaps also on Lundy, where it is well known as the “Cuckle”; and in the Scilly group, off Cornwall",
+   "why": "no area of the map’s set has the name of Lundy or of the Scilly group, and of Lundy the book says only “perhaps”",
+   "fact": "nd1"
+  },
+  {
+   "words": "several in the Orkneys and Shetlands",
+   "why": "no area of the map’s set has these names",
+   "fact": "nd2"
+  },
+  {
+   "words": "On the east side of the mainland of Great Britain, though the bird is plentiful, especially near fishing-banks, no nesting-places are known",
+   "why": "one side of an island, told by a direction; no area of the map’s set is named Great Britain, and the book knows no nesting-place there",
+   "fact": "nd3"
+  },
+  {
+   "words": "throughout the North Sea",
+   "why": "a sea, not a land",
+   "fact": "nd4"
+  },
+  {
+   "words": "has occurred in South Greenland",
+   "why": "the book says only that the bird “has occurred” there, which is how it tells of a straggler",
+   "fact": "nd5"
+  }
+ ]
+}

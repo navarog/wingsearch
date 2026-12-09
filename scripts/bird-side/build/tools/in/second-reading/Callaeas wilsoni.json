@@ -1,0 +1,67 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals in the print, as in the words; full stop after WILSONI and inside the closing bracket both present.",
+   "words": "GLAUCOPIS WILSONI. (BLUE-WATTLED CROW.)"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The wattles, which form a distinguishing feature in this bird, are, during life, of a bright ultramarine-blue; but they fade soon after death and in the dried state become almost black."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All decimal points are raised points in the print, as in the words. The picture is small; in 'hind toe and claw' the n of 'and' is slightly blurred but reads as n.",
+   "words": "Total length 16·5 inches; extent of wings 20·5; wing, from flexure, 7·25; tail 7·75; bill, along the ridge 1·25, along the edge of lower mandible 1; tarsus 2·5; middle toe and claw 2·15; hind toe and claw 1·5."
+  },
+  "voice5-1": {
+   "same": true,
+   "note": "The first word stands as 'THIS' in small capitals after the opening initial (type style, not counted).",
+   "words": "This singular representative of the Crow family is sparingly dispersed over the North Island, being very local in its distribution."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It is met with more frequently in the wooded hills than in the low-timbered bottoms, but its range is too eccentric to be defined with any precision."
+  },
+  "voice6-1": {
+   "same": true,
+   "words": "The notes of the male are loud and varied; but the most noticeable one is a long-drawn organ-note of surpassing depth and richness."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "This species subsists chiefly on small fruits and berries."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "I have sometimes found its crop distended with the ripe pulpy seed of the tataramoa (Rubus australis), or with the berries of the kaiwiria (Parsonia albiflora); and it is said to feed also on the leaves of the thistle and wild cabbage."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Its wings are small and rounded, and its flight is consequently feeble and generally limited to very short distances."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "Long dash between 'spread' and 'a movement' as in the words.",
+   "words": "Its progression through the forest is usually performed by a succession of hops, the wings and tail being partially spread—a movement precisely similar to that of the Huia (Heteralocha acutirostris) already described."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "In disposition the Kokako appears to inherit the characteristics of the Crow family, being very shy and crafty."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Nothing is yet positively known of the breeding-habits of this species."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Raised point in 16·5.",
+   "words": "Total length 16·5 inches"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "Raised points in 16·5 and 20·5.",
+   "words": "Total length 16·5 inches; extent of wings 20·5"
+  }
+ }
+}

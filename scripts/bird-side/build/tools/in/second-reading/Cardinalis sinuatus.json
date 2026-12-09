@@ -1,0 +1,74 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three heading lines. 'CARDINALIS SINUATUS.' and 'PLATE XXXIII.' are in full capitals as given; 'Bonaparte', 'The Texan Cardinal Bird' and 'Male and Female' are in small capitals with larger initials (type style). No dash between 'XXXIII.' and 'Male', as in the words.",
+   "words": "CARDINALIS SINUATUS. — Bonaparte. The Texan Cardinal Bird. PLATE XXXIII. Male and Female."
+  },
+  "range16-1": {
+   "same": true,
+   "note": "'coun-tries' is divided at a line end; one word.",
+   "words": "one of the most delicately colored of the many fine-plumaged birds which inhabit the southwestern countries of this Republic, and it is another of the birds of Mexico whose range of locality northwardly extends to within the limits of the United States."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Our bird is, however, resident in Texas, or of but limited migration during the coldest season."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Though not very closely resembling the beautiful Cardinal bird of the Northern States (Cardinalis virginianus), its general form, particularly its lengthened and handsome crest and long tail, are strictly similar, and its habits are of the same general character. The bill, however, in the present species will be found to be singularly different from that of any other bird of this genus."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "The bird now before the reader was originally described as a bird of Mexico, in the Proceedings of the Zoological Society of London, by Charles Lucian Bonaparte, Prince of Canino"
+  },
+  "range7-1": {
+   "same": true,
+   "words": "His specimens were obtained near the city of Mexico."
+  },
+  "range8-1": {
+   "same": true,
+   "words": "Within the limits of the United States, this species was first observed by Capt. J. P. McCown, of the United States Army, at Ringgold Barracks, in Texas."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "we observed the first specimen of this bird but little beyond the crossing of the San Pedro river."
+  },
+  "habitat2-2": {
+   "same": true,
+   "words": "perched on a bush, and seemed weary and lost, and was probably a wanderer, as no more were observed until we reached El Paso."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "At this place, in the vicinity of the habitations of man, we found it quite common, frequenting the hedges and trees, and continued to see it occasionally on our road until we left civilization behind us."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Raising its crest erect as it moves actively about in search of food, it emits at intervals a clear, plaintive whistle, varied by a few detached notes."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "The print has a closing double quotation mark after 'Mexico.'; it stands after the last word given and was not compared.",
+   "words": "It is said to be quite common on the Rio Grande river and in Mexico."
+  },
+  "range12-1": {
+   "same": true,
+   "words": "This species was also found in Texas by Mr. John H. Clark, zoologist, attached to the Mexican boundary surveying party. In Mexico, particularly in the States of Tamaulipas and Nueva Leon, Lieut. Couch observed it in considerable numbers."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length of skin, about 8 inches"
+  },
+  "name1-1": {
+   "same": true,
+   "note": "'pre-senting' is divided at a line end; one word.",
+   "words": "This beautiful species, though in general form and appearance presenting the characters of Cardinalis, is quite different in the form of the bill, and has been placed by the distinguished and accomplished naturalist who first described it (the Prince of Canino) in a subdivision which he names Pyrrhuloxia"
+  },
+  "range15-1": {
+   "same": true,
+   "note": "The 'n' after the 'k' in 'known' is slightly broken in the print but reads as 'n'.",
+   "words": "It appears to be restricted to Mexico and the southern part of Texas, though its northern range may yet be ascertained to extend farther than at present known."
+  }
+ }
+}

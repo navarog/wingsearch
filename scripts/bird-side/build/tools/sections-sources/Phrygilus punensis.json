@@ -1,0 +1,26 @@
+{
+ "bird": "Phrygilus punensis",
+ "files": {
+  "sections/wikipedia/Peruvian_sierra_finch.html": {
+   "url": "https://en.wikipedia.org/wiki/Peruvian_sierra_finch",
+   "fetched": "2026-12-07T12:51:24Z",
+   "bytes": 98336,
+   "sha256": "7cf6afc931b6d9c40624a4a49995c7227b1f18328e0c882950436be3c10d56a7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q843305.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q843305.json",
+   "fetched": "2026-12-05T05:34:10Z",
+   "bytes": 106229,
+   "sha256": "653dfbbf47461d617a585083b32cd45db2d6ab0b775d006e332812c71baef1a0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q843305.html": {
+   "url": "https://www.wikidata.org/wiki/Q843305",
+   "fetched": "2026-12-07T12:52:00Z",
+   "bytes": 383766,
+   "sha256": "00a199c9f16d15bc5860862afcc1b67d71a8cac11d929c657463e36b43ff36b6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

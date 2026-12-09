@@ -1,0 +1,63 @@
+{
+ "bird": "Setophaga ruticilla",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Breeds in much of its U. S., and all of its British American range",
+   "fact": "map3"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Breeds in much of its U. S., and all of its British American range",
+   "fact": "map3"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "winters in the West Indies, Mexico, and Cent. and S. Am.",
+   "fact": "map2"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "winters in the West Indies, Mexico, and Cent. and S. Am.",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "winters in the West Indies, Mexico, and Cent. and S. Am.",
+   "fact": "map2"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "winters in the West Indies, Mexico, and Cent. and S. Am.",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "but chiefly Eastern",
+   "why": "a side of the continent, told by a direction; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "W. to the Great Basin regularly",
+   "why": "a limit (“W. to”): how far west it goes regularly; and no area of the map’s set is named the Great Basin",
+   "fact": "nd2"
+  },
+  {
+   "words": "casually to Upper and Lower California",
+   "why": "the book has it reach there only casually, not regularly: a limit of its range (“to”), not a place where it lives",
+   "fact": "nd3"
+  },
+  {
+   "words": "abundantly from the Northern States northward",
+   "why": "a direction (“northward”) from a part of the United States that is no area of the map’s set",
+   "fact": "nd4"
+  }
+ ]
+}

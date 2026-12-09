@@ -1,0 +1,870 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This duck’s common name points to a spot of pink in a corner of the black pattern on its head. The spot can be noticed only from close by.",
+   "key_sha256": "6a7ef5988352c14f73818c5651cfdcd3482cdced6e8a30d05a0fff84ccb78de4",
+   "note": "Matches \"refers to a […]\" and \"only noticeable at […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A seldom-used Australian name is zebra duck; where that name comes from is easier to see.",
+   "key_sha256": "ec13f4c1bd3713db3d77a9fa31780da0bc15ec50734c5c3a95ce06f99962166f",
+   "note": "Matches \"making the origin […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book describes the spot as an oblong mark of rose-pink, behind the dark patch that surrounds the eye.",
+   "key_sha256": "583d6db659abdbd6cb85ad11d14a4606bbd3faf934f969d7611fc2c9e629b9c7",
+   "note": "Gould's 1865 Handbook says \"behind the dark patch surrounding the eye an oblong mark of rose-pink\". The line leaves out \"immediately beneath this line\", which is an allowed omission.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The pink spot holds carotenoid pigments. No other member of its order, the Anseriformes, is known to have such pigments in its feathers.",
+   "key_sha256": "b467c4ed54f417b9e4f19e45391e22fe383228aa47e2629afd6395426cd8e38d",
+   "note": "Matches \"the only member […]\". The hedge \"known\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 38–40 cm",
+   "key_sha256": "1bb280609ba13a9fb5ddb8896b25a8274d59118f13fd2cb84e414739b1533062",
+   "note": "\"38–40 cm length\". The number, unit and span match, and the source calls it a length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its back and the crown of its head are brown, and its sides are barred in black and white. Black patches at the eyes stand on a face that is white otherwise. Together these make the bird unmistakable.",
+   "key_sha256": "529938faf1bead82b216f2bab14f4692458d83f0b5883a33716b6bb55f9ff950",
+   "note": "Restates \"brown back and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book adds colours: a bill that varies from greenish grey to bluish olive, and legs and toes that are emerald-green in some specimens and yellow-brown in others.",
+   "key_sha256": "5a1b5fed94cfecfe7b412dfed6036210fe1b5508bcdaf8e55a5ad6ca08671df1",
+   "note": "Gould 1865: \"bill varies from greenish grey to bluish olive\" and \"tarsi and toes emerald-green in some specimens and yellow-brown in others\". Rendering \"tarsi\" as \"legs\" is plainer wording.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book found male and female so alike in plumage that they could not be told apart for certain; the male, it says, is generally the larger.",
+   "key_sha256": "b54f977b0d62663aeb445e36c7d08f6ef9761f499b818370add845d111423bb0",
+   "note": "Gould 1865: \"so perfectly similar in plumage as not to be certainly distinguished; but the male is generally the larger\". The hedge \"generally\" is kept.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are a little duller. Apart from that, every plumage looks much the same.",
+   "key_sha256": "75b0096380923c18af4851814adc2d1fe8b4a8c06e3f488d6c08bae54a519739",
+   "note": "Matches \"Juveniles are slightly […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wherever water is standing, this duck can appear, above all in the dry regions inland.",
+   "key_sha256": "afae72f6f5ccce44c46348f92d5b57ab81df5e57a3d84f19ca9a5c674e10a209",
+   "note": "Matches \"can appear anywhere […]\". The rainfall figure is omitted, which is allowed.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "rain",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yearly rain in the dry inland regions, rarely over: 380 mm",
+   "key_sha256": "538faee061891834f05027d9e77e9cfb45065b78ba44a5515a3205d045c69f3e",
+   "note": "The figure matches \"annual rainfall rarely […])\" in the dry inland regions, and the line keeps the hedge \"rarely\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says shallow freshwater lagoons seem to be the places it likes best.",
+   "key_sha256": "d52206e31ede8af2b8a4c898356c99ab8f7f715e3fc3c3a062ac01cd2a043eb8",
+   "note": "The citation gives Gould, Handbook to the Birds of Australia, 1865, a book of that year. The line follows \"Shallow freshwater lagoons seem to be its favourite places of resort\" and keeps \"seem\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New South Wales, the book goes on, it could be looked for at all times in the rainy season, when flats and hollows were filled with water for a while. In seasons of drought it was seldom met with.",
+   "key_sha256": "8fce7ec2dbc390b08e367071a383be58e5fabef3d9ea7437ae9698fe6878ef98",
+   "note": "This matches \"in New South Wales during the rainy season, when the flats and hollows are temporarily filled with water... its presence may at all times be looked for\" and \"seldom to be met with during seasons of drought\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When years are good, they crowd in large numbers onto shallow flood plains.",
+   "key_sha256": "b5aca3b342e4be7ab5308cbae46aa1bac74e878019b79bb9b48bd789fdf57130",
+   "note": "This follows \"In good years […]\" closely.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It depends on plankton, and on insects, mollusks and crustaceans as well.",
+   "key_sha256": "b20c7e8c1beaacc64f0979edea4a2531d55afecd6fcd76bab152f87281536ad5",
+   "note": "This matches \"dependent on plankton […]\"; only the order of the list is changed.",
+   "rests_on": [
+    "wp:Food/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is big and spatula-shaped, as the Australasian shoveler’s is; the shoveler is the larger bird.",
+   "key_sha256": "2eb9fb1abf8ed7034e4f3280c9db209b22d5037f6745194cb079ff02d88c01ea",
+   "note": "\"has a large […]\" says the pink-eared […] the smaller bird, so the shoveler is the larger.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "bill1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is well made for straining tiny living things out of the water. Bendy flaps on it steer the water so that the duck can filter plankton, algae among it, efficiently.",
+   "key_sha256": "82e65470bd832bc1fac6b1cd806248cbb3e6a588173aee6e6507d130feb564ab",
+   "note": "This matches \"well designed for […]\".",
+   "rests_on": [
+    "wp:Food/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it feeds on the “lower animals”, and that rain filling the flats and hollows gives life to myriads of them.",
+   "key_sha256": "4fec15c0b91571448cc4997e272fb2a9ac0644b45081863a4f29388d93412cab",
+   "note": "The 1865 Gould book says \"giving life to myriads of the lower animals upon which this Duck feeds\" of the flats and hollows temporarily filled with water in the rainy season.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These ducks are moved to nest when pools dry out and fill again, which raises the levels of organic material.",
+   "key_sha256": "c4c047c9dcab39948cfc1735f0fee8447761fc3a9c8727c8f4519ffb08fd612c",
+   "note": "This matches \"Nesting is stimulated […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where conditions are not right for it, breeding may be cut off completely.",
+   "key_sha256": "596b5690541c4ee509b1a8f74462bfb70aba8b6f4804684577267df90b1e0ca2",
+   "note": "\"when conditions do […]\" is followed, and the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "nest3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book could tell nothing of its breeding: no particulars whatever had yet been found out. Its writer supposed that the bird finds places that suit it toward the interior, and doubtless breeds there.",
+   "key_sha256": "dc5c4c3a0c0a6b5b51097226eff2026b81e9739270441ef9451a3156f379faa3",
+   "note": "The book says 'we may reasonably suppose that toward the interior it finds situations suited to its existence, and where it doubtless breeds' and 'no particulars whatever have yet been ascertained'. The line keeps the supposition and the 'doubtless'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it is generally seen in small companies, swimming over the calm lagoons.",
+   "key_sha256": "24ee8990a2523ba52ba924315f875ae5d60326e82bd5b917906859be5cfbeba8",
+   "note": "The book says it 'is generally seen in small companies of from six to twenty in number, swimming over the placid lagoons'. The line keeps the 'generally' and only leaves out the count.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all its tribe that the writer had watched in the wild, none looked more elegant or graceful than this little duck.",
+   "key_sha256": "765ed7dcebbb2ff480f955f0622f1a051e982f7b2cd4d7cbc701982714f3cabc",
+   "note": "The book says 'No one of the tribe that I have observed in a state of nature presents a more elegant or graceful appearance than this little Duck'. The line restates this plainly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls its flight very powerful and swift.",
+   "key_sha256": "e01b045be082821344cc35465936c4a88828d04c0d05f61c096c81a4a2f3f0d7",
+   "note": "The book says 'Its flight is very powerful and swift.' The line matches it.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "fly1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls these ducks highly mobile.",
+   "key_sha256": "4bb15c2616a94aae3578932f17c866619d2d9586c1c9fdd11058694a17e22cef",
+   "note": "The article calls them 'Widely distributed throughout […]'. The line matches it.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book speaks of its southern portion; New South Wales, which it names for the rainy season, is filled too. Tasmania, which the book says the bird visits occasionally and very irregularly, is not filled.",
+   "key_sha256": "ca643bbe72cee15c06b0fcfba4ccb810933b1c30aa96965b91575ef775a4d4b2",
+   "note": "The legend fills 'Australia (main part)' from 'the southern portion of that country' and fills New South Wales from 'in New South Wales during the rainy season'. Tasmania stands under 'Named in the book, not drawn', with 'occasionally visits Tasmania; its occurrence there, however, is very irregular'. The line describes this as it stands.",
+   "rests_on": [
+    "range3",
+    "habitat2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This duck is found in Australia, and is spread widely all through the country.",
+   "key_sha256": "7a28397e4b07b07aa2210d1523010e4643b708e88c009bdcddec92a30139bc24",
+   "note": "The article says the duck is 'found in Australia' and 'Widely distributed throughout Australia'. The line matches both.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has it very generally spread over the southern portion of Australia, though its writer found it by no means common in any part he visited.",
+   "key_sha256": "04111977f78eab32d51889609a155d99442c02a2e80006d21692143e43035672",
+   "note": "The book says 'by no means a common bird in any part of Australia that I have visited, it is very generally distributed over the southern portion of that country'. The line keeps both parts.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tasmania, the book says, it visits occasionally and very irregularly; the writer put the length of the gaps down to some peculiarity of the season.",
+   "key_sha256": "ce18c8859e4d5db0453fc6722ab2924a09b3c74d1108bface9e45397d98311d8",
+   "note": "The book says 'occasionally visits Tasmania; its occurrence there, however, is very irregular, the shortness or duration of the intervals being evidently influenced by some peculiarity of the season'. 'Put down to' fairly renders 'evidently influenced by'.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same 1865 book says it had never yet been seen outside Australia, nor even on that country’s northern shores.",
+   "key_sha256": "c7fac485e95b06643c6151b5c90379786700163f20796beb23c5eddf7f0d52bd",
+   "note": "The book says 'it has never yet been seen out of Australia, or even on the northern shores of that country'. The line matches it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People hunt this duck in every region of Australia except Tasmania.",
+   "key_sha256": "7619eb9063d3b20d9109e99a1ec2d4377b6e9a262800ae99e76a40a4c33c9048",
+   "note": "The line matches \"hunted in all […].\"",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Animal welfare groups are against the hunting. They hold it to be unacceptably cruel.",
+   "key_sha256": "a3e5ca3c458ff62430239b4c19dacf6685f7d9ebc2cb06ee3a0331a4635299ea",
+   "note": "The line matches \"opposed by animal […].\"",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting ducks with shotguns causes injuries, Australian studies say. One study X-rayed ducks caught with nets in Victoria, and found how large a share of all the ducks that are hunted go on living with shot pellets lodged in their bodies.",
+   "key_sha256": "1c6faa28c6422a983fb828970f9562a6a07c0af3c952d5bc4a85bc3ef362be3e",
+   "note": "The grounds carry \"According to Australian […]\" and \"X-ray study […]\". The line keeps the study to Victoria and adds nothing.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s2",
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "shot",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Share of hunted ducks carrying shot: 6–19%",
+   "key_sha256": "853a91c60106db4a252f00e090fae0db592b5c7bfa6c8cfcd5947ec2cff1a5a7",
+   "note": "The source gives \"between 6% and […]\". The span, unit and subject are the sentence's.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These ducks also feed by “vortexing”: two of them spin round a middle point, each with its head at the other one’s tail. The turning column of water gathers the food together.",
+   "key_sha256": "bb25ea6390a63007fbc1084e8fc026e175e2d7277d58a35fcc1da00f6b1b5bb8",
+   "note": "The line matches \"two ducks spin […].\"",
+   "rests_on": [
+    "wp:Food/p1/s3"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book found this little duck so unafraid and so little shy when a man came near that it stood in singular contrast to the other members of its family.",
+   "key_sha256": "0eff4a89d94a5b4b9679ce2dd9243a8ffc1018234a5441dcf3f2cf4826e5bffb",
+   "note": "Gould's 1865 Handbook says \"betraying so little fear and shyness on the approach of man, as to present a singular contrast in this respect to the other members of the family.\" The book and year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other member of its genus, Malacorhynchus, is alive today. A close relative from New Zealand, Scarlett’s duck, was slightly larger; it is extinct.",
+   "key_sha256": "fd6bfae641e38cf19e7a1310ac704d73e46973a237db963dbad62ddb506ed823",
+   "note": "The line matches \"only living member […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book already heads its account Malacorhynchus membranaceus, the scientific name still in use, and calls the bird the Pink-eyed Duck.",
+   "key_sha256": "e0933066e7a18bac81bc037ba8709e49b3a11a40ad33ea6dd6395092352ffc10",
+   "note": "Gould 1865 heads the account \"MALACORHYNCHUS MEMBRANACEUS. Pink-eyed Duck.\" Wikipedia gives \"Malacorhynchus membranaceus\" as the current name.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By that book, Pink-eyed Duck was the name among the colonists of Swan River, and Wrongi the name among the Aborigines of New South Wales.",
+   "key_sha256": "2d747be3e8c7ef92179f6747ceb0860251d0fce47e7ae9bf515c0b9175a377ce",
+   "note": "The book gives \"Pink-eyed Duck, Colonists of Swan River\" and \"Wrongi, Aborigines of New South Wales\" (Gould 1865, p. 372).",
+   "rests_on": [
+    "habitat1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an ornithologist from England, described it first, in 1801, as Anas membranacea.",
+   "key_sha256": "edc0162d0f183d1bf527b92b9a33ac905db0de2e348078e157f9c53627ab215f",
+   "note": "The line matches \"first described by […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Western Australia, early colonists reportedly called it the New Holland duck.",
+   "key_sha256": "24d0390c0705bf490171a837921426144997586e53ad4cd38dbd65dc709743fe",
+   "note": "The grounds say the bird 'was reportedly known […]'. The line keeps 'reportedly'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Who its nearest relatives are is a puzzle. They may be the shelducks; or it may stand nearer to the stiff-tails and the musk duck. The dabbling ducks, in any case, are no close relatives of it.",
+   "key_sha256": "af293d4d10384baf64f6fb3a6ab81e8b3629220f64fb690f571d57af23ed0327",
+   "note": "The line keeps the grounds' hedges: 'may be most […]' and 'may be closer […]'. It matches 'in any case […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a count of the eggs in a clutch that a page may show. Read for it: Wikipedia, “Pink-eared duck”, the revision of 21 November 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, pp. 372–373: the book says that no particulars of the bird’s breeding had yet been found out. Wikidata, item Q917578, as it stood on 15 November 2026: a “litter size” of 7.24, a number with a fraction and by its look a mean, which a page does not show as a count.",
+   "key_sha256": "308caf31698bed88ea14dc826d73955fe8245c23de609b8dc6d21573a4759c76",
+   "note": "No sentence, list, caption or box row of the article gives a clutch count. Gould says 'no particulars whatever have yet been ascertained' of breeding. Wikidata's P7725 'litter size: 7.24' is as the line describes it."
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan that a page may show. Read for it: Wikipedia, “Pink-eared duck”, the revision of 21 November 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, pp. 372–373: none. Wikidata, item Q917578, as it stood on 15 November 2026: a wingspan of 64, whose only source is a work that this site links and never copies.",
+   "key_sha256": "81ed9e02a9516524abeffb82956a7659a659caf978fbeb45900b1c4bd8203fa2",
+   "note": "No part of the article gives a wingspan. Wikidata's P2050 'wingspan: 64' is 'stated in: Handbook of the Birds of the World', as the line says. That the site never copies that work is not shown by the grounds but is not against them."
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s: one for a grown male, one for a grown female.",
+   "key_sha256": "0dbf70ab36ada99fa7973c0dcf845e89a867566b1b2e37e676adf6345b921b95",
+   "note": "Wikidata gives 'mass: 404 gram' marked male and adult weight, and 'mass: 344 gram' marked female and adult weight. These match the page's two weights.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A shrimp stands for “crustaceans” and a beetle for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "603ce8a5b0287d5b2111c1ea62a78410410f1c0de6e634a5db7025f813f05a64",
+   "note": "'insects' is Wikipedia's word and the beetle picture was read as a stand-in. 'crustaceans' is also Wikipedia's word, but the reader left the picture under it blank ('unread'), so the grounds do not show that it reads as a shrimp, beyond the file name 'delapouite/shrimp'.",
+   "rests_on": [
+    "wp:Food/p1/s1",
+    "wp:Food/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it also occasionally visits Tasmania; its occurrence there, however, is very irregular”, and the map does not draw it: the book says the bird visits it occasionally, and that its coming there is very irregular; a land of such visits is not filled.",
+   "key_sha256": "32744e7db93d42897237e0a44c54e44ac87298a7567aad71e8b957937887233b",
+   "note": "Gould says 'it also occasionally visits Tasmania; its occurrence there, however, is very irregular'. The map does not list Tasmania as filled.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the northern shores of that country”, and the map does not draw it: the book says the bird had never yet been seen there; and shores told by a direction are no area of the map’s set.",
+   "key_sha256": "7488d1c97a40df9453548505bf27f57840f04ac2481e29432098b95b92e29842",
+   "note": "Gould says 'it has never yet been seen out of Australia, or even on the northern shores of that country'. That phrase is a direction-bounded strip, not a named area of the map's set.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1865. The north of the mainland is filled too, though the last line below has the bird never yet seen on the northern shores. Tasmania is left plain, though the first line below has the bird all through Australia.",
+   "key_sha256": "30cbd78126ccf4e2f93829397fb2c98ae5ee211667e27800862cea925a7cc521",
+   "note": "The map does fill 'Australia (main part)' whole, against Gould's 'never yet been seen ... on the northern shores'. But the first line listed below is Gould's 'very generally distributed over the southern portion of that country', which does not put the bird all through Australia. Only the later Wikipedia-based line ('spread widely all through the country') does, so it is unclear which line 'the first line below' means.",
+   "rests_on": [
+    "range3",
+    "food1",
+    "range3",
+    "habitat2",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Although this is by no means a common bird in any part of Australia that I have visited, it is very generally distributed over the southern portion of that country”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "509c241daa7ec1d966d9c524c48ae57d29db9a43c8cd29e9cc2d45d1f126e334",
+   "note": "Gould says the bird 'is very generally distributed over the southern portion of that country' (Australia), which carries 'Lives'. He means only the southern part of the mainland, which the rule allows, and Tasmania, which he treats apart, is not in 'main part'.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in New South Wales during the rainy season”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a72de28b9a76c8d628a071361506041b5cea4bb1b50d5bbaa6f7d13b889a5af0",
+   "note": "The book says \"in New South Wales during the rainy season ... its presence may at all times be looked for\", so the bird is found there. The book means only the rainy season and the flooded flats, which is no fault under the rule.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The pink spot",
+   "key_sha256": "ed4c7d6f40f18537554ee95debbdda109a976ea38a35e5db5d530c7ff03c28df",
+   "note": "The grounds say \"Its vernacular name […]\" and describe the \"oblong mark of rose-pink\" and the carotenoid pigments \"in the characteristic […]\". The title claims nothing more than these lines.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "size2",
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight",
+   "key_sha256": "d4944d0e59ed1031b59dd27a4ea6d3a978fb04067bc3b76ecd9e9a00831c3826",
+   "note": "Wikidata gives \"mass: 404 gram; sex or gender: male organism; role: adult weight\", which matches the row name.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight",
+   "key_sha256": "7dd7ef56a8614ad16d70195e27d4bd35401e0e50c11e014695379677e174de45",
+   "note": "Wikidata gives \"mass: 344 gram; sex or gender: female organism; role: adult weight\", which matches the row name.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "22f4da1eb25053f329a51c35c4540d7e14281509b36e5262a37bb91cd47225f3",
+   "note": "Everything under the title is length (38–40 cm), weights, plumage and colours, so \"Size and look\" claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s2",
+    "size2",
+    "size1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which matches the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Birds in a small company, in an 1865 book",
+   "key_sha256": "dd1d97f66a39ae4f0537fbb47e49d38b710bb2c6eeea2410aab911abe9f23fd4",
+   "note": "Gould writes that the duck \"is generally seen in small companies of from six to twenty\". The label drops \"generally\" and can be read as saying the bird always keeps in such companies.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words under the pictures are Wikipedia’s.",
+   "key_sha256": "6b06eeefe825f0e63178578924e880b1c4f7ee0ea919331cca46caa49b7075b3",
+   "note": "Both \"crustaceans\" and \"insects\" stand in the Wikipedia sentence \"They are dependent […].\" The insect picture was read as a scarab beetle and judged a stand-in, which is what the line says.",
+   "rests_on": [
+    "wp:Food/p1/s1",
+    "wp:Food/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865. The north of the mainland is filled too, though the book’s line below has the bird never yet seen on the northern shores. Tasmania is left plain, though the line from Wikipedia’s article has the bird all through Australia.",
+   "key_sha256": "9efe1a3a8b641256352babedfd152ff66f0e8770b3d5a8c93a8f3b5e6e9cdc8c",
+   "note": "The map rule gives \"Lives: Australia (main part), New South Wales\" and lists Tasmania and \"the northern shores\" as named, not drawn. Gould 1865 says it has \"never yet been seen... on the northern shores\", and Wikipedia says \"Widely distributed throughout Australia\", so the note's contrasts match its grounds.",
+   "rests_on": [
+    "range3",
+    "food1",
+    "range3",
+    "habitat2",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "In an 1865 book, generally seen in small companies of",
+   "key_sha256": "3b85d4bc5e98f484f0b27297723da21567feaffdc46d578f98f3d5d58989c97b",
+   "note": "Gould 1865 says \"generally seen in small companies of from six to twenty in number\". The title keeps \"generally\" and names the right kind of source and year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book speaks of its southern portion; New South Wales, which it names for the rainy season, is filled too. Tasmania is filled as well, though the book says the bird visits it occasionally and very irregularly.",
+   "key_sha256": "ec0d6defeedb24564feea797db97179640455a1ca411703c7f3721eaada9611a",
+   "note": "The map fills 'Australia (main part)', 'New South Wales' and 'Tasmania' under Lives. The book speaks of 'the southern portion of that country', 'in New South Wales during the rainy season' and 'occasionally visits Tasmania; its occurrence there, however, is very irregular', exactly as the line says.",
+   "rests_on": [
+    "range3",
+    "habitat2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865. The north of the mainland is filled too, though the book’s line below has the bird never yet seen on the northern shores. Tasmania is filled for the book’s words on an occasional visitor, whose coming there it calls very irregular.",
+   "key_sha256": "8cb123a39b453b9544b1777bfba3c06f828da5a70e0e0a8c579cb6e40cf4a5a4",
+   "note": "The book is Gould's Handbook, 1865. 'Australia (main part)' is filled whole, though the book says it was never 'seen … on the northern shores of that country'. Tasmania is filled for 'occasionally visits Tasmania; its occurrence there, however, is very irregular'. Each part of the note matches its grounds.",
+   "rests_on": [
+    "range3",
+    "food1",
+    "range3",
+    "habitat2",
+    "range3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it also occasionally visits Tasmania; its occurrence there, however, is very irregular”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "abeea18247d2bea53159c42c0297b377dbb75cb7c96fd41f93b51bbf2a0ce48b",
+   "note": "The book does say the bird is found in Tasmania. But it 'occasionally visits Tasmania' and 'its occurrence there, however, is very irregular', and the page's own rule leaves unfilled a place where the bird is 'only a straggler'. It is unclear whether such rare, irregular visits carry the fill 'Lives' rather than that exception.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Malacorhynchus membranaceus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words under the pictures are Wikipedia’s.",
+   "key_sha256": "f2d784dbe845fffc5498bac78e3207719a0f4c395a19f2d6c514bae9de3b997f",
+   "note": "The picture under “insects” is a scarab beetle, which the grounds mark as a stand-in, as the line says. Both “crustaceans” and “insects” appear in Wikipedia's sentence “They are dependent […].”",
+   "rests_on": [
+    "wp:Food/p1/s1",
+    "wp:Food/p1/s1"
+   ]
+  }
+ ]
+}

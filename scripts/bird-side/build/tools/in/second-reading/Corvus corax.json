@@ -1,0 +1,111 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals 'THE RAVEN.'; a small speck stands just right of the full stop. Second line 'Corvus córax' in capitals and small capitals (type style) with the acute on the O, then a comma and 'Linnæus.' with the æ ligature.",
+   "words": "THE RAVEN. Corvus córax, Linnæus."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "Although a diminishing species, in consequence of the hatred entertained for it by sheep-farmers and the ease with which it can be trapped, the Raven still maintains itself in the British Islands."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "No comma after 'Wales' in the print, as in the words.",
+   "words": "In the south its numbers are somewhat influenced by the prices paid for young birds; but even now, from Kent to Cornwall, and along the rocky coasts of North Devon and Wales there is hardly a suitable headland in or near which a pair does not at least attempt to breed annually; while nests built in trees, although far rarer than formerly, are less uncommon than might be supposed at short distances inland."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Not long ago several pairs frequented Essex, but the Raven is now rare in the eastern counties and throughout the interior of England."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "On the hills and fells of the west and north it is still to be found; while in Scotland, and especially in the islands, it is by no means uncommon, provided there are cliffs suitable for its protection."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In Ireland it is still resident in the wilder parts, but its numbers have decreased of late years."
+  },
+  "range7-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "(occasionally met with",
+     "picture_has": "(occa- / onally met with",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The first line ends '(occa-' and the second line of the cut-out begins at its very left edge with 'onally': the letters 'si' of 'occasionally' are not in the picture (cut off at the left edge, it seems), so they could not be compared. Everything else agrees, Færoes with the æ ligature, the brackets, and 'are rather' at the end.",
+   "words": "The Raven is stationary in the Færoes, where pied birds (occasionally met with in the British Islands and elsewhere) are rather",
+   "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out lacks the first letters of its second line. On the whole lines of the page (leaf 429, lines 19 to 22) one line ends “where pied birds (occa-” and the next begins “sionally met with in the British Islands and elsewhere) are rather”: “occasionally” is whole in the print, and the first reading stands"
+  },
+  "range7-2": {
+   "same": true,
+   "words": "frequent. It very rarely visits Heligoland."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Scandi-navia' and 'dis-tributed' are divided at line ends; 'Spitsbergen' spelt with s.",
+   "words": "In Iceland and Scandinavia the bird formerly sacred to Odin is abundant, and it is said to have been observed once in Spitsbergen; while southward it is distributed all over Europe, especially in the wooded and mountainous districts, and along the sea-coast."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "'Brown-' / 'necked' falls on a line end, so the print cannot show by itself whether the hyphen belongs to the word; the words keep it.",
+   "words": "It inhabits the northern half of Asia down to the Himalayas; but between Palestine and the Cape Verde Islands it is represented by the smaller Brown-necked Raven, C. umbrinus, or by C. affinis, which has the nasal bristles pointing upwards and very long secondaries."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "'Guate-mala' is divided at a line end.",
+   "words": "In America the Raven is found across the continent from the Pacific to Greenland, and southward to Guatemala, but it is local and not common to the east of the Mississippi Valley."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest, often built or repaired early in February, though later on the fells, is generally a bulky structure when placed in a crag, but when in trees it is, according to my experience, smaller and more compact."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "A short thin dash between 3 and 5, longer and thinner than the hyphens of the lines below; raised points in '1·9' and '1·32'; colon after rufous-brown.",
+   "words": "The eggs, 3–5, rarely 6 or 7 in number, are bluish-green, flecked with olive-brown, sometimes sparingly, but at other times so thickly as to produce an almost uniform ash-brown appearance; exceptionally they are reddish-white, blotched with rufous-brown: average measurements 1·9 by 1·32 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "In defence of its nest the Raven is very bold, attacking even an Eagle; while its harsh, defiant, barking whow, whow, when once heard, will never be forgotten."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The first letter of 'linguistic' is broken in the print (the stem has a gap, so it looks like '!'); read as l.",
+   "words": "It has, however, softer and more musical notes, generally uttered early in the year, while the bird is performing aerial evolutions and frequent somersaults; and its imitative and linguistic powers in confinement are well known."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "There is a bold sweep in its flight unrivalled by that of any other Corvine bird."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "In its food it is omnivorous; and where it is persecuted on account of its supposed depredations among lambs and game it is shy and difficult of approach; but in other places it is very tame, and in Majorca I have seen pairs following the peasants, like Rooks, when the ground under the olive-trees was being ploughed."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The plumage of the adult is black, glossed with purplish-blue on the upper parts and the acuminate feathers of the throat; tail slightly rounded; bill, legs and feet black."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The print has 'in. ;' with the abbreviation point and then the semicolon.",
+   "words": "Length about 25 in.; wing 17 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "A semicolon follows 'in.' in the print; it lies after the last word given.",
+   "words": "Length about 25 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 17 in."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The female is slightly smaller than the male, the feathers on the throat are less developed, and her plumage, like that of the young, is less lustrous."
+  }
+ }
+}

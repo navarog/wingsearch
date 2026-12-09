@@ -1,0 +1,547 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Antrostomus vociferus",
+ "common": "Eastern Whip-Poor-Will",
+ "card": {
+  "id": 585,
+  "common": "Eastern Whip-Poor-Will",
+  "set": "promoUS",
+  "points": 3.0,
+  "wingspan_cm": 48,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "The namesake call of this nightjar has inspired works by Emily Dickinson and Hank Williams.",
+  "power": "Draw 2 new bonus cards. Keep 1, or discard 2 [wild] to keep both.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 46,
+   "page": "566",
+   "lines": [
+    [
+     46,
+     9
+    ],
+    [
+     46,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 46,
+     "page": "566",
+     "text_layer": "A. voci'ferus. (Lat. vociferus, voice-bearing. Figs. 378, 381, 383.) Whippoorwill. NiCtHT-jar.",
+     "text": "A. voci'ferus. (Lat. vociferus, voice-bearing. Figs. 378, 381, 383.) Whippoorwill. Night-jar.",
+     "differences": [
+      {
+       "text_layer": "NiCtHT-jar.",
+       "scan": "Night-jar."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. vociferus, of the genus Antrostomus, “Whippoorwill”, “Night-jar”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n45/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 46,
+   "page": "566",
+   "lines": [
+    [
+     46,
+     25
+    ],
+    [
+     46,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 46,
+     "page": "566",
+     "text_layer": "Length 9.00-10.00; extent 16.00-18.00; wing 6.00 or more; tail 6.00 or less; whole foot 1.40; longest rictal bristle about 1.50; the distance across from one corner of mouth to the other about as much as length of gape.",
+     "text": "Length 9.00–10.00; extent 16.00–18.00; wing 6.00 or more; tail 6.00 or less; whole foot 1.40; longest rictal bristle about 1.50; the distance across from one corner of mouth to the other about as much as length of gape.",
+     "differences": [
+      {
+       "text_layer": "9.00-10.00",
+       "scan": "9.00–10.00"
+      },
+      {
+       "text_layer": "16.00-18.00",
+       "scan": "16.00–18.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n45/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n45/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 46,
+   "page": "566",
+   "lines": [
+    [
+     46,
+     29
+    ],
+    [
+     46,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 46,
+     "page": "566",
+     "text_layer": "Eastern U. S. and British Provinces, N. in Canada to lat. 54° iu the region of Lake Winnipeg, W. to Manitoba and Assiniboia, the Dakotas, Nebraska, Kansas, Indian Territory, and Texas; S. in winter to Guatemala; casual in some of the West Indies; migratory in nearly all its N. A. range, but winters on our Gulf coast; breeds from the S. States northward, mainly in May and June; migrates mainly in April and Sept.",
+     "text": "Eastern U. S. and British Provinces, N. in Canada to lat. 54° in the region of Lake Winnipeg, W. to Manitoba and Assiniboia, the Dakotas, Nebraska, Kansas, Indian Territory, and Texas; S. in winter to Guatemala; casual in some of the West Indies; migratory in nearly all its N. A. range, but winters on our Gulf coast; breeds from the S. States northward, mainly in May and June; migrates mainly in April and Sept.",
+     "differences": [
+      {
+       "text_layer": "54° iu",
+       "scan": "54° in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n45/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n45/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 47,
+   "page": "567",
+   "lines": [
+    [
+     47,
+     1
+    ],
+    [
+     47,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 47,
+     "page": "567",
+     "text_layer": "The notes are likened to the phrase which has given the name; they are very rapidly reiterated, with strong accent on the last syllable; when very near, a clicking sound, and sometimes low murmuring tones, may also be heard.",
+     "text": "The notes are likened to the phrase which has given the name; they are very rapidly reiterated, with strong accent on the last syllable; when very near, a clicking sound, and sometimes low murmuring tones, may also be heard.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n46/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n46/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 47,
+   "page": "567",
+   "lines": [
+    [
+     47,
+     4
+    ],
+    [
+     47,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 47,
+     "page": "567",
+     "text_layer": "No nest; 2 eggs on ground (dead leaves) or log or stump, in woods, 1.20 X 0.90, down to 1.10 X 0.80, nearly equal-ended, white or creamy-white, spotted with browns, lilac and neutral tints.",
+     "text": "No nest; 2 eggs on ground (dead leaves) or log or stump, in woods, 1.20 × 0.90, down to 1.10 × 0.80, nearly equal-ended, white or creamy-white, spotted with browns, lilac and neutral tints.",
+     "differences": [
+      {
+       "text_layer": "1.20 X 0.90",
+       "scan": "1.20 × 0.90"
+      },
+      {
+       "text_layer": "1.10 X 0.80",
+       "scan": "1.10 × 0.80"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n46/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n46/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 47,
+   "page": "567",
+   "lines": [
+    [
+     47,
+     6
+    ],
+    [
+     47,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 47,
+     "page": "567",
+     "text_layer": "The young are helpless, shapeless, downy masses; both eggs and young are often removed in the parent's mouth if disturbed, as a cat carries off her kittens, — a practice, however, habitual in this curious family of birds.",
+     "text": "The young are helpless, shapeless, downy masses; both eggs and young are often removed in the parent’s mouth if disturbed, as a cat carries off her kittens, — a practice, however, habitual in this curious family of birds.",
+     "differences": [
+      {
+       "text_layer": "parent's",
+       "scan": "parent’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n46/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n46/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 47,
+   "page": "567",
+   "lines": [
+    [
+     47,
+     8
+    ],
+    [
+     47,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 47,
+     "page": "567",
+     "text_layer": "Unlike the Night-hawk, the Whippuorwill rarely flies by day, unless flushed from its shady retreats.",
+     "text": "Unlike the Night-hawk, the Whippoorwill rarely flies by day, unless flushed from its shady retreats.",
+     "differences": [
+      {
+       "text_layer": "Whippuorwill",
+       "scan": "Whippoorwill"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n46/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n46/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 46,
+   "page": "566",
+   "lines": [
+    [
+     46,
+     10
+    ],
+    [
+     46,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 46,
+     "page": "566",
+     "text_layer": "Upper parts variegated with gray, black, whitish, and tawny; prevailing tone gray",
+     "text": "Upper parts variegated with gray, black, whitish, and tawny; prevailing tone gray",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n45/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n45/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 46,
+   "page": "566",
+   "lines": [
+    [
+     46,
+     33
+    ],
+    [
+     46,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 46,
+     "page": "566",
+     "text_layer": "A shady character, oftener heard than seen, of recluse nocturnal habits and perfectly noiseless flight",
+     "text": "A shady character, oftener heard than seen, of recluse nocturnal habits and perfectly noiseless flight",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n45/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n45/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 47,
+   "page": "567",
+   "lines": [
+    [
+     47,
+     1
+    ],
+    [
+     47,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 47,
+     "page": "567",
+     "text_layer": "uttering with startling vehemence its uncouth cries.",
+     "text": "uttering with startling vehemence its uncouth cries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n46/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n46/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "habitat2",
+     "voice1",
+     "nest2",
+     "nest3",
+     "habits1",
+     "look1",
+     "habits2",
+     "voice2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 46,
+   "parts": [
+    [
+     "Tail not rounded",
+     "white throat-bar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 46,
+   "parts": [
+    [
+     "Three lateral tail-feathers",
+     "inches long."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 46,
+   "parts": [
+    [
+     "A shady character,",
+     "ceaseless in"
+    ],
+    {
+     "leaf": 47,
+     "p": [
+      "caprimulgidjE—caprimulgiNuE: true goatsuckers.",
+      "uncouth cries."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 46,
+   "parts": [
+    "NiCtHT-jar."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "habitat2",
+  "voice1",
+  "nest2",
+  "nest3",
+  "habits1",
+  "look1",
+  "habits2",
+  "voice2"
+ ]
+}

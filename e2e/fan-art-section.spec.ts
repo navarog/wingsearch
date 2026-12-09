@@ -37,7 +37,8 @@ const KERERU: Card = { id: 300, name: 'Kererū' }
 // No drawing by Robbie, no card in the pack, no plate.
 const WIGEON: Card = { id: 618, name: 'Chiloé Wigeon' }
 // Robbie's drawing, a card in the pack and a plate: with a made-up picture, every kind of picture at once.
-// Its page goes on after the fan art: it is one of the few birds with the part about the bird itself.
+// Its page goes on after the fan art, with the part about the bird itself. Whether a bird named here has that
+// part is read from the part's index (`goesOn`), and never written: the part comes to more birds batch by batch.
 const WOODPECKER: Card = { id: 2, name: 'Acorn Woodpecker' }
 const WOODSTAR: Card = { id: 2000, name: 'Amethyst Woodstar' }
 // A card of the Fan Art Pack with a ruling that links to the Common Moorhen's card, which has no
@@ -85,6 +86,7 @@ const PLATES: Record<string, unknown> = data('extra-assets.json').plates
 const FROM_PLAYERS: Record<string, Made> = data('community-art.json').pictures
 // The birds whose page goes on after the fan art, with the part about the bird itself, by their scientific names.
 const GOES_ON: Record<string, unknown> = data('bird-side/index.json').birds
+const goesOn = (card: Card) => String(ROWS.find(row => row.id === card.id)['Scientific name']) in GOES_ON
 // Which sides a beak's code names (`LL` and `L` are both the left alone), as the page's line about the pack's beak reads it.
 const sides = (code: unknown) => ['L', 'R'].filter(side => String(code ?? '').includes(side)).join('')
 const bare = (row: Row) => !ROBBIE[row.id] && !FROM_PLAYERS[row.id]
@@ -657,15 +659,18 @@ const linePressesMissed = (page: Page): Promise<{ tried: number, missed: string[
 // The parts a bird's page has, in the page's order, and a hummingbird's. `how` is the appendix entry,
 // which the Acorn Woodpecker and Abbott's Booby have and the other birds here do not. On the page
 // of a card the site has a historical plate for, the plate (`hero`) is one part more, after the fan
-// art, whatever the visitor chose as "Bird display". The Acorn Woodpecker's page goes on with
-// the part about the bird itself, `bird-side`, which is the last part of a page that has it.
+// art, whatever the visitor chose as "Bird display". A page that goes on with the part about the
+// bird itself has `bird-side` as its last part: `partsOf` adds it for a bird of the part's index.
 const BIRD_PARTS = ['rail', 'head', 'bonus', 'rulings', 'fan art']
 const WITH_ENTRY = ['rail', 'head', 'how', 'bonus', 'rulings', 'fan art']
 const HUMMINGBIRD_PARTS = ['rail', 'head', 'bonus', 'fan art']
 const BIRD_SIDE = 'bird-side'
-/** Those parts with the plate after them where the build has one for the card, and with the part about the bird itself last where the page has it. */
-const partsOf = (card: Card, parts: string[], side = false) =>
-  [...parts, ...(card.id in PLATES ? ['hero'] : []), ...(side ? [BIRD_SIDE] : [])]
+/**
+ * Those parts with the plate after them where the build has one for the card, and with the part about the
+ * bird itself last where the part's index has the bird (`goesOn`): no test says of a bird that it has the part.
+ */
+const partsOf = (card: Card, parts: string[]) =>
+  [...parts, ...(card.id in PLATES ? ['hero'] : []), ...(goesOn(card) ? [BIRD_SIDE] : [])]
 // A name of the longest kind the import takes, in one word: it has to break inside the picture's width.
 const LONG = { name: `${'Wilhelmina'.repeat(4)} ${'Featherstonehaugh'.repeat(3)}`.slice(0, 80), link: 'https://example.org/a-long-name' }
 
@@ -683,11 +688,11 @@ for (const width of [320, 390, 768, 1280, 1920]) {
     // A page with a plate and a page without one are both among them.
     expect([WOODPECKER, WOODSTAR, BOOBY].map(card => card.id in PLATES)).toEqual([true, true, false])
     const cases: [Card, string, string[]][] = [
-      [WOODPECKER, 'silhouette', partsOf(WOODPECKER, WITH_ENTRY, true)], [REDSTART, 'silhouette', partsOf(REDSTART, BIRD_PARTS)],
+      [WOODPECKER, 'silhouette', partsOf(WOODPECKER, WITH_ENTRY)], [REDSTART, 'silhouette', partsOf(REDSTART, BIRD_PARTS)],
       [BOOBY, 'silhouette', partsOf(BOOBY, WITH_ENTRY)], [KERERU, 'silhouette', partsOf(KERERU, BIRD_PARTS)],
       [WIGEON, 'silhouette', partsOf(WIGEON, BIRD_PARTS)], [WOODSTAR, 'silhouette', partsOf(WOODSTAR, HUMMINGBIRD_PARTS)],
       // With the plates chosen, and with Robbie's birds: the cards are painted another way, and the pages have the same parts.
-      [WOODPECKER, 'plates', partsOf(WOODPECKER, WITH_ENTRY, true)], [WOODSTAR, 'plates', partsOf(WOODSTAR, HUMMINGBIRD_PARTS)],
+      [WOODPECKER, 'plates', partsOf(WOODPECKER, WITH_ENTRY)], [WOODSTAR, 'plates', partsOf(WOODSTAR, HUMMINGBIRD_PARTS)],
       [REDSTART, 'robbie', partsOf(REDSTART, BIRD_PARTS)],
     ]
     for (const [card, choice, parts] of cases) {

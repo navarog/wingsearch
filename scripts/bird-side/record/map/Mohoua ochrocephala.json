@@ -1,0 +1,18 @@
+{
+ "bird": "Mohoua ochrocephala",
+ "fills": [
+  {
+   "area": "su-NZS",
+   "kind": "lives",
+   "words": "Its range is confined to the South Island",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "as the preceding species is in the North",
+   "why": "the book says this of another bird, the species before this one in its pages, not of the Yellowhead",
+   "fact": "nd1"
+  }
+ ]
+}

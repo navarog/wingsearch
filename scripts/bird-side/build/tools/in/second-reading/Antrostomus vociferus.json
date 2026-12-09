@@ -1,0 +1,49 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after voci is printed as a short slanting stroke (a prime); the words give a straight apostrophe in that place, read as the same mark. WHIPPOORWILL and NIGHT-JAR are in capitals and small capitals as type style.",
+   "words": "A. voci'ferus. (Lat. vociferus, voice-bearing. Figs. 378, 381, 383.) Whippoorwill. Night-jar."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All points stand on the line as full stops; the dashes between figures are en dashes.",
+   "words": "Length 9.00–10.00; extent 16.00–18.00; wing 6.00 or more; tail 6.00 or less; whole foot 1.40; longest rictal bristle about 1.50; the distance across from one corner of mouth to the other about as much as length of gape."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Eastern U. S. and British Provinces, N. in Canada to lat. 54° in the region of Lake Winnipeg, W. to Manitoba and Assiniboia, the Dakotas, Nebraska, Kansas, Indian Territory, and Texas; S. in winter to Guatemala; casual in some of the West Indies; migratory in nearly all its N. A. range, but winters on our Gulf coast; breeds from the S. States northward, mainly in May and June; migrates mainly in April and Sept."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The notes are likened to the phrase which has given the name; they are very rapidly reiterated, with strong accent on the last syllable; when very near, a clicking sound, and sometimes low murmuring tones, may also be heard."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "No nest; 2 eggs on ground (dead leaves) or log or stump, in woods, 1.20 × 0.90, down to 1.10 × 0.80, nearly equal-ended, white or creamy-white, spotted with browns, lilac and neutral tints."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The apostrophe in parent's is curly in print and in the words; comma, then a long dash, before a practice.",
+   "words": "The young are helpless, shapeless, downy masses; both eggs and young are often removed in the parent’s mouth if disturbed, as a cat carries off her kittens, — a practice, however, habitual in this curious family of birds."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Whippoor-will is divided at a line end in the print; taken as one word, as the heading on the same page prints it.",
+   "words": "Unlike the Night-hawk, the Whippoorwill rarely flies by day, unless flushed from its shady retreats."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Upper parts variegated with gray, black, whitish, and tawny; prevailing tone gray"
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "A shady character, oftener heard than seen, of recluse nocturnal habits and perfectly noiseless flight"
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "uttering with startling vehemence its uncouth cries."
+  }
+ }
+}

@@ -1,0 +1,849 @@
+{
+ "bird": "Pernis apivorus",
+ "slug": "european-honey-buzzard",
+ "name": "European Honey Buzzard",
+ "sources": {
+  "wikipedia": "European_honey_buzzard",
+  "wikidata": "Q170466"
+ },
+ "why": [
+  "The lead is the bird’s food: a bird of prey that lives mainly on wasps and hornets, digs their nests out of the forest floor and is thought to be armoured against stings. The article and the 1899 book both make that the first thing to know about it.",
+  "The bird has no picture, so the page opens with the lead and goes on to the figures: length, one wing and the spread wings on one ruler. The map is the 1899 book’s (Europe in summer, the lands of passage and of winter that it names), with Kazakhstan from the article. Habitat was thin and stands with the range under “Where it lives”."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The wasp-nest digger",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird of prey is a specialist. It lives mainly on wasps and hornets: on their larvae and on their nests.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A great deal of its time is passed on the forest floor, digging out wasp nests.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its toes and its claws are long, and suited to raking and to digging.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The feathers on its head are like scales, and are thought to protect it when its prey stings.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A chemical in the feathers of honey buzzards is thought to keep wasps from attacking them.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "52–60",
+        "unit": "cm",
+        "as": "52–60 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "len-book",
+         "word": "number2",
+         "from": "from 22 to 25 in.",
+         "to": "from 22 to 25 in."
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "130–150",
+        "unit": "cm",
+        "as": "130–150 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-wd",
+          "wd": "P2050"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "440–1,050",
+        "unit": "g",
+        "as": "440–1050 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its wing, in an 1899 book",
+        "stat": {
+         "id": "wing-book",
+         "number": "number1"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ],
+      "note": "Beside a common buzzard it is longer, and longer in the wing, yet not so heavy in the body."
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "Male and female differ in their feathers, and among big birds of prey that is unusual. His head is blue-grey, hers is brown.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "word": "food5",
+        "from": "larvæ",
+        "to": "larvæ"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food5",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "word": "food5",
+        "from": "small mammals",
+        "to": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat4",
+        "word": "food5",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, and a rat for “small mammals”. All four words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book: in summer its chief food is wasps, wild bees and their larvae. Other insects are eaten too, and now and then birds, mice, slugs, worms and caterpillars.",
+      "on": [
+       "food5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hornet1",
+      "say": "No other predator in Europe is known to take the Asian hornet, an invasive hornet.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "typically consists of two eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "generally 2, sometimes 3, and exceptionally 4",
+         "to": "generally 2, sometimes 3, and exceptionally 4"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book: the eggs are round and glossy, creamy-white, blotched and often deeply stained with rich brown or red. They are laid in June.",
+      "on": [
+       "nest4"
+      ]
+     },
+     "more": {
+      "id": "egg-size",
+      "quote": "nest4",
+      "from": "measurements",
+      "to": "1·7 in."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1899 book: the nest usually rests on what is left of some other large bird’s old one, often in the main fork of an oak or a beech. It is well lined with fresh beech twigs and leaves.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "fly1",
+      "say": "Its neck looks long and its head small, and it soars on flat wings.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "disp1",
+      "say": "It is easily overlooked, but not in spring: its mating display then includes clapping of the wings.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An 1899 book: the cry, a shrill “kee”, is seldom heard except from the young.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "distributed throughout Europe during the summer",
+       "to": "distributed throughout Europe during the summer"
+      }
+     },
+     {
+      "area": [
+       "TUN",
+       "EGY"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habits1",
+       "from": "a regular migrant in Tunisia, less frequent in Egypt",
+       "to": "a regular migrant in Tunisia, less frequent in Egypt"
+      }
+     },
+     {
+      "area": [
+       "su-RUA",
+       "CHN",
+       "JPN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range5",
+       "from": "Eastern Siberia, where it becomes rare, as it is also in China and Japan",
+       "to": "Eastern Siberia, where it becomes rare, as it is also in China and Japan"
+      },
+      "why": {
+       "id": "map4w",
+       "say": "the book calls the bird rare in these lands: found there, though seldom",
+       "on": [
+        "range5"
+       ]
+      }
+     },
+     {
+      "area": [
+       "ZAF",
+       "MDG"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "food4",
+       "from": "visits South Africa and Madagascar in winter",
+       "to": "visits South Africa and Madagascar in winter"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "food1",
+       "from": "between 43° N. lat. and the Arctic circle",
+       "to": "between 43° N. lat. and the Arctic circle"
+      },
+      "why": "limits told by a line of latitude and by the Arctic circle; the map draws whole areas and no such line"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "to Bulgaria, Italy as far as the Adriatic",
+       "to": "the mountain forests of Northern Spain"
+      },
+      "why": "limits (“to”, “as far as”): the book says how far south the bird is spread in summer"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "throughout the Mediterranean basin",
+       "to": "throughout the Mediterranean basin"
+      },
+      "why": "the basin of a sea, not an area of the map’s set; the book knows the bird there mainly on passage"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habits1",
+       "from": "traversing the Straits of Gibraltar from Morocco",
+       "to": "traversing the Straits of Gibraltar from Morocco"
+      },
+      "why": "a strait, and a direction (“from”): the book tells where the flocks cross on passage"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range5",
+       "from": "through Turkestan",
+       "to": "through Turkestan"
+      },
+      "why": "a direction (“eastward … through”), and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, though the book makes the bird a summer visitor to its wooded districts between 43° N. and about the Arctic circle. Russia in Asia is filled whole for the book’s “Eastern Siberia”.",
+    "on": [
+     "food1",
+     "food2",
+     "habitat1",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "KAZ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Kazakhstan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for Kazakhstan, which a sentence of Wikipedia’s names. The book calls the bird rare in Eastern Siberia, China and Japan; the lines below name none of the three, only the south-west of Siberia. The first line below has the bird wintering in Africa; as winter lands the map fills only South Africa and Madagascar, which the book names.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Europe and in the west of Asia, and it winters in Africa. Its vast range takes in most of Europe, western Russia, the south-west of Siberia, Kazakhstan, and Africa south of the Sahara.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Just where it ends in the east is not yet known; near Tomsk, Novosibirsk and Barnaul, it is thought.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mig1",
+      "say": "It keeps away from wide stretches of water that it cannot soar over. So great numbers cross the Mediterranean Sea where it is narrowest, as at the Strait of Gibraltar and the Bosphorus.",
+      "on": [
+       "wp:Movements/p1/s2",
+       "wp:Movements/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It turns up in many kinds of country, but as a rule likes woodland best.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the United Kingdom it is scarce, though its numbers are going up. It is secretive while breeding, and so hard to count; a survey was made in 2020 and 2021.",
+      "on": [
+       "wp:Status_in_Britain/p1/s1",
+       "wp:Status_in_Britain/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Breeding pairs the survey found",
+       "stat": {
+        "id": "found",
+        "fig": "109",
+        "unit": "pairs",
+        "as": "109 breeding pairs",
+        "on": [
+         "wp:Status_in_Britain/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Pairs expected in all, roughly",
+       "stat": {
+        "id": "all",
+        "fig": "130–150",
+        "unit": "pairs",
+        "as": "in the region of 130–150 pairs",
+        "on": [
+         "wp:Status_in_Britain/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "law1",
+      "say": "A law of 1981 protects it there. The authorities generally keep its nests secret, to guard against disturbance and egg thieves.",
+      "on": [
+       "wp:Status_in_Britain/p1/s4",
+       "wp:Status_in_Britain/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It migrates a long way. Going south, it finds the way by magnetic orientation; grown birds also go by landmarks they remember, such as rivers and mountain ranges.",
+      "on": [
+       "wp:Movements/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A young honey buzzard’s plumage is like a common buzzard’s. The likeness may have come about as partial protection from goshawks, which are probably warier of attacking the common buzzard: its bill and talons are stronger.",
+      "on": [
+       "wp:Mimicry/p1/s1",
+       "wp:Mimicry/p1/s2",
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book: about 1860 it became known that several pairs came to the New Forest every year. Collectors would soon pay £5 for a couple of well-marked eggs, and nearly £40 for a pair of old birds with their nestlings.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "By about 1870, the book says, most of the birds had been killed.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Apivorus, in its scientific name, is Latin for “bee-eating”. Pernis goes back to pernes, a word Aristotle used of a bird of prey.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The true buzzards, of the genus Buteo, are not its nearest relatives: its own genus, Pernis, is closer kin to certain kites.",
+      "on": [
+       "wp:Taxonomy/p2/s3",
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The tail is longer, with fewer bars than a Buteo buzzard has: usually two that are narrow and dark, and near the tip a broad dark one.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "a field mark for a birdwatcher; the page ran long"
+  },
+  {
+   "say": "An 1899 book counts three or four distinct blackish bars on the grown male’s tail.",
+   "on": [
+    "size2"
+   ],
+   "why": "goes with the article’s line on the tail, which is not shown"
+  },
+  {
+   "say": "Soaring, it holds its wings straight, the tips level or now and then pointing a little down.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the line on flat wings says the main thing"
+  },
+  {
+   "say": "The article writes its call out as “peee-lu” and calls it clear.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "it would need a marked block of Wikipedia’s own words for three words; the book’s “kee” is shown, and the page ran long"
+  },
+  {
+   "say": "A breeding male guards his territory fiercely.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Now and then a clutch holds a single egg, or three.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the figure and the book’s words under it say enough"
+  },
+  {
+   "say": "It is seldom seen that one chick kills another in the nest.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "hard to tell a child in one line, and the sentence gives no more"
+  },
+  {
+   "say": "Birds, reptiles and small mammals are taken as well.",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "the book’s list under Food says nearly the same"
+  },
+  {
+   "say": "An 1899 book tells of vast flocks crossing the Straits of Gibraltar from Morocco early in May, and passing back in September.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long; the line on the narrow crossings names Gibraltar"
+  },
+  {
+   "say": "An 1899 book: large numbers pass over Heligoland.",
+   "on": [
+    "range4"
+   ],
+   "why": "one small island; the part is full"
+  },
+  {
+   "say": "In the United Kingdom most pairs are in the south-east of England; some breed out west to mid Wales and up north to central Scotland.",
+   "on": [
+    "wp:Status_in_Britain/p1/s3"
+   ],
+   "why": "a list of places in one country; Conservation keeps the count of pairs"
+  },
+  {
+   "say": "Its spread in the United Kingdom may have to do with conifer forests of the uplands growing mature.",
+   "on": [
+    "wp:Status_in_Britain/p1/s5"
+   ],
+   "why": "a guess about one country; the page ran long"
+  },
+  {
+   "say": "An 1899 book: nests were found at intervals in counties from Hampshire up to Aberdeenshire and East Ross-shire, and the few birds that still came were kept safe only with difficulty.",
+   "on": [
+    "nest1",
+    "range3"
+   ],
+   "why": "Britain in the 1890s; the fun fact tells of the collectors"
+  },
+  {
+   "say": "An 1899 book: to Ireland it is a rare visitor, chiefly in autumn, and to Wales it rarely wanders.",
+   "on": [
+    "range2",
+    "nest1"
+   ],
+   "why": "details of two lands in the 1890s; the map’s line says what is filled"
+  },
+  {
+   "say": "An 1899 book: in Norway it does not breed above the south-eastern districts; in Sweden, Finland and Russia it reaches the Arctic circle and even a little beyond.",
+   "on": [
+    "food2"
+   ],
+   "why": "limits of the range; the line under the legend gives the main ones"
+  },
+  {
+   "say": "The western Palearctic, or most of it, has the bird as a migrant in summer; it is missing only from that region’s northern and north-western edges.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "“Palearctic” is a hard word, and the sentence names no land"
+  },
+  {
+   "say": "Linnaeus described it formally in 1758 as Falco apivorus, in one genus with the eagles and the falcons; he cited Willughby’s description of 1678 and Ray’s of 1713.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "Its names keeps to what the names mean; the page ran long"
+  },
+  {
+   "say": "Georges Cuvier described the genus Pernis in 1816; four species are placed in it today, and this one has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "needs “genus” and “subspecies” explained; the line on its kin among the kites is the better one"
+  },
+  {
+   "say": "The Asian species of Pernis show a like mimicry: they look like hawk-eagles.",
+   "on": [
+    "wp:Mimicry/p1/s3"
+   ],
+   "why": "about other species, not this one"
+  },
+  {
+   "say": "An 1899 book: the young bird has a whitish head and pale edges to the feathers above; a dark brown form occurs too.",
+   "on": [
+    "size3"
+   ],
+   "why": "the look has two lines already"
+  },
+  {
+   "say": "An 1899 book: the grown male has an ashy-grey head, brown upper parts and white under parts, barred and spotted with brown on the breast.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s line on the two sexes says the main thing"
+  },
+  {
+   "say": "An 1899 book: it has been known since the days of Willughby that some nested in Britain.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Woodland is where it breeds.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the line on its habitat names woodland already"
+  },
+  {
+   "say": "She is a little bigger than he is, and darker.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; the 1899 book too calls the female slightly larger"
+  },
+  {
+   "say": "“Pern” and “common pern” were names sometimes given to it in the 1800s; they were made from its scientific name.",
+   "on": [
+    "wp:Etymology/p2/s1"
+   ],
+   "why": "the page ran long; Its names keeps what the name means and the bird’s kin"
+  },
+  {
+   "say": "Woodland for it includes plantations of foreign trees.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a detail cut from the line on its habitat, for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Length: the article’s 52–60 cm stands on the face. The 1899 book’s “from 22 to 25 in.” stands under it in the book’s own words: the packet holds it as a quotation and not as a number, and no figure of our own reckoning is made from it.",
+  "The book’s “wing 17–18 in.” (43.2–45.7 cm, as the build converts it) is one wing and not the spread: it stands on the ruler as a row of its own, named as the book’s.",
+  "Wingspan: the article’s 130–150 cm stands on the face. Wikidata’s 1.26 m (its source is a paper on the flight speeds of birds) lies below that span and is shown behind the “i” as another source. The card prints 134 and is not shown.",
+  "Weight: the article’s 440–1050 g. Wikidata’s only mass is 49 gram, marked as a birth weight; it is not shown.",
+  "Clutch: the article has two as the usual number, sometimes one or three; the 1899 book “generally 2, sometimes 3, and exceptionally 4”. Both are shown. Wikidata’s litter size of 2 agrees with the usual number and is not shown.",
+  "Days on the eggs: neither the article nor the book gives a figure. Wikidata’s 32 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "Wikidata’s “diel cycle: nocturnal” is not shown: its source is given only as an item number, and neither the article nor the book says anything of the kind.",
+  "Food: the article names wasps and hornets (larvae and nests), the 1899 book wasps, wild bees and their larvae. The lead rests on the article; the book’s list stands under Food. The build has no picture of a wasp, so the main food is told in lines. The maggot under “larvæ” is a new pair and waits for the reader of pictures.",
+  "The call: the article writes it out in two syllables, the book as a shrill “kee” seldom heard except from the young. Only the book’s is shown; the article’s is among the candidates.",
+  "The tail: the article has usually two narrow bars and one broad bar near the tip, the book three or four distinct blackish bars on the grown male. Neither is shown; both are among the candidates.",
+  "The size of the range: the article’s sentence gives 18,200,000 with the unit “km”, which is a length and no area; the figure is not shown.",
+  "The mimicry fact: the article’s second sentence does not name the common buzzard; it speaks of the Buteo that is better protected. The page says the common buzzard, which the sentence before names and the Description gives as Buteo buteo.",
+  "The map, Europe: the book’s “distributed throughout Europe during the summer” fills the continent of the map’s set (the table of 7 Dec 2026, the row of “Throughout Europe …”). The legend’s word is “Lives”: the legend has no word for summer, and the book does not say in so many words that the bird breeds throughout Europe. The set’s Europe holds Iceland, the Faroes and the whole of Norway, which the book does not give the bird; the book’s limits (43° N., the Arctic circle, the south-east of Norway) are told in the line under the legend and in “About this map”. Ireland (a rare visitor, chiefly in autumn) and Wales (to which it rarely wanders) lie inside the fill. No land of Europe is filled by its own name, so the ruling on main parts decides nothing here.",
+  "The map, Tunisia and Egypt: the book has the bird there as a migrant (“a regular migrant in Tunisia, less frequent in Egypt”). They are filled as “Lives” by the rule of names; the legend has no word for a passage. A visit without a season is not ruled, and is drawn as the rule of names has it. Both lie inside Africa, which the article names. For a decision.",
+  "The map, South Africa and Madagascar: “visits South Africa and Madagascar in winter” is filled as “Winters” (the table’s row of a visitor of a season). In 1899 “South Africa” named a region rather than today’s country; the area of that name is filled whole. Madagascar is an island beside the Africa that the article names for the winter, and the map’s set counts it to Africa; it is filled as the guide says. For a decision: whether such an island counts as inside the named continent.",
+  "The map, the east: “Eastern Siberia, where it becomes rare, as it is also in China and Japan” fills Russia in Asia (the table’s row “Siberia”), China and Japan (the ruling that rare is not a straggler), each whole, with the ruling as the fill’s ground. The article names only the south-west of Siberia and thinks the range ends near Tomsk, Novosibirsk and Barnaul; it speaks of other species of Pernis in Asia without naming their lands, so the ruling on birds counted apart (C) does not apply by its letter. China is a neighbour of Kazakhstan, which the article names; Japan is neither a neighbour nor on another continent, so it lies between what the second question rules, and is drawn as the guide says. The book’s “traced … to Eastern Siberia” can also be read as an end of the range. For a decision; the writer’s recommendation is to leave Eastern Siberia, China and Japan unfilled, with the book’s words in the line under the map.",
+  "The map, the ground of the eastern fill: the clauses written for the rulings ask that a fill for a land the book calls rare name the ruling as its ground. So written (“a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler”), the ground was doubted by the second reader in round 601: the book’s passage does not carry a ruling. The three fills themselves were read true in that round. The ground now says only what the book’s words carry (“the book calls the bird rare in these lands: found there, though seldom”); the fills and the ground were read true in round 602.",
+  "The map, Kazakhstan: filled as “Lives” for the article’s sentence on the range (clause “named”). The book’s “through Turkestan” is not drawn: a direction, and no area of the set has the name.",
+  "The map, not filled for the article: Lebanon and Israel (named as places where the birds cross the sea: a passage, and the map is kept to what matters); the area of Tomsk, Novosibirsk and Barnaul (named with a hedge, as where the range is thought to end); England, Wales and Scotland (inside the filled Europe; a “Breeds” there beside a “Lives” for the rest of Europe would mislead); Africa as a whole for the winter (the generator lets no fill for a sentence cover a fill of the book’s, and the book fills four lands of Africa). The map so shows less of Africa than the article says; the line under the map says so.",
+  "The map, words of the book left out of the list “Named in the book, not drawn” to keep the page within its length: the counties from Hampshire up to Aberdeenshire and East Ross-shire, Herefordshire, the New Forest, the Shetlands and Orkneys, Heligoland, Sinai, the Bosphorus and Asia Minor, the rest of the Spanish Peninsula. All are limits, straits, islands or districts that no area of the map’s set names, or lie inside the filled Europe.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; no sentence of the article states a Red List status. The article’s section on Britain speaks of a law of 1981 that protects the bird, which is told in a line.",
+  "The lead: the wasp diet is taken as what the bird is known for; its long migration stands under “Where it lives” and among the fun facts.",
+  "Length: 55 statements and about 1,000 words on the face, above the guide’s aim of 800. The map takes 12 of the statements (four fills, a ground, five places not drawn, the line under the legend, one place from the article) and, with its legend in the book’s words and its two lines, close to 200 of the words. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

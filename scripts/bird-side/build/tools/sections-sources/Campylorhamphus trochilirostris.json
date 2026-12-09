@@ -1,0 +1,26 @@
+{
+ "bird": "Campylorhamphus trochilirostris",
+ "files": {
+  "sections/wikipedia/Red-billed_scythebill.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-billed_scythebill",
+   "fetched": "2026-12-07T12:52:16Z",
+   "bytes": 152158,
+   "sha256": "b531a2f3e0c005e6a6888d88b087db2021b891a0f4190c660c76a054e09b42ee",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1078618.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1078618.json",
+   "fetched": "2026-12-05T05:34:15Z",
+   "bytes": 119234,
+   "sha256": "a2a615ac6182dd5cf616e7fe335f37f92501b7a9dd4f3746cd4ee9bc2d8f0096",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1078618.html": {
+   "url": "https://www.wikidata.org/wiki/Q1078618",
+   "fetched": "2026-12-07T12:52:52Z",
+   "bytes": 422352,
+   "sha256": "755653b2c6661007d922c0a9ad0df76ef196dd4f63902dd9d3f0fb987890f499",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,617 @@
+{
+ "bird": "Eumomota superciliosa",
+ "slug": "turquoise-browed-motmot",
+ "name": "Turquoise-Browed Motmot",
+ "sources": {
+  "wikipedia": "Turquoise-browed_motmot",
+  "wikidata": "Q922754"
+ },
+ "why": [
+  "The article is at its fullest on the tail: the racket tips, the long bare shafts, who carries the tail and what it is for. So the lead is the tail, with the old tale of the plucking set right; how the tail is wagged stands under Behaviour.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. The map is filled for the one sentence that gives the range; the two spans of days that the article gives stand on one ruler under Nesting, and the local names, of which the article is full, have their own part and one fun fact."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The racket tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its tail feathers end in tips shaped like rackets. The bare shafts of the feathers are also classed as wires; in other motmots they are not so long.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Males and females carry this fancy tail alike. In most kinds of birds, a trait that sets the sexes apart is found in males only.",
+      "on": [
+       "wp:Behavior/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "By what research indicates, the tail has come to serve one purpose in males and another in females.",
+      "on": [
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In males the tail is a signal for the eye that attracts mates. A longer tail brings a male more success at pairing and at breeding.",
+      "on": [
+       "wp:Behavior/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "In females, the length of the tail makes no significant difference to success at pairing, to breeding output or to fledging rates.",
+      "on": [
+       "wp:Behavior/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Motmots are often said to pluck the barbs from their tails to make the racket shape. They do not: the barbs are weakly fixed and fall off, rubbed away on surfaces and in routine preening.",
+      "on": [
+       "wp:lead/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "34",
+        "unit": "cm",
+        "as": "34 cm",
+        "on": [
+         "wp:lead/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "65",
+        "unit": "g",
+        "as": "65 g",
+        "on": [
+         "wp:lead/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A colourful bird of medium size. Most of its body is grey-blue; its back and belly are rufous.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The upper side of its tail is blue, and so are its flight feathers.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Above the eye runs a bright blue strip, and the throat has a black patch with a blue border.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is fairly open country, for example scrubland, gallery forest or the edge of a forest.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It prefers a richer and more varied mix of trees, with a canopy that is low and open and an understory that is dense.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Dry forest, too, appears to be what it prefers.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p1/s2",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a snake for “reptiles”. Its prey is mainly insects, along with small reptiles."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It hunts mostly by sitting and waiting, on the watch for prey.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "To hunt from, it often picks a perch out in the open, such as a fence post or a utility line overhead.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It eats what it has caught with its bill, which is flattened, broad and saw-edged.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "eggs (3–6)",
+        "on": [
+         "wp:lead/p3/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "A female lays every",
+       "stat": {
+        "id": "lay48",
+        "fig": "48",
+        "unit": "hours",
+        "as": "48 hour",
+        "on": [
+         "wp:lead/p3/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Lay time",
+        "stat": {
+         "id": "laytime",
+         "fig": "24–56",
+         "unit": "days",
+         "as": "24-56 days",
+         "on": [
+          "wp:lead/p3/s4"
+         ]
+        }
+       },
+       {
+        "label": "Hatch time",
+        "other": true,
+        "stat": {
+         "id": "hatchtime",
+         "fig": "16–20",
+         "unit": "days",
+         "as": "16-20 days",
+         "on": [
+          "wp:lead/p3/s4"
+         ]
+        }
+       }
+      ],
+      "note": "“Lay time” and “hatch time” are the article’s own words. It adds that the bird’s location makes a difference."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a long tunnel in a bank of earth. A quarry or a well of fresh water sometimes serves instead. It digs in March, and so avoids the hotter temperatures.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "If no such place is to be had, it turns to nesting in out-of-reach crevices in limestone, in caves or cenotes.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Where an area is more populated, the lay time and the hatch time observed are shorter.",
+      "on": [
+       "wp:lead/p3/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Both sexes also use the tail to wag: it swings to and fro like a pendulum, often with clucking calls.",
+      "on": [
+       "wp:Behavior/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Males and females alike wag when a predator is about; this display has nothing to do with mating.",
+      "on": [
+       "wp:Behavior/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It works as a signal that puts off a chase: it lets the predator know it has been noticed, and that a hunt is unlikely to succeed.",
+      "on": [
+       "wp:Behavior/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "One can see it wag its tail at another time, too: for a short spell in the breeding season, before it feeds its young.",
+      "on": [
+       "wp:Behavior/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "No other cases are on record of the wagging without calls, or with no predator present.",
+      "on": [
+       "wp:Behavior/p2/s8",
+       "wp:Behavior/p2/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "The call carries a long way; it sounds nasal and croaking.",
+      "on": [
+       "wp:Behavior/p2/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Costa Rica"
+     }
+    },
+    {
+     "area": "MX-YUC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Yucatán Peninsula"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Belize, Guatemala, Honduras, El Salvador and Nicaragua are filled whole for the name “Central America”, and Costa Rica as the end of the range. Of Mexico only Yucatán is filled, for the words “Yucatán Peninsula”.",
+    "on": [
+     "wp:lead/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, the one the line below rests on. No land beyond Costa Rica, the sentence’s own end of the range, is filled. Of Mexico the map shows only Yucatán, though the line below has the bird in the country’s south-east, mostly on the Yucatán Peninsula.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is Central America. South-east Mexico, where it lives mostly on the Yucatán Peninsula, is one end of its range; Costa Rica is the other.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Where the article gives the bird’s range, as far as Costa Rica, it adds that the bird is common there and is not thought to be threatened.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Dry forest is what this bird appears to prefer; Lesson’s motmot prefers moist forest. So where each of the two lives lets ecologists map how the land dries out as people change the climate.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:lead/p1/s7",
+       "wp:lead/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Some writings therefore count this motmot as a bioindicator.",
+      "on": [
+       "wp:lead/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The Maya revered this bird as a guard of the underworld, because it likes to nest at the rims of cenotes: these, they believed, were secret doors into that realm.",
+      "on": [
+       "wp:Cultural_relevance/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Mayan legends tell where its tail comes from. The motmot, they say, was a vain bird once: in a storm it refused to help the forest’s other dwellers look for shelter or food.",
+      "on": [
+       "wp:Cultural_relevance/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "It slept out the storm in a cenote, but its tail hung out of the crevice and the storm ruined it. Left with a meagre two feathers and laughed at by the other birds, it went back to the forest in shame and was never seen again.",
+      "on": [
+       "wp:Cultural_relevance/p2/s3",
+       "wp:Cultural_relevance/p2/s4",
+       "wp:Cultural_relevance/p2/s5",
+       "wp:Cultural_relevance/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One of its names in Costa Rica is pájaro bobo, the “foolish bird”. The name comes from its habit of letting people get close before it flies off.",
+      "on": [
+       "wp:Cultural_relevance/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Nicaragua it is the guardabarranco, or “ravine-guard”. In El Salvador it is the torogoz, a name that reflects its call.",
+      "on": [
+       "wp:Cultural_relevance/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Clock bird” is its name in the Yucatán Peninsula’s Mayan dialects: pájaro reloj, or else pajaro toh. The name refers to the way its tail moves, like a pendulum.",
+      "on": [
+       "wp:Cultural_relevance/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Costa Rica has the name momoto cejiceleste for it, too.",
+      "on": [
+       "wp:Cultural_relevance/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Its family is that of the motmots, Momotidae. Its genus, Eumomota, holds no other species.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "All through its range the bird stands high in people’s culture.",
+   "on": [
+    "wp:Cultural_relevance/p1/s1"
+   ],
+   "why": "a general sentence; the names and the Maya’s stories, which the page tells, are what it sums up"
+  },
+  {
+   "say": "The Yucatán is known to have one other motmot, Lesson’s motmot.",
+   "on": [
+    "wp:lead/p1/s7"
+   ],
+   "why": "as a line of Habitat it would say the same contrast twice; the other motmot is named once, under Conservation, where the contrast is put to use"
+  },
+  {
+   "say": "The card prints a wingspan of 49 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "of the card a page shows the nest alone; no source in hand gives a wingspan, and a note in the sources says so"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Turquoise-browed motmot”, the revision of 31 August 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q922754, as it stood on 12 October 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The nest: the card prints “bowl”, the article has a long tunnel in an earth bank. Both are shown, each as what it is; the card’s word is named as the card’s.",
+  "Common, and not threatened: in the sentence on the range these words follow the name of Costa Rica, and may be read of that land alone or of the whole range. The line under Conservation says “there” and does not decide.",
+  "“Lay time” and “hatch time”: the article gives 24 to 56 days and 16 to 20 days under these two names and does not say what each measures (from when to when). The ruler keeps the article’s names and its note says they are the article’s. Whether “more populated” areas are full of people or of birds the article does not say either; the line keeps the word.",
+  "The clutch stands in the article in brackets, after the words for the white eggs; the figure is read there.",
+  "The tale of the plucking is told in the article of motmots as a kind, not of this bird alone: the lead tells it so, and it is no fun fact for that reason.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article’s one sentence on the matter names no category and no year: it calls the bird not threatened, which does not differ.",
+  "The map rests on one sentence, the article’s third: the bird’s home is Central America, with Mexico’s south-east (the Yucatán Peninsula for the most part) at one end and Costa Rica at the other. Filled as “Lives”: Belize, Guatemala, Honduras, El Salvador and Nicaragua for the name Central America (clause “named”, one place of five areas); Costa Rica as the end the sentence names, which joins Nicaragua (clause “end”); and the state of Yucatán for the peninsula’s name (clause “named”).",
+  "The map, Central America and Panama: the set’s own area of that name would add Mexico whole, and on two other maps of this half the name is drawn as seven lands down to Panama. Here the sentence itself ends the range at Costa Rica, so Panama is left plain and the name is drawn as the lands between the two ends. Put to the builder as a decision.",
+  "The map, Mexico: the sentence names the country’s south-east, a part the set lacks, and inside it the Yucatán Peninsula, whose name one state of the set carries. By the ruling of 6 Dec 2026 a land is filled in the parts a sentence names that the set has, and not whole; by the answer of 7 Dec 2026 a small part that the set lacks may stay unfilled, with the line under the map saying which. So Mexico is filled in the state of Yucatán only, and the line under the map says what the sentence names. The state is smaller than the peninsula (Campeche and Quintana Roo, which share it, are named by no sentence and are not picked from outside knowledge), and it does not touch the other fills. Put to the builder as a decision.",
+  "The map, lands named for a name: one sentence gives what the bird is called in Nicaragua, in El Salvador and on the Yucatán Peninsula, another what it is called in Costa Rica. A name the bird has somewhere is a name, not a place: no fill rests on these sentences (Nicaragua, El Salvador and Costa Rica are filled for the sentence on the range). The Yucatán is named once more for Lesson’s motmot, another bird.",
+  "The card lists South America among the bird’s continents; the article names no land of that continent. Not shown.",
+  "The food pictures: a beetle for the insects and a snake for the reptiles, both stand-ins that a reader of pictures has held against these very words before; the line under them says so.",
+  "The spelling “pajaro toh” has no accent in the article, beside “pájaro reloj” with one; both are kept as written.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "The note under the ruler first said that both spans depend on where the bird is; its reader could not tell whether the sentence means both or the second alone (round 601, doubt). It now says only that the bird’s location makes a difference.",
+  "Length: 52 statements and about 1,080 words on the face, more than the guide aims at. The map with its legend and its two lines takes about 120 of them, the status about 40; no statement was added to fill the page, and none was cut, since the page is under 60."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s3",
+   "why": "says the bird is common and not held to be threatened; it names no Red List category and no year, and does not differ from Wikidata’s least concern"
+  }
+ ]
+}

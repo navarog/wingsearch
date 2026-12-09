@@ -1,0 +1,76 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals as the words have it. The second line is set in capitals and small capitals (AUSTRALIAN WILD DUCK.), taken as type style; the large initials A, W, D agree with the words.",
+   "words": "Sp. 585. ANAS SUPERCILIOSA, Gmelin. Australian Wild Duck."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The mark over the a of 'nan' is two short strokes side by side leaning to the right, which agrees with the double acute of the words. 'Aus-/tralia' is divided at the line end.",
+   "words": "Gwoom-na̋n-na, Aborigines of the lowland districts of Western Australia."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Black Duck, Colonists of New South Wales and Tasmania."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "He-turrera, Aborigines of New Zealand."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Grey Duck, Colonists of Swan River."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'repre-/sentative' is divided at the line end.",
+   "words": "This species may be considered as the Australian representative of the Common Wild Duck (Anas boschas) of Europe."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The apostrophe of Bass's is curly in the print and in the words.",
+   "words": "It enjoys a wide range of habitat, all the southern portion of the continent, Tasmania, and the Islands in Bass’s Straits"
+  },
+  "habits1-2": {
+   "same": true,
+   "words": "it also inhabits New Zealand; at least specimens from thence offer so slight a variation that I cannot consider them to be otherwise than identical."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "'com-/parison' and 'super-/ciliosa' are divided at line ends. The last word 'gene-' stands at the end of the last line with the print's own dividing hyphen, as the words give it.",
+   "words": "In habits, manners, and general economy the European and Australian species approximate most closely; their flesh is similar in flavour, and the one is as highly esteemed and as much sought after for the table in Australia as the other is in Europe; as regards external appearance, however, no comparison can be made between the two birds; for, while the male of the Anas boschas during the greater part of the year is remarkable for the beauty of his plumage, the Anas superciliosa, being subject to but little periodical change, is gene-"
+  },
+  "habits2-2": {
+   "same": true,
+   "words": "rally clothed in a sombre-coloured dress; neither do the sexes offer sufficient difference of colour by which the one may be distinguished from the other."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Arms of the sea, rivers with sedgy banks, lagoons, and water-holes are its favourite places of resort."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "I met with it often and under every variety of circumstance, sometimes in flocks, at others either singly or in pairs, and not unfrequently in company with other species. The tameness of its disposition depends much upon whether the locality has or has not been frequented by man; in some of the rivers in Recherche Bay in Tasmania and others in the interior of the continent of Australia, which are rarely visited, it evinced much less shyness than when observed on the waters of the populated districts."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "It is everywhere either a stationary species or subject to very partial migrations."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'depo-/siting' and 'un-/frequently' are divided at line ends and taken as one word each.",
+   "words": "In the choice of a breeding-place it appears to be influenced by circumstances, sometimes depositing its eggs among long grass and sedges, and not unfrequently resorting to hollow spouts and boles of trees for the same purpose."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "A small dot stands close after 'at', before 'Moore's'. It is smaller than the full stops of this print and is followed by an ordinary word space, so I take it for a speck on the paper and not a mark of punctuation; this is not certain. The apostrophe of Moore's is curly in the print and in the words.",
+   "words": "Nine eggs, taken in September from the hollow part of a tree at Moore’s River in Western Australia, were of a dark cream-colour, two inches and a quarter long by one inch and five-eighths broad."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Head very dark brown; a narrow line above the eye, a broad stripe from the bill beneath the eye, and the throat buff"
+  }
+ }
+}

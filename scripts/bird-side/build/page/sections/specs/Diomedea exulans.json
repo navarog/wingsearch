@@ -1,0 +1,936 @@
+{
+ "bird": "Diomedea exulans",
+ "slug": "snowy-albatross",
+ "name": "Snowy Albatross",
+ "sources": {
+  "wikipedia": "Snowy_albatross",
+  "wikidata": "Q208682"
+ },
+ "why": [
+  "The lead is the wingspan: the article has it as the greatest known of any bird now living, and gives enough measures for a ruler, down to two reports that nobody has verified. The writer of the 1865 book weighed and measured the birds himself, so his own words stand right under that ruler.",
+  "The book’s measures are no figures the build can turn into metric, so its pounds, feet and inches stand in its own words. The packet names no picture, so the page opens with its lead. The build holds no picture of a fish or of a squid, so the food is said in lines. The map is filled from one sentence of the article alone: the book speaks of latitudes and of the open sea."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The longest wingspan of all living birds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No bird alive today has a longer wingspan than the snowy albatross. It is the largest albatross species, too.",
+      "on": [
+       "wp:Size/p1/s1",
+       "wp:lead/p2/s2",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Wings, tip to tip",
+       "stat": {
+        "id": "span",
+        "fig": "3.7",
+        "unit": "m",
+        "as": "up to 3.7 m",
+        "on": [
+         "wp:Size/p1/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "span",
+        "label": "Its wingspan"
+       },
+       {
+        "label": "Mean span, Bird Island",
+        "stat": {
+         "id": "span-bird",
+         "fig": "3.1",
+         "unit": "m",
+         "as": "3.1 m",
+         "on": [
+          "wp:Size/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "One report, not verified",
+        "other": true,
+        "stat": {
+         "id": "span-rep1",
+         "fig": "4.22",
+         "unit": "m",
+         "as": "4.22 m",
+         "on": [
+          "wp:Size/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Another report, not verified",
+        "other": true,
+        "stat": {
+         "id": "span-rep2",
+         "fig": "5.3",
+         "unit": "m",
+         "as": "5.3 m",
+         "on": [
+          "wp:Size/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "Bird Island is in South Georgia. The two longest bars are reports of one specimen each, and both remain unverified."
+     }
+    },
+    {
+     "line": {
+      "id": "book1",
+      "say": "Many exaggerated accounts of this bird’s weight and size had been published, says the writer of an 1865 book. So he weighed and measured numerous birds himself, of both sexes and of all ages.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "book1q",
+      "quote": "size1",
+      "from": "I found the average weight",
+      "to": "ten feet one inch."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "107–135",
+        "unit": "cm",
+        "as": "about 107 to 135 cm",
+        "on": [
+         "wp:Size/p1/s7"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "What adults can weigh",
+       "stat": {
+        "id": "weight",
+        "fig": "5.9–12.7",
+        "unit": "kg",
+        "as": "5.9 to 12.7 kg",
+        "on": [
+         "wp:Size/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "What adults can weigh"
+       },
+       {
+        "label": "Males on South Georgia, on average",
+        "stat": {
+         "id": "weight-m",
+         "fig": "9.11",
+         "unit": "kg",
+         "as": "9.11 kg",
+         "on": [
+          "wp:Size/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "Females on South Georgia, on average",
+        "other": true,
+        "stat": {
+         "id": "weight-f",
+         "fig": "7.27",
+         "unit": "kg",
+         "as": "7.27 kg",
+         "on": [
+          "wp:Size/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "Fledglings on South Georgia, on average",
+        "stat": {
+         "id": "weight-young",
+         "fig": "10.9",
+         "unit": "kg",
+         "as": "10.9 kg",
+         "on": [
+          "wp:Size/p2/s9"
+         ]
+        }
+       }
+      ],
+      "note": "The males and females are 52 and 53 birds that were weighed on South Georgia. The fledglings there averaged more than either."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird has a white body, wings that are white and black, pink feet and a large pink bill.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A male’s wings are whiter than a female’s: they are black only at the tips and along the trailing edges.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird starts out chocolate brown and turns whiter as it ages. An 1865 book says very old birds are entirely white except for the pinions, which are black.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "size8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Most of its life passes in the air. It comes down only to feed and to breed.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1865 book calls the open sea its natural home, which it never leaves except to breed. For that it usually goes to rocky islands that are very hard to reach.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "To find food it travels vast distances. It tends to feed in colder waters farther south, and farther out on the open oceans, than albatrosses such as its relative the royal albatross.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is small fish, crustaceans and cephalopods.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds at the surface of the sea, mainly by daylight. It is not well made for diving.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1865 book says it is active by night as well as by day. It appears to be always on the wing, the book says, scanning the surface of the ocean for mollusks, medusæ and the other sea animals that are its food.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Fishing vessels attract this bird, as has been shown. It feeds there on bait, on the fish caught and on offal.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "one egg",
+        "on": [
+         "wp:Reproduction/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks the egg is sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "11",
+        "unit": "weeks",
+        "as": "about 11 weeks",
+        "on": [
+         "wp:Reproduction/p1/s8"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How long the egg is",
+       "stat": {
+        "id": "egg-len",
+        "fig": "10",
+        "unit": "cm",
+        "as": "about 10 cm",
+        "on": [
+         "wp:Reproduction/p1/s5"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "One egg in an 1865 book:",
+        "stat": {
+         "id": "egg-book",
+         "word": "size7",
+         "from": "four inches and three-quarters long",
+         "to": "four inches and three-quarters long"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a big bowl made of grassy plants and soil peat, 1 metre across at the bottom and half a metre across at the top.",
+      "on": [
+       "wp:Reproduction/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The egg is white and has a few spots. Laying time is from 10 December to 5 January.",
+      "on": [
+       "wp:Reproduction/p1/s5",
+       "wp:Reproduction/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "Both parents take part in sitting on the egg, and few birds of any kind sit as long as these 11 weeks. While the chick is still small they take turns on the nest, and the one that is off looks for food.",
+      "on": [
+       "wp:Reproduction/p1/s8",
+       "wp:Reproduction/p1/s9",
+       "wp:Reproduction/p1/s10"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Thanks to its large wingspan it can stay in the air several hours in one go and never flap its wings. For every metre it drops, it travels 22 metres.",
+      "on": [
+       "wp:Size/p1/s6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A speed recorded in flight",
+       "stat": {
+        "id": "speed",
+        "fig": "135",
+        "unit": "km/h",
+        "as": "135 km/h",
+        "on": [
+         "wp:Feeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1865 book says its powers of flight are much greater than those of any other bird its writer had observed.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "beh1q",
+      "quote": "voice1",
+      "from": "flying with meteor-like swiftness",
+      "to": "the most furious gale"
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A pair usually stays together for life. It breeds every second year.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p1/s14"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "In courtship the two birds bray; they wave their heads, hold their wings spread and rap bill on bill.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "su-SGG",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "South Georgia Island"
+     }
+    },
+    {
+     "area": "ATF",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Crozet Islands, Kerguelen Islands"
+     }
+    },
+    {
+     "area": "su-ZAI",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Prince Edward Islands"
+     }
+    },
+    {
+     "area": "su-AUM",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Macquarie Island"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The French Southern and Antarctic Lands are filled whole for two of their island groups, the Crozet and the Kerguelen Islands. New Zealand’s South Island, off which the bird is seen feeding, is not filled.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled from one sentence of Wikipedia’s alone. Nothing is filled from the 1865 book: its words below give degrees of latitude and the ocean, not a land. The French Southern and Antarctic Lands are filled whole for two of their island groups, the Crozet and the Kerguelen Islands. New Zealand’s South Island is not filled: the bird is seen feeding off its Kaikōura Peninsula, at sea. The southern oceans are seas and have no fill.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding places are islands: Macquarie Island, the Kerguelen Islands, South Georgia Island, the Prince Edward Islands and the Crozet Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "All year round it is seen feeding off the Kaikōura Peninsula, which is part of the east coast of New Zealand’s South Island.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It ranges over all the southern oceans, between 28° and 60°.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1865 book found it most abundant between the 30th and 60th degrees of south latitude. It seemed equally numerous in all parts of the ocean between them.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Some birds, one year",
+       "stat": {
+        "id": "journey",
+        "fig": "120,000",
+        "unit": "km",
+        "as": "more than 120,000 km",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ],
+        "q": "over"
+       },
+       "whose": "Three times round the Southern Ocean."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The biggest threat to it is longline fishing: the bait attracts the birds, and they get caught just as the fish do.",
+      "on": [
+       "wp:Conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Pollution takes its toll too, mainly plastics and fishing hooks that were left behind.",
+      "on": [
+       "wp:Conservation/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The CCAMLR has brought in measures around South Georgia that are meant to cut the bycatch of albatrosses by 99%.",
+      "on": [
+       "wp:Conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Starts breeding at",
+        "stat": {
+         "id": "age-breed",
+         "fig": "11–15",
+         "unit": "years",
+         "as": "11 to 15 years",
+         "on": [
+          "wp:Reproduction/p1/s15"
+         ]
+        }
+       },
+       {
+        "label": "Can live",
+        "other": true,
+        "stat": {
+         "id": "life",
+         "fig": "50",
+         "unit": "years",
+         "as": "over 50 years",
+         "on": [
+          "wp:Reproduction/p1/s17"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "Within six years the young birds are back at the colony, but they do not breed yet."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its long wing bones once ended up as the stems of tobacco pipes. Sailors used to catch the birds to get them.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Above its nasal passage sits a salt gland. It helps the bird get rid of salt, because it takes in so much sea water.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "A very salty fluid runs out of its nose. That is probably why some birds have a pink-yellow stain on the neck.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In the days of sailing ships it often kept ships company for days, wheeling round them in wide circles, and nobody ever saw it settle on the sea. Yet an 1865 book says that in calm or moderate weather it sometimes rests on the water.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s4",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the goonie, the white-winged albatross or the wandering albatross.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus was the first to describe the species, in 1758. He named it Diomedea exulans.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Diomedea comes from Diomedes, a figure of Greek myth whose companions turned into birds. Exulans comes from a Latin word that means “exile” or “wanderer”, for the long flights it makes.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book calls it the Wandering Albatros, with a single s at the end, and by far the largest and most powerful species of its tribe.",
+      "on": [
+       "H:s",
+       "name3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Off Malabar in New South Wales 123 birds were measured; their wings spanned 3 m on average.",
+   "on": [
+    "wp:Size/p1/s2"
+   ],
+   "why": "one more mean close to the one shown; it would also name a land that the map leaves out"
+  },
+  {
+   "say": "Grown birds of the Crozet Islands had a mean wingspan of 3.05 m.",
+   "on": [
+    "wp:Size/p1/s3"
+   ],
+   "why": "the ruler keeps one mean, the one of Bird Island"
+  },
+  {
+   "say": "Most adults weigh between 6.35 and 11.91 kg.",
+   "on": [
+    "wp:Size/p2/s1"
+   ],
+   "why": "the ruler shows the whole span and the two averages of South Georgia"
+  },
+  {
+   "say": "Averages of males and females from Macquarie Island and from the Crozet Islands, six pairs in all.",
+   "on": [
+    "wp:Size/p2/s2",
+    "wp:Size/p2/s3",
+    "wp:Size/p2/s4",
+    "wp:Size/p2/s6",
+    "wp:Size/p2/s7"
+   ],
+   "why": "small samples, three birds of each sex in two of them; the page keeps the largest sample, South Georgia’s"
+  },
+  {
+   "say": "A young bird on its first flights has weighed up to 16.1 kg; it may still carry fat that it loses as it goes on flying.",
+   "on": [
+    "wp:Size/p2/s8"
+   ],
+   "why": "the average of the fledglings on the ruler tells the same surprise"
+  },
+  {
+   "say": "A bird with a band was recorded going 6,000 km in twelve days.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the page passed 60 statements; the year’s journey is the larger figure"
+  },
+  {
+   "say": "A nature preserve (the Prince Edward Islands), a World Heritage site (the Macquarie Islands), and reserves over large parts of Kerguelen and Crozet.",
+   "on": [
+    "wp:Conservation/p2/s3"
+   ],
+   "why": "the page passed 60 statements; Conservation keeps the threat and what is done against it"
+  },
+  {
+   "say": "Other fishing commissions of the region are taking measures like the CCAMLR’s.",
+   "on": [
+    "wp:Conservation/p2/s2"
+   ],
+   "why": "it names no body and no place"
+  },
+  {
+   "say": "Each year 5% to 7.8% of the adults die, by figures of 2003; of the fledglings about 31.5% survive.",
+   "on": [
+    "wp:Conservation/p1/s2",
+    "wp:Reproduction/p1/s16"
+   ],
+   "why": "Conservation has its four tiles; two bare rates say little to a child of ten"
+  },
+  {
+   "say": "The whole range and the breeding range are given as areas.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "the sentence writes km where the square miles beside it show that an area is meant; the figure cannot be shown as it is written"
+  },
+  {
+   "say": "People once believed the chick got no food all winter; later studies found that it is fed.",
+   "on": [
+    "wp:Reproduction/p1/s12",
+    "wp:Reproduction/p1/s13"
+   ],
+   "why": "a belief put right; it needs a weaning time explained first, and Nesting is full"
+  },
+  {
+   "say": "Its displays are many: grunts, whistles, screams, and bills clapped together.",
+   "on": [
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "the line on courtship tells the display"
+  },
+  {
+   "say": "Later both parents look for food, and the chick is visited at no regular times.",
+   "on": [
+    "wp:Reproduction/p1/s11"
+   ],
+   "why": "the page passed 60 statements; the line on the chick stops while it is small"
+  },
+  {
+   "say": "Young birds return to their colony within six years.",
+   "on": [
+    "wp:Reproduction/p1/s15"
+   ],
+   "why": "told in the note under the ruler of the ages, not as a figure: the sentence’s “within” is no hedge the build knows"
+  },
+  {
+   "say": "In Coleridge’s poem of the Ancient Mariner it brought very bad luck to kill an albatross; the saying about an albatross round the neck comes from that poem.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s2",
+    "wp:Relationship_with_humans/p1/s3"
+   ],
+   "why": "said of the albatross of a poem, not of this species; a fun fact must be true of this bird"
+  },
+  {
+   "say": "In New Zealand the Māori ate albatrosses and made flutes, needles and fish-hook barbs of the wing bones.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:Relationship_with_humans/p2/s3"
+   ],
+   "why": "said of albatrosses in general, not of this species; it would also name New Zealand for something that is no place of the bird"
+  },
+  {
+   "say": "It was long counted as one species with the Antipodean and the Tristan albatross, and these, with the Amsterdam albatross, are a group of close relatives.",
+   "on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs “species complex” explained; not for a child of ten"
+  },
+  {
+   "say": "In its genus only the southern royal albatross is about as big.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "the lead says already that it is the largest albatross species"
+  },
+  {
+   "say": "Linnaeus had a specimen that came from the Cape named Good Hope; the place of the type was later narrowed to South Georgia.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a matter for specialists, and the Cape would be one more place the map must leave out"
+  },
+  {
+   "say": "The other birds of its group are browner and blacker on wings and body; this one is the whitest.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "a comparison with birds the page does not show"
+  },
+  {
+   "say": "An 1865 book: a Dr. McCormick had met with birds of twenty pounds whose spread wings measured twelve feet.",
+   "on": [
+    "size2"
+   ],
+   "why": "a report at second hand; the book’s own average stands in the lead in its own words"
+  },
+  {
+   "say": "An 1865 book calls the bird ferocious and says every other bird around it holds it in terror.",
+   "on": [
+    "name3"
+   ],
+   "why": "an old writer’s judgement of its temper, which the article does not repeat"
+  },
+  {
+   "say": "An 1865 book: one egg was pure white and of the ordinary shape, three and a quarter inches broad; another was much longer and nearly alike at both ends.",
+   "on": [
+    "size7"
+   ],
+   "why": "the length of the first egg stands under the article’s figure; the rest is detail"
+  },
+  {
+   "say": "An 1865 book: the colour runs through every stage from dark chocolate-brown to pure white; the bill is pinky white, the legs and feet too.",
+   "on": [
+    "size8"
+   ],
+   "why": "agrees with the article’s line; the book’s very old birds are told"
+  },
+  {
+   "say": "An 1865 book: the writer saw the bird almost daily on his voyage, first on 24 July 1838, and found it more abundant off the Cape named Good Hope and the island of St. Paul’s than elsewhere; it stayed around the ship until Storm Bay in Tasmania.",
+   "on": [
+    "range9"
+   ],
+   "why": "the passage holds a sign of minutes that no font of the build holds; a line that rests on it shows the passage behind its “i”, and the generator then refuses the page. A request is written. None of its places is a land the map would fill: a cape and an island the set does not have, seas off them, and the end of a voyage"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: the article gives up to 3.7 m and, in another sentence, about 3.7 m for the longest wings; the page shows the first. Its means (3.1 m on Bird Island, 3.05 m on the Crozet Islands, 3 m off New South Wales), the 1865 book’s average of ten feet one inch, Wikidata’s 3 metres and the card’s 303 cm all lie close together. Wikidata’s figure and the card’s are not shown.",
+  "The two reports of 4.22 m and 5.3 m stand on the ruler in the other colour, each named as a report that is not verified, as the article has them.",
+  "The weight: the article’s span and its South Georgia averages are shown. Wikidata’s 9.11 kg for the male and 7.27 kg for the female are the same two averages and are not shown twice; its 484 g is marked as a birth weight and is not shown. The 1865 book’s average of seventeen pounds stands in its own words in the lead.",
+  "The book’s measures: the passages of the 1865 book are quotations, with no figure the build turns into metric. Its pounds, feet and inches therefore stand as the book’s own words, and no line says what they are in metric.",
+  "The egg: the article has it about 10 cm long, white and a little spotted; the 1865 book measured one at four inches and three-quarters and calls it pure white. The article’s stands on the face, the book’s length right under it; the book’s colour is among the candidates.",
+  "By day or by night: the article has the bird feeding mainly in daylight; the 1865 book calls it active by night as well as by day. Both are shown under Food, each with its source.",
+  "On the water: the article says that when ships went under sail nobody observed it landing on the water; the 1865 book says it sometimes rests there in calm or moderate weather. Both are told in one fun fact.",
+  "Days on the egg: the article says about 11 weeks, Wikidata 78 days. They agree; only the article’s is shown.",
+  "The clutch: one egg in the article; Wikidata’s litter size is 1 as well and is not shown beside it.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it (vulnerable). The article’s one sentence on it gives the same status and names no year.",
+  "The latitudes: the article’s sentence gives 28° to 60° for the southern oceans without the word “south” or “latitude”; the page keeps it so. The 1865 book has the 30th to the 60th degree of south latitude.",
+  "The islands: the article writes Macquarie Island where it lists the breeding places and Macquarie Islands where it speaks of the World Heritage site. The page names the breeding place as the first sentence does.",
+  "“Soil peat” is the article’s own pair of words for what the nest is built of beside grassy plants; the page keeps them, since it cannot tell from its sources whether soil and peat or peaty soil is meant.",
+  "The map rests on one sentence and has four places. The Prince Edward Islands, Macquarie Island and South Georgia are areas of the set under their own names. Crozet and Kerguelen are no areas of the set; they are parts of the French Southern and Antarctic Lands, which is filled whole (a part).",
+  "The 1865 book fills nothing: it gives degrees of latitude, the open sea and rocky islands without a name. Its passage on the voyage names a cape, an island and Tasmania, but could not be used at all (see the candidates): a sign in it is held by no font of the build.",
+  "New Zealand’s South Island was filled at first as “All year”, for the bird that is seen feeding the year round off a peninsula of its east coast (a part). In round 601 a second reader doubted the place: the sentence has the bird at sea off the land, not on it. The fill was taken out, and the line under the map says so. Not filled either: the oceans. Bird Island, named on the ruler of the wingspans, lies in the filled South Georgia.",
+  "The food pictures: the build holds no picture of a fish or of a squid, and a shrimp alone under the third food named would mislead; the food is said in lines.",
+  "The name: the card says Snowy Albatross, the 1865 book Wandering Albatros with one s; the article gives wandering albatross as another name. Its names tells both.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 60 statements; the map with its four places and two lines takes the most words. The cuts made for length are among the candidates.",
+  "The title of the lead and the first row of its ruler said “wings” at first (the widest wings, the longest wings); a second reader in round 601 would not take wide or long wings for the wingspan. The title now says wingspan. The row was then named the longest wingspan, which a reader in round 602 found could be read of all birds or of this bird’s span past the two reports; it is now named plainly for what the figure is."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  }
+ ]
+}

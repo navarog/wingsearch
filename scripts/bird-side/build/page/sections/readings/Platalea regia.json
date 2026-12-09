@@ -1,0 +1,926 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Platalea regia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This large white bird has a black bill shaped like a spoon. It catches small animals by swinging the bill from one side to the other in shallow water.",
+   "key_sha256": "6fe4e73741d13214024944f9f392ea9ae7a9a2061414570bbdac85e742bc4f43",
+   "note": "Grounds: \"a large, white […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One slow sweep takes the bill through about 100 degrees of arc, ahead of the bird.",
+   "key_sha256": "6f41c5517ab07f31568f3674fe335025bf64cb5201b8802eddf7fc795f66d18d",
+   "note": "Grounds: \"When slow sweeping ... sweeping an arc […]\". The hedge \"around\" is kept as \"about\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "gap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far the tip opens in a slow sweep: about 2–4 cm",
+   "key_sha256": "5ba6f0dbbfddd887c32b344a78df94d39a176916de4171d0ada8eec9b7d96fbd",
+   "note": "Grounds: \"with the bill […]\" when slow sweeping. The number, unit, span and hedge all match.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Walking slowly, it kicks the bottom of the water so that small animals and debris come up. With its bill it senses them and catches them.",
+   "key_sha256": "7b082869bd6364cff2212956b023c8e10bfc798ceefc89374fe29ff8cd3ef769",
+   "note": "Grounds: \"walks slowly, kicking […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once it senses an item, it switches to sweeping one small area intensively.",
+   "key_sha256": "95aa1dbfafbea8e67ac15c2393bab28f0f7759fe8563e23d7aa3a48e6965aa2a",
+   "note": "Grounds: \"When an item […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlike the yellow-billed spoonbill, whose narrower bill acts like forceps, the royal spoonbill has a broader bill end that works more like tongs.",
+   "key_sha256": "771bbec68635ded0f4c4d25122f311160e0c564df2c81fb78f368b21924a10d7",
+   "note": "Grounds: \"broader and works […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says its food is readily taken by its “beautifully organized bill”.",
+   "key_sha256": "b6812ea84eb08f2ae29362c426c72e24473a7467f201c73a5fda81bd77efd914",
+   "note": "Grounds: Gould's Handbook to the Birds of Australia, 1865, says the food items \"are readily taken by its beautifully organized bill\". The book and year are right and the quote is exact.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How tall: about 80 cm",
+   "key_sha256": "c36f16b3e0a038d1ecc388b96c2d2745cc21dadd08f2f97e5369351d6e125787",
+   "note": "Grounds: \"It is approximately […]\". The hedge \"approximately\" is kept as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 1.4–2.07 kg",
+   "key_sha256": "861a8822cb15e309cf64ce83f2fc97d17fd4ee06a217fd1f9492ec45dc7bb03c",
+   "note": "Grounds: \"a weight of […]\". The figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book describes it: the whole plumage white; bill, face, legs and feet black; the eye red. On the crown of the head and over each eye it notes a triangular mark of orange.",
+   "key_sha256": "84fb1b360978b43def71813694803c1b830012ebe90e7c78a5f62841f2010177",
+   "note": "Grounds: Gould 1865, p. 288: \"whole of the plumage is white; bill, face, legs, and feet black; on the crown of the head and over each eye a triangular mark of orange; eye red\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the same book the bird is 29 inches long in all, and its bill 8½.",
+   "key_sha256": "0ff2b91ac2240016440de6ba5cba85da84dcf0028526b432207076a584cadf87",
+   "note": "The book gives \"Total length 29 inches; bill 8½\" (Gould, Handbook, 1865, p. 288). The line's \"same book\" points back to an earlier line, which matches this source as far as the grounds show.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look much alike, an 1865 book says. Both have an ornamental crest that the bird can spread out on all sides at will; it droops over the back of the neck.",
+   "key_sha256": "a4853298109685655a1fc4753c1ce1282bfbc26a99bface3ef8d3cf262bf8cf7",
+   "note": "\"But little difference exists in the outward appearance of the sexes, both having the ornamental crest, which at the will of the bird is spread out on all sides, and droops gracefully over the back of the neck\" carries each part, and the 1865 book is named rightly.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At breeding time the face gets patches of colour, and long plumes, white ones, grow at the back of the head.",
+   "key_sha256": "462ee157858ba7d6c5d71eb726fba4212609745da9e2586ca587775989438e57",
+   "note": "\"When they are […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in wetlands, fresh water and salt water alike: in their shallows and on flats between the tides.",
+   "key_sha256": "a174b330f7f194946abea2321054b00749d1411e3353053c6570a262ab0c618c",
+   "note": "\"lives in intertidal […]\". The places the sentence lists are left out, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book places it on the margins of marshy inlets of the sea that run a long way inland, and on the banks of rivers and lakes.",
+   "key_sha256": "455c161715becb51702decb3f59f9c2c5d51e39915f3adcf71c9a9a193b11009",
+   "note": "\"takes up its abode on the margin of those marshy inlets of the sea that run for a considerable distance into the interior, and on the banks of rivers and lakes\" (Gould, 1865, p. 287).",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Being a wading bird, it walks through water on long legs.",
+   "key_sha256": "816fe93fa43c3f2ed7435386ca16e7156f0775d89e0b2add7c437296936ff4eb",
+   "note": "\"It is a […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a meat-eater. Amphibians, crabs, shellfish and fish are all food for it.",
+   "key_sha256": "0c3dc51939224fef93c748ebeda5895fbab4d49470683d9145e26f879607f295",
+   "note": "\"is carnivorous\" and \"It eats fish […]\" carry the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At Lake Cowal its recorded prey included mosquitofish and goldfish, insects (above all bugs that live in water), and freshwater crustaceans such as shrimp and the common yabby.",
+   "key_sha256": "4ab595272d6b3bae69a68ec185b3470ea45eec81bf30e33d54456fc5f8ef78f6",
+   "note": "\"Prey items recorded […]\" the common yabby, shrimp, insects (\"particularly aquatic bugs\"), mosquitofish and goldfish. The 'particularly' is kept as 'above all'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it also took freshwater snails there, and plant matter such as medic burr.",
+   "key_sha256": "dbc44a562106e840777c31a535dad52511e83ca3a49a4ec1ff757386907b86f6",
+   "note": "\"and occasionally freshwater […]\". The hedge 'occasionally' is kept as 'now and then', and the place is still Lake Cowal.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has it feed on small-shelled mollusks, frogs, insects and the fry of fish.",
+   "key_sha256": "694e91a6a4f8770d185c74f048e6f5a7f3451787f11a552435279ef301a371ee",
+   "note": "\"feeds upon small-shelled mollusks, frogs, insects and the fry of fish\" (Gould, 1865, p. 287).",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "f300257495b9d1acef20d26ee971e5dcd1d48b1b91a0c306b5f64c8bfb1bd62f",
+   "note": "\"the female lays […]\" gives exactly 2–3 eggs, and the name fits the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until hatching: 21 days",
+   "key_sha256": "1b3d90eac43c452368f95a070008e004685491174018be55520b47d013de2950",
+   "note": "\"The chicks hatch […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in a tree, on an open platform made of sticks.",
+   "key_sha256": "9393f66f1665d9c562ae00cb614f8aca899c1713cff162709f43fb8bfe012996",
+   "note": "\"an open platform […]\" is restated with nothing added.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia, entire colonies are known to have abandoned their eggs when something small upset them.",
+   "key_sha256": "f4113a95764c88fd1efa93f10577cf46e0bac901b67a0c3e1433356b0edc4150",
+   "note": "\"whole colonies have […]\" is rendered faithfully, and the place, Australia, is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight its head is always stretched out.",
+   "key_sha256": "c58aef2f0e04852c41f9c25dad61b0f10bc34927c317af512848ee9c6dae45f1",
+   "note": "\"always flies with […]\" keeps the source's \"always\".",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also probes straight into underwater plants for prey, and above ground it seizes prey such as spiders.",
+   "key_sha256": "2df0ef6e0c2d2b1f63c75c6458a16df2d045542fc945a17e7a9e4ff4cdd6185b",
+   "note": "\"probe submerged plants […]\" is restated plainly.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These birds have also been seen walking along with their bills trailing in shallow water beside them.",
+   "key_sha256": "c8f6f95582ef533a74178394f048177a0510fa1a7763c03fa5e2ffcd2ce0bf92",
+   "note": "\"observed dragging their […]\" matches \"seen walking along with their bills trailing\".",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia is filled whole, though the book speaks of its eastern and northern coast. New South Wales, where the book knows the bird as a rare visitant, has no fill of its own: it lies inside the filled Australia. Moreton Bay and Port Essington, which the book also names, are not drawn.",
+   "key_sha256": "051a7872a04d03d77275cc87af181c9d5069188f278c9da10c3fc2ba6d346166",
+   "note": "The map grounds show Australia filled whole from \"eastern and northern coast of Australia\", and show New South Wales (\"a rare visitant there\"), Moreton Bay and Port Essington as named in the book but not drawn. The line describes this accurately and owns that the book speaks only of the coast.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Australia and New Zealand, on the Solomon Islands, in Papua New Guinea and in Indonesia.",
+   "key_sha256": "836c40fb3b97790a9bf44f1cff4cdd248b159453778766a6ff8710fd35e671a1",
+   "note": "The line names the same five lands as \"in Australia, New […]\"; leaving out the habitat is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Caledonia has records of it too, as a vagrant: a stray visitor.",
+   "key_sha256": "7650dec81eac59e0ed2534f1b3769a69c7b3848932218232c959e7e5c37cbd3e",
+   "note": "\"recorded as a […]\" is restated, with a plain gloss of \"vagrant\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it tolerably common on the eastern and northern coast of Australia. Its writer got all his specimens at Moreton Bay and had seen others from Port Essington.",
+   "key_sha256": "72c1f7de8d0b185c6b462624ef4a4e4e311598172d00776d8f1c93bec9da5b37",
+   "note": "The 1865 Gould Handbook says 'tolerably common on the eastern and northern coast of Australia'. It also says 'All my specimens were procured at Moreton Bay, and I have seen others from Port Essington'.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "He had been informed that it was a rare visitant to the colony of New South Wales.",
+   "key_sha256": "ca0cf1aafa804d13bbbb535ca2b94d1d0e26e5f591eae0d9c4e95815532289a6",
+   "note": "The source says 'I have been informed that, although a rare visitant there, it has been killed within the colony of New South Wales'. What he was told is that it has been killed there. It is unclear whether the words 'rare visitant' are part of what he was told.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found widely, all across a large range.",
+   "key_sha256": "b2f3b0f9fdc494b0c02f95e45779e70af1fc3bde438ad9dd69285d1601872310",
+   "note": "The source says 'Widespread throughout its […]', and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Disturbance at breeding time upsets these birds very easily.",
+   "key_sha256": "b7330da7b78181dbeb4059ca2e35e930f7cc242bd21c1c4b4b9ee751a1bc00b7",
+   "note": "The source says 'highly sensitive to […]', which the line says in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The world has six species of spoonbill, and this is one of them.",
+   "key_sha256": "8cf801c4f9df4e2a3cfc10fc4d19f525c3ac3a0a02bc89662aafc5ef66c4cc94",
+   "note": "The source says 'one of 6 […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study of spoonbill DNA, made in 2010, found that this bird and the black-faced spoonbill are each other’s nearest relatives.",
+   "key_sha256": "a86ff8546daa468c1f10b2b4343e448cbce348ea94c04566c94aa2081dee6c14",
+   "note": "The source says 'A 2010 study […]'. Leaving out 'mitochondrial' is only an omission.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 writer had no doubt that the fine crest is worn only in the pairing and breeding season: he had seen grown birds both with these feathers and without.",
+   "key_sha256": "c513705d8366bf1e2c2468dc8ff06e3235e4153992d018c8483b8f4bba244b74",
+   "note": "Gould (1865) says the crest is 'doubtless, only assumed during the pairing and breeding season, as I have seen adult specimens both with and without these feathers'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is precisely the same with the European bird, he adds.",
+   "key_sha256": "6c033e80308681b38666ab5a407c37b5fd2991a7a6da32fc72841ee37d5a2c44",
+   "note": "Gould says 'this is precisely the case with the European bird'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the black-billed spoonbill.",
+   "key_sha256": "c004bd21b4ad5bdc6f928acf5cdf2446a6099a867ba8d3d9f9b87db330646974",
+   "note": "The source says 'also known as […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Māori name, used in New Zealand, is kōtuku ngutupapa.",
+   "key_sha256": "cc41eab4e53d24e9034b01367ce33f40ce2d923fd858328ce031eba3ce7b0d54",
+   "note": "The source says 'In New Zealand […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould was the first to describe it, in 1838. He named it Platalea regia.",
+   "key_sha256": "c6f40669118da4930b890ec07308979906f9d80a8967a71db95027d31bc9ba6e",
+   "note": "The ground says \"John Gould first […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He noted how like the Eurasian spoonbill it is. A book of his from 1865 says it matches its European prototype in habits and disposition as closely as in general appearance.",
+   "key_sha256": "4ce8ddaccefd0c8e1a7107827a5b7fcc3d3976c2b45670ee1a8c9e8ecadee4ff",
+   "note": "Wikipedia has \"noting its similarity […]\". Gould's 1865 Handbook has \"In its habits and disposition it as closely assimilates to its European prototype as it does in general appearance\". The source kind, year and wording all match.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan in the article or in the 1865 book. Read for it: Wikipedia, “Royal spoonbill”, the revision of 11 October 2026: no sentence, list, table or caption names one; its one sentence of measures gives a height, a weight and, between the two, 74–81 cm without saying of what. Gould, 1865, vol. 2, pp. 287–288: a measure “wing 15”, no wingspan. Wikidata, item Q722981, as it stood on 22 November 2026, does give a wingspan: 120 centimetre, stated in a handbook. This page does not show that figure.",
+   "key_sha256": "4c45d9d8ebdcaf95cd31a13ae92104c473354d24a2d2062b88a33dbe5075284f",
+   "note": "The article's only measures sentence gives \"approximately 80 cm […]\" (unlabelled) and a weight, and no list, caption or box row names a wingspan. The book passages give \"wing 15\" (p. 288) and no wingspan. Wikidata P2050 gives \"wingspan: 120 centimetre\", stated in Handbook of the Birds of the World, as the line says."
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two sources, two measures: Wikipedia’s article says how tall the bird is, the 1865 book how long.",
+   "key_sha256": "c31ed042cea65c7a5f5ca53cf23f2e2b7ea37da63c30b7b46677be7a5a0e3072",
+   "note": "Wikipedia's \"approximately 80 cm […]\" is a height. Gould's \"Total length 29 inches\" is a length, and 29 inches is 73.7 cm.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Frogs” and “insects” are an 1865 book’s words; “crabs” and “shrimp” are Wikipedia’s.",
+   "key_sha256": "3ee7664a43d155a263c592ea8a09727992e622a9345b416c07f16668313962a4",
+   "note": "\"frogs, insects\" stand in Gould 1865. \"crabs\" stands in Wikipedia's Description, and \"shrimp of the […]\" in Wikipedia's Lake Cowal sentence. The insects picture is a beetle, marked as a stand-in.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Feeding/p2/s1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “although a rare visitant there, it has been killed within the colony of New South Wales”, and the map does not draw it: the state gets no fill of its own: the book has heard of the bird there only as a rare visitant, and the state lies inside Australia, which the map fills whole.",
+   "key_sha256": "0caf516337884ed6b3fa6c5fa5743e4894b81e30c73ec68ffb37aea741f71594",
+   "note": "The book says \"I have been informed that, although a rare visitant there, it has been killed within the colony of New South Wales\", so the line's \"heard of … only as a rare visitant\" holds. The map (per note-6's grounds) fills Australia whole.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Moreton Bay”, and the map does not draw it: a bay, not a land; no area of the map’s set has that name.",
+   "key_sha256": "c500cd26a5cd4b5c7cc365d34b09a49f62f0fd03116f1b47eb458fdefd2fdc80",
+   "note": "Gould names \"Moreton Bay\" only as where specimens were procured. It is a bay, and nothing in the grounds shows an area of the map's set by that name.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Port Essington”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "e859e7616f25750df30250c86fe2573670b5f19c0c8d48d5d85e50503f31ea9f",
+   "note": "Gould names \"Port Essington\" only as a place others were seen from. Nothing in the grounds shows an area of the map's set by that name.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia is filled from a book of 1865, whole, though that book speaks of its eastern and northern coast. Indonesia, New Zealand, the Solomon Islands and Papua New Guinea are filled for one sentence of Wikipedia’s, which the first line below rests on too. New Caledonia, where the bird is a vagrant, is left plain.",
+   "key_sha256": "94d192a501220c002af498ad3d4d270084c26e1881003d9d15cf9b07ab4ca738",
+   "note": "The map lists Lives: Australia, New Zealand […], Solomon Islands. Gould gives \"eastern and northern coast of Australia\", and the lead sentence names the other four. New Caledonia, \"recorded as a vagrant\", is not filled.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “tolerably common on the eastern and northern coast of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "34ad05399fbb65b603ef4d13e11ba73a5509d4d4e56a448db7082042b890ceb6",
+   "note": "\"tolerably common on the eastern and northern coast of Australia\" names Australia and says the bird is found there, which fits Lives. The book means only the eastern and northern coast, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e454763ac34006f0725f715931be9b6348679fd2f4c8e2fd4c4a75f519f3d3a0",
+   "note": "The sentence says the bird \"lives in ... wetlands in Australia […], ...\" with no hedge, so New Zealand carries the fill under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3f81df2b223b795eb5758c625b4e4eef64c2c0fc5557a7d9c83eea131f11ba31",
+   "note": "The sentence says the bird \"lives in ... wetlands in ... Indonesia\" with no hedge, so Indonesia carries the fill under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Papua New Guinea” is filled and listed under “Lives”, for these words of Wikipedia’s: “Papua New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4867fc9cddbeddb3a5e5d0e3f16943b011ebc0d28b27b736840269ca4dd8b569",
+   "note": "The sentence says the bird \"lives in ... wetlands in ... Papua New Guinea\" with no hedge, so Papua New Guinea carries the fill under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Solomon Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Solomon Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a6350647a8710d9dc536df9c713e1291f6335f1a37765a1390f270e3193b7785",
+   "note": "The sentence says the bird \"lives in ... wetlands in ... the Solomon Islands\" with no hedge, so the Solomon Islands carry the fill under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d4a2fe4239c2b8a3388a64300af7be119db53f411e2f167188b639ecebe40dff",
+   "note": "The sentence says only \"evaluated as Least […]\" and gives no other status and no year, so nothing newer stands against Wikidata's 2021 edition.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sweeping spoon",
+   "key_sha256": "fae265bc4906cadb54b448a0a99beb93eea442460f9af200c9ede99f1a30b31b",
+   "note": "The grounds give a \"black, spoon […]\" and say it feeds \"by sweeping its […]\", so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4",
+    "wp:Description/p2/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Total length in an 1865 book",
+   "key_sha256": "a7b24aaf569535beaa546a1c805bf570e1abe2497d8c5097073514c8aa7b60ca",
+   "note": "Gould's 1865 Handbook gives \"Total length 29 inches\", and 73.7 cm is that figure in metric, so the name fits.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its height",
+   "key_sha256": "4df98aa41550326cf610e2f88f8bdb00bac694573fa3f24a2530ac6e3d8aedb8",
+   "note": "The sentence says \"approximately 80 cm […]\", and the page shows \"about 80 cm\" with the hedge kept, under the name \"Its height\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its total length, 1865 book",
+   "key_sha256": "d0c093753e13455b4ad9c6c2d75fd0cfb893fe664f3fe216b013cb40a2ef52fc",
+   "note": "Gould's 1865 Handbook gives \"Total length 29 inches\", which is 73.7 cm, so the row name is right in kind and year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e5b29c3baa908c42b9c957bef77116e1fa9b0107867d5bfded25ab5c8b9d5d05",
+   "note": "The part shows height, weight, length, the 1865 plumage description and the breeding plumes, all of which are size or look, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "number1",
+    "size1",
+    "size2",
+    "size3",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "d71a306e45771e05a7646fc768320562f45adcf5c8e38d2d051cebf83a5f8807",
+   "note": "Wikidata gives \"mass: 69 gram\" with the role \"birth weight\", so the name \"Weight at birth\" over 69 g claims nothing more.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "2aa6072f3f6be19502fca68a69be9f4ae8dce88d85f8ee19ad603be5e2fb968d",
+   "note": "The figure comes from Wikidata's item Q722981 (\"mass: 69 gram\"), so calling it Wikidata's figure is right.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the page shows \"platform\" after these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "He had been informed that it had been killed within the colony of New South Wales, although it was a rare visitant there.",
+   "key_sha256": "20f4a977d200fc0932678985a2945c829ea4e3927404ad8a30b0e6c29ade48fb",
+   "note": "Gould writes \"I have been informed that, although a rare visitant there, it has been killed within the colony of New South Wales.\" The line restates this in reported speech and adds nothing.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Its nest is in a tree: an open platform made of sticks.",
+   "key_sha256": "c328e729f09f5923bb7a08b64a67c8f6c63f71c3ab425b0f4de01b90be4d3fef",
+   "note": "The ground says \"The nest is […]\". The line says exactly this and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Australia is filled whole, though the book speaks of its eastern and northern coast. New South Wales, where the book knows the bird as a rare visitant, has no fill of its own: it lies inside the filled Australia. Moreton Bay and Port Essington, which the book also names, are not drawn.",
+   "key_sha256": "96b2b2a1d90d8879c8f40fbf880ad4da7a6dd7817aa08343b1eaa36ab972bf59",
+   "note": "The book's words are \"tolerably common on the eastern and northern coast of Australia\" and \"although a rare visitant there, it has been killed within the colony of New South Wales\", and it names Moreton Bay and Port Essington. The map fills Australia under Lives and lists New South Wales, Moreton Bay and Port Essington as \"Named in the book, not drawn\", which matches the line.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Australia is filled from a book of 1865, whole, though that book speaks of its eastern and northern coast. Indonesia, New Zealand, the Solomon Islands and Papua New Guinea are filled for one sentence of Wikipedia’s, which the first line below rests on too. New Caledonia, where the bird is a vagrant, is left plain.",
+   "key_sha256": "425120170152e4fd990e9328e52b55195eeda50508c73b8999ed85aa1c8d2f8c",
+   "note": "The legend fills Australia from Gould's 1865 Handbook (\"eastern and northern coast\") and the other four lands from the one Wikipedia sentence, which the page's line \"It lives in Australia and New Zealand…\" also rests on. New Caledonia (\"recorded as a vagrant\") is not among the filled lands, though it lies within the picture's extent.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Platalea regia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Frogs” and “insects” are an 1865 book’s words; “crabs” and “shrimp” are Wikipedia’s.",
+   "key_sha256": "242fc5f425d33c0318296002fd63f7e92ff3ba19fe4362e38f3e298555c6fa33",
+   "note": "Gould 1865 says it \"feeds upon small-shelled mollusks, frogs, insects\". Wikipedia names \"crabs\" (\"eats fish, shellfish […]\". The flying-beetle picture is rightly called a stand-in for \"insects\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Feeding/p2/s1",
+    "food1",
+    "food1"
+   ]
+  }
+ ]
+}

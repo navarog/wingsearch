@@ -1,0 +1,473 @@
+{
+ "bird": "Ramphodon naevius",
+ "slug": "saw-billed-hermit",
+ "name": "Saw-Billed Hermit",
+ "sources": {
+  "wikipedia": "Saw-billed_hermit",
+  "wikidata": "Q836998"
+ },
+ "why": [
+  "The bird carries its bill in its name, and the article’s account of its looks turns on that bill: both sexes have a row of saw notches, the male a hook besides, and a single other hummingbird has a bill of the kind. So the lead is the bill; the length and the weight stand under Size and look.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and the card’s nest. The article allows 22 of Wikipedia’s own words; they go to the length, the weight, the clutch, the height limit of its forest and the two states the map fills, and all the rest (how high it feeds, the song, the calls) is said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The saw bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its bill is notched like a saw. Male and female both have these notches, on the mandible.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The male’s bill also has a hook at its tip.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14–16",
+        "unit": "cm",
+        "as": "14 to 16 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "5.3–9",
+        "unit": "g",
+        "as": "5.3 to 9 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "heavy1",
+      "say": "It ranks among the three heaviest of all hermits. A male weighs more than a female.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Both the male and the female are scaly brown above. Below they are striped, dark and pale.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The throat is reddish ochre. Through the eye runs a dark patch, and there is a white eyebrow stripe (the supercilium).",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "From above, the tail looks purplish black. Underneath, the feather ends have more and more buff, out to the outer pair.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives low down in the forest, in the understory. Its forest is the Atlantic Forest, which is humid and lies along the coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Elevation it lives at",
+       "stat": {
+        "id": "elev",
+        "fig": "500",
+        "unit": "m",
+        "as": "up to an elevation of 500 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "elev",
+        "label": "The highest ground it lives on"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is nectar. It takes it from many kinds of flowering plants, native ones and introduced ones.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Most of these plants have blossoms shaped like tubes.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats small arthropods, which it picks off plants.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "As a rule it feeds no more than about 6 m above the ground. But it has been noted up to 15 m high.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a cup shaped like a cone. The bird builds it of plant material and cobwebs, beneath a long leaf that droops, right at the tip.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Two eggs make up its clutch.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "breed1",
+      "say": "Its breeding season is not fully pinned down. It seems to take in July to September.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is what is called a “trap-line” feeder, as other hermit hummingbirds are: it visits flowering plants on a circuit.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its song is a twitter that chatters and is very high.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "One of its calls is a long, fast run of “bic” notes, all very high. Another is a run of “seee” notes that goes down.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "It seems to use the calls while it defends its trap-line.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "People presume that it is sedentary, which means that it does not migrate. Some guess, though, that it does move about over short distances.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BR-MG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Minas Gerais"
+     }
+    },
+    {
+     "area": "BR-ES",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Espírito Santo"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Espírito Santo and Minas Gerais are each filled whole, though the sentence has only a narrow band begin in them. Rio Grande do Sul and Santa Catarina, which the sentence names as the southern end of that band, are not filled, and nothing else of Brazil is.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for one sentence of Wikipedia’s, the one behind the second line below. Brazil is filled in its parts only: Espírito Santo and Minas Gerais, the two states where the band begins, each of them whole. Rio Grande do Sul and Santa Catarina stay plain: they are named as the far end of the range, and on the map they would stand apart from the two filled states, since no sentence names the states between. So the map shows only the northern end of the band, and there more land than a narrow band.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Brazil is the only country where it lives.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its home is a narrow band in the south-east of Brazil.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In the north the band begins in two states, Espírito Santo and Minas Gerais. In the south it ends in the east of Santa Catarina and the very north of Rio Grande do Sul.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "This bird is suspected to be getting fewer, at a moderately fast rate. The cause named is the loss of its habitat.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Only one other hummingbird has a bill with a saw edge: the tooth-billed hummingbird. The two birds are not related.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It defends its feeding route, which many other trap-line feeders do not do. It is aggressive towards hummingbirds of its own species and towards other hummingbirds.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its name and its kin",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Ramphodon naevius. Its family is that of the hummingbirds, the Trochilidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "No other species shares its genus, and it has no subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is placed among the hermits, the subfamily Phaethornithinae. Of all the hermits it is the one most like the typical hummingbirds, the Trochilinae.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The tooth-billed hummingbird’s scientific name is Androdon aequatorialis.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the name of another bird; the fun fact names that bird in English, which is enough"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Saw-billed hermit”, the revision of 12 October 2026: nothing in the article gives one. Wikidata, item Q836998, as it stood on 15 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree (Saw-Billed Hermit).",
+  "Wikipedia’s own words: the article is short (27 sentences), so the page may show 22 of them. It shows 21: the length and the weight (four words each), the clutch (two), the height limit of the forest (seven, since the hedge stands five words before the number) and the two states in the map’s legend (two words each). How high it feeds (about 6 m as a rule, 15 m at the most noted) is said in a line: the first figure’s hedge stands far before it, and both as figures would take the page past the 22.",
+  "The map rests on one sentence, which gives the range as a narrow band of south-eastern Brazil between two pairs of states. Filled: Espírito Santo and Minas Gerais, each whole, as “lives”, clause “named”: the sentence names the two outright as states, with no part word and no hedge, as the land where the band begins. Not filled: Santa Catarina and Rio Grande do Sul. The sentence names them after “south to”, as the far end of the range, and of each only a part (the east of the one, the far north of the other); on the map the two would lie apart from the filled states, for three states lie between that no sentence names (Rio de Janeiro, São Paulo, Paraná). An end of a range that would stand apart from the other fills is not filled. I was not sure which pair is “the end”: both are ends of the band, and the map could as well show the southern pair. I took the pair after “from the states of” as the place of the bird and the pair after “south to” as the end, as the guide’s own example reads. So the map shows the northern end only, and in Minas Gerais far more land than a narrow band; the line under the map says so.",
+  "Brazil is filled in its parts only, by the ruling on parts and whole lands: the opening names the land alone, and the sentence on the range names states that the map’s set has. The Atlantic Forest is no area of the set. The set has Brazil once (no main part apart), so the ruling on lands the set has twice decides nothing here.",
+  "The kind of the fill is “lives” and not “all year”: that the bird stays the year round is only presumed by the article.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too and names no year.",
+  "Wikidata’s other statements are not shown: “endemic to Brazil” has no source (the page says it from the article), the “litter size” of 2 cites the Handbook of the Birds of the World, a work this site links and never copies (the clutch is the article’s), and the range map image is a file of someone else’s.",
+  "The card’s nest reads “none” (the hummingbirds’ cards carry no nest type), while the article describes a cup nest under a leaf. The page shows both, each as its source’s.",
+  "The mandible: the article puts the saw notches on the mandible and, of the one other bird, speaks of a bill that is serrated. The page says the bill is notched and keeps the word mandible; it does not say which half of the bill that is, since the article does not.",
+  "The decline: the article gives that sentence inside quotation marks, as someone’s assessment, and does not say whose. The page tells it as a suspicion, in its own words.",
+  "Plain words for terms of the article: “above” and “below” for the upperparts and the underparts, “low down in the forest” beside the understory, “picks off plants” for gleaning from vegetation. The supercilium keeps its name beside “eyebrow stripe”, and “sedentary” and “trap-line” keep theirs.",
+  "Small arthropods are said in a line: the build has no picture read for that word, and a beetle under it would be a stand-in the article does not name. Nectar has no picture in the build."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

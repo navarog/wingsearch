@@ -1,0 +1,1115 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gerygone igata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among New Zealand’s birds, only the grey warbler builds a nest in the shape of a pear, with the entrance at the side, near the top. The nest hangs, and it is domed.",
+   "key_sha256": "67b7c277628338048a36b303156d9c4e1a0449e18eadc11820646cd538735172",
+   "note": "The grounds say it is 'unique among New […]' and describe a 'dome like hanging nest'. The 'only' rests on 'unique among New […]'.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls the nest beautiful, large and remarkably ingenious. It says the nest is of great size compared with the bird and takes a considerable time to build.",
+   "key_sha256": "3459c82c416919182454925b012c3f3ffbbb55f02b7d55fddb4c0fe7b502e617",
+   "note": "Buller's 1873 History gives 'beautiful pensile nest' (p. 107), 'large and remarkably ingenious nest', 'of great size as compared with the bird' and 'occupies a considerable time' (p. 108).",
+   "rests_on": [
+    "nest1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "build",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days of nest building: 7–27 days",
+   "key_sha256": "50d5e2ccf1cce0603a6b27818b4270f31001dd22485f129e327bf7bada7def4c",
+   "note": "The sentence says 'spending from 7 […]'. The span, the unit and what the figure measures all match.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p1/s7"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female gathers the material and builds. The male comes along on her trips from the nest; this is likely a way of guarding his mate.",
+   "key_sha256": "99ee40da64944e1967e6133f8442e0c96118a8875aeafb12f0e405a3d6dd1a60",
+   "note": "The grounds say 'Only females gather […]' and 'Males do, however […]'. The line keeps the hedge 'likely'.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p1/s7",
+    "wp:Nesting_and_Parental_Care/p1/s8",
+    "wp:Aggression_and_territoriality/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The outer wall is often of stout stuff such as rootlets, together with moss and sheep’s wool. Cobwebs bind it all.",
+   "key_sha256": "7964ea1203df6dd993fa4a220a78a33f06c5cf10b535a8bdf5826984ed677e9a",
+   "note": "The sentence says 'the outside of […]'. The line keeps 'often'.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p1/s9"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average length: about 10 cm",
+   "key_sha256": "34cfeac0849bf5588c7f550c3e95b1b36a5d940441be1ea16c9df8890005de5e",
+   "note": "The sentence gives 'an average length […]'. 'About' keeps 'around', and the figure is named as the average length.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 6.5 g",
+   "key_sha256": "23994f3db9b799f490bb659c91fcb8969392a508fb36eaae1e186bb5c1dd42cd",
+   "note": "The sentence says 'weighing around 6.5g'. The figure and the hedge are kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body is grey-brown and its long tail is darker. The tail is white underneath and has white marks at its end.",
+   "key_sha256": "50218f44be68c9f4b84928f1e67b4eb6894a6687f96050720f48281d8d64137a",
+   "note": "The sentence says 'a long tail […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s eye is ruby red. A young bird’s is brown, and it has yellowish feathers about the face and on its underside.",
+   "key_sha256": "ab8e1c74f611c65665796844c31267eef1c377a5e980cb075aea81dc432cd22b",
+   "note": "The sentence says 'Adults have a […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Forest is its natural home, native or exotic. But nearly any place with some cover of trees or shrubs may hold it.",
+   "key_sha256": "26ceb6ba4a4e17e2e64667c6ac966b2dc0f87cf2e75576f0503e1a023b40c58f",
+   "note": "'Natural habitat is forests' and 'At home in […]' come from two separate sentences. The line merges them into 'natural home, native or exotic', which can be read as calling exotic forest natural habitat; the rest is carried by 'may be found […]'.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "You will not find it in alpine areas or in open country.",
+   "key_sha256": "e8f68e8132254a2650f43211c6ced61e5ce1b5e1aa288dc07f0cbd4b7cd42d7d",
+   "note": "The source says \"absent from open […]\", and the line says just that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also thrives in suburbs that have plants growing.",
+   "key_sha256": "c400f2d4242fe1524d57834fe21dc246ddaff26fdb1089726fd1a2cd3074bb12",
+   "note": "\"flourish in suburban […]\" is put plainly as \"thrives in suburbs that have plants growing\".",
+   "rests_on": [
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls it “the familiar frequenter of our gardens and hedgerows”.",
+   "key_sha256": "d6c0f181648a8fe2eb2c6058c70a9b6a79fe7c97df3865c166b3b7b8ec7e8d37",
+   "note": "Buller's 1873 History of the Birds of New Zealand has the words \"the familiar frequenter of our gardens and hedgerows\", so the source kind, year and quote are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mostly on insects. Flies, beetles and spiders are among the creatures it feeds on.",
+   "key_sha256": "809ff595241e6cf3e0b766a8af025a2d1b69a2152606cbd9b214be95dfd37c65",
+   "note": "\"predominantly insectivorous\" is kept as \"mostly on insects\", and \"spiders, beetles, and flies\" are given as examples (\"among\").",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on insects that live in shrubs: it hovers about the shrubs and picks its prey off the leaves. Often it feeds on the wing.",
+   "key_sha256": "44271932625873d5bc56edd5a6ec6f84361344d66dfc1dcdc852b30c168d869d",
+   "note": "The grounds say \"feed on insects […]\" and \"hovering around shrubs […]\"; the hedge \"often\" is kept and \"prey\" stands plainly for \"invertebrates\".",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it has been seen to eat fruit.",
+   "key_sha256": "0647922db4a17874310df7ec2451bd271905c61ddf0d0bfad07163cdd9f43f4a",
+   "note": "\"have been seen […]\" is kept as \"Now and then it has been seen to eat fruit\". Leaving out the hedged reasons is no fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it seems to spend every waking moment eagerly chasing tiny flies, insects and their larvae.",
+   "key_sha256": "94f20ca5de0707143a10db10a7035930e79822b4060015aedc6b63bc78cebff5",
+   "note": "Buller 1873 says \"minute flies and insects and their larvæ, in the eager pursuit of which it appears to spend every moment of its waking hours\". The line keeps \"appears\" as \"seems\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, often: about 2–5 eggs",
+   "key_sha256": "38f11c561836d74b083c2ae44532ccc08937bdab17b56312f9f8270aadde7b67",
+   "note": "\"One clutch is […]\" matches the line: the hedges \"often\" and \"about\", the span and the unit are all the same.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 17–21 days",
+   "key_sha256": "0785d4f3d2be55cae5c37e1ebb39698459dd53a2c5ab3e9c11db9c827aa3015b",
+   "note": "\"only the female […]\" carries \"Days the eggs are sat on: 17–21 days\".",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Clutches in a season: 2 clutches",
+   "key_sha256": "fcb69ec0ef3383aad98bb4b075bbd2b53765645faf324c7a7265aa0bbab7ef6c",
+   "note": "\"only produces two clutches ... over the long […]\" carries \"Clutches in a season: 2 clutches\".",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p2/s7"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "nestling",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young in the nest: about 17 days",
+   "key_sha256": "2118d8b265d68abfe9228075f8b723605ffe3475605f3bae7f5683ad79a2ee86",
+   "note": "The source says \"don't leave the […]\". The line keeps the figure and the hedge (\"about\"), and its name matches what the figure measures.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p2/s6"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "fed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fed after leaving: about 35 days",
+   "key_sha256": "83a00a0cad73b3acdaccc2624f532c82bad4f02fa7a23ef5b998843c0f41875b",
+   "note": "The source says \"once they have […]\". The figure, unit and hedge all match.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p2/s6"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They nest in many kinds of shrubs and trees that have small leaves, kānuka above all.",
+   "key_sha256": "e6c7b29ede0ac83037d9d4d8dd1c961a1dd2848ad69d33462b0f16e0537adc59",
+   "note": "\"Nest in a […]\" is fairly rendered as \"many kinds … kānuka above all\".",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They breed from August to January, which is an especially long season.",
+   "key_sha256": "179d795713c7ace8951817fde2ebf7d4278933a9b7221c94dfc5f9f9164a1f5b",
+   "note": "The source says the season is \"especially long […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the nest is finished, the female often waits only about 8 days before she lays. Between one egg and the next she leaves at least 2 days.",
+   "key_sha256": "18f3ee0fdeb97a0dfebdb8b48780823919afc2253621b59dabf7a49d054c8481",
+   "note": "\"Often only delay […]\" and \"at least a […]\" are kept, hedges included.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p2/s1",
+    "wp:Nesting_and_Parental_Care/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book found the eggs of this bird highly variable, yet all the eggs in one nest were always alike.",
+   "key_sha256": "0f36804343b0ac93d89b20482b6dae1dd46138ba7f8d6fa2cc652ce76ab31ca4",
+   "note": "The grounds are Buller's 1873 book: \"among the highly variable eggs of this species … all the eggs in one nest are invariably alike\". The kind of source and the year are right.",
+   "rests_on": [
+    "nest27"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three squeaks in a row often open the male’s song. Then comes a long trill, plaintive and wavering, that rises and falls.",
+   "key_sha256": "373c0def9ebf4ada9c7a2803975ce1085e47ac1f7b2624e0ab1bb2f7830e2639",
+   "note": "\"Often starts with […]\" is kept, including \"often\".",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "song1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the males sing all the year round. That is how to tell a male, for the two sexes look alike except in size.",
+   "key_sha256": "ece60390e1018520529684c3a78154e3b797f0edef70b94dbfd2ef5c77ffedf4",
+   "note": "The sources say \"Only the male […]\" and \"there is no […] … aside from size\". The line follows both.",
+   "rests_on": [
+    "wp:Song/p1/s2",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "song2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heard a trilling note, very sweet though of little variety, which the bird utters at short intervals as it moves nimbly about.",
+   "key_sha256": "d344408b208e991371f6f3f5d032484107a9ec91d3be0c06d8aa7d4856ade3c9",
+   "note": "Buller 1873 says \"moving about with great agility and uttering at short intervals a trilling note of much sweetness, though of little variety\". The line matches this.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "terr1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "By about late July to August a pair has usually claimed a territory, and it guards that ground until breeding is over for the year. The male chases others away and sings loudly and without a stop.",
+   "key_sha256": "9d2aee176c35dd34174f8151cedc4fac931a1c34ea41f46e567f33c1bcb06a0d",
+   "note": "The source says a pair \"usually establishes […]\". The line's \"by about late July to August … has usually claimed\" can be read as claiming it earlier than the source says; the rest (defends until the end […] season, chasing, loud continuous singing) matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents feed the young, and only with small invertebrates.",
+   "key_sha256": "d8927ba1c95062de418bc1cf6b1faf46689f1a5f11433d059d4580bd4c0d25a4",
+   "note": "\"Both sexes spend […]\" and \"feed their young […]\" carry the line. The grass traces are put down to accidental ingestion, so leaving them out is no fault.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p3/s1",
+    "wp:Nesting_and_Parental_Care/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: young just out of the nest are extremely nimble and somewhat shy. For several days they keep near it, following the old birds about.",
+   "key_sha256": "2f1ae0ff8ebb6e3a2d44ad9be3e8b397a10cc36410b2829ef0ca920fa7c03622",
+   "note": "The 1873 Buller passage says \"extremely nimble and somewhat shy\" and \"For several days after quitting their domed cradle they remain in its vicinity, following the old birds about\".",
+   "rests_on": [
+    "nest10",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand is filled whole, because its sentence names only the land.",
+   "key_sha256": "8227ad9f4a3257eb26e0bb6e36b0a6094880b443b5058d3600f1f6ced7e64d01",
+   "note": "\"endemic to New Zealand\" names the land as the place where the bird lives. New Zealand is one area of the map's set, so filling it whole is right.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grey warbler lives in New Zealand and nowhere else.",
+   "key_sha256": "c4843c16d23169be1b4586ad50cb5f90af4894c03462ba96fe3da4dc91ea9d3d",
+   "note": "Both the article (\"endemic to New Zealand\") and Wikidata (\"endemic to: New Zealand\") carry \"nowhere else\".",
+   "rests_on": [
+    "wd:P183",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common all over the main islands of New Zealand and on many islands off the shore.",
+   "key_sha256": "1954c47b7e8f3c02db51699c0e0c8c391eba89c92eeb9fec509e320d4c90278a",
+   "note": "\"common throughout New […]\". The line leaves out the absence from open country […], which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says that, instead of being scarce, the bird was still “one of our commonest species”.",
+   "key_sha256": "07d2110221d065ad36696f2483099c53f9442ed6224714affd35c8daa040c573",
+   "note": "The 1873 book says \"Instead of being scarce, the Grey Warbler continues to be one of our commonest species\". The quote is exact, and \"continues\" carries \"still\".",
+   "rests_on": [
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book puts this down, in some measure, to the hanging nest, which escapes the Norway rat. It calls that rat the great enemy of the native birds.",
+   "key_sha256": "f801c1c2882ef23ea254855725fdd04449978ccf34727bc08fb210fc1264d5f0",
+   "note": "\"owing, no doubt, in some measure, to its being a pensile-nest builder, and thus escaping the ravages of the Norway rat, the great enemy to the increase or perpetuation of our indigenous birds\". \"Hanging\" fairly renders \"pensile\", and the hedge \"in some measure\" is kept.",
+   "rests_on": [
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "cuck1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shining cuckoo lays its eggs in the nests of grey warblers during the second clutch, so the warbler parents have to bring up the cuckoo’s young.",
+   "key_sha256": "165463bf5225f48afb2d9ed6481dea27ecc4f4d68a75e803c84c416a00d705b7",
+   "note": "The line matches \"laying its eggs […]\".",
+   "rests_on": [
+    "wp:Begging/p2/s6"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "cuck1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cuckoo chick grows bigger than the warbler chicks, and so it often ends by pushing them out of the nest.",
+   "key_sha256": "87027442e6c071850b3382ddeba7822a10190e6729133b0f222cd20d24dbc05f",
+   "note": "\"cuckoo chicks grow […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Begging/p2/s7"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "cuck2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grey warblers start their season early, likely because of the shining cuckoo. When the cuckoos’ season opens, around September or October, the warbler chicks can already have left the nest, so it is the second clutch alone that suffers.",
+   "key_sha256": "31fc89e37d392250bcf7747c8c34e1d160ba2a057d460ffe78e71ab1a6aeff91",
+   "note": "\"likely due to […]\" carry the line. The hedges \"likely\" and \"around\" are kept.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p1/s3",
+    "wp:Nesting_and_Parental_Care/p1/s4",
+    "wp:Nesting_and_Parental_Care/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "cuck2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls the little bird the willing victim of two migratory cuckoos. Its writer had frequently watched a greedy young cuckoo being fed by its foster-parent.",
+   "key_sha256": "c584fd4cb9d7c8ffcfabd888fb249995f2d1d5048a3cb0808f7bd6d966caa5fa",
+   "note": "Buller 1873 calls the bird \"the willing victim of our two migratory Cuckoos\". He says he has \"frequently observed the voracious young Cuckoo being attended and fed by the foster-parent\".",
+   "rests_on": [
+    "nest4",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Māori read the coming weather from this bird’s nest: by tradition, a grey warbler sets the entrance facing the opposite way to the prevailing wind.",
+   "key_sha256": "0de1b74a8394de4b0b5c8e03db3569bd822ae9ee478401695107859cc609d41e",
+   "note": "The grounds say the nest's direction \"served as an […]\". They also say \"The tradition states […].\"",
+   "rests_on": [
+    "wp:In_Māori_culture/p1/s1",
+    "wp:In_Māori_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So an entrance facing east pointed to a poor season with winds from the west, and one facing north to a pleasant season.",
+   "key_sha256": "cfdf024a0a503ececad6c8cce560694b66a5d0fff734083eb230c26958b9808e",
+   "note": "The grounds say \"an eastern-facing […]\" and \"a northern-facing […]\". The line matches.",
+   "rests_on": [
+    "wp:In_Māori_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After an alarm call, studies found, grey warbler chicks do not stop begging, as the chicks of a lot of bird species do. They change the build of their call.",
+   "key_sha256": "50bf0726138a8ef61f68fad0f142ce80d60d2b61bf159e28283d2e2de2a70237",
+   "note": "The switch-off signal \"is a feature […]\".",
+   "rests_on": [
+    "wp:Begging/p1/s7",
+    "wp:Begging/p1/s8"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says that someone called Layard compares this bird’s note to the creaking sound of a wheelbarrow.",
+   "key_sha256": "0304f9b275194f5bacb1f30be9825afa53db7f2f7d36b17992626513e7deda60",
+   "note": "Buller 1873 says \"Layard compares the note to the creaking sound of a wheel-barrow\". A book of 1873 is right.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s writer sometimes heard the note so subdued and regular that it could scarcely be told from the musical chirping of the native cricket.",
+   "key_sha256": "cd1ee383c36d0327ba495625e6ba95e9ad00a102984085ed45b6412122234628",
+   "note": "Buller writes \"I have sometimes heard it so subdued and regular, as to be scarcely distinguishable from the musical chirping of the pihireinga or native cricket.\"",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Māori name is riroriro. Sometimes it is called the rainbird as well.",
+   "key_sha256": "6be8f3e872e0d68b706be77587dfbb964ceb28daf5f3b283edb24ec0c09615fc",
+   "note": "The grounds say \"also known by […]\" and \"It is also […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around the world, bird scientists usually call it the grey gerygone or the New Zealand gerygone, so that it is not mixed up with unrelated birds that are also called warblers.",
+   "key_sha256": "b8af7dac1b8c58a5a021fd928b01a2d20a8265c24dc2997eaed3f0ae660c468c",
+   "note": "The grounds say \"Internationally, ornithologists usually […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word igata in its scientific name comes from two French naturalists, Quoy and Gaimard. They claimed it was what local Māori called the bird, which was likely a misunderstanding: no iwi is known to call the bird anything like it.",
+   "key_sha256": "5093e5b369bf0ec1412ebbf8a786bce5479f93efb8884cbd155c17355d3bc3f5",
+   "note": "The grounds say igata was given by Quoy and Gaimard, \"who claimed […]\" it. Leaving out Tasman Bay is only an omission.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Gerygone flaviventris (Grey Warbler)”.",
+   "key_sha256": "e6e442d5803cb1078578ed770ded95596c801b0a80c77b558f404ec2ae04f87f",
+   "note": "Buller 1873, p. 107, heads the account \"GERYGONE FLAVIVENTRIS. (GREY WARBLER.)\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring, Māori are said to take the bird’s song as the sign to begin planting. A proverb scolds those who paid the call no heed, did not help to plant, and later want some of the harvest for themselves.",
+   "key_sha256": "74cf5a11a3545eaa921dede38d7914041bc4c98714c05f9838abdf4600dc10fc",
+   "note": "The grounds say the song \"is said to […] a proverb. The line keeps the hedge \"said to\" and adds nothing.",
+   "rests_on": [
+    "wp:In_Māori_culture/p2/s1",
+    "wp:In_Māori_culture/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1873 book gives its measures in inches: 4·5 for the total length and 6 for the extent of the wings.",
+   "key_sha256": "8c5ceea87408625ecc2f00d537d0ba14caa0b617213c6b10d8bae36a188b73f8",
+   "note": "Buller 1873, p. 107, says \"Total length 4·5 inches; extent of wings 6\". The inches stated with the first figure carry over to the second, so the line matches the book.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "len",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1873 book’s. A beetle stands for “insects”.",
+   "key_sha256": "875daa07b0ec5cb2dcdbc09a4f818729cbe5e3612a6b2d379cb60816b0459df3",
+   "note": "Both \"flies\" and \"insects\" come from Buller 1873, p. 107: \"minute flies and insects and their larvæ\". The beetle picture is judged a \"stand-in\" for \"insects\", as the line says.",
+   "rests_on": [
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. She starts once she has laid the last one.",
+   "key_sha256": "13a6edc5aad234988755f346e8eda6ee3cbfdb999891f92368e7c5bec943eca5",
+   "note": "The grounds say \"Incubation occurs when […]\". That carries both parts of the line.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p1/s7",
+    "wp:Nesting_and_Parental_Care/p2/s5",
+    "wp:Nesting_and_Parental_Care/p2/s6",
+    "wp:Nesting_and_Parental_Care/p2/s6"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s, which names New Zealand alone. New Zealand is filled whole, though the second line below speaks of the main islands and of many islands off the shore, and though the bird is absent from alpine areas and open country (see Habitat).",
+   "key_sha256": "40032df294446dd8de8a75fdf311813ce90b37b69551e767e78621d8c8a58b9e",
+   "note": "The map rests on \"endemic to New Zealand\", which names New Zealand alone. The line rightly notes that the other sentence speaks of \"main islands and […]\" and that the bird is \"absent from open […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0d108739b06b0e7235b5856f00d75cbc376b1614f587df5a0ba782ade5c9105c",
+   "note": "\"Endemic to New Zealand\" names the land as where the bird lives, with no hedge and no cut-off population. That carries the fill under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hanging nest",
+   "key_sha256": "be3a46f929514c61b7de2cf3521a9428359a27ec88d756b859ffd3ac36ec18c2",
+   "note": "The grounds call the nest a \"dome like hanging nest\" and Buller calls it \"a beautiful pensile nest\". Wikipedia says the nest is \"especially unique\", so a title naming the hanging nest as what the bird is known for is carried.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p1/s1",
+    "wp:Description/p1/s5",
+    "nest1",
+    "nest2",
+    "wp:Nesting_and_Parental_Care/p1/s7",
+    "wp:Nesting_and_Parental_Care/p1/s7",
+    "wp:Nesting_and_Parental_Care/p1/s8",
+    "wp:Aggression_and_territoriality/p1/s4",
+    "wp:Nesting_and_Parental_Care/p1/s9"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, in an 1873 book",
+   "key_sha256": "d5fbed0e3d5e2bf0d300008deaf370466a19dd24ace5920f890c565303d2e75c",
+   "note": "Buller 1873 gives \"extent of wings 6\" inches, which is 15.2 cm. \"Wings spread\" fairly renders \"extent of wings\", and the book and year are right.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, on average",
+   "key_sha256": "63505c5a79a89c8ff0186dbb15a63790a4aed1469379638a491bbc892b8fd3f0",
+   "note": "Wikipedia says \"an average length […]\", and the page shows \"about 10 cm\" under the label \"Its length, on average\". The hedge is kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in an 1873 book",
+   "key_sha256": "c03b2dc03fd3c1d66e1c96303535d5456d8f6af524fd63a65e87ec80d993bb23",
+   "note": "Buller 1873 gives \"Total length 4·5 inches\", which is 11.4 cm. The label names the right book year.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its spread wings, 1873",
+   "key_sha256": "71eee6343684c7630e28a786c525886c462da128e7c96df1ed823d1928c8e13f",
+   "note": "Buller's 1873 book gives \"extent of wings 6\" inches, which is the wingspan and comes to about 15.2 cm, so the row name and year fit.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "41356e82ea7f25737bea9952577314e601727cbb52ccacf133132efc1dd2be51",
+   "note": "Everything under the title is size (\"around 10 cm\", \"6.5g\", Buller's total length and extent of wings) or look (body, tail and eye colours of adults and juveniles).",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "ext",
+    "len",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "f8012eae72b6d2737ea18a756cbca4e4ca6269b9eb5f7a3f9bcf6eb0abcaa230",
+   "note": "The quotation \"lays from three to six eggs\" comes from Buller, A History of the Birds of New Zealand, 1873, p. 108, which is a book of that year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Building the nest",
+   "key_sha256": "15b3a0f7e643f94ff230ce9ec8ea57adcb35842a415588708eba618d6378a4fd",
+   "note": "The figure stands for \"spending from 7 […]\", which is the nest-building time.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p1/s7"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs",
+   "key_sha256": "49ae8812f58919ef8dcb9a9866018b1c87962754f8cd7a4e5377c6fa7c317e5e",
+   "note": "The figure stands for \"the female incubates […]\", and sitting on the eggs is plain words for incubation.",
+   "rests_on": [
+    "wp:Nesting_and_Parental_Care/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the line only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and song",
+   "key_sha256": "3cd1c982688986fb2971e21d7f74347109d37c8ae025af070a6d3349d0926933",
+   "note": "Under the title stand the male's song, singing year-round, territory defence, feeding the young and the behaviour of fledglings, which are all behaviour or song.",
+   "rests_on": [
+    "wp:Song/p1/s1",
+    "wp:Song/p1/s2",
+    "wp:Breeding/p1/s5",
+    "food2",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Nesting_and_Parental_Care/p3/s1",
+    "wp:Nesting_and_Parental_Care/p3/s2",
+    "nest10",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and the cuckoo",
+   "key_sha256": "fa5ead13bf088280132441f85b3575d1464ee73d20b7c6a61972085864dcbaab",
+   "note": "Under the title stand the IUCN \"least concern\" status, Buller's remarks on the bird being common and the rat, and the shining cuckoo's brood parasitism, so it claims nothing beyond them.",
+   "rests_on": [
+    "wd:P141",
+    "nest9",
+    "nest9",
+    "wp:Begging/p2/s6",
+    "wp:Begging/p2/s7",
+    "wp:Nesting_and_Parental_Care/p1/s3",
+    "wp:Nesting_and_Parental_Care/p1/s4",
+    "wp:Nesting_and_Parental_Care/p1/s5",
+    "nest4",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Asked of one who did not work for food",
+   "key_sha256": "3a8e6b1df99fe0b051d2b52bfc9c498f0833d42fa6daf106c6613fe76ef6314c",
+   "note": "The proverb asks \"that you didn't […]?\", so it is addressed to one who did not work for food.",
+   "rests_on": [
+    "wp:In_Māori_culture/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names and a proverb",
+   "key_sha256": "09bd07c0768e3105b1f9478c64340ecd69beec0959311c28f477473c90f01e3f",
+   "note": "Under the title stand the bird's names (riroriro, rainbird, grey gerygone, igata, Buller's Gerygone flaviventris) and the whakataukī with its planting context.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "H:s",
+    "wp:In_Māori_culture/p2/s1",
+    "wp:In_Māori_culture/p2/s2",
+    "wp:In_Māori_culture/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its natural home is forest. It is at home in forests both native and exotic, and nearly any place with some cover of trees or shrubs may hold it.",
+   "key_sha256": "7765873b5526793caf9274746122601c4ec01b3e3af677ed5a5df520d0f282c7",
+   "note": "'Its natural habitat […]' and 'At home in […]' carry the line, and 'may hold it' keeps the source's 'may'. Leaving out the lower vegetation habitats is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "terr1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A pair usually claims a territory about late July to August. It guards that ground until breeding is over for the year. The male chases others away and sings loudly and without a stop.",
+   "key_sha256": "eda4384303cb16f5e5b3addc0fda3bba734c5b290b1d913b48c8a566b90971bd",
+   "note": "'usually establishes a […]' and 'defended by males […]' are all kept, with the hedges 'usually' and 'about'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and song",
+   "key_sha256": "ec21ab598588ef31bbfbd22f9a65866ade04145a42ce157b3fa97797f7d59651",
+   "note": "What stands under the title is the male's song, singing year-round, Buller's trilling note, territory defence, and the parents feeding and leading the young. These are behaviour and song, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Song/p1/s1",
+    "wp:Song/p1/s2",
+    "wp:Breeding/p1/s5",
+    "food2",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Nesting_and_Parental_Care/p3/s1",
+    "wp:Nesting_and_Parental_Care/p3/s2",
+    "nest10",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The map is filled for one sentence of Wikipedia’s, which names New Zealand alone. New Zealand is filled whole, though the second line below speaks of the main islands and of many islands off the shore, and though the bird is absent from alpine areas and open country (see Habitat). Norway stands on this page only in the name of a rat (under Conservation), and France only as the land of two naturalists (under Its names): neither is a place of the bird, and neither is filled.",
+   "key_sha256": "a214dcafbe5537f20cda074d09cb0ee256de15fb4b82f6fe22e8ca1ba6040f4a",
+   "note": "The grounds support the map fact ('endemic to New Zealand'; 'Lives: New Zealand'), the main and off-shore islands, the absence 'from open country […]', the 'Norway rat' and the 'French naturalists'. But no ground shows the section names 'Habitat', 'Conservation' or 'Its names', nor that these lines stand under them, and no ground carries the 'only' of Norway and France on the page.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest9",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s, which names New Zealand alone. New Zealand is filled whole, though the second line below speaks of the main islands and of many islands off the shore, and though another line says the bird is absent from alpine areas and open country. Norway, which a line of this page names in the name of a rat, and France, the land of two naturalists in another line, are no places of the bird and are not filled.",
+   "key_sha256": "59c7736c10f385a7ef092bbf5bf3ff605c8b1f780da7b0887af0ac711b606dd4",
+   "note": "The map fills only New Zealand ('Lives: New Zealand'), resting on 'endemic to New Zealand'. The page's lines do speak of 'the main islands of New Zealand and … many islands off the shore' and say the bird is absent from 'alpine areas or … open country'. Norway appears only in 'the Norway rat', and France only through the 'French naturalists' Quoy and Gaimard; neither is filled.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest9",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "which",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "The North Island and the South Island are filled, because a sentence names the main islands of New Zealand as the bird’s land. New Zealand is filled in these two parts only.",
+   "key_sha256": "d329e93185cee4bf4c31c41bfd5bd682691133db8b8ab9c30cf6eb92adc4ad92",
+   "note": "The sentence says the bird is \"common throughout New […] the map's legend lists only North Island and South Island under Lives for those words. So \"filled in these two parts only\" matches what the map shows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s, which has the bird common all over the main islands of New Zealand and on many islands off the shore. The North Island and the South Island are filled for it, each whole, though another line says the bird is absent from alpine areas and open country. New Zealand, which the first line below names as the bird’s only land, is filled in these two parts only: the islands off the shore have no fill of their own, because the sentence gives none of them a name. Norway, which a line of this page names in the name of a rat, and France, the land of two naturalists in another line, are no places of the bird and are not filled.",
+   "key_sha256": "f7eafb75e17ff1ca9fb680fcdd4f4318ca5a927e711827c453c10c88a2d5cf31",
+   "note": "The note matches its grounds. The sentence names the main islands, which are filled, and the off-shore islands, which are left unnamed and unfilled; it also says the bird is \"absent from open […]\", which the note mentions. \"Endemic to New Zealand\" carries \"nowhere else\", and Norway (the Norway rat) and France (the French naturalists) are named only in passing, not as places of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "nest9",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gerygone igata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "630",
+   "verdict": "true",
+   "line": "On the map the areas “North Island” and “South Island” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand's main islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cfe1c3f80d35ea92d60e97ad5ba882f0edb1c89e3505711ef144fc6e273600a2",
+   "note": "\"Grey warblers are […]\" names the main islands as the bird's place with no hedge. Under the ruling on names that hold two areas, \"main islands\" fills both North Island and South Island under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  }
+ ]
+}

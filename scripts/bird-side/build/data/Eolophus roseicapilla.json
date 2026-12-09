@@ -1,0 +1,607 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eolophus roseicapilla",
+ "common": "Galah",
+ "card": {
+  "id": 287,
+  "common": "Galah",
+  "set": "oceania",
+  "points": 5.0,
+  "wingspan_cm": 75,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "A noisy idiot might be called a galah after these gregarious, playful birds.",
+  "power": "Choose 1 other player. They reset the birdfeeder and gain a [seed], if there is one. You tuck 2 [card] from the deck behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 20,
+   "page": "8",
+   "lines": [
+    [
+     20,
+     1
+    ],
+    [
+     20,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 20,
+     "page": "8",
+     "text_layer": "Sp. 394. CACATUA ROSEICAPILLA. RosE-BREASTED CocKATOO.",
+     "text": "Sp. 394. CACATUA ROSEICAPILLA. Rose-breasted Cockatoo.",
+     "differences": [
+      {
+       "text_layer": "RosE-BREASTED CocKATOO.",
+       "scan": "Rose-breasted Cockatoo."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Cacatua roseicapilla, “Rose-breasted Cockatoo”: the card's bird under its older name",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n19/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 20,
+   "page": "8",
+   "lines": [
+    [
+     20,
+     14
+    ],
+    [
+     20,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 20,
+     "page": "8",
+     "text_layer": "This beautiful Cockatoo is abundantly dispersed over a great part of the interior of Australia; both Oxley and Sturt speak of it as inhabiting the country to the north-west of the Blue Mountains; in fact, few travellers have visited the interior without having had their attention attracted by its appearance; and I myself saw it in great numbers on the plains bordermg the river Namoi, particularly under the Nundewar range of Sir Thomas Mitchell; I possess specimens also from the north coast, procured by the officers of the ‘Beagle.’ A difference, however, which may hereafter prove to be specific, exists between the birds from New South Wales and those of the north coast.",
+     "text": "This beautiful Cockatoo is abundantly dispersed over a great part of the interior of Australia; both Oxley and Sturt speak of it as inhabiting the country to the north-west of the Blue Mountains; in fact, few travellers have visited the interior without having had their attention attracted by its appearance; and I myself saw it in great numbers on the plains bordering the river Namoi, particularly under the Nundewar range of Sir Thomas Mitchell; I possess specimens also from the north coast, procured by the officers of the ‘Beagle.’ A difference, however, which may hereafter prove to be specific, exists between the birds from New South Wales and those of the north coast.",
+     "differences": [
+      {
+       "text_layer": "bordermg",
+       "scan": "bordering"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n19/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n19/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 21,
+   "page": "9",
+   "lines": [
+    [
+     21,
+     1
+    ],
+    [
+     21,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 21,
+     "page": "9",
+     "text_layer": "The Rose-breasted Cockatoo possesses considerable power of wing, and frequently passes in flocks over the plains with a long sweeping flight, at one minute displaying their beautiful silvery grey backs, at the next by a simultaneous change of position bringing their rich rosy breasts into view, the ~ effect of which is so beautiful that it is a source of regret to me that my readers cannot participate in the pleasure I have derived from the sight.",
+     "text": "The Rose-breasted Cockatoo possesses considerable power of wing, and frequently passes in flocks over the plains with a long sweeping flight, at one minute displaying their beautiful silvery grey backs, at the next by a simultaneous change of position bringing their rich rosy breasts into view, the effect of which is so beautiful that it is a source of regret to me that my readers cannot participate in the pleasure I have derived from the sight.",
+     "differences": [
+      {
+       "text_layer": "the ~ effect",
+       "scan": "the effect"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n20/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 21,
+   "page": "9",
+   "lines": [
+    [
+     21,
+     8
+    ],
+    [
+     21,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 21,
+     "page": "9",
+     "text_layer": "I was informed by the natives of the Namoi that the bird had but recently arrived in the district, and they supposed it had migrated from the north.",
+     "text": "I was informed by the natives of the Namoi that the bird had but recently arrived in the district, and they supposed it had migrated from the north.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n20/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 21,
+   "page": "9",
+   "lines": [
+    [
+     21,
+     11
+    ],
+    [
+     21,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 21,
+     "page": "9",
+     "text_layer": "During the years 1839 and 1840 it bred in considerable numbers in the boles of the large Hucalypti skirting the Nundewar range, and afforded an abundant supply of young ones for the draymen and stock-keepers to transport to Sydney, where they were sold for a considerable sum to be shipped to England; and as the bird is very hardy, bears cold and confinement extremely well, and is perfectly contented in a cage, there are, perhaps, more of this species living in Europe at the present time than of any other member of the genus.",
+     "text": "During the years 1839 and 1840 it bred in considerable numbers in the boles of the large Eucalypti skirting the Nundewar range, and afforded an abundant supply of young ones for the draymen and stock-keepers to transport to Sydney, where they were sold for a considerable sum to be shipped to England; and as the bird is very hardy, bears cold and confinement extremely well, and is perfectly contented in a cage, there are, perhaps, more of this species living in Europe at the present time than of any other member of the genus.",
+     "differences": [
+      {
+       "text_layer": "Hucalypti",
+       "scan": "Eucalypti"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n20/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 21,
+   "page": "9",
+   "lines": [
+    [
+     21,
+     19
+    ],
+    [
+     21,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 21,
+     "page": "9",
+     "text_layer": "In Australia I have seen it as tame as the ordinary denizens of the farm-yard, enjoying perfect liberty, and coming round the door to receive food in company with the pigeons and poultry, amongst which it mingled on terms of intimate friendship.",
+     "text": "In Australia I have seen it as tame as the ordinary denizens of the farm-yard, enjoying perfect liberty, and coming round the door to receive food in company with the pigeons and poultry, amongst which it mingled on terms of intimate friendship.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n20/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 21,
+   "page": "9",
+   "lines": [
+    [
+     21,
+     33
+    ],
+    [
+     22,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 21,
+     "page": "9",
+     "text_layer": "I have not yet seen specimens of this bird from any part of the Swan River colony, neither did I observe it in any part",
+     "text": "I have not yet seen specimens of this bird from any part of the Swan River colony, neither did I observe it in any part",
+     "differences": []
+    },
+    {
+     "leaf": 22,
+     "page": "10",
+     "text_layer": "of South Australia that I visited; the eastern and northern portions of Australia are evidently those most frequented by it.",
+     "text": "of South Australia that I visited; the eastern and northern portions of Australia are evidently those most frequented by it.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n20/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n20/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 22,
+   "page": "10",
+   "lines": [
+    [
+     22,
+     4
+    ],
+    [
+     22,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 22,
+     "page": "10",
+     "text_layer": "The eggs, which are white, are generally three in number, about an inch and a half long by an inch and an eighth broad.",
+     "text": "The eggs, which are white, are generally three in number, about an inch and a half long by an inch and an eighth broad.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n21/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 22,
+   "page": "10",
+   "lines": [
+    [
+     22,
+     11
+    ],
+    [
+     22,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 22,
+     "page": "10",
+     "text_layer": "Crown of the head pale rosy white; all the upper surface grey",
+     "text": "Crown of the head pale rosy white; all the upper surface grey",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n21/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 22,
+   "page": "10",
+   "lines": [
+    [
+     22,
+     18
+    ],
+    [
+     22,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 22,
+     "page": "10",
+     "text_layer": "The young at first are covered with long, fine downy feathers, which at an early age give place to the colours which characterize the plumage of the adult.",
+     "text": "The young at first are covered with long, fine downy feathers, which at an early age give place to the colours which characterize the plumage of the adult.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n21/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat3",
+     "range1",
+     "range2",
+     "food2",
+     "habitat4",
+     "size2",
+     "look1",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 20,
+   "parts": [
+    "Nat., tom. xvii. p. 12. eos, Less."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 20,
+   "parts": [
+    "Man. d’Orn., tom. i. p. 143. rosea, Vieill."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 20,
+   "parts": [
+    "Gal. des Ois., tom. 11. p. 5. pl. 25."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 20,
+   "parts": [
+    "Nova Acta, tom. x. p. 88."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 20,
+   "parts": [
+    [
+     "The Rose Cockatoo,",
+     "in p. 79."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 20,
+   "parts": [
+    "Cacatua eos, Gould, Birds of Australia, fol., vol. v. pl. 4."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 20,
+   "parts": [
+    [
+     "The late Mr.",
+     "two hundred."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 20,
+   "parts": [
+    [
+     "Nothing can exceed",
+     "early sun.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 21,
+   "parts": [
+    [
+     "In a letter received",
+     "the sea."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 21,
+   "parts": [
+    [
+     "It has a peculiar",
+     "pretty effect.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 22,
+   "parts": [
+    [
+     "Crown of the",
+     "dark brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 21,
+   "parts": [
+    [
+     "It feeds on Salsole,",
+     "Blue Mountains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat3",
+  "range1",
+  "range2",
+  "food2",
+  "habitat4",
+  "size2",
+  "look1",
+  "nest1"
+ ]
+}

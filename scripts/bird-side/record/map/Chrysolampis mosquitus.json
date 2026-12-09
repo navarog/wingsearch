@@ -1,0 +1,83 @@
+{
+ "bird": "Chrysolampis mosquitus",
+ "fills": [
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "Panama",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Colombia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Venezuela",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GUY",
+   "kind": "lives",
+   "words": "Guyana",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SUR",
+   "kind": "lives",
+   "words": "Suriname",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-GUF",
+   "kind": "lives",
+   "words": "French Guiana",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TTO",
+   "kind": "lives",
+   "words": "Trinidad and Tobago",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ABW",
+   "kind": "lives",
+   "words": "Aruba",
+   "fact": "mapw10",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CUW",
+   "kind": "lives",
+   "words": "Curaçao",
+   "fact": "mapw11",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}
