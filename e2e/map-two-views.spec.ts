@@ -351,6 +351,51 @@ for (const bird of WITH_ARROWS) test(`on a wide screen an arrow stands at either
   }
 })
 
+// The arrows hang from the top of the views, where the map of either view stands, at the middle of the lower
+// of the bird's two maps. A bird's two maps need not have one shape (the tool picks the frame of a map of
+// sightings by its own rule), and the arrow that was pressed has to stay under the pointer at a switch.
+// They stood at one height for every bird, which was the middle of a square map beside its words and the
+// lower corners of a map twice as wide as high.
+for (const bird of [...BOTH, EIGHT]) test(`an arrow stands at the middle of the lower of the bird’s two maps, whichever view is on (${bird.name})`, async ({
+  page, context, baseURL, isMobile,
+}) => {
+  test.skip(isMobile, 'a phone has no arrows')
+  await visitor(context, baseURL)
+  await serveMadeUp(context)
+  await page.setViewportSize({ width: 1440, height: 800 })
+  await open(page, bird.id)
+  // Two widths at which the part's sheet sets a map beside its words, and two at which it sets them one
+  // under the other, where a map is wider.
+  for (const width of [1440, 1000, 928, 761]) {
+    await page.setViewportSize({ width, height: 800 })
+    await toFrame(page)
+    const read = () => frame(page).evaluate(the => {
+      const top = the.querySelector('.mf-stage').getBoundingClientRect().top
+      const map = the.querySelector('.mf-view.on svg.rangemap').getBoundingClientRect()
+      const middles = Array.from(the.querySelectorAll('.mf-arrow')).map(one => {
+        const box = one.getBoundingClientRect()
+        return box.top + box.height / 2 - top
+      })
+      return { top: map.top - top, high: map.height, middles }
+    })
+    const seen = await read()
+    await chip(page, 'Range (books)').click()
+    await atRest(page)
+    expect(await state(page), `${width}px`).toEqual(RANGE_ON(bird))
+    const range = await read()
+    await chip(page, 'Sightings').click()
+    await atRest(page)
+
+    const lower = Math.min(seen.high, range.high)
+    for (const [view, at] of [['Sightings', seen], ['Range (books)', range]] as const) {
+      expect(Math.abs(at.top), `${view} at ${width}px: the map stands at the top of the views`).toBeLessThanOrEqual(0.5)
+      expect(at.middles.length, `${view} at ${width}px`).toBe(2)
+      for (const middle of at.middles)
+        expect(Math.abs(middle - lower / 2), `${view} at ${width}px: an arrow’s middle is ${middle}px down, the lower map’s ${lower / 2}px`).toBeLessThanOrEqual(1.5)
+    }
+  }
+})
+
 test('the sign of an arrow and the words of the chips are drawn by a face the site serves', async ({ page, context, baseURL, isMobile }) => {
   const bird = BOTH[0]
   await visitor(context, baseURL)
@@ -486,6 +531,43 @@ test('the chips and the arrows are buttons with names, the keyboard reaches and 
   await expect(told).toHaveText('Map shown: Sightings')
 
   // The frame keeps no key to itself: Escape leaves the card as on any page.
+  await page.keyboard.press('Escape')
+  await expect(page.locator('.card-page')).toHaveCount(0)
+})
+
+// A box behind a small "i" stands after the part, outside the frame. A press on a chip closes an open box by
+// the browser's own doing; a key on a chip does not, and the box of the range view lay over the sightings.
+test('a box of the range view that is open when the keyboard turns the frame is closed with its view', async ({ page, context, baseURL }) => {
+  const bird = BOTH[0]
+  await visitor(context, baseURL)
+  await serveMadeUp(context)
+  await open(page, bird.id)
+  await toFrame(page)
+  await chip(page, 'Range (books)').click()
+  await atRest(page)
+  const openBoxes = () => side(page).locator('[popover]:popover-open')
+  const focused = () => page.evaluate(() => document.activeElement?.textContent ?? '')
+
+  await frame(page).locator('.mf-view.on button[popovertarget]').first().focus()
+  await page.keyboard.press('Enter')
+  await expect(openBoxes()).toHaveCount(1)
+  // Back to the chip as a visitor without a pointer goes: the keys close no box.
+  for (let stop = 0; stop < 8 && await focused() !== 'Sightings'; stop++) await page.keyboard.press('Shift+Tab')
+  expect(await focused()).toBe('Sightings')
+  await expect(openBoxes()).toHaveCount(1)
+
+  await page.keyboard.press('Enter')
+  expect(await state(page)).toEqual(SEEN_ON(bird))
+  await expect(openBoxes()).toHaveCount(0)
+  await expect(frame(page).getByRole('status')).toHaveText('Map shown: Sightings')
+  expect(await focused(), 'the chip that was pressed keeps the keyboard').toBe('Sightings')
+  // And back: the range view is as it was left, with no box open.
+  await page.keyboard.press('Tab')
+  await page.keyboard.press('Enter')
+  expect(await state(page)).toEqual(RANGE_ON(bird))
+  await expect(openBoxes()).toHaveCount(0)
+
+  // Nothing is left that takes Escape for itself: the one Escape leaves the card.
   await page.keyboard.press('Escape')
   await expect(page.locator('.card-page')).toHaveCount(0)
 })

@@ -159,9 +159,16 @@
 
     // On a phone the frame is turned by its chips and by a finger. From the width at which the page has
     // its two columns the arrows stand at the frame's sides, in the margin of the page's sheet, so that
-    // a view is exactly as wide with them as without. They hang from the top of the views, at the middle
-    // of the map on a screen that has the map beside its words: a switch can make the frame taller or
-    // lower, and the arrow that was pressed stays under the pointer.
+    // a view is exactly as wide with them as without. They hang from the top of the views, where the map
+    // of either view stands, at the middle of the lower of the bird's two maps: a switch can make the
+    // frame taller or lower, and the arrow that was pressed stays under the pointer. Where the two maps
+    // have one shape, which most birds' have, that is the middle of both.
+    //
+    // A map is as wide as its column from this width on: 620px where the part's sheet sets a map and
+    // its words one under the other, 510px where it sets them side by side (`.mapfig` and `.maprow` in
+    // the part's sheet, measured on the built site at twelve widths from 761 to 1920px). The frame says
+    // how many times as wide as high the lower of its maps is (`--mf-ratio`), from the maps' own
+    // `viewBox`; without it the arrows stand at the middle of a square map. 22px is half an arrow.
     //
     // An arrow is as wide as the narrowest margin the sheet has from that width on, 34px, at every
     // width: the sheet's margin is 34 or 44px by the window's width and by whether the page has a plate
@@ -172,10 +179,14 @@
     }
 
     @media (min-width: 761px) {
+        .map-frame {
+            --mf-map-wide: 620px;
+        }
+
         .map-frame .mf-arrow {
             --mf-margin: 34px;
             position: absolute;
-            top: 233px;
+            top: calc(var(--mf-map-wide) / var(--mf-ratio, 1) / 2 - 22px);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -214,6 +225,13 @@
             border-color: var(--ink);
             background: var(--ink);
             color: var(--paper);
+        }
+    }
+
+    // The width from which the part's sheet sets a map beside its words.
+    @media (min-width: calc(56.26em + 28px)) {
+        .map-frame {
+            --mf-map-wide: 510px;
         }
     }
 

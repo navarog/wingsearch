@@ -17,7 +17,7 @@ import { WayBackService } from '../../way-back.service'
 import { WORDS } from '../../words.directive'
 import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
 import { PART_SHEET_LOADER } from '../../bird-side/bird-side.service'
-import { BirdSightings, BirdSightingsService } from '../../bird-sightings/bird-sightings.service'
+import { ANSWER_WITHIN as MAP_WITHIN, BirdSightings, BirdSightingsService } from '../../bird-sightings/bird-sightings.service'
 import { fakeCommunityArt } from '../../fan-art/community-art.fake'
 import { ANSWER_WITHIN, CommunityArtService } from '../../fan-art/community-art.service'
 import { COMMUNITY_ART, CommunityArt } from '../../fan-art/fan-art'
@@ -1342,6 +1342,14 @@ describe('BirdCardDetailComponent', () => {
       const SEEN: BirdSightings = { bird: 'Melanerpes formicivorus', slug: 'acorn-woodpecker', labels: [], piece: '' }
       const ROBIN: BirdSightings = { bird: 'Turdus migratorius', slug: 'american-robin', labels: [], piece: '' }
       const drawnSide = () => fixture.debugElement.query(node => node.name === 'app-bird-side')
+
+      // The part is drawn once the answer about the bird's map is known, and the service gives a
+      // request up after a time of its own (bird-sightings.spec.ts holds that it does). One length,
+      // so that the part of a page is never held longer for a map than the page is held for anything.
+      it('waits for a map no longer than a page waits: the service’s limit is the page’s own three seconds', () => {
+        expect(MAP_WITHIN).toBe(WHOLE_WITHIN)
+        expect(MAP_WITHIN).toBe(3000)
+      })
 
       it('is asked for by the bird’s scientific name on every bird’s page, with the part or without', () => {
         open(byName('American Robin'))

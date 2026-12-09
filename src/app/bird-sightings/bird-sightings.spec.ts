@@ -10,7 +10,7 @@ import Swan from '../../assets/data/bird-side/trumpeter-swan.json'
 import Junglefowl from '../../assets/data/bird-side/red-junglefowl.json'
 import Frogmouth from '../../assets/data/bird-side/sri-lanka-frogmouth.json'
 import { ANSWER_WITHIN, BirdSightings, BirdSightingsService, SIGHTINGS_LIST } from './bird-sightings.service'
-import { FRAME_WORDS } from './map-frame'
+import { FRAME_WORDS, MapFrame } from './map-frame'
 
 // Three parts as the site ships them. No bird of the site has a map of recorded sightings in these
 // specs: the piece below is made up, in the shape the sightings' tool writes one, and says so.
@@ -414,6 +414,47 @@ describe('the frame of a bird’s two maps', () => {
       }
     })
 
+    // The arrows stand at the middle of the lower of the two maps, at one height whichever view is on:
+    // the stylesheet has the map's width, and the frame says the shape.
+    it('tells the stylesheet the shape of the lower of its two maps, for the arrows’ place', () => {
+      for (const side of SHIPPED) {
+        draw(side, seenOf(side))
+        const shapes = [SEEN, RANGE].map(map => {
+          const [, , wide, high] = host.querySelector(`.map-frame ${map}`).getAttribute('viewBox').split(/\s+/).map(Number)
+          return wide / high
+        })
+        const told = host.querySelector<HTMLElement>('.map-frame').style.getPropertyValue('--mf-ratio')
+        expect(Number(told)).withContext(side.slug).toBeCloseTo(Math.max(...shapes), 3)
+      }
+    })
+
+    it('goes by the maps’ own shapes: the lower map is the one that is more times as wide as high', () => {
+      const view = (classes: string, box: string | null) => {
+        const made = document.createElement('div')
+        made.className = classes
+        made.innerHTML = `<figure><svg xmlns="http://www.w3.org/2000/svg"${box === null ? '' : ` viewBox="${box}"`}></svg></figure>`
+        return made
+      }
+      const shape = (seen: string | null, range: string | null) => {
+        const made = new MapFrame(view('seen', seen), view('sx-map', range), () => undefined, () => '')
+        return made.element.style.getPropertyValue('--mf-ratio')
+      }
+      expect(shape('0 0 1000 1000', '0 0 2400 1200')).toBe('2')
+      expect(shape('0 0 2400 1200', '0 0 1000 1000')).toBe('2')
+      expect(shape('0 0 1000 500', '0 0 1780 1000')).toBe('2')
+      expect(shape('0,0,1500,1000', '0 0 1000 1000')).toBe('1.5')
+      // A map that does not say its shape, or says none that can be one, is not counted.
+      expect(shape('0 0 1000 1000', null)).toBe('1')
+      expect(shape('0 0 1000 0', '0 0 1460 1000')).toBe('1.46')
+      expect(shape('0 0 -4 3', 'a b c d')).toBe('')
+      expect(shape(null, null)).toBe('')
+    })
+
+    it('says no shape where the map stands alone: there are no arrows to place', () => {
+      draw(null, ALONE)
+      expect(host.querySelector<HTMLElement>('.map-frame').style.getPropertyValue('--mf-ratio')).toBe('')
+    })
+
     // A touch: what a browser tells of a finger that is put down and lifted.
     const touch = (kind: string, x: number, y: number, more: PointerEventInit = {}) => host.querySelector('.mf-views .on .mapfig')
       .dispatchEvent(new PointerEvent(kind, {
@@ -499,6 +540,37 @@ describe('the frame of a bird’s two maps', () => {
       touch('pointerup', 100, 300)
       expect(pressed()).toEqual(BOTH_ON_OFF)
       expect(document.activeElement).toBe(chip('Sightings'))
+    })
+
+    // A box behind a small "i" stands after the part, outside the view its "i" is in. A press beside an
+    // open box closes it by the browser's own doing; a key on a chip does not.
+    it('closes an open box of the view it turns away, and opens none', () => {
+      draw(SHIPPED[0], seenOf(SHIPPED[0]))
+      chip('Range (books)').click()
+      const i = host.querySelector<HTMLButtonElement>('.mf-range button[popovertarget]')
+      const box = document.getElementById(i.getAttribute('popovertarget'))
+      expect(host.contains(box)).toBeTrue()
+      expect(box.closest('.map-frame')).toBeNull()
+      const open = () => Array.from(host.querySelectorAll('[popover]')).filter(one => one.matches(':popover-open')).map(one => one.id)
+      box.showPopover()
+      expect(open()).toEqual([box.id])
+
+      chip('Sightings').click()
+      expect(pressed()).toEqual(BOTH_ON_OFF)
+      expect(open()).toEqual([])
+
+      chip('Range (books)').click()
+      expect(open()).toEqual([])
+      // By an arrow and by a finger as by a chip.
+      box.showPopover()
+      arrow('Next map').click()
+      expect(open()).toEqual([])
+      chip('Range (books)').click()
+      box.showPopover()
+      touch('pointerdown', 200, 300)
+      touch('pointerup', 100, 300)
+      expect(pressed()).toEqual(BOTH_ON_OFF)
+      expect(open()).toEqual([])
     })
 
     it('opens with the sightings on every page: nothing is kept of a switch', () => {
@@ -664,6 +736,27 @@ describe('the frame of a bird’s two maps', () => {
       expect(host.querySelector('.mf-chips, .mf-arrow')).toBeNull()
       last.remove()
       expect(host.innerHTML).toBe(before)
+    })
+
+    // No part of the site is without its `main`; a part that were would still be the part.
+    it('stands after a part that has neither a range map nor the part’s own `main`, and takes nothing of it away', () => {
+      const side = SHIPPED[0]
+      const part = new DOMParser().parseFromString(`<!doctype html><body>${side.part}`, 'text/html').body
+      part.querySelector('section.sx-range').remove()
+      const main = part.querySelector('main.bird')
+      main.replaceWith(...Array.from(main.childNodes))
+      const without = { ...side, part: part.innerHTML }
+      const before = today(without)
+      expect(before).toContain('sx-part')
+      expect(host.querySelector('main.bird')).toBeNull()
+
+      draw(without, seenOf(side))
+      const alone = host.querySelector('main.bird')
+      expect(alone.querySelector('h2').textContent).toBe('Sightings')
+      expect(alone.querySelector('.map-frame.mf-alone svg.seenmap')).not.toBeNull()
+      alone.remove()
+      expect(host.innerHTML).toBe(before)
+      expect(said).not.toHaveBeenCalled()
     })
   })
 

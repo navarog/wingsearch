@@ -235,7 +235,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     alone.classList.add('bird', 'sx')
     section.classList.add('first')
     alone.appendChild(section)
-    const nodes = document.createDocumentFragment()
+    // A part without its `main` (no part of the site is) keeps everything it has, and the map follows it.
+    const nodes = part ?? document.createDocumentFragment()
     nodes.appendChild(alone)
     return nodes
   }

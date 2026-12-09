@@ -120,6 +120,26 @@ export class MapFrame {
     }
     this.current = 'seen'
     this.mark()
+    if (both)
+      this.shape()
+  }
+
+  /**
+   * Tells the stylesheet the shape of the lower of the two maps, as so many times as wide as high, from
+   * the maps' own `viewBox`: the arrows stand at the middle of that map, at one height whichever view
+   * is on. A view without such a map says nothing, and with no map at all the stylesheet has its own
+   * number.
+   */
+  private shape() {
+    let widest = 0
+    for (const holder of this.views.values()) {
+      const box = holder.querySelector('svg[viewBox]')?.getAttribute('viewBox')?.trim().split(/[\s,]+/).map(Number) ?? []
+      const [wide, high] = [box[2], box[3]]
+      if (box.length === 4 && wide > 0 && high > 0 && Number.isFinite(wide / high))
+        widest = Math.max(widest, wide / high)
+    }
+    if (widest)
+      this.element.style.setProperty('--mf-ratio', String(Math.round(widest * 10000) / 10000))
   }
 
   /** The view that is on. */
@@ -168,6 +188,10 @@ export class MapFrame {
       return
     const before = this.current
     const outgoing = this.views.get(before)
+    // A box of the view that goes is closed first: the browser gives the keyboard back to the box's
+    // small "i" when it was in the box.
+    if (outgoing)
+      this.closeBoxes(outgoing)
     // What is not shown cannot keep the keyboard: it goes to the chip of the view that is.
     const held = outgoing?.contains(document.activeElement)
     this.current = view
@@ -183,6 +207,24 @@ export class MapFrame {
       this.chips.get(view)?.focus({ preventScroll: true })
     if (this.status)
       this.status.textContent = this.said(view)
+  }
+
+  /**
+   * Closes every open box that a control of this view opens (`popovertarget`). A box of the range view
+   * stands after the part, outside the view, and the keyboard can turn the frame while one is open: a
+   * key on a chip closes no box by itself, as a press beside the box does. Left open, the box of a view
+   * that is no longer shown lay over the other view.
+   */
+  private closeBoxes(view: HTMLElement) {
+    for (const opener of Array.from(view.querySelectorAll('[popovertarget]'))) {
+      const box = view.ownerDocument.getElementById(opener.getAttribute('popovertarget') ?? '')
+      try {
+        if (box?.matches(':popover-open'))
+          box.hidePopover()
+      } catch {
+        // A browser that does not know the popover has no box open.
+      }
+    }
   }
 
   private mark() {
