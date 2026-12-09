@@ -75,6 +75,16 @@ export class CountDirective implements OnInit, OnDestroy {
       this.searches.typed()
   }
 
+  constructor() {
+    // A click and a typed letter are listened for from the start, before anything else on the
+    // element listens: a link that takes its own page away at the click (a card's link on the
+    // rules question page) takes with it every listener that has not run yet.
+    if (!this.header && !this.select && !this.option && !this.choices && !this.slider) {
+      this.listening = /^(INPUT|TEXTAREA)$/.test(this.host.tagName) ? 'input' : 'click'
+      this.zone.runOutsideAngular(() => this.host.addEventListener(this.listening, this.heardOn()))
+    }
+  }
+
   ngOnInit(): void {
     if (this.header)
       this.heard = this.header.panel.opened.subscribe(this.tell)
@@ -86,10 +96,6 @@ export class CountDirective implements OnInit, OnDestroy {
       this.heard = this.choices.optionSelected.subscribe(this.tell)
     else if (this.slider)
       this.heard = this.slider.userChange.subscribe(this.tell)
-    else {
-      this.listening = /^(INPUT|TEXTAREA)$/.test(this.host.tagName) ? 'input' : 'click'
-      this.zone.runOutsideAngular(() => this.host.addEventListener(this.listening, this.heardOn()))
-    }
   }
 
   ngOnDestroy(): void {

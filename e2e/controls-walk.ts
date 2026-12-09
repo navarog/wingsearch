@@ -85,6 +85,13 @@ export const staysHere = (context: BrowserContext) => context.addInitScript(() =
 const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
 const handle = (page: Page, name: string) => page.getByRole('slider', { name, exact: true })
 const chip = (page: Page, alt: string) => page.locator('.stats-entry', { has: page.getByAltText(alt, { exact: true }) })
+/**
+ * The walk leaves the page it is on for another that it loads. Four requests go to the counter in
+ * a second, so a name can wait for its turn, a control's for a second and a tenth at the most
+ * since the screens and the cards have names too, and a page that is left takes with it what
+ * still waits. The walk gives the page that long first, as a visitor who goes on reading does.
+ */
+const rested = (page: Page) => page.waitForTimeout(1200)
 const closeCard = async (page: Page) => {
   await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
   await expect(page.getByRole('dialog')).toHaveCount(0)
@@ -92,20 +99,22 @@ const closeCard = async (page: Page) => {
 
 /**
  * The rows of the filter panel: the name the count has for the row, the event Google Analytics is
- * told for a press in it, and the row's buttons, each by its name and by the label Analytics is
- * told with the event (five of the six packs have always sent none).
+ * told for a press in it, and the row's buttons, each by its name, by the label Analytics is
+ * told with the event (five of the six packs have always sent none), and by what the search
+ * form's own query calls it, which is what the count is told the button by.
  */
-export const ROWS: [string, string, [string, string][]][] = [
-  ['filter-power', 'Toggle power', [['brown power', 'brown'], ['pink power', 'pink'], ['white power', 'white'], ['teal power', 'teal'],
-    ['yellow power', 'yellow']]],
-  ['filter-food', 'Toggle food', [['invertebrate', 'invertebrate'], ['seed', 'seed'], ['fruit', 'fruit'], ['fish', 'fish'], ['rodent', 'rodent'],
-    ['nectar', 'nectar'], ['wild (food)', 'wild'], ['no-food', 'no-food']]],
-  ['filter-nest', 'Toggle nest', [['bowl nest', 'bowl'], ['cavity nest', 'cavity'], ['ground nest', 'ground'], ['platform nest', 'platform'],
-    ['wild nest', 'wild'], ['no nest', 'none']]],
-  ['filter-beak', 'Toggle beak', [['beak pointing left', 'left'], ['beak pointing right', 'right']]],
-  ['filter-packs', 'Toggle pack', [['Additional Asian Avians promo pack', 'promoAsia'], ['British Birds promo pack', ''],
-    ['Birds of Canada promo pack', ''], ['Birds of Continental Europe promo pack', ''], ['Birds of New Zealand promo pack', ''],
-    ['Birds of U.S.A. promo pack', '']]],
+export const ROWS: [string, string, [string, string, string][]][] = [
+  ['filter-power', 'Toggle power', [['brown power', 'brown', 'brown'], ['pink power', 'pink', 'pink'], ['white power', 'white', 'white'],
+    ['teal power', 'teal', 'teal'], ['yellow power', 'yellow', 'yellow']]],
+  ['filter-food', 'Toggle food', [['invertebrate', 'invertebrate', 'invertebrate'], ['seed', 'seed', 'seed'], ['fruit', 'fruit', 'fruit'],
+    ['fish', 'fish', 'fish'], ['rodent', 'rodent', 'rodent'], ['nectar', 'nectar', 'nectar'], ['wild (food)', 'wild', 'wild (food)'],
+    ['no-food', 'no-food', 'no-food']]],
+  ['filter-nest', 'Toggle nest', [['bowl nest', 'bowl', 'bowl'], ['cavity nest', 'cavity', 'cavity'], ['ground nest', 'ground', 'ground'],
+    ['platform nest', 'platform', 'platform'], ['wild nest', 'wild', 'wild'], ['no nest', 'none', 'none']]],
+  ['filter-beak', 'Toggle beak', [['beak pointing left', 'left', 'left'], ['beak pointing right', 'right', 'right']]],
+  ['filter-packs', 'Toggle pack', [['Additional Asian Avians promo pack', 'promoAsia', 'promoAsia'], ['British Birds promo pack', '', 'promoUK'],
+    ['Birds of Canada promo pack', '', 'promoCA'], ['Birds of Continental Europe promo pack', '', 'promoEurope'],
+    ['Birds of New Zealand promo pack', '', 'promoNZ'], ['Birds of U.S.A. promo pack', '', 'promoUS']]],
 ]
 /** An event as the lists of this file write it: its name, and its label where it has one. */
 export const heard = (event: string, label = '') => label ? `${event} label=${label}` : event
@@ -116,8 +125,10 @@ export const SLIDERS: [string, string, [string, string]][] = [
   ['filter-wingspan', 'Slide wingspan', ['Smallest wingspan', 'Largest wingspan']],
   ['filter-food-cost', 'Slide foodCost', ['Lowest food cost', 'Highest food cost']],
 ]
-/** The count chips, by the name of each chip's picture: the three kinds of card and the three habitats. */
-export const KINDS: [string, string][] = [['bonus cards', 'Toggle bonuses'], ['hummingbirds', 'Toggle hummingbirds'], ['birds', 'Toggle birds']]
+/** The count chips, by the name of each chip's picture: the three kinds of card (with what the form's query calls each) and the three habitats. */
+export const KINDS: [string, string, string][] = [
+  ['bonus cards', 'Toggle bonuses', 'bonuses'], ['hummingbirds', 'Toggle hummingbirds', 'hummingbirds'], ['birds', 'Toggle birds', 'birds'],
+]
 export const HABITATS = ['forest', 'grassland', 'wetland']
 /** The sets of the Expansions list, as the list names them and as Analytics is told them. */
 export const SETS: [string, string][] = [
@@ -170,7 +181,7 @@ export async function panel(page: Page, said: Walked) {
 
   // Of each row its first button and its last.
   for (const [name, event, buttons] of ROWS)
-    for (const [pressed, label] of [buttons[0], buttons[buttons.length - 1]]) {
+    for (const [pressed, label] of [buttons[0], buttons[buttons.length - 1]] as [string, string, string][]) {
       said.press(name, heard(event, label))
       await button(page, pressed).click()
     }
@@ -222,6 +233,12 @@ export async function list(page: Page, said: Walked) {
   // A ruling among the cards: its source. Analytics is told the ruling's id with it, as it always was.
   said.press('link-source', heard('Ruling source', FIRST_RULING))
   await page.locator('app-ruling-card').first().locator('a[target="_blank"]').first().click()
+  // A card the ruling applies to, by its link under the ruling. Analytics is told the card's name with it, as it always was.
+  const applies = page.locator('app-ruling-card a.card-link').first()
+  said.press('card-link', heard('Ruling card link', (await applies.innerText()).trim()))
+  await applies.click()
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await closeCard(page)
 
   // Two tiles of birds, one after the other.
   for (const tile of [0, 1]) {
@@ -231,6 +248,7 @@ export async function list(page: Page, said: Walked) {
     await closeCard(page)
   }
 
+  await rested(page)
   said.load()
   await page.goto('./?kind=hummingbird')
   await expect(tiles(page).first()).toBeVisible()
@@ -239,6 +257,7 @@ export async function list(page: Page, said: Walked) {
   await expect(page.getByRole('dialog')).toBeVisible()
   await closeCard(page)
 
+  await rested(page)
   said.load()
   await page.goto('./?kind=bonus')
   await expect(tiles(page).first()).toBeVisible()

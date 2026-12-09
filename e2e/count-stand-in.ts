@@ -1,6 +1,6 @@
 import { Browser, BrowserContext, BrowserContextOptions, Page, Route } from '@playwright/test'
 import { STAND_IN, TAG, device } from './analytics-stand-in'
-import { CONTROL_NAMES, isControl } from './count-names'
+import { CONTROL_NAMES, isCard, isControl, isLanguage, isMember, isUse, isView } from './count-names'
 import { ANALYTICS, COUNTER, expect } from './fixtures'
 import { fromOwnServer } from './own-server'
 
@@ -12,11 +12,14 @@ import { fromOwnServer } from './own-server'
 // count address are answered here too, and written down with everything they carry; a request to
 // any other host is refused and listed. No request of a test leaves the machine.
 //
-// The names of the controls a visitor used are kept apart from the rest (`controls()`): a test of
-// the visit, of the views or of a game presses tiles, links and buttons on its way, and what it
-// lists (`said()`, `plain()`, `inOrder()`) is what the visit, the pages and the game say. What the
-// controls say is held by count-controls.spec.ts, and by every test that ends with `leave()`:
-// no name of a control twice between two visits, and none at the views address.
+// The names of use are kept apart from the rest: the controls a visitor used (`controls()`), the
+// screens that were drawn (`views()`), which one of the site's own things it was (`members()`),
+// the cards whose pages were drawn (`cards()`) and the language (`languages()`). A test of the
+// visit, of the views address or of a game presses tiles, links and buttons on its way, and what
+// it lists (`said()`, `plain()`, `inOrder()`) is what the visit, the pages and the game say. What
+// the names of use say is held by count-controls.spec.ts and count-usage.spec.ts, and by every
+// test that ends with `leave()`: no name of use twice between two visits, and none at the views
+// address.
 //
 // The page is handed stand-in count addresses in place of the two lines of the build
 // (`<meta name="count-visits">` and `<meta name="count-views">` in src/index.html), so that a test
@@ -78,7 +81,7 @@ export interface Counted {
   /** Uncaught errors in the page, and what it wrote to the console as an error. */
   errors: string[]
   consoleErrors: string[]
-  /** What was counted but for the names of controls, as `address field=value …` for each request. */
+  /** What was counted but for the names of use, as `address field=value …` for each request. */
   said(): string[]
   /** The same from `arrived`: in the order the browser made the requests, also where two left in one moment. */
   inOrder(): string[]
@@ -86,6 +89,16 @@ export interface Counted {
   plain(): string[]
   /** The names of the controls that were counted, in the order the browser made the requests. */
   controls(): string[]
+  /** The names of the screens that were drawn, in that order. */
+  views(): string[]
+  /** Which one of a control's own things it was: the names of members but for the cards' and the language's, in that order. */
+  members(): string[]
+  /** The cards whose pages were drawn, each by its own name, in that order. */
+  cards(): string[]
+  /** The languages the site was shown in, by their names, in that order. */
+  languages(): string[]
+  /** Every name of use, of each of those kinds, in that order. */
+  uses(): string[]
 }
 
 export interface Visit {
@@ -132,13 +145,20 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
   const context = await browser.newContext({ ...device(), serviceWorkers: worker ? 'allow' : 'block', ...more, baseURL: shownAt })
   const told: Counted = {
     page: null, context, counts: [], arrived: [], google: [], hits: [], others: [], written: [], errors: [], consoleErrors: [],
-    said: () => told.counts.filter(({ fields }) => !isControl(fields.p))
+    said: () => told.counts.filter(({ fields }) => !isUse(fields.p))
       .map(({ to, fields }) => [to, ...Object.entries(fields).map(([name, value]) => `${name}=${value}`)].join(' ')),
-    inOrder: () => told.arrived.map(address => new URL(address)).filter(url => !isControl(url.searchParams.get('p')))
+    inOrder: () => told.arrived.map(address => new URL(address)).filter(url => !isUse(url.searchParams.get('p')))
       .map(url => [url.origin + url.pathname, ...[...url.searchParams].map(([name, value]) => `${name}=${value}`)].join(' ')),
     plain: () => told.said().map(count => count.replace(/ b=153$/, '')),
-    controls: () => told.arrived.map(address => new URL(address).searchParams.get('p')).filter(isControl),
+    controls: () => named().filter(isControl),
+    views: () => named().filter(isView),
+    members: () => named().filter(name => isMember(name) && !isCard(name) && !isLanguage(name)),
+    cards: () => named().filter(isCard),
+    languages: () => named().filter(isLanguage),
+    uses: () => named().filter(isUse),
   }
+  /** The name of every request, in the order the browser made them. */
+  const named = () => told.arrived.map(address => new URL(address).searchParams.get('p'))
   if (consent) await context.addCookies([{ name: 'consent', value: consent, url: shownAt }])
 
   const count = async (route: Route) => {
@@ -198,11 +218,11 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
 }
 
 /**
- * What is wrong with the names of controls among a visit's requests, in the order the browser made
- * them. A control's name is an event at the visits address with nothing beside it, and it is sent
- * once for a page that is loaded: every page load begins with the visit (the path `/`), so no name
- * stands twice between two visits. (A test with two tabs open at once would mix their requests;
- * none has.)
+ * What is wrong with the names of use among a visit's requests, in the order the browser made
+ * them. A name of use (a control's, a screen's, a member's) is an event at the visits address
+ * with nothing beside it, and it is sent once for a page that is loaded: every page load begins
+ * with the visit (the path `/`), so no name stands twice between two visits. (A test with two
+ * tabs open at once would mix their requests; none has.)
  */
 export function controlFaults(arrived: string[], visits: string[]): string[] {
   const faults: string[] = []
@@ -211,7 +231,7 @@ export function controlFaults(arrived: string[], visits: string[]): string[] {
     const url = new URL(address)
     const name = url.searchParams.get('p')
     if (name === '/') since = new Set()
-    if (!isControl(name)) continue
+    if (!isUse(name)) continue
     if (!visits.includes(url.origin + url.pathname)) faults.push(`${name} was sent to ${url.origin + url.pathname}, which is not the visits address`)
     const fields = [...url.searchParams.keys()].filter(field => field !== 'b').join(',')
     if (fields !== 'p,e' || url.searchParams.get('e') !== 'true') faults.push(`${name} was sent with the fields ${fields}: ${url.search}`)
@@ -226,7 +246,7 @@ export async function leave(told: Counted) {
   expect(told.errors, 'uncaught errors in the page').toEqual([])
   expect(told.others, 'requests to a host that is neither the site, the counter nor Google').toEqual([])
   expect(told.written, 'requests to the site itself that are not a GET').toEqual([])
-  expect(controlFaults(told.arrived, [VISITS, SHIPPED_VISITS]), 'the names of controls among what was counted').toEqual([])
+  expect(controlFaults(told.arrived, [VISITS, SHIPPED_VISITS]), 'the names of use among what was counted').toEqual([])
   // A file of the site can still be on its way through the handler above when the test is done
   // (the worker's, or a font's). Closing the context then ends its answer under the handler, which
   // would throw ("Fetch response has been disposed") and fail a test that has passed. The routes

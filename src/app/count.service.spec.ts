@@ -1127,10 +1127,13 @@ describe('CountService', () => {
 
   describe('which one of a control\'s own things was used', () => {
     it('follows the control\'s name as a name of its own: the control\'s name, a hyphen and the member as the site\'s data has it', () => {
-      const { count, sent, said } = browse()
+      const { count, sent, said, pass } = browse()
       count.visit('list')
 
       count.used('filter-food', 'fish')
+      // The control's name at the press, and which one it was in the task after it.
+      expect(said()).toEqual([visit, told('filter-food')])
+      pass(0)
 
       expect(said()).toEqual([visit, told('filter-food'), told('filter-food-fish')])
       expect(sent[2].url).toBe(`${VISITS}?p=filter-food-fish&e=true`)
@@ -1175,9 +1178,10 @@ describe('CountService', () => {
       count.used('bird-map-switched', 'seen')
       pass(2000)
 
+      // Of two controls used in one moment both names leave before which one either was.
       expect(names(sent).slice(1)).toEqual([
-        'filter-food', 'filter-food-wild-food', 'filter-food-no-food', 'filter-packs', 'filter-packs-promo-ca', 'filter-expansions',
-        'filter-expansions-core', 'bonus-filter', `bonus-filter-${A.bonus}`, 'bird-map-switched', 'bird-map-switched-seen',
+        'filter-food', 'filter-food-wild-food', 'filter-food-no-food', 'filter-packs', 'filter-expansions', 'filter-packs-promo-ca',
+        'filter-expansions-core', 'bonus-filter', 'bird-map-switched', `bonus-filter-${A.bonus}`, 'bird-map-switched-seen',
       ])
     })
 
@@ -1284,14 +1288,16 @@ describe('CountService', () => {
     })
 
     it('is told nothing of while the page has not been seen, and is counted at its next use', () => {
-      const { count, said, show } = browse({ visible: false })
+      const { count, said, show, pass } = browse({ visible: false })
       count.visit('list')
 
       count.used('filter-food', 'fish')
+      pass(2000)
       expect(said()).toEqual([])
 
       show()
       count.used('filter-food', 'fish')
+      pass(0)
       expect(said()).toEqual([visit, told('filter-food'), told('filter-food-fish')])
     })
   })
@@ -1300,11 +1306,14 @@ describe('CountService', () => {
 
   describe('a screen that is drawn', () => {
     it('is the list by a fixed name, once for a page load, and needs no press', () => {
-      const { count, sent, said } = browse()
+      const { count, sent, said, pass } = browse()
       count.visit('list')
 
       count.drawn('list')
       count.drawn('list')
+      // The visit leaves when the page is seen, and the screen's name in the task after it.
+      expect(said()).toEqual([visit])
+      pass(0)
 
       expect(said()).toEqual([visit, told('view-list')])
       expect(sent[1].init).toEqual(sent[0].init)
@@ -1322,6 +1331,7 @@ describe('CountService', () => {
       count.drawn('rulings')
       count.page('list')
       count.drawn('list')
+      pass(0)
 
       expect(said()).toEqual([visit, told('view-rulings'), puzzle, told('view-list')])
     })
@@ -1374,20 +1384,21 @@ describe('CountService', () => {
           pass(turn * 1000)
         }
 
+      // The list under the first card is a fixed name, and leaves before the card's own.
       expect(said().slice(1)).toEqual([
-        told('view-card-bird'), told('view-bird-part'), told(`view-card-bird-${birds[0]}`), told('view-list'),
-        ...birds.slice(1).map(bird => told(`view-card-bird-${bird}`)),
+        told('view-card-bird'), told('view-bird-part'), told('view-list'), ...birds.map(bird => told(`view-card-bird-${bird}`)),
       ])
     })
 
     it('is counted for a page an address opened as for one a press opened', () => {
-      const { count, said } = browse()
+      const { count, said, pass } = browse()
 
       // A card's own address: the load opens the card, and the router then arrives at it.
       count.visit('card')
       count.drawn('card', A.birdWithPart)
       count.page('card')
       count.drawn('card', A.birdWithPart)
+      pass(0)
 
       expect(said()).toEqual([visit, told('view-card-bird'), told('view-bird-part'), told(`view-card-bird-${A.birdWithPart}`)])
     })
@@ -1406,17 +1417,20 @@ describe('CountService', () => {
     })
 
     it('is not counted before the page has been seen, and then for what is drawn at that moment', () => {
-      const { count, said, show } = browse({ visible: false })
+      const { count, said, show, pass } = browse({ visible: false })
       count.visit('list')
       count.drawn('list')
       count.drawn('card', A.birdWithout)
       count.drawn('rulings')
+      pass(2000)
       expect(said()).toEqual([])
 
       show()
+      pass(0)
       expect(said()).toEqual([visit, told('view-rulings')])
       // What was drawn out of sight is counted when it is drawn again.
       count.drawn('list')
+      pass(0)
       expect(said()).toEqual([visit, told('view-rulings'), told('view-list')])
     })
 
@@ -1473,6 +1487,7 @@ describe('CountService', () => {
       count.shownIn('de')
       count.shownIn('en')
       count.shownIn('de')
+      pass(0)
 
       expect(said()).toEqual([visit, told('language-shown-en'), told('language-shown-de')])
     })
@@ -1495,25 +1510,47 @@ describe('CountService', () => {
     })
 
     it('is not told before the page has been seen, and then as it is at that moment', () => {
-      const { count, said, show } = browse({ visible: false })
+      const { count, said, show, pass } = browse({ visible: false })
       count.visit('list')
       count.shownIn('en')
       count.shownIn('de')
       count.shownIn('fr')
+      pass(2000)
       expect(said()).toEqual([])
 
       show()
+      pass(0)
       expect(said()).toEqual([visit, told('language-shown-fr')])
     })
 
     it('goes with the visit and after it, at the visits address, with the fields p and e alone', () => {
-      const { count, sent } = browse({ views: VIEWS, referrer: `https://www.example.com/${WORD}`, address: WORDY })
+      const { count, sent, pass } = browse({ views: VIEWS, referrer: `https://www.example.com/${WORD}`, address: WORDY })
       count.shownIn('ja')
       count.visit('list')
+      // The visit and the view of the page leave with the page's first sight, the language in the task after it.
+      expect(names(sent)).toEqual(['/', 'wingsearch-view-list'])
+      pass(0)
 
       expect(names(sent)).toEqual(['/', 'wingsearch-view-list', 'language-shown-ja'])
       expect(sent[2].to).toBe(VISITS)
       expect(sent[2].fields).toEqual({ p: 'language-shown-ja', e: 'true' })
+    })
+
+    // A card's own address is five names: the visit, the kind of card, the kind of page, the card
+    // and the language. Four leave in a second, and the one that waits is the language.
+    it('leaves last: on a card\'s own address the card\'s name goes before it, and the language a second later', () => {
+      const { count, sent, pass } = browse()
+      count.shownIn('en')
+      count.visit('card')
+      count.drawn('card', A.birdWithPart)
+      expect(names(sent)).toEqual(['/'])
+
+      pass(0)
+      expect(names(sent)).toEqual(['/', 'view-card-bird', 'view-bird-part', `view-card-bird-${A.birdWithPart}`])
+      pass(1099)
+      expect(sent.length).toBe(4)
+      pass(1)
+      expect(names(sent).slice(4)).toEqual(['language-shown-en'])
     })
   })
 
@@ -1557,31 +1594,72 @@ describe('CountService', () => {
       expect(order).toEqual([...order].sort((a, b) => a - b))
     })
 
-    it('never drop a fixed name for a card\'s own: a control that is used while sixteen cards wait takes the newest card\'s place', () => {
+    it('never drop or delay another name for a card\'s own: sixteen cards wait apart, a control used meanwhile goes first', () => {
       const { count, sent, pass, birds } = hurry()
 
-      // Twenty cards in one moment. The kind of card, the kind of page and two cards leave at
-      // once, sixteen cards wait, and the last two find no room.
+      // Twenty cards in one moment. Nothing of them leaves in that moment: the kind of card and
+      // the kind of page wait for the next task, sixteen cards wait behind them, and the last four find no room.
       for (const bird of birds.slice(0, 20))
         count.drawn('card', bird)
-      expect(names(sent).slice(2)).toEqual(['view-card-bird', 'view-bird-part', ownName(birds[0]), ownName(birds[1])])
+      expect(names(sent).slice(2)).toEqual([])
 
-      // Four names that are no card's own: each takes the place of the newest card that waits.
+      // Two controls pressed in the same moment leave at once, before any of it. The nest that was
+      // pressed is a name that says which one, as a card's own is, and finds no room among them.
       count.used('filter-nest', 'platform')
       count.used('card-words-fold')
       count.drawn('rulings')
+      expect(names(sent).slice(2)).toEqual(['filter-nest', 'card-words-fold'])
       pass(60000)
 
-      expect(names(sent).slice(6)).toEqual([
-        ...birds.slice(2, 14).map(ownName), 'filter-nest', 'filter-nest-platform', 'card-words-fold', 'view-rulings',
-      ])
+      // Then the screens by their fixed names, and then the cards.
+      expect(names(sent).slice(4)).toEqual(['view-card-bird', 'view-bird-part', 'view-rulings', ...birds.slice(0, 16).map(ownName)])
 
-      // Nothing is held against a card whose name was dropped: its next drawing is counted.
+      // Nothing is held against a card whose name was dropped, or against the nest: the next drawing and the next press are counted.
       for (const bird of [birds[17], birds[19], birds[17]])
         count.drawn('card', bird)
+      count.used('filter-nest', 'platform')
       pass(60000)
-      expect(names(sent).slice(22)).toEqual([ownName(birds[17]), ownName(birds[19])])
+      expect(names(sent).slice(23)).toEqual([ownName(birds[17]), ownName(birds[19]), 'filter-nest-platform'])
       expect(new Set(names(sent)).size).toBe(sent.length)
+    })
+
+    it('never drop a control\'s name for a screen\'s or for which one it was: twenty controls in one moment are twenty names', () => {
+      const { count, sent, pass } = hurry()
+      const before = sent.length
+      const rows: [ControlName, unknown][] = [
+        ['filter-power', 'pink'], ['filter-food', 'fish'], ['filter-nest', 'bowl'], ['filter-beak', 'left'], ['filter-packs', 'promoUK'],
+        ['filter-card-kinds', 'birds'], ['filter-habitats', 'wetland'], ['filter-expansions', 'asia'], ['bonus-filter', A.bonus],
+        ['bird-part-jump', 'range'], ['bird-part-box', 'food'], ['bird-map-switched', 'range'],
+      ]
+      const alone: ControlName[] = [
+        'filters-opened', 'filter-eggs', 'filter-points', 'filter-wingspan', 'filter-food-cost', 'filter-rulings', 'filter-reset',
+        'language-opened',
+      ]
+      // A card's page and the rules question page are drawn in the middle of the presses, and another language is shown.
+      for (const [control, member] of rows)
+        (count.used as (control: ControlName, member: unknown) => void)(control, member)
+      count.shownIn('de')
+      count.drawn('card', A.birdWithPart)
+      count.drawn('rulings')
+      for (const control of alone)
+        count.used(control)
+      // In the moment of the presses the first four controls' names have left, and nothing that says which one or which screen.
+      expect(names(sent).slice(before)).toEqual(rows.slice(0, 4).map(([control]) => control))
+      pass(60000)
+
+      // Every control's name, in the order of the presses, as if no name said which one: the last of them 4.4 seconds after the first.
+      const told = sent.slice(before)
+      expect(told.slice(0, 20).map(({ fields }) => fields.p)).toEqual([...rows.map(([control]) => control), ...alone])
+      expect(told[19].at - told[0].at).toBe(4400)
+      // Then the screens, then which one each control was, in the order of the presses, the card, and the language last.
+      expect(told.slice(20).map(({ fields }) => fields.p)).toEqual([
+        'view-card-bird', 'view-bird-part', 'view-rulings',
+        'filter-power-pink', 'filter-food-fish', 'filter-nest-bowl', 'filter-beak-left', 'filter-packs-promo-uk', 'filter-card-kinds-birds',
+        'filter-habitats-wetland', 'filter-expansions-asia', `bonus-filter-${A.bonus}`, 'bird-part-jump-range', 'bird-part-box-food',
+        'bird-map-switched-range', `view-card-bird-${A.birdWithPart}`, 'language-shown-de',
+      ])
+      for (let first = before; first + 4 < sent.length; first++)
+        expect(sent[first + 4].at - sent[first].at).withContext(`requests ${first} to ${first + 4}`).toBeGreaterThanOrEqual(1100)
     })
 
     it('drop a card\'s own name that finds no room, and never a name that waits for one that arrives', () => {
@@ -1591,8 +1669,8 @@ describe('CountService', () => {
         count.drawn('card', bird)
       pass(60000)
 
-      // The first card's three names and the second card leave at once, sixteen cards wait, and thirty-two find no room.
-      expect(own(sent)).toEqual(birds.slice(0, 18).map(ownName))
+      // The kind of card and the kind of page leave first, sixteen cards wait, and thirty-four find no room.
+      expect(own(sent)).toEqual(birds.slice(0, 16).map(ownName))
     })
   })
 
@@ -1956,16 +2034,22 @@ describe('what the pages say about the count', () => {
       visits: 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
       views: 'It also counts the kind of page you open.',
       puzzle: 'A visit to {name}, a game\'s guesses and how it ends are counted too.',
-      controls: 'Which buttons, filters and links get used is counted, never what you type or which card you open.',
+      controls: 'So are buttons, filters, pages, language and cards opened, never who you are or what you type.',
     })
   })
 
-  // The names of the controls say which control was used, once for a page load. So the sentence
-  // says which ones get used, and what no name holds: nothing typed and no card. It does not say
-  // that every button is counted, or how often.
-  it('says of the controls which get used and what is never counted, and promises no count of every one', () => {
-    expect(COUNT_WORDS.controls).toMatch(/buttons, filters and links/)
-    expect(COUNT_WORDS.controls).toMatch(/never what you type or which card you open/)
+  // The names say which control was used, which choice of a filter, which screen was drawn, in
+  // which language and which card's page, each once for a page load. So the sentence names those
+  // five, and what no name holds: nothing that says who the visitor is and nothing typed. It
+  // does not say that every button is counted, or how often.
+  it('says what is counted of the use of the site and what never is, and promises no count of every one', () => {
+    for (const counted of ['buttons', 'filters', 'pages', 'language', 'cards opened'])
+      expect(COUNT_WORDS.controls).toContain(counted)
+    expect(COUNT_WORDS.controls).toMatch(/never who you are or what you type/)
+    // It goes on from the sentence before it, which says that Birdle's things are counted too.
+    expect(COUNT_WORDS.controls).toMatch(/^So are /)
+    expect(COUNT_WORDS.puzzle).toMatch(/ are counted too\.$/)
+    expect(COUNT_WORDS.controls).not.toMatch(/which card you open/)
     expect(COUNT_WORDS.controls).not.toMatch(/\b(every|each|all|how often|how many)\b/i)
     expect(COUNT_WORDS.controls).not.toContain('{')
   })

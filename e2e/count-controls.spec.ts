@@ -2,6 +2,7 @@ import { BrowserContext, Page } from '@playwright/test'
 import {
   ANATOMIST, AVOCET, HABITATS, KINDS, ROBIN, ROWS, SETS, SLIDERS, birdPage, birdPart, birdle, list, listens, panel, pickSets, slide, staysHere,
 } from './controls-walk'
+import { cardOf, isCard, isMember, isUse, isView, member } from './count-names'
 import { CONTROL_NAMES, COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, guessBox } from './daily'
 import { test, expect, openFilters, searchBox, tiles } from './fixtures'
@@ -19,9 +20,11 @@ import { serveMadeUp } from './made-up-sightings'
 //
 // What is held here: every name of the list is sent by its control and by no other, at both
 // sizes and for each of the three answers a visitor can have given; every button of a row says
-// the row's name; a control that is used again says nothing again; nothing a visitor types,
-// opens or picks is in any request; the page says nothing of a control by itself; and twenty
-// controls pressed in one moment leave four a second.
+// the row's name, and after it which button it was, by the name the site's data has for it; a
+// control that is used again says nothing again; nothing a visitor types, no value a slider is
+// set to and no ruling's id is in any request; the page says nothing of a control by itself; and
+// twenty controls pressed in one moment leave four a second, before which one each was.
+// (What a screen that is drawn and the language say is count-usage.spec.ts's.)
 
 const visit = `${VISITS} p=/`
 const WORD = 'zzyzxq'
@@ -32,8 +35,9 @@ const PANEL = [
   'filter-points', 'filter-wingspan', 'filter-food-cost', 'filter-rulings', 'filter-card-kinds', 'filter-habitats', 'language-opened',
   'filter-expansions', 'filter-reset',
 ]
-// The list is loaded three times, once for each kind of card; the source of a ruling is pressed after the first and the third.
-const LIST = ['link-source', 'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'link-source', 'rules-link']
+// The list is loaded three times, once for each kind of card; the source of a ruling is pressed after the first and the third,
+// and after the first a link to a card under a ruling.
+const LIST = ['link-source', 'card-link', 'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'link-source', 'rules-link']
 const PAGE = (phone: boolean) => ['card-words-fold', 'link-species', ...(phone ? ['related-rulings-fold'] : []), 'link-source', 'ruling-note', 'fan-art-submit']
 const PART = ['bird-part-jump', 'bird-part-box', 'link-source', 'link-species']
 const BIRDLE = ['birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share']
@@ -45,13 +49,17 @@ const WHO = [[undefined, 'has not answered'], ['denied', 'declined'], ['granted'
 /** Everything that was counted is on its way or here: a name leaves when its control is used, or, where four have just left, within the seconds after. */
 const sent = (told: Counted, names: string[]) => expect.poll(told.controls, { timeout: 10_000 }).toEqual(names)
 
-/** The names that were sent since the last page load. */
-const sinceLoad = (told: Counted) => {
+/** The names that were sent since the last page load: the controls', or which one each was. */
+const sinceLoad = (told: Counted, which = false) => {
   const all = told.arrived.map(address => new URL(address).searchParams.get('p'))
-  return all.slice(all.lastIndexOf('/') + 1).filter(name => CONTROL_NAMES.includes(name))
+  return all.slice(all.lastIndexOf('/') + 1).filter(name => which ? isMember(name) && /^(filter|bonus)-/.test(name) : CONTROL_NAMES.includes(name))
 }
 
-/** Every request to the counter is a POST without a body, a cookie or a referrer, and a control's name stands alone in it. */
+/**
+ * Every request to the counter is a POST without a body, a cookie or a referrer, and a name of
+ * use stands alone in it: a control's or a screen's fixed name, small letters and hyphens, or
+ * after such a name which one it was, where a digit stands only in the number of a card.
+ */
 function expectOnlyNames(told: Counted) {
   expect(told.counts.length, 'every request that arrived has been read').toBe(told.arrived.length)
   for (const count of told.counts) {
@@ -59,10 +67,13 @@ function expectOnlyNames(told: Counted) {
     expect(count.body).toBeNull()
     expect(Object.keys(count.headers)).not.toContain('cookie')
     expect(Object.keys(count.headers)).not.toContain('referer')
-    if (!CONTROL_NAMES.includes(count.fields.p)) continue
+    const name = count.fields.p
+    if (!isUse(name)) continue
     expect(count.to, count.url).toBe(VISITS)
-    expect(count.fields, count.url).toEqual({ p: count.fields.p, e: 'true', b: '153' })
-    expect(count.fields.p, 'a name is small letters and hyphens').toMatch(/^[a-z]+(-[a-z]+)+$/)
+    expect(count.fields, count.url).toEqual({ p: name, e: 'true', b: '153' })
+    if (!isMember(name)) expect(name, 'a fixed name is small letters and hyphens').toMatch(/^[a-z]+(-[a-z]+)+$/)
+    else if (isCard(name) || name.startsWith('bonus-filter-')) expect(name, 'a card by its number').toMatch(/^[a-z]+(-[a-z]+)+-[1-9][0-9]*$/)
+    else expect(name, 'which one it was is small letters and hyphens').toMatch(/^[a-z]+(-[a-z]+)+$/)
   }
 }
 
@@ -144,12 +155,18 @@ for (const [consent, who] of WHO) {
 // after one load, the second of every row after the next, and so on down the longest row.
 test.describe('every button of a row says the row\'s name', () => {
   const chip = (page: Page, alt: string) => page.locator('.stats-entry', { has: page.getByAltText(alt, { exact: true }) })
-  /** Presses button number `at` of every row that has one, and says which names that is. */
-  async function pressEach(page: Page, at: number): Promise<string[]> {
+  /**
+   * Presses button number `at` of every row that has one, and says which names that is: the
+   * rows', and which button of its row each was, as the search form's own query calls it. A
+   * slider has no such name: where a handle was moved to is a value.
+   */
+  async function pressEach(page: Page, at: number): Promise<{ names: string[], which: string[] }> {
     const names: string[] = []
+    const which: string[] = []
     for (const [name, , buttons] of ROWS) {
       if (at >= buttons.length) continue
       names.push(name)
+      which.push(member(name, buttons[at][2]))
       await page.getByRole('button', { name: buttons[at][0], exact: true }).click()
     }
     for (const [name, , handles] of SLIDERS) {
@@ -159,17 +176,20 @@ test.describe('every button of a row says the row\'s name', () => {
     }
     if (at < KINDS.length) {
       names.push('filter-card-kinds')
+      which.push(member('filter-card-kinds', KINDS[at][2]))
       await chip(page, KINDS[at][0]).click()
     }
     if (at < HABITATS.length) {
       names.push('filter-habitats')
+      which.push(member('filter-habitats', HABITATS[at]))
       await chip(page, `${HABITATS[at]} birds`).click()
     }
     if (at < SETS.length) {
       names.push('filter-expansions')
+      which.push(member('filter-expansions', SETS[at][1]))
       await pickSets(page, [SETS[at][0]])
     }
-    return names
+    return { names, which }
   }
   const longest = Math.max(...ROWS.map(([, , buttons]) => buttons.length), SETS.length)
 
@@ -181,9 +201,12 @@ test.describe('every button of a row says the row\'s name', () => {
         await page.goto('./')
         await expect(tiles(page)).toHaveCount(18)
         await openFilters(page)
-        const names = await pressEach(page, at)
+        const { names, which } = await pressEach(page, at)
         expect(names.length, `rows with a button number ${at + 1}`).toBeGreaterThan(0)
         await expect.poll(() => sinceLoad(told), { message: `button number ${at + 1} of each row`, timeout: 10_000 }).toEqual(['filters-opened', ...names])
+        // Which button of its row each was follows, once the rows' names have left: every button by its own name.
+        for (const name of which) expect(isMember(name), `${name} is a name the site's data makes`).toBe(true)
+        await expect.poll(() => sinceLoad(told, true), { message: `which button number ${at + 1} of each row is`, timeout: 15_000 }).toEqual(which)
       }
       expectOnlyNames(told)
       await leave(told)
@@ -263,6 +286,9 @@ test('the two maps of a bird: a chip, an arrow or a finger that turns the frame 
   await expect(frame.locator('.mf-chip[aria-pressed="true"]')).toHaveText('Range (books)')
   await page.waitForTimeout(1500)
   expect(told.controls()).toEqual([MAP])
+  // Which view the frame was turned to, each once: the range map by the first chip, the sightings
+  // by the second, and nothing more for the range map the arrow or the finger then turned to.
+  expect(told.members()).toEqual([member(MAP, 'range'), member(MAP, 'seen')])
 
   // The same after a page load whose first turn is the arrow's or the finger's: covered above by the
   // chip's. What a load starts anew is held by every walk of this file.
@@ -276,7 +302,7 @@ test.describe('what is never in a name', () => {
   /** Every request to the counter, whole: its address and every header. */
   const everything = (told: Counted) => told.counts.map(count => decodeURIComponent(count.url) + ' ' + JSON.stringify(count.headers))
 
-  test('a made-up word typed into every field, a card opened, a ruling\'s link pressed, a language picked: none of it is in any request', async ({ browser, baseURL }) => {
+  test('a made-up word typed into every field, a slider moved, a ruling\'s source and its link pressed: no word, no value of the slider and no id of a ruling is in any request, and of a card opened and a language picked the card\'s number and the language\'s code alone', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { views: VIEWS })
     const { page } = told
     await staysHere(told.context)
@@ -294,6 +320,13 @@ test.describe('what is never in a name', () => {
     await bonus.fill('anat')
     await page.locator('mat-option.bonus-card-option').first().click()
     await expect(page.locator('mat-chip-row')).toHaveText(/Anatomist/)
+    // A slider moved: the upper handle of the wingspan, some steps down. Where it stands then is a value.
+    const handle = page.getByRole('slider', { name: 'Largest wingspan', exact: true })
+    await handle.focus()
+    for (const _step of [1, 2, 3]) await page.keyboard.press('ArrowLeft')
+    const set = await handle.getAttribute('aria-valuenow')
+    await expect(page).toHaveURL(/wingspan=/)
+    const inAddress = new URL(page.url()).searchParams.get('wingspan')
     await page.getByRole('button', { name: 'Reset all filters', exact: true }).click()
 
     // A language picked: German.
@@ -301,7 +334,8 @@ test.describe('what is never in a name', () => {
     await page.getByRole('option', { name: 'Deutsch' }).click()
     await expect(page.locator('html')).toHaveAttribute('lang', 'de')
 
-    // A card opened from its tile, by its German name, and a link in a ruling to another card.
+    // A card opened from its tile, by its German name, and a link to a card in one of its rulings
+    // (the first such link on the Osprey's page names the Osprey itself: the press is counted, and no card a second time).
     await searchBox(page).fill('Fischadler')
     await expect(tiles(page)).toHaveCount(1)
     await tiles(page).first().click()
@@ -316,6 +350,16 @@ test.describe('what is never in a name', () => {
     const source = sheet.locator('.ruling .marks > a[target="_blank"]').first()
     const thread = await source.getAttribute('href')
     await source.click()
+    // Four requests leave in a second, so a name can wait for its turn, and a page that is left for
+    // another takes with it what still waits: everything of this page has left before the next is loaded.
+    const onTheList = [
+      'search-typed', 'filters-opened', 'bonus-filter', 'filter-wingspan', 'filter-reset', 'language-opened', 'card-opened-bird', 'card-link',
+      'link-source',
+    ]
+    await sent(told, onTheList)
+    const drawn = [...new Set([182, Number(other)])].map(number => member(`view-card-${cardOf(number).kind}`, number))
+    await expect.poll(told.cards, { timeout: 10_000 }).toEqual(drawn)
+    await expect.poll(told.languages, { timeout: 10_000 }).toEqual(['language-shown-en', 'language-shown-de'])
 
     // The rules question page: a question typed, a result's source pressed.
     await page.goto('./rulings')
@@ -324,6 +368,8 @@ test.describe('what is never in a name', () => {
     await expect(finder.locator('.finder-results a.source').first()).toBeVisible()
     await finder.locator('.finder-results a.source').first().click()
     await expect(page).toHaveURL(new RegExp(`ask=${WORD}`))
+    await sent(told, [...onTheList, 'link-source'])
+    await expect.poll(() => told.languages().length, { timeout: 10_000 }).toBe(3)
 
     // Birdle: a name typed into the guess box.
     await page.goto('./birdle')
@@ -334,25 +380,37 @@ test.describe('what is never in a name', () => {
     await expect(page.locator('app-daily-row')).toHaveCount(1)
     await page.waitForTimeout(1500)
 
-    // What was told of all that: which controls, and nothing else.
-    expect(told.controls()).toEqual([
-      'search-typed', 'filters-opened', 'bonus-filter', 'filter-reset', 'language-opened', 'card-opened-bird', 'link-source', 'link-source',
-    ])
+    // What was told of all that: which controls, and of the site's own things which one.
+    expect(told.controls()).toEqual([...onTheList, 'link-source'])
     expectOnlyNames(told)
-    // The controls of this test: the word was in the address, the card's number and the ruling's thread on the page.
+    // The bonus card that was picked, by its number, and what the typing in the search field came to: one of four words.
+    const which = told.members()
+    expect(which.filter(name => !name.startsWith('search-typed-'))).toEqual([member('bonus-filter', ANATOMIST)])
+    for (const name of which.filter(name => name.startsWith('search-typed-'))) expect(name).toMatch(/^search-typed-(text|names|sentence|nothing)$/)
+    // The cards whose pages were drawn, each by its number and once, and no card of Birdle's: not the bird that was guessed.
+    expect(told.cards()).toEqual(drawn)
+    // The language the site was shown in: English at each load (nothing is kept for a visitor who has not answered), and German once it was picked.
+    expect(told.languages()).toEqual(['language-shown-en', 'language-shown-de', 'language-shown-en', 'language-shown-en'])
+    // The controls of this test: the word was in the address, the slider's value in the address and on the handle, the ruling's thread on the page.
     expect(thread).toMatch(/^https:\/\/.+\d/)
+    expect(Number(set), 'the slider was moved to a value that no name of this test holds').toBeGreaterThan(9)
+    expect([182, Number(other), ANATOMIST]).not.toContain(Number(set))
+    expect(inAddress).toContain(set)
     for (const request of everything(told)) {
       expect(request).not.toContain(WORD)
       expect(request, 'a card\'s name').not.toMatch(/osprey|fischadler|pandion|anatomist|cowbird/i)
-      expect(request, 'a card\'s number or a ruling\'s id').not.toMatch(new RegExp(`[=/-](182|${other}|${ANATOMIST}|20\\d{6}[a-z]?)\\b`))
+      expect(request, 'a ruling\'s id').not.toMatch(/20\d{6}[a-z]?\b/)
+      expect(request, 'the value the slider was set to').not.toMatch(new RegExp(`[=/ -]${set}\\b|wingspan=|${inAddress}`))
       expect(request, 'the address of a ruling\'s source').not.toContain(new URL(thread).host)
-      expect(request, 'the language that was picked').not.toMatch(/\bde\b|deutsch|german/i)
+      expect(request, 'the language by anything but its code').not.toMatch(/deutsch|german/i)
       expect(request).not.toContain('/wingsearch/')
     }
-    // No name holds a digit, and the one digit of any request is the mark of an automated browser and the number of the guess.
+    // A digit stands in the number of a card (the two whose pages were drawn, the bonus card that was picked) and in
+    // the number of the guess; the one other digit of any request is the mark of an automated browser.
+    const numbered = `view-card-bird-182|view-card-[a-z]+-${other}|bonus-filter-${ANATOMIST}|birdle-try-1-[a-z]+`
     for (const count of told.counts) {
       const fields = [...new URL(count.url).searchParams].map(([field, value]) => `${field}=${value}`).filter(field => field !== 'b=153')
-      expect(fields.join(' '), count.url).toMatch(/^p=([^0-9]*|birdle-try-1-[a-z]+)( e=true)?$/)
+      expect(fields.join(' '), count.url).toMatch(new RegExp(`^p=([^0-9]*|${numbered})( e=true)?$`))
     }
     await leave(told)
   })
@@ -394,6 +452,8 @@ test.describe('what is never in a name', () => {
     await page.waitForTimeout(1500)
 
     expect(told.controls()).toEqual([])
+    // Nor which one: the colour, the nest, the habitat, the kind of card and the sets that the address set are no use of a filter.
+    expect(told.members()).toEqual([])
     expect(told.plain().filter(count => count !== visit && count !== `${VISITS} p=/birdle`)).toEqual([])
     await leave(told)
   })
@@ -496,9 +556,9 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   await sent(told, ['filters-opened'])
   // The visit and the panel's name have left more than a second ago: the next four leave at once.
   await page.waitForTimeout(1500)
-  const left: number[] = []
+  const left: { at: number, name: string }[] = []
   page.on('request', request => {
-    if (COUNTER.test(request.url())) left.push(Date.now())
+    if (COUNTER.test(request.url())) left.push({ at: Date.now(), name: new URL(request.url()).searchParams.get('p') })
   })
 
   const pressed = await page.evaluate(() => {
@@ -543,11 +603,29 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   expect(pressed.took, 'the twenty presses were made within a second').toBeLessThan(1000)
 
   await expect.poll(told.controls, { timeout: 15_000 }).toEqual(['filters-opened', ...pressed.names])
-  expect(left.length, 'requests to the counter after the presses').toBe(20)
-  for (let first = 0; first + 4 < left.length; first++)
-    expect(left[first + 4] - left[first], `between the request ${first} and the fourth after it`).toBeGreaterThanOrEqual(1000)
+  // The twenty names are the first twenty requests after the presses, as they were before a name
+  // said which one: which colour, which food and so on wait until every other name has left.
+  expect(left.slice(0, 20).map(({ name }) => name), 'the first twenty requests to the counter after the presses').toEqual(pressed.names)
   // All of them within the five seconds the last may wait.
-  expect(left[left.length - 1] - left[0]).toBeLessThan(6000)
+  expect(left[19].at - left[0].at).toBeLessThan(6000)
+  // After them the screens that the presses drew (a bird's page, a bonus card's and the rules question
+  // page: the router arrives between two presses of one moment), by their fixed names: none of them
+  // took a control's place. Then what says which one, in the order it came: the cards by their own
+  // names, and which one each control was, for the eight that have such a name, in the order of the presses.
+  const which = [
+    member('filter-power', 'pink'), member('filter-food', 'fish'), member('filter-nest', 'bowl'), member('filter-beak', 'left'),
+    member('filter-packs', 'promoUK'), member('filter-card-kinds', 'bonuses'), member('filter-habitats', 'wetland'),
+    member('filter-expansions', 'americas'),
+  ]
+  const after = () => left.slice(20).map(({ name }) => name)
+  await expect.poll(() => after().filter(name => !isView(name) && !isCard(name)), { timeout: 15_000 }).toEqual(which)
+  await page.waitForTimeout(1500)
+  const screens = after().filter(isView)
+  expect(screens, 'the screens that were drawn').toContain('view-rulings')
+  expect(after().slice(0, screens.length), 'the screens first: no name that says which one before a screen\'s fixed name').toEqual(screens)
+  expect(after().slice(screens.length).filter(name => !isCard(name)), 'which one each control was, in the order of the presses').toEqual(which)
+  for (let first = 0; first + 4 < left.length; first++)
+    expect(left[first + 4].at - left[first].at, `between the request ${first} and the fourth after it`).toBeGreaterThanOrEqual(1000)
   expectOnlyNames(told)
   await leave(told)
 })

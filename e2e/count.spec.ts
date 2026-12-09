@@ -7,9 +7,9 @@ import { device } from './analytics-stand-in'
 import { onPictures, paintedTexts } from './contrast'
 import {
   BIRDLE, COUNTS, GOOGLE, HEADING, LINE, LINES, LINES_AS_BUILT, MORE, OLD_HEADING, PUZZLE, PUZZLE_ROW, QUESTION, SAYS, STATE, USED, ends,
-  guesses, loads, opens, says, uses,
+  draws, guesses, loads, opens, says, shows, uses,
 } from './count-lines'
-import { isControl } from './count-names'
+import { cardOf, isControl, isUse } from './count-names'
 import {
   COUNTER, COUNTER_COOKIE, Counted, LIVE, LIVE_ORIGIN, NOTHING, SHIPPED_VIEWS, SHIPPED_VISITS, VIEWS, VISITS, counted, kept, leave,
 } from './count-stand-in'
@@ -18,8 +18,11 @@ import {
 // first seen, for every visitor, whatever they answered about Google Analytics, one more the first
 // time Birdle is in sight, one for a guess and for the end of a game of Birdle (daily.spec.ts
 // plays the games), and one for a control the first time it is used after a page has loaded
-// (count-controls.spec.ts presses them all; the lists of this file leave their names out, see
-// count-stand-in.ts). The site counts only under its published name, so every test here shows the
+// (count-controls.spec.ts presses them all). A page that is loaded also says which screen is drawn
+// and which language the site is shown in, and a control can say which one of the site's own
+// things it was (count-usage.spec.ts holds those). The lists of this file (`said()`, `plain()`)
+// leave every name of use out, see count-stand-in.ts; the tests of what a request carries read
+// every request. The site counts only under its published name, so every test here shows the
 // build under that name, with the counter answered by a stand-in (count-stand-in.ts). Nothing
 // leaves the machine.
 //
@@ -45,6 +48,12 @@ const visit = `${VISITS} p=/`
 /** Birdle's own line: a path at the visits address, as the visit's is. */
 const puzzle = `${VISITS} p=/birdle`
 const view = (kind: 'list' | 'card' | 'rulings' | 'birdle') => `${VIEWS} p=wingsearch-view-${kind} e=true`
+/** What a page that is loaded on the list in English says of its use, beside the visit: the language and the screen. */
+const LIST_IN_ENGLISH = ['language-shown-en', 'view-list']
+/** A request to the stand-in's visits address, by its name: a path, or an event. */
+const sent = (name: string, mark = '&b=153') => name.startsWith('/') ? `${VISITS}?p=${encodeURIComponent(name)}${mark}` : `${VISITS}?p=${name}&e=true${mark}`
+/** The requests that carry this name, in the order they were read. */
+const named = (told: Counted, name: string) => told.counts.filter(({ fields }) => fields.p === name)
 
 /** The sentence about Google Analytics in Birdle's two sheets, which they always had. */
 const BIRDLE_GOOGLE = /^If you accepted cookies, Google Analytics counts/
@@ -75,25 +84,27 @@ async function footerSays(page: Page, line: string) {
 test.describe('what is sent', () => {
   onDesktop()
 
-  test('a first visit: one POST to the visits address with the path / and nothing else', async ({ browser, baseURL }) => {
+  test('a first visit: one POST to the visits address with the path /, one each for the language and the screen, and nothing else', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL)
     // A cookie the browser already holds for the counter's host. It must not travel.
     await told.context.addCookies([{ name: 'held', value: WORD, url: VISITS, sameSite: 'None', secure: true }])
     await open(told)
     await settled(told)
 
-    expect(told.counts.length, 'requests to the counter').toBe(1)
-    const [count] = told.counts
-    expect(count.method).toBe('POST')
-    expect(count.url).toBe(`${VISITS}?p=%2F&b=153`)
-    expect(count.body, 'the request has no body').toBeNull()
-    // No cookie and no page: of the site, the request names its host, in the header every browser adds.
-    expect(Object.keys(count.headers)).not.toContain('cookie')
-    expect(Object.keys(count.headers)).not.toContain('referer')
-    expect(count.headers.origin).toBe(LIVE_ORIGIN)
-    expect(Object.keys(count.headers).filter(name => !/^(accept|accept-language|origin|user-agent|sec-ch-ua.*|content-length)$/.test(name)),
-      'headers of the request other than the ones a browser sends with every request').toEqual([])
-    expect(JSON.stringify(count.headers)).not.toContain(WORD)
+    // The visit, and the two names every page load has: the language the site is shown in and the screen that is drawn.
+    expect(asked(told), 'requests to the counter').toEqual(['/', ...LIST_IN_ENGLISH].map(name => sent(name)))
+    expect(told.arrived[0], 'the visit first').toBe(sent('/'))
+    for (const count of told.counts) {
+      expect(count.method).toBe('POST')
+      expect(count.body, 'the request has no body').toBeNull()
+      // No cookie and no page: of the site, the request names its host, in the header every browser adds.
+      expect(Object.keys(count.headers)).not.toContain('cookie')
+      expect(Object.keys(count.headers)).not.toContain('referer')
+      expect(count.headers.origin).toBe(LIVE_ORIGIN)
+      expect(Object.keys(count.headers).filter(name => !/^(accept|accept-language|origin|user-agent|sec-ch-ua.*|content-length)$/.test(name)),
+        'headers of the request other than the ones a browser sends with every request').toEqual([])
+      expect(JSON.stringify(count.headers)).not.toContain(WORD)
+    }
 
     // The counter's answer tried to set a cookie. Nothing is kept: not that cookie, and nothing of the site's.
     expect(await kept(told)).toEqual({ ...NOTHING, cookies: [`held=${WORD} (visits.count.invalid/)`] })
@@ -109,6 +120,7 @@ test.describe('what is sent', () => {
     await expect(tiles(told.page).first()).toBeVisible()
     await settled(told)
     expect(told.said()).toEqual([`${visit} b=153`, `${visit} b=153`])
+    expect(asked(told)).toEqual(['/', '/', ...LIST_IN_ENGLISH, ...LIST_IN_ENGLISH].sort().map(name => sent(name)))
     expect(await kept(told)).toEqual({ ...NOTHING, cookies: [`held=${WORD} (visits.count.invalid/)`] })
     await leave(told)
   })
@@ -128,7 +140,8 @@ test.describe('what is sent', () => {
     expect((await kept(told)).cookies).toEqual([`${COUNTER_COOKIE}=1 (visits.count.invalid/)`])
     await told.page.evaluate(ask, `${VISITS}?p=control-2`)
 
-    const [count, , second] = told.counts
+    const [count] = named(told, '/')
+    const [second] = named(told, 'control-2')
     expect(second.headers.cookie).toBe(`${COUNTER_COOKIE}=1`)
     expect(second.headers.referer).toBe(LIVE)
     expect([count.headers.cookie, count.headers.referer]).toEqual([undefined, undefined])
@@ -152,8 +165,10 @@ test.describe('what is sent', () => {
     await expect(tiles(told.page).first()).toBeVisible()
     await settled(told)
     expect(told.said()).toEqual([`${visit} b=153`, `${visit} b=153`])
-    expect(Object.keys(told.counts[1].headers)).not.toContain('cookie')
-    expect(Object.keys(told.counts[1].headers)).not.toContain('referer')
+    for (const count of told.counts) {
+      expect(Object.keys(count.headers), count.url).not.toContain('cookie')
+      expect(Object.keys(count.headers), count.url).not.toContain('referer')
+    }
     expect(await kept(told)).toEqual(declined)
     expect(told.google).toEqual([])
     expect(await told.page.evaluate(() => typeof (window as never)['dataLayer'])).toBe('undefined')
@@ -174,26 +189,29 @@ test.describe('what is sent', () => {
     await expect(tiles(told.page).first()).toBeVisible()
     await expect.poll(() => told.hits.map(hit => hit.get('en'))).toEqual(['page_view', 'page_view'])
     await settled(told)
-    // The second visit is counted as the first was, before the answer.
-    expect(told.counts.length).toBe(2)
-    const [before, after] = told.counts
-    expect({ ...after }).toEqual({ ...before })
-    expect(Object.keys(after.headers)).not.toContain('cookie')
+    // The second visit is counted as the first was, before the answer: the visit, the language and the screen.
+    expect(told.counts.length).toBe(6)
+    for (const name of ['/', ...LIST_IN_ENGLISH]) {
+      const [before, after] = named(told, name)
+      expect(named(told, name).length, name).toBe(2)
+      expect({ ...after }).toEqual({ ...before })
+      expect(Object.keys(after.headers)).not.toContain('cookie')
+    }
 
     const queued = await told.page.evaluate(() => JSON.stringify(Array.from((window as never)['dataLayer'] as unknown[], entry => Array.from(entry as never))))
-    expect(queued).not.toMatch(/count\.invalid|goatcounter|wingsearch-view|birdle-/i)
+    expect(queued).not.toMatch(/count\.invalid|goatcounter|wingsearch-view|birdle-|view-list|language-shown/i)
     for (const hit of told.hits) expect(hit.toString()).not.toMatch(/count\.invalid|goatcounter/i)
     expect((await kept(told)).cookies).toEqual(['consent=granted (navarog.github.io/wingsearch/)'])
     await leave(told)
   })
 
-  test('a browser that is not automated sends no mark: the path alone', async ({ browser, baseURL }) => {
+  test('a browser that is not automated sends no mark: the path alone, and a name with nothing but that it is an event', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL)
     await told.context.addInitScript(() => Object.defineProperty(Navigator.prototype, 'webdriver', { get: () => false }))
     await open(told)
     await settled(told)
 
-    expect(told.counts.map(count => count.url)).toEqual([`${VISITS}?p=%2F`])
+    expect(asked(told)).toEqual(['/', ...LIST_IN_ENGLISH].map(name => sent(name, '')))
     await leave(told)
   })
 
@@ -253,8 +271,13 @@ test.describe('what is sent', () => {
 
     await settled(told)
     expect(told.plain()).toEqual([...soFar, puzzle, view('birdle'), view('list'), view('birdle')])
-    // The controls that were pressed on the way, each once though two tiles were pressed: to the visits address.
-    expect(told.controls()).toEqual(['card-opened-bird', 'rules-link', 'birdle-link'])
+    // The controls that were pressed on the way, each once though two tiles were pressed: to the visits
+    // address. The link to a card under a result of the rules question page is one of them.
+    expect(told.controls()).toEqual(['card-opened-bird', 'rules-link', 'card-link', 'birdle-link'])
+    // And the screens that were drawn, each once however often: to the visits address too, and none to the views address.
+    expect(told.views().filter(name => !/^view-(no-)?bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', 'view-rulings'])
+    expect(told.cards().length, 'the cards whose pages were drawn, each by its own name').toBe(3)
+    expect(told.languages()).toEqual(['language-shown-en'])
     // Every request is a POST of the same make, the views to the views address, and none carries a referrer or a cookie.
     for (const count of told.counts) {
       expect(count.method).toBe('POST')
@@ -301,9 +324,11 @@ test.describe('what is sent', () => {
     await page.locator('#go').click()
     await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
     await expect.poll(told.plain).toEqual([`${visit} r=https://www.example.com`, `${puzzle} r=https://www.example.com`])
-    expect(told.arrived.map(url => new URL(url).searchParams.get('p')), 'the visit first').toEqual(['/', '/birdle'])
+    expect(told.arrived.map(url => new URL(url).searchParams.get('p')).filter(name => !isUse(name)), 'the visit first').toEqual(['/', '/birdle'])
     // A path and no event, like the visit.
-    expect(told.counts.map(count => count.fields.e)).toEqual([undefined, undefined])
+    expect(told.counts.filter(({ fields }) => !isUse(fields.p)).map(count => count.fields.e)).toEqual([undefined, undefined])
+    // Birdle is no screen of the count's: its own line is that count. The language is told as on any page, a moment after the visit.
+    await expect.poll(told.uses).toEqual(['language-shown-en'])
     // To the list and back to Birdle, a card over the list, Birdle again: nothing more.
     await page.locator('app-daily-help dialog').getByRole('button', { name: 'Start guessing' }).click()
     await page.locator('.daily a.back').click()
@@ -381,11 +406,16 @@ test.describe(`the build as it is (${STATE})`, () => {
     await open(told)
     await settled(told)
     expect(told.counts.map(count => count.method).filter(method => method !== 'POST'), 'requests that are not a POST').toEqual([])
-    expect(told.arrived, 'what loading the list asked the counter for').toEqual(loads('list'))
+    // The visit first; the screen and the language leave a moment later.
+    expect(told.arrived[0], 'the visit first').toBe(loads('list')[0])
+    expect([...told.arrived].sort(), 'what loading the list asked the counter for').toEqual(loads('list').sort())
 
     // A walk through every kind of page, and a game of Birdle played to its end.
     await tiles(page).first().click()
     await expect(page.getByRole('dialog')).toBeVisible()
+    // The card of the list's first tile: its page is counted by its kind, by whether it ends with the part about the bird, and by its number.
+    const first = cardOf(Number(/\/card\/(\d+)/.exec(page.url())[1]))
+    expect(first.number, 'the first tile is not the bird this test guesses on Birdle').not.toBe(OSPREY)
     await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
     await page.getByRole('link', { name: /Rules question\?/ }).click()
     await page.getByRole('dialog', { name: 'Rules questions' }).getByRole('button', { name: 'Close', exact: true }).click()
@@ -409,9 +439,12 @@ test.describe(`the build as it is (${STATE})`, () => {
     await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
 
     // The tile, the link to the rules question page and the link to Birdle are controls: each is
-    // named when it is pressed, before the page it opens is counted.
+    // named when it is pressed, before the page it opens is counted. A screen says its name the
+    // first time it is drawn: the card's page and the rules question page once each, the list at
+    // the load and not again, and Birdle never (its own line is that count).
     const everything = [
-      ...loads('list'), ...uses('card-opened-bird'), ...opens('card'), ...uses('rules-link'), ...opens('rulings'), ...opens('list'),
+      ...loads('list'), ...uses('card-opened-bird'), ...opens('card'), ...draws('card', first),
+      ...uses('rules-link'), ...opens('rulings'), ...draws('rulings'), ...opens('list'),
       ...uses('birdle-link'), ...opens('birdle', true),
       ...guesses(1, solved), ...(solved ? [] : ends('gave-up')), ...opens('list'), ...opens('birdle'),
     ]
@@ -421,10 +454,19 @@ test.describe(`the build as it is (${STATE})`, () => {
     expect(asked(told)).toEqual([...everything].sort())
     // In the order it was sent. A control's name leaves at the press and what the page it opens
     // sends leaves a moment later, and of two requests that close together the stand-in can hear
-    // of the second first: the order is held among the names and among everything else.
-    const named = (addresses: string[], control: boolean) => addresses.filter(address => isControl(new URL(address).searchParams.get('p')) === control)
-    expect(named(told.arrived, true), 'the names of the controls, in the order they were sent').toEqual(named(everything, true))
-    expect(named(told.arrived, false), 'everything else that was counted, in the order it was sent').toEqual(named(everything, false))
+    // of the second first: the order is held among the controls' names, among the names of the
+    // screens and the language (but for the three names of one card's page, which leave together)
+    // and among everything else.
+    const kind = (address: string) => {
+      const name = new URL(address).searchParams.get('p')
+      return isControl(name) ? 'control' : isUse(name) ? 'screen' : 'other'
+    }
+    const ofKind = (addresses: string[], which: string) => addresses.filter(address => kind(address) === which)
+    expect(ofKind(told.arrived, 'control'), 'the names of the controls, in the order they were sent').toEqual(ofKind(everything, 'control'))
+    expect(ofKind(told.arrived, 'other'), 'everything else that was counted, in the order it was sent').toEqual(ofKind(everything, 'other'))
+    const ofCard = draws('card', first)
+    const screens = (addresses: string[]) => ofKind(addresses, 'screen').map(address => ofCard.includes(address) ? 'the card\'s page' : address)
+    expect(screens(told.arrived), 'the names of the screens and the language, in the order they were sent').toEqual(screens(everything))
     for (const count of told.counts) {
       expect(count.method).toBe('POST')
       expect(count.body).toBeNull()
@@ -432,16 +474,20 @@ test.describe(`the build as it is (${STATE})`, () => {
       expect(Object.keys(count.headers)).not.toContain('referer')
       // A path or an event, the mark of an automated browser, and nothing else.
       expect(Object.keys(count.fields).filter(name => !['p', 'e', 'b'].includes(name)), `fields of ${count.url}`).toEqual([])
-      // No name holds a number but the number of a guess: no puzzle's number, no day, no card.
-      expect(count.fields.p.replace(/^birdle-try-[1-9][0-9]?-/, ''), count.fields.p).not.toMatch(/[0-9]/)
+      // No name holds a number but the number of a guess and the number of the card that was
+      // opened from the list: no puzzle's number, no day, and no card of Birdle's.
+      expect(count.fields.p.replace(/^birdle-try-[1-9][0-9]?-/, '').replace(new RegExp(`^(view-card-${first.kind})-${first.number}$`), '$1'), count.fields.p)
+        .not.toMatch(/[0-9]/)
       expect(decodeURIComponent(count.url)).not.toMatch(/osprey|pandion/i)
     }
     // With no views address nothing is sent to that address or to any but the visits address,
-    // and every event is a control's name or one of a game of Birdle.
+    // and every event is a control's name, one of a game of Birdle, or a name of a screen or of
+    // the language (those are held above).
     if (!COUNTS.views) {
       expect(told.counts.filter(count => count.to === SHIPPED_VIEWS)).toEqual([])
       expect(told.counts.filter(count => count.to !== LINES.visits)).toEqual([])
-      expect(told.arrived.map(url => new URL(url).searchParams).filter(fields => fields.get('e')).map(fields => fields.get('p')))
+      expect(told.arrived.map(url => new URL(url).searchParams).filter(fields => fields.get('e')).map(fields => fields.get('p'))
+        .filter(name => isControl(name) || !isUse(name)))
         .toEqual(COUNTS.visits ? [
           'card-opened-bird', 'rules-link', 'birdle-link',
           `birdle-try-1-${solved ? 'successful' : 'unsuccessful'}`, ...(solved ? [] : ['birdle-gave-up']),
@@ -621,6 +667,12 @@ test.describe('where nothing is counted', () => {
     await told.page.evaluate(() => (window as never as { cometoFront(): void }).cometoFront())
     await expect.poll(told.plain).toEqual([visit, view('card')])
     expect(told.controls()).toEqual([])
+    // The screen that is drawn when the page is first seen is told then: the card's page, and not
+    // the list that was drawn while the page was hidden.
+    await expect.poll(told.views).toHaveLength(2)
+    expect(told.views()[0]).toBe('view-card-bird')
+    expect(told.views()).not.toContain('view-list')
+    await expect.poll(told.cards).toHaveLength(1)
     // Hidden and seen again: nothing more.
     await told.page.evaluate(() => {
       document.dispatchEvent(new Event('visibilitychange'))
@@ -628,6 +680,7 @@ test.describe('where nothing is counted', () => {
     })
     await settled(told)
     expect(told.plain()).toEqual([visit, view('card')])
+    expect(told.uses().length, 'the language, the two names of the card\'s screen and the card\'s own').toBe(4)
     // A control that is used once the page has been seen is counted as on any page.
     await told.page.getByRole('dialog').locator('details.fold > summary').click()
     await expect.poll(told.controls).toEqual(['card-words-fold'])
@@ -641,7 +694,7 @@ test.describe('what is never sent', () => {
   /** Every request to the counter, whole: its address and every header. */
   const everything = (told: Counted) => told.counts.map(count => decodeURIComponent(count.url) + ' ' + JSON.stringify(count.headers))
 
-  test('nothing of the address: a made-up word in every place a visitor\'s words can stand', async ({ browser, baseURL }) => {
+  test('nothing of the address but the number of a card it names: a made-up word in every place a visitor\'s words can stand', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { views: VIEWS })
     const { page } = told
     const words = `find=${WORD}&q=${WORD}&plain=${WORD}&ask=${WORD}&other=${WORD}`
@@ -653,6 +706,9 @@ test.describe('what is never sent', () => {
     await page.goto(`./card/${OSPREY}?${words}#${WORD}`)
     await expect(page.getByRole('dialog')).toBeVisible()
     await expect.poll(told.plain).toEqual([visit, view('list'), visit, view('card')])
+    // A card's own address asks for more than four requests leave in a second: the card's own name
+    // follows a second later, and the page is not left for another before it has.
+    await expect.poll(told.cards, { timeout: 10_000 }).toEqual([`view-card-bird-${OSPREY}`])
 
     await page.goto(`./rulings?ask=${WORD}%20${WORD}&find=${WORD}#${WORD}`)
     await expect(page.getByRole('dialog', { name: 'Rules questions' })).toBeVisible()
@@ -676,6 +732,13 @@ test.describe('what is never sent', () => {
       expect(request).not.toMatch(/osprey|pandion/i)
       expect(request).not.toContain('/wingsearch/')
     }
+    // Of the address the count is told which screen it opened, and for a card's the card's number,
+    // read as a number the card data has. An address the site has no page for is the list.
+    expect(told.cards()).toEqual([`view-card-bird-${OSPREY}`])
+    expect(told.views().filter(name => !/^view-(no-)?bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', 'view-rulings', 'view-list'])
+    // A search that the address brings is no use of the search field.
+    expect(told.controls()).toEqual([])
+    expect(told.members()).toEqual([])
     // The address the site has no page for was answered with status 404 and the router said it has no
     // route for it. Nothing else went wrong.
     expect(told.consoleErrors.filter(text => !/NG04002/.test(text)))
@@ -683,7 +746,7 @@ test.describe('what is never sent', () => {
     await leave(told)
   })
 
-  test('from use the names of the controls and nothing else: a search, the filters, Back and Forward, the question and its answer', async ({ browser, baseURL }) => {
+  test('from use the names of the controls, of what a search came to and of the colour that was pressed, and nothing else: a search, the filters, Back and Forward, the question and its answer', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { views: VIEWS })
     const { page } = told
     await open(told)
@@ -714,7 +777,11 @@ test.describe('what is never sent', () => {
     // The search field, the panel and the row of power colours each said that they were used, once.
     // A chip that was taken away, Back and Forward, the footer's button and the two answers said nothing.
     expect(told.controls()).toEqual(['search-typed', 'filters-opened', 'filter-power'])
-    for (const request of everything(told)) expect(request).not.toMatch(new RegExp(`${WORD}|heron|wetland|tuck|brown|decline|granted|denied|consent`, 'i'))
+    // The row of power colours also said which colour: the button's own, a value of the site's
+    // list. And the search field what the typing came to once it rested, which is one of four words.
+    expect(told.members().filter(name => !name.startsWith('search-typed-'))).toEqual(['filter-power-brown'])
+    for (const name of told.members().filter(name => name.startsWith('search-typed-'))) expect(name).toMatch(/^search-typed-(text|names|sentence|nothing)$/)
+    for (const request of everything(told)) expect(request).not.toMatch(new RegExp(`${WORD}|heron|wetland|tuck|cheap|decline|granted|denied|consent`, 'i'))
     await leave(told)
   })
 
@@ -751,9 +818,9 @@ test.describe('what is never sent', () => {
 
     // From the site itself: a reload, and a card opened in a tab of its own from a filtered list.
     await page.goto(`./?find=${WORD}`)
-    await expect.poll(() => told.counts.length).toBe(4)
+    await expect.poll(() => named(told, '/').length).toBe(4)
     await page.reload()
-    await expect.poll(() => told.counts.length).toBe(5)
+    await expect.poll(() => named(told, '/').length).toBe(5)
     await page.evaluate(to => {
       const own = Object.assign(document.createElement('a'), { href: to, textContent: 'card', id: 'own' })
       document.body.append(own)
@@ -797,15 +864,22 @@ test.describe('a counter that fails', () => {
       await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
       await searchBox(page).fill('osprey')
       await expect(tiles(page)).toHaveCount(1)
+      // What the typing came to is told once it has rested, and is the last request of the walk.
+      await expect.poll(told.members, { timeout: 10_000 }).toEqual(['search-typed-text'])
       await settled(told)
 
       expect(told.plain(), 'each request once').toEqual([visit, view('list'), view('card')])
       // The tile and the search field are controls: a name each, once, and not asked again either.
       expect(told.controls()).toEqual(['card-opened-bird', 'search-typed'])
+      // The language, the list, and the card's page by its kind, by its part and by its number: each once.
+      expect(told.uses().length - told.controls().length - told.members().length, 'the names of the screens and the language').toBe(5)
+      expect(new Set(told.arrived).size, 'no request twice').toBe(told.arrived.length)
       expect(told.errors).toEqual([])
       expect(rejections).toEqual([])
       const lines = told.consoleErrors
-      expect(lines.length, `console errors: ${lines.join(' | ')}`).toBe(says ? 5 : 0)
+      // One line of the console for each request that was refused or answered with an error.
+      expect(told.counts.length).toBe(11)
+      expect(lines.length, `console errors: ${lines.join(' | ')}`).toBe(says ? told.counts.length : 0)
       for (const text of lines) expect(text).toMatch(says)
       await leave(told)
     })
@@ -817,8 +891,10 @@ test.describe('with the service worker', () => {
   // own list), so these tests leave the two lines alone and follow them.
   test.skip(!COUNTS.visits, 'this build counts nothing: no count leaves it, through the worker or otherwise')
 
-  /** How many requests a page that is loaded makes to the counter: the visit, and with a views address its view. */
+  /** How many requests a page that is loaded on the list makes to the counter: the visit, with a views address its view, the language and the screen. */
   const each = loads('list').length
+  /** What a page that is loaded on a card's own address asks for. */
+  const onCard = loads('card', cardOf(OSPREY))
   /** The same requests whatever order they were written down in. */
   const inOrder = (counts: Counted['counts']) => [...counts].sort((one, other) => one.url.localeCompare(other.url))
 
@@ -852,9 +928,10 @@ test.describe('with the service worker', () => {
     // A card's own address is answered by the worker from the list's page, and is counted the same.
     await page.goto(`./card/${OSPREY}`)
     await expect(page.getByRole('dialog')).toBeVisible()
-    await expect.poll(() => told.counts.length).toBe(3 * each)
+    // More than four leave for such a page, so the last of them follow a second later.
+    await expect.poll(() => told.counts.length, { timeout: 10_000 }).toBe(2 * each + onCard.length)
     await settled(told)
-    expect(asked(told)).toEqual([...loads('list'), ...loads('list'), ...loads('card')].sort())
+    expect(asked(told)).toEqual([...loads('list'), ...loads('list'), ...onCard].sort())
 
     const has = await kept(told)
     expect(has.cookies).toEqual([])

@@ -159,6 +159,14 @@ export const VIEW_NAMES = [
 export type ViewName = typeof VIEW_NAMES[number]
 
 /**
+ * The four lists a request can wait in for its turn (`inTurn`), in the order they are sent from:
+ * what the count was told before a name said which screen or which one (the visit, Birdle's line,
+ * a game's names, a control's name, a view by kind), then a screen's fixed name, then which one
+ * it was (a card's own name, the food of the row of foods), then the language.
+ */
+enum Turn { Pressed, Drawn, Which, Shown }
+
+/**
  * Counts visits without cookies, for every visitor, whatever they answered about Google Analytics.
  *
  * One small request to GoatCounter's `/count` address when a page is first seen: the path `/`,
@@ -231,10 +239,11 @@ export class CountService {
 
   /**
    * When the last requests left, the ones that wait for their turn, and the timer that will send
-   * them. One that waits with a card's own name says so (`own`): it gives way to a fixed name.
+   * them. They wait in four lists, by what they say (`Turn`), and a list is sent from only
+   * when the lists before it are empty.
    */
   private left: number[] = []
-  private waiting: { go: () => void, own?: string }[] = []
+  private waiting: (() => void)[][] = [[], [], [], []]
   private timer: number | null = null
 
   /**
@@ -337,7 +346,7 @@ export class CountService {
     this.once(control)
     const name = isFamily(control) ? memberName(control, member) : undefined
     if (name)
-      this.once(name)
+      this.once(name, Turn.Which)
   }
 
   /**
@@ -375,32 +384,32 @@ export class CountService {
     const named = kind === 'card' ? cardOf(card) : undefined
     if (named) {
       const page: ViewName = `view-card-${named.kind}`
-      this.once(page)
+      this.once(page, Turn.Drawn)
       if (named.kind !== 'bonus')
-        this.once(named.part ? 'view-bird-part' : 'view-no-bird-part')
-      this.once(memberName(page, card), true)
+        this.once(named.part ? 'view-bird-part' : 'view-no-bird-part', Turn.Drawn)
+      this.once(memberName(page, card), Turn.Which)
     } else if (kind === 'rulings') {
-      this.once('view-rulings')
+      this.once('view-rulings', Turn.Drawn)
     } else if (kind !== 'birdle') {
-      this.once('view-list')
+      this.once('view-list', Turn.Drawn)
     }
   }
 
   private tellWords() {
     const name = this.words === null ? undefined : memberName(SHOWN_IN, this.words)
     if (name)
-      this.once(name)
+      this.once(name, Turn.Shown)
   }
 
   /**
    * Sends a name of use unless it was sent since the page loaded. A name that could not be sent
    * (the page was not seen yet, or too many wait for their turn) is not held against it: the next
-   * use, or the next drawing, is counted. `own` marks a card's own name.
+   * use, or the next drawing, is counted. `turn` says which of the four lists it waits in.
    */
-  private once(name: string | undefined, own = false) {
+  private once(name: string | undefined, turn = Turn.Pressed) {
     if (!name || this.counted.has(name))
       return
-    if (this.event(name, own))
+    if (this.event(name, turn))
       this.counted.add(name)
   }
 
@@ -421,8 +430,8 @@ export class CountService {
    * What is told of a game, of a control or of a screen goes where the visit went, and not before
    * it: a page that was never in sight has no visit.
    */
-  private event(name: string, own = false): boolean {
-    return this.seen && this.send(this.visits, { p: name, e: 'true' }, own ? name : undefined)
+  private event(name: string, turn = Turn.Pressed): boolean {
+    return this.seen && this.send(this.visits, { p: name, e: 'true' }, turn)
   }
 
   private view(kind: PageKind) {
@@ -452,7 +461,7 @@ export class CountService {
   }
 
   /** Sends a request in its turn, and says whether it will be sent: not from another host or a frame, and not behind too many others. */
-  private send(address: string, fields: Record<string, string>, own?: string): boolean {
+  private send(address: string, fields: Record<string, string>, turn = Turn.Pressed): boolean {
     const w = this.window
     if (w.location.hostname !== LIVE_HOST)
       return false
@@ -475,7 +484,7 @@ export class CountService {
       } catch {
         // Nor does a browser that will not make the request at all.
       }
-    }, own)
+    }, turn)
   }
 
   /**
@@ -483,40 +492,47 @@ export class CountService {
    * four requests leave in any second and a tenth. A visitor who opens five cards in a second
    * would otherwise have the fifth view refused. Nothing is kept for this but the times in memory.
    *
-   * Sixteen wait at the most. What finds no room is dropped, and a card's own name goes before
-   * any fixed name does: a fixed name that finds no room takes the place of the newest card's own
-   * name that waits, which is then counted the next time its card is drawn. So a visitor who
-   * goes through fifty cards in a hurry is counted for every control and every kind of page, and
-   * for as many of the cards as the limit let through.
+   * What waits, waits in one of four lists (`Turn`), sixteen in each at the most, and what finds
+   * no room in its list is dropped. A list is sent from only when the lists before it are empty,
+   * and only the first in the task that brought the name: the others wait for the next task, so
+   * that a control pressed in the same moment goes first. (The router can arrive at a card
+   * between two presses of one moment, and the card's page would take the place of the second.)
+   * The first list is what the count was told before a name said which screen or which one, so
+   * a visit, a guess and a control are counted exactly as they were: twenty controls pressed in
+   * one moment are twenty names, four a second. The second is the fixed names of the screens,
+   * which are seven and are never sixteen. The third is the names that say which one it was, a
+   * card's own name and the food of the row of foods, and the fourth the language. So a visitor
+   * who goes through fifty cards in a hurry is counted for every control and every kind of page,
+   * and for as many of the cards as the limit let through, the first sixteen that waited. A name
+   * that found no room is not held to be sent: its card is counted the next time its page is
+   * drawn, its button the next time it is pressed.
    */
-  private inTurn(go: () => void, own?: string): boolean {
-    let taken = this.waiting.length < WAITING
-    if (!taken && !own)
-      for (let at = this.waiting.length - 1; at >= 0 && !taken; at--)
-        if (this.waiting[at].own) {
-          this.counted.delete(this.waiting[at].own)
-          this.waiting.splice(at, 1)
-          taken = true
-        }
-    if (taken)
-      this.waiting.push({ go, own })
+  private inTurn(go: () => void, turn = Turn.Pressed): boolean {
+    const list = this.waiting[turn]
+    if (list.length >= WAITING)
+      return false
+    list.push(go)
     this.drain()
-    return taken
+    return true
   }
 
-  private drain() {
+  private drain(later = false) {
     const w = this.window
     const now = w.performance.now()
     this.left = this.left.filter(at => now - at < SPAN)
-    while (this.waiting.length && this.left.length < MOST) {
+    const lists = later ? this.waiting : [this.waiting[Turn.Pressed]]
+    while (this.left.length < MOST) {
+      const next = lists.find(list => list.length)?.shift()
+      if (!next)
+        break
       this.left.push(now)
-      this.waiting.shift().go()
+      next()
     }
-    if (this.waiting.length && this.timer === null)
+    if (this.waiting.some(list => list.length) && this.timer === null)
       this.timer = w.setTimeout(() => {
         this.timer = null
-        this.drain()
-      }, SPAN - (now - this.left[0]))
+        this.drain(true)
+      }, this.left.length < MOST ? 0 : SPAN - (now - this.left[0]))
   }
 }
 
@@ -527,8 +543,11 @@ export class CountService {
  * `puzzle` is said wherever `visits` is: Birdle's own line and what is told of a game go where the
  * visit goes. `{name}` in it is the place of the puzzle's name, which is a name and no row of the
  * sheets. The sheets of the puzzle's own page say what is told of a game in a sentence of their
- * own (`countedAll` in daily-words.ts). `controls` is said wherever `visits` is too, last: the
- * names of the controls go where the visit goes.
+ * own (`countedAll` in daily-words.ts). `controls` is said wherever `visits` is too, last, after
+ * `puzzle`, whose "are counted too" it goes on from: the controls that are used, which choice of
+ * a filter it was, the screens that are drawn, the language the site is shown in and the cards
+ * whose pages are drawn, by their numbers, go where the visit goes. Nothing that is sent says who
+ * a visitor is, and nothing that is typed is sent.
  * A change to what is sent makes one of these untrue; change the two together.
  */
 export const COUNT_WORDS = {
@@ -536,7 +555,7 @@ export const COUNT_WORDS = {
   visits: 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
   views: 'It also counts the kind of page you open.',
   puzzle: 'A visit to {name}, a game\'s guesses and how it ends are counted too.',
-  controls: 'Which buttons, filters and links get used is counted, never what you type or which card you open.',
+  controls: 'So are buttons, filters, pages, language and cards opened, never who you are or what you type.',
 }
 
 /** The place of the puzzle's name in a sentence. */

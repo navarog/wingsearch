@@ -1,16 +1,100 @@
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 
-// The names of the controls whose use the count without cookies is told of, as the source has
-// them: the one list of src/app/count.service.ts (`CONTROL_NAMES`). The browser tests read it as
-// text, as test/count.test.mjs does: the service itself is a part of the app and is not loaded by a
-// test's own code. A name added to the list is known here without a line of a test changing.
+// The names the count without cookies is told of the use of the site, as the source has them.
+//
+// The fixed names are two lists of src/app/count.service.ts: the controls (`CONTROL_NAMES`) and
+// the screens (`VIEW_NAMES`). Beside a fixed name a second one can say which one of the site's
+// own things it was, a member of a family: the families are the lists of
+// src/app/count-families.ts, and their members are read here from the same data that file reads
+// them from. The browser tests read all of it as text, as test/count.test.mjs does: the service
+// itself is a part of the app and is not loaded by a test's own code. A name added to a list, a
+// card added to the data, is known here without a line of a test changing.
 
-const service = readFileSync('src/app/count.service.ts', 'utf8')
-const list = /export const CONTROL_NAMES = \[([\s\S]*?)\n\] as const/.exec(service)
-if (!list) throw new Error('src/app/count.service.ts has no list CONTROL_NAMES: the tests of the count cannot tell a control\'s name from any other')
+const read = (file: string) => readFileSync(file, 'utf8')
+const json = (file: string) => JSON.parse(read(file))
+const service = read('src/app/count.service.ts')
+const listOf = (name: string): string[] => {
+  const list = new RegExp(`export const ${name} = \\[([\\s\\S]*?)\\n\\] as const`).exec(service)
+  if (!list) throw new Error(`src/app/count.service.ts has no list ${name}: the tests of the count cannot tell its names from any other`)
+  return [...list[1].matchAll(/^\s*'([^']*)',$/gm)].map(([, name]) => name)
+}
 
 /** Every name of a control, in the list's order. */
-export const CONTROL_NAMES: string[] = [...list[1].matchAll(/^\s*'([^']*)',$/gm)].map(([, name]) => name)
+export const CONTROL_NAMES: string[] = listOf('CONTROL_NAMES')
+/** Every name of a screen that is drawn, in the list's order. */
+export const VIEW_NAMES: string[] = listOf('VIEW_NAMES')
 
-/** Whether a name a request carries (its field `p`) is a control's. */
+/** Whether a name a request carries (its field `p`) is a control's fixed name. */
 export const isControl = (name: string) => CONTROL_NAMES.includes(name)
+/** Whether it is a screen's fixed name. */
+export const isView = (name: string) => VIEW_NAMES.includes(name)
+
+/** A member as a name says it: small letters, digits and hyphens. The app's own rule is `said` in count-families.ts. */
+const said = (member: string | number) => String(member).replace(/([a-z])([A-Z])/g, '$1-$2').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+/** The search form as a first visit shows it: an object written out in view-address.ts, read as the object it is. */
+const query = new Function(`return (${/export const defaultQuery = \(\): SearchQuery => \((\{[\s\S]*?\n\})\)/.exec(read('src/app/store/view-address.ts'))[1]})`)()
+const parts: string[] = readdirSync('src/assets/data/bird-side').filter(name => name.endsWith('.json') && name !== 'index.json')
+  .map(name => json(`src/assets/data/bird-side/${name}`).part)
+const inOrder = (found: string[][]) => [...new Set(found.flat())]
+const SECTIONS = inOrder(parts.map(part => [...part.matchAll(/<section[^>]*\bid="([^"]+)"/g)].map(([, id]) => id)))
+const ids = (file: string): number[] => json(file).map((card: { id: number }) => card.id)
+
+/** Each family's members as the site's data has them, in the data's order. */
+const VALUES: Record<string, (string | number)[]> = {
+  'filter-power': Object.keys(query.colors),
+  'filter-food': Object.keys(query.food),
+  'filter-nest': Object.keys(query.nest),
+  'filter-beak': Object.keys(query.beak),
+  'filter-expansions': Object.keys(query.expansion),
+  'filter-packs': Object.keys(query.promoPack),
+  'filter-card-kinds': Object.keys(query.stats).filter(key => typeof query.stats[key] === 'boolean' && key !== 'rulings'),
+  'filter-habitats': Object.keys(query.stats.habitat),
+  'bonus-filter': ids('src/assets/data/bonus.json'),
+  'bird-part-jump': SECTIONS.filter(section => section !== 'sources'),
+  'bird-part-box': SECTIONS,
+  'bird-map-switched': ['seen', 'range'],
+  'search-typed': ['text', 'names', 'sentence', 'nothing'],
+  'view-card-bird': ids('src/assets/data/master.json'),
+  'view-card-hummingbird': ids('src/assets/data/hummingbirds.json'),
+  'view-card-bonus': ids('src/assets/data/bonus.json'),
+  'language-shown': json('i18n/languages.json').map((language: { code: string }) => language.code),
+}
+const listed = [.../const VALUES: [^\n]*= \{([\s\S]*?)\n\}/.exec(read('src/app/count-families.ts'))[1].matchAll(/^\s*'([a-z-]+)': \(\) =>/gm)]
+  .map(([, family]) => family)
+if (listed.join() !== Object.keys(VALUES).join())
+  throw new Error(`src/app/count-families.ts has the families ${listed.join(', ')}: e2e/count-names.ts reads the data for others`)
+
+/** The families, in the order of count-families.ts. */
+export const FAMILIES: string[] = Object.keys(VALUES)
+/** The name a member of a family is sent under, from the value the site's data has for it. */
+export const member = (family: string, value: string | number) => `${family}-${said(value)}`
+/** Every name a family can be sent under, in the data's order. */
+export const membersOf = (family: string): string[] => VALUES[family].map(value => member(family, value))
+const MEMBERS = new Map(FAMILIES.flatMap(family => membersOf(family).map(name => [name, family] as const)))
+/** The family a name is a member's name of, or undefined. */
+export const familyOf = (name: string): string | undefined => MEMBERS.get(name)
+/** Whether a name is a member's: which one of the site's own things it was. */
+export const isMember = (name: string) => MEMBERS.has(name)
+/** Whether it is a card's own name: the page of the card with that number was drawn. */
+export const isCard = (name: string) => /^view-card-(bird|hummingbird|bonus)$/.test(MEMBERS.get(name) ?? '')
+/** Whether it says which language the site is shown in. */
+export const isLanguage = (name: string) => MEMBERS.get(name) === 'language-shown'
+
+/** A card as the count names its page: its kind, its number, and whether its page ends with the part about the bird. */
+export interface Drawn { kind: 'bird' | 'hummingbird' | 'bonus', number: number, part: boolean }
+const withPart = json('src/assets/data/bird-side/index.json').birds
+const CARDS = new Map<number, Drawn>((['bird', 'hummingbird', 'bonus'] as const).flatMap(kind =>
+  json(`src/assets/data/${{ bird: 'master', hummingbird: 'hummingbirds', bonus: 'bonus' }[kind]}.json`)
+    .map((card: { id: number, 'Scientific name'?: string }) =>
+      [card.id, { kind, number: card.id, part: kind !== 'bonus' && Object.hasOwn(withPart, card['Scientific name']) }] as const)))
+/** The card with this number, as the card data and the list of the birds that have the part say it. The app's own is `cardOf` in count-families.ts. */
+export const cardOf = (number: number): Drawn => {
+  const card = CARDS.get(number)
+  if (!card) throw new Error(`the card data has no card ${number}`)
+  return card
+}
+/** Every card of a kind, in the data's order. */
+export const cardsOf = (kind: Drawn['kind']): Drawn[] => [...CARDS.values()].filter(card => card.kind === kind)
+
+/** Whether a name a request carries is a name of use: a control's, a screen's or a member's. */
+export const isUse = (name: string) => isControl(name) || isView(name) || isMember(name)

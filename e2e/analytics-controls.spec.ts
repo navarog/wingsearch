@@ -41,7 +41,9 @@ for (const [screen, walk] of SCREENS) {
     for (const hit of told.hits.filter(hit => hit.get('en') !== 'page_view'))
       expect(hit.get('ep.category'), hit.get('en')).toBe(hit.get('en').startsWith('puzzle_') ? '' : 'engagement')
     // And nothing of the count's own names.
-    for (const address of told.attempts) expect(decodeURIComponent(address)).not.toMatch(/filter-|card-opened|link-source|birdle-(sheet|hint|share|link)|count\.invalid|goatcounter/)
+    for (const address of told.attempts)
+      expect(decodeURIComponent(address))
+        .not.toMatch(/filter-|card-opened|link-source|card-link|birdle-(sheet|hint|share|link)|view-(list|card|rulings)|language-shown|count\.invalid|goatcounter/)
     await leave(told)
   })
 

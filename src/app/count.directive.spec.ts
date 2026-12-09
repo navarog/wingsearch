@@ -1,4 +1,4 @@
-import { Component, ViewChild, signal } from '@angular/core'
+import { ChangeDetectorRef, Component, ViewChild, inject, signal } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { FormControl, FormsModule, ReactiveFormsModule } from '@angular/forms'
 import { NoopAnimationsModule } from '@angular/platform-browser/animations'
@@ -23,6 +23,9 @@ const WORD = 'zzyzxq'
     <a id="link" [href]="'https://example.invalid/' + word" [title]="word" appCount="link-source"
       (click)="$event.preventDefault()">{{word}}</a>
     <input id="field" appCount="search-typed" [(ngModel)]="typed">
+    @if (!gone) {
+      <a id="leaves" href="#" appCount="card-link" (click)="$event.preventDefault(); leave()">{{word}}</a>
+    }
     <details><summary id="fold" appCount="card-words-fold">{{word}}</summary><p>inside</p></details>
     <div id="stops" (click)="$event.stopPropagation()">
       <span id="inner" appCount="filter-habitats" (click)="$event.stopPropagation()">3</span>
@@ -71,9 +74,18 @@ class ControlsComponent {
   @ViewChild(MatExpansionPanel) panel: MatExpansionPanel
   @ViewChild(MatAutocompleteTrigger) trigger: MatAutocompleteTrigger
 
+  gone = false
+  private changes = inject(ChangeDetectorRef)
+
   // As the filter buttons do it: Enter on the button is a click on it.
   press(event: Event) {
     (event.currentTarget as HTMLElement).click()
+  }
+
+  // As a link to a card does it on the rules question page: the click takes the link's own page away.
+  leave() {
+    this.gone = true
+    this.changes.detectChanges()
   }
 }
 
@@ -133,6 +145,17 @@ describe('CountDirective', () => {
 
     expect(element<HTMLInputElement>('#field').value).toBe(`${WORD} heron`)
     expect(handed()).toEqual([])
+  })
+
+  // What takes a control away at its click listens on the control too, and a listener of an
+  // element that is gone is not called: the directive's has to be the first.
+  it('hears a click before anything else on the element does: a control that takes itself away at the click is counted', () => {
+    expect(element('#leaves')).not.toBeNull()
+
+    element('#leaves').click()
+
+    expect(element('#leaves')).toBeNull()
+    expect(handed()).toEqual([['card-link']])
   })
 
   it('hands over the name of a button, a link or a fold\'s line at a click on it, and nothing else of it', () => {
@@ -509,12 +532,13 @@ describe('CountDirective, with the service and a member', () => {
 
   it('sends the control\'s name and the member\'s once each, and the control\'s name alone for a value that is no member', () => {
     const sent: string[] = []
+    const later: (() => void)[] = []
     const window = {
       location: { hostname: LIVE_HOST, origin: `https://${LIVE_HOST}` },
       document: { referrer: '', visibilityState: 'visible', addEventListener: () => {}, removeEventListener: () => {} },
       navigator: { webdriver: false },
       performance: { now: () => 1000 + sent.length * 2000 },
-      setTimeout: () => 0,
+      setTimeout: (run: () => void) => later.push(run),
       fetch: (url: string) => {
         sent.push(new URL(url).searchParams.get('p'))
         return Promise.resolve(new Response(null))
@@ -537,7 +561,11 @@ describe('CountDirective, with the service and a member', () => {
     for (const id of ['#word', '#nest', '#fish', '#fish', '#seed', '#fish', '#word', '#slider', '#card', '#card'])
       press(id)
 
-    expect(sent).toEqual(['/', 'filter-food', 'filter-food-fish', 'filter-food-seed', 'filter-eggs', 'card-opened-bird'])
+    // A control's name leaves at its press, and which one it was in a task after it.
+    expect(sent).toEqual(['/', 'filter-food', 'filter-eggs', 'card-opened-bird'])
+    while (later.length)
+      later.shift()()
+    expect(sent).toEqual(['/', 'filter-food', 'filter-eggs', 'card-opened-bird', 'filter-food-fish', 'filter-food-seed'])
     fixture.destroy()
   })
 })

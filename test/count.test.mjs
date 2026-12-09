@@ -196,13 +196,19 @@ test('no sentence about the count promises more than that something is counted: 
   assert.match(BIRDLE_LINE, /No bird, nothing typed/)
 })
 
-// Of a control the site sends its name, once for a page that is loaded: which control was used,
-// and nothing of what was typed, picked or opened. So the sentence says which buttons, filters
-// and links get used, says what is never counted, and does not say that every button or each
-// click is.
-test('the sentence about the controls says which get used and what never is counted, and promises no count of every button or each click', () => {
-  assert.match(CONTROLS_LINE, /buttons, filters and links/)
-  assert.match(CONTROLS_LINE, /never what you type or which card you open/)
+// Of the use of the site it sends names, each once for a page that is loaded: which control was
+// used, which choice of a filter it was, which screen was drawn, which language the site is shown
+// in and which card's page was drawn. No name says who a visitor is, and nothing typed is in any.
+// So the sentence names buttons, filters, pages, the language and the cards that are opened, says
+// what is never counted, and does not say that every button or each click is. It goes on from the
+// sentence about Birdle before it, whose "are counted too" it shares.
+test('the sentence about what is used names buttons, filters, pages, the language and the cards opened, says what never is counted, and promises no count of every button or each click', () => {
+  for (const counted of ['buttons', 'filters', 'pages', 'language', 'cards opened']) assert.ok(CONTROLS_LINE.includes(counted), `the sentence names ${counted}`)
+  assert.match(CONTROLS_LINE, /never who you are or what you type/)
+  assert.match(CONTROLS_LINE, /^So are /)
+  assert.match(PUZZLE_LINE, / are counted too\.$/, 'the sentence before it ends with what "So are" goes on from')
+  // What the sentence before this one said is no longer true, and no sentence says it: a card's page is counted by the card's number.
+  for (const text of Object.keys(strings)) assert.doesNotMatch(text, /which card you open/, text)
   const tooMuch = /\b(every|each|all)\b|how (often|many)/i
   assert.match('every button you press', tooMuch)
   assert.match('each click is counted', tooMuch)
@@ -217,7 +223,7 @@ test('the sentence about the controls says which get used and what never is coun
 // puzzle's number). scripts/count/add-strings.py takes the rows out; this holds what is built.
 test('a sentence about the count that the site shows no more is in no language file, in no translation memory and nowhere in the app', () => {
   const gone = Object.keys(retired.strings)
-  assert.equal(gone.length, 2)
+  assert.equal(gone.length, 3)
   for (const text of gone) {
     assert.ok(!(text in strings), `listed as retired and as a string: ${text}`)
     assert.ok(retired.strings[text], `no reason for retiring: ${text}`)

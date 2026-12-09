@@ -416,9 +416,9 @@ describe('English inside another language, in the parts that say their texts thr
       expect(sentences().map(english)).toEqual([true, true, true, true])
 
       // The sentence about the controls is the line's last, and says nothing once the language has it.
-      store.setState(german({ [COUNT_WORDS.controls]: 'Welche Knöpfe, Filter und Links benutzt werden, wird gezählt.' }))
+      store.setState(german({ [COUNT_WORDS.controls]: 'Knöpfe, Filter, Seiten, Sprache und geöffnete Karten werden auch gezählt.' }))
       fixture.detectChanges()
-      expect(text(sentences()[3])).toBe('Welche Knöpfe, Filter und Links benutzt werden, wird gezählt.')
+      expect(text(sentences()[3])).toBe('Knöpfe, Filter, Seiten, Sprache und geöffnete Karten werden auch gezählt.')
       expect(sentences().map(english)).toEqual([true, true, true, false])
 
       store.setState(site)

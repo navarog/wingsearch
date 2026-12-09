@@ -1448,13 +1448,16 @@ test.describe('what the count without cookies is told', () => {
   const OUT_OF_TRIES = `${VISITS} p=birdle-out-of-tries e=true b=153`
   const GAVE_UP = `${VISITS} p=birdle-gave-up e=true b=153`
   /**
-   * Every name a game can send, made from the game's limit of guesses, and the names of the
-   * controls, which a player presses on the way (a sheet, a hint, Share): the lists of these tests
-   * leave those out (count-stand-in.ts), and count-controls.spec.ts holds which control says which.
+   * Every name a game can send, made from the game's limit of guesses, the names of the
+   * controls, which a player presses on the way (a sheet, a hint, Share), and the language the
+   * page is shown in, which every page that is loaded says, Birdle's too: the lists of these tests
+   * leave those out (count-stand-in.ts), count-controls.spec.ts holds which control says which,
+   * and count-usage.spec.ts the language. Birdle is no screen of the count's, and no card that is
+   * opened over it is told: no name of a screen or of a card is among them.
    */
   const EVERY_NAME = ['/', '/birdle', 'birdle-out-of-tries', 'birdle-gave-up',
     ...Array.from({ length: GUESS_LIMIT }, (_, at) => [`birdle-try-${at + 1}-unsuccessful`, `birdle-try-${at + 1}-successful`]).flat(),
-    ...CONTROL_NAMES]
+    ...CONTROL_NAMES, 'language-shown-en']
 
   const player = (browser: Parameters<typeof counted>[0], baseURL: string, consent?: 'granted' | 'denied', views = '') =>
     counted(browser, baseURL, { views, consent, more: ZONE })

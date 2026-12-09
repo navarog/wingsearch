@@ -107,8 +107,8 @@ describe('ConsentComponent and the count without cookies', () => {
   const VISITS = 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.'
   /** The sentence about Birdle, with the puzzle's name in its place. */
   const PUZZLE = COUNT_WORDS.puzzle.replace('{name}', 'Birdle')
-  /** The sentence about the controls, the line's last, written out: it is what a visitor reads. */
-  const CONTROLS = 'Which buttons, filters and links get used is counted, never what you type or which card you open.'
+  /** The sentence about what is used, the line's last, written out: it is what a visitor reads. */
+  const CONTROLS = 'So are buttons, filters, pages, language and cards opened, never who you are or what you type.'
 
   function show(count: Partial<CountService> | null, translated: Record<string, string> = {}) {
     TestBed.configureTestingModule({
