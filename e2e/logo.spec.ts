@@ -21,8 +21,8 @@ import { test, expect } from './fixtures'
 // tries that on itself below.
 //
 // It asks the tests' server for nothing: the files are read from the build's folder and handed to
-// the page as bytes. (Playwright ends every request for a favicon.ico before it is sent, so a page
-// under test cannot fetch the tab's icon at all.)
+// the page as bytes. A page under test cannot fetch the tab's icon at all: where a context has a
+// route, as every test's has, Playwright ends a request for a favicon.ico before it is sent.
 const ROOT = join(__dirname, '..')
 const SITE = resolve(ROOT, process.env.E2E_SITE || 'dist/wingsearch')
 const FINER = 8

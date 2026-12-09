@@ -349,9 +349,9 @@ test('every place of the logo shows the drawing: each icon and the tab\'s icon i
 test('the drawing is the one that was chosen, and it lies where no build takes it from', () => {
   assert.equal(sha256(readFileSync(join(root, LOGO))), CHOSEN, `${LOGO} is not the drawing that was chosen, byte for byte. `
     + 'It is shown as it was chosen: a changed drawing is a new choice, and then this line changes with it')
-  // Everything under src/assets but a PNG or a JPEG is copied into the build, and the service worker
-  // of every visitor fetches every picture under assets/icons/ by itself. The drawing is a file of
-  // the tools: the build has the pictures made of it.
+  // An SVG under src/assets is copied into the build, where nothing would ask for it, and is one
+  // more line of the list every visitor's service worker downloads. The drawing is a file of the
+  // tools: the build has the pictures made of it.
   assert.ok(!LOGO.startsWith('src/'), `${LOGO} lies under src/, where a build would copy it`)
 })
 
