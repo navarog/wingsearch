@@ -2236,6 +2236,18 @@ there the open box of a bird with three such texts,
 of the bird with four and of a hummingbird lies over none of the drawn card,
 is whole and inside the window,
 and its buttons take a press.
+At 1536x730 and at 1920x880 the page of a bird that has a historical plate has the plate's column beside the card's texts,
+as wide as the box,
+and the window is too low for the box of the bird with four such texts under its mark:
+opened by a press,
+by the keyboard and under the mouse alone,
+the box hangs under its mark and reaches into none of the plate's column,
+over none of the plate's frame,
+of its credit or of "Plate credits",
+and every line of the credit's links that is in sight takes a press at its middle;
+a press moves the page up for the box,
+and under the mouse alone nothing moves.
+In a bonus card's dialog at 1536x730 the box stands beside what holds the card's texts, at the window's foot, and the mark stays where it is.
 On a bird's page and on a hummingbird's the open box is scrolled with its page,
 12px a step:
 it is never over the page's bar,

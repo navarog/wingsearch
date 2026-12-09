@@ -408,6 +408,40 @@ describe('TranslationNoteComponent', () => {
       expect(box().getBoundingClientRect().top).toBe(at.top)
     })
 
+    it('does not stand beside its mark where another part of the page stands there, as the column of a bird\'s plate does', () => {
+      show(MACAW)
+      // As above: what holds the note ends 80px into the window and the mark stands at the window's
+      // foot. But the holder is not alone: a second part stands with it, in a column of its own
+      // beside it, and a third under it, which ends where the holder ends.
+      el.style.width = '80px'
+      const column = document.createElement('div')
+      column.style.cssText = 'position: fixed; left: 120px; top: 0; width: 200px; height: 40px'
+      const under = document.createElement('div')
+      under.style.cssText = 'position: fixed; left: 0; top: 50px; width: 80px; height: 20px'
+      el.append(column, under)
+      note().style.cssText = 'position: fixed; left: 20px; bottom: 30px'
+      // The room beside the mark is the column's, at whatever height the column stands: under the
+      // mouse alone, with no room under the mark, nothing is shown.
+      mouse('pointerenter')
+      expect(isOpen()).toBeFalse()
+      // A press shows the box under its mark, and not where the holder ends.
+      press()
+      expect(isOpen()).toBeTrue()
+      const at = box().getBoundingClientRect()
+      expect(at.top).toBeGreaterThanOrEqual(mark().getBoundingClientRect().bottom)
+      expect(at.left).toBeLessThan(80)
+      expect(at.bottom).toBeLessThanOrEqual(window.innerHeight)
+      press()
+      expect(isOpen()).toBeFalse()
+      // Without the column the room is free, and the box stands beside its mark again: the part
+      // that ends where the holder ends is not in that room.
+      column.style.display = 'none'
+      mouse('pointerenter')
+      expect(isOpen()).toBeTrue()
+      expect(box().getBoundingClientRect().left).toBe(80)
+      expect(Math.round(box().getBoundingClientRect().bottom)).toBe(window.innerHeight - 8)
+    })
+
     it('is not shown under the mouse where the window has room neither under its mark nor beside it, and a press shows it', () => {
       show(MACAW)
       note().style.cssText = 'position: fixed; right: 20px; bottom: 30px'

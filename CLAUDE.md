@@ -226,6 +226,7 @@ what the page is told to tint,
 the mouse,
 the keyboard and a press,
 a box that stands beside its mark,
+and under it where another part of the page stands beside what holds the card's texts,
 a box that keeps to the column of the card's texts where that column is narrower than the box,
 a page that is lent room,
 a box that closes when its mark goes under a bar that stays over the page,
@@ -1246,6 +1247,12 @@ the box inside the window and over none of the card's texts,
 and what each row hands to the form;
 the open box over none of the drawn card at four sizes of the window from 761 to 819px wide,
 where the column beside the card is narrower than the box;
+the open box over none of the plate's column at 1536×730 and at 1920×880,
+where that column is as wide as the box and the window too low for the box under its mark,
+opened by a press,
+by the keyboard and under the mouse alone,
+with every link of the plate's credit taking a press;
+the box of a bonus card's dialog beside what holds the card's texts at 1536×730;
 the open box closing when the page is scrolled until its mark is under the page's bar,
 and the cross leaving the card after it;
 no mark on a card that is printed throughout,
@@ -3373,7 +3380,25 @@ No language file of the site has such a text today, so no card of today's eleven
   at the window's foot,
   beginning where the holder of the card's texts ends (`clear`),
   and nothing moves:
-  a bonus card's dialog at 1280×800 and at 1000×800.
+  a bonus card's dialog at 1280×800,
+  at 1000×800 and at 1536×730.
+  **The room beside the mark is the box's only where no other part of the page stands there** (`freeBeside()` in `note-box.ts`).
+  A part that stands with the holder of the card's texts, in what holds them both, and reaches into the box's width after that holder has that room, at whatever height it stands.
+  On the page of a bird that has a historical plate that part is the plate's column.
+  From 1456px of window the box's 440px fit after the column of the card's texts there,
+  and until 9 December 2026 a box that had no room under its mark stood in them,
+  over the plate and the plate's credit,
+  whose link to the scan then took no press.
+  For the bird with four such texts that was every window up to 909px tall, and 1536×730 is one.
+  The box now hangs under its mark in such a window as it does in a narrower one,
+  48px before the plate's column,
+  and a press or the keyboard moves the page for it (below):
+  by 179px at 1536×730 and by 29px at 1920×880 for that bird.
+  The holder of a bonus card's texts stands alone in its half of the dialog, so that box stands beside its mark as it did.
+  So does the box of a bird's page that has no plate's column,
+  in a window from 1960px wide that is too low for it under its mark:
+  after the column of the card's texts there is the sheet's own margin and then the window's ground beside the sheet,
+  and the box lies over nothing of the page.
   Under its mark the box hangs back from the mark, its far edge at the mark's.
   **A box that is narrower than the window keeps to the column of the card's texts**:
   it begins no further back than the holder of those texts begins (`clear`),

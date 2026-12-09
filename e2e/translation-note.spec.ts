@@ -540,6 +540,110 @@ for (const [width, height] of [[761, 800], [768, 1024], [800, 800], [819, 800]])
   })
 }
 
+// From 1200px the page of a bird that has a historical plate has a third column, for the plate, and
+// from 1456px of window the room after the column of the card's texts is as wide as the box. That
+// room is the plate's column. In a window too low for the box under its mark the box does not go
+// there, beside its mark, where it lay over the plate and the plate's credit: it hangs under its
+// mark, and for a press or the keyboard the page is moved up by what the box lacks.
+const overThePlate = (page: Page) => page.evaluate(() => {
+  const box = document.querySelector('.cdk-overlay-container app-translation-note .box').getBoundingClientRect()
+  const plate = document.querySelector('.cdk-overlay-container app-page-plate')
+  /** How much of a part of the plate is under the box, in pixels of its width and of its height. */
+  const under = (part: string) => {
+    const at = plate.querySelector(part).getBoundingClientRect()
+    const wide = Math.min(box.right, at.right) - Math.max(box.left, at.left)
+    const tall = Math.min(box.bottom, at.bottom) - Math.max(box.top, at.top)
+    return wide > 0 && tall > 0 ? `${Math.round(wide)}x${Math.round(tall)}` : 'none'
+  }
+  // The lines of the credit's links that are in sight under the page's bar, and those of them that take a press at their middle.
+  const bar = document.querySelector('.cdk-overlay-container app-card-page-bar').getBoundingClientRect().bottom
+  const lines = Array.from(plate.querySelectorAll('figcaption a'))
+    .flatMap(link => Array.from(link.getClientRects()).map(line => ({ link, line })))
+    .filter(({ line }) => line.width > 0 && line.top >= bar && line.bottom <= innerHeight)
+  return {
+    // By how much the box reaches into the plate's column, at whatever height.
+    intoTheColumn: Math.max(0, Math.round(box.right - plate.getBoundingClientRect().left)),
+    frame: under('.frame'),
+    credit: under('figcaption'),
+    plateCredits: under('figcaption button'),
+    linesInSight: lines.length,
+    linesPressed: lines.filter(({ link, line }) => link.contains(document.elementFromPoint(line.left + line.width / 2, line.top + line.height / 2))).length,
+  }
+})
+const scrolled = (page: Page) => page.locator('.cdk-overlay-container .card-page').evaluate(el => el.scrollTop)
+
+for (const [width, height] of [[1536, 730], [1920, 880]]) {
+  test.describe(`at ${width}x${height}, where the plate's column is as wide as the box and the window is too low for the box under its mark`, () => {
+    test.use({ viewport: { width, height } })
+    for (const how of ['a press', 'the keyboard', 'the mouse alone']) {
+      test(`the bird with four such texts, its box opened by ${how}: the box lies over none of the plate, and the credit's link takes a press`, async ({
+        page, isMobile,
+      }) => {
+        test.skip(isMobile, 'a window of this width is a desktop\'s')
+        await open(page, KINDS['a bird none of whose four texts is printed, which is the longest box'].id)
+        // The plate with its credit, which arrives after the page is drawn.
+        await expect(dialog(page).locator('app-page-plate figcaption a').first()).toBeVisible()
+        await expect(dialog(page).locator('app-page-plate figcaption button')).toBeVisible()
+        const before = await scrolled(page)
+        if (how === 'a press') {
+          await mark(page).click()
+        } else if (how === 'the mouse alone') {
+          await mark(page).hover()
+        } else {
+          for (let tab = 0; tab < 40 && !(await mark(page).evaluate(el => el === document.activeElement)); tab++) await page.keyboard.press('Tab')
+          await expect(mark(page)).toBeFocused()
+        }
+        await expect(box(page)).toBeVisible()
+        const over = await overThePlate(page)
+        expect(over.linesInSight, 'lines of the credit\'s links in sight').toBeGreaterThan(0)
+        expect(over).toEqual({
+          intoTheColumn: 0, frame: 'none', credit: 'none', plateCredits: 'none', linesInSight: over.linesInSight, linesPressed: over.linesInSight,
+        })
+        // Under its mark, in the column of the card's texts.
+        const at = await box(page).boundingBox()
+        const from = await mark(page).boundingBox()
+        expect(at.y, 'the box begins under its mark').toBeGreaterThanOrEqual(from.y + from.height - 4)
+        if (how === 'the mouse alone') {
+          // Under the mouse alone nothing is moved: the box is cut to the room the window has under the mark.
+          expect(await scrolled(page)).toBe(before)
+          expect((await placed(page)).inside).toBe(true)
+        } else {
+          expect(await placed(page)).toEqual({ inside: true, whole: true, over: [], sideways: 0 })
+          if (how === 'a press') expect(await scrolled(page), 'the page was moved up for the box').toBeGreaterThan(before)
+          for (const control of await box(page).getByRole('button').all()) {
+            expect(await takesPress(control), `"${await words(control)}" takes a press at its middle`).toBe(true)
+          }
+        }
+      })
+    }
+  })
+}
+
+// Beside its mark is still where a bonus card's box stands in a window too low for it under the
+// mark: nothing of the dialog stands with what holds the card's texts, and nothing is moved.
+test.describe('at 1536x730, in a bonus card\'s dialog', () => {
+  test.use({ viewport: { width: 1536, height: 730 } })
+  test('the open box stands beside what holds the card\'s texts, at the window\'s foot, and nothing is moved', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'a window of this width is a desktop\'s')
+    await open(page, BONUS.id)
+    // In a window this low the card with its texts is taller than the dialog lets it be and scrolls
+    // in its own box, with the mark at its foot: the mark whole in sight first, as a press brings it.
+    await mark(page).scrollIntoViewIfNeeded()
+    const before = await mark(page).boundingBox()
+    await mark(page).click()
+    await expect(box(page)).toBeVisible()
+    const at = await box(page).boundingBox()
+    const holder = await note(page).locator('xpath=..').boundingBox()
+    expect(at.x, 'the box begins where what holds the card\'s texts ends').toBeGreaterThanOrEqual(holder.x + holder.width - 0.5)
+    expect(Math.round(at.y + at.height), 'the box ends at the window\'s foot').toBe(730 - 8)
+    expect(await mark(page).boundingBox()).toEqual(before)
+    expect(await placed(page)).toEqual({ inside: true, whole: true, over: [], sideways: 0 })
+    for (const control of await box(page).getByRole('button').all()) {
+      expect(await takesPress(control), `"${await words(control)}" takes a press at its middle`).toBe(true)
+    }
+  })
+})
+
 // A card's page has a bar that stays at its top, with the cross that leaves the card, and the box is
 // drawn over everything. An open box goes with its mark while the page is scrolled, never over the
 // bar, and closes when its mark goes under the bar. The cross then leaves the card.

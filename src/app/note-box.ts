@@ -31,12 +31,13 @@ export interface NoteParts {
    * Where the box may stand. `either`: under the mark, or over it where the window has no room below
    * and has it above. `below`: never over the mark, for a note that stands under the texts it is
    * about, which a box over the mark would cover; under the mark, or beside it where the window has
-   * no room below.
+   * no room below and nothing else of the page stands beside what holds the texts.
    */
   side?: 'either' | 'below'
   /**
    * What holds the texts a box that opens downward is about. A box that stands beside the mark
-   * stands clear of it: it begins where this ends. A box under the mark that is narrower than the
+   * stands clear of it: it begins where this ends, and it stands there only where no other part
+   * of what this stands in reaches into that room. A box under the mark that is narrower than the
    * window begins no further back than this begins, and is cut to the room the window has from
    * there. The mark itself where nothing is said; a note whose mark stands inside the edge of
    * what holds its texts names that.
@@ -297,11 +298,12 @@ export class NoteBox {
    * Under its mark a box that is narrower than the window begins no further back than what holds
    * those texts (`clear`), and is no wider than the window has room from there. Where the window
    * has no room for it under the mark and has room at the mark's far side, it stands beside the
-   * mark, and nothing is moved. Where it has neither, a box that was asked for by a press or by
-   * the keyboard gets the room: what the mark scrolls with is moved up by what the box lacks, as
-   * far as the mark stays in sight, and the box is cut to what is left and scrolls inside. Under
-   * the mouse nothing is moved, and a box that would have no room to speak of is not shown (the
-   * answer says so).
+   * mark, and nothing is moved: but only where that room is free, with no other part of the page
+   * standing beside what holds the texts (`freeBeside`), as the plate's column does on a card's
+   * page. Where it has neither, a box that was asked for by a press or by the keyboard gets the
+   * room: what the mark scrolls with is moved up by what the box lacks, as far as the mark stays
+   * in sight, and the box is cut to what is left and scrolls inside. Under the mouse nothing is
+   * moved, and a box that would have no room to speak of is not shown (the answer says so).
    *
    * A box is drawn over everything, so it has to keep off a bar that stays over the page its mark
    * scrolls in, which the page of a card has: over the bar it would take the presses that are
@@ -329,8 +331,9 @@ export class NoteBox {
       box.style.maxHeight = ''
       const height = box.offsetHeight
       const lacks = top + height - (tall - EDGE)
-      const edge = Math.max(icon.right + GAP, this.parts.clear?.().getBoundingClientRect().right ?? 0)
-      if (lacks > 0 && edge + width <= wide - EDGE && height <= tall - EDGE - first) {
+      const holder = this.parts.clear?.()
+      const edge = Math.max(icon.right + GAP, holder?.getBoundingClientRect().right ?? 0)
+      if (lacks > 0 && edge + width <= wide - EDGE && height <= tall - EDGE - first && this.freeBeside(holder, edge, width)) {
         // Beside the mark, as far down as the window goes, so that the mark is at its side and the
         // mouse crosses from one to the other.
         left = edge
@@ -388,6 +391,23 @@ export class NoteBox {
     box.style.left = `${Math.round(left)}px`
     box.style.top = `${Math.round(top)}px`
     return true
+  }
+
+  /**
+   * Whether the room at the far side of what holds the note's texts is the box's to stand in:
+   * nothing else that stands where the holder stands (a part beside it in what holds them both)
+   * reaches into the box's width there, at whatever height. The sheet of a card's page has a
+   * column in that place for the bird's plate, from a window as wide as lets the box fit after
+   * the texts, and a box beside its mark lay over the plate and the plate's credit. The holder of
+   * a bonus card's texts stands alone, and so does a note that names no holder.
+   */
+  private freeBeside(holder: Element | undefined, from: number, width: number): boolean {
+    return Array.from(holder?.parentElement?.children ?? []).every(part => {
+      if (part === holder) return true
+      const at = part.getBoundingClientRect()
+      // A part that is not drawn has no place; one that ends where the holder ends is not beside it.
+      return at.width === 0 || at.height === 0 || at.right <= from + 1 || at.left >= from + width
+    })
   }
 
   /**
