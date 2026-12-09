@@ -389,7 +389,7 @@ describe('English inside another language, in the parts that say their texts thr
       fixture.detectChanges()
       expect(unmarked(el.querySelector('#consent-heading'))).toBe(true)
       // The line's sentences are elements of their own, and each says for itself that it is English.
-      expect(sentences().map(english)).toEqual([true, true, true])
+      expect(sentences().map(english)).toEqual([true, true, true, true])
       expect(unmarked(el.querySelector('.counted'))).toBe(true)
       expect(unmarked(el.querySelector('.text'))).toBe(true)
       expect(Array.from(el.querySelectorAll('button.choice')).map(english)).toEqual([true, true])
@@ -399,7 +399,7 @@ describe('English inside another language, in the parts that say their texts thr
       fixture.detectChanges()
       expect(text(el.querySelector('.counted'))).toContain('Jeder Besuch wird ohne Cookies gezählt. It also counts')
       expect(unmarked(sentences()[0])).toBe(true)
-      expect(sentences().map(english)).toEqual([false, true, true])
+      expect(sentences().map(english)).toEqual([false, true, true, true])
       expect(english(el.querySelector('#consent-heading'))).toBe(true)
       expect(english(el.querySelector('.text'))).toBe(true)
 
@@ -407,13 +407,19 @@ describe('English inside another language, in the parts that say their texts thr
       store.setState(german({ [COUNT_WORDS.puzzle]: 'Ein Besuch bei {name} wird eigens gezählt.' }))
       fixture.detectChanges()
       expect(text(sentences()[2])).toBe('Ein Besuch bei Birdle wird eigens gezählt.')
-      expect(sentences().map(english)).toEqual([true, true, false])
+      expect(sentences().map(english)).toEqual([true, true, false, true])
 
       // A translation of it that lost the place of the puzzle's name is not used: the sentence is English, and says so.
       store.setState(german({ [COUNT_WORDS.puzzle]: 'Ein Besuch wird eigens gezählt.' }))
       fixture.detectChanges()
       expect(text(sentences()[2])).toBe(COUNT_WORDS.puzzle.replace('{name}', 'Birdle'))
-      expect(sentences().map(english)).toEqual([true, true, true])
+      expect(sentences().map(english)).toEqual([true, true, true, true])
+
+      // The sentence about the controls is the line's last, and says nothing once the language has it.
+      store.setState(german({ [COUNT_WORDS.controls]: 'Welche Knöpfe, Filter und Links benutzt werden, wird gezählt.' }))
+      fixture.detectChanges()
+      expect(text(sentences()[3])).toBe('Welche Knöpfe, Filter und Links benutzt werden, wird gezählt.')
+      expect(sentences().map(english)).toEqual([true, true, true, false])
 
       store.setState(site)
       fixture.detectChanges()

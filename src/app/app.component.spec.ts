@@ -347,13 +347,14 @@ describe('AppComponent and the count without cookies', () => {
     expect(count.ended).not.toHaveBeenCalled()
   })
 
-  it('says in the footer what is counted of every visit and of Birdle, above the cookie settings, to a visitor who answered', () => {
+  it('says in the footer what is counted of a visit, of Birdle and of the controls, above the cookie settings, to one who answered', () => {
     const { footer } = startAt('')
     const line = footer.querySelector('.counted')
 
-    expect(line.textContent.trim()).toBe(`${COUNT_WORDS.visits} ${PUZZLE}`)
+    expect(line.textContent.trim()).toBe(`${COUNT_WORDS.visits} ${PUZZLE} ${COUNT_WORDS.controls}`)
     // Each sentence is an element of its own, which says for itself whether it is English.
-    expect([...line.querySelectorAll(':scope > span')].map(sentence => sentence.textContent)).toEqual([COUNT_WORDS.visits, PUZZLE])
+    expect([...line.querySelectorAll(':scope > span')].map(sentence => sentence.textContent))
+      .toEqual([COUNT_WORDS.visits, PUZZLE, COUNT_WORDS.controls])
     expect(line.compareDocumentPosition(footer.querySelector('.cookie-settings')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
     expect(footer.textContent).not.toContain('kind of page')
   })
@@ -361,7 +362,8 @@ describe('AppComponent and the count without cookies', () => {
   it('adds the kinds of pages to the footer\'s line only where they are counted, before the sentence about Birdle', () => {
     const { footer } = startAt('', true, true)
 
-    expect(footer.querySelector('.counted').textContent.trim()).toBe(`${COUNT_WORDS.visits} ${COUNT_WORDS.views} ${PUZZLE}`)
+    expect(footer.querySelector('.counted').textContent.trim())
+      .toBe(`${COUNT_WORDS.visits} ${COUNT_WORDS.views} ${PUZZLE} ${COUNT_WORDS.controls}`)
   })
 
   it('has no such line where nothing is counted, and the footer is the one it was', () => {
@@ -376,7 +378,7 @@ describe('AppComponent and the count without cookies', () => {
   it('says the same on Birdle\'s page, whose footer is the shell\'s', () => {
     const { footer } = startAt('/birdle')
 
-    expect(footer.querySelector('.counted').textContent.trim()).toBe(`${COUNT_WORDS.visits} ${PUZZLE}`)
+    expect(footer.querySelector('.counted').textContent.trim()).toBe(`${COUNT_WORDS.visits} ${PUZZLE} ${COUNT_WORDS.controls}`)
   })
 })
 

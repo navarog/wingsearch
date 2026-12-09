@@ -52,6 +52,8 @@ describe('DailyPageComponent', () => {
   let sent: [string, Record<string, number>][]
   /** What the count without cookies was told of a game: every call, with everything it was handed. */
   let games: unknown[][]
+  /** The names of the controls the count was handed: one for each press of a button of the page that is counted. */
+  let controls: string[]
   /** A guess as the count is told it, by its number and whether it solved the puzzle, and an end. */
   const tried = (number: number, solved = false) => ['guessed', number, solved]
   const solvedAt = (number: number) => tried(number, true)
@@ -137,6 +139,7 @@ describe('DailyPageComponent', () => {
           countsVisits: countsGames, countsViews: false,
           guessed: (...told: unknown[]) => games.push(['guessed', ...told]),
           ended: (...told: unknown[]) => games.push(['ended', ...told]),
+          used: (control: string) => controls.push(control),
         } },
       ],
     })
@@ -172,6 +175,7 @@ describe('DailyPageComponent', () => {
     jasmine.clock().install()
     sent = []
     games = []
+    controls = []
     entriesOfTheTab = null
   })
 
@@ -201,10 +205,14 @@ describe('DailyPageComponent', () => {
     fixture.destroy()
     open()
     expect(element.querySelector<HTMLDialogElement>('app-daily-help dialog').open).toBe(false)
+    // The sheet a newcomer is shown, and a guess, are no press of a control that is counted.
+    expect(controls).toEqual([])
     element.querySelector<HTMLElement>('.open-help').click()
     fixture.detectChanges()
     expect(element.querySelector<HTMLDialogElement>('app-daily-help dialog').open).toBe(true)
     expect(element.querySelector('app-daily-help .done').textContent).toBe('Close')
+    // The button that opens the sheet hands the count its name, and nothing else.
+    expect(controls).toEqual(['birdle-sheet'])
   })
 
   // Decision: the day's bird is nowhere but on the solved page.
@@ -358,6 +366,8 @@ describe('DailyPageComponent', () => {
     expect(element.querySelector('.hint')).toBeNull()
     expect(element.querySelector('.hint-later')).toBeNull()
     expect(page.game().hints).toBe(2)
+    // The button hands the count its name at each press (once for a page load is the service's to keep); a guess hands it none.
+    expect(controls).toEqual(['birdle-hint', 'birdle-hint'])
   })
 
   // Two birds of the pool share all seven clues. On the day of one of them the other gets a row
