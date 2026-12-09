@@ -129,6 +129,7 @@ a part that is refused leaves neither,
 and a bird with a map of sightings and no part has the block;
 and a bonus card's dialog,
 which has neither.
+Its specs of a card's page go by a list of their own of the birds that have the part, with one bird in it, so none of them changes when a bird gets its page.
 `src/app/bird-card/pack-beak/pack-beak.component.spec.ts` holds the line about the beak of a bird's Fan Art Pack card to the birds whose pack card faces another way, and to its words and symbols.
 `bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
 `src/app/bird-card/card-tiles/card-tiles.component.spec.ts` holds the tiles under that fold and the power in words as their last row,

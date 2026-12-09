@@ -357,9 +357,8 @@ describe('BirdCardDetailComponent', () => {
       expect(woodstar.CardType).toBe('Hummingbird')
       const el = open(woodstar)
 
-      // The site has a plate of this hummingbird, which is the page's last part. Before the fan art, as on
-      // the page of every card the site has no part "The bird" for: the way to propose that part.
-      expect(parts(el)).toEqual(['rail', 'head', 'app-propose-page', 'app-fan-art', 'app-page-plate'])
+      // The site has a plate of this hummingbird, which is the page's last part.
+      expect(parts(el)).toEqual(['rail', 'head', 'app-fan-art', 'app-page-plate'])
       expect(el.querySelector('.card-content > app-hummingbird-card')).not.toBeNull()
       expect(el.querySelector('app-bird-card')).toBeNull()
       expect(el.querySelector('app-card-tiles')).toBeNull()

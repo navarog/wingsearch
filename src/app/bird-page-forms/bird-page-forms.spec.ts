@@ -35,12 +35,15 @@ import { ProposePageComponent } from './propose-page.component'
 const birds = initialState.birdCards as BirdCard[]
 const byName = (name: string) => birds.find(card => card['Common name'] === name)
 
-// A bird that has the part by the list the site ships, and three cards that have none: a bird with
-// an apostrophe in its name, one with a letter outside the plain Latin ones, and a hummingbird.
+// Four cards: a bird, a bird with an apostrophe in its name, one with a letter outside the plain
+// Latin ones, and a hummingbird. Which birds the site has the part "The bird" for changes with every
+// batch of pages, so the specs of a card's page go by a list of their own, `SIDES`: the first of
+// the four has the part there and no other card has. No spec here changes when a bird gets its page.
 const WOODPECKER = byName('Acorn Woodpecker')
 const BOOBY = byName('Abbott\'s Booby')
 const KERERU = byName('Kererū')
 const WOODSTAR = byName('Amethyst Woodstar')
+const SIDES = { [WOODPECKER['Scientific name']]: 'acorn-woodpecker' }
 
 const state = (more: object = {}) => ({ app: {
   bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en', assetPack: 'silhouette', ...more,
@@ -49,10 +52,13 @@ const text = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
 
 describe('the cards the two links are tried on', () => {
   it('are what the spec takes them for', () => {
-    const sides = TestBed.inject(BIRD_SIDES)
-    expect([WOODPECKER, BOOBY, KERERU, WOODSTAR].map(card => card['Scientific name'] in sides)).toEqual([true, false, false, false])
     expect([WOODPECKER, BOOBY, KERERU, WOODSTAR].map(card => card.id)).toEqual([2, 263, 300, 2000])
-    expect(WOODSTAR.CardType).toBe('Hummingbird')
+    expect([WOODPECKER, BOOBY, KERERU, WOODSTAR].map(card => String(card.CardType))).toEqual(['Bird', 'Bird', 'Bird', 'Hummingbird'])
+    expect([WOODPECKER, BOOBY, KERERU, WOODSTAR].map(card => card['Scientific name'] in SIDES)).toEqual([true, false, false, false])
+    // The list the site ships is of the same kind: a scientific name, and the name of that bird's file.
+    const shipped = TestBed.inject(BIRD_SIDES)
+    expect(Object.keys(shipped).length).toBeGreaterThan(0)
+    expect(Object.values(shipped).every(file => /^[a-z0-9-]+$/.test(file))).toBe(true)
   })
 })
 
@@ -321,6 +327,8 @@ describe('a card\'s page', () => {
         { provide: CommunityArtService, useValue: fakeCommunityArt(of({ pictures: {} })) },
         { provide: PART_SHEET_LOADER, useValue: () => of(true) },
         { provide: BirdSightingsService, useValue: { seenOf: () => of(seen) } },
+        // Which birds have the part: the spec's own list, not the one the site ships.
+        { provide: BIRD_SIDES, useValue: SIDES },
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })
